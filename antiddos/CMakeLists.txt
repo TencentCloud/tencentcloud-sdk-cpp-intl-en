@@ -229,13 +229,32 @@ set(antiddos_public_header_model
   include/tencentcloud/antiddos/v20200309/model/InstanceChargePrepaid.h
   include/tencentcloud/antiddos/v20200309/model/CreatePacketFilterConfigRequest.h
   include/tencentcloud/antiddos/v20200309/model/DescribeCCTrendRequest.h
+  include/tencentcloud/antiddos/v20250903/model/DeleteProtectionRequest.h
+  include/tencentcloud/antiddos/v20250903/model/ModifyProtectionResourceRequest.h
+  include/tencentcloud/antiddos/v20250903/model/ProtectionFilter.h
+  include/tencentcloud/antiddos/v20250903/model/ModifyProtectionResponse.h
+  include/tencentcloud/antiddos/v20250903/model/DeleteProtectionResponse.h
+  include/tencentcloud/antiddos/v20250903/model/ResourceProtection.h
+  include/tencentcloud/antiddos/v20250903/model/ProtectionInfo.h
+  include/tencentcloud/antiddos/v20250903/model/DescribeProtectionResourcesRequest.h
+  include/tencentcloud/antiddos/v20250903/model/DescribeProtectionsResponse.h
   include/tencentcloud/antiddos/v20250903/model/DDoSUnblockQuota.h
-  include/tencentcloud/antiddos/v20250903/model/Filter.h
+  include/tencentcloud/antiddos/v20250903/model/CreateProtectionResponse.h
+  include/tencentcloud/antiddos/v20250903/model/TagInfo.h
+  include/tencentcloud/antiddos/v20250903/model/ResourceInfo.h
   include/tencentcloud/antiddos/v20250903/model/UnblockResourcesResponse.h
-  include/tencentcloud/antiddos/v20250903/model/DDoSBlockRecord.h
+  include/tencentcloud/antiddos/v20250903/model/DescribeProtectionResourcesResponse.h
   include/tencentcloud/antiddos/v20250903/model/DescribeDDoSBlockRecordsResponse.h
-  include/tencentcloud/antiddos/v20250903/model/UnblockResourcesRequest.h
+  include/tencentcloud/antiddos/v20250903/model/CreateProtectionRequest.h
+  include/tencentcloud/antiddos/v20250903/model/ModifyProtectionResourceResponse.h
+  include/tencentcloud/antiddos/v20250903/model/Filter.h
   include/tencentcloud/antiddos/v20250903/model/DescribeDDoSBlockRecordsRequest.h
+  include/tencentcloud/antiddos/v20250903/model/DDoSBlockRecord.h
+  include/tencentcloud/antiddos/v20250903/model/ModifyProtectionRequest.h
+  include/tencentcloud/antiddos/v20250903/model/DescribeResourceProtectionsRequest.h
+  include/tencentcloud/antiddos/v20250903/model/DescribeResourceProtectionsResponse.h
+  include/tencentcloud/antiddos/v20250903/model/UnblockResourcesRequest.h
+  include/tencentcloud/antiddos/v20250903/model/DescribeProtectionsRequest.h
   )
 
 set(antiddos_src
@@ -450,13 +469,32 @@ set(antiddos_src
   src/v20200309/model/InstanceChargePrepaid.cpp
   src/v20200309/model/CreatePacketFilterConfigRequest.cpp
   src/v20200309/model/DescribeCCTrendRequest.cpp
+  src/v20250903/model/DeleteProtectionRequest.cpp
+  src/v20250903/model/ModifyProtectionResourceRequest.cpp
+  src/v20250903/model/ProtectionFilter.cpp
+  src/v20250903/model/ModifyProtectionResponse.cpp
+  src/v20250903/model/DeleteProtectionResponse.cpp
+  src/v20250903/model/ResourceProtection.cpp
+  src/v20250903/model/ProtectionInfo.cpp
+  src/v20250903/model/DescribeProtectionResourcesRequest.cpp
+  src/v20250903/model/DescribeProtectionsResponse.cpp
   src/v20250903/model/DDoSUnblockQuota.cpp
-  src/v20250903/model/Filter.cpp
+  src/v20250903/model/CreateProtectionResponse.cpp
+  src/v20250903/model/TagInfo.cpp
+  src/v20250903/model/ResourceInfo.cpp
   src/v20250903/model/UnblockResourcesResponse.cpp
-  src/v20250903/model/DDoSBlockRecord.cpp
+  src/v20250903/model/DescribeProtectionResourcesResponse.cpp
   src/v20250903/model/DescribeDDoSBlockRecordsResponse.cpp
-  src/v20250903/model/UnblockResourcesRequest.cpp
+  src/v20250903/model/CreateProtectionRequest.cpp
+  src/v20250903/model/ModifyProtectionResourceResponse.cpp
+  src/v20250903/model/Filter.cpp
   src/v20250903/model/DescribeDDoSBlockRecordsRequest.cpp
+  src/v20250903/model/DDoSBlockRecord.cpp
+  src/v20250903/model/ModifyProtectionRequest.cpp
+  src/v20250903/model/DescribeResourceProtectionsRequest.cpp
+  src/v20250903/model/DescribeResourceProtectionsResponse.cpp
+  src/v20250903/model/UnblockResourcesRequest.cpp
+  src/v20250903/model/DescribeProtectionsRequest.cpp
   )
 
 set(antiddos_include
