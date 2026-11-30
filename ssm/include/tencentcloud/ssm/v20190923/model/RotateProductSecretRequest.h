@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Name of the credential to be rotated.
-                     * @return SecretName Name of the credential to be rotated.
+                     * 获取Name of the credential to rotate.
+                     * @return SecretName Name of the credential to rotate.
                      * 
                      */
                     std::string GetSecretName() const;
 
                     /**
-                     * 设置Name of the credential to be rotated.
-                     * @param _secretName Name of the credential to be rotated.
+                     * 设置Name of the credential to rotate.
+                     * @param _secretName Name of the credential to rotate.
                      * 
                      */
                     void SetSecretName(const std::string& _secretName);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Name of the credential to be rotated.
+                     * Name of the credential to rotate.
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;

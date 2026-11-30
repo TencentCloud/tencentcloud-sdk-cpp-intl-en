@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Versioning - array of classes
+                * Version Control - Type Array
                 */
                 class AvailableType : public AbstractModel
                 {
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool ProtocolsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Storage type. In the return value, SD indicates General Standard Storage, HP indicates General Performance Storage, TB indicates Standard Turbo, and TP indicates High-Performance Turbo.</p>
-                     * @return Type <p>Storage type. In the return value, SD indicates General Standard Storage, HP indicates General Performance Storage, TB indicates Standard Turbo, and TP indicates High-Performance Turbo.</p>
+                     * 获取<p>Storage type. In the response, SD indicates Standard storage, HP indicates High-Performance storage, TB indicates Standard Turbo storage, and TP indicates High-Performance Turbo storage.</p>
+                     * @return Type <p>Storage type. In the response, SD indicates Standard storage, HP indicates High-Performance storage, TB indicates Standard Turbo storage, and TP indicates High-Performance Turbo storage.</p>
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置<p>Storage type. In the return value, SD indicates General Standard Storage, HP indicates General Performance Storage, TB indicates Standard Turbo, and TP indicates High-Performance Turbo.</p>
-                     * @param _type <p>Storage type. In the return value, SD indicates General Standard Storage, HP indicates General Performance Storage, TB indicates Standard Turbo, and TP indicates High-Performance Turbo.</p>
+                     * 设置<p>Storage type. In the response, SD indicates Standard storage, HP indicates High-Performance storage, TB indicates Standard Turbo storage, and TP indicates High-Performance Turbo storage.</p>
+                     * @param _type <p>Storage type. In the response, SD indicates Standard storage, HP indicates High-Performance storage, TB indicates Standard Turbo storage, and TP indicates High-Performance Turbo storage.</p>
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Support for prepaid. In the return value, true means supported and false means unsupported.</p>
-                     * @return Prepayment <p>Support for prepaid. In the return value, true means supported and false means unsupported.</p>
+                     * 获取<p>Whether prepaid is supported. In the response, true indicates supported, and false indicates not supported.</p>
+                     * @return Prepayment <p>Whether prepaid is supported. In the response, true indicates supported, and false indicates not supported.</p>
                      * 
                      */
                     bool GetPrepayment() const;
 
                     /**
-                     * 设置<p>Support for prepaid. In the return value, true means supported and false means unsupported.</p>
-                     * @param _prepayment <p>Support for prepaid. In the return value, true means supported and false means unsupported.</p>
+                     * 设置<p>Whether prepaid is supported. In the response, true indicates supported, and false indicates not supported.</p>
+                     * @param _prepayment <p>Whether prepaid is supported. In the response, true indicates supported, and false indicates not supported.</p>
                      * 
                      */
                     void SetPrepayment(const bool& _prepayment);
@@ -111,15 +111,15 @@ namespace TencentCloud
                     bool PrepaymentHasBeenSet() const;
 
                     /**
-                     * 获取<p>File system version</p><p>Enumeration value:</p><ul><li>v1.5: Universal Series</li><li>v3.1: Universal Series (enhanced)</li><li>v4.0: Turbo series</li></ul>
-                     * @return Version <p>File system version</p><p>Enumeration value:</p><ul><li>v1.5: Universal Series</li><li>v3.1: Universal Series (enhanced)</li><li>v4.0: Turbo series</li></ul>
+                     * 获取<p>File system version.</p><p>Valid values:</p><ul><li>v1.5: General series</li><li>v3.1: General series (enhanced)</li><li>v4.0: Turbo series</li></ul>
+                     * @return Version <p>File system version.</p><p>Valid values:</p><ul><li>v1.5: General series</li><li>v3.1: General series (enhanced)</li><li>v4.0: Turbo series</li></ul>
                      * 
                      */
                     std::string GetVersion() const;
 
                     /**
-                     * 设置<p>File system version</p><p>Enumeration value:</p><ul><li>v1.5: Universal Series</li><li>v3.1: Universal Series (enhanced)</li><li>v4.0: Turbo series</li></ul>
-                     * @param _version <p>File system version</p><p>Enumeration value:</p><ul><li>v1.5: Universal Series</li><li>v3.1: Universal Series (enhanced)</li><li>v4.0: Turbo series</li></ul>
+                     * 设置<p>File system version.</p><p>Valid values:</p><ul><li>v1.5: General series</li><li>v3.1: General series (enhanced)</li><li>v4.0: Turbo series</li></ul>
+                     * @param _version <p>File system version.</p><p>Valid values:</p><ul><li>v1.5: General series</li><li>v3.1: General series (enhanced)</li><li>v4.0: Turbo series</li></ul>
                      * 
                      */
                     void SetVersion(const std::string& _version);
@@ -140,19 +140,19 @@ namespace TencentCloud
                     bool m_protocolsHasBeenSet;
 
                     /**
-                     * <p>Storage type. In the return value, SD indicates General Standard Storage, HP indicates General Performance Storage, TB indicates Standard Turbo, and TP indicates High-Performance Turbo.</p>
+                     * <p>Storage type. In the response, SD indicates Standard storage, HP indicates High-Performance storage, TB indicates Standard Turbo storage, and TP indicates High-Performance Turbo storage.</p>
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * <p>Support for prepaid. In the return value, true means supported and false means unsupported.</p>
+                     * <p>Whether prepaid is supported. In the response, true indicates supported, and false indicates not supported.</p>
                      */
                     bool m_prepayment;
                     bool m_prepaymentHasBeenSet;
 
                     /**
-                     * <p>File system version</p><p>Enumeration value:</p><ul><li>v1.5: Universal Series</li><li>v3.1: Universal Series (enhanced)</li><li>v4.0: Turbo series</li></ul>
+                     * <p>File system version.</p><p>Valid values:</p><ul><li>v1.5: General series</li><li>v3.1: General series (enhanced)</li><li>v4.0: Turbo series</li></ul>
                      */
                     std::string m_version;
                     bool m_versionHasBeenSet;

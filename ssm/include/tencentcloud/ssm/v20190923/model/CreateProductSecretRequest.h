@@ -45,15 +45,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Credential name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens, and underscores and must begin with a letter or digit.
-                     * @return SecretName Credential name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens, and underscores and must begin with a letter or digit.
+                     * 获取<p>Credential name, which must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
+                     * @return SecretName <p>Credential name, which must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
                      * 
                      */
                     std::string GetSecretName() const;
 
                     /**
-                     * 设置Credential name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens, and underscores and must begin with a letter or digit.
-                     * @param _secretName Credential name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens, and underscores and must begin with a letter or digit.
+                     * 设置<p>Credential name, which must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
+                     * @param _secretName <p>Credential name, which must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
                      * 
                      */
                     void SetSecretName(const std::string& _secretName);
@@ -66,39 +66,15 @@ namespace TencentCloud
                     bool SecretNameHasBeenSet() const;
 
                     /**
-                     * 获取Prefix of the user account name, which is specified by you and can contain up to 8 characters.
-Supported character sets include:
-Digits: [0, 9].
-Lowercase letters: [a, z].
-Uppercase letters: [A, Z].
-Special symbols: underscore.
-The prefix must begin with a letter.
-                     * @return UserNamePrefix Prefix of the user account name, which is specified by you and can contain up to 8 characters.
-Supported character sets include:
-Digits: [0, 9].
-Lowercase letters: [a, z].
-Uppercase letters: [A, Z].
-Special symbols: underscore.
-The prefix must begin with a letter.
+                     * 获取<p>Prefix of the user account name, specified by the user. It can contain up to 8 characters.<br>Valid characters:<br>Digits: [0, 9]<br>Lowercase letters: [a, z]<br>Uppercase letters: [A, Z]<br>Special characters (English symbols): Underscore (_)<br>The prefix must start with an uppercase or lowercase letter.</p>
+                     * @return UserNamePrefix <p>Prefix of the user account name, specified by the user. It can contain up to 8 characters.<br>Valid characters:<br>Digits: [0, 9]<br>Lowercase letters: [a, z]<br>Uppercase letters: [A, Z]<br>Special characters (English symbols): Underscore (_)<br>The prefix must start with an uppercase or lowercase letter.</p>
                      * 
                      */
                     std::string GetUserNamePrefix() const;
 
                     /**
-                     * 设置Prefix of the user account name, which is specified by you and can contain up to 8 characters.
-Supported character sets include:
-Digits: [0, 9].
-Lowercase letters: [a, z].
-Uppercase letters: [A, Z].
-Special symbols: underscore.
-The prefix must begin with a letter.
-                     * @param _userNamePrefix Prefix of the user account name, which is specified by you and can contain up to 8 characters.
-Supported character sets include:
-Digits: [0, 9].
-Lowercase letters: [a, z].
-Uppercase letters: [A, Z].
-Special symbols: underscore.
-The prefix must begin with a letter.
+                     * 设置<p>Prefix of the user account name, specified by the user. It can contain up to 8 characters.<br>Valid characters:<br>Digits: [0, 9]<br>Lowercase letters: [a, z]<br>Uppercase letters: [A, Z]<br>Special characters (English symbols): Underscore (_)<br>The prefix must start with an uppercase or lowercase letter.</p>
+                     * @param _userNamePrefix <p>Prefix of the user account name, specified by the user. It can contain up to 8 characters.<br>Valid characters:<br>Digits: [0, 9]<br>Lowercase letters: [a, z]<br>Uppercase letters: [A, Z]<br>Special characters (English symbols): Underscore (_)<br>The prefix must start with an uppercase or lowercase letter.</p>
                      * 
                      */
                     void SetUserNamePrefix(const std::string& _userNamePrefix);
@@ -111,15 +87,15 @@ The prefix must begin with a letter.
                     bool UserNamePrefixHasBeenSet() const;
 
                     /**
-                     * 获取Name of the Tencent Cloud service bound to the credential, such as `Mysql`. The `DescribeSupportedProducts` API can be used to get the names of the supported Tencent Cloud services.
-                     * @return ProductName Name of the Tencent Cloud service bound to the credential, such as `Mysql`. The `DescribeSupportedProducts` API can be used to get the names of the supported Tencent Cloud services.
+                     * 获取<p>Name of the cloud service bound to the credential, such as Mysql. You can call the DescribeSupportedProducts API to obtain the supported cloud service names.</p>
+                     * @return ProductName <p>Name of the cloud service bound to the credential, such as Mysql. You can call the DescribeSupportedProducts API to obtain the supported cloud service names.</p>
                      * 
                      */
                     std::string GetProductName() const;
 
                     /**
-                     * 设置Name of the Tencent Cloud service bound to the credential, such as `Mysql`. The `DescribeSupportedProducts` API can be used to get the names of the supported Tencent Cloud services.
-                     * @param _productName Name of the Tencent Cloud service bound to the credential, such as `Mysql`. The `DescribeSupportedProducts` API can be used to get the names of the supported Tencent Cloud services.
+                     * 设置<p>Name of the cloud service bound to the credential, such as Mysql. You can call the DescribeSupportedProducts API to obtain the supported cloud service names.</p>
+                     * @param _productName <p>Name of the cloud service bound to the credential, such as Mysql. You can call the DescribeSupportedProducts API to obtain the supported cloud service names.</p>
                      * 
                      */
                     void SetProductName(const std::string& _productName);
@@ -132,15 +108,15 @@ The prefix must begin with a letter.
                     bool ProductNameHasBeenSet() const;
 
                     /**
-                     * 获取Tencent Cloud service instance ID.
-                     * @return InstanceID Tencent Cloud service instance ID.
+                     * 获取<p>Cloud service instance ID.</p>
+                     * @return InstanceID <p>Cloud service instance ID.</p>
                      * 
                      */
                     std::string GetInstanceID() const;
 
                     /**
-                     * 设置Tencent Cloud service instance ID.
-                     * @param _instanceID Tencent Cloud service instance ID.
+                     * 设置<p>Cloud service instance ID.</p>
+                     * @param _instanceID <p>Cloud service instance ID.</p>
                      * 
                      */
                     void SetInstanceID(const std::string& _instanceID);
@@ -153,15 +129,15 @@ The prefix must begin with a letter.
                     bool InstanceIDHasBeenSet() const;
 
                     /**
-                     * 获取Domain name of the account in the form of IP. You can enter `%`.
-                     * @return Domains Domain name of the account in the form of IP. You can enter `%`.
+                     * 获取<p>Domain name of the account, in IP format. % is supported.</p>
+                     * @return Domains <p>Domain name of the account, in IP format. % is supported.</p>
                      * 
                      */
                     std::vector<std::string> GetDomains() const;
 
                     /**
-                     * 设置Domain name of the account in the form of IP. You can enter `%`.
-                     * @param _domains Domain name of the account in the form of IP. You can enter `%`.
+                     * 设置<p>Domain name of the account, in IP format. % is supported.</p>
+                     * @param _domains <p>Domain name of the account, in IP format. % is supported.</p>
                      * 
                      */
                     void SetDomains(const std::vector<std::string>& _domains);
@@ -174,15 +150,15 @@ The prefix must begin with a letter.
                     bool DomainsHasBeenSet() const;
 
                     /**
-                     * 获取List of permissions that need to be granted when the credential is bound to a Tencent Cloud service.
-                     * @return PrivilegesList List of permissions that need to be granted when the credential is bound to a Tencent Cloud service.
+                     * 获取<p>List of permissions to grant when binding the credential to a cloud service instance.</p>
+                     * @return PrivilegesList <p>List of permissions to grant when binding the credential to a cloud service instance.</p>
                      * 
                      */
                     std::vector<ProductPrivilegeUnit> GetPrivilegesList() const;
 
                     /**
-                     * 设置List of permissions that need to be granted when the credential is bound to a Tencent Cloud service.
-                     * @param _privilegesList List of permissions that need to be granted when the credential is bound to a Tencent Cloud service.
+                     * 设置<p>List of permissions to grant when binding the credential to a cloud service instance.</p>
+                     * @param _privilegesList <p>List of permissions to grant when binding the credential to a cloud service instance.</p>
                      * 
                      */
                     void SetPrivilegesList(const std::vector<ProductPrivilegeUnit>& _privilegesList);
@@ -195,15 +171,15 @@ The prefix must begin with a letter.
                     bool PrivilegesListHasBeenSet() const;
 
                     /**
-                     * 获取Description, which is used to describe the purpose in detail and can contain up to 2,048 bytes.
-                     * @return Description Description, which is used to describe the purpose in detail and can contain up to 2,048 bytes.
+                     * 获取<p>Description used to describe the purpose in detail, up to 2048 bytes.</p>
+                     * @return Description <p>Description used to describe the purpose in detail, up to 2048 bytes.</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置Description, which is used to describe the purpose in detail and can contain up to 2,048 bytes.
-                     * @param _description Description, which is used to describe the purpose in detail and can contain up to 2,048 bytes.
+                     * 设置<p>Description used to describe the purpose in detail, up to 2048 bytes.</p>
+                     * @param _description <p>Description used to describe the purpose in detail, up to 2048 bytes.</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -216,23 +192,15 @@ The prefix must begin with a letter.
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取Specifies the KMS CMK that encrypts the credential.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
-                     * @return KmsKeyId Specifies the KMS CMK that encrypts the credential.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
+                     * 获取<p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
+                     * @return KmsKeyId <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
                      * 
                      */
                     std::string GetKmsKeyId() const;
 
                     /**
-                     * 设置Specifies the KMS CMK that encrypts the credential.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
-                     * @param _kmsKeyId Specifies the KMS CMK that encrypts the credential.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
+                     * 设置<p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
+                     * @param _kmsKeyId <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
                      * 
                      */
                     void SetKmsKeyId(const std::string& _kmsKeyId);
@@ -245,15 +213,15 @@ You can also specify a custom KMS CMK created in the same region for encryption.
                     bool KmsKeyIdHasBeenSet() const;
 
                     /**
-                     * 获取List of tags.
-                     * @return Tags List of tags.
+                     * 获取<p>Tag list.</p>
+                     * @return Tags <p>Tag list.</p>
                      * 
                      */
                     std::vector<Tag> GetTags() const;
 
                     /**
-                     * 设置List of tags.
-                     * @param _tags List of tags.
+                     * 设置<p>Tag list.</p>
+                     * @param _tags <p>Tag list.</p>
                      * 
                      */
                     void SetTags(const std::vector<Tag>& _tags);
@@ -266,19 +234,15 @@ You can also specify a custom KMS CMK created in the same region for encryption.
                     bool TagsHasBeenSet() const;
 
                     /**
-                     * 获取User-Defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `True`, this parameter is required.
-                     * @return RotationBeginTime User-Defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `True`, this parameter is required.
+                     * 获取<p>User-defined rotation start time in the format of 2006-01-02 15:04:05.<br>This parameter is required when EnableRotation is True.</p>
+                     * @return RotationBeginTime <p>User-defined rotation start time in the format of 2006-01-02 15:04:05.<br>This parameter is required when EnableRotation is True.</p>
                      * 
                      */
                     std::string GetRotationBeginTime() const;
 
                     /**
-                     * 设置User-Defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `True`, this parameter is required.
-                     * @param _rotationBeginTime User-Defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `True`, this parameter is required.
+                     * 设置<p>User-defined rotation start time in the format of 2006-01-02 15:04:05.<br>This parameter is required when EnableRotation is True.</p>
+                     * @param _rotationBeginTime <p>User-defined rotation start time in the format of 2006-01-02 15:04:05.<br>This parameter is required when EnableRotation is True.</p>
                      * 
                      */
                     void SetRotationBeginTime(const std::string& _rotationBeginTime);
@@ -291,27 +255,15 @@ When `EnableRotation` is `True`, this parameter is required.
                     bool RotationBeginTimeHasBeenSet() const;
 
                     /**
-                     * 获取Specifies whether to enable rotation
-True - enable
-False - do not enable
-If this parameter is not specified, `False` will be used by default.
-                     * @return EnableRotation Specifies whether to enable rotation
-True - enable
-False - do not enable
-If this parameter is not specified, `False` will be used by default.
+                     * 获取<p>Specifies whether to enable rotation.<br>True: Enable<br>False: Disable<br>If this parameter is not specified, False is used by default.</p>
+                     * @return EnableRotation <p>Specifies whether to enable rotation.<br>True: Enable<br>False: Disable<br>If this parameter is not specified, False is used by default.</p>
                      * 
                      */
                     bool GetEnableRotation() const;
 
                     /**
-                     * 设置Specifies whether to enable rotation
-True - enable
-False - do not enable
-If this parameter is not specified, `False` will be used by default.
-                     * @param _enableRotation Specifies whether to enable rotation
-True - enable
-False - do not enable
-If this parameter is not specified, `False` will be used by default.
+                     * 设置<p>Specifies whether to enable rotation.<br>True: Enable<br>False: Disable<br>If this parameter is not specified, False is used by default.</p>
+                     * @param _enableRotation <p>Specifies whether to enable rotation.<br>True: Enable<br>False: Disable<br>If this parameter is not specified, False is used by default.</p>
                      * 
                      */
                     void SetEnableRotation(const bool& _enableRotation);
@@ -324,15 +276,15 @@ If this parameter is not specified, `False` will be used by default.
                     bool EnableRotationHasBeenSet() const;
 
                     /**
-                     * 获取Rotation frequency in days. Default value: 1 day.
-                     * @return RotationFrequency Rotation frequency in days. Default value: 1 day.
+                     * 获取<p>Rotation period in days. Default value: 1.</p>
+                     * @return RotationFrequency <p>Rotation period in days. Default value: 1.</p>
                      * 
                      */
                     int64_t GetRotationFrequency() const;
 
                     /**
-                     * 设置Rotation frequency in days. Default value: 1 day.
-                     * @param _rotationFrequency Rotation frequency in days. Default value: 1 day.
+                     * 设置<p>Rotation period in days. Default value: 1.</p>
+                     * @param _rotationFrequency <p>Rotation period in days. Default value: 1.</p>
                      * 
                      */
                     void SetRotationFrequency(const int64_t& _rotationFrequency);
@@ -344,91 +296,187 @@ If this parameter is not specified, `False` will be used by default.
                      */
                     bool RotationFrequencyHasBeenSet() const;
 
+                    /**
+                     * 获取<p>ID of the dedicated KMS cluster. This parameter is valid when KmsKeyId is empty and a valid HsmClusterId exists in the user's KMS.</p>
+                     * @return KmsHsmClusterId <p>ID of the dedicated KMS cluster. This parameter is valid when KmsKeyId is empty and a valid HsmClusterId exists in the user's KMS.</p>
+                     * 
+                     */
+                    std::string GetKmsHsmClusterId() const;
+
+                    /**
+                     * 设置<p>ID of the dedicated KMS cluster. This parameter is valid when KmsKeyId is empty and a valid HsmClusterId exists in the user's KMS.</p>
+                     * @param _kmsHsmClusterId <p>ID of the dedicated KMS cluster. This parameter is valid when KmsKeyId is empty and a valid HsmClusterId exists in the user's KMS.</p>
+                     * 
+                     */
+                    void SetKmsHsmClusterId(const std::string& _kmsHsmClusterId);
+
+                    /**
+                     * 判断参数 KmsHsmClusterId 是否已赋值
+                     * @return KmsHsmClusterId 是否已赋值
+                     * 
+                     */
+                    bool KmsHsmClusterIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Account remarks</p>
+                     * @return AccountRemark <p>Account remarks</p>
+                     * 
+                     */
+                    std::string GetAccountRemark() const;
+
+                    /**
+                     * 设置<p>Account remarks</p>
+                     * @param _accountRemark <p>Account remarks</p>
+                     * 
+                     */
+                    void SetAccountRemark(const std::string& _accountRemark);
+
+                    /**
+                     * 判断参数 AccountRemark 是否已赋值
+                     * @return AccountRemark 是否已赋值
+                     * 
+                     */
+                    bool AccountRemarkHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Database account type. This parameter is used only when creating SQL Server credentials. Only L3 is supported.</p><p>Valid values:</p><ul><li>L3: Account with regular permissions</li></ul>
+                     * @return AccountType <p>Database account type. This parameter is used only when creating SQL Server credentials. Only L3 is supported.</p><p>Valid values:</p><ul><li>L3: Account with regular permissions</li></ul>
+                     * 
+                     */
+                    std::string GetAccountType() const;
+
+                    /**
+                     * 设置<p>Database account type. This parameter is used only when creating SQL Server credentials. Only L3 is supported.</p><p>Valid values:</p><ul><li>L3: Account with regular permissions</li></ul>
+                     * @param _accountType <p>Database account type. This parameter is used only when creating SQL Server credentials. Only L3 is supported.</p><p>Valid values:</p><ul><li>L3: Account with regular permissions</li></ul>
+                     * 
+                     */
+                    void SetAccountType(const std::string& _accountType);
+
+                    /**
+                     * 判断参数 AccountType 是否已赋值
+                     * @return AccountType 是否已赋值
+                     * 
+                     */
+                    bool AccountTypeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+                     * @return EncryptType <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+                     * 
+                     */
+                    uint64_t GetEncryptType() const;
+
+                    /**
+                     * 设置<p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+                     * @param _encryptType <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+                     * 
+                     */
+                    void SetEncryptType(const uint64_t& _encryptType);
+
+                    /**
+                     * 判断参数 EncryptType 是否已赋值
+                     * @return EncryptType 是否已赋值
+                     * 
+                     */
+                    bool EncryptTypeHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Credential name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens, and underscores and must begin with a letter or digit.
+                     * <p>Credential name, which must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;
 
                     /**
-                     * Prefix of the user account name, which is specified by you and can contain up to 8 characters.
-Supported character sets include:
-Digits: [0, 9].
-Lowercase letters: [a, z].
-Uppercase letters: [A, Z].
-Special symbols: underscore.
-The prefix must begin with a letter.
+                     * <p>Prefix of the user account name, specified by the user. It can contain up to 8 characters.<br>Valid characters:<br>Digits: [0, 9]<br>Lowercase letters: [a, z]<br>Uppercase letters: [A, Z]<br>Special characters (English symbols): Underscore (_)<br>The prefix must start with an uppercase or lowercase letter.</p>
                      */
                     std::string m_userNamePrefix;
                     bool m_userNamePrefixHasBeenSet;
 
                     /**
-                     * Name of the Tencent Cloud service bound to the credential, such as `Mysql`. The `DescribeSupportedProducts` API can be used to get the names of the supported Tencent Cloud services.
+                     * <p>Name of the cloud service bound to the credential, such as Mysql. You can call the DescribeSupportedProducts API to obtain the supported cloud service names.</p>
                      */
                     std::string m_productName;
                     bool m_productNameHasBeenSet;
 
                     /**
-                     * Tencent Cloud service instance ID.
+                     * <p>Cloud service instance ID.</p>
                      */
                     std::string m_instanceID;
                     bool m_instanceIDHasBeenSet;
 
                     /**
-                     * Domain name of the account in the form of IP. You can enter `%`.
+                     * <p>Domain name of the account, in IP format. % is supported.</p>
                      */
                     std::vector<std::string> m_domains;
                     bool m_domainsHasBeenSet;
 
                     /**
-                     * List of permissions that need to be granted when the credential is bound to a Tencent Cloud service.
+                     * <p>List of permissions to grant when binding the credential to a cloud service instance.</p>
                      */
                     std::vector<ProductPrivilegeUnit> m_privilegesList;
                     bool m_privilegesListHasBeenSet;
 
                     /**
-                     * Description, which is used to describe the purpose in detail and can contain up to 2,048 bytes.
+                     * <p>Description used to describe the purpose in detail, up to 2048 bytes.</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * Specifies the KMS CMK that encrypts the credential.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
+                     * <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
                      */
                     std::string m_kmsKeyId;
                     bool m_kmsKeyIdHasBeenSet;
 
                     /**
-                     * List of tags.
+                     * <p>Tag list.</p>
                      */
                     std::vector<Tag> m_tags;
                     bool m_tagsHasBeenSet;
 
                     /**
-                     * User-Defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `True`, this parameter is required.
+                     * <p>User-defined rotation start time in the format of 2006-01-02 15:04:05.<br>This parameter is required when EnableRotation is True.</p>
                      */
                     std::string m_rotationBeginTime;
                     bool m_rotationBeginTimeHasBeenSet;
 
                     /**
-                     * Specifies whether to enable rotation
-True - enable
-False - do not enable
-If this parameter is not specified, `False` will be used by default.
+                     * <p>Specifies whether to enable rotation.<br>True: Enable<br>False: Disable<br>If this parameter is not specified, False is used by default.</p>
                      */
                     bool m_enableRotation;
                     bool m_enableRotationHasBeenSet;
 
                     /**
-                     * Rotation frequency in days. Default value: 1 day.
+                     * <p>Rotation period in days. Default value: 1.</p>
                      */
                     int64_t m_rotationFrequency;
                     bool m_rotationFrequencyHasBeenSet;
+
+                    /**
+                     * <p>ID of the dedicated KMS cluster. This parameter is valid when KmsKeyId is empty and a valid HsmClusterId exists in the user's KMS.</p>
+                     */
+                    std::string m_kmsHsmClusterId;
+                    bool m_kmsHsmClusterIdHasBeenSet;
+
+                    /**
+                     * <p>Account remarks</p>
+                     */
+                    std::string m_accountRemark;
+                    bool m_accountRemarkHasBeenSet;
+
+                    /**
+                     * <p>Database account type. This parameter is used only when creating SQL Server credentials. Only L3 is supported.</p><p>Valid values:</p><ul><li>L3: Account with regular permissions</li></ul>
+                     */
+                    std::string m_accountType;
+                    bool m_accountTypeHasBeenSet;
+
+                    /**
+                     * <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+                     */
+                    uint64_t m_encryptType;
+                    bool m_encryptTypeHasBeenSet;
 
                 };
             }

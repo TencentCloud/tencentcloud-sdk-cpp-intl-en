@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Snapshot ID, which can be obtained by querying through the [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1) api.
-                     * @return SnapshotId Snapshot ID, which can be obtained by querying through the [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1) api.
+                     * 获取Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
+                     * @return SnapshotId Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
                      * 
                      */
                     std::string GetSnapshotId() const;
 
                     /**
-                     * 设置Snapshot ID, which can be obtained by querying through the [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1) api.
-                     * @param _snapshotId Snapshot ID, which can be obtained by querying through the [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1) api.
+                     * 设置Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
+                     * @param _snapshotId Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
                      * 
                      */
                     void SetSnapshotId(const std::string& _snapshotId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool SnapshotIdHasBeenSet() const;
 
                     /**
-                     * 获取File system snapshot name, must fill in either this or AliveDays. snapshot name supports no more than 64 characters in length, supports chinese, numbers, _, and -.
-                     * @return SnapshotName File system snapshot name, must fill in either this or AliveDays. snapshot name supports no more than 64 characters in length, supports chinese, numbers, _, and -.
+                     * 获取File system snapshot name. Either this parameter or AliveDays must be specified. The snapshot name supports up to 64 characters and can include Chinese characters, digits, underscores (_), and hyphens (-).
+                     * @return SnapshotName File system snapshot name. Either this parameter or AliveDays must be specified. The snapshot name supports up to 64 characters and can include Chinese characters, digits, underscores (_), and hyphens (-).
                      * 
                      */
                     std::string GetSnapshotName() const;
 
                     /**
-                     * 设置File system snapshot name, must fill in either this or AliveDays. snapshot name supports no more than 64 characters in length, supports chinese, numbers, _, and -.
-                     * @param _snapshotName File system snapshot name, must fill in either this or AliveDays. snapshot name supports no more than 64 characters in length, supports chinese, numbers, _, and -.
+                     * 设置File system snapshot name. Either this parameter or AliveDays must be specified. The snapshot name supports up to 64 characters and can include Chinese characters, digits, underscores (_), and hyphens (-).
+                     * @param _snapshotName File system snapshot name. Either this parameter or AliveDays must be specified. The snapshot name supports up to 64 characters and can include Chinese characters, digits, underscores (_), and hyphens (-).
                      * 
                      */
                     void SetSnapshotName(const std::string& _snapshotName);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool SnapshotNameHasBeenSet() const;
 
                     /**
-                     * 获取File system snapshot retention days. either this or SnapshotName must be specified. if the original setting has permanent retention attribute, it is not allowed to be modified to short-term validity.
-                     * @return AliveDays File system snapshot retention days. either this or SnapshotName must be specified. if the original setting has permanent retention attribute, it is not allowed to be modified to short-term validity.
+                     * 获取File system snapshot retention period in days. Either this parameter or SnapshotName must be specified. If the snapshot was originally set to permanent retention, changing it to a short-term retention period is not allowed.
+                     * @return AliveDays File system snapshot retention period in days. Either this parameter or SnapshotName must be specified. If the snapshot was originally set to permanent retention, changing it to a short-term retention period is not allowed.
                      * 
                      */
                     uint64_t GetAliveDays() const;
 
                     /**
-                     * 设置File system snapshot retention days. either this or SnapshotName must be specified. if the original setting has permanent retention attribute, it is not allowed to be modified to short-term validity.
-                     * @param _aliveDays File system snapshot retention days. either this or SnapshotName must be specified. if the original setting has permanent retention attribute, it is not allowed to be modified to short-term validity.
+                     * 设置File system snapshot retention period in days. Either this parameter or SnapshotName must be specified. If the snapshot was originally set to permanent retention, changing it to a short-term retention period is not allowed.
+                     * @param _aliveDays File system snapshot retention period in days. Either this parameter or SnapshotName must be specified. If the snapshot was originally set to permanent retention, changing it to a short-term retention period is not allowed.
                      * 
                      */
                     void SetAliveDays(const uint64_t& _aliveDays);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Snapshot ID, which can be obtained by querying through the [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1) api.
+                     * Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
                      */
                     std::string m_snapshotId;
                     bool m_snapshotIdHasBeenSet;
 
                     /**
-                     * File system snapshot name, must fill in either this or AliveDays. snapshot name supports no more than 64 characters in length, supports chinese, numbers, _, and -.
+                     * File system snapshot name. Either this parameter or AliveDays must be specified. The snapshot name supports up to 64 characters and can include Chinese characters, digits, underscores (_), and hyphens (-).
                      */
                     std::string m_snapshotName;
                     bool m_snapshotNameHasBeenSet;
 
                     /**
-                     * File system snapshot retention days. either this or SnapshotName must be specified. if the original setting has permanent retention attribute, it is not allowed to be modified to short-term validity.
+                     * File system snapshot retention period in days. Either this parameter or SnapshotName must be specified. If the snapshot was originally set to permanent retention, changing it to a short-term retention period is not allowed.
                      */
                     uint64_t m_aliveDays;
                     bool m_aliveDaysHasBeenSet;

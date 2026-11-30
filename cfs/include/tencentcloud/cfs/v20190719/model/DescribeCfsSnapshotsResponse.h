@@ -73,8 +73,8 @@ namespace TencentCloud
                     bool SnapshotsHasBeenSet() const;
 
                     /**
-                     * 获取Total size of snapshots
-                     * @return TotalSize Total size of snapshots
+                     * 获取Snapshot list and summary
+                     * @return TotalSize Snapshot list and summary
                      * 
                      */
                     uint64_t GetTotalSize() const;
@@ -101,7 +101,7 @@ namespace TencentCloud
                     bool m_snapshotsHasBeenSet;
 
                     /**
-                     * Total size of snapshots
+                     * Snapshot list and summary
                      */
                     uint64_t m_totalSize;
                     bool m_totalSizeHasBeenSet;

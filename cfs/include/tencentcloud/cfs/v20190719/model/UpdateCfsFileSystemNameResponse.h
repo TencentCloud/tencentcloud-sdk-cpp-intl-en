@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Custom file system name
-                     * @return CreationToken Custom file system name
+                     * 获取User-Defined File System Name
+                     * @return CreationToken User-Defined File System Name
                      * 
                      */
                     std::string GetCreationToken() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool CreationTokenHasBeenSet() const;
 
                     /**
-                     * 获取File system ID
-                     * @return FileSystemId File system ID
+                     * 获取File system ID.
+                     * @return FileSystemId File system ID.
                      * 
                      */
                     std::string GetFileSystemId() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool FileSystemIdHasBeenSet() const;
 
                     /**
-                     * 获取Custom file system name
-                     * @return FsName Custom file system name
+                     * 获取User-Defined File System Name
+                     * @return FsName User-Defined File System Name
                      * 
                      */
                     std::string GetFsName() const;
@@ -88,19 +88,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Custom file system name
+                     * User-Defined File System Name
                      */
                     std::string m_creationToken;
                     bool m_creationTokenHasBeenSet;
 
                     /**
-                     * File system ID
+                     * File system ID.
                      */
                     std::string m_fileSystemId;
                     bool m_fileSystemIdHasBeenSet;
 
                     /**
-                     * Custom file system name
+                     * User-Defined File System Name
                      */
                     std::string m_fsName;
                     bool m_fsNameHasBeenSet;

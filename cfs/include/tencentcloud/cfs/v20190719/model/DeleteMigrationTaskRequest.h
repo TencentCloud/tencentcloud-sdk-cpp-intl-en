@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Migration task ID
-                     * @return TaskId Migration task ID
+                     * 获取Migration Task ID
+                     * @return TaskId Migration Task ID
                      * 
                      */
                     std::string GetTaskId() const;
 
                     /**
-                     * 设置Migration task ID
-                     * @param _taskId Migration task ID
+                     * 设置Migration Task ID
+                     * @param _taskId Migration Task ID
                      * 
                      */
                     void SetTaskId(const std::string& _taskId);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Migration task ID
+                     * Migration Task ID
                      */
                     std::string m_taskId;
                     bool m_taskIdHasBeenSet;

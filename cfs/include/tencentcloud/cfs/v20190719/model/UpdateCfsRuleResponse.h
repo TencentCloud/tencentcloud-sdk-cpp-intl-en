@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Permission group ID
-                     * @return PGroupId Permission group ID
+                     * 获取Permission Group ID
+                     * @return PGroupId Permission Group ID
                      * 
                      */
                     std::string GetPGroupId() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool RuleIdHasBeenSet() const;
 
                     /**
-                     * 获取Client IP or IP range allowed for access
-                     * @return AuthClientIp Client IP or IP range allowed for access
+                     * 获取Accessible Client IPs or IP Ranges
+                     * @return AuthClientIp Accessible Client IPs or IP Ranges
                      * 
                      */
                     std::string GetAuthClientIp() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool AuthClientIpHasBeenSet() const;
 
                     /**
-                     * 获取Read & write permission
-                     * @return RWPermission Read & write permission
+                     * 获取Read-write permission
+                     * @return RWPermission Read-write permission
                      * 
                      */
                     std::string GetRWPermission() const;
@@ -130,7 +130,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Permission group ID
+                     * Permission Group ID
                      */
                     std::string m_pGroupId;
                     bool m_pGroupIdHasBeenSet;
@@ -142,13 +142,13 @@ namespace TencentCloud
                     bool m_ruleIdHasBeenSet;
 
                     /**
-                     * Client IP or IP range allowed for access
+                     * Accessible Client IPs or IP Ranges
                      */
                     std::string m_authClientIp;
                     bool m_authClientIpHasBeenSet;
 
                     /**
-                     * Read & write permission
+                     * Read-write permission
                      */
                     std::string m_rWPermission;
                     bool m_rWPermissionHasBeenSet;

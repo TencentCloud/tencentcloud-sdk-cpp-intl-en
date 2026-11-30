@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Bucket information
+                * COS bucket
                 */
                 class BucketInfo : public AbstractModel
                 {
@@ -69,18 +69,14 @@ namespace TencentCloud
 
                     /**
                      * 获取Bucket region
-Note: This field may return null, indicating that no valid values can be obtained.
                      * @return Region Bucket region
-Note: This field may return null, indicating that no valid values can be obtained.
                      * 
                      */
                     std::string GetRegion() const;
 
                     /**
                      * 设置Bucket region
-Note: This field may return null, indicating that no valid values can be obtained.
                      * @param _region Bucket region
-Note: This field may return null, indicating that no valid values can be obtained.
                      * 
                      */
                     void SetRegion(const std::string& _region);
@@ -102,7 +98,6 @@ Note: This field may return null, indicating that no valid values can be obtaine
 
                     /**
                      * Bucket region
-Note: This field may return null, indicating that no valid values can be obtained.
                      */
                     std::string m_region;
                     bool m_regionHasBeenSet;

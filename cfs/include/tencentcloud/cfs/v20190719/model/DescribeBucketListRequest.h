@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Data source service provider. Valid values: `COS` (Tencent Cloud COS), `OSS` (Alibaba Cloud OSS), and `OBS` (Huawei Cloud OBS).
-                     * @return SrcService Data source service provider. Valid values: `COS` (Tencent Cloud COS), `OSS` (Alibaba Cloud OSS), and `OBS` (Huawei Cloud OBS).
+                     * 获取Data source service provider. COS: Tencent Cloud COS, OSS: Alibaba Cloud OSS, OBS: Huawei Cloud OBS.
+                     * @return SrcService Data source service provider. COS: Tencent Cloud COS, OSS: Alibaba Cloud OSS, OBS: Huawei Cloud OBS.
                      * 
                      */
                     std::string GetSrcService() const;
 
                     /**
-                     * 设置Data source service provider. Valid values: `COS` (Tencent Cloud COS), `OSS` (Alibaba Cloud OSS), and `OBS` (Huawei Cloud OBS).
-                     * @param _srcService Data source service provider. Valid values: `COS` (Tencent Cloud COS), `OSS` (Alibaba Cloud OSS), and `OBS` (Huawei Cloud OBS).
+                     * 设置Data source service provider. COS: Tencent Cloud COS, OSS: Alibaba Cloud OSS, OBS: Huawei Cloud OBS.
+                     * @param _srcService Data source service provider. COS: Tencent Cloud COS, OSS: Alibaba Cloud OSS, OBS: Huawei Cloud OBS.
                      * 
                      */
                     void SetSrcService(const std::string& _srcService);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool SrcSecretIdHasBeenSet() const;
 
                     /**
-                     * 获取SecretKey of the data source account
-                     * @return SrcSecretKey SecretKey of the data source account
+                     * 获取SecretKey of the data source account.
+                     * @return SrcSecretKey SecretKey of the data source account.
                      * 
                      */
                     std::string GetSrcSecretKey() const;
 
                     /**
-                     * 设置SecretKey of the data source account
-                     * @param _srcSecretKey SecretKey of the data source account
+                     * 设置SecretKey of the data source account.
+                     * @param _srcSecretKey SecretKey of the data source account.
                      * 
                      */
                     void SetSrcSecretKey(const std::string& _srcSecretKey);
@@ -108,7 +108,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Data source service provider. Valid values: `COS` (Tencent Cloud COS), `OSS` (Alibaba Cloud OSS), and `OBS` (Huawei Cloud OBS).
+                     * Data source service provider. COS: Tencent Cloud COS, OSS: Alibaba Cloud OSS, OBS: Huawei Cloud OBS.
                      */
                     std::string m_srcService;
                     bool m_srcServiceHasBeenSet;
@@ -120,7 +120,7 @@ namespace TencentCloud
                     bool m_srcSecretIdHasBeenSet;
 
                     /**
-                     * SecretKey of the data source account
+                     * SecretKey of the data source account.
                      */
                     std::string m_srcSecretKey;
                     bool m_srcSecretKeyHasBeenSet;

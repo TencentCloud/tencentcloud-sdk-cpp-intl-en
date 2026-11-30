@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Name of a Secret whose description is to be updated.
-                     * @return SecretName Name of a Secret whose description is to be updated.
+                     * 获取Specifies the name of the credential whose description is to be updated.
+                     * @return SecretName Specifies the name of the credential whose description is to be updated.
                      * 
                      */
                     std::string GetSecretName() const;
 
                     /**
-                     * 设置Name of a Secret whose description is to be updated.
-                     * @param _secretName Name of a Secret whose description is to be updated.
+                     * 设置Specifies the name of the credential whose description is to be updated.
+                     * @param _secretName Specifies the name of the credential whose description is to be updated.
                      * 
                      */
                     void SetSecretName(const std::string& _secretName);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool SecretNameHasBeenSet() const;
 
                     /**
-                     * 获取New description information, which can be up to 2048 bytes.
-                     * @return Description New description information, which can be up to 2048 bytes.
+                     * 获取New description, with a maximum length of 2048 bytes.
+                     * @return Description New description, with a maximum length of 2048 bytes.
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置New description information, which can be up to 2048 bytes.
-                     * @param _description New description information, which can be up to 2048 bytes.
+                     * 设置New description, with a maximum length of 2048 bytes.
+                     * @param _description New description, with a maximum length of 2048 bytes.
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -87,13 +87,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Name of a Secret whose description is to be updated.
+                     * Specifies the name of the credential whose description is to be updated.
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;
 
                     /**
-                     * New description information, which can be up to 2048 bytes.
+                     * New description, with a maximum length of 2048 bytes.
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;

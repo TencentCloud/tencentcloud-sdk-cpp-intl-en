@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Name of the Secret to be disabled.
-                     * @return SecretName Name of the Secret to be disabled.
+                     * 获取Specifies the name of the secret to disable.
+                     * @return SecretName Specifies the name of the secret to disable.
                      * 
                      */
                     std::string GetSecretName() const;
 
                     /**
-                     * 设置Name of the Secret to be disabled.
-                     * @param _secretName Name of the Secret to be disabled.
+                     * 设置Specifies the name of the secret to disable.
+                     * @param _secretName Specifies the name of the secret to disable.
                      * 
                      */
                     void SetSecretName(const std::string& _secretName);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Name of the Secret to be disabled.
+                     * Specifies the name of the secret to disable.
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;

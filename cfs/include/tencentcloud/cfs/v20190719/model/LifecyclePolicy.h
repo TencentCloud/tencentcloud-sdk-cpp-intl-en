@@ -37,7 +37,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Lifecycle management policy information.
+                * Lifecycle management policy information
                 */
                 class LifecyclePolicy : public AbstractModel
                 {
@@ -49,15 +49,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<P>The time when the lifecycle management policy was created</p>.
-                     * @return CreateTime <P>The time when the lifecycle management policy was created</p>.
+                     * 获取<p>Time when the lifecycle management policy was created.</p>
+                     * @return CreateTime <p>Time when the lifecycle management policy was created.</p>
                      * 
                      */
                     std::string GetCreateTime() const;
 
                     /**
-                     * 设置<P>The time when the lifecycle management policy was created</p>.
-                     * @param _createTime <P>The time when the lifecycle management policy was created</p>.
+                     * 设置<p>Time when the lifecycle management policy was created.</p>
+                     * @param _createTime <p>Time when the lifecycle management policy was created.</p>
                      * 
                      */
                     void SetCreateTime(const std::string& _createTime);
@@ -70,15 +70,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Lifecycle management policy ID.</p>.
-                     * @return LifecyclePolicyID <p>Lifecycle management policy ID.</p>.
+                     * 获取<p>Lifecycle management policy ID.</p>
+                     * @return LifecyclePolicyID <p>Lifecycle management policy ID.</p>
                      * 
                      */
                     std::string GetLifecyclePolicyID() const;
 
                     /**
-                     * 设置<p>Lifecycle management policy ID.</p>.
-                     * @param _lifecyclePolicyID <p>Lifecycle management policy ID.</p>.
+                     * 设置<p>Lifecycle management policy ID.</p>
+                     * @param _lifecyclePolicyID <p>Lifecycle management policy ID.</p>
                      * 
                      */
                     void SetLifecyclePolicyID(const std::string& _lifecyclePolicyID);
@@ -91,19 +91,15 @@ namespace TencentCloud
                     bool LifecyclePolicyIDHasBeenSet() const;
 
                     /**
-                     * 获取<P>Lifecycle management policy name</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @return LifecyclePolicyName <P>Lifecycle management policy name</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 获取<p>Lifecycle management policy name.</p>
+                     * @return LifecyclePolicyName <p>Lifecycle management policy name.</p>
                      * 
                      */
                     std::string GetLifecyclePolicyName() const;
 
                     /**
-                     * 设置<P>Lifecycle management policy name</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @param _lifecyclePolicyName <P>Lifecycle management policy name</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 设置<p>Lifecycle management policy name.</p>
+                     * @param _lifecyclePolicyName <p>Lifecycle management policy name.</p>
                      * 
                      */
                     void SetLifecyclePolicyName(const std::string& _lifecyclePolicyName);
@@ -116,19 +112,15 @@ Note: This field may return null, indicating that no valid values can be obtaine
                     bool LifecyclePolicyNameHasBeenSet() const;
 
                     /**
-                     * 获取<P>List of management rules associated with the lifecycle management policy.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @return LifecycleRules <P>List of management rules associated with the lifecycle management policy.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 获取<p>List of management rules associated with the lifecycle management policy.</p>
+                     * @return LifecycleRules <p>List of management rules associated with the lifecycle management policy.</p>
                      * 
                      */
                     std::vector<LifecycleRule> GetLifecycleRules() const;
 
                     /**
-                     * 设置<P>List of management rules associated with the lifecycle management policy.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @param _lifecycleRules <P>List of management rules associated with the lifecycle management policy.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 设置<p>List of management rules associated with the lifecycle management policy.</p>
+                     * @param _lifecycleRules <p>List of management rules associated with the lifecycle management policy.</p>
                      * 
                      */
                     void SetLifecycleRules(const std::vector<LifecycleRule>& _lifecycleRules);
@@ -141,19 +133,15 @@ Note: This field may return null, indicating that no valid values can be obtaine
                     bool LifecycleRulesHasBeenSet() const;
 
                     /**
-                     * 获取<P>List of absolute paths for directories associated with the lifecycle management policy</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @return Paths <P>List of absolute paths for directories associated with the lifecycle management policy</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 获取<p>List of absolute paths of directories associated with the lifecycle management policy.</p>
+                     * @return Paths <p>List of absolute paths of directories associated with the lifecycle management policy.</p>
                      * 
                      */
                     std::vector<PathInfo> GetPaths() const;
 
                     /**
-                     * 设置<P>List of absolute paths for directories associated with the lifecycle management policy</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @param _paths <P>List of absolute paths for directories associated with the lifecycle management policy</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 设置<p>List of absolute paths of directories associated with the lifecycle management policy.</p>
+                     * @param _paths <p>List of absolute paths of directories associated with the lifecycle management policy.</p>
                      * 
                      */
                     void SetPaths(const std::vector<PathInfo>& _paths);
@@ -168,34 +156,31 @@ Note: This field may return null, indicating that no valid values can be obtaine
                 private:
 
                     /**
-                     * <P>The time when the lifecycle management policy was created</p>.
+                     * <p>Time when the lifecycle management policy was created.</p>
                      */
                     std::string m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * <p>Lifecycle management policy ID.</p>.
+                     * <p>Lifecycle management policy ID.</p>
                      */
                     std::string m_lifecyclePolicyID;
                     bool m_lifecyclePolicyIDHasBeenSet;
 
                     /**
-                     * <P>Lifecycle management policy name</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * <p>Lifecycle management policy name.</p>
                      */
                     std::string m_lifecyclePolicyName;
                     bool m_lifecyclePolicyNameHasBeenSet;
 
                     /**
-                     * <P>List of management rules associated with the lifecycle management policy.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * <p>List of management rules associated with the lifecycle management policy.</p>
                      */
                     std::vector<LifecycleRule> m_lifecycleRules;
                     bool m_lifecycleRulesHasBeenSet;
 
                     /**
-                     * <P>List of absolute paths for directories associated with the lifecycle management policy</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * <p>List of absolute paths of directories associated with the lifecycle management policy.</p>
                      */
                     std::vector<PathInfo> m_paths;
                     bool m_pathsHasBeenSet;

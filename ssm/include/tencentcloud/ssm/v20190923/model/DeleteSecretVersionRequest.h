@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Name of the Secret.
-                     * @return SecretName Name of the Secret.
+                     * 获取<p>Specifies the credential name.</p>
+                     * @return SecretName <p>Specifies the credential name.</p>
                      * 
                      */
                     std::string GetSecretName() const;
 
                     /**
-                     * 设置Name of the Secret.
-                     * @param _secretName Name of the Secret.
+                     * 设置<p>Specifies the credential name.</p>
+                     * @param _secretName <p>Specifies the credential name.</p>
                      * 
                      */
                     void SetSecretName(const std::string& _secretName);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool SecretNameHasBeenSet() const;
 
                     /**
-                     * 获取ID of the Secret version to be deleted.
-                     * @return VersionId ID of the Secret version to be deleted.
+                     * 获取<p>Specifies the version number of the credential to delete under this name.</p><p>Only custom credential versions can be deleted. If the target version holds the Stage_Current label, FailedOperation is returned. You must first migrate the label to another existing version through UpdateSecret. If there are concurrent writes or rotations and the shared write lock is not obtained, OperationDenied is returned.</p>
+                     * @return VersionId <p>Specifies the version number of the credential to delete under this name.</p><p>Only custom credential versions can be deleted. If the target version holds the Stage_Current label, FailedOperation is returned. You must first migrate the label to another existing version through UpdateSecret. If there are concurrent writes or rotations and the shared write lock is not obtained, OperationDenied is returned.</p>
                      * 
                      */
                     std::string GetVersionId() const;
 
                     /**
-                     * 设置ID of the Secret version to be deleted.
-                     * @param _versionId ID of the Secret version to be deleted.
+                     * 设置<p>Specifies the version number of the credential to delete under this name.</p><p>Only custom credential versions can be deleted. If the target version holds the Stage_Current label, FailedOperation is returned. You must first migrate the label to another existing version through UpdateSecret. If there are concurrent writes or rotations and the shared write lock is not obtained, OperationDenied is returned.</p>
+                     * @param _versionId <p>Specifies the version number of the credential to delete under this name.</p><p>Only custom credential versions can be deleted. If the target version holds the Stage_Current label, FailedOperation is returned. You must first migrate the label to another existing version through UpdateSecret. If there are concurrent writes or rotations and the shared write lock is not obtained, OperationDenied is returned.</p>
                      * 
                      */
                     void SetVersionId(const std::string& _versionId);
@@ -87,13 +87,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Name of the Secret.
+                     * <p>Specifies the credential name.</p>
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;
 
                     /**
-                     * ID of the Secret version to be deleted.
+                     * <p>Specifies the version number of the credential to delete under this name.</p><p>Only custom credential versions can be deleted. If the target version holds the Stage_Current label, FailedOperation is returned. You must first migrate the label to another existing version through UpdateSecret. If there are concurrent writes or rotations and the shared write lock is not obtained, OperationDenied is returned.</p>
                      */
                     std::string m_versionId;
                     bool m_versionIdHasBeenSet;

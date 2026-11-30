@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Number of filtered Secrets according to `State` and `SearchSecretName`.
-                     * @return TotalCount Number of filtered Secrets according to `State` and `SearchSecretName`.
+                     * 获取<p>Total number of credentials filtered by State and SearchSecretName.</p>
+                     * @return TotalCount <p>Total number of credentials filtered by State and SearchSecretName.</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取List of Secret information.
-                     * @return SecretMetadatas List of Secret information.
+                     * 获取<p>Returns the list of credential information.</p>
+                     * @return SecretMetadatas <p>Returns the list of credential information.</p>
                      * 
                      */
                     std::vector<SecretMetadata> GetSecretMetadatas() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Number of filtered Secrets according to `State` and `SearchSecretName`.
+                     * <p>Total number of credentials filtered by State and SearchSecretName.</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * List of Secret information.
+                     * <p>Returns the list of credential information.</p>
                      */
                     std::vector<SecretMetadata> m_secretMetadatas;
                     bool m_secretMetadatasHasBeenSet;

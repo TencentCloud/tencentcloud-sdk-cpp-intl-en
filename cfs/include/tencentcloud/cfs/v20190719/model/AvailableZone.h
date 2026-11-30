@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Versioning - array of AZs
+                * Version Control - Availability Zone Array
                 */
                 class AvailableZone : public AbstractModel
                 {
@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取AZ name
-                     * @return Zone AZ name
+                     * 获取AZ name.
+                     * @return Zone AZ name.
                      * 
                      */
                     std::string GetZone() const;
 
                     /**
-                     * 设置AZ name
-                     * @param _zone AZ name
+                     * 设置AZ name.
+                     * @param _zone AZ name.
                      * 
                      */
                     void SetZone(const std::string& _zone);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool ZoneHasBeenSet() const;
 
                     /**
-                     * 获取AZ ID
-                     * @return ZoneId AZ ID
+                     * 获取AZ ID.
+                     * @return ZoneId AZ ID.
                      * 
                      */
                     int64_t GetZoneId() const;
 
                     /**
-                     * 设置AZ ID
-                     * @param _zoneId AZ ID
+                     * 设置AZ ID.
+                     * @param _zoneId AZ ID.
                      * 
                      */
                     void SetZoneId(const int64_t& _zoneId);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取Chinese name of an AZ
-                     * @return ZoneCnName Chinese name of an AZ
+                     * 获取AZ Chinese name.
+                     * @return ZoneCnName AZ Chinese name.
                      * 
                      */
                     std::string GetZoneCnName() const;
 
                     /**
-                     * 设置Chinese name of an AZ
-                     * @param _zoneCnName Chinese name of an AZ
+                     * 设置AZ Chinese name.
+                     * @param _zoneCnName AZ Chinese name.
                      * 
                      */
                     void SetZoneCnName(const std::string& _zoneCnName);
@@ -111,15 +111,15 @@ namespace TencentCloud
                     bool ZoneCnNameHasBeenSet() const;
 
                     /**
-                     * 获取Array of classes
-                     * @return Types Array of classes
+                     * 获取Type Array
+                     * @return Types Type Array
                      * 
                      */
                     std::vector<AvailableType> GetTypes() const;
 
                     /**
-                     * 设置Array of classes
-                     * @param _types Array of classes
+                     * 设置Type Array
+                     * @param _types Type Array
                      * 
                      */
                     void SetTypes(const std::vector<AvailableType>& _types);
@@ -132,15 +132,15 @@ namespace TencentCloud
                     bool TypesHasBeenSet() const;
 
                     /**
-                     * 获取Chinese and English names of an AZ
-                     * @return ZoneName Chinese and English names of an AZ
+                     * 获取AZ name in Chinese and English.
+                     * @return ZoneName AZ name in Chinese and English.
                      * 
                      */
                     std::string GetZoneName() const;
 
                     /**
-                     * 设置Chinese and English names of an AZ
-                     * @param _zoneName Chinese and English names of an AZ
+                     * 设置AZ name in Chinese and English.
+                     * @param _zoneName AZ name in Chinese and English.
                      * 
                      */
                     void SetZoneName(const std::string& _zoneName);
@@ -155,31 +155,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * AZ name
+                     * AZ name.
                      */
                     std::string m_zone;
                     bool m_zoneHasBeenSet;
 
                     /**
-                     * AZ ID
+                     * AZ ID.
                      */
                     int64_t m_zoneId;
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * Chinese name of an AZ
+                     * AZ Chinese name.
                      */
                     std::string m_zoneCnName;
                     bool m_zoneCnNameHasBeenSet;
 
                     /**
-                     * Array of classes
+                     * Type Array
                      */
                     std::vector<AvailableType> m_types;
                     bool m_typesHasBeenSet;
 
                     /**
-                     * Chinese and English names of an AZ
+                     * AZ name in Chinese and English.
                      */
                     std::string m_zoneName;
                     bool m_zoneNameHasBeenSet;

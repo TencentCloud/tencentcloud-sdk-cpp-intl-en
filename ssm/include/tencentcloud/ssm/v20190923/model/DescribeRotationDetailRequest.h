@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Specifies the name of the credential for which to get the credential rotation details.
-                     * @return SecretName Specifies the name of the credential for which to get the credential rotation details.
+                     * 获取Specifies the name of the credential whose rotation details are to be obtained.
+                     * @return SecretName Specifies the name of the credential whose rotation details are to be obtained.
                      * 
                      */
                     std::string GetSecretName() const;
 
                     /**
-                     * 设置Specifies the name of the credential for which to get the credential rotation details.
-                     * @param _secretName Specifies the name of the credential for which to get the credential rotation details.
+                     * 设置Specifies the name of the credential whose rotation details are to be obtained.
+                     * @param _secretName Specifies the name of the credential whose rotation details are to be obtained.
                      * 
                      */
                     void SetSecretName(const std::string& _secretName);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Specifies the name of the credential for which to get the credential rotation details.
+                     * Specifies the name of the credential whose rotation details are to be obtained.
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;

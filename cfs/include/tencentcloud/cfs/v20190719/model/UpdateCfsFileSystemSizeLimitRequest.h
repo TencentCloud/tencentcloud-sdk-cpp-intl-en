@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取File system capacity limit in GB. Value range: 0-1,073,741,824. If 0 is entered, no limit will be imposed on the file system capacity.
-                     * @return FsLimit File system capacity limit in GB. Value range: 0-1,073,741,824. If 0 is entered, no limit will be imposed on the file system capacity.
+                     * 获取File system capacity limit, in GB. Value range: 0-1073741824, where 0 indicates no limit on file system capacity.
+                     * @return FsLimit File system capacity limit, in GB. Value range: 0-1073741824, where 0 indicates no limit on file system capacity.
                      * 
                      */
                     uint64_t GetFsLimit() const;
 
                     /**
-                     * 设置File system capacity limit in GB. Value range: 0-1,073,741,824. If 0 is entered, no limit will be imposed on the file system capacity.
-                     * @param _fsLimit File system capacity limit in GB. Value range: 0-1,073,741,824. If 0 is entered, no limit will be imposed on the file system capacity.
+                     * 设置File system capacity limit, in GB. Value range: 0-1073741824, where 0 indicates no limit on file system capacity.
+                     * @param _fsLimit File system capacity limit, in GB. Value range: 0-1073741824, where 0 indicates no limit on file system capacity.
                      * 
                      */
                     void SetFsLimit(const uint64_t& _fsLimit);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool FsLimitHasBeenSet() const;
 
                     /**
-                     * 获取File system ID. this feature requires allowlist for usage. please [submit a ticket](https://console.cloud.tencent.com/workorder/category?from=ticket-tab) to apply. currently only common standard file system supports setting the storage capacity limit. this parameter can be obtained by [querying the file system](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
-                     * @return FileSystemId File system ID. this feature requires allowlist for usage. please [submit a ticket](https://console.cloud.tencent.com/workorder/category?from=ticket-tab) to apply. currently only common standard file system supports setting the storage capacity limit. this parameter can be obtained by [querying the file system](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+                     * 获取File system ID. This feature is not generally available. To use it, please [submit a ticket](https://console.cloud.tencent.com/workorder/category?from=ticket-tab) to apply. Currently, only Standard file systems support setting a storage capacity limit. This parameter can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+                     * @return FileSystemId File system ID. This feature is not generally available. To use it, please [submit a ticket](https://console.cloud.tencent.com/workorder/category?from=ticket-tab) to apply. Currently, only Standard file systems support setting a storage capacity limit. This parameter can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
                      * 
                      */
                     std::string GetFileSystemId() const;
 
                     /**
-                     * 设置File system ID. this feature requires allowlist for usage. please [submit a ticket](https://console.cloud.tencent.com/workorder/category?from=ticket-tab) to apply. currently only common standard file system supports setting the storage capacity limit. this parameter can be obtained by [querying the file system](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
-                     * @param _fileSystemId File system ID. this feature requires allowlist for usage. please [submit a ticket](https://console.cloud.tencent.com/workorder/category?from=ticket-tab) to apply. currently only common standard file system supports setting the storage capacity limit. this parameter can be obtained by [querying the file system](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+                     * 设置File system ID. This feature is not generally available. To use it, please [submit a ticket](https://console.cloud.tencent.com/workorder/category?from=ticket-tab) to apply. Currently, only Standard file systems support setting a storage capacity limit. This parameter can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+                     * @param _fileSystemId File system ID. This feature is not generally available. To use it, please [submit a ticket](https://console.cloud.tencent.com/workorder/category?from=ticket-tab) to apply. Currently, only Standard file systems support setting a storage capacity limit. This parameter can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
                      * 
                      */
                     void SetFileSystemId(const std::string& _fileSystemId);
@@ -87,13 +87,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * File system capacity limit in GB. Value range: 0-1,073,741,824. If 0 is entered, no limit will be imposed on the file system capacity.
+                     * File system capacity limit, in GB. Value range: 0-1073741824, where 0 indicates no limit on file system capacity.
                      */
                     uint64_t m_fsLimit;
                     bool m_fsLimitHasBeenSet;
 
                     /**
-                     * File system ID. this feature requires allowlist for usage. please [submit a ticket](https://console.cloud.tencent.com/workorder/category?from=ticket-tab) to apply. currently only common standard file system supports setting the storage capacity limit. this parameter can be obtained by [querying the file system](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+                     * File system ID. This feature is not generally available. To use it, please [submit a ticket](https://console.cloud.tencent.com/workorder/category?from=ticket-tab) to apply. Currently, only Standard file systems support setting a storage capacity limit. This parameter can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
                      */
                     std::string m_fileSystemId;
                     bool m_fileSystemIdHasBeenSet;

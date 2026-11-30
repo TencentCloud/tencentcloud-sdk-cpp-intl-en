@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Mount target details
-                     * @return MountTargets Mount target details
+                     * 获取Mount Point Details
+                     * @return MountTargets Mount Point Details
                      * 
                      */
                     std::vector<MountInfo> GetMountTargets() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool MountTargetsHasBeenSet() const;
 
                     /**
-                     * 获取The number of mount targets
-                     * @return NumberOfMountTargets The number of mount targets
+                     * 获取Number of Mount Points
+                     * @return NumberOfMountTargets Number of Mount Points
                      * 
                      */
                     int64_t GetNumberOfMountTargets() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Mount target details
+                     * Mount Point Details
                      */
                     std::vector<MountInfo> m_mountTargets;
                     bool m_mountTargetsHasBeenSet;
 
                     /**
-                     * The number of mount targets
+                     * Number of Mount Points
                      */
                     int64_t m_numberOfMountTargets;
                     bool m_numberOfMountTargetsHasBeenSet;

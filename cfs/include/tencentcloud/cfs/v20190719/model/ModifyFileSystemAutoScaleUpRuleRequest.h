@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
-                     * @return FileSystemId File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+                     * 获取File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+                     * @return FileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
                      * 
                      */
                     std::string GetFileSystemId() const;
 
                     /**
-                     * 设置File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
-                     * @param _fileSystemId File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+                     * 设置File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+                     * @param _fileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
                      * 
                      */
                     void SetFileSystemId(const std::string& _fileSystemId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool FileSystemIdHasBeenSet() const;
 
                     /**
-                     * 获取Threshold for triggering scaling. Value range: 10-90
-                     * @return ScaleUpThreshold Threshold for triggering scaling. Value range: 10-90
+                     * 获取Scale-up threshold. The valid range is 10–90.
+                     * @return ScaleUpThreshold Scale-up threshold. The valid range is 10–90.
                      * 
                      */
                     uint64_t GetScaleUpThreshold() const;
 
                     /**
-                     * 设置Threshold for triggering scaling. Value range: 10-90
-                     * @param _scaleUpThreshold Threshold for triggering scaling. Value range: 10-90
+                     * 设置Scale-up threshold. The valid range is 10–90.
+                     * @param _scaleUpThreshold Scale-up threshold. The valid range is 10–90.
                      * 
                      */
                     void SetScaleUpThreshold(const uint64_t& _scaleUpThreshold);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool ScaleUpThresholdHasBeenSet() const;
 
                     /**
-                     * 获取Target threshold after expansion. value range: 10-90. the value must be less than ScaleUpThreshold.
-                     * @return TargetThreshold Target threshold after expansion. value range: 10-90. the value must be less than ScaleUpThreshold.
+                     * 获取Target threshold after scale-up. The valid range is 10–90, and this value must be smaller than `ScaleUpThreshold`.
+                     * @return TargetThreshold Target threshold after scale-up. The valid range is 10–90, and this value must be smaller than `ScaleUpThreshold`.
                      * 
                      */
                     uint64_t GetTargetThreshold() const;
 
                     /**
-                     * 设置Target threshold after expansion. value range: 10-90. the value must be less than ScaleUpThreshold.
-                     * @param _targetThreshold Target threshold after expansion. value range: 10-90. the value must be less than ScaleUpThreshold.
+                     * 设置Target threshold after scale-up. The valid range is 10–90, and this value must be smaller than `ScaleUpThreshold`.
+                     * @param _targetThreshold Target threshold after scale-up. The valid range is 10–90, and this value must be smaller than `ScaleUpThreshold`.
                      * 
                      */
                     void SetTargetThreshold(const uint64_t& _targetThreshold);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool TargetThresholdHasBeenSet() const;
 
                     /**
-                     * 获取Rule status 0: turn off, 1: turn on; keep the original status if not specified.
-                     * @return Status Rule status 0: turn off, 1: turn on; keep the original status if not specified.
+                     * 获取Rule status. 0: Disabled; 1: Enabled. If this parameter is not passed, the original status is retained.
+                     * @return Status Rule status. 0: Disabled; 1: Enabled. If this parameter is not passed, the original status is retained.
                      * 
                      */
                     uint64_t GetStatus() const;
 
                     /**
-                     * 设置Rule status 0: turn off, 1: turn on; keep the original status if not specified.
-                     * @param _status Rule status 0: turn off, 1: turn on; keep the original status if not specified.
+                     * 设置Rule status. 0: Disabled; 1: Enabled. If this parameter is not passed, the original status is retained.
+                     * @param _status Rule status. 0: Disabled; 1: Enabled. If this parameter is not passed, the original status is retained.
                      * 
                      */
                     void SetStatus(const uint64_t& _status);
@@ -129,25 +129,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+                     * File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
                      */
                     std::string m_fileSystemId;
                     bool m_fileSystemIdHasBeenSet;
 
                     /**
-                     * Threshold for triggering scaling. Value range: 10-90
+                     * Scale-up threshold. The valid range is 10–90.
                      */
                     uint64_t m_scaleUpThreshold;
                     bool m_scaleUpThresholdHasBeenSet;
 
                     /**
-                     * Target threshold after expansion. value range: 10-90. the value must be less than ScaleUpThreshold.
+                     * Target threshold after scale-up. The valid range is 10–90, and this value must be smaller than `ScaleUpThreshold`.
                      */
                     uint64_t m_targetThreshold;
                     bool m_targetThresholdHasBeenSet;
 
                     /**
-                     * Rule status 0: turn off, 1: turn on; keep the original status if not specified.
+                     * Rule status. 0: Disabled; 1: Enabled. If this parameter is not passed, the original status is retained.
                      */
                     uint64_t m_status;
                     bool m_statusHasBeenSet;

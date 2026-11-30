@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取File system snapshot ID
-                     * @return SnapshotId File system snapshot ID
+                     * 获取File system snapshot id.
+                     * @return SnapshotId File system snapshot id.
                      * 
                      */
                     std::string GetSnapshotId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * File system snapshot ID
+                     * File system snapshot id.
                      */
                     std::string m_snapshotId;
                     bool m_snapshotIdHasBeenSet;

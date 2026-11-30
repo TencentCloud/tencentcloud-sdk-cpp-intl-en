@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Data flow manage ID.
-                     * @return DataFlowId Data flow manage ID.
+                     * 获取Data flow management ID
+                     * @return DataFlowId Data flow management ID
                      * 
                      */
                     std::string GetDataFlowId() const;
 
                     /**
-                     * 设置Data flow manage ID.
-                     * @param _dataFlowId Data flow manage ID.
+                     * 设置Data flow management ID
+                     * @param _dataFlowId Data flow management ID
                      * 
                      */
                     void SetDataFlowId(const std::string& _dataFlowId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool DataFlowIdHasBeenSet() const;
 
                     /**
-                     * 获取File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
-                     * @return FileSystemId File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+                     * 获取File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+                     * @return FileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
                      * 
                      */
                     std::string GetFileSystemId() const;
 
                     /**
-                     * 设置File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
-                     * @param _fileSystemId File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+                     * 设置File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+                     * @param _fileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
                      * 
                      */
                     void SetFileSystemId(const std::string& _fileSystemId);
@@ -87,13 +87,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Data flow manage ID.
+                     * Data flow management ID
                      */
                     std::string m_dataFlowId;
                     bool m_dataFlowIdHasBeenSet;
 
                     /**
-                     * File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+                     * File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
                      */
                     std::string m_fileSystemId;
                     bool m_fileSystemIdHasBeenSet;

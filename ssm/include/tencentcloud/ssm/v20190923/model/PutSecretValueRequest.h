@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Name of a Secret where the version is added to.
-                     * @return SecretName Name of a Secret where the version is added to.
+                     * 获取<p>Specifies the name of the secret to which a version is to be added.</p>
+                     * @return SecretName <p>Specifies the name of the secret to which a version is to be added.</p>
                      * 
                      */
                     std::string GetSecretName() const;
 
                     /**
-                     * 设置Name of a Secret where the version is added to.
-                     * @param _secretName Name of a Secret where the version is added to.
+                     * 设置<p>Specifies the name of the secret to which a version is to be added.</p>
+                     * @param _secretName <p>Specifies the name of the secret to which a version is to be added.</p>
                      * 
                      */
                     void SetSecretName(const std::string& _secretName);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool SecretNameHasBeenSet() const;
 
                     /**
-                     * 获取ID of the new Secret version. It can be up to 64 bytes, contain letters, digits, hyphens (-), and underscores (_), and must begin with a letter or digit.
-                     * @return VersionId ID of the new Secret version. It can be up to 64 bytes, contain letters, digits, hyphens (-), and underscores (_), and must begin with a letter or digit.
+                     * 获取<p>Specifies the version number of the new secret version. This parameter is optional. If not specified, the system generates a UUID v4 and returns it through the response field VersionId.</p><p>Format: Up to 64 bytes, consisting of letters, digits, or a combination of - _ . and starting with a letter or digit.</p><p>Each call that omits VersionId generates a new version. To identify the same version or handle retries, the caller should generate and reuse VersionId. If the version number already exists, ResourceInUse.VersionIdExists is returned.</p>
+                     * @return VersionId <p>Specifies the version number of the new secret version. This parameter is optional. If not specified, the system generates a UUID v4 and returns it through the response field VersionId.</p><p>Format: Up to 64 bytes, consisting of letters, digits, or a combination of - _ . and starting with a letter or digit.</p><p>Each call that omits VersionId generates a new version. To identify the same version or handle retries, the caller should generate and reuse VersionId. If the version number already exists, ResourceInUse.VersionIdExists is returned.</p>
                      * 
                      */
                     std::string GetVersionId() const;
 
                     /**
-                     * 设置ID of the new Secret version. It can be up to 64 bytes, contain letters, digits, hyphens (-), and underscores (_), and must begin with a letter or digit.
-                     * @param _versionId ID of the new Secret version. It can be up to 64 bytes, contain letters, digits, hyphens (-), and underscores (_), and must begin with a letter or digit.
+                     * 设置<p>Specifies the version number of the new secret version. This parameter is optional. If not specified, the system generates a UUID v4 and returns it through the response field VersionId.</p><p>Format: Up to 64 bytes, consisting of letters, digits, or a combination of - _ . and starting with a letter or digit.</p><p>Each call that omits VersionId generates a new version. To identify the same version or handle retries, the caller should generate and reuse VersionId. If the version number already exists, ResourceInUse.VersionIdExists is returned.</p>
+                     * @param _versionId <p>Specifies the version number of the new secret version. This parameter is optional. If not specified, the system generates a UUID v4 and returns it through the response field VersionId.</p><p>Format: Up to 64 bytes, consisting of letters, digits, or a combination of - _ . and starting with a letter or digit.</p><p>Each call that omits VersionId generates a new version. To identify the same version or handle retries, the caller should generate and reuse VersionId. If the version number already exists, ResourceInUse.VersionIdExists is returned.</p>
                      * 
                      */
                     void SetVersionId(const std::string& _versionId);
@@ -85,19 +85,15 @@ namespace TencentCloud
                     bool VersionIdHasBeenSet() const;
 
                     /**
-                     * 获取Base64-encoded binary credential information.
-Either `SecretBinary` or `SecretString` must be set.
-                     * @return SecretBinary Base64-encoded binary credential information.
-Either `SecretBinary` or `SecretString` must be set.
+                     * 获取<p>Binary secret information, encoded in base64.<br>You must set either SecretBinary or SecretString, but not both.</p>
+                     * @return SecretBinary <p>Binary secret information, encoded in base64.<br>You must set either SecretBinary or SecretString, but not both.</p>
                      * 
                      */
                     std::string GetSecretBinary() const;
 
                     /**
-                     * 设置Base64-encoded binary credential information.
-Either `SecretBinary` or `SecretString` must be set.
-                     * @param _secretBinary Base64-encoded binary credential information.
-Either `SecretBinary` or `SecretString` must be set.
+                     * 设置<p>Binary secret information, encoded in base64.<br>You must set either SecretBinary or SecretString, but not both.</p>
+                     * @param _secretBinary <p>Binary secret information, encoded in base64.<br>You must set either SecretBinary or SecretString, but not both.</p>
                      * 
                      */
                     void SetSecretBinary(const std::string& _secretBinary);
@@ -110,15 +106,15 @@ Either `SecretBinary` or `SecretString` must be set.
                     bool SecretBinaryHasBeenSet() const;
 
                     /**
-                     * 获取Secret information plaintext in text format, base64 encoding is not needed. Either `SecretBinary` or `SecretString` must be set.
-                     * @return SecretString Secret information plaintext in text format, base64 encoding is not needed. Either `SecretBinary` or `SecretString` must be set.
+                     * 获取<p>Plaintext of the text secret information (base64 encoding is not required). You must set either SecretBinary or SecretString, but not both.</p>
+                     * @return SecretString <p>Plaintext of the text secret information (base64 encoding is not required). You must set either SecretBinary or SecretString, but not both.</p>
                      * 
                      */
                     std::string GetSecretString() const;
 
                     /**
-                     * 设置Secret information plaintext in text format, base64 encoding is not needed. Either `SecretBinary` or `SecretString` must be set.
-                     * @param _secretString Secret information plaintext in text format, base64 encoding is not needed. Either `SecretBinary` or `SecretString` must be set.
+                     * 设置<p>Plaintext of the text secret information (base64 encoding is not required). You must set either SecretBinary or SecretString, but not both.</p>
+                     * @param _secretString <p>Plaintext of the text secret information (base64 encoding is not required). You must set either SecretBinary or SecretString, but not both.</p>
                      * 
                      */
                     void SetSecretString(const std::string& _secretString);
@@ -130,32 +126,58 @@ Either `SecretBinary` or `SecretString` must be set.
                      */
                     bool SecretStringHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Sets a version tag for the new version. Only Stage_Current is supported, and it is case-sensitive. This API supports custom secrets only.</p><p>Input limits: You must specify a non-empty value for either SecretString or SecretBinary, but not both.</p>
+                     * @return VersionStage <p>Sets a version tag for the new version. Only Stage_Current is supported, and it is case-sensitive. This API supports custom secrets only.</p><p>Input limits: You must specify a non-empty value for either SecretString or SecretBinary, but not both.</p>
+                     * 
+                     */
+                    std::string GetVersionStage() const;
+
+                    /**
+                     * 设置<p>Sets a version tag for the new version. Only Stage_Current is supported, and it is case-sensitive. This API supports custom secrets only.</p><p>Input limits: You must specify a non-empty value for either SecretString or SecretBinary, but not both.</p>
+                     * @param _versionStage <p>Sets a version tag for the new version. Only Stage_Current is supported, and it is case-sensitive. This API supports custom secrets only.</p><p>Input limits: You must specify a non-empty value for either SecretString or SecretBinary, but not both.</p>
+                     * 
+                     */
+                    void SetVersionStage(const std::string& _versionStage);
+
+                    /**
+                     * 判断参数 VersionStage 是否已赋值
+                     * @return VersionStage 是否已赋值
+                     * 
+                     */
+                    bool VersionStageHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Name of a Secret where the version is added to.
+                     * <p>Specifies the name of the secret to which a version is to be added.</p>
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;
 
                     /**
-                     * ID of the new Secret version. It can be up to 64 bytes, contain letters, digits, hyphens (-), and underscores (_), and must begin with a letter or digit.
+                     * <p>Specifies the version number of the new secret version. This parameter is optional. If not specified, the system generates a UUID v4 and returns it through the response field VersionId.</p><p>Format: Up to 64 bytes, consisting of letters, digits, or a combination of - _ . and starting with a letter or digit.</p><p>Each call that omits VersionId generates a new version. To identify the same version or handle retries, the caller should generate and reuse VersionId. If the version number already exists, ResourceInUse.VersionIdExists is returned.</p>
                      */
                     std::string m_versionId;
                     bool m_versionIdHasBeenSet;
 
                     /**
-                     * Base64-encoded binary credential information.
-Either `SecretBinary` or `SecretString` must be set.
+                     * <p>Binary secret information, encoded in base64.<br>You must set either SecretBinary or SecretString, but not both.</p>
                      */
                     std::string m_secretBinary;
                     bool m_secretBinaryHasBeenSet;
 
                     /**
-                     * Secret information plaintext in text format, base64 encoding is not needed. Either `SecretBinary` or `SecretString` must be set.
+                     * <p>Plaintext of the text secret information (base64 encoding is not required). You must set either SecretBinary or SecretString, but not both.</p>
                      */
                     std::string m_secretString;
                     bool m_secretStringHasBeenSet;
+
+                    /**
+                     * <p>Sets a version tag for the new version. Only Stage_Current is supported, and it is case-sensitive. This API supports custom secrets only.</p><p>Input limits: You must specify a non-empty value for either SecretString or SecretBinary, but not both.</p>
+                     */
+                    std::string m_versionStage;
+                    bool m_versionStageHasBeenSet;
 
                 };
             }

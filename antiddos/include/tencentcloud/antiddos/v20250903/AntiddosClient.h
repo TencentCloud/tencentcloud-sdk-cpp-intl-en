@@ -29,12 +29,16 @@
 #include <tencentcloud/antiddos/v20250903/model/DeleteProtectionResponse.h>
 #include <tencentcloud/antiddos/v20250903/model/DescribeDDoSBlockRecordsRequest.h>
 #include <tencentcloud/antiddos/v20250903/model/DescribeDDoSBlockRecordsResponse.h>
+#include <tencentcloud/antiddos/v20250903/model/DescribeDDoSProtectionPolicyRequest.h>
+#include <tencentcloud/antiddos/v20250903/model/DescribeDDoSProtectionPolicyResponse.h>
 #include <tencentcloud/antiddos/v20250903/model/DescribeProtectionResourcesRequest.h>
 #include <tencentcloud/antiddos/v20250903/model/DescribeProtectionResourcesResponse.h>
 #include <tencentcloud/antiddos/v20250903/model/DescribeProtectionsRequest.h>
 #include <tencentcloud/antiddos/v20250903/model/DescribeProtectionsResponse.h>
 #include <tencentcloud/antiddos/v20250903/model/DescribeResourceProtectionsRequest.h>
 #include <tencentcloud/antiddos/v20250903/model/DescribeResourceProtectionsResponse.h>
+#include <tencentcloud/antiddos/v20250903/model/ModifyDDoSProtectionPolicyRequest.h>
+#include <tencentcloud/antiddos/v20250903/model/ModifyDDoSProtectionPolicyResponse.h>
 #include <tencentcloud/antiddos/v20250903/model/ModifyProtectionRequest.h>
 #include <tencentcloud/antiddos/v20250903/model/ModifyProtectionResponse.h>
 #include <tencentcloud/antiddos/v20250903/model/ModifyProtectionResourceRequest.h>
@@ -64,6 +68,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeDDoSBlockRecordsResponse> DescribeDDoSBlockRecordsOutcome;
                 typedef std::future<DescribeDDoSBlockRecordsOutcome> DescribeDDoSBlockRecordsOutcomeCallable;
                 typedef std::function<void(const AntiddosClient*, const Model::DescribeDDoSBlockRecordsRequest&, DescribeDDoSBlockRecordsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeDDoSBlockRecordsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeDDoSProtectionPolicyResponse> DescribeDDoSProtectionPolicyOutcome;
+                typedef std::future<DescribeDDoSProtectionPolicyOutcome> DescribeDDoSProtectionPolicyOutcomeCallable;
+                typedef std::function<void(const AntiddosClient*, const Model::DescribeDDoSProtectionPolicyRequest&, DescribeDDoSProtectionPolicyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeDDoSProtectionPolicyAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeProtectionResourcesResponse> DescribeProtectionResourcesOutcome;
                 typedef std::future<DescribeProtectionResourcesOutcome> DescribeProtectionResourcesOutcomeCallable;
                 typedef std::function<void(const AntiddosClient*, const Model::DescribeProtectionResourcesRequest&, DescribeProtectionResourcesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeProtectionResourcesAsyncHandler;
@@ -73,6 +80,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeResourceProtectionsResponse> DescribeResourceProtectionsOutcome;
                 typedef std::future<DescribeResourceProtectionsOutcome> DescribeResourceProtectionsOutcomeCallable;
                 typedef std::function<void(const AntiddosClient*, const Model::DescribeResourceProtectionsRequest&, DescribeResourceProtectionsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeResourceProtectionsAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyDDoSProtectionPolicyResponse> ModifyDDoSProtectionPolicyOutcome;
+                typedef std::future<ModifyDDoSProtectionPolicyOutcome> ModifyDDoSProtectionPolicyOutcomeCallable;
+                typedef std::function<void(const AntiddosClient*, const Model::ModifyDDoSProtectionPolicyRequest&, ModifyDDoSProtectionPolicyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyDDoSProtectionPolicyAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyProtectionResponse> ModifyProtectionOutcome;
                 typedef std::future<ModifyProtectionOutcome> ModifyProtectionOutcomeCallable;
                 typedef std::function<void(const AntiddosClient*, const Model::ModifyProtectionRequest&, ModifyProtectionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyProtectionAsyncHandler;
@@ -114,6 +124,15 @@ namespace TencentCloud
                 DescribeDDoSBlockRecordsOutcomeCallable DescribeDDoSBlockRecordsCallable(const Model::DescribeDDoSBlockRecordsRequest& request);
 
                 /**
+                 *<p>This API is used to query the details of L3/4 DDoS protection policies under a protection instance by instance ID.</p>
+                 * @param req DescribeDDoSProtectionPolicyRequest
+                 * @return DescribeDDoSProtectionPolicyOutcome
+                 */
+                DescribeDDoSProtectionPolicyOutcome DescribeDDoSProtectionPolicy(const Model::DescribeDDoSProtectionPolicyRequest &request);
+                void DescribeDDoSProtectionPolicyAsync(const Model::DescribeDDoSProtectionPolicyRequest& request, const DescribeDDoSProtectionPolicyAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeDDoSProtectionPolicyOutcomeCallable DescribeDDoSProtectionPolicyCallable(const Model::DescribeDDoSProtectionPolicyRequest& request);
+
+                /**
                  *<p>This API is used to query the protected resources bound to a protection instance by the protection instance ID. Pagination and filtering by resource type are supported.</p>
                  * @param req DescribeProtectionResourcesRequest
                  * @return DescribeProtectionResourcesOutcome
@@ -139,6 +158,15 @@ namespace TencentCloud
                 DescribeResourceProtectionsOutcome DescribeResourceProtections(const Model::DescribeResourceProtectionsRequest &request);
                 void DescribeResourceProtectionsAsync(const Model::DescribeResourceProtectionsRequest& request, const DescribeResourceProtectionsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeResourceProtectionsOutcomeCallable DescribeResourceProtectionsCallable(const Model::DescribeResourceProtectionsRequest& request);
+
+                /**
+                 *<p>This API is used to modify the L3/4 DDoS protection policy of a protection instance by the protection instance ID.</p>
+                 * @param req ModifyDDoSProtectionPolicyRequest
+                 * @return ModifyDDoSProtectionPolicyOutcome
+                 */
+                ModifyDDoSProtectionPolicyOutcome ModifyDDoSProtectionPolicy(const Model::ModifyDDoSProtectionPolicyRequest &request);
+                void ModifyDDoSProtectionPolicyAsync(const Model::ModifyDDoSProtectionPolicyRequest& request, const ModifyDDoSProtectionPolicyAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyDDoSProtectionPolicyOutcomeCallable ModifyDDoSProtectionPolicyCallable(const Model::ModifyDDoSProtectionPolicyRequest& request);
 
                 /**
                  *This API is used to modify a protection instance. You can modify the name of the protection instance.

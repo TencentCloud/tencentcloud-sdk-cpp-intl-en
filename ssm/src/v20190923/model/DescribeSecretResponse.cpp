@@ -40,7 +40,12 @@ DescribeSecretResponse::DescribeSecretResponse() :
     m_projectIDHasBeenSet(false),
     m_associatedInstanceIDsHasBeenSet(false),
     m_targetUinHasBeenSet(false),
-    m_additionalConfigHasBeenSet(false)
+    m_additionalConfigHasBeenSet(false),
+    m_encryptTypeHasBeenSet(false),
+    m_encryptSwitchingHasBeenSet(false),
+    m_createUinStringHasBeenSet(false),
+    m_targetUinStringHasBeenSet(false),
+    m_accountInfoListHasBeenSet(false)
 {
 }
 
@@ -251,6 +256,66 @@ CoreInternalOutcome DescribeSecretResponse::Deserialize(const string &payload)
         m_additionalConfigHasBeenSet = true;
     }
 
+    if (rsp.HasMember("EncryptType") && !rsp["EncryptType"].IsNull())
+    {
+        if (!rsp["EncryptType"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `EncryptType` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_encryptType = rsp["EncryptType"].GetUint64();
+        m_encryptTypeHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("EncryptSwitching") && !rsp["EncryptSwitching"].IsNull())
+    {
+        if (!rsp["EncryptSwitching"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `EncryptSwitching` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_encryptSwitching = rsp["EncryptSwitching"].GetBool();
+        m_encryptSwitchingHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("CreateUinString") && !rsp["CreateUinString"].IsNull())
+    {
+        if (!rsp["CreateUinString"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `CreateUinString` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_createUinString = string(rsp["CreateUinString"].GetString());
+        m_createUinStringHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("TargetUinString") && !rsp["TargetUinString"].IsNull())
+    {
+        if (!rsp["TargetUinString"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `TargetUinString` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_targetUinString = string(rsp["TargetUinString"].GetString());
+        m_targetUinStringHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("AccountInfoList") && !rsp["AccountInfoList"].IsNull())
+    {
+        if (!rsp["AccountInfoList"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `AccountInfoList` is not array type"));
+
+        const rapidjson::Value &tmpValue = rsp["AccountInfoList"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            SecretAccountInfo item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_accountInfoList.push_back(item);
+        }
+        m_accountInfoListHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -400,6 +465,53 @@ string DescribeSecretResponse::ToJsonString() const
         string key = "AdditionalConfig";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_additionalConfig.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_encryptTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EncryptType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_encryptType, allocator);
+    }
+
+    if (m_encryptSwitchingHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EncryptSwitching";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_encryptSwitching, allocator);
+    }
+
+    if (m_createUinStringHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CreateUinString";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_createUinString.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_targetUinStringHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TargetUinString";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_targetUinString.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_accountInfoListHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AccountInfoList";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_accountInfoList.begin(); itr != m_accountInfoList.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
     }
 
     rapidjson::Value iKey(rapidjson::kStringType);
@@ -582,6 +694,56 @@ string DescribeSecretResponse::GetAdditionalConfig() const
 bool DescribeSecretResponse::AdditionalConfigHasBeenSet() const
 {
     return m_additionalConfigHasBeenSet;
+}
+
+uint64_t DescribeSecretResponse::GetEncryptType() const
+{
+    return m_encryptType;
+}
+
+bool DescribeSecretResponse::EncryptTypeHasBeenSet() const
+{
+    return m_encryptTypeHasBeenSet;
+}
+
+bool DescribeSecretResponse::GetEncryptSwitching() const
+{
+    return m_encryptSwitching;
+}
+
+bool DescribeSecretResponse::EncryptSwitchingHasBeenSet() const
+{
+    return m_encryptSwitchingHasBeenSet;
+}
+
+string DescribeSecretResponse::GetCreateUinString() const
+{
+    return m_createUinString;
+}
+
+bool DescribeSecretResponse::CreateUinStringHasBeenSet() const
+{
+    return m_createUinStringHasBeenSet;
+}
+
+string DescribeSecretResponse::GetTargetUinString() const
+{
+    return m_targetUinString;
+}
+
+bool DescribeSecretResponse::TargetUinStringHasBeenSet() const
+{
+    return m_targetUinStringHasBeenSet;
+}
+
+vector<SecretAccountInfo> DescribeSecretResponse::GetAccountInfoList() const
+{
+    return m_accountInfoList;
+}
+
+bool DescribeSecretResponse::AccountInfoListHasBeenSet() const
+{
+    return m_accountInfoListHasBeenSet;
 }
 
 

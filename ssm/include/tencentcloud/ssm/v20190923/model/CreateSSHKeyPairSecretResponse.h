@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Name of the created secret.
-                     * @return SecretName Name of the created secret.
+                     * 获取<p>Name of the created credential.</p>
+                     * @return SecretName <p>Name of the created credential.</p>
                      * 
                      */
                     std::string GetSecretName() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool SecretNameHasBeenSet() const;
 
                     /**
-                     * 获取ID of the created SSH key.
-                     * @return SSHKeyID ID of the created SSH key.
+                     * 获取<p>ID of the created SSH key.</p>
+                     * @return SSHKeyID <p>ID of the created SSH key.</p>
                      * 
                      */
                     std::string GetSSHKeyID() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool SSHKeyIDHasBeenSet() const;
 
                     /**
-                     * 获取Name of the created SSH key.
-                     * @return SSHKeyName Name of the created SSH key.
+                     * 获取<p>Name of the created SSH key.</p>
+                     * @return SSHKeyName <p>Name of the created SSH key.</p>
                      * 
                      */
                     std::string GetSSHKeyName() const;
@@ -86,10 +86,8 @@ namespace TencentCloud
                     bool SSHKeyNameHasBeenSet() const;
 
                     /**
-                     * 获取Tag return code. `0`: success; `1`: internal error; `2`: business processing error.
-Note: this field may return `null`, indicating that no valid values can be obtained.
-                     * @return TagCode Tag return code. `0`: success; `1`: internal error; `2`: business processing error.
-Note: this field may return `null`, indicating that no valid values can be obtained.
+                     * 获取<p>Return code for tag operation. 0: Success; 1: Internal error; 2: Business processing error</p>
+                     * @return TagCode <p>Return code for tag operation. 0: Success; 1: Internal error; 2: Business processing error</p>
                      * 
                      */
                     uint64_t GetTagCode() const;
@@ -102,10 +100,8 @@ Note: this field may return `null`, indicating that no valid values can be obtai
                     bool TagCodeHasBeenSet() const;
 
                     /**
-                     * 获取Tag return message.
-Note: this field may return `null`, indicating that no valid values can be obtained.
-                     * @return TagMsg Tag return message.
-Note: this field may return `null`, indicating that no valid values can be obtained.
+                     * 获取<p>Return message for tag operation.</p>
+                     * @return TagMsg <p>Return message for tag operation.</p>
                      * 
                      */
                     std::string GetTagMsg() const;
@@ -120,33 +116,31 @@ Note: this field may return `null`, indicating that no valid values can be obtai
                 private:
 
                     /**
-                     * Name of the created secret.
+                     * <p>Name of the created credential.</p>
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;
 
                     /**
-                     * ID of the created SSH key.
+                     * <p>ID of the created SSH key.</p>
                      */
                     std::string m_sSHKeyID;
                     bool m_sSHKeyIDHasBeenSet;
 
                     /**
-                     * Name of the created SSH key.
+                     * <p>Name of the created SSH key.</p>
                      */
                     std::string m_sSHKeyName;
                     bool m_sSHKeyNameHasBeenSet;
 
                     /**
-                     * Tag return code. `0`: success; `1`: internal error; `2`: business processing error.
-Note: this field may return `null`, indicating that no valid values can be obtained.
+                     * <p>Return code for tag operation. 0: Success; 1: Internal error; 2: Business processing error</p>
                      */
                     uint64_t m_tagCode;
                     bool m_tagCodeHasBeenSet;
 
                     /**
-                     * Tag return message.
-Note: this field may return `null`, indicating that no valid values can be obtained.
+                     * <p>Return message for tag operation.</p>
                      */
                     std::string m_tagMsg;
                     bool m_tagMsgHasBeenSet;

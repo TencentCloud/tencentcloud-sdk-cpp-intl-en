@@ -34,7 +34,11 @@ CreateProductSecretRequest::CreateProductSecretRequest() :
     m_tagsHasBeenSet(false),
     m_rotationBeginTimeHasBeenSet(false),
     m_enableRotationHasBeenSet(false),
-    m_rotationFrequencyHasBeenSet(false)
+    m_rotationFrequencyHasBeenSet(false),
+    m_kmsHsmClusterIdHasBeenSet(false),
+    m_accountRemarkHasBeenSet(false),
+    m_accountTypeHasBeenSet(false),
+    m_encryptTypeHasBeenSet(false)
 {
 }
 
@@ -158,6 +162,38 @@ string CreateProductSecretRequest::ToJsonString() const
         string key = "RotationFrequency";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_rotationFrequency, allocator);
+    }
+
+    if (m_kmsHsmClusterIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "KmsHsmClusterId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_kmsHsmClusterId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_accountRemarkHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AccountRemark";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_accountRemark.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_accountTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AccountType";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_accountType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_encryptTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EncryptType";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_encryptType, allocator);
     }
 
 
@@ -358,6 +394,70 @@ void CreateProductSecretRequest::SetRotationFrequency(const int64_t& _rotationFr
 bool CreateProductSecretRequest::RotationFrequencyHasBeenSet() const
 {
     return m_rotationFrequencyHasBeenSet;
+}
+
+string CreateProductSecretRequest::GetKmsHsmClusterId() const
+{
+    return m_kmsHsmClusterId;
+}
+
+void CreateProductSecretRequest::SetKmsHsmClusterId(const string& _kmsHsmClusterId)
+{
+    m_kmsHsmClusterId = _kmsHsmClusterId;
+    m_kmsHsmClusterIdHasBeenSet = true;
+}
+
+bool CreateProductSecretRequest::KmsHsmClusterIdHasBeenSet() const
+{
+    return m_kmsHsmClusterIdHasBeenSet;
+}
+
+string CreateProductSecretRequest::GetAccountRemark() const
+{
+    return m_accountRemark;
+}
+
+void CreateProductSecretRequest::SetAccountRemark(const string& _accountRemark)
+{
+    m_accountRemark = _accountRemark;
+    m_accountRemarkHasBeenSet = true;
+}
+
+bool CreateProductSecretRequest::AccountRemarkHasBeenSet() const
+{
+    return m_accountRemarkHasBeenSet;
+}
+
+string CreateProductSecretRequest::GetAccountType() const
+{
+    return m_accountType;
+}
+
+void CreateProductSecretRequest::SetAccountType(const string& _accountType)
+{
+    m_accountType = _accountType;
+    m_accountTypeHasBeenSet = true;
+}
+
+bool CreateProductSecretRequest::AccountTypeHasBeenSet() const
+{
+    return m_accountTypeHasBeenSet;
+}
+
+uint64_t CreateProductSecretRequest::GetEncryptType() const
+{
+    return m_encryptType;
+}
+
+void CreateProductSecretRequest::SetEncryptType(const uint64_t& _encryptType)
+{
+    m_encryptType = _encryptType;
+    m_encryptTypeHasBeenSet = true;
+}
+
+bool CreateProductSecretRequest::EncryptTypeHasBeenSet() const
+{
+    return m_encryptTypeHasBeenSet;
 }
 
 

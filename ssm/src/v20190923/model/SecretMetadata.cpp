@@ -39,7 +39,11 @@ SecretMetadata::SecretMetadata() :
     m_targetUinHasBeenSet(false),
     m_rotationFrequencyHasBeenSet(false),
     m_resourceIDHasBeenSet(false),
-    m_rotationBeginTimeHasBeenSet(false)
+    m_rotationBeginTimeHasBeenSet(false),
+    m_encryptTypeHasBeenSet(false),
+    m_encryptSwitchingHasBeenSet(false),
+    m_createUinStringHasBeenSet(false),
+    m_targetUinStringHasBeenSet(false)
 {
 }
 
@@ -241,6 +245,46 @@ CoreInternalOutcome SecretMetadata::Deserialize(const rapidjson::Value &value)
         m_rotationBeginTimeHasBeenSet = true;
     }
 
+    if (value.HasMember("EncryptType") && !value["EncryptType"].IsNull())
+    {
+        if (!value["EncryptType"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `SecretMetadata.EncryptType` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_encryptType = value["EncryptType"].GetUint64();
+        m_encryptTypeHasBeenSet = true;
+    }
+
+    if (value.HasMember("EncryptSwitching") && !value["EncryptSwitching"].IsNull())
+    {
+        if (!value["EncryptSwitching"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `SecretMetadata.EncryptSwitching` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_encryptSwitching = value["EncryptSwitching"].GetBool();
+        m_encryptSwitchingHasBeenSet = true;
+    }
+
+    if (value.HasMember("CreateUinString") && !value["CreateUinString"].IsNull())
+    {
+        if (!value["CreateUinString"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SecretMetadata.CreateUinString` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_createUinString = string(value["CreateUinString"].GetString());
+        m_createUinStringHasBeenSet = true;
+    }
+
+    if (value.HasMember("TargetUinString") && !value["TargetUinString"].IsNull())
+    {
+        if (!value["TargetUinString"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `SecretMetadata.TargetUinString` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_targetUinString = string(value["TargetUinString"].GetString());
+        m_targetUinStringHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -403,6 +447,38 @@ void SecretMetadata::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         string key = "RotationBeginTime";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_rotationBeginTime.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_encryptTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EncryptType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_encryptType, allocator);
+    }
+
+    if (m_encryptSwitchingHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "EncryptSwitching";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_encryptSwitching, allocator);
+    }
+
+    if (m_createUinStringHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CreateUinString";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_createUinString.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_targetUinStringHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TargetUinString";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_targetUinString.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -710,5 +786,69 @@ void SecretMetadata::SetRotationBeginTime(const string& _rotationBeginTime)
 bool SecretMetadata::RotationBeginTimeHasBeenSet() const
 {
     return m_rotationBeginTimeHasBeenSet;
+}
+
+uint64_t SecretMetadata::GetEncryptType() const
+{
+    return m_encryptType;
+}
+
+void SecretMetadata::SetEncryptType(const uint64_t& _encryptType)
+{
+    m_encryptType = _encryptType;
+    m_encryptTypeHasBeenSet = true;
+}
+
+bool SecretMetadata::EncryptTypeHasBeenSet() const
+{
+    return m_encryptTypeHasBeenSet;
+}
+
+bool SecretMetadata::GetEncryptSwitching() const
+{
+    return m_encryptSwitching;
+}
+
+void SecretMetadata::SetEncryptSwitching(const bool& _encryptSwitching)
+{
+    m_encryptSwitching = _encryptSwitching;
+    m_encryptSwitchingHasBeenSet = true;
+}
+
+bool SecretMetadata::EncryptSwitchingHasBeenSet() const
+{
+    return m_encryptSwitchingHasBeenSet;
+}
+
+string SecretMetadata::GetCreateUinString() const
+{
+    return m_createUinString;
+}
+
+void SecretMetadata::SetCreateUinString(const string& _createUinString)
+{
+    m_createUinString = _createUinString;
+    m_createUinStringHasBeenSet = true;
+}
+
+bool SecretMetadata::CreateUinStringHasBeenSet() const
+{
+    return m_createUinStringHasBeenSet;
+}
+
+string SecretMetadata::GetTargetUinString() const
+{
+    return m_targetUinString;
+}
+
+void SecretMetadata::SetTargetUinString(const string& _targetUinString)
+{
+    m_targetUinString = _targetUinString;
+    m_targetUinStringHasBeenSet = true;
+}
+
+bool SecretMetadata::TargetUinStringHasBeenSet() const
+{
+    return m_targetUinStringHasBeenSet;
 }
 

@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
-                     * @return FileSystemId File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+                     * 获取File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+                     * @return FileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
                      * 
                      */
                     std::string GetFileSystemId() const;
 
                     /**
-                     * 设置File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
-                     * @param _fileSystemId File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+                     * 设置File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+                     * @param _fileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
                      * 
                      */
                     void SetFileSystemId(const std::string& _fileSystemId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool FileSystemIdHasBeenSet() const;
 
                     /**
-                     * 获取Data flow ID, returned by creating a data flow.
-                     * @return DataFlowId Data flow ID, returned by creating a data flow.
+                     * 获取Data flow ID, which is returned by the data flow creation.
+                     * @return DataFlowId Data flow ID, which is returned by the data flow creation.
                      * 
                      */
                     std::string GetDataFlowId() const;
 
                     /**
-                     * 设置Data flow ID, returned by creating a data flow.
-                     * @param _dataFlowId Data flow ID, returned by creating a data flow.
+                     * 设置Data flow ID, which is returned by the data flow creation.
+                     * @param _dataFlowId Data flow ID, which is returned by the data flow creation.
                      * 
                      */
                     void SetDataFlowId(const std::string& _dataFlowId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool DataFlowIdHasBeenSet() const;
 
                     /**
-                     * 获取Number of query return values. it is 20 by default, and the maximum value is 100.
-                     * @return Limit Number of query return values. it is 20 by default, and the maximum value is 100.
+                     * 获取Number of returned entries per query. Default value: 20. Maximum value: 100.
+                     * @return Limit Number of returned entries per query. Default value: 20. Maximum value: 100.
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置Number of query return values. it is 20 by default, and the maximum value is 100.
-                     * @param _limit Number of query return values. it is 20 by default, and the maximum value is 100.
+                     * 设置Number of returned entries per query. Default value: 20. Maximum value: 100.
+                     * @param _limit Number of returned entries per query. Default value: 20. Maximum value: 100.
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取File system version; version number: v1.5, v3.0, v3.1, v4.0.
-                     * @return CfsVersion File system version; version number: v1.5, v3.0, v3.1, v4.0.
+                     * 获取File system version. Version numbers: v1.5, v3.0, v3.1, and v4.0.
+                     * @return CfsVersion File system version. Version numbers: v1.5, v3.0, v3.1, and v4.0.
                      * 
                      */
                     std::string GetCfsVersion() const;
 
                     /**
-                     * 设置File system version; version number: v1.5, v3.0, v3.1, v4.0.
-                     * @param _cfsVersion File system version; version number: v1.5, v3.0, v3.1, v4.0.
+                     * 设置File system version. Version numbers: v1.5, v3.0, v3.1, and v4.0.
+                     * @param _cfsVersion File system version. Version numbers: v1.5, v3.0, v3.1, and v4.0.
                      * 
                      */
                     void SetCfsVersion(const std::string& _cfsVersion);
@@ -150,19 +150,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+                     * File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
                      */
                     std::string m_fileSystemId;
                     bool m_fileSystemIdHasBeenSet;
 
                     /**
-                     * Data flow ID, returned by creating a data flow.
+                     * Data flow ID, which is returned by the data flow creation.
                      */
                     std::string m_dataFlowId;
                     bool m_dataFlowIdHasBeenSet;
 
                     /**
-                     * Number of query return values. it is 20 by default, and the maximum value is 100.
+                     * Number of returned entries per query. Default value: 20. Maximum value: 100.
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
@@ -174,7 +174,7 @@ namespace TencentCloud
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * File system version; version number: v1.5, v3.0, v3.1, v4.0.
+                     * File system version. Version numbers: v1.5, v3.0, v3.1, and v4.0.
                      */
                     std::string m_cfsVersion;
                     bool m_cfsVersionHasBeenSet;

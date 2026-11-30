@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Name of the enabled Secret.
-                     * @return SecretName Name of the enabled Secret.
+                     * 获取Name of the enabled credential.
+                     * @return SecretName Name of the enabled credential.
                      * 
                      */
                     std::string GetSecretName() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Name of the enabled Secret.
+                     * Name of the enabled credential.
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;

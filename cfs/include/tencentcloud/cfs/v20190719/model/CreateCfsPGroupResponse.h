@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Permission group ID
-                     * @return PGroupId Permission group ID
+                     * 获取Permission Group ID
+                     * @return PGroupId Permission Group ID
                      * 
                      */
                     std::string GetPGroupId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool PGroupIdHasBeenSet() const;
 
                     /**
-                     * 获取Permission group name
-                     * @return Name Permission group name
+                     * 获取Permission Group Name
+                     * @return Name Permission Group Name
                      * 
                      */
                     std::string GetName() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取Permission group description
-                     * @return DescInfo Permission group description
+                     * 获取Permission Group Description Information
+                     * @return DescInfo Permission Group Description Information
                      * 
                      */
                     std::string GetDescInfo() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool DescInfoHasBeenSet() const;
 
                     /**
-                     * 获取The number of file systems bound to this permission group
-                     * @return BindCfsNum The number of file systems bound to this permission group
+                     * 获取Number of File Systems Bound to this Permission Group
+                     * @return BindCfsNum Number of File Systems Bound to this Permission Group
                      * 
                      */
                     int64_t GetBindCfsNum() const;
@@ -100,8 +100,8 @@ namespace TencentCloud
                     bool BindCfsNumHasBeenSet() const;
 
                     /**
-                     * 获取Permission group creation time
-                     * @return CDate Permission group creation time
+                     * 获取Permission Group Creation Time
+                     * @return CDate Permission Group Creation Time
                      * 
                      */
                     std::string GetCDate() const;
@@ -116,31 +116,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Permission group ID
+                     * Permission Group ID
                      */
                     std::string m_pGroupId;
                     bool m_pGroupIdHasBeenSet;
 
                     /**
-                     * Permission group name
+                     * Permission Group Name
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * Permission group description
+                     * Permission Group Description Information
                      */
                     std::string m_descInfo;
                     bool m_descInfoHasBeenSet;
 
                     /**
-                     * The number of file systems bound to this permission group
+                     * Number of File Systems Bound to this Permission Group
                      */
                     int64_t m_bindCfsNum;
                     bool m_bindCfsNumHasBeenSet;
 
                     /**
-                     * Permission group creation time
+                     * Permission Group Creation Time
                      */
                     std::string m_cDate;
                     bool m_cDateHasBeenSet;

@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Total number of queries.
-                     * @return TotalCount Total number of queries.
+                     * 获取Total number of queries
+                     * @return TotalCount Total number of queries
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -75,7 +75,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Total number of queries.
+                     * Total number of queries
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;

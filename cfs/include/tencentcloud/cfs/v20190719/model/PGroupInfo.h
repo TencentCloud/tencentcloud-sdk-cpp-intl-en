@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Array of permission groups
+                * Permission Group Array
                 */
                 class PGroupInfo : public AbstractModel
                 {
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取Description
-                     * @return DescInfo Description
+                     * 获取Description information
+                     * @return DescInfo Description information
                      * 
                      */
                     std::string GetDescInfo() const;
 
                     /**
-                     * 设置Description
-                     * @param _descInfo Description
+                     * 设置Description information
+                     * @param _descInfo Description information
                      * 
                      */
                     void SetDescInfo(const std::string& _descInfo);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool DescInfoHasBeenSet() const;
 
                     /**
-                     * 获取Creation time
-                     * @return CDate Creation time
+                     * 获取Creation time.
+                     * @return CDate Creation time.
                      * 
                      */
                     std::string GetCDate() const;
 
                     /**
-                     * 设置Creation time
-                     * @param _cDate Creation time
+                     * 设置Creation time.
+                     * @param _cDate Creation time.
                      * 
                      */
                     void SetCDate(const std::string& _cDate);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool CDateHasBeenSet() const;
 
                     /**
-                     * 获取The number of bound file system
-                     * @return BindCfsNum The number of bound file system
+                     * 获取Number of Associated File Systems
+                     * @return BindCfsNum Number of Associated File Systems
                      * 
                      */
                     int64_t GetBindCfsNum() const;
 
                     /**
-                     * 设置The number of bound file system
-                     * @param _bindCfsNum The number of bound file system
+                     * 设置Number of Associated File Systems
+                     * @param _bindCfsNum Number of Associated File Systems
                      * 
                      */
                     void SetBindCfsNum(const int64_t& _bindCfsNum);
@@ -166,19 +166,19 @@ namespace TencentCloud
                     bool m_nameHasBeenSet;
 
                     /**
-                     * Description
+                     * Description information
                      */
                     std::string m_descInfo;
                     bool m_descInfoHasBeenSet;
 
                     /**
-                     * Creation time
+                     * Creation time.
                      */
                     std::string m_cDate;
                     bool m_cDateHasBeenSet;
 
                     /**
-                     * The number of bound file system
+                     * Number of Associated File Systems
                      */
                     int64_t m_bindCfsNum;
                     bool m_bindCfsNumHasBeenSet;

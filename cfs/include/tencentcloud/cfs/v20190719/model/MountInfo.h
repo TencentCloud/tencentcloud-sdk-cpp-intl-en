@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取File system ID
-                     * @return FileSystemId File system ID
+                     * 获取<p>File system ID</p>
+                     * @return FileSystemId <p>File system ID</p>
                      * 
                      */
                     std::string GetFileSystemId() const;
 
                     /**
-                     * 设置File system ID
-                     * @param _fileSystemId File system ID
+                     * 设置<p>File system ID</p>
+                     * @param _fileSystemId <p>File system ID</p>
                      * 
                      */
                     void SetFileSystemId(const std::string& _fileSystemId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool FileSystemIdHasBeenSet() const;
 
                     /**
-                     * 获取Mount target ID
-                     * @return MountTargetId Mount target ID
+                     * 获取<p>Mount target ID</p>
+                     * @return MountTargetId <p>Mount target ID</p>
                      * 
                      */
                     std::string GetMountTargetId() const;
 
                     /**
-                     * 设置Mount target ID
-                     * @param _mountTargetId Mount target ID
+                     * 设置<p>Mount target ID</p>
+                     * @param _mountTargetId <p>Mount target ID</p>
                      * 
                      */
                     void SetMountTargetId(const std::string& _mountTargetId);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool MountTargetIdHasBeenSet() const;
 
                     /**
-                     * 获取Mount target IP
-                     * @return IpAddress Mount target IP
+                     * 获取<p>Mount target IP</p>
+                     * @return IpAddress <p>Mount target IP</p>
                      * 
                      */
                     std::string GetIpAddress() const;
 
                     /**
-                     * 设置Mount target IP
-                     * @param _ipAddress Mount target IP
+                     * 设置<p>Mount target IP</p>
+                     * @param _ipAddress <p>Mount target IP</p>
                      * 
                      */
                     void SetIpAddress(const std::string& _ipAddress);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool IpAddressHasBeenSet() const;
 
                     /**
-                     * 获取Mount root-directory
-                     * @return FSID Mount root-directory
+                     * 获取<p>Mount root directory</p>
+                     * @return FSID <p>Mount root directory</p>
                      * 
                      */
                     std::string GetFSID() const;
 
                     /**
-                     * 设置Mount root-directory
-                     * @param _fSID Mount root-directory
+                     * 设置<p>Mount root directory</p>
+                     * @param _fSID <p>Mount root directory</p>
                      * 
                      */
                     void SetFSID(const std::string& _fSID);
@@ -131,23 +131,15 @@ namespace TencentCloud
                     bool FSIDHasBeenSet() const;
 
                     /**
-                     * 获取Mount point status, including creating: under creation; available: running.
-Deleting: deleting.
-Creation failed.
-                     * @return LifeCycleState Mount point status, including creating: under creation; available: running.
-Deleting: deleting.
-Creation failed.
+                     * 获取<p>Mount target status. Creating: Creating; available: Running; <br>Deleting: Deleting; <br>create_failed: Failed to create.</p>
+                     * @return LifeCycleState <p>Mount target status. Creating: Creating; available: Running; <br>Deleting: Deleting; <br>create_failed: Failed to create.</p>
                      * 
                      */
                     std::string GetLifeCycleState() const;
 
                     /**
-                     * 设置Mount point status, including creating: under creation; available: running.
-Deleting: deleting.
-Creation failed.
-                     * @param _lifeCycleState Mount point status, including creating: under creation; available: running.
-Deleting: deleting.
-Creation failed.
+                     * 设置<p>Mount target status. Creating: Creating; available: Running; <br>Deleting: Deleting; <br>create_failed: Failed to create.</p>
+                     * @param _lifeCycleState <p>Mount target status. Creating: Creating; available: Running; <br>Deleting: Deleting; <br>create_failed: Failed to create.</p>
                      * 
                      */
                     void SetLifeCycleState(const std::string& _lifeCycleState);
@@ -160,15 +152,15 @@ Creation failed.
                     bool LifeCycleStateHasBeenSet() const;
 
                     /**
-                     * 获取Network type, including VPC, CCN.
-                     * @return NetworkInterface Network type, including VPC, CCN.
+                     * 获取<p>Network type. Valid values: VPC and CCN.</p>
+                     * @return NetworkInterface <p>Network type. Valid values: VPC and CCN.</p>
                      * 
                      */
                     std::string GetNetworkInterface() const;
 
                     /**
-                     * 设置Network type, including VPC, CCN.
-                     * @param _networkInterface Network type, including VPC, CCN.
+                     * 设置<p>Network type. Valid values: VPC and CCN.</p>
+                     * @param _networkInterface <p>Network type. Valid values: VPC and CCN.</p>
                      * 
                      */
                     void SetNetworkInterface(const std::string& _networkInterface);
@@ -181,15 +173,15 @@ Creation failed.
                     bool NetworkInterfaceHasBeenSet() const;
 
                     /**
-                     * 获取VPC ID
-                     * @return VpcId VPC ID
+                     * 获取<p>VPC ID</p>
+                     * @return VpcId <p>VPC ID</p>
                      * 
                      */
                     std::string GetVpcId() const;
 
                     /**
-                     * 设置VPC ID
-                     * @param _vpcId VPC ID
+                     * 设置<p>VPC ID</p>
+                     * @param _vpcId <p>VPC ID</p>
                      * 
                      */
                     void SetVpcId(const std::string& _vpcId);
@@ -202,15 +194,15 @@ Creation failed.
                     bool VpcIdHasBeenSet() const;
 
                     /**
-                     * 获取VPC name
-                     * @return VpcName VPC name
+                     * 获取<p>VPC name</p>
+                     * @return VpcName <p>VPC name</p>
                      * 
                      */
                     std::string GetVpcName() const;
 
                     /**
-                     * 设置VPC name
-                     * @param _vpcName VPC name
+                     * 设置<p>VPC name</p>
+                     * @param _vpcName <p>VPC name</p>
                      * 
                      */
                     void SetVpcName(const std::string& _vpcName);
@@ -223,15 +215,15 @@ Creation failed.
                     bool VpcNameHasBeenSet() const;
 
                     /**
-                     * 获取Subnet ID
-                     * @return SubnetId Subnet ID
+                     * 获取<p>Subnet Id</p>
+                     * @return SubnetId <p>Subnet Id</p>
                      * 
                      */
                     std::string GetSubnetId() const;
 
                     /**
-                     * 设置Subnet ID
-                     * @param _subnetId Subnet ID
+                     * 设置<p>Subnet Id</p>
+                     * @param _subnetId <p>Subnet Id</p>
                      * 
                      */
                     void SetSubnetId(const std::string& _subnetId);
@@ -244,15 +236,15 @@ Creation failed.
                     bool SubnetIdHasBeenSet() const;
 
                     /**
-                     * 获取Subnet name
-                     * @return SubnetName Subnet name
+                     * 获取<p>Subnet name.</p>
+                     * @return SubnetName <p>Subnet name.</p>
                      * 
                      */
                     std::string GetSubnetName() const;
 
                     /**
-                     * 设置Subnet name
-                     * @param _subnetName Subnet name
+                     * 设置<p>Subnet name.</p>
+                     * @param _subnetName <p>Subnet name.</p>
                      * 
                      */
                     void SetSubnetName(const std::string& _subnetName);
@@ -265,15 +257,15 @@ Creation failed.
                     bool SubnetNameHasBeenSet() const;
 
                     /**
-                     * 获取CCN instance ID used by CFS Turbo
-                     * @return CcnID CCN instance ID used by CFS Turbo
+                     * 获取<p>CCN ID used by CFS Turbo</p>
+                     * @return CcnID <p>CCN ID used by CFS Turbo</p>
                      * 
                      */
                     std::string GetCcnID() const;
 
                     /**
-                     * 设置CCN instance ID used by CFS Turbo
-                     * @param _ccnID CCN instance ID used by CFS Turbo
+                     * 设置<p>CCN ID used by CFS Turbo</p>
+                     * @param _ccnID <p>CCN ID used by CFS Turbo</p>
                      * 
                      */
                     void SetCcnID(const std::string& _ccnID);
@@ -286,15 +278,15 @@ Creation failed.
                     bool CcnIDHasBeenSet() const;
 
                     /**
-                     * 获取CCN IP range used by CFS Turbo
-                     * @return CidrBlock CCN IP range used by CFS Turbo
+                     * 获取<p>Subnet used by CFS Turbo in CCN</p>
+                     * @return CidrBlock <p>Subnet used by CFS Turbo in CCN</p>
                      * 
                      */
                     std::string GetCidrBlock() const;
 
                     /**
-                     * 设置CCN IP range used by CFS Turbo
-                     * @param _cidrBlock CCN IP range used by CFS Turbo
+                     * 设置<p>Subnet used by CFS Turbo in CCN</p>
+                     * @param _cidrBlock <p>Subnet used by CFS Turbo in CCN</p>
                      * 
                      */
                     void SetCidrBlock(const std::string& _cidrBlock);
@@ -306,81 +298,133 @@ Creation failed.
                      */
                     bool CidrBlockHasBeenSet() const;
 
+                    /**
+                     * 获取<p>List of occupied user IPs</p>
+                     * @return ServerList <p>List of occupied user IPs</p>
+                     * 
+                     */
+                    std::vector<std::string> GetServerList() const;
+
+                    /**
+                     * 设置<p>List of occupied user IPs</p>
+                     * @param _serverList <p>List of occupied user IPs</p>
+                     * 
+                     */
+                    void SetServerList(const std::vector<std::string>& _serverList);
+
+                    /**
+                     * 判断参数 ServerList 是否已赋值
+                     * @return ServerList 是否已赋值
+                     * 
+                     */
+                    bool ServerListHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Whether more than 200 IPs are occupied</p>
+                     * @return ServerListTruncated <p>Whether more than 200 IPs are occupied</p>
+                     * 
+                     */
+                    bool GetServerListTruncated() const;
+
+                    /**
+                     * 设置<p>Whether more than 200 IPs are occupied</p>
+                     * @param _serverListTruncated <p>Whether more than 200 IPs are occupied</p>
+                     * 
+                     */
+                    void SetServerListTruncated(const bool& _serverListTruncated);
+
+                    /**
+                     * 判断参数 ServerListTruncated 是否已赋值
+                     * @return ServerListTruncated 是否已赋值
+                     * 
+                     */
+                    bool ServerListTruncatedHasBeenSet() const;
+
                 private:
 
                     /**
-                     * File system ID
+                     * <p>File system ID</p>
                      */
                     std::string m_fileSystemId;
                     bool m_fileSystemIdHasBeenSet;
 
                     /**
-                     * Mount target ID
+                     * <p>Mount target ID</p>
                      */
                     std::string m_mountTargetId;
                     bool m_mountTargetIdHasBeenSet;
 
                     /**
-                     * Mount target IP
+                     * <p>Mount target IP</p>
                      */
                     std::string m_ipAddress;
                     bool m_ipAddressHasBeenSet;
 
                     /**
-                     * Mount root-directory
+                     * <p>Mount root directory</p>
                      */
                     std::string m_fSID;
                     bool m_fSIDHasBeenSet;
 
                     /**
-                     * Mount point status, including creating: under creation; available: running.
-Deleting: deleting.
-Creation failed.
+                     * <p>Mount target status. Creating: Creating; available: Running; <br>Deleting: Deleting; <br>create_failed: Failed to create.</p>
                      */
                     std::string m_lifeCycleState;
                     bool m_lifeCycleStateHasBeenSet;
 
                     /**
-                     * Network type, including VPC, CCN.
+                     * <p>Network type. Valid values: VPC and CCN.</p>
                      */
                     std::string m_networkInterface;
                     bool m_networkInterfaceHasBeenSet;
 
                     /**
-                     * VPC ID
+                     * <p>VPC ID</p>
                      */
                     std::string m_vpcId;
                     bool m_vpcIdHasBeenSet;
 
                     /**
-                     * VPC name
+                     * <p>VPC name</p>
                      */
                     std::string m_vpcName;
                     bool m_vpcNameHasBeenSet;
 
                     /**
-                     * Subnet ID
+                     * <p>Subnet Id</p>
                      */
                     std::string m_subnetId;
                     bool m_subnetIdHasBeenSet;
 
                     /**
-                     * Subnet name
+                     * <p>Subnet name.</p>
                      */
                     std::string m_subnetName;
                     bool m_subnetNameHasBeenSet;
 
                     /**
-                     * CCN instance ID used by CFS Turbo
+                     * <p>CCN ID used by CFS Turbo</p>
                      */
                     std::string m_ccnID;
                     bool m_ccnIDHasBeenSet;
 
                     /**
-                     * CCN IP range used by CFS Turbo
+                     * <p>Subnet used by CFS Turbo in CCN</p>
                      */
                     std::string m_cidrBlock;
                     bool m_cidrBlockHasBeenSet;
+
+                    /**
+                     * <p>List of occupied user IPs</p>
+                     */
+                    std::vector<std::string> m_serverList;
+                    bool m_serverListHasBeenSet;
+
+                    /**
+                     * <p>Whether more than 200 IPs are occupied</p>
+                     */
+                    bool m_serverListTruncated;
+                    bool m_serverListTruncatedHasBeenSet;
 
                 };
             }

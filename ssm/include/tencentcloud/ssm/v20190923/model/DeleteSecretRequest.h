@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Name of the Secret to be deleted.
-                     * @return SecretName Name of the Secret to be deleted.
+                     * 获取<p>Specifies the name of the credential to delete.</p>
+                     * @return SecretName <p>Specifies the name of the credential to delete.</p>
                      * 
                      */
                     std::string GetSecretName() const;
 
                     /**
-                     * 设置Name of the Secret to be deleted.
-                     * @param _secretName Name of the Secret to be deleted.
+                     * 设置<p>Specifies the name of the credential to delete.</p>
+                     * @param _secretName <p>Specifies the name of the credential to delete.</p>
                      * 
                      */
                     void SetSecretName(const std::string& _secretName);
@@ -64,19 +64,15 @@ namespace TencentCloud
                     bool SecretNameHasBeenSet() const;
 
                     /**
-                     * 获取Scheduled deletion time (in days), indicating the number of retention days for the secret. Value range: 0-30. If it is `0`, the secret is deleted immediately.
-For an SSH key secret, this field can only be `0`.
-                     * @return RecoveryWindowInDays Scheduled deletion time (in days), indicating the number of retention days for the secret. Value range: 0-30. If it is `0`, the secret is deleted immediately.
-For an SSH key secret, this field can only be `0`.
+                     * 获取<p>Specifies the scheduled deletion date, in days. 0 (default) indicates immediate deletion, and 1-30 indicates the number of days to retain before permanent deletion.<br>When the credential type is SSH key pair credential, this field can only be set to 0.</p>
+                     * @return RecoveryWindowInDays <p>Specifies the scheduled deletion date, in days. 0 (default) indicates immediate deletion, and 1-30 indicates the number of days to retain before permanent deletion.<br>When the credential type is SSH key pair credential, this field can only be set to 0.</p>
                      * 
                      */
                     uint64_t GetRecoveryWindowInDays() const;
 
                     /**
-                     * 设置Scheduled deletion time (in days), indicating the number of retention days for the secret. Value range: 0-30. If it is `0`, the secret is deleted immediately.
-For an SSH key secret, this field can only be `0`.
-                     * @param _recoveryWindowInDays Scheduled deletion time (in days), indicating the number of retention days for the secret. Value range: 0-30. If it is `0`, the secret is deleted immediately.
-For an SSH key secret, this field can only be `0`.
+                     * 设置<p>Specifies the scheduled deletion date, in days. 0 (default) indicates immediate deletion, and 1-30 indicates the number of days to retain before permanent deletion.<br>When the credential type is SSH key pair credential, this field can only be set to 0.</p>
+                     * @param _recoveryWindowInDays <p>Specifies the scheduled deletion date, in days. 0 (default) indicates immediate deletion, and 1-30 indicates the number of days to retain before permanent deletion.<br>When the credential type is SSH key pair credential, this field can only be set to 0.</p>
                      * 
                      */
                     void SetRecoveryWindowInDays(const uint64_t& _recoveryWindowInDays);
@@ -89,23 +85,15 @@ For an SSH key secret, this field can only be `0`.
                     bool RecoveryWindowInDaysHasBeenSet() const;
 
                     /**
-                     * 获取Specifies whether to delete the SSH key from both the secret and the SSH key list in the CVM console. This field is only valid for SSH key secrets. Valid values:
-`True`: deletes SSH key from both the secret and SSH key list in the CVM console. Note that the deletion will fail if the SSH key is already bound to a CVM instance.
-`False`: only deletes the SSH key information in the secret.
-                     * @return CleanSSHKey Specifies whether to delete the SSH key from both the secret and the SSH key list in the CVM console. This field is only valid for SSH key secrets. Valid values:
-`True`: deletes SSH key from both the secret and SSH key list in the CVM console. Note that the deletion will fail if the SSH key is already bound to a CVM instance.
-`False`: only deletes the SSH key information in the secret.
+                     * 获取<p>This field is valid when the credential type is SSH key pair credential. Valid values:<br>True -- Cleans up not only the SSH key information stored in this credential, but also the SSH key pair on the CVM side. Note that if the SSH key is bound to a CVM instance at this time, the cleanup will fail.<br>False -- Cleans up only the SSH key information stored in this credential, and does not clean up on the CVM side.</p>
+                     * @return CleanSSHKey <p>This field is valid when the credential type is SSH key pair credential. Valid values:<br>True -- Cleans up not only the SSH key information stored in this credential, but also the SSH key pair on the CVM side. Note that if the SSH key is bound to a CVM instance at this time, the cleanup will fail.<br>False -- Cleans up only the SSH key information stored in this credential, and does not clean up on the CVM side.</p>
                      * 
                      */
                     bool GetCleanSSHKey() const;
 
                     /**
-                     * 设置Specifies whether to delete the SSH key from both the secret and the SSH key list in the CVM console. This field is only valid for SSH key secrets. Valid values:
-`True`: deletes SSH key from both the secret and SSH key list in the CVM console. Note that the deletion will fail if the SSH key is already bound to a CVM instance.
-`False`: only deletes the SSH key information in the secret.
-                     * @param _cleanSSHKey Specifies whether to delete the SSH key from both the secret and the SSH key list in the CVM console. This field is only valid for SSH key secrets. Valid values:
-`True`: deletes SSH key from both the secret and SSH key list in the CVM console. Note that the deletion will fail if the SSH key is already bound to a CVM instance.
-`False`: only deletes the SSH key information in the secret.
+                     * 设置<p>This field is valid when the credential type is SSH key pair credential. Valid values:<br>True -- Cleans up not only the SSH key information stored in this credential, but also the SSH key pair on the CVM side. Note that if the SSH key is bound to a CVM instance at this time, the cleanup will fail.<br>False -- Cleans up only the SSH key information stored in this credential, and does not clean up on the CVM side.</p>
+                     * @param _cleanSSHKey <p>This field is valid when the credential type is SSH key pair credential. Valid values:<br>True -- Cleans up not only the SSH key information stored in this credential, but also the SSH key pair on the CVM side. Note that if the SSH key is bound to a CVM instance at this time, the cleanup will fail.<br>False -- Cleans up only the SSH key information stored in this credential, and does not clean up on the CVM side.</p>
                      * 
                      */
                     void SetCleanSSHKey(const bool& _cleanSSHKey);
@@ -117,28 +105,52 @@ For an SSH key secret, this field can only be `0`.
                      */
                     bool CleanSSHKeyHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Deletion mode</p><p>Valid values:</p><ul><li>0: Deletes only the credential.</li><li>1: Deletes both the credential and the account.</li></ul>
+                     * @return DeleteMode <p>Deletion mode</p><p>Valid values:</p><ul><li>0: Deletes only the credential.</li><li>1: Deletes both the credential and the account.</li></ul>
+                     * 
+                     */
+                    uint64_t GetDeleteMode() const;
+
+                    /**
+                     * 设置<p>Deletion mode</p><p>Valid values:</p><ul><li>0: Deletes only the credential.</li><li>1: Deletes both the credential and the account.</li></ul>
+                     * @param _deleteMode <p>Deletion mode</p><p>Valid values:</p><ul><li>0: Deletes only the credential.</li><li>1: Deletes both the credential and the account.</li></ul>
+                     * 
+                     */
+                    void SetDeleteMode(const uint64_t& _deleteMode);
+
+                    /**
+                     * 判断参数 DeleteMode 是否已赋值
+                     * @return DeleteMode 是否已赋值
+                     * 
+                     */
+                    bool DeleteModeHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Name of the Secret to be deleted.
+                     * <p>Specifies the name of the credential to delete.</p>
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;
 
                     /**
-                     * Scheduled deletion time (in days), indicating the number of retention days for the secret. Value range: 0-30. If it is `0`, the secret is deleted immediately.
-For an SSH key secret, this field can only be `0`.
+                     * <p>Specifies the scheduled deletion date, in days. 0 (default) indicates immediate deletion, and 1-30 indicates the number of days to retain before permanent deletion.<br>When the credential type is SSH key pair credential, this field can only be set to 0.</p>
                      */
                     uint64_t m_recoveryWindowInDays;
                     bool m_recoveryWindowInDaysHasBeenSet;
 
                     /**
-                     * Specifies whether to delete the SSH key from both the secret and the SSH key list in the CVM console. This field is only valid for SSH key secrets. Valid values:
-`True`: deletes SSH key from both the secret and SSH key list in the CVM console. Note that the deletion will fail if the SSH key is already bound to a CVM instance.
-`False`: only deletes the SSH key information in the secret.
+                     * <p>This field is valid when the credential type is SSH key pair credential. Valid values:<br>True -- Cleans up not only the SSH key information stored in this credential, but also the SSH key pair on the CVM side. Note that if the SSH key is bound to a CVM instance at this time, the cleanup will fail.<br>False -- Cleans up only the SSH key information stored in this credential, and does not clean up on the CVM side.</p>
                      */
                     bool m_cleanSSHKey;
                     bool m_cleanSSHKeyHasBeenSet;
+
+                    /**
+                     * <p>Deletion mode</p><p>Valid values:</p><ul><li>0: Deletes only the credential.</li><li>1: Deletes both the credential and the account.</li></ul>
+                     */
+                    uint64_t m_deleteMode;
+                    bool m_deleteModeHasBeenSet;
 
                 };
             }

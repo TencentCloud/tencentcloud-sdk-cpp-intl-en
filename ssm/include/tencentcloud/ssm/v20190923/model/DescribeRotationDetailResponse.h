@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Whether to enable rotation. `true`: enabled; `false`: disabled.
-                     * @return EnableRotation Whether to enable rotation. `true`: enabled; `false`: disabled.
+                     * 获取Indicates whether rotation is allowed. true indicates that rotation is enabled, and false indicates that rotation is disabled.
+                     * @return EnableRotation Indicates whether rotation is allowed. true indicates that rotation is enabled, and false indicates that rotation is disabled.
                      * 
                      */
                     bool GetEnableRotation() const;
@@ -58,10 +58,8 @@ namespace TencentCloud
                     bool EnableRotationHasBeenSet() const;
 
                     /**
-                     * 获取Rotation frequency in days. Default value: 1 day.
-Note: this field may return null, indicating that no valid values can be obtained.
-                     * @return Frequency Rotation frequency in days. Default value: 1 day.
-Note: this field may return null, indicating that no valid values can be obtained.
+                     * 获取Rotation frequency, in days. Default value: 1 day.
+                     * @return Frequency Rotation frequency, in days. Default value: 1 day.
                      * 
                      */
                     int64_t GetFrequency() const;
@@ -74,10 +72,8 @@ Note: this field may return null, indicating that no valid values can be obtaine
                     bool FrequencyHasBeenSet() const;
 
                     /**
-                     * 获取Last rotation time, which is an explicitly visible time string in the format of 2006-01-02 15:04:05.
-Note: this field may return null, indicating that no valid values can be obtained.
-                     * @return LatestRotateTime Last rotation time, which is an explicitly visible time string in the format of 2006-01-02 15:04:05.
-Note: this field may return null, indicating that no valid values can be obtained.
+                     * 获取Time of the latest rotation, displayed as a time string in the format of 2006-01-02 15:04:05.
+                     * @return LatestRotateTime Time of the latest rotation, displayed as a time string in the format of 2006-01-02 15:04:05.
                      * 
                      */
                     std::string GetLatestRotateTime() const;
@@ -90,10 +86,8 @@ Note: this field may return null, indicating that no valid values can be obtaine
                     bool LatestRotateTimeHasBeenSet() const;
 
                     /**
-                     * 获取Next rotation start time, which is an explicitly visible time string in the format of 2006-01-02 15:04:05.
-Note: this field may return null, indicating that no valid values can be obtained.
-                     * @return NextRotateBeginTime Next rotation start time, which is an explicitly visible time string in the format of 2006-01-02 15:04:05.
-Note: this field may return null, indicating that no valid values can be obtained.
+                     * 获取Time when the next rotation starts, displayed as a time string in the format of 2006-01-02 15:04:05.
+                     * @return NextRotateBeginTime Time when the next rotation starts, displayed as a time string in the format of 2006-01-02 15:04:05.
                      * 
                      */
                     std::string GetNextRotateBeginTime() const;
@@ -108,28 +102,25 @@ Note: this field may return null, indicating that no valid values can be obtaine
                 private:
 
                     /**
-                     * Whether to enable rotation. `true`: enabled; `false`: disabled.
+                     * Indicates whether rotation is allowed. true indicates that rotation is enabled, and false indicates that rotation is disabled.
                      */
                     bool m_enableRotation;
                     bool m_enableRotationHasBeenSet;
 
                     /**
-                     * Rotation frequency in days. Default value: 1 day.
-Note: this field may return null, indicating that no valid values can be obtained.
+                     * Rotation frequency, in days. Default value: 1 day.
                      */
                     int64_t m_frequency;
                     bool m_frequencyHasBeenSet;
 
                     /**
-                     * Last rotation time, which is an explicitly visible time string in the format of 2006-01-02 15:04:05.
-Note: this field may return null, indicating that no valid values can be obtained.
+                     * Time of the latest rotation, displayed as a time string in the format of 2006-01-02 15:04:05.
                      */
                     std::string m_latestRotateTime;
                     bool m_latestRotateTimeHasBeenSet;
 
                     /**
-                     * Next rotation start time, which is an explicitly visible time string in the format of 2006-01-02 15:04:05.
-Note: this field may return null, indicating that no valid values can be obtained.
+                     * Time when the next rotation starts, displayed as a time string in the format of 2006-01-02 15:04:05.
                      */
                     std::string m_nextRotateBeginTime;
                     bool m_nextRotateBeginTimeHasBeenSet;

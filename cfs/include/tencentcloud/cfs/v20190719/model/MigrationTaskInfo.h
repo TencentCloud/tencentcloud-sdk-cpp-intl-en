@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Information of a CFS data migration task
+                * CFS data migration task information
                 */
                 class MigrationTaskInfo : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Migration task name
-                     * @return TaskName Migration task name
+                     * 获取<p>Migration task name.</p>
+                     * @return TaskName <p>Migration task name.</p>
                      * 
                      */
                     std::string GetTaskName() const;
 
                     /**
-                     * 设置Migration task name
-                     * @param _taskName Migration task name
+                     * 设置<p>Migration task name.</p>
+                     * @param _taskName <p>Migration task name.</p>
                      * 
                      */
                     void SetTaskName(const std::string& _taskName);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool TaskNameHasBeenSet() const;
 
                     /**
-                     * 获取Migration task ID
-                     * @return TaskId Migration task ID
+                     * 获取<p>Migration task ID.</p>
+                     * @return TaskId <p>Migration task ID.</p>
                      * 
                      */
                     std::string GetTaskId() const;
 
                     /**
-                     * 设置Migration task ID
-                     * @param _taskId Migration task ID
+                     * 设置<p>Migration task ID.</p>
+                     * @param _taskId <p>Migration task ID.</p>
                      * 
                      */
                     void SetTaskId(const std::string& _taskId);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool TaskIdHasBeenSet() const;
 
                     /**
-                     * 获取Migration type. Valid values: `0` (bucket) and `1` (list). Default value: `0`.
-                     * @return MigrationType Migration type. Valid values: `0` (bucket) and `1` (list). Default value: `0`.
+                     * 获取<p>Migration mode flag. Default value: 0. 0: Bucket migration; 1: Inventory migration.</p>
+                     * @return MigrationType <p>Migration mode flag. Default value: 0. 0: Bucket migration; 1: Inventory migration.</p>
                      * 
                      */
                     uint64_t GetMigrationType() const;
 
                     /**
-                     * 设置Migration type. Valid values: `0` (bucket) and `1` (list). Default value: `0`.
-                     * @param _migrationType Migration type. Valid values: `0` (bucket) and `1` (list). Default value: `0`.
+                     * 设置<p>Migration mode flag. Default value: 0. 0: Bucket migration; 1: Inventory migration.</p>
+                     * @param _migrationType <p>Migration mode flag. Default value: 0. 0: Bucket migration; 1: Inventory migration.</p>
                      * 
                      */
                     void SetMigrationType(const uint64_t& _migrationType);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool MigrationTypeHasBeenSet() const;
 
                     /**
-                     * 获取Migration mode. Default value: `0` (full migration).
-                     * @return MigrationMode Migration mode. Default value: `0` (full migration).
+                     * 获取<p>Migration mode. Default value: 0. 0: Full migration.</p>
+                     * @return MigrationMode <p>Migration mode. Default value: 0. 0: Full migration.</p>
                      * 
                      */
                     uint64_t GetMigrationMode() const;
 
                     /**
-                     * 设置Migration mode. Default value: `0` (full migration).
-                     * @param _migrationMode Migration mode. Default value: `0` (full migration).
+                     * 设置<p>Migration mode. Default value: 0. 0: Full migration.</p>
+                     * @param _migrationMode <p>Migration mode. Default value: 0. 0: Full migration.</p>
                      * 
                      */
                     void SetMigrationMode(const uint64_t& _migrationMode);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool MigrationModeHasBeenSet() const;
 
                     /**
-                     * 获取Data source bucket name.
-                     * @return BucketName Data source bucket name.
+                     * 获取<p>Data source bucket name.</p>
+                     * @return BucketName <p>Data source bucket name.</p>
                      * 
                      */
                     std::string GetBucketName() const;
 
                     /**
-                     * 设置Data source bucket name.
-                     * @param _bucketName Data source bucket name.
+                     * 设置<p>Data source bucket name.</p>
+                     * @param _bucketName <p>Data source bucket name.</p>
                      * 
                      */
                     void SetBucketName(const std::string& _bucketName);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool BucketNameHasBeenSet() const;
 
                     /**
-                     * 获取Source bucket region.
-                     * @return BucketRegion Source bucket region.
+                     * 获取<p>Region of the data source bucket.</p>
+                     * @return BucketRegion <p>Region of the data source bucket.</p>
                      * 
                      */
                     std::string GetBucketRegion() const;
 
                     /**
-                     * 设置Source bucket region.
-                     * @param _bucketRegion Source bucket region.
+                     * 设置<p>Region of the data source bucket.</p>
+                     * @param _bucketRegion <p>Region of the data source bucket.</p>
                      * 
                      */
                     void SetBucketRegion(const std::string& _bucketRegion);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool BucketRegionHasBeenSet() const;
 
                     /**
-                     * 获取Data source bucket address.
-                     * @return BucketAddress Data source bucket address.
+                     * 获取<p>Data source bucket address.</p>
+                     * @return BucketAddress <p>Data source bucket address.</p>
                      * 
                      */
                     std::string GetBucketAddress() const;
 
                     /**
-                     * 设置Data source bucket address.
-                     * @param _bucketAddress Data source bucket address.
+                     * 设置<p>Data source bucket address.</p>
+                     * @param _bucketAddress <p>Data source bucket address.</p>
                      * 
                      */
                     void SetBucketAddress(const std::string& _bucketAddress);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool BucketAddressHasBeenSet() const;
 
                     /**
-                     * 获取Checklist address.
-                     * @return ListAddress Checklist address.
+                     * 获取<p>Inventory address.</p>
+                     * @return ListAddress <p>Inventory address.</p>
                      * 
                      */
                     std::string GetListAddress() const;
 
                     /**
-                     * 设置Checklist address.
-                     * @param _listAddress Checklist address.
+                     * 设置<p>Inventory address.</p>
+                     * @param _listAddress <p>Inventory address.</p>
                      * 
                      */
                     void SetListAddress(const std::string& _listAddress);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool ListAddressHasBeenSet() const;
 
                     /**
-                     * 获取File system instance name.
-                     * @return FsName File system instance name.
+                     * 获取<p>File system instance name</p>
+                     * @return FsName <p>File system instance name</p>
                      * 
                      */
                     std::string GetFsName() const;
 
                     /**
-                     * 设置File system instance name.
-                     * @param _fsName File system instance name.
+                     * 设置<p>File system instance name</p>
+                     * @param _fsName <p>File system instance name</p>
                      * 
                      */
                     void SetFsName(const std::string& _fsName);
@@ -236,15 +236,15 @@ namespace TencentCloud
                     bool FsNameHasBeenSet() const;
 
                     /**
-                     * 获取File system instance ID
-                     * @return FileSystemId File system instance ID
+                     * 获取<p>File system instance Id</p>
+                     * @return FileSystemId <p>File system instance Id</p>
                      * 
                      */
                     std::string GetFileSystemId() const;
 
                     /**
-                     * 设置File system instance ID
-                     * @param _fileSystemId File system instance ID
+                     * 设置<p>File system instance Id</p>
+                     * @param _fileSystemId <p>File system instance Id</p>
                      * 
                      */
                     void SetFileSystemId(const std::string& _fileSystemId);
@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool FileSystemIdHasBeenSet() const;
 
                     /**
-                     * 获取File system path
-                     * @return FsPath File system path
+                     * 获取<p>Directory path in the file system. It does not involve the actual mounted subdirectory or root directory, and does not need to be prefixed with /cfs/.</p>
+                     * @return FsPath <p>Directory path in the file system. It does not involve the actual mounted subdirectory or root directory, and does not need to be prefixed with /cfs/.</p>
                      * 
                      */
                     std::string GetFsPath() const;
 
                     /**
-                     * 设置File system path
-                     * @param _fsPath File system path
+                     * 设置<p>Directory path in the file system. It does not involve the actual mounted subdirectory or root directory, and does not need to be prefixed with /cfs/.</p>
+                     * @param _fsPath <p>Directory path in the file system. It does not involve the actual mounted subdirectory or root directory, and does not need to be prefixed with /cfs/.</p>
                      * 
                      */
                     void SetFsPath(const std::string& _fsPath);
@@ -278,15 +278,15 @@ namespace TencentCloud
                     bool FsPathHasBeenSet() const;
 
                     /**
-                     * 获取Overwrite policy for files with the same name. Valid values: `0` (retain the file with the latest modified time), `1` (overwrite); and `2` (not overwrite). Default value: `0`.
-                     * @return CoverType Overwrite policy for files with the same name. Valid values: `0` (retain the file with the latest modified time), `1` (overwrite); and `2` (not overwrite). Default value: `0`.
+                     * 获取<p>Overwrite policy for files with the same name during migration. Default value: 0. 0: The file with the latest modification time takes precedence; 1: Full overwrite; 2: No overwrite.</p>
+                     * @return CoverType <p>Overwrite policy for files with the same name during migration. Default value: 0. 0: The file with the latest modification time takes precedence; 1: Full overwrite; 2: No overwrite.</p>
                      * 
                      */
                     uint64_t GetCoverType() const;
 
                     /**
-                     * 设置Overwrite policy for files with the same name. Valid values: `0` (retain the file with the latest modified time), `1` (overwrite); and `2` (not overwrite). Default value: `0`.
-                     * @param _coverType Overwrite policy for files with the same name. Valid values: `0` (retain the file with the latest modified time), `1` (overwrite); and `2` (not overwrite). Default value: `0`.
+                     * 设置<p>Overwrite policy for files with the same name during migration. Default value: 0. 0: The file with the latest modification time takes precedence; 1: Full overwrite; 2: No overwrite.</p>
+                     * @param _coverType <p>Overwrite policy for files with the same name during migration. Default value: 0. 0: The file with the latest modification time takes precedence; 1: Full overwrite; 2: No overwrite.</p>
                      * 
                      */
                     void SetCoverType(const uint64_t& _coverType);
@@ -299,15 +299,15 @@ namespace TencentCloud
                     bool CoverTypeHasBeenSet() const;
 
                     /**
-                     * 获取Creation time
-                     * @return CreateTime Creation time
+                     * 获取<p>Creation time.</p>
+                     * @return CreateTime <p>Creation time.</p>
                      * 
                      */
                     int64_t GetCreateTime() const;
 
                     /**
-                     * 设置Creation time
-                     * @param _createTime Creation time
+                     * 设置<p>Creation time.</p>
+                     * @param _createTime <p>Creation time.</p>
                      * 
                      */
                     void SetCreateTime(const int64_t& _createTime);
@@ -320,15 +320,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取Completion/Termination time.
-                     * @return EndTime Completion/Termination time.
+                     * 获取<p>Completion/termination time.</p>
+                     * @return EndTime <p>Completion/termination time.</p>
                      * 
                      */
                     int64_t GetEndTime() const;
 
                     /**
-                     * 设置Completion/Termination time.
-                     * @param _endTime Completion/Termination time.
+                     * 设置<p>Completion/termination time.</p>
+                     * @param _endTime <p>Completion/termination time.</p>
                      * 
                      */
                     void SetEndTime(const int64_t& _endTime);
@@ -341,15 +341,15 @@ namespace TencentCloud
                     bool EndTimeHasBeenSet() const;
 
                     /**
-                     * 获取Migration status. 0: completed; 1: creating; 2: running; 3: terminating; 4: terminated; 5: creation failed; 6: running failure; 7: ending; 8: deleting; 9: waiting.
-                     * @return Status Migration status. 0: completed; 1: creating; 2: running; 3: terminating; 4: terminated; 5: creation failed; 6: running failure; 7: ending; 8: deleting; 9: waiting.
+                     * 获取<p>Migration status. 0: Completed; 1: Creating; 2: Running; 3: Terminating; 4: Terminated; 5: Failed to create; 6: Failed to run; 7: Ending; 8: Deleting; 9: Pending.</p>
+                     * @return Status <p>Migration status. 0: Completed; 1: Creating; 2: Running; 3: Terminating; 4: Terminated; 5: Failed to create; 6: Failed to run; 7: Ending; 8: Deleting; 9: Pending.</p>
                      * 
                      */
                     uint64_t GetStatus() const;
 
                     /**
-                     * 设置Migration status. 0: completed; 1: creating; 2: running; 3: terminating; 4: terminated; 5: creation failed; 6: running failure; 7: ending; 8: deleting; 9: waiting.
-                     * @param _status Migration status. 0: completed; 1: creating; 2: running; 3: terminating; 4: terminated; 5: creation failed; 6: running failure; 7: ending; 8: deleting; 9: waiting.
+                     * 设置<p>Migration status. 0: Completed; 1: Creating; 2: Running; 3: Terminating; 4: Terminated; 5: Failed to create; 6: Failed to run; 7: Ending; 8: Deleting; 9: Pending.</p>
+                     * @param _status <p>Migration status. 0: Completed; 1: Creating; 2: Running; 3: Terminating; 4: Terminated; 5: Failed to create; 6: Failed to run; 7: Ending; 8: Deleting; 9: Pending.</p>
                      * 
                      */
                     void SetStatus(const uint64_t& _status);
@@ -362,15 +362,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取Number of files.
-                     * @return FileTotalCount Number of files.
+                     * 获取<p>Number of files</p>
+                     * @return FileTotalCount <p>Number of files</p>
                      * 
                      */
                     uint64_t GetFileTotalCount() const;
 
                     /**
-                     * 设置Number of files.
-                     * @param _fileTotalCount Number of files.
+                     * 设置<p>Number of files</p>
+                     * @param _fileTotalCount <p>Number of files</p>
                      * 
                      */
                     void SetFileTotalCount(const uint64_t& _fileTotalCount);
@@ -383,15 +383,15 @@ namespace TencentCloud
                     bool FileTotalCountHasBeenSet() const;
 
                     /**
-                     * 获取Number of migrated files.
-                     * @return FileMigratedCount Number of migrated files.
+                     * 获取<p>Number of migrated files</p>
+                     * @return FileMigratedCount <p>Number of migrated files</p>
                      * 
                      */
                     uint64_t GetFileMigratedCount() const;
 
                     /**
-                     * 设置Number of migrated files.
-                     * @param _fileMigratedCount Number of migrated files.
+                     * 设置<p>Number of migrated files</p>
+                     * @param _fileMigratedCount <p>Number of migrated files</p>
                      * 
                      */
                     void SetFileMigratedCount(const uint64_t& _fileMigratedCount);
@@ -404,15 +404,15 @@ namespace TencentCloud
                     bool FileMigratedCountHasBeenSet() const;
 
                     /**
-                     * 获取Number of failed files in migration.
-                     * @return FileFailedCount Number of failed files in migration.
+                     * 获取<p>Number of files that failed to migrate</p>
+                     * @return FileFailedCount <p>Number of files that failed to migrate</p>
                      * 
                      */
                     uint64_t GetFileFailedCount() const;
 
                     /**
-                     * 设置Number of failed files in migration.
-                     * @param _fileFailedCount Number of failed files in migration.
+                     * 设置<p>Number of files that failed to migrate</p>
+                     * @param _fileFailedCount <p>Number of files that failed to migrate</p>
                      * 
                      */
                     void SetFileFailedCount(const uint64_t& _fileFailedCount);
@@ -425,15 +425,15 @@ namespace TencentCloud
                     bool FileFailedCountHasBeenSet() const;
 
                     /**
-                     * 获取File capacity, in Byte.
-                     * @return FileTotalSize File capacity, in Byte.
+                     * 获取<p>File size, in bytes</p>
+                     * @return FileTotalSize <p>File size, in bytes</p>
                      * 
                      */
                     int64_t GetFileTotalSize() const;
 
                     /**
-                     * 设置File capacity, in Byte.
-                     * @param _fileTotalSize File capacity, in Byte.
+                     * 设置<p>File size, in bytes</p>
+                     * @param _fileTotalSize <p>File size, in bytes</p>
                      * 
                      */
                     void SetFileTotalSize(const int64_t& _fileTotalSize);
@@ -446,15 +446,15 @@ namespace TencentCloud
                     bool FileTotalSizeHasBeenSet() const;
 
                     /**
-                     * 获取Migrated file capacity in Byte.
-                     * @return FileMigratedSize Migrated file capacity in Byte.
+                     * 获取<p>Capacity of migrated files, in bytes</p>
+                     * @return FileMigratedSize <p>Capacity of migrated files, in bytes</p>
                      * 
                      */
                     int64_t GetFileMigratedSize() const;
 
                     /**
-                     * 设置Migrated file capacity in Byte.
-                     * @param _fileMigratedSize Migrated file capacity in Byte.
+                     * 设置<p>Capacity of migrated files, in bytes</p>
+                     * @param _fileMigratedSize <p>Capacity of migrated files, in bytes</p>
                      * 
                      */
                     void SetFileMigratedSize(const int64_t& _fileMigratedSize);
@@ -467,15 +467,15 @@ namespace TencentCloud
                     bool FileMigratedSizeHasBeenSet() const;
 
                     /**
-                     * 获取Capacity of failed migration files, in Byte.
-                     * @return FileFailedSize Capacity of failed migration files, in Byte.
+                     * 获取<p>Capacity of files that failed to migrate, in bytes</p>
+                     * @return FileFailedSize <p>Capacity of files that failed to migrate, in bytes</p>
                      * 
                      */
                     int64_t GetFileFailedSize() const;
 
                     /**
-                     * 设置Capacity of failed migration files, in Byte.
-                     * @param _fileFailedSize Capacity of failed migration files, in Byte.
+                     * 设置<p>Capacity of files that failed to migrate, in bytes</p>
+                     * @param _fileFailedSize <p>Capacity of files that failed to migrate, in bytes</p>
                      * 
                      */
                     void SetFileFailedSize(const int64_t& _fileFailedSize);
@@ -488,15 +488,15 @@ namespace TencentCloud
                     bool FileFailedSizeHasBeenSet() const;
 
                     /**
-                     * 获取Total inventory.
-                     * @return FileTotalList Total inventory.
+                     * 获取<p>Full inventory.</p>
+                     * @return FileTotalList <p>Full inventory.</p>
                      * 
                      */
                     std::string GetFileTotalList() const;
 
                     /**
-                     * 设置Total inventory.
-                     * @param _fileTotalList Total inventory.
+                     * 设置<p>Full inventory.</p>
+                     * @param _fileTotalList <p>Full inventory.</p>
                      * 
                      */
                     void SetFileTotalList(const std::string& _fileTotalList);
@@ -509,15 +509,15 @@ namespace TencentCloud
                     bool FileTotalListHasBeenSet() const;
 
                     /**
-                     * 获取File list completed.
-                     * @return FileCompletedList File list completed.
+                     * 获取<p>List of completed files.</p>
+                     * @return FileCompletedList <p>List of completed files.</p>
                      * 
                      */
                     std::string GetFileCompletedList() const;
 
                     /**
-                     * 设置File list completed.
-                     * @param _fileCompletedList File list completed.
+                     * 设置<p>List of completed files.</p>
+                     * @param _fileCompletedList <p>List of completed files.</p>
                      * 
                      */
                     void SetFileCompletedList(const std::string& _fileCompletedList);
@@ -530,15 +530,15 @@ namespace TencentCloud
                     bool FileCompletedListHasBeenSet() const;
 
                     /**
-                     * 获取Failed file list.
-                     * @return FileFailedList Failed file list.
+                     * 获取<p>List of failed files.</p>
+                     * @return FileFailedList <p>List of failed files.</p>
                      * 
                      */
                     std::string GetFileFailedList() const;
 
                     /**
-                     * 设置Failed file list.
-                     * @param _fileFailedList Failed file list.
+                     * 设置<p>List of failed files.</p>
+                     * @param _fileFailedList <p>List of failed files.</p>
                      * 
                      */
                     void SetFileFailedList(const std::string& _fileFailedList);
@@ -551,15 +551,15 @@ namespace TencentCloud
                     bool FileFailedListHasBeenSet() const;
 
                     /**
-                     * 获取Source bucket path.
-                     * @return BucketPath Source bucket path.
+                     * 获取<p>Source bucket path</p>
+                     * @return BucketPath <p>Source bucket path</p>
                      * 
                      */
                     std::string GetBucketPath() const;
 
                     /**
-                     * 设置Source bucket path.
-                     * @param _bucketPath Source bucket path.
+                     * 设置<p>Source bucket path</p>
+                     * @param _bucketPath <p>Source bucket path</p>
                      * 
                      */
                     void SetBucketPath(const std::string& _bucketPath);
@@ -572,15 +572,15 @@ namespace TencentCloud
                     bool BucketPathHasBeenSet() const;
 
                     /**
-                     * 获取Migration direction. valid values: 0 (cos migration to file system), 1 (file system migration to cos). default is 0.
-                     * @return Direction Migration direction. valid values: 0 (cos migration to file system), 1 (file system migration to cos). default is 0.
+                     * 获取<p>Migration direction. 0: From COS to a file system; 1: From a file system to COS. Default value: 0.</p>
+                     * @return Direction <p>Migration direction. 0: From COS to a file system; 1: From a file system to COS. Default value: 0.</p>
                      * 
                      */
                     uint64_t GetDirection() const;
 
                     /**
-                     * 设置Migration direction. valid values: 0 (cos migration to file system), 1 (file system migration to cos). default is 0.
-                     * @param _direction Migration direction. valid values: 0 (cos migration to file system), 1 (file system migration to cos). default is 0.
+                     * 设置<p>Migration direction. 0: From COS to a file system; 1: From a file system to COS. Default value: 0.</p>
+                     * @param _direction <p>Migration direction. 0: From COS to a file system; 1: From a file system to COS. Default value: 0.</p>
                      * 
                      */
                     void SetDirection(const uint64_t& _direction);
@@ -592,163 +592,190 @@ namespace TencentCloud
                      */
                     bool DirectionHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Data source service provider.</p><p>Valid values:</p><ul><li>COS: Tencent Cloud COS</li><li>OSS: Alibaba Cloud OSS</li><li>OBS: Huawei Cloud OBS</li><li>BOS: Baidu Cloud BOS</li><li>TOS: Volcano Engine TOS</li></ul>
+                     * @return SrcService <p>Data source service provider.</p><p>Valid values:</p><ul><li>COS: Tencent Cloud COS</li><li>OSS: Alibaba Cloud OSS</li><li>OBS: Huawei Cloud OBS</li><li>BOS: Baidu Cloud BOS</li><li>TOS: Volcano Engine TOS</li></ul>
+                     * 
+                     */
+                    std::string GetSrcService() const;
+
+                    /**
+                     * 设置<p>Data source service provider.</p><p>Valid values:</p><ul><li>COS: Tencent Cloud COS</li><li>OSS: Alibaba Cloud OSS</li><li>OBS: Huawei Cloud OBS</li><li>BOS: Baidu Cloud BOS</li><li>TOS: Volcano Engine TOS</li></ul>
+                     * @param _srcService <p>Data source service provider.</p><p>Valid values:</p><ul><li>COS: Tencent Cloud COS</li><li>OSS: Alibaba Cloud OSS</li><li>OBS: Huawei Cloud OBS</li><li>BOS: Baidu Cloud BOS</li><li>TOS: Volcano Engine TOS</li></ul>
+                     * 
+                     */
+                    void SetSrcService(const std::string& _srcService);
+
+                    /**
+                     * 判断参数 SrcService 是否已赋值
+                     * @return SrcService 是否已赋值
+                     * 
+                     */
+                    bool SrcServiceHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Migration task name
+                     * <p>Migration task name.</p>
                      */
                     std::string m_taskName;
                     bool m_taskNameHasBeenSet;
 
                     /**
-                     * Migration task ID
+                     * <p>Migration task ID.</p>
                      */
                     std::string m_taskId;
                     bool m_taskIdHasBeenSet;
 
                     /**
-                     * Migration type. Valid values: `0` (bucket) and `1` (list). Default value: `0`.
+                     * <p>Migration mode flag. Default value: 0. 0: Bucket migration; 1: Inventory migration.</p>
                      */
                     uint64_t m_migrationType;
                     bool m_migrationTypeHasBeenSet;
 
                     /**
-                     * Migration mode. Default value: `0` (full migration).
+                     * <p>Migration mode. Default value: 0. 0: Full migration.</p>
                      */
                     uint64_t m_migrationMode;
                     bool m_migrationModeHasBeenSet;
 
                     /**
-                     * Data source bucket name.
+                     * <p>Data source bucket name.</p>
                      */
                     std::string m_bucketName;
                     bool m_bucketNameHasBeenSet;
 
                     /**
-                     * Source bucket region.
+                     * <p>Region of the data source bucket.</p>
                      */
                     std::string m_bucketRegion;
                     bool m_bucketRegionHasBeenSet;
 
                     /**
-                     * Data source bucket address.
+                     * <p>Data source bucket address.</p>
                      */
                     std::string m_bucketAddress;
                     bool m_bucketAddressHasBeenSet;
 
                     /**
-                     * Checklist address.
+                     * <p>Inventory address.</p>
                      */
                     std::string m_listAddress;
                     bool m_listAddressHasBeenSet;
 
                     /**
-                     * File system instance name.
+                     * <p>File system instance name</p>
                      */
                     std::string m_fsName;
                     bool m_fsNameHasBeenSet;
 
                     /**
-                     * File system instance ID
+                     * <p>File system instance Id</p>
                      */
                     std::string m_fileSystemId;
                     bool m_fileSystemIdHasBeenSet;
 
                     /**
-                     * File system path
+                     * <p>Directory path in the file system. It does not involve the actual mounted subdirectory or root directory, and does not need to be prefixed with /cfs/.</p>
                      */
                     std::string m_fsPath;
                     bool m_fsPathHasBeenSet;
 
                     /**
-                     * Overwrite policy for files with the same name. Valid values: `0` (retain the file with the latest modified time), `1` (overwrite); and `2` (not overwrite). Default value: `0`.
+                     * <p>Overwrite policy for files with the same name during migration. Default value: 0. 0: The file with the latest modification time takes precedence; 1: Full overwrite; 2: No overwrite.</p>
                      */
                     uint64_t m_coverType;
                     bool m_coverTypeHasBeenSet;
 
                     /**
-                     * Creation time
+                     * <p>Creation time.</p>
                      */
                     int64_t m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * Completion/Termination time.
+                     * <p>Completion/termination time.</p>
                      */
                     int64_t m_endTime;
                     bool m_endTimeHasBeenSet;
 
                     /**
-                     * Migration status. 0: completed; 1: creating; 2: running; 3: terminating; 4: terminated; 5: creation failed; 6: running failure; 7: ending; 8: deleting; 9: waiting.
+                     * <p>Migration status. 0: Completed; 1: Creating; 2: Running; 3: Terminating; 4: Terminated; 5: Failed to create; 6: Failed to run; 7: Ending; 8: Deleting; 9: Pending.</p>
                      */
                     uint64_t m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * Number of files.
+                     * <p>Number of files</p>
                      */
                     uint64_t m_fileTotalCount;
                     bool m_fileTotalCountHasBeenSet;
 
                     /**
-                     * Number of migrated files.
+                     * <p>Number of migrated files</p>
                      */
                     uint64_t m_fileMigratedCount;
                     bool m_fileMigratedCountHasBeenSet;
 
                     /**
-                     * Number of failed files in migration.
+                     * <p>Number of files that failed to migrate</p>
                      */
                     uint64_t m_fileFailedCount;
                     bool m_fileFailedCountHasBeenSet;
 
                     /**
-                     * File capacity, in Byte.
+                     * <p>File size, in bytes</p>
                      */
                     int64_t m_fileTotalSize;
                     bool m_fileTotalSizeHasBeenSet;
 
                     /**
-                     * Migrated file capacity in Byte.
+                     * <p>Capacity of migrated files, in bytes</p>
                      */
                     int64_t m_fileMigratedSize;
                     bool m_fileMigratedSizeHasBeenSet;
 
                     /**
-                     * Capacity of failed migration files, in Byte.
+                     * <p>Capacity of files that failed to migrate, in bytes</p>
                      */
                     int64_t m_fileFailedSize;
                     bool m_fileFailedSizeHasBeenSet;
 
                     /**
-                     * Total inventory.
+                     * <p>Full inventory.</p>
                      */
                     std::string m_fileTotalList;
                     bool m_fileTotalListHasBeenSet;
 
                     /**
-                     * File list completed.
+                     * <p>List of completed files.</p>
                      */
                     std::string m_fileCompletedList;
                     bool m_fileCompletedListHasBeenSet;
 
                     /**
-                     * Failed file list.
+                     * <p>List of failed files.</p>
                      */
                     std::string m_fileFailedList;
                     bool m_fileFailedListHasBeenSet;
 
                     /**
-                     * Source bucket path.
+                     * <p>Source bucket path</p>
                      */
                     std::string m_bucketPath;
                     bool m_bucketPathHasBeenSet;
 
                     /**
-                     * Migration direction. valid values: 0 (cos migration to file system), 1 (file system migration to cos). default is 0.
+                     * <p>Migration direction. 0: From COS to a file system; 1: From a file system to COS. Default value: 0.</p>
                      */
                     uint64_t m_direction;
                     bool m_directionHasBeenSet;
+
+                    /**
+                     * <p>Data source service provider.</p><p>Valid values:</p><ul><li>COS: Tencent Cloud COS</li><li>OSS: Alibaba Cloud OSS</li><li>OBS: Huawei Cloud OBS</li><li>BOS: Baidu Cloud BOS</li><li>TOS: Volcano Engine TOS</li></ul>
+                     */
+                    std::string m_srcService;
+                    bool m_srcServiceHasBeenSet;
 
                 };
             }

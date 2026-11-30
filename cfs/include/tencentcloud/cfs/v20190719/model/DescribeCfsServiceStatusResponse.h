@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Current status of the CFS service for this user. Valid values: none (not activated), creating (activating), created (activated)
-                     * @return CfsServiceStatus Current status of the CFS service for this user. Valid values: none (not activated), creating (activating), created (activated)
+                     * 获取The current status of the user's CFS service. "none" indicates Not Activated; "creating" indicates Being Activated; "created" indicates Activated.
+                     * @return CfsServiceStatus The current status of the user's CFS service. "none" indicates Not Activated; "creating" indicates Being Activated; "created" indicates Activated.
                      * 
                      */
                     std::string GetCfsServiceStatus() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Current status of the CFS service for this user. Valid values: none (not activated), creating (activating), created (activated)
+                     * The current status of the user's CFS service. "none" indicates Not Activated; "creating" indicates Being Activated; "created" indicates Activated.
                      */
                     std::string m_cfsServiceStatus;
                     bool m_cfsServiceStatusHasBeenSet;

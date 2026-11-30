@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool ClientListHasBeenSet() const;
 
                     /**
-                     * 获取Total number of file systems.
-                     * @return TotalCount Total number of file systems.
+                     * 获取Total number of file systems
+                     * @return TotalCount Total number of file systems
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -81,7 +81,7 @@ namespace TencentCloud
                     bool m_clientListHasBeenSet;
 
                     /**
-                     * Total number of file systems.
+                     * Total number of file systems
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;

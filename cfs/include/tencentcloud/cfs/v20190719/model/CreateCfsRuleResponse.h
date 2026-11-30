@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool RuleIdHasBeenSet() const;
 
                     /**
-                     * 获取Permission group ID
-                     * @return PGroupId Permission group ID
+                     * 获取Permission Group ID
+                     * @return PGroupId Permission Group ID
                      * 
                      */
                     std::string GetPGroupId() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool AuthClientIpHasBeenSet() const;
 
                     /**
-                     * 获取Read & write permissions
-                     * @return RWPermission Read & write permissions
+                     * 获取Read-write permission
+                     * @return RWPermission Read-write permission
                      * 
                      */
                     std::string GetRWPermission() const;
@@ -136,7 +136,7 @@ namespace TencentCloud
                     bool m_ruleIdHasBeenSet;
 
                     /**
-                     * Permission group ID
+                     * Permission Group ID
                      */
                     std::string m_pGroupId;
                     bool m_pGroupIdHasBeenSet;
@@ -148,7 +148,7 @@ namespace TencentCloud
                     bool m_authClientIpHasBeenSet;
 
                     /**
-                     * Read & write permissions
+                     * Read-write permission
                      */
                     std::string m_rWPermission;
                     bool m_rWPermissionHasBeenSet;

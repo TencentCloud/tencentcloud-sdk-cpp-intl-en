@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
-                     * @return FileSystemId File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+                     * 获取File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+                     * @return FileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
                      * 
                      */
                     std::string GetFileSystemId() const;
 
                     /**
-                     * 设置File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
-                     * @param _fileSystemId File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+                     * 设置File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+                     * @param _fileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
                      * 
                      */
                     void SetFileSystemId(const std::string& _fileSystemId);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool FileSystemIdHasBeenSet() const;
 
                     /**
-                     * 获取Snapshot ID.
-                     * @return SnapshotId Snapshot ID.
+                     * 获取Snapshot ID
+                     * @return SnapshotId Snapshot ID
                      * 
                      */
                     std::string GetSnapshotId() const;
 
                     /**
-                     * 设置Snapshot ID.
-                     * @param _snapshotId Snapshot ID.
+                     * 设置Snapshot ID
+                     * @param _snapshotId Snapshot ID
                      * 
                      */
                     void SetSnapshotId(const std::string& _snapshotId);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool SnapshotIdHasBeenSet() const;
 
                     /**
-                     * 获取Paging start position, defaults to 0.
-                     * @return Offset Paging start position, defaults to 0.
+                     * 获取Pagination offset. Default value: 0.
+                     * @return Offset Pagination offset. Default value: 0.
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置Paging start position, defaults to 0.
-                     * @param _offset Paging start position, defaults to 0.
+                     * 设置Pagination offset. Default value: 0.
+                     * @param _offset Pagination offset. Default value: 0.
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取Page length. default value 20.
-                     * @return Limit Page length. default value 20.
+                     * 获取Page size. Default value: 20.
+                     * @return Limit Page size. Default value: 20.
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置Page length. default value 20.
-                     * @param _limit Page length. default value 20.
+                     * 设置Page size. Default value: 20.
+                     * @param _limit Page size. Default value: 20.
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -128,43 +128,43 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取Filter criteria
-SnapshotId - Array of String - required: no - (filter condition) filter by snapshot ID.
-<br>SnapshotName - Array of String - required: no - (filter condition) filter by snapshot name.
-<br>FileSystemId - Array of String - required: no - (filter condition) filter by file system ID.
-<br>FsName - Array of String - required: no - (filtering conditions) filters file system names.
-<br>Status - Array of String - required: no - (filter criteria) filter by snapshot Status. Status classification: creating: under creation | available: running | deleting: deleting | rollbacking_new: being created for new file system | create-failed: creation failed.
-<br>tag-key - Array of String - required: no - (filter condition) filter by tag key.
-<br>tag:tag-key - Array of String - required: no - (filter condition) filter by tag key-value pair. replace tag-key with a specific tag key.
-                     * @return Filters Filter criteria
-SnapshotId - Array of String - required: no - (filter condition) filter by snapshot ID.
-<br>SnapshotName - Array of String - required: no - (filter condition) filter by snapshot name.
-<br>FileSystemId - Array of String - required: no - (filter condition) filter by file system ID.
-<br>FsName - Array of String - required: no - (filtering conditions) filters file system names.
-<br>Status - Array of String - required: no - (filter criteria) filter by snapshot Status. Status classification: creating: under creation | available: running | deleting: deleting | rollbacking_new: being created for new file system | create-failed: creation failed.
-<br>tag-key - Array of String - required: no - (filter condition) filter by tag key.
-<br>tag:tag-key - Array of String - required: no - (filter condition) filter by tag key-value pair. replace tag-key with a specific tag key.
+                     * 获取Filter criteria.
+<br>SnapshotId - Array of String - optional - (Filter criteria) Filters by snapshot ID.
+<br>SnapshotName - Array of String - optional - (Filter criteria) Filters by snapshot name.
+<br>FileSystemId - Array of String - optional - (Filter criteria) Filters by file system ID.
+<br>FsName - Array of String - optional - (Filter criteria) Filters by file system name.
+<br>Status - Array of String - optional - (Filter criteria) Filters by snapshot status. Status categories: creating: Creating | available: Running | deleting: Deleting | rollbacking_new: Creating a new file system from the snapshot | create-failed: Failed to create.
+<br>tag-key - Array of String - optional - (Filter criteria) Filters by tag key.
+<br>tag:tag-key - Array of String - optional - (Filter criteria) Filters by tag key-value pair. Replace tag-key with the actual tag key.
+                     * @return Filters Filter criteria.
+<br>SnapshotId - Array of String - optional - (Filter criteria) Filters by snapshot ID.
+<br>SnapshotName - Array of String - optional - (Filter criteria) Filters by snapshot name.
+<br>FileSystemId - Array of String - optional - (Filter criteria) Filters by file system ID.
+<br>FsName - Array of String - optional - (Filter criteria) Filters by file system name.
+<br>Status - Array of String - optional - (Filter criteria) Filters by snapshot status. Status categories: creating: Creating | available: Running | deleting: Deleting | rollbacking_new: Creating a new file system from the snapshot | create-failed: Failed to create.
+<br>tag-key - Array of String - optional - (Filter criteria) Filters by tag key.
+<br>tag:tag-key - Array of String - optional - (Filter criteria) Filters by tag key-value pair. Replace tag-key with the actual tag key.
                      * 
                      */
                     std::vector<Filter> GetFilters() const;
 
                     /**
-                     * 设置Filter criteria
-SnapshotId - Array of String - required: no - (filter condition) filter by snapshot ID.
-<br>SnapshotName - Array of String - required: no - (filter condition) filter by snapshot name.
-<br>FileSystemId - Array of String - required: no - (filter condition) filter by file system ID.
-<br>FsName - Array of String - required: no - (filtering conditions) filters file system names.
-<br>Status - Array of String - required: no - (filter criteria) filter by snapshot Status. Status classification: creating: under creation | available: running | deleting: deleting | rollbacking_new: being created for new file system | create-failed: creation failed.
-<br>tag-key - Array of String - required: no - (filter condition) filter by tag key.
-<br>tag:tag-key - Array of String - required: no - (filter condition) filter by tag key-value pair. replace tag-key with a specific tag key.
-                     * @param _filters Filter criteria
-SnapshotId - Array of String - required: no - (filter condition) filter by snapshot ID.
-<br>SnapshotName - Array of String - required: no - (filter condition) filter by snapshot name.
-<br>FileSystemId - Array of String - required: no - (filter condition) filter by file system ID.
-<br>FsName - Array of String - required: no - (filtering conditions) filters file system names.
-<br>Status - Array of String - required: no - (filter criteria) filter by snapshot Status. Status classification: creating: under creation | available: running | deleting: deleting | rollbacking_new: being created for new file system | create-failed: creation failed.
-<br>tag-key - Array of String - required: no - (filter condition) filter by tag key.
-<br>tag:tag-key - Array of String - required: no - (filter condition) filter by tag key-value pair. replace tag-key with a specific tag key.
+                     * 设置Filter criteria.
+<br>SnapshotId - Array of String - optional - (Filter criteria) Filters by snapshot ID.
+<br>SnapshotName - Array of String - optional - (Filter criteria) Filters by snapshot name.
+<br>FileSystemId - Array of String - optional - (Filter criteria) Filters by file system ID.
+<br>FsName - Array of String - optional - (Filter criteria) Filters by file system name.
+<br>Status - Array of String - optional - (Filter criteria) Filters by snapshot status. Status categories: creating: Creating | available: Running | deleting: Deleting | rollbacking_new: Creating a new file system from the snapshot | create-failed: Failed to create.
+<br>tag-key - Array of String - optional - (Filter criteria) Filters by tag key.
+<br>tag:tag-key - Array of String - optional - (Filter criteria) Filters by tag key-value pair. Replace tag-key with the actual tag key.
+                     * @param _filters Filter criteria.
+<br>SnapshotId - Array of String - optional - (Filter criteria) Filters by snapshot ID.
+<br>SnapshotName - Array of String - optional - (Filter criteria) Filters by snapshot name.
+<br>FileSystemId - Array of String - optional - (Filter criteria) Filters by file system ID.
+<br>FsName - Array of String - optional - (Filter criteria) Filters by file system name.
+<br>Status - Array of String - optional - (Filter criteria) Filters by snapshot status. Status categories: creating: Creating | available: Running | deleting: Deleting | rollbacking_new: Creating a new file system from the snapshot | create-failed: Failed to create.
+<br>tag-key - Array of String - optional - (Filter criteria) Filters by tag key.
+<br>tag:tag-key - Array of String - optional - (Filter criteria) Filters by tag key-value pair. Replace tag-key with the actual tag key.
                      * 
                      */
                     void SetFilters(const std::vector<Filter>& _filters);
@@ -177,15 +177,15 @@ SnapshotId - Array of String - required: no - (filter condition) filter by snaps
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取Sort by creation time to obtain value.
-                     * @return OrderField Sort by creation time to obtain value.
+                     * 获取Sort by creation time.
+                     * @return OrderField Sort by creation time.
                      * 
                      */
                     std::string GetOrderField() const;
 
                     /**
-                     * 设置Sort by creation time to obtain value.
-                     * @param _orderField Sort by creation time to obtain value.
+                     * 设置Sort by creation time.
+                     * @param _orderField Sort by creation time.
                      * 
                      */
                     void SetOrderField(const std::string& _orderField);
@@ -198,15 +198,15 @@ SnapshotId - Array of String - required: no - (filter condition) filter by snaps
                     bool OrderFieldHasBeenSet() const;
 
                     /**
-                     * 获取Sorting order; ascending or descending order.
-                     * @return Order Sorting order; ascending or descending order.
+                     * 获取Sort order: ascending or descending.
+                     * @return Order Sort order: ascending or descending.
                      * 
                      */
                     std::string GetOrder() const;
 
                     /**
-                     * 设置Sorting order; ascending or descending order.
-                     * @param _order Sorting order; ascending or descending order.
+                     * 设置Sort order: ascending or descending.
+                     * @param _order Sort order: ascending or descending.
                      * 
                      */
                     void SetOrder(const std::string& _order);
@@ -221,50 +221,50 @@ SnapshotId - Array of String - required: no - (filter condition) filter by snaps
                 private:
 
                     /**
-                     * File system ID, which can be obtained by querying the file system through the [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1) api.
+                     * File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
                      */
                     std::string m_fileSystemId;
                     bool m_fileSystemIdHasBeenSet;
 
                     /**
-                     * Snapshot ID.
+                     * Snapshot ID
                      */
                     std::string m_snapshotId;
                     bool m_snapshotIdHasBeenSet;
 
                     /**
-                     * Paging start position, defaults to 0.
+                     * Pagination offset. Default value: 0.
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * Page length. default value 20.
+                     * Page size. Default value: 20.
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * Filter criteria
-SnapshotId - Array of String - required: no - (filter condition) filter by snapshot ID.
-<br>SnapshotName - Array of String - required: no - (filter condition) filter by snapshot name.
-<br>FileSystemId - Array of String - required: no - (filter condition) filter by file system ID.
-<br>FsName - Array of String - required: no - (filtering conditions) filters file system names.
-<br>Status - Array of String - required: no - (filter criteria) filter by snapshot Status. Status classification: creating: under creation | available: running | deleting: deleting | rollbacking_new: being created for new file system | create-failed: creation failed.
-<br>tag-key - Array of String - required: no - (filter condition) filter by tag key.
-<br>tag:tag-key - Array of String - required: no - (filter condition) filter by tag key-value pair. replace tag-key with a specific tag key.
+                     * Filter criteria.
+<br>SnapshotId - Array of String - optional - (Filter criteria) Filters by snapshot ID.
+<br>SnapshotName - Array of String - optional - (Filter criteria) Filters by snapshot name.
+<br>FileSystemId - Array of String - optional - (Filter criteria) Filters by file system ID.
+<br>FsName - Array of String - optional - (Filter criteria) Filters by file system name.
+<br>Status - Array of String - optional - (Filter criteria) Filters by snapshot status. Status categories: creating: Creating | available: Running | deleting: Deleting | rollbacking_new: Creating a new file system from the snapshot | create-failed: Failed to create.
+<br>tag-key - Array of String - optional - (Filter criteria) Filters by tag key.
+<br>tag:tag-key - Array of String - optional - (Filter criteria) Filters by tag key-value pair. Replace tag-key with the actual tag key.
                      */
                     std::vector<Filter> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * Sort by creation time to obtain value.
+                     * Sort by creation time.
                      */
                     std::string m_orderField;
                     bool m_orderFieldHasBeenSet;
 
                     /**
-                     * Sorting order; ascending or descending order.
+                     * Sort order: ascending or descending.
                      */
                     std::string m_order;
                     bool m_orderHasBeenSet;

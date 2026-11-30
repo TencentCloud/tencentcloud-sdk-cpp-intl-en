@@ -29,6 +29,8 @@
 #include <tencentcloud/ssm/v20190923/model/CreateSSHKeyPairSecretResponse.h>
 #include <tencentcloud/ssm/v20190923/model/CreateSecretRequest.h>
 #include <tencentcloud/ssm/v20190923/model/CreateSecretResponse.h>
+#include <tencentcloud/ssm/v20190923/model/CreateServiceRequest.h>
+#include <tencentcloud/ssm/v20190923/model/CreateServiceResponse.h>
 #include <tencentcloud/ssm/v20190923/model/DeleteSecretRequest.h>
 #include <tencentcloud/ssm/v20190923/model/DeleteSecretResponse.h>
 #include <tencentcloud/ssm/v20190923/model/DeleteSecretVersionRequest.h>
@@ -94,6 +96,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateSecretResponse> CreateSecretOutcome;
                 typedef std::future<CreateSecretOutcome> CreateSecretOutcomeCallable;
                 typedef std::function<void(const SsmClient*, const Model::CreateSecretRequest&, CreateSecretOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateSecretAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateServiceResponse> CreateServiceOutcome;
+                typedef std::future<CreateServiceOutcome> CreateServiceOutcomeCallable;
+                typedef std::function<void(const SsmClient*, const Model::CreateServiceRequest&, CreateServiceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateServiceAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteSecretResponse> DeleteSecretOutcome;
                 typedef std::future<DeleteSecretOutcome> DeleteSecretOutcomeCallable;
                 typedef std::function<void(const SsmClient*, const Model::DeleteSecretRequest&, DeleteSecretOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteSecretAsyncHandler;
@@ -161,7 +166,7 @@ namespace TencentCloud
 
 
                 /**
-                 *This API is used to create a Tencent Cloud service credential.
+                 *This API is used to create a cloud product secret.
                  * @param req CreateProductSecretRequest
                  * @return CreateProductSecretOutcome
                  */
@@ -170,7 +175,7 @@ namespace TencentCloud
                 CreateProductSecretOutcomeCallable CreateProductSecretCallable(const Model::CreateProductSecretRequest& request);
 
                 /**
-                 *This API is used to create a secret that hosts SSH keys.
+                 *This API is used to create a secret for hosting an SSH key pair.
                  * @param req CreateSSHKeyPairSecretRequest
                  * @return CreateSSHKeyPairSecretOutcome
                  */
@@ -179,7 +184,7 @@ namespace TencentCloud
                 CreateSSHKeyPairSecretOutcomeCallable CreateSSHKeyPairSecretCallable(const Model::CreateSSHKeyPairSecretRequest& request);
 
                 /**
-                 *This API is used to create a KMS-encrypted Secret. You can create and store up to 1,000 Secrets in each region.
+                 *This API is used to create a new secret encrypted and protected by KMS. You can create up to 1,000 secrets in each Region.
                  * @param req CreateSecretRequest
                  * @return CreateSecretOutcome
                  */
@@ -188,7 +193,16 @@ namespace TencentCloud
                 CreateSecretOutcomeCallable CreateSecretCallable(const Model::CreateSecretRequest& request);
 
                 /**
-                 *This API is used to delete a Secret. You can set whether to delete the Secret immediately or on schedule using the `RecoveryWindowInDays` parameter. For a Secret to be deleted on schedule, its status will be `PendingDelete` before the scheduled deletion time. You can use `RestoreSecret` to restore a deleted Secret during this time. A deleted Secret will not be restorable after the scheduled deletion time. A Secret can only be deleted after being disabled using `DisableSecret`.
+                 *This API is used to activate the ssm service.
+                 * @param req CreateServiceRequest
+                 * @return CreateServiceOutcome
+                 */
+                CreateServiceOutcome CreateService(const Model::CreateServiceRequest &request);
+                void CreateServiceAsync(const Model::CreateServiceRequest& request, const CreateServiceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateServiceOutcomeCallable CreateServiceCallable(const Model::CreateServiceRequest& request);
+
+                /**
+                 *This API is used to delete the specified secret. You can use the RecoveryWindowInDays parameter to specify immediate deletion or scheduled deletion. For a secret scheduled for deletion, its status will be PendingDelete before the deletion date arrives, and it can be restored by calling RestoreSecret. After the specified deletion date, it will be permanently deleted. You must first disable the secret by calling DisableSecret before you can delete it (or schedule its deletion).
                  * @param req DeleteSecretRequest
                  * @return DeleteSecretOutcome
                  */
@@ -197,8 +211,7 @@ namespace TencentCloud
                 DeleteSecretOutcomeCallable DeleteSecretCallable(const Model::DeleteSecretRequest& request);
 
                 /**
-                 *This API is used to directly delete a single credential version under the specified credential. The deletion takes effect immediately, and the credential version in all status can be deleted.
-This API is only applicable to user-defined credentials but not Tencent Cloud service credentials.
+                 *This API is used to delete a specified custom secret version. The deletion takes effect immediately. A version bound to the Stage_Current label cannot be deleted. Migrate the label to another version through UpdateSecret first.
                  * @param req DeleteSecretVersionRequest
                  * @return DeleteSecretVersionOutcome
                  */
@@ -216,8 +229,8 @@ This API is only applicable to user-defined credentials but not Tencent Cloud se
                 DescribeAsyncRequestInfoOutcomeCallable DescribeAsyncRequestInfoCallable(const Model::DescribeAsyncRequestInfoRequest& request);
 
                 /**
-                 *This API is used to query the details of a credential rotation policy.
-This API is only applicable to Tencent Cloud service credentials.
+                 *This API is used to query the details of a secret rotation policy.
+This API is only applicable to cloud product secrets.
                  * @param req DescribeRotationDetailRequest
                  * @return DescribeRotationDetailOutcome
                  */
@@ -226,8 +239,8 @@ This API is only applicable to Tencent Cloud service credentials.
                 DescribeRotationDetailOutcomeCallable DescribeRotationDetailCallable(const Model::DescribeRotationDetailRequest& request);
 
                 /**
-                 *This API is used to query the historical versions of a rotated credential.
-This API is only applicable to Tencent Cloud service credentials.
+                 *This API is used to query the rotation history versions of a secret.
+This API is only applicable to cloud product secrets.
                  * @param req DescribeRotationHistoryRequest
                  * @return DescribeRotationHistoryOutcome
                  */
@@ -236,7 +249,7 @@ This API is only applicable to Tencent Cloud service credentials.
                 DescribeRotationHistoryOutcomeCallable DescribeRotationHistoryCallable(const Model::DescribeRotationHistoryRequest& request);
 
                 /**
-                 *This API is used to obtain the detailed attribute information of a Secret.
+                 *This API is used to obtain the detailed attribute information of a credential.
                  * @param req DescribeSecretRequest
                  * @return DescribeSecretOutcome
                  */
@@ -245,7 +258,7 @@ This API is only applicable to Tencent Cloud service credentials.
                 DescribeSecretOutcomeCallable DescribeSecretCallable(const Model::DescribeSecretRequest& request);
 
                 /**
-                 *This API is used to query the list of supported Tencent Cloud services.
+                 *This API is used to query the list of supported cloud products.
                  * @param req DescribeSupportedProductsRequest
                  * @return DescribeSupportedProductsOutcome
                  */
@@ -254,7 +267,7 @@ This API is only applicable to Tencent Cloud service credentials.
                 DescribeSupportedProductsOutcomeCallable DescribeSupportedProductsCallable(const Model::DescribeSupportedProductsRequest& request);
 
                 /**
-                 *This API is used to disable a Secret and will change its status to `Disabled`. The plaintext of a disabled Secret cannot be obtained through APIs.
+                 *This API is used to disable a specified secret. After being disabled, the secret status is Disabled, and its plaintext cannot be obtained through the API.
                  * @param req DisableSecretRequest
                  * @return DisableSecretOutcome
                  */
@@ -263,7 +276,7 @@ This API is only applicable to Tencent Cloud service credentials.
                 DisableSecretOutcomeCallable DisableSecretCallable(const Model::DisableSecretRequest& request);
 
                 /**
-                 *This API is used to enable a Secret and will change its status to `Enabled`. You can call the `GetSecretValue` API to obtain the plaintext of this Secret. Secrets in `PendingDelete` status can only be enabled after being restored by using `RestoreSecret`.
+                 *This API is used to enable a secret and set its status to Enabled. You can obtain the plaintext of the secret by calling the GetSecretValue API. A secret in the PendingDelete state cannot be enabled directly. You need to restore it by calling the RestoreSecret API before enabling it.
                  * @param req EnableSecretRequest
                  * @return EnableSecretOutcome
                  */
@@ -272,7 +285,7 @@ This API is only applicable to Tencent Cloud service credentials.
                 EnableSecretOutcomeCallable EnableSecretCallable(const Model::EnableSecretRequest& request);
 
                 /**
-                 *This API is used to obtain the list of regions displayed on Console.
+                 *Obtaining the List of Regions Displayed in the Console
                  * @param req GetRegionsRequest
                  * @return GetRegionsOutcome
                  */
@@ -281,7 +294,7 @@ This API is only applicable to Tencent Cloud service credentials.
                 GetRegionsOutcomeCallable GetRegionsCallable(const Model::GetRegionsRequest& request);
 
                 /**
-                 *This API is used to obtain the plaintext value of the SSH key secret.
+                 *This API is used to obtain the plaintext information of an SSH key pair credential.
                  * @param req GetSSHKeyPairValueRequest
                  * @return GetSSHKeyPairValueOutcome
                  */
@@ -290,8 +303,8 @@ This API is only applicable to Tencent Cloud service credentials.
                 GetSSHKeyPairValueOutcomeCallable GetSSHKeyPairValueCallable(const Model::GetSSHKeyPairValueRequest& request);
 
                 /**
-                 *For user-defined credentials, this API is used to get the plaintext information of a credential by specifying the credential name and version.
-For Tencent Cloud service credentials such as MySQL credentials, this API is used to get the plaintext information of a previously rotated credential by specifying the credential name and historical version number. If you want to get the plaintext of the credential version currently in use, you need to specify the version number as `SSM_Current`.
+                 *For a user-defined secret, this API is used to obtain the plaintext information of the secret by specifying the secret name and version.
+For a cloud product secret such as a Mysql secret, this API is used to obtain the plaintext information of a historical rotated secret by specifying the secret name and historical version number. To obtain the plaintext of the secret version currently in use, set the version number to SSM_Current.
                  * @param req GetSecretValueRequest
                  * @return GetSecretValueOutcome
                  */
@@ -300,7 +313,7 @@ For Tencent Cloud service credentials such as MySQL credentials, this API is use
                 GetSecretValueOutcomeCallable GetSecretValueCallable(const Model::GetSecretValueRequest& request);
 
                 /**
-                 *This API is used to obtain the SecretsManager service status of a user.
+                 *This API is used to obtain the user's SecretsManager service activation status.
                  * @param req GetServiceStatusRequest
                  * @return GetServiceStatusOutcome
                  */
@@ -309,7 +322,7 @@ For Tencent Cloud service credentials such as MySQL credentials, this API is use
                 GetServiceStatusOutcomeCallable GetServiceStatusCallable(const Model::GetServiceStatusRequest& request);
 
                 /**
-                 *This API is used to obtain list of versions of a Secret.
+                 *This API is used to obtain the version list information of a specified secret.
                  * @param req ListSecretVersionIdsRequest
                  * @return ListSecretVersionIdsOutcome
                  */
@@ -318,7 +331,7 @@ For Tencent Cloud service credentials such as MySQL credentials, this API is use
                 ListSecretVersionIdsOutcomeCallable ListSecretVersionIdsCallable(const Model::ListSecretVersionIdsRequest& request);
 
                 /**
-                 *This API is used to obtain the detailed information list of all Secrets. You can specify the filter fields and sorting order as needed.
+                 *This API is used to obtain a detailed list of all credentials. You can specify filter fields, sorting methods, and so on.
                  * @param req ListSecretsRequest
                  * @return ListSecretsOutcome
                  */
@@ -327,8 +340,8 @@ For Tencent Cloud service credentials such as MySQL credentials, this API is use
                 ListSecretsOutcomeCallable ListSecretsCallable(const Model::ListSecretsRequest& request);
 
                 /**
-                 *This API adds the new version of the credential content under the specified credential. One credential can have up to 10 versions. New versions can be added to credentials only in `Enabled` or `Disabled` status.
-This API is only applicable to user-defined credentials but not Tencent Cloud service credentials.
+                 *This API is used to create a version under a specified secret. Custom secrets are supported. If VersionId is not specified, the system generates a version number and returns it in the response. You can specify Stage_Current to bind a stage label to the new version.
+A secret can contain up to 10 versions. You must specify either SecretBinary or SecretString, but not both.
                  * @param req PutSecretValueRequest
                  * @return PutSecretValueOutcome
                  */
@@ -337,7 +350,7 @@ This API is only applicable to user-defined credentials but not Tencent Cloud se
                 PutSecretValueOutcomeCallable PutSecretValueCallable(const Model::PutSecretValueRequest& request);
 
                 /**
-                 *This API is used to restore a `PendingDelete` Secret, canceling its scheduled deletion. The restored Secret will be in `Disabled` status. You can call the `EnableSecret` API to enable this Secret again.
+                 *This API is used to restore a secret that is pending deletion (in the PendingDelete state) and cancel its scheduled deletion. A secret whose scheduled deletion is canceled will be in the Disabled state. To resume using it, enable the secret by calling the EnableSecret API.
                  * @param req RestoreSecretRequest
                  * @return RestoreSecretOutcome
                  */
@@ -346,8 +359,8 @@ This API is only applicable to user-defined credentials but not Tencent Cloud se
                 RestoreSecretOutcomeCallable RestoreSecretCallable(const Model::RestoreSecretRequest& request);
 
                 /**
-                 *This API is used to rotate secrets for Tencent Cloud services or Tencent Cloud API key pairs.
-Note that only the secrets with the "Enabled" status can be rotated.
+                 *This API is used to rotate a cloud product secret or a cloud API key pair secret.
+This API is only applicable to cloud product secrets in the Enabled state or cloud API key pair secrets in the Enable state. It is not applicable to cloud product secrets or cloud API key pair secrets in other states, or to user-defined secrets.
                  * @param req RotateProductSecretRequest
                  * @return RotateProductSecretOutcome
                  */
@@ -356,7 +369,7 @@ Note that only the secrets with the "Enabled" status can be rotated.
                 RotateProductSecretOutcomeCallable RotateProductSecretCallable(const Model::RotateProductSecretRequest& request);
 
                 /**
-                 *This API is used to update the description of a Secret. This API can only update Secrets in `Enabled` or `Disabled` status.
+                 *This API is used to modify the description of a specified secret. Only secrets in the Enabled or Disabled state can be modified.
                  * @param req UpdateDescriptionRequest
                  * @return UpdateDescriptionOutcome
                  */
@@ -365,9 +378,9 @@ Note that only the secrets with the "Enabled" status can be rotated.
                 UpdateDescriptionOutcomeCallable UpdateDescriptionCallable(const Model::UpdateDescriptionRequest& request);
 
                 /**
-                 *This API is used to set a Tencent Cloud service credential rotation policy, including the following parameters:
-Specifies whether to enable rotation
-Rotation frequency
+                 *This API is used to set the rotation policy for a cloud product secret. You can set:
+Whether to enable rotation
+Rotation period
 Rotation start time
                  * @param req UpdateRotationStatusRequest
                  * @return UpdateRotationStatusOutcome
@@ -377,8 +390,8 @@ Rotation start time
                 UpdateRotationStatusOutcomeCallable UpdateRotationStatusCallable(const Model::UpdateRotationStatusRequest& request);
 
                 /**
-                 *This API is used to update the credential content of the specified credential name and version number. Calling this API will encrypt the content of the new credential and overwrite the old content. Only credentials in `Enabled` or `Disabled` status can be updated.
-This API is only applicable to user-defined credentials but not Tencent Cloud service credentials.
+                 *This API is used to update the content of a specified secret version, or to set or migrate the Stage_Current label of an existing version.
+This API is used to update secret content. It supports custom secrets, and the new content is encrypted and overwrites the original content. Setting version labels supports custom secrets, cloud product secrets, and Redis/MongoDB secrets. Cloud product secrets and Redis/MongoDB secrets only support setting or migrating labels.
                  * @param req UpdateSecretRequest
                  * @return UpdateSecretOutcome
                  */

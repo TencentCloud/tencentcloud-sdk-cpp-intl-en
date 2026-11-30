@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Name of the Secret.
-                     * @return SecretName Name of the Secret.
+                     * 获取<p>Secret name.</p>
+                     * @return SecretName <p>Secret name.</p>
                      * 
                      */
                     std::string GetSecretName() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool SecretNameHasBeenSet() const;
 
                     /**
-                     * 获取Version ID that is newly added.
-                     * @return VersionId Version ID that is newly added.
+                     * 获取<p>Newly added version number.</p>
+                     * @return VersionId <p>Newly added version number.</p>
                      * 
                      */
                     std::string GetVersionId() const;
@@ -74,13 +74,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Name of the Secret.
+                     * <p>Secret name.</p>
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;
 
                     /**
-                     * Version ID that is newly added.
+                     * <p>Newly added version number.</p>
                      */
                     std::string m_versionId;
                     bool m_versionIdHasBeenSet;

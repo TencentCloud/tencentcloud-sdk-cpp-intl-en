@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取0: processing, 1: processing succeeded, 2: processing failed
-                     * @return TaskStatus 0: processing, 1: processing succeeded, 2: processing failed
+                     * 获取0: Processing, 1: Succeeded, 2: Failed
+                     * @return TaskStatus 0: Processing, 1: Succeeded, 2: Failed
                      * 
                      */
                     int64_t GetTaskStatus() const;
@@ -74,7 +74,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 0: processing, 1: processing succeeded, 2: processing failed
+                     * 0: Processing, 1: Succeeded, 2: Failed
                      */
                     int64_t m_taskStatus;
                     bool m_taskStatusHasBeenSet;

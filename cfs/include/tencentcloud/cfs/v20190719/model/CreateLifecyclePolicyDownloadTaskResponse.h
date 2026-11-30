@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Download path.
-                     * @return DownloadAddress Download path.
+                     * 获取Download path
+                     * @return DownloadAddress Download path
                      * 
                      */
                     std::string GetDownloadAddress() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Download path.
+                     * Download path
                      */
                     std::string m_downloadAddress;
                     bool m_downloadAddressHasBeenSet;

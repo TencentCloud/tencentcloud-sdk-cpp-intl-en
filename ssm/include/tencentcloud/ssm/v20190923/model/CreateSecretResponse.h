@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Name of the new Secret.
-                     * @return SecretName Name of the new Secret.
+                     * 获取<p>Name of the newly created credential.</p>
+                     * @return SecretName <p>Name of the newly created credential.</p>
                      * 
                      */
                     std::string GetSecretName() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool SecretNameHasBeenSet() const;
 
                     /**
-                     * 获取ID of the new Secret version.
-                     * @return VersionId ID of the new Secret version.
+                     * 获取<p>Newly created credential version.</p>
+                     * @return VersionId <p>Newly created credential version.</p>
                      * 
                      */
                     std::string GetVersionId() const;
@@ -72,10 +72,8 @@ namespace TencentCloud
                     bool VersionIdHasBeenSet() const;
 
                     /**
-                     * 获取Return code of tag operation. `0`: success; `1`: internal error; `2`: business processing error
-Note: This field may return `null`, indicating that no valid value was found.
-                     * @return TagCode Return code of tag operation. `0`: success; `1`: internal error; `2`: business processing error
-Note: This field may return `null`, indicating that no valid value was found.
+                     * 获取<p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
+                     * @return TagCode <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
                      * 
                      */
                     uint64_t GetTagCode() const;
@@ -88,10 +86,8 @@ Note: This field may return `null`, indicating that no valid value was found.
                     bool TagCodeHasBeenSet() const;
 
                     /**
-                     * 获取Return message of tag operation.
-Note: This field may return `null`, indicating that no valid value was found.
-                     * @return TagMsg Return message of tag operation.
-Note: This field may return `null`, indicating that no valid value was found.
+                     * 获取<p>Return message of the tag operation</p>
+                     * @return TagMsg <p>Return message of the tag operation</p>
                      * 
                      */
                     std::string GetTagMsg() const;
@@ -106,27 +102,25 @@ Note: This field may return `null`, indicating that no valid value was found.
                 private:
 
                     /**
-                     * Name of the new Secret.
+                     * <p>Name of the newly created credential.</p>
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;
 
                     /**
-                     * ID of the new Secret version.
+                     * <p>Newly created credential version.</p>
                      */
                     std::string m_versionId;
                     bool m_versionIdHasBeenSet;
 
                     /**
-                     * Return code of tag operation. `0`: success; `1`: internal error; `2`: business processing error
-Note: This field may return `null`, indicating that no valid value was found.
+                     * <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
                      */
                     uint64_t m_tagCode;
                     bool m_tagCodeHasBeenSet;
 
                     /**
-                     * Return message of tag operation.
-Note: This field may return `null`, indicating that no valid value was found.
+                     * <p>Return message of the tag operation</p>
                      */
                     std::string m_tagMsg;
                     bool m_tagMsgHasBeenSet;

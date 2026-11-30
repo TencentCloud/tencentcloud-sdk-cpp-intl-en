@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Version control - protocol details.
+                * Version Control - Protocol Details
                 */
                 class AvailableProtoStatus : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Sale status. Valid values: sale_out (sold out), saling (purchasable), no_saling (non-purchasable)
-                     * @return SaleStatus Sale status. Valid values: sale_out (sold out), saling (purchasable), no_saling (non-purchasable)
+                     * 获取Sales status. The value can be sale_out, selling, or no_selling. Wherein, "sale_out" indicates Sold Out; "selling" indicates Available for Sale; "no_selling" indicates Not Available for Sale.
+                     * @return SaleStatus Sales status. The value can be sale_out, selling, or no_selling. Wherein, "sale_out" indicates Sold Out; "selling" indicates Available for Sale; "no_selling" indicates Not Available for Sale.
                      * 
                      */
                     std::string GetSaleStatus() const;
 
                     /**
-                     * 设置Sale status. Valid values: sale_out (sold out), saling (purchasable), no_saling (non-purchasable)
-                     * @param _saleStatus Sale status. Valid values: sale_out (sold out), saling (purchasable), no_saling (non-purchasable)
+                     * 设置Sales status. The value can be sale_out, selling, or no_selling. Wherein, "sale_out" indicates Sold Out; "selling" indicates Available for Sale; "no_selling" indicates Not Available for Sale.
+                     * @param _saleStatus Sales status. The value can be sale_out, selling, or no_selling. Wherein, "sale_out" indicates Sold Out; "selling" indicates Available for Sale; "no_selling" indicates Not Available for Sale.
                      * 
                      */
                     void SetSaleStatus(const std::string& _saleStatus);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool SaleStatusHasBeenSet() const;
 
                     /**
-                     * 获取Protocol type. optional values: NFS, CIFS, and TURBO.
-                     * @return Protocol Protocol type. optional values: NFS, CIFS, and TURBO.
+                     * 获取Protocol type. Valid values: NFS, CIFS, and TURBO.
+                     * @return Protocol Protocol type. Valid values: NFS, CIFS, and TURBO.
                      * 
                      */
                     std::string GetProtocol() const;
 
                     /**
-                     * 设置Protocol type. optional values: NFS, CIFS, and TURBO.
-                     * @param _protocol Protocol type. optional values: NFS, CIFS, and TURBO.
+                     * 设置Protocol type. Valid values: NFS, CIFS, and TURBO.
+                     * @param _protocol Protocol type. Valid values: NFS, CIFS, and TURBO.
                      * 
                      */
                     void SetProtocol(const std::string& _protocol);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Sale status. Valid values: sale_out (sold out), saling (purchasable), no_saling (non-purchasable)
+                     * Sales status. The value can be sale_out, selling, or no_selling. Wherein, "sale_out" indicates Sold Out; "selling" indicates Available for Sale; "no_selling" indicates Not Available for Sale.
                      */
                     std::string m_saleStatus;
                     bool m_saleStatusHasBeenSet;
 
                     /**
-                     * Protocol type. optional values: NFS, CIFS, and TURBO.
+                     * Protocol type. Valid values: NFS, CIFS, and TURBO.
                      */
                     std::string m_protocol;
                     bool m_protocolHasBeenSet;

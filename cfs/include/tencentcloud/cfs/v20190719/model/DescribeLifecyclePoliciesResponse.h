@@ -87,8 +87,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取Lifecycle management policy list.
-                     * @return LifecyclePolicies Lifecycle management policy list.
+                     * 获取List of lifecycle management policies.
+                     * @return LifecyclePolicies List of lifecycle management policies.
                      * 
                      */
                     std::vector<LifecyclePolicy> GetLifecyclePolicies() const;
@@ -121,7 +121,7 @@ namespace TencentCloud
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * Lifecycle management policy list.
+                     * List of lifecycle management policies.
                      */
                     std::vector<LifecyclePolicy> m_lifecyclePolicies;
                     bool m_lifecyclePoliciesHasBeenSet;

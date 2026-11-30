@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Data flow information.
+                * Data flow information
                 */
                 class DataFlowInfo : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Data flow manage ID.
-                     * @return DataFlowId Data flow manage ID.
+                     * 获取<p>Data flow management ID</p>
+                     * @return DataFlowId <p>Data flow management ID</p>
                      * 
                      */
                     std::string GetDataFlowId() const;
 
                     /**
-                     * 设置Data flow manage ID.
-                     * @param _dataFlowId Data flow manage ID.
+                     * 设置<p>Data flow management ID</p>
+                     * @param _dataFlowId <p>Data flow management ID</p>
                      * 
                      */
                     void SetDataFlowId(const std::string& _dataFlowId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool DataFlowIdHasBeenSet() const;
 
                     /**
-                     * 获取Data flow name.
-                     * @return DataFlowName Data flow name.
+                     * 获取<p>Data flow name</p>
+                     * @return DataFlowName <p>Data flow name</p>
                      * 
                      */
                     std::string GetDataFlowName() const;
 
                     /**
-                     * 设置Data flow name.
-                     * @param _dataFlowName Data flow name.
+                     * 设置<p>Data flow name</p>
+                     * @param _dataFlowName <p>Data flow name</p>
                      * 
                      */
                     void SetDataFlowName(const std::string& _dataFlowName);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool DataFlowNameHasBeenSet() const;
 
                     /**
-                     * 获取Source data type.
-                     * @return SourceStorageType Source data type.
+                     * 获取<p>Source data type</p>
+                     * @return SourceStorageType <p>Source data type</p>
                      * 
                      */
                     std::string GetSourceStorageType() const;
 
                     /**
-                     * 设置Source data type.
-                     * @param _sourceStorageType Source data type.
+                     * 设置<p>Source data type</p>
+                     * @param _sourceStorageType <p>Source data type</p>
                      * 
                      */
                     void SetSourceStorageType(const std::string& _sourceStorageType);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool SourceStorageTypeHasBeenSet() const;
 
                     /**
-                     * 获取Source storage address.
-                     * @return SourceStorageAddress Source storage address.
+                     * 获取<p>Source storage address</p>
+                     * @return SourceStorageAddress <p>Source storage address</p>
                      * 
                      */
                     std::string GetSourceStorageAddress() const;
 
                     /**
-                     * 设置Source storage address.
-                     * @param _sourceStorageAddress Source storage address.
+                     * 设置<p>Source storage address</p>
+                     * @param _sourceStorageAddress <p>Source storage address</p>
                      * 
                      */
                     void SetSourceStorageAddress(const std::string& _sourceStorageAddress);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool SourceStorageAddressHasBeenSet() const;
 
                     /**
-                     * 获取Source path.
-                     * @return SourcePath Source path.
+                     * 获取<p>Source path</p>
+                     * @return SourcePath <p>Source path</p>
                      * 
                      */
                     std::string GetSourcePath() const;
 
                     /**
-                     * 设置Source path.
-                     * @param _sourcePath Source path.
+                     * 设置<p>Source path</p>
+                     * @param _sourcePath <p>Source path</p>
                      * 
                      */
                     void SetSourcePath(const std::string& _sourcePath);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool SourcePathHasBeenSet() const;
 
                     /**
-                     * 获取Directory path.
-                     * @return TargetPath Directory path.
+                     * 获取<p>Target path in the file system specified when setting data flow. It must start with /cfs/ and represents a logical path inside the file storage instance, not a local mount point path.<br>Example:</p><ul><li>If the CFS root directory / is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/test1/test2.</li><li>If the CFS subdirectory /subdir is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/subdir/test1/test2.</li></ul>
+                     * @return TargetPath <p>Target path in the file system specified when setting data flow. It must start with /cfs/ and represents a logical path inside the file storage instance, not a local mount point path.<br>Example:</p><ul><li>If the CFS root directory / is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/test1/test2.</li><li>If the CFS subdirectory /subdir is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/subdir/test1/test2.</li></ul>
                      * 
                      */
                     std::string GetTargetPath() const;
 
                     /**
-                     * 设置Directory path.
-                     * @param _targetPath Directory path.
+                     * 设置<p>Target path in the file system specified when setting data flow. It must start with /cfs/ and represents a logical path inside the file storage instance, not a local mount point path.<br>Example:</p><ul><li>If the CFS root directory / is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/test1/test2.</li><li>If the CFS subdirectory /subdir is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/subdir/test1/test2.</li></ul>
+                     * @param _targetPath <p>Target path in the file system specified when setting data flow. It must start with /cfs/ and represents a logical path inside the file storage instance, not a local mount point path.<br>Example:</p><ul><li>If the CFS root directory / is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/test1/test2.</li><li>If the CFS subdirectory /subdir is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/subdir/test1/test2.</li></ul>
                      * 
                      */
                     void SetTargetPath(const std::string& _targetPath);
@@ -173,27 +173,15 @@ namespace TencentCloud
                     bool TargetPathHasBeenSet() const;
 
                     /**
-                     * 获取available: effective.
-pending: configuring.
-unavailable.
-Deleting: deleting.
-                     * @return Status available: effective.
-pending: configuring.
-unavailable.
-Deleting: deleting.
+                     * 获取<p>available: effective<br>pending: configuring<br>unavailable: ineffective<br>deleting: deleting</p>
+                     * @return Status <p>available: effective<br>pending: configuring<br>unavailable: ineffective<br>deleting: deleting</p>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置available: effective.
-pending: configuring.
-unavailable.
-Deleting: deleting.
-                     * @param _status available: effective.
-pending: configuring.
-unavailable.
-Deleting: deleting.
+                     * 设置<p>available: effective<br>pending: configuring<br>unavailable: ineffective<br>deleting: deleting</p>
+                     * @param _status <p>available: effective<br>pending: configuring<br>unavailable: ineffective<br>deleting: deleting</p>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -206,15 +194,15 @@ Deleting: deleting.
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取Creation time.
-                     * @return CreationTime Creation time.
+                     * 获取<p>Creation time.</p>
+                     * @return CreationTime <p>Creation time.</p>
                      * 
                      */
                     std::string GetCreationTime() const;
 
                     /**
-                     * 设置Creation time.
-                     * @param _creationTime Creation time.
+                     * 设置<p>Creation time.</p>
+                     * @param _creationTime <p>Creation time.</p>
                      * 
                      */
                     void SetCreationTime(const std::string& _creationTime);
@@ -227,15 +215,15 @@ Deleting: deleting.
                     bool CreationTimeHasBeenSet() const;
 
                     /**
-                     * 获取File system ID
-                     * @return FileSystemId File system ID
+                     * 获取<p>File system ID</p>
+                     * @return FileSystemId <p>File system ID</p>
                      * 
                      */
                     std::string GetFileSystemId() const;
 
                     /**
-                     * 设置File system ID
-                     * @param _fileSystemId File system ID
+                     * 设置<p>File system ID</p>
+                     * @param _fileSystemId <p>File system ID</p>
                      * 
                      */
                     void SetFileSystemId(const std::string& _fileSystemId);
@@ -248,23 +236,15 @@ Deleting: deleting.
                     bool FileSystemIdHasBeenSet() const;
 
                     /**
-                     * 获取0: disable auto-update.
-
-1: enable auto-update.
-                     * @return AutoRefresh 0: disable auto-update.
-
-1: enable auto-update.
+                     * 获取<p>0: Disable automatic update.</p><p>1: Enable automatic update.</p>
+                     * @return AutoRefresh <p>0: Disable automatic update.</p><p>1: Enable automatic update.</p>
                      * 
                      */
                     uint64_t GetAutoRefresh() const;
 
                     /**
-                     * 设置0: disable auto-update.
-
-1: enable auto-update.
-                     * @param _autoRefresh 0: disable auto-update.
-
-1: enable auto-update.
+                     * 设置<p>0: Disable automatic update.</p><p>1: Enable automatic update.</p>
+                     * @param _autoRefresh <p>0: Disable automatic update.</p><p>1: Enable automatic update.</p>
                      * 
                      */
                     void SetAutoRefresh(const uint64_t& _autoRefresh);
@@ -277,15 +257,15 @@ Deleting: deleting.
                     bool AutoRefreshHasBeenSet() const;
 
                     /**
-                     * 获取Topic Parameter used by KafkaConsumer during consumption
-                     * @return UserKafkaTopic Topic Parameter used by KafkaConsumer during consumption
+                     * 获取<p>Topic parameter used by KafkaConsumer for consumption</p>
+                     * @return UserKafkaTopic <p>Topic parameter used by KafkaConsumer for consumption</p>
                      * 
                      */
                     std::string GetUserKafkaTopic() const;
 
                     /**
-                     * 设置Topic Parameter used by KafkaConsumer during consumption
-                     * @param _userKafkaTopic Topic Parameter used by KafkaConsumer during consumption
+                     * 设置<p>Topic parameter used by KafkaConsumer for consumption</p>
+                     * @param _userKafkaTopic <p>Topic parameter used by KafkaConsumer for consumption</p>
                      * 
                      */
                     void SetUserKafkaTopic(const std::string& _userKafkaTopic);
@@ -298,15 +278,15 @@ Deleting: deleting.
                     bool UserKafkaTopicHasBeenSet() const;
 
                     /**
-                     * 获取Service address.
-                     * @return ServerAddr Service address.
+                     * 获取<p>Service address</p>
+                     * @return ServerAddr <p>Service address</p>
                      * 
                      */
                     std::string GetServerAddr() const;
 
                     /**
-                     * 设置Service address.
-                     * @param _serverAddr Service address.
+                     * 设置<p>Service address</p>
+                     * @param _serverAddr <p>Service address</p>
                      * 
                      */
                     void SetServerAddr(const std::string& _serverAddr);
@@ -319,15 +299,15 @@ Deleting: deleting.
                     bool ServerAddrHasBeenSet() const;
 
                     /**
-                     * 获取Kafka consuming user name.
-                     * @return UserName Kafka consuming user name.
+                     * 获取<p>Kafka consumer username</p>
+                     * @return UserName <p>Kafka consumer username</p>
                      * 
                      */
                     std::string GetUserName() const;
 
                     /**
-                     * 设置Kafka consuming user name.
-                     * @param _userName Kafka consuming user name.
+                     * 设置<p>Kafka consumer username</p>
+                     * @param _userName <p>Kafka consumer username</p>
                      * 
                      */
                     void SetUserName(const std::string& _userName);
@@ -340,23 +320,15 @@ Deleting: deleting.
                     bool UserNameHasBeenSet() const;
 
                     /**
-                     * 获取Auto refresh status, available: in effect.
-pending: configuring.
-unavailable.
-                     * @return AutoRefreshStatus Auto refresh status, available: in effect.
-pending: configuring.
-unavailable.
+                     * 获取<p>Status of automatic refresh. available: effective<br>pending: configuring<br>unavailable: ineffective</p>
+                     * @return AutoRefreshStatus <p>Status of automatic refresh. available: effective<br>pending: configuring<br>unavailable: ineffective</p>
                      * 
                      */
                     std::string GetAutoRefreshStatus() const;
 
                     /**
-                     * 设置Auto refresh status, available: in effect.
-pending: configuring.
-unavailable.
-                     * @param _autoRefreshStatus Auto refresh status, available: in effect.
-pending: configuring.
-unavailable.
+                     * 设置<p>Status of automatic refresh. available: effective<br>pending: configuring<br>unavailable: ineffective</p>
+                     * @param _autoRefreshStatus <p>Status of automatic refresh. available: effective<br>pending: configuring<br>unavailable: ineffective</p>
                      * 
                      */
                     void SetAutoRefreshStatus(const std::string& _autoRefreshStatus);
@@ -369,15 +341,15 @@ unavailable.
                     bool AutoRefreshStatusHasBeenSet() const;
 
                     /**
-                     * 获取Automatically refresh start time.
-                     * @return AutoRefreshTime Automatically refresh start time.
+                     * 获取<p>Time when automatic refresh is enabled</p>
+                     * @return AutoRefreshTime <p>Time when automatic refresh is enabled</p>
                      * 
                      */
                     std::string GetAutoRefreshTime() const;
 
                     /**
-                     * 设置Automatically refresh start time.
-                     * @param _autoRefreshTime Automatically refresh start time.
+                     * 设置<p>Time when automatic refresh is enabled</p>
+                     * @param _autoRefreshTime <p>Time when automatic refresh is enabled</p>
                      * 
                      */
                     void SetAutoRefreshTime(const std::string& _autoRefreshTime);
@@ -392,98 +364,91 @@ unavailable.
                 private:
 
                     /**
-                     * Data flow manage ID.
+                     * <p>Data flow management ID</p>
                      */
                     std::string m_dataFlowId;
                     bool m_dataFlowIdHasBeenSet;
 
                     /**
-                     * Data flow name.
+                     * <p>Data flow name</p>
                      */
                     std::string m_dataFlowName;
                     bool m_dataFlowNameHasBeenSet;
 
                     /**
-                     * Source data type.
+                     * <p>Source data type</p>
                      */
                     std::string m_sourceStorageType;
                     bool m_sourceStorageTypeHasBeenSet;
 
                     /**
-                     * Source storage address.
+                     * <p>Source storage address</p>
                      */
                     std::string m_sourceStorageAddress;
                     bool m_sourceStorageAddressHasBeenSet;
 
                     /**
-                     * Source path.
+                     * <p>Source path</p>
                      */
                     std::string m_sourcePath;
                     bool m_sourcePathHasBeenSet;
 
                     /**
-                     * Directory path.
+                     * <p>Target path in the file system specified when setting data flow. It must start with /cfs/ and represents a logical path inside the file storage instance, not a local mount point path.<br>Example:</p><ul><li>If the CFS root directory / is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/test1/test2.</li><li>If the CFS subdirectory /subdir is mounted, and you need to map the source directory on object storage to test1/test2 under the mount path, the value of this parameter is /cfs/subdir/test1/test2.</li></ul>
                      */
                     std::string m_targetPath;
                     bool m_targetPathHasBeenSet;
 
                     /**
-                     * available: effective.
-pending: configuring.
-unavailable.
-Deleting: deleting.
+                     * <p>available: effective<br>pending: configuring<br>unavailable: ineffective<br>deleting: deleting</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * Creation time.
+                     * <p>Creation time.</p>
                      */
                     std::string m_creationTime;
                     bool m_creationTimeHasBeenSet;
 
                     /**
-                     * File system ID
+                     * <p>File system ID</p>
                      */
                     std::string m_fileSystemId;
                     bool m_fileSystemIdHasBeenSet;
 
                     /**
-                     * 0: disable auto-update.
-
-1: enable auto-update.
+                     * <p>0: Disable automatic update.</p><p>1: Enable automatic update.</p>
                      */
                     uint64_t m_autoRefresh;
                     bool m_autoRefreshHasBeenSet;
 
                     /**
-                     * Topic Parameter used by KafkaConsumer during consumption
+                     * <p>Topic parameter used by KafkaConsumer for consumption</p>
                      */
                     std::string m_userKafkaTopic;
                     bool m_userKafkaTopicHasBeenSet;
 
                     /**
-                     * Service address.
+                     * <p>Service address</p>
                      */
                     std::string m_serverAddr;
                     bool m_serverAddrHasBeenSet;
 
                     /**
-                     * Kafka consuming user name.
+                     * <p>Kafka consumer username</p>
                      */
                     std::string m_userName;
                     bool m_userNameHasBeenSet;
 
                     /**
-                     * Auto refresh status, available: in effect.
-pending: configuring.
-unavailable.
+                     * <p>Status of automatic refresh. available: effective<br>pending: configuring<br>unavailable: ineffective</p>
                      */
                     std::string m_autoRefreshStatus;
                     bool m_autoRefreshStatusHasBeenSet;
 
                     /**
-                     * Automatically refresh start time.
+                     * <p>Time when automatic refresh is enabled</p>
                      */
                     std::string m_autoRefreshTime;
                     bool m_autoRefreshTimeHasBeenSet;

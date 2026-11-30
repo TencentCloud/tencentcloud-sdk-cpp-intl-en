@@ -190,6 +190,56 @@ AntiddosClient::DescribeDDoSBlockRecordsOutcomeCallable AntiddosClient::Describe
     return prom->get_future();
 }
 
+AntiddosClient::DescribeDDoSProtectionPolicyOutcome AntiddosClient::DescribeDDoSProtectionPolicy(const DescribeDDoSProtectionPolicyRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeDDoSProtectionPolicy");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeDDoSProtectionPolicyResponse rsp = DescribeDDoSProtectionPolicyResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeDDoSProtectionPolicyOutcome(rsp);
+        else
+            return DescribeDDoSProtectionPolicyOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeDDoSProtectionPolicyOutcome(outcome.GetError());
+    }
+}
+
+void AntiddosClient::DescribeDDoSProtectionPolicyAsync(const DescribeDDoSProtectionPolicyRequest& request, const DescribeDDoSProtectionPolicyAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeDDoSProtectionPolicyRequest&;
+    using Resp = DescribeDDoSProtectionPolicyResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeDDoSProtectionPolicy", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+AntiddosClient::DescribeDDoSProtectionPolicyOutcomeCallable AntiddosClient::DescribeDDoSProtectionPolicyCallable(const DescribeDDoSProtectionPolicyRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeDDoSProtectionPolicyOutcome>>();
+    DescribeDDoSProtectionPolicyAsync(
+    request,
+    [prom](
+        const AntiddosClient*,
+        const DescribeDDoSProtectionPolicyRequest&,
+        DescribeDDoSProtectionPolicyOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 AntiddosClient::DescribeProtectionResourcesOutcome AntiddosClient::DescribeProtectionResources(const DescribeProtectionResourcesRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeProtectionResources");
@@ -332,6 +382,56 @@ AntiddosClient::DescribeResourceProtectionsOutcomeCallable AntiddosClient::Descr
         const AntiddosClient*,
         const DescribeResourceProtectionsRequest&,
         DescribeResourceProtectionsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+AntiddosClient::ModifyDDoSProtectionPolicyOutcome AntiddosClient::ModifyDDoSProtectionPolicy(const ModifyDDoSProtectionPolicyRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyDDoSProtectionPolicy");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyDDoSProtectionPolicyResponse rsp = ModifyDDoSProtectionPolicyResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyDDoSProtectionPolicyOutcome(rsp);
+        else
+            return ModifyDDoSProtectionPolicyOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyDDoSProtectionPolicyOutcome(outcome.GetError());
+    }
+}
+
+void AntiddosClient::ModifyDDoSProtectionPolicyAsync(const ModifyDDoSProtectionPolicyRequest& request, const ModifyDDoSProtectionPolicyAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyDDoSProtectionPolicyRequest&;
+    using Resp = ModifyDDoSProtectionPolicyResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyDDoSProtectionPolicy", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+AntiddosClient::ModifyDDoSProtectionPolicyOutcomeCallable AntiddosClient::ModifyDDoSProtectionPolicyCallable(const ModifyDDoSProtectionPolicyRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyDDoSProtectionPolicyOutcome>>();
+    ModifyDDoSProtectionPolicyAsync(
+    request,
+    [prom](
+        const AntiddosClient*,
+        const ModifyDDoSProtectionPolicyRequest&,
+        ModifyDDoSProtectionPolicyOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

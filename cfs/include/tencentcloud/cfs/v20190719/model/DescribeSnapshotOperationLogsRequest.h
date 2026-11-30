@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Snapshot ID, which can be obtained by querying through the [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1) api.
-                     * @return SnapshotId Snapshot ID, which can be obtained by querying through the [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1) api.
+                     * 获取Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
+                     * @return SnapshotId Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
                      * 
                      */
                     std::string GetSnapshotId() const;
 
                     /**
-                     * 设置Snapshot ID, which can be obtained by querying through the [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1) api.
-                     * @param _snapshotId Snapshot ID, which can be obtained by querying through the [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1) api.
+                     * 设置Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
+                     * @param _snapshotId Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
                      * 
                      */
                     void SetSnapshotId(const std::string& _snapshotId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool SnapshotIdHasBeenSet() const;
 
                     /**
-                     * 获取Start time, format "YYYY-MM-DD hh:MM:ss".
-                     * @return StartTime Start time, format "YYYY-MM-DD hh:MM:ss".
+                     * 获取Start time in the format of "YYYY-MM-DD hh:mm:ss".
+                     * @return StartTime Start time in the format of "YYYY-MM-DD hh:mm:ss".
                      * 
                      */
                     std::string GetStartTime() const;
 
                     /**
-                     * 设置Start time, format "YYYY-MM-DD hh:MM:ss".
-                     * @param _startTime Start time, format "YYYY-MM-DD hh:MM:ss".
+                     * 设置Start time in the format of "YYYY-MM-DD hh:mm:ss".
+                     * @param _startTime Start time in the format of "YYYY-MM-DD hh:mm:ss".
                      * 
                      */
                     void SetStartTime(const std::string& _startTime);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool StartTimeHasBeenSet() const;
 
                     /**
-                     * 获取End time, format "YYYY-MM-DD hh:MM:ss".
-                     * @return EndTime End time, format "YYYY-MM-DD hh:MM:ss".
+                     * 获取End time in the format of "YYYY-MM-DD hh:mm:ss".
+                     * @return EndTime End time in the format of "YYYY-MM-DD hh:mm:ss".
                      * 
                      */
                     std::string GetEndTime() const;
 
                     /**
-                     * 设置End time, format "YYYY-MM-DD hh:MM:ss".
-                     * @param _endTime End time, format "YYYY-MM-DD hh:MM:ss".
+                     * 设置End time in the format of "YYYY-MM-DD hh:mm:ss".
+                     * @param _endTime End time in the format of "YYYY-MM-DD hh:mm:ss".
                      * 
                      */
                     void SetEndTime(const std::string& _endTime);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Snapshot ID, which can be obtained by querying through the [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1) api.
+                     * Snapshot ID, which can be obtained through [DescribeCfsSnapshots](https://www.tencentcloud.com/document/api/582/80206?from_cn_redirect=1).
                      */
                     std::string m_snapshotId;
                     bool m_snapshotIdHasBeenSet;
 
                     /**
-                     * Start time, format "YYYY-MM-DD hh:MM:ss".
+                     * Start time in the format of "YYYY-MM-DD hh:mm:ss".
                      */
                     std::string m_startTime;
                     bool m_startTimeHasBeenSet;
 
                     /**
-                     * End time, format "YYYY-MM-DD hh:MM:ss".
+                     * End time in the format of "YYYY-MM-DD hh:mm:ss".
                      */
                     std::string m_endTime;
                     bool m_endTimeHasBeenSet;

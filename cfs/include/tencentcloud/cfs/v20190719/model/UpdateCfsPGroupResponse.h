@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取Description
-                     * @return DescInfo Description
+                     * 获取Description information
+                     * @return DescInfo Description information
                      * 
                      */
                     std::string GetDescInfo() const;
@@ -100,7 +100,7 @@ namespace TencentCloud
                     bool m_nameHasBeenSet;
 
                     /**
-                     * Description
+                     * Description information
                      */
                     std::string m_descInfo;
                     bool m_descInfoHasBeenSet;

@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取File system ID
-                     * @return FileSystemId File system ID
+                     * 获取File System ID
+                     * @return FileSystemId File System ID
                      * 
                      */
                     std::string GetFileSystemId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool FileSystemIdHasBeenSet() const;
 
                     /**
-                     * 获取Rule status 0: turn off, 1: turn on.
-                     * @return Status Rule status 0: turn off, 1: turn on.
+                     * 获取Rule status. 0: Disabled; 1: Enabled.
+                     * @return Status Rule status. 0: Disabled; 1: Enabled.
                      * 
                      */
                     uint64_t GetStatus() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取Expansion threshold. value range: 10-90.
-                     * @return ScaleUpThreshold Expansion threshold. value range: 10-90.
+                     * 获取Scale-up threshold. The valid range is 10–90.
+                     * @return ScaleUpThreshold Scale-up threshold. The valid range is 10–90.
                      * 
                      */
                     uint64_t GetScaleUpThreshold() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool ScaleUpThresholdHasBeenSet() const;
 
                     /**
-                     * 获取Reach the threshold after expansion. value range: [10-90].
-                     * @return TargetThreshold Reach the threshold after expansion. value range: [10-90].
+                     * 获取Threshold reached after scale-up. The valid range is 10–90.
+                     * @return TargetThreshold Threshold reached after scale-up. The valid range is 10–90.
                      * 
                      */
                     uint64_t GetTargetThreshold() const;
@@ -102,25 +102,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * File system ID
+                     * File System ID
                      */
                     std::string m_fileSystemId;
                     bool m_fileSystemIdHasBeenSet;
 
                     /**
-                     * Rule status 0: turn off, 1: turn on.
+                     * Rule status. 0: Disabled; 1: Enabled.
                      */
                     uint64_t m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * Expansion threshold. value range: 10-90.
+                     * Scale-up threshold. The valid range is 10–90.
                      */
                     uint64_t m_scaleUpThreshold;
                     bool m_scaleUpThresholdHasBeenSet;
 
                     /**
-                     * Reach the threshold after expansion. value range: [10-90].
+                     * Threshold reached after scale-up. The valid range is 10–90.
                      */
                     uint64_t m_targetThreshold;
                     bool m_targetThresholdHasBeenSet;

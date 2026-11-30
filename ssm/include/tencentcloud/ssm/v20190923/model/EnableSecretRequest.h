@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Name of the Secret to be enabled.
-                     * @return SecretName Name of the Secret to be enabled.
+                     * 获取Specifies the name of the secret to enable.
+                     * @return SecretName Specifies the name of the secret to enable.
                      * 
                      */
                     std::string GetSecretName() const;
 
                     /**
-                     * 设置Name of the Secret to be enabled.
-                     * @param _secretName Name of the Secret to be enabled.
+                     * 设置Specifies the name of the secret to enable.
+                     * @param _secretName Specifies the name of the secret to enable.
                      * 
                      */
                     void SetSecretName(const std::string& _secretName);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Name of the Secret to be enabled.
+                     * Specifies the name of the secret to enable.
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;

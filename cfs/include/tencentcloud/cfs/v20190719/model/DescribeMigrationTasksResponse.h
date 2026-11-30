@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取Migration task details
-                     * @return MigrationTasks Migration task details
+                     * 获取Migration task details.
+                     * @return MigrationTasks Migration task details.
                      * 
                      */
                     std::vector<MigrationTaskInfo> GetMigrationTasks() const;
@@ -81,7 +81,7 @@ namespace TencentCloud
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * Migration task details
+                     * Migration task details.
                      */
                     std::vector<MigrationTaskInfo> m_migrationTasks;
                     bool m_migrationTasksHasBeenSet;

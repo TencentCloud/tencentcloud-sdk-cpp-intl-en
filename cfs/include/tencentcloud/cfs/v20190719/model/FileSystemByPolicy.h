@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Information of the file system bound to the snapshot policy
+                * Information About File System Bound with Snapshot Policy
                 */
                 class FileSystemByPolicy : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取File system name
-                     * @return CreationToken File system name
+                     * 获取File System Name
+                     * @return CreationToken File System Name
                      * 
                      */
                     std::string GetCreationToken() const;
 
                     /**
-                     * 设置File system name
-                     * @param _creationToken File system name
+                     * 设置File System Name
+                     * @param _creationToken File System Name
                      * 
                      */
                     void SetCreationToken(const std::string& _creationToken);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool CreationTokenHasBeenSet() const;
 
                     /**
-                     * 获取File system ID
-                     * @return FileSystemId File system ID
+                     * 获取File system ID.
+                     * @return FileSystemId File system ID.
                      * 
                      */
                     std::string GetFileSystemId() const;
 
                     /**
-                     * 设置File system ID
-                     * @param _fileSystemId File system ID
+                     * 设置File system ID.
+                     * @param _fileSystemId File system ID.
                      * 
                      */
                     void SetFileSystemId(const std::string& _fileSystemId);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool FileSystemIdHasBeenSet() const;
 
                     /**
-                     * 获取File system size, in Byte.
-                     * @return SizeByte File system size, in Byte.
+                     * 获取File system size, in bytes.
+                     * @return SizeByte File system size, in bytes.
                      * 
                      */
                     uint64_t GetSizeByte() const;
 
                     /**
-                     * 设置File system size, in Byte.
-                     * @param _sizeByte File system size, in Byte.
+                     * 设置File system size, in bytes.
+                     * @param _sizeByte File system size, in bytes.
                      * 
                      */
                     void SetSizeByte(const uint64_t& _sizeByte);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool StorageTypeHasBeenSet() const;
 
                     /**
-                     * 获取Total snapshot size in GiB.
-                     * @return TotalSnapshotSize Total snapshot size in GiB.
+                     * 获取Total snapshot size, in GiB.
+                     * @return TotalSnapshotSize Total snapshot size, in GiB.
                      * 
                      */
                     uint64_t GetTotalSnapshotSize() const;
 
                     /**
-                     * 设置Total snapshot size in GiB.
-                     * @param _totalSnapshotSize Total snapshot size in GiB.
+                     * 设置Total snapshot size, in GiB.
+                     * @param _totalSnapshotSize Total snapshot size, in GiB.
                      * 
                      */
                     void SetTotalSnapshotSize(const uint64_t& _totalSnapshotSize);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool TotalSnapshotSizeHasBeenSet() const;
 
                     /**
-                     * 获取File system creation time
-                     * @return CreationTime File system creation time
+                     * 获取File System Creation Time
+                     * @return CreationTime File System Creation Time
                      * 
                      */
                     std::string GetCreationTime() const;
 
                     /**
-                     * 设置File system creation time
-                     * @param _creationTime File system creation time
+                     * 设置File System Creation Time
+                     * @param _creationTime File System Creation Time
                      * 
                      */
                     void SetCreationTime(const std::string& _creationTime);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool CreationTimeHasBeenSet() const;
 
                     /**
-                     * 获取Region ID of the file system
-                     * @return ZoneId Region ID of the file system
+                     * 获取ID of the Zone Where the File System Resides
+                     * @return ZoneId ID of the Zone Where the File System Resides
                      * 
                      */
                     uint64_t GetZoneId() const;
 
                     /**
-                     * 设置Region ID of the file system
-                     * @param _zoneId Region ID of the file system
+                     * 设置ID of the Zone Where the File System Resides
+                     * @param _zoneId ID of the Zone Where the File System Resides
                      * 
                      */
                     void SetZoneId(const uint64_t& _zoneId);
@@ -196,19 +196,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * File system name
+                     * File System Name
                      */
                     std::string m_creationToken;
                     bool m_creationTokenHasBeenSet;
 
                     /**
-                     * File system ID
+                     * File system ID.
                      */
                     std::string m_fileSystemId;
                     bool m_fileSystemIdHasBeenSet;
 
                     /**
-                     * File system size, in Byte.
+                     * File system size, in bytes.
                      */
                     uint64_t m_sizeByte;
                     bool m_sizeByteHasBeenSet;
@@ -220,19 +220,19 @@ namespace TencentCloud
                     bool m_storageTypeHasBeenSet;
 
                     /**
-                     * Total snapshot size in GiB.
+                     * Total snapshot size, in GiB.
                      */
                     uint64_t m_totalSnapshotSize;
                     bool m_totalSnapshotSizeHasBeenSet;
 
                     /**
-                     * File system creation time
+                     * File System Creation Time
                      */
                     std::string m_creationTime;
                     bool m_creationTimeHasBeenSet;
 
                     /**
-                     * Region ID of the file system
+                     * ID of the Zone Where the File System Resides
                      */
                     uint64_t m_zoneId;
                     bool m_zoneIdHasBeenSet;

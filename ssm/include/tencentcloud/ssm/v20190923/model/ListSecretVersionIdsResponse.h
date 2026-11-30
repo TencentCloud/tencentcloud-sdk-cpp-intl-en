@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Name of the Secret.
-                     * @return SecretName Name of the Secret.
+                     * 获取Credential name.
+                     * @return SecretName Credential name.
                      * 
                      */
                     std::string GetSecretName() const;
@@ -59,10 +59,8 @@ namespace TencentCloud
                     bool SecretNameHasBeenSet() const;
 
                     /**
-                     * 获取`VersionId` list.
-Note: This field may return `null`, indicating that no valid value was found.
-                     * @return Versions `VersionId` list.
-Note: This field may return `null`, indicating that no valid value was found.
+                     * 获取List of VersionIds.
+                     * @return Versions List of VersionIds.
                      * 
                      */
                     std::vector<VersionInfo> GetVersions() const;
@@ -77,14 +75,13 @@ Note: This field may return `null`, indicating that no valid value was found.
                 private:
 
                     /**
-                     * Name of the Secret.
+                     * Credential name.
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;
 
                     /**
-                     * `VersionId` list.
-Note: This field may return `null`, indicating that no valid value was found.
+                     * List of VersionIds.
                      */
                     std::vector<VersionInfo> m_versions;
                     bool m_versionsHasBeenSet;

@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Name of a Secret whose detailed information is to be obtained.
-                     * @return SecretName Name of a Secret whose detailed information is to be obtained.
+                     * 获取<p>Specifies the name of the credential whose details are to be obtained.</p>
+                     * @return SecretName <p>Specifies the name of the credential whose details are to be obtained.</p>
                      * 
                      */
                     std::string GetSecretName() const;
 
                     /**
-                     * 设置Name of a Secret whose detailed information is to be obtained.
-                     * @param _secretName Name of a Secret whose detailed information is to be obtained.
+                     * 设置<p>Specifies the name of the credential whose details are to be obtained.</p>
+                     * @param _secretName <p>Specifies the name of the credential whose details are to be obtained.</p>
                      * 
                      */
                     void SetSecretName(const std::string& _secretName);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Name of a Secret whose detailed information is to be obtained.
+                     * <p>Specifies the name of the credential whose details are to be obtained.</p>
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;

@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Basic information of the Secret.
+                * Basic information of the credential
                 */
                 class SecretMetadata : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Credential name
-                     * @return SecretName Credential name
+                     * 获取<p>Credential name</p>
+                     * @return SecretName <p>Credential name</p>
                      * 
                      */
                     std::string GetSecretName() const;
 
                     /**
-                     * 设置Credential name
-                     * @param _secretName Credential name
+                     * 设置<p>Credential name</p>
+                     * @param _secretName <p>Credential name</p>
                      * 
                      */
                     void SetSecretName(const std::string& _secretName);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool SecretNameHasBeenSet() const;
 
                     /**
-                     * 获取Credential description
-                     * @return Description Credential description
+                     * 获取<p>Description of the credential</p>
+                     * @return Description <p>Description of the credential</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置Credential description
-                     * @param _description Credential description
+                     * 设置<p>Description of the credential</p>
+                     * @param _description <p>Description of the credential</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取KMS `KeyId` used to encrypt the credential
-                     * @return KmsKeyId KMS `KeyId` used to encrypt the credential
+                     * 获取<p>KMS KeyId used to encrypt the credential</p>
+                     * @return KmsKeyId <p>KMS KeyId used to encrypt the credential</p>
                      * 
                      */
                     std::string GetKmsKeyId() const;
 
                     /**
-                     * 设置KMS `KeyId` used to encrypt the credential
-                     * @param _kmsKeyId KMS `KeyId` used to encrypt the credential
+                     * 设置<p>KMS KeyId used to encrypt the credential</p>
+                     * @param _kmsKeyId <p>KMS KeyId used to encrypt the credential</p>
                      * 
                      */
                     void SetKmsKeyId(const std::string& _kmsKeyId);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool KmsKeyIdHasBeenSet() const;
 
                     /**
-                     * 获取Creator UIN
-                     * @return CreateUin Creator UIN
+                     * 获取<p>Creator UIN</p>
+                     * @return CreateUin <p>Creator UIN</p>
                      * 
                      */
                     uint64_t GetCreateUin() const;
 
                     /**
-                     * 设置Creator UIN
-                     * @param _createUin Creator UIN
+                     * 设置<p>Creator UIN</p>
+                     * @param _createUin <p>Creator UIN</p>
                      * 
                      */
                     void SetCreateUin(const uint64_t& _createUin);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool CreateUinHasBeenSet() const;
 
                     /**
-                     * 获取Credential status: Enabled, Disabled, PendingDelete, Creating, Failed.
-                     * @return Status Credential status: Enabled, Disabled, PendingDelete, Creating, Failed.
+                     * 获取<p>Credential status: Enabled, Disabled, PendingDelete, Creating, Failed</p>
+                     * @return Status <p>Credential status: Enabled, Disabled, PendingDelete, Creating, Failed</p>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置Credential status: Enabled, Disabled, PendingDelete, Creating, Failed.
-                     * @param _status Credential status: Enabled, Disabled, PendingDelete, Creating, Failed.
+                     * 设置<p>Credential status: Enabled, Disabled, PendingDelete, Creating, Failed</p>
+                     * @param _status <p>Credential status: Enabled, Disabled, PendingDelete, Creating, Failed</p>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取Credential deletion date, which takes effect for credentials in `PendingDelete` status and is in UNIX timestamp format
-                     * @return DeleteTime Credential deletion date, which takes effect for credentials in `PendingDelete` status and is in UNIX timestamp format
+                     * 获取<p>Deletion date of the credential, valid when the status is PendingDelete, in unix timestamp</p>
+                     * @return DeleteTime <p>Deletion date of the credential, valid when the status is PendingDelete, in unix timestamp</p>
                      * 
                      */
                     uint64_t GetDeleteTime() const;
 
                     /**
-                     * 设置Credential deletion date, which takes effect for credentials in `PendingDelete` status and is in UNIX timestamp format
-                     * @param _deleteTime Credential deletion date, which takes effect for credentials in `PendingDelete` status and is in UNIX timestamp format
+                     * 设置<p>Deletion date of the credential, valid when the status is PendingDelete, in unix timestamp</p>
+                     * @param _deleteTime <p>Deletion date of the credential, valid when the status is PendingDelete, in unix timestamp</p>
                      * 
                      */
                     void SetDeleteTime(const uint64_t& _deleteTime);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool DeleteTimeHasBeenSet() const;
 
                     /**
-                     * 获取Credential creation time in UNIX timestamp format
-                     * @return CreateTime Credential creation time in UNIX timestamp format
+                     * 获取<p>Creation time of the credential, in unix timestamp</p>
+                     * @return CreateTime <p>Creation time of the credential, in unix timestamp</p>
                      * 
                      */
                     uint64_t GetCreateTime() const;
 
                     /**
-                     * 设置Credential creation time in UNIX timestamp format
-                     * @param _createTime Credential creation time in UNIX timestamp format
+                     * 设置<p>Creation time of the credential, in unix timestamp</p>
+                     * @param _createTime <p>Creation time of the credential, in unix timestamp</p>
                      * 
                      */
                     void SetCreateTime(const uint64_t& _createTime);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取Type of the KMS CMK used to encrypt the credential. `DEFAULT` represents the default key created by Secrets Manager, and `CUSTOMER` represents the user-specified key
-                     * @return KmsKeyType Type of the KMS CMK used to encrypt the credential. `DEFAULT` represents the default key created by Secrets Manager, and `CUSTOMER` represents the user-specified key
+                     * 获取<p>KMS CMK type used to encrypt the credential. DEFAULT indicates the default key created by SecretsManager, and CUSTOMER indicates a user-specified key</p>
+                     * @return KmsKeyType <p>KMS CMK type used to encrypt the credential. DEFAULT indicates the default key created by SecretsManager, and CUSTOMER indicates a user-specified key</p>
                      * 
                      */
                     std::string GetKmsKeyType() const;
 
                     /**
-                     * 设置Type of the KMS CMK used to encrypt the credential. `DEFAULT` represents the default key created by Secrets Manager, and `CUSTOMER` represents the user-specified key
-                     * @param _kmsKeyType Type of the KMS CMK used to encrypt the credential. `DEFAULT` represents the default key created by Secrets Manager, and `CUSTOMER` represents the user-specified key
+                     * 设置<p>KMS CMK type used to encrypt the credential. DEFAULT indicates the default key created by SecretsManager, and CUSTOMER indicates a user-specified key</p>
+                     * @param _kmsKeyType <p>KMS CMK type used to encrypt the credential. DEFAULT indicates the default key created by SecretsManager, and CUSTOMER indicates a user-specified key</p>
                      * 
                      */
                     void SetKmsKeyType(const std::string& _kmsKeyType);
@@ -215,19 +215,15 @@ namespace TencentCloud
                     bool KmsKeyTypeHasBeenSet() const;
 
                     /**
-                     * 获取1: enable rotation; 0: disable rotation
-Note: this field may return null, indicating that no valid values can be obtained.
-                     * @return RotationStatus 1: enable rotation; 0: disable rotation
-Note: this field may return null, indicating that no valid values can be obtained.
+                     * 获取<p>1: -- Rotation enabled; 0: -- Rotation disabled</p>
+                     * @return RotationStatus <p>1: -- Rotation enabled; 0: -- Rotation disabled</p>
                      * 
                      */
                     int64_t GetRotationStatus() const;
 
                     /**
-                     * 设置1: enable rotation; 0: disable rotation
-Note: this field may return null, indicating that no valid values can be obtained.
-                     * @param _rotationStatus 1: enable rotation; 0: disable rotation
-Note: this field may return null, indicating that no valid values can be obtained.
+                     * 设置<p>1: -- Rotation enabled; 0: -- Rotation disabled</p>
+                     * @param _rotationStatus <p>1: -- Rotation enabled; 0: -- Rotation disabled</p>
                      * 
                      */
                     void SetRotationStatus(const int64_t& _rotationStatus);
@@ -240,19 +236,15 @@ Note: this field may return null, indicating that no valid values can be obtaine
                     bool RotationStatusHasBeenSet() const;
 
                     /**
-                     * 获取Start time of the next rotation in UNIX timestamp format
-Note: this field may return null, indicating that no valid values can be obtained.
-                     * @return NextRotationTime Start time of the next rotation in UNIX timestamp format
-Note: this field may return null, indicating that no valid values can be obtained.
+                     * 获取<p>Start time of the next rotation, in unix timestamp</p>
+                     * @return NextRotationTime <p>Start time of the next rotation, in unix timestamp</p>
                      * 
                      */
                     uint64_t GetNextRotationTime() const;
 
                     /**
-                     * 设置Start time of the next rotation in UNIX timestamp format
-Note: this field may return null, indicating that no valid values can be obtained.
-                     * @param _nextRotationTime Start time of the next rotation in UNIX timestamp format
-Note: this field may return null, indicating that no valid values can be obtained.
+                     * 设置<p>Start time of the next rotation, in unix timestamp</p>
+                     * @param _nextRotationTime <p>Start time of the next rotation, in unix timestamp</p>
                      * 
                      */
                     void SetNextRotationTime(const uint64_t& _nextRotationTime);
@@ -265,15 +257,15 @@ Note: this field may return null, indicating that no valid values can be obtaine
                     bool NextRotationTimeHasBeenSet() const;
 
                     /**
-                     * 获取0: custom secret;1: database credential;2: SSH key secret;3: cloud API key secret;4: Redis secret;Note: This field may return `null`, indicating no valid value can be obtained.
-                     * @return SecretType 0: custom secret;1: database credential;2: SSH key secret;3: cloud API key secret;4: Redis secret;Note: This field may return `null`, indicating no valid value can be obtained.
+                     * 获取<p>0: -- User-defined credential; <br>1: -- Cloud product credential; <br>2: -- SSH key pair credential; <br>3: -- Cloud API key pair credential; <br>4: -- Redis credential;</p>
+                     * @return SecretType <p>0: -- User-defined credential; <br>1: -- Cloud product credential; <br>2: -- SSH key pair credential; <br>3: -- Cloud API key pair credential; <br>4: -- Redis credential;</p>
                      * 
                      */
                     int64_t GetSecretType() const;
 
                     /**
-                     * 设置0: custom secret;1: database credential;2: SSH key secret;3: cloud API key secret;4: Redis secret;Note: This field may return `null`, indicating no valid value can be obtained.
-                     * @param _secretType 0: custom secret;1: database credential;2: SSH key secret;3: cloud API key secret;4: Redis secret;Note: This field may return `null`, indicating no valid value can be obtained.
+                     * 设置<p>0: -- User-defined credential; <br>1: -- Cloud product credential; <br>2: -- SSH key pair credential; <br>3: -- Cloud API key pair credential; <br>4: -- Redis credential;</p>
+                     * @param _secretType <p>0: -- User-defined credential; <br>1: -- Cloud product credential; <br>2: -- SSH key pair credential; <br>3: -- Cloud API key pair credential; <br>4: -- Redis credential;</p>
                      * 
                      */
                     void SetSecretType(const int64_t& _secretType);
@@ -286,19 +278,15 @@ Note: this field may return null, indicating that no valid values can be obtaine
                     bool SecretTypeHasBeenSet() const;
 
                     /**
-                     * 获取Tencent Cloud service name, which takes effect only when `SecretType` is 1 (Tencent Cloud service credential)
-Note: this field may return null, indicating that no valid values can be obtained.
-                     * @return ProductName Tencent Cloud service name, which takes effect only when `SecretType` is 1 (Tencent Cloud service credential)
-Note: this field may return null, indicating that no valid values can be obtained.
+                     * 获取<p>Cloud product name, effective only when SecretType is 1, that is, the credential type is cloud product credential</p>
+                     * @return ProductName <p>Cloud product name, effective only when SecretType is 1, that is, the credential type is cloud product credential</p>
                      * 
                      */
                     std::string GetProductName() const;
 
                     /**
-                     * 设置Tencent Cloud service name, which takes effect only when `SecretType` is 1 (Tencent Cloud service credential)
-Note: this field may return null, indicating that no valid values can be obtained.
-                     * @param _productName Tencent Cloud service name, which takes effect only when `SecretType` is 1 (Tencent Cloud service credential)
-Note: this field may return null, indicating that no valid values can be obtained.
+                     * 设置<p>Cloud product name, effective only when SecretType is 1, that is, the credential type is cloud product credential</p>
+                     * @param _productName <p>Cloud product name, effective only when SecretType is 1, that is, the credential type is cloud product credential</p>
                      * 
                      */
                     void SetProductName(const std::string& _productName);
@@ -311,19 +299,15 @@ Note: this field may return null, indicating that no valid values can be obtaine
                     bool ProductNameHasBeenSet() const;
 
                     /**
-                     * 获取Secret name. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
-                     * @return ResourceName Secret name. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
+                     * 获取<p>Effective when the credential type is SSH key pair credential, used to indicate the name of the SSH key pair credential.</p>
+                     * @return ResourceName <p>Effective when the credential type is SSH key pair credential, used to indicate the name of the SSH key pair credential.</p>
                      * 
                      */
                     std::string GetResourceName() const;
 
                     /**
-                     * 设置Secret name. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
-                     * @param _resourceName Secret name. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
+                     * 设置<p>Effective when the credential type is SSH key pair credential, used to indicate the name of the SSH key pair credential.</p>
+                     * @param _resourceName <p>Effective when the credential type is SSH key pair credential, used to indicate the name of the SSH key pair credential.</p>
                      * 
                      */
                     void SetResourceName(const std::string& _resourceName);
@@ -336,19 +320,15 @@ Note: this field may return `null`, indicating that no valid values can be obtai
                     bool ResourceNameHasBeenSet() const;
 
                     /**
-                     * 获取Project ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
-                     * @return ProjectID Project ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
+                     * 获取<p>Effective when the credential type is SSH key pair credential, used to indicate the project ID to which the SSH key pair belongs.</p>
+                     * @return ProjectID <p>Effective when the credential type is SSH key pair credential, used to indicate the project ID to which the SSH key pair belongs.</p>
                      * 
                      */
                     int64_t GetProjectID() const;
 
                     /**
-                     * 设置Project ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
-                     * @param _projectID Project ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
+                     * 设置<p>Effective when the credential type is SSH key pair credential, used to indicate the project ID to which the SSH key pair belongs.</p>
+                     * @param _projectID <p>Effective when the credential type is SSH key pair credential, used to indicate the project ID to which the SSH key pair belongs.</p>
                      * 
                      */
                     void SetProjectID(const int64_t& _projectID);
@@ -361,19 +341,15 @@ Note: this field may return `null`, indicating that no valid values can be obtai
                     bool ProjectIDHasBeenSet() const;
 
                     /**
-                     * 获取ID of the CVM instance associated with the SSH key. ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
-                     * @return AssociatedInstanceIDs ID of the CVM instance associated with the SSH key. ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
+                     * 获取<p>Effective when the credential type is SSH key pair credential, used to indicate the ID of the CVM instance associated with the SSH key pair.</p>
+                     * @return AssociatedInstanceIDs <p>Effective when the credential type is SSH key pair credential, used to indicate the ID of the CVM instance associated with the SSH key pair.</p>
                      * 
                      */
                     std::vector<std::string> GetAssociatedInstanceIDs() const;
 
                     /**
-                     * 设置ID of the CVM instance associated with the SSH key. ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
-                     * @param _associatedInstanceIDs ID of the CVM instance associated with the SSH key. ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
+                     * 设置<p>Effective when the credential type is SSH key pair credential, used to indicate the ID of the CVM instance associated with the SSH key pair.</p>
+                     * @param _associatedInstanceIDs <p>Effective when the credential type is SSH key pair credential, used to indicate the ID of the CVM instance associated with the SSH key pair.</p>
                      * 
                      */
                     void SetAssociatedInstanceIDs(const std::vector<std::string>& _associatedInstanceIDs);
@@ -386,19 +362,15 @@ Note: this field may return `null`, indicating that no valid values can be obtai
                     bool AssociatedInstanceIDsHasBeenSet() const;
 
                     /**
-                     * 获取UIN of the Tencent Cloud API key. This field is valid when the secret type is Tencent Cloud API key secret.
-Note: this field may return `null`, indicating that no valid values can be obtained.
-                     * @return TargetUin UIN of the Tencent Cloud API key. This field is valid when the secret type is Tencent Cloud API key secret.
-Note: this field may return `null`, indicating that no valid values can be obtained.
+                     * 获取<p>Effective when the credential type is cloud API key pair credential, used to indicate the UIN of the user to which the cloud API key pair belongs.</p>
+                     * @return TargetUin <p>Effective when the credential type is cloud API key pair credential, used to indicate the UIN of the user to which the cloud API key pair belongs.</p>
                      * 
                      */
                     uint64_t GetTargetUin() const;
 
                     /**
-                     * 设置UIN of the Tencent Cloud API key. This field is valid when the secret type is Tencent Cloud API key secret.
-Note: this field may return `null`, indicating that no valid values can be obtained.
-                     * @param _targetUin UIN of the Tencent Cloud API key. This field is valid when the secret type is Tencent Cloud API key secret.
-Note: this field may return `null`, indicating that no valid values can be obtained.
+                     * 设置<p>Effective when the credential type is cloud API key pair credential, used to indicate the UIN of the user to which the cloud API key pair belongs.</p>
+                     * @param _targetUin <p>Effective when the credential type is cloud API key pair credential, used to indicate the UIN of the user to which the cloud API key pair belongs.</p>
                      * 
                      */
                     void SetTargetUin(const uint64_t& _targetUin);
@@ -411,19 +383,15 @@ Note: this field may return `null`, indicating that no valid values can be obtai
                     bool TargetUinHasBeenSet() const;
 
                     /**
-                     * 获取Rotation frequency in days. It takes effect when the rotation feature is enabled. 
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @return RotationFrequency Rotation frequency in days. It takes effect when the rotation feature is enabled. 
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 获取<p>Rotation frequency, in days, effective when rotation is enabled.</p>
+                     * @return RotationFrequency <p>Rotation frequency, in days, effective when rotation is enabled.</p>
                      * 
                      */
                     int64_t GetRotationFrequency() const;
 
                     /**
-                     * 设置Rotation frequency in days. It takes effect when the rotation feature is enabled. 
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @param _rotationFrequency Rotation frequency in days. It takes effect when the rotation feature is enabled. 
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 设置<p>Rotation frequency, in days, effective when rotation is enabled.</p>
+                     * @param _rotationFrequency <p>Rotation frequency, in days, effective when rotation is enabled.</p>
                      * 
                      */
                     void SetRotationFrequency(const int64_t& _rotationFrequency);
@@ -436,19 +404,15 @@ Note: This field may return null, indicating that no valid values can be obtaine
                     bool RotationFrequencyHasBeenSet() const;
 
                     /**
-                     * 获取ID of Tencent Cloud resource corresponding with the Secret. 
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @return ResourceID ID of Tencent Cloud resource corresponding with the Secret. 
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 获取<p>ID of the cloud product instance corresponding to the cloud product credential.</p>
+                     * @return ResourceID <p>ID of the cloud product instance corresponding to the cloud product credential.</p>
                      * 
                      */
                     std::string GetResourceID() const;
 
                     /**
-                     * 设置ID of Tencent Cloud resource corresponding with the Secret. 
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @param _resourceID ID of Tencent Cloud resource corresponding with the Secret. 
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 设置<p>ID of the cloud product instance corresponding to the cloud product credential.</p>
+                     * @param _resourceID <p>ID of the cloud product instance corresponding to the cloud product credential.</p>
                      * 
                      */
                     void SetResourceID(const std::string& _resourceID);
@@ -461,19 +425,15 @@ Note: This field may return null, indicating that no valid values can be obtaine
                     bool ResourceIDHasBeenSet() const;
 
                     /**
-                     * 获取The rotation start time.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @return RotationBeginTime The rotation start time.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 获取<p>User-specified start time of rotation.</p>
+                     * @return RotationBeginTime <p>User-specified start time of rotation.</p>
                      * 
                      */
                     std::string GetRotationBeginTime() const;
 
                     /**
-                     * 设置The rotation start time.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @param _rotationBeginTime The rotation start time.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 设置<p>User-specified start time of rotation.</p>
+                     * @param _rotationBeginTime <p>User-specified start time of rotation.</p>
                      * 
                      */
                     void SetRotationBeginTime(const std::string& _rotationBeginTime);
@@ -485,131 +445,229 @@ Note: This field may return null, indicating that no valid values can be obtaine
                      */
                     bool RotationBeginTimeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+                     * @return EncryptType <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+                     * 
+                     */
+                    uint64_t GetEncryptType() const;
+
+                    /**
+                     * 设置<p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+                     * @param _encryptType <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+                     * 
+                     */
+                    void SetEncryptType(const uint64_t& _encryptType);
+
+                    /**
+                     * 判断参数 EncryptType 是否已赋值
+                     * @return EncryptType 是否已赋值
+                     * 
+                     */
+                    bool EncryptTypeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Credential key encryption switching in progress</p>
+                     * @return EncryptSwitching <p>Credential key encryption switching in progress</p>
+                     * 
+                     */
+                    bool GetEncryptSwitching() const;
+
+                    /**
+                     * 设置<p>Credential key encryption switching in progress</p>
+                     * @param _encryptSwitching <p>Credential key encryption switching in progress</p>
+                     * 
+                     */
+                    void SetEncryptSwitching(const bool& _encryptSwitching);
+
+                    /**
+                     * 判断参数 EncryptSwitching 是否已赋值
+                     * @return EncryptSwitching 是否已赋值
+                     * 
+                     */
+                    bool EncryptSwitchingHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Creator UIN string</p>
+                     * @return CreateUinString <p>Creator UIN string</p>
+                     * 
+                     */
+                    std::string GetCreateUinString() const;
+
+                    /**
+                     * 设置<p>Creator UIN string</p>
+                     * @param _createUinString <p>Creator UIN string</p>
+                     * 
+                     */
+                    void SetCreateUinString(const std::string& _createUinString);
+
+                    /**
+                     * 判断参数 CreateUinString 是否已赋值
+                     * @return CreateUinString 是否已赋值
+                     * 
+                     */
+                    bool CreateUinStringHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Owner UIN string</p><p>Used for compatibility with uint64 to prevent precision loss</p>
+                     * @return TargetUinString <p>Owner UIN string</p><p>Used for compatibility with uint64 to prevent precision loss</p>
+                     * 
+                     */
+                    std::string GetTargetUinString() const;
+
+                    /**
+                     * 设置<p>Owner UIN string</p><p>Used for compatibility with uint64 to prevent precision loss</p>
+                     * @param _targetUinString <p>Owner UIN string</p><p>Used for compatibility with uint64 to prevent precision loss</p>
+                     * 
+                     */
+                    void SetTargetUinString(const std::string& _targetUinString);
+
+                    /**
+                     * 判断参数 TargetUinString 是否已赋值
+                     * @return TargetUinString 是否已赋值
+                     * 
+                     */
+                    bool TargetUinStringHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Credential name
+                     * <p>Credential name</p>
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;
 
                     /**
-                     * Credential description
+                     * <p>Description of the credential</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * KMS `KeyId` used to encrypt the credential
+                     * <p>KMS KeyId used to encrypt the credential</p>
                      */
                     std::string m_kmsKeyId;
                     bool m_kmsKeyIdHasBeenSet;
 
                     /**
-                     * Creator UIN
+                     * <p>Creator UIN</p>
                      */
                     uint64_t m_createUin;
                     bool m_createUinHasBeenSet;
 
                     /**
-                     * Credential status: Enabled, Disabled, PendingDelete, Creating, Failed.
+                     * <p>Credential status: Enabled, Disabled, PendingDelete, Creating, Failed</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * Credential deletion date, which takes effect for credentials in `PendingDelete` status and is in UNIX timestamp format
+                     * <p>Deletion date of the credential, valid when the status is PendingDelete, in unix timestamp</p>
                      */
                     uint64_t m_deleteTime;
                     bool m_deleteTimeHasBeenSet;
 
                     /**
-                     * Credential creation time in UNIX timestamp format
+                     * <p>Creation time of the credential, in unix timestamp</p>
                      */
                     uint64_t m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * Type of the KMS CMK used to encrypt the credential. `DEFAULT` represents the default key created by Secrets Manager, and `CUSTOMER` represents the user-specified key
+                     * <p>KMS CMK type used to encrypt the credential. DEFAULT indicates the default key created by SecretsManager, and CUSTOMER indicates a user-specified key</p>
                      */
                     std::string m_kmsKeyType;
                     bool m_kmsKeyTypeHasBeenSet;
 
                     /**
-                     * 1: enable rotation; 0: disable rotation
-Note: this field may return null, indicating that no valid values can be obtained.
+                     * <p>1: -- Rotation enabled; 0: -- Rotation disabled</p>
                      */
                     int64_t m_rotationStatus;
                     bool m_rotationStatusHasBeenSet;
 
                     /**
-                     * Start time of the next rotation in UNIX timestamp format
-Note: this field may return null, indicating that no valid values can be obtained.
+                     * <p>Start time of the next rotation, in unix timestamp</p>
                      */
                     uint64_t m_nextRotationTime;
                     bool m_nextRotationTimeHasBeenSet;
 
                     /**
-                     * 0: custom secret;1: database credential;2: SSH key secret;3: cloud API key secret;4: Redis secret;Note: This field may return `null`, indicating no valid value can be obtained.
+                     * <p>0: -- User-defined credential; <br>1: -- Cloud product credential; <br>2: -- SSH key pair credential; <br>3: -- Cloud API key pair credential; <br>4: -- Redis credential;</p>
                      */
                     int64_t m_secretType;
                     bool m_secretTypeHasBeenSet;
 
                     /**
-                     * Tencent Cloud service name, which takes effect only when `SecretType` is 1 (Tencent Cloud service credential)
-Note: this field may return null, indicating that no valid values can be obtained.
+                     * <p>Cloud product name, effective only when SecretType is 1, that is, the credential type is cloud product credential</p>
                      */
                     std::string m_productName;
                     bool m_productNameHasBeenSet;
 
                     /**
-                     * Secret name. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
+                     * <p>Effective when the credential type is SSH key pair credential, used to indicate the name of the SSH key pair credential.</p>
                      */
                     std::string m_resourceName;
                     bool m_resourceNameHasBeenSet;
 
                     /**
-                     * Project ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
+                     * <p>Effective when the credential type is SSH key pair credential, used to indicate the project ID to which the SSH key pair belongs.</p>
                      */
                     int64_t m_projectID;
                     bool m_projectIDHasBeenSet;
 
                     /**
-                     * ID of the CVM instance associated with the SSH key. ID. This field is only valid when the `SecretType` is set to `2` (SSH key secret).
-Note: this field may return `null`, indicating that no valid values can be obtained.
+                     * <p>Effective when the credential type is SSH key pair credential, used to indicate the ID of the CVM instance associated with the SSH key pair.</p>
                      */
                     std::vector<std::string> m_associatedInstanceIDs;
                     bool m_associatedInstanceIDsHasBeenSet;
 
                     /**
-                     * UIN of the Tencent Cloud API key. This field is valid when the secret type is Tencent Cloud API key secret.
-Note: this field may return `null`, indicating that no valid values can be obtained.
+                     * <p>Effective when the credential type is cloud API key pair credential, used to indicate the UIN of the user to which the cloud API key pair belongs.</p>
                      */
                     uint64_t m_targetUin;
                     bool m_targetUinHasBeenSet;
 
                     /**
-                     * Rotation frequency in days. It takes effect when the rotation feature is enabled. 
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * <p>Rotation frequency, in days, effective when rotation is enabled.</p>
                      */
                     int64_t m_rotationFrequency;
                     bool m_rotationFrequencyHasBeenSet;
 
                     /**
-                     * ID of Tencent Cloud resource corresponding with the Secret. 
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * <p>ID of the cloud product instance corresponding to the cloud product credential.</p>
                      */
                     std::string m_resourceID;
                     bool m_resourceIDHasBeenSet;
 
                     /**
-                     * The rotation start time.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * <p>User-specified start time of rotation.</p>
                      */
                     std::string m_rotationBeginTime;
                     bool m_rotationBeginTimeHasBeenSet;
+
+                    /**
+                     * <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+                     */
+                    uint64_t m_encryptType;
+                    bool m_encryptTypeHasBeenSet;
+
+                    /**
+                     * <p>Credential key encryption switching in progress</p>
+                     */
+                    bool m_encryptSwitching;
+                    bool m_encryptSwitchingHasBeenSet;
+
+                    /**
+                     * <p>Creator UIN string</p>
+                     */
+                    std::string m_createUinString;
+                    bool m_createUinStringHasBeenSet;
+
+                    /**
+                     * <p>Owner UIN string</p><p>Used for compatibility with uint64 to prevent precision loss</p>
+                     */
+                    std::string m_targetUinString;
+                    bool m_targetUinStringHasBeenSet;
 
                 };
             }

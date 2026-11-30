@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取List of permission group rules
-                     * @return RuleList List of permission group rules
+                     * 获取Permission Group Rule List
+                     * @return RuleList Permission Group Rule List
                      * 
                      */
                     std::vector<PGroupRuleInfo> GetRuleList() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * List of permission group rules
+                     * Permission Group Rule List
                      */
                     std::vector<PGroupRuleInfo> m_ruleList;
                     bool m_ruleListHasBeenSet;

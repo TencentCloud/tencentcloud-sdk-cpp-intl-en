@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * List of version ID information.
+                * List of secret version numbers
                 */
                 class VersionInfo : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Version ID.
-                     * @return VersionId Version ID.
+                     * 获取<p>Version number</p>
+                     * @return VersionId <p>Version number</p>
                      * 
                      */
                     std::string GetVersionId() const;
 
                     /**
-                     * 设置Version ID.
-                     * @param _versionId Version ID.
+                     * 设置<p>Version number</p>
+                     * @param _versionId <p>Version number</p>
                      * 
                      */
                     void SetVersionId(const std::string& _versionId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool VersionIdHasBeenSet() const;
 
                     /**
-                     * 获取Creation time, formatted as a Unix timestamp.
-                     * @return CreateTime Creation time, formatted as a Unix timestamp.
+                     * 获取<p>Creation time, unix timestamp.</p>
+                     * @return CreateTime <p>Creation time, unix timestamp.</p>
                      * 
                      */
                     uint64_t GetCreateTime() const;
 
                     /**
-                     * 设置Creation time, formatted as a Unix timestamp.
-                     * @param _createTime Creation time, formatted as a Unix timestamp.
+                     * 设置<p>Creation time, unix timestamp.</p>
+                     * @param _createTime <p>Creation time, unix timestamp.</p>
                      * 
                      */
                     void SetCreateTime(const uint64_t& _createTime);
@@ -88,19 +88,46 @@ namespace TencentCloud
                      */
                     bool CreateTimeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>List of public version tags held by this version, used to view tag targets.</p><p>Custom, cloud product, and Redis/MongoDB secrets return this field in the version list, containing only Stage_Current. An empty array [] is returned when there are no tags.</p>
+                     * @return VersionStages <p>List of public version tags held by this version, used to view tag targets.</p><p>Custom, cloud product, and Redis/MongoDB secrets return this field in the version list, containing only Stage_Current. An empty array [] is returned when there are no tags.</p>
+                     * 
+                     */
+                    std::vector<std::string> GetVersionStages() const;
+
+                    /**
+                     * 设置<p>List of public version tags held by this version, used to view tag targets.</p><p>Custom, cloud product, and Redis/MongoDB secrets return this field in the version list, containing only Stage_Current. An empty array [] is returned when there are no tags.</p>
+                     * @param _versionStages <p>List of public version tags held by this version, used to view tag targets.</p><p>Custom, cloud product, and Redis/MongoDB secrets return this field in the version list, containing only Stage_Current. An empty array [] is returned when there are no tags.</p>
+                     * 
+                     */
+                    void SetVersionStages(const std::vector<std::string>& _versionStages);
+
+                    /**
+                     * 判断参数 VersionStages 是否已赋值
+                     * @return VersionStages 是否已赋值
+                     * 
+                     */
+                    bool VersionStagesHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Version ID.
+                     * <p>Version number</p>
                      */
                     std::string m_versionId;
                     bool m_versionIdHasBeenSet;
 
                     /**
-                     * Creation time, formatted as a Unix timestamp.
+                     * <p>Creation time, unix timestamp.</p>
                      */
                     uint64_t m_createTime;
                     bool m_createTimeHasBeenSet;
+
+                    /**
+                     * <p>List of public version tags held by this version, used to view tag targets.</p><p>Custom, cloud product, and Redis/MongoDB secrets return this field in the version list, containing only Stage_Current. An empty array [] is returned when there are no tags.</p>
+                     */
+                    std::vector<std::string> m_versionStages;
+                    bool m_versionStagesHasBeenSet;
 
                 };
             }

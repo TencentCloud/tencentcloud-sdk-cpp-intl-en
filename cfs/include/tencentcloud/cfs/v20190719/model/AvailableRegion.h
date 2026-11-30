@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Versioning - array of regions
+                * Version Control - Zone Array
                 */
                 class AvailableRegion : public AbstractModel
                 {
@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Region name, such as "ap-beijing"
-                     * @return Region Region name, such as "ap-beijing"
+                     * 获取Zone name, for example, ap-beijing
+                     * @return Region Zone name, for example, ap-beijing
                      * 
                      */
                     std::string GetRegion() const;
 
                     /**
-                     * 设置Region name, such as "ap-beijing"
-                     * @param _region Region name, such as "ap-beijing"
+                     * 设置Zone name, for example, ap-beijing
+                     * @param _region Zone name, for example, ap-beijing
                      * 
                      */
                     void SetRegion(const std::string& _region);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool RegionHasBeenSet() const;
 
                     /**
-                     * 获取Region name, such as "bj"
-                     * @return RegionName Region name, such as "bj"
+                     * 获取Zone name, for example, bj
+                     * @return RegionName Zone name, for example, bj
                      * 
                      */
                     std::string GetRegionName() const;
 
                     /**
-                     * 设置Region name, such as "bj"
-                     * @param _regionName Region name, such as "bj"
+                     * 设置Zone name, for example, bj
+                     * @param _regionName Zone name, for example, bj
                      * 
                      */
                     void SetRegionName(const std::string& _regionName);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool RegionNameHasBeenSet() const;
 
                     /**
-                     * 获取Region availability. If a region has at least one AZ where resources are purchasable, this value will be `AVAILABLE`; otherwise, it will be `UNAVAILABLE`
-                     * @return RegionStatus Region availability. If a region has at least one AZ where resources are purchasable, this value will be `AVAILABLE`; otherwise, it will be `UNAVAILABLE`
+                     * 获取Zone availability. When at least one availability zone in the zone is available for sale, the value is Available. Otherwise, it is Unavailable.
+                     * @return RegionStatus Zone availability. When at least one availability zone in the zone is available for sale, the value is Available. Otherwise, it is Unavailable.
                      * 
                      */
                     std::string GetRegionStatus() const;
 
                     /**
-                     * 设置Region availability. If a region has at least one AZ where resources are purchasable, this value will be `AVAILABLE`; otherwise, it will be `UNAVAILABLE`
-                     * @param _regionStatus Region availability. If a region has at least one AZ where resources are purchasable, this value will be `AVAILABLE`; otherwise, it will be `UNAVAILABLE`
+                     * 设置Zone availability. When at least one availability zone in the zone is available for sale, the value is Available. Otherwise, it is Unavailable.
+                     * @param _regionStatus Zone availability. When at least one availability zone in the zone is available for sale, the value is Available. Otherwise, it is Unavailable.
                      * 
                      */
                     void SetRegionStatus(const std::string& _regionStatus);
@@ -111,15 +111,15 @@ namespace TencentCloud
                     bool RegionStatusHasBeenSet() const;
 
                     /**
-                     * 获取Array of AZs
-                     * @return Zones Array of AZs
+                     * 获取Availability Zone Array
+                     * @return Zones Availability Zone Array
                      * 
                      */
                     std::vector<AvailableZone> GetZones() const;
 
                     /**
-                     * 设置Array of AZs
-                     * @param _zones Array of AZs
+                     * 设置Availability Zone Array
+                     * @param _zones Availability Zone Array
                      * 
                      */
                     void SetZones(const std::vector<AvailableZone>& _zones);
@@ -132,15 +132,15 @@ namespace TencentCloud
                     bool ZonesHasBeenSet() const;
 
                     /**
-                     * 获取Region name, such as "Guangzhou"
-                     * @return RegionCnName Region name, such as "Guangzhou"
+                     * 获取Zone name (Chinese), for example, Guangzhou
+                     * @return RegionCnName Zone name (Chinese), for example, Guangzhou
                      * 
                      */
                     std::string GetRegionCnName() const;
 
                     /**
-                     * 设置Region name, such as "Guangzhou"
-                     * @param _regionCnName Region name, such as "Guangzhou"
+                     * 设置Zone name (Chinese), for example, Guangzhou
+                     * @param _regionCnName Zone name (Chinese), for example, Guangzhou
                      * 
                      */
                     void SetRegionCnName(const std::string& _regionCnName);
@@ -155,31 +155,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Region name, such as "ap-beijing"
+                     * Zone name, for example, ap-beijing
                      */
                     std::string m_region;
                     bool m_regionHasBeenSet;
 
                     /**
-                     * Region name, such as "bj"
+                     * Zone name, for example, bj
                      */
                     std::string m_regionName;
                     bool m_regionNameHasBeenSet;
 
                     /**
-                     * Region availability. If a region has at least one AZ where resources are purchasable, this value will be `AVAILABLE`; otherwise, it will be `UNAVAILABLE`
+                     * Zone availability. When at least one availability zone in the zone is available for sale, the value is Available. Otherwise, it is Unavailable.
                      */
                     std::string m_regionStatus;
                     bool m_regionStatusHasBeenSet;
 
                     /**
-                     * Array of AZs
+                     * Availability Zone Array
                      */
                     std::vector<AvailableZone> m_zones;
                     bool m_zonesHasBeenSet;
 
                     /**
-                     * Region name, such as "Guangzhou"
+                     * Zone name (Chinese), for example, Guangzhou
                      */
                     std::string m_regionCnName;
                     bool m_regionCnNameHasBeenSet;

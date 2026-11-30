@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool AutoSnapshotPolicyIdHasBeenSet() const;
 
                     /**
-                     * 获取Page offset
-                     * @return Offset Page offset
+                     * 获取Page number.
+                     * @return Offset Page number.
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置Page offset
-                     * @param _offset Page offset
+                     * 设置Page number.
+                     * @param _offset Page number.
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取Page length
-                     * @return Limit Page length
+                     * 获取Page length.
+                     * @return Limit Page length.
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置Page length
-                     * @param _limit Page length
+                     * 设置Page length.
+                     * @param _limit Page length.
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取Filters
-                     * @return Filters Filters
+                     * 获取Filter criteria.
+                     * @return Filters Filter criteria.
                      * 
                      */
                     std::vector<Filter> GetFilters() const;
 
                     /**
-                     * 设置Filters
-                     * @param _filters Filters
+                     * 设置Filter criteria.
+                     * @param _filters Filter criteria.
                      * 
                      */
                     void SetFilters(const std::vector<Filter>& _filters);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取Ascending or descending order
-                     * @return Order Ascending or descending order
+                     * 获取Ascending or descending order.
+                     * @return Order Ascending or descending order.
                      * 
                      */
                     std::string GetOrder() const;
 
                     /**
-                     * 设置Ascending or descending order
-                     * @param _order Ascending or descending order
+                     * 设置Ascending or descending order.
+                     * @param _order Ascending or descending order.
                      * 
                      */
                     void SetOrder(const std::string& _order);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool OrderHasBeenSet() const;
 
                     /**
-                     * 获取Sorting field
-                     * @return OrderField Sorting field
+                     * 获取Sorting field. Valid values:
+                     * @return OrderField Sorting field. Valid values:
                      * 
                      */
                     std::string GetOrderField() const;
 
                     /**
-                     * 设置Sorting field
-                     * @param _orderField Sorting field
+                     * 设置Sorting field. Valid values:
+                     * @param _orderField Sorting field. Valid values:
                      * 
                      */
                     void SetOrderField(const std::string& _orderField);
@@ -178,31 +178,31 @@ namespace TencentCloud
                     bool m_autoSnapshotPolicyIdHasBeenSet;
 
                     /**
-                     * Page offset
+                     * Page number.
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * Page length
+                     * Page length.
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * Filters
+                     * Filter criteria.
                      */
                     std::vector<Filter> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * Ascending or descending order
+                     * Ascending or descending order.
                      */
                     std::string m_order;
                     bool m_orderHasBeenSet;
 
                     /**
-                     * Sorting field
+                     * Sorting field. Valid values:
                      */
                     std::string m_orderField;
                     bool m_orderFieldHasBeenSet;

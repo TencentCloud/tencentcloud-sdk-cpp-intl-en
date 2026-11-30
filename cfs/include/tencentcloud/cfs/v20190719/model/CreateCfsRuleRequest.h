@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
-                     * @return PGroupId Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+                     * 获取Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+                     * @return PGroupId Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
                      * 
                      */
                     std::string GetPGroupId() const;
 
                     /**
-                     * 设置Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
-                     * @param _pGroupId Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+                     * 设置Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+                     * @param _pGroupId Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
                      * 
                      */
                     void SetPGroupId(const std::string& _pGroupId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool PGroupIdHasBeenSet() const;
 
                     /**
-                     * 获取You can enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default visiting address is `*`, indicating that all IPs are allowed. Please note that you need to enter the CVM instance's private IP here.
-                     * @return AuthClientIp You can enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default visiting address is `*`, indicating that all IPs are allowed. Please note that you need to enter the CVM instance's private IP here.
+                     * 获取Enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default address is *, indicating that all IPs are allowed. Be sure to enter the CVM instance's private network IP.
+                     * @return AuthClientIp Enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default address is *, indicating that all IPs are allowed. Be sure to enter the CVM instance's private network IP.
                      * 
                      */
                     std::string GetAuthClientIp() const;
 
                     /**
-                     * 设置You can enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default visiting address is `*`, indicating that all IPs are allowed. Please note that you need to enter the CVM instance's private IP here.
-                     * @param _authClientIp You can enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default visiting address is `*`, indicating that all IPs are allowed. Please note that you need to enter the CVM instance's private IP here.
+                     * 设置Enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default address is *, indicating that all IPs are allowed. Be sure to enter the CVM instance's private network IP.
+                     * @param _authClientIp Enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default address is *, indicating that all IPs are allowed. Be sure to enter the CVM instance's private network IP.
                      * 
                      */
                     void SetAuthClientIp(const std::string& _authClientIp);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool AuthClientIpHasBeenSet() const;
 
                     /**
-                     * 获取Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
-                     * @return Priority Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
+                     * 获取Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
+                     * @return Priority Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
                      * 
                      */
                     int64_t GetPriority() const;
 
                     /**
-                     * 设置Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
-                     * @param _priority Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
+                     * 设置Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
+                     * @param _priority Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
                      * 
                      */
                     void SetPriority(const int64_t& _priority);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool PriorityHasBeenSet() const;
 
                     /**
-                     * 获取Read/write permission. Valid values: RO (read-only), RW (read & write). Default value: RO
-                     * @return RWPermission Read/write permission. Valid values: RO (read-only), RW (read & write). Default value: RO
+                     * 获取Read-write permissions. The value can be RO or RW. Wherein, "RO" indicates read-only and "RW" indicates read-write. It is read-only by default if not specified.
+                     * @return RWPermission Read-write permissions. The value can be RO or RW. Wherein, "RO" indicates read-only and "RW" indicates read-write. It is read-only by default if not specified.
                      * 
                      */
                     std::string GetRWPermission() const;
 
                     /**
-                     * 设置Read/write permission. Valid values: RO (read-only), RW (read & write). Default value: RO
-                     * @param _rWPermission Read/write permission. Valid values: RO (read-only), RW (read & write). Default value: RO
+                     * 设置Read-write permissions. The value can be RO or RW. Wherein, "RO" indicates read-only and "RW" indicates read-write. It is read-only by default if not specified.
+                     * @param _rWPermission Read-write permissions. The value can be RO or RW. Wherein, "RO" indicates read-only and "RW" indicates read-write. It is read-only by default if not specified.
                      * 
                      */
                     void SetRWPermission(const std::string& _rWPermission);
@@ -127,34 +127,34 @@ namespace TencentCloud
                     bool RWPermissionHasBeenSet() const;
 
                     /**
-                     * 获取User permission. valid values: all_squash, no_all_squash, root_squash, no_root_squash. default value: root_squash.
-All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+                     * 获取User permissions. Valid values: all_squash, no_all_squash, root_squash, and no_root_squash. The default value is root_squash
+all_squash: All access users (including root) are mapped to anonymous users or user groups.
+no_all_squash: All access users (including root) retain their original UID/GID information.
+root_squash: Maps the root user to an anonymous user or user group, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as no_all_squash. All access users (including root) retain their original UID/GID information.
 
-                     * @return UserPermission User permission. valid values: all_squash, no_all_squash, root_squash, no_root_squash. default value: root_squash.
-All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+                     * @return UserPermission User permissions. Valid values: all_squash, no_all_squash, root_squash, and no_root_squash. The default value is root_squash
+all_squash: All access users (including root) are mapped to anonymous users or user groups.
+no_all_squash: All access users (including root) retain their original UID/GID information.
+root_squash: Maps the root user to an anonymous user or user group, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as no_all_squash. All access users (including root) retain their original UID/GID information.
 
                      * 
                      */
                     std::string GetUserPermission() const;
 
                     /**
-                     * 设置User permission. valid values: all_squash, no_all_squash, root_squash, no_root_squash. default value: root_squash.
-All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+                     * 设置User permissions. Valid values: all_squash, no_all_squash, root_squash, and no_root_squash. The default value is root_squash
+all_squash: All access users (including root) are mapped to anonymous users or user groups.
+no_all_squash: All access users (including root) retain their original UID/GID information.
+root_squash: Maps the root user to an anonymous user or user group, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as no_all_squash. All access users (including root) retain their original UID/GID information.
 
-                     * @param _userPermission User permission. valid values: all_squash, no_all_squash, root_squash, no_root_squash. default value: root_squash.
-All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+                     * @param _userPermission User permissions. Valid values: all_squash, no_all_squash, root_squash, and no_root_squash. The default value is root_squash
+all_squash: All access users (including root) are mapped to anonymous users or user groups.
+no_all_squash: All access users (including root) retain their original UID/GID information.
+root_squash: Maps the root user to an anonymous user or user group, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as no_all_squash. All access users (including root) retain their original UID/GID information.
 
                      * 
                      */
@@ -170,35 +170,35 @@ no_root_squash: has the same effect as no_all_squash. all accessing users (inclu
                 private:
 
                     /**
-                     * Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+                     * Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
                      */
                     std::string m_pGroupId;
                     bool m_pGroupIdHasBeenSet;
 
                     /**
-                     * You can enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default visiting address is `*`, indicating that all IPs are allowed. Please note that you need to enter the CVM instance's private IP here.
+                     * Enter a single IP or IP range, such as 10.1.10.11 or 10.10.1.0/24. The default address is *, indicating that all IPs are allowed. Be sure to enter the CVM instance's private network IP.
                      */
                     std::string m_authClientIp;
                     bool m_authClientIpHasBeenSet;
 
                     /**
-                     * Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
+                     * Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
                      */
                     int64_t m_priority;
                     bool m_priorityHasBeenSet;
 
                     /**
-                     * Read/write permission. Valid values: RO (read-only), RW (read & write). Default value: RO
+                     * Read-write permissions. The value can be RO or RW. Wherein, "RO" indicates read-only and "RW" indicates read-write. It is read-only by default if not specified.
                      */
                     std::string m_rWPermission;
                     bool m_rWPermissionHasBeenSet;
 
                     /**
-                     * User permission. valid values: all_squash, no_all_squash, root_squash, no_root_squash. default value: root_squash.
-All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+                     * User permissions. Valid values: all_squash, no_all_squash, root_squash, and no_root_squash. The default value is root_squash
+all_squash: All access users (including root) are mapped to anonymous users or user groups.
+no_all_squash: All access users (including root) retain their original UID/GID information.
+root_squash: Maps the root user to an anonymous user or user group, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as no_all_squash. All access users (including root) retain their original UID/GID information.
 
                      */
                     std::string m_userPermission;

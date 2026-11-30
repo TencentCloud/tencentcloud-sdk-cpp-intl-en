@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool TaskIdHasBeenSet() const;
 
                     /**
-                     * 获取Download file type, including FileSuccessList, FileTotalList, FileFailedList.
-                     * @return Type Download file type, including FileSuccessList, FileTotalList, FileFailedList.
+                     * 获取Type of the file to download. Valid values: FileSuccessList, FileTotalList, and FileFailedList.
+                     * @return Type Type of the file to download. Valid values: FileSuccessList, FileTotalList, and FileFailedList.
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置Download file type, including FileSuccessList, FileTotalList, FileFailedList.
-                     * @param _type Download file type, including FileSuccessList, FileTotalList, FileFailedList.
+                     * 设置Type of the file to download. Valid values: FileSuccessList, FileTotalList, and FileFailedList.
+                     * @param _type Type of the file to download. Valid values: FileSuccessList, FileTotalList, and FileFailedList.
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -93,7 +93,7 @@ namespace TencentCloud
                     bool m_taskIdHasBeenSet;
 
                     /**
-                     * Download file type, including FileSuccessList, FileTotalList, FileFailedList.
+                     * Type of the file to download. Valid values: FileSuccessList, FileTotalList, and FileFailedList.
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;

@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Name of the created credential.
-                     * @return SecretName Name of the created credential.
+                     * 获取<p>Name of the created secret.</p>
+                     * @return SecretName <p>Name of the created secret.</p>
                      * 
                      */
                     std::string GetSecretName() const;
@@ -58,12 +58,8 @@ namespace TencentCloud
                     bool SecretNameHasBeenSet() const;
 
                     /**
-                     * 获取Tag operation return code. 0: success; 1: internal error; 2: business processing error.
-Note: this field may return null, indicating that no valid values can be obtained.
-Note: this field may return null, indicating that no valid values can be obtained.
-                     * @return TagCode Tag operation return code. 0: success; 1: internal error; 2: business processing error.
-Note: this field may return null, indicating that no valid values can be obtained.
-Note: this field may return null, indicating that no valid values can be obtained.
+                     * 获取<p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error.</p>
+                     * @return TagCode <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error.</p>
                      * 
                      */
                     uint64_t GetTagCode() const;
@@ -76,10 +72,8 @@ Note: this field may return null, indicating that no valid values can be obtaine
                     bool TagCodeHasBeenSet() const;
 
                     /**
-                     * 获取Tag operation return message.
-Note: this field may return null, indicating that no valid values can be obtained.
-                     * @return TagMsg Tag operation return message.
-Note: this field may return null, indicating that no valid values can be obtained.
+                     * 获取<p>Return message of the tag operation.</p>
+                     * @return TagMsg <p>Return message of the tag operation.</p>
                      * 
                      */
                     std::string GetTagMsg() const;
@@ -92,8 +86,8 @@ Note: this field may return null, indicating that no valid values can be obtaine
                     bool TagMsgHasBeenSet() const;
 
                     /**
-                     * 获取ID of the created Tencent Cloud service credential async task.
-                     * @return FlowID ID of the created Tencent Cloud service credential async task.
+                     * 获取<p>ID of the asynchronous task for creating the cloud product secret.</p>
+                     * @return FlowID <p>ID of the asynchronous task for creating the cloud product secret.</p>
                      * 
                      */
                     int64_t GetFlowID() const;
@@ -108,28 +102,25 @@ Note: this field may return null, indicating that no valid values can be obtaine
                 private:
 
                     /**
-                     * Name of the created credential.
+                     * <p>Name of the created secret.</p>
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;
 
                     /**
-                     * Tag operation return code. 0: success; 1: internal error; 2: business processing error.
-Note: this field may return null, indicating that no valid values can be obtained.
-Note: this field may return null, indicating that no valid values can be obtained.
+                     * <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error.</p>
                      */
                     uint64_t m_tagCode;
                     bool m_tagCodeHasBeenSet;
 
                     /**
-                     * Tag operation return message.
-Note: this field may return null, indicating that no valid values can be obtained.
+                     * <p>Return message of the tag operation.</p>
                      */
                     std::string m_tagMsg;
                     bool m_tagMsgHasBeenSet;
 
                     /**
-                     * ID of the created Tencent Cloud service credential async task.
+                     * <p>ID of the asynchronous task for creating the cloud product secret.</p>
                      */
                     int64_t m_flowID;
                     bool m_flowIDHasBeenSet;

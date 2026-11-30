@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取ID of the SSH key.
-                     * @return SSHKeyID ID of the SSH key.
+                     * 获取SSH key pair ID.
+                     * @return SSHKeyID SSH key pair ID.
                      * 
                      */
                     std::string GetSSHKeyID() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool SSHKeyIDHasBeenSet() const;
 
                     /**
-                     * 获取Plaintext value of the Base64-encoded public key.
-                     * @return PublicKey Plaintext value of the Base64-encoded public key.
+                     * 获取Public key in plaintext, encoded in base64.
+                     * @return PublicKey Public key in plaintext, encoded in base64.
                      * 
                      */
                     std::string GetPublicKey() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool PublicKeyHasBeenSet() const;
 
                     /**
-                     * 获取Plaintext value of the Base64-encoded private key.
-                     * @return PrivateKey Plaintext value of the Base64-encoded private key.
+                     * 获取Private key in plaintext, encoded in base64.
+                     * @return PrivateKey Private key in plaintext, encoded in base64.
                      * 
                      */
                     std::string GetPrivateKey() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool PrivateKeyHasBeenSet() const;
 
                     /**
-                     * 获取ID of the project to which the SSH key belongs.
-                     * @return ProjectID ID of the project to which the SSH key belongs.
+                     * 获取ID of the project to which the key pair belongs.
+                     * @return ProjectID ID of the project to which the key pair belongs.
                      * 
                      */
                     int64_t GetProjectID() const;
@@ -100,10 +100,10 @@ namespace TencentCloud
                     bool ProjectIDHasBeenSet() const;
 
                     /**
-                     * 获取Description of the SSH key.
-The description can be modified in the CVM console.
-                     * @return SSHKeyDescription Description of the SSH key.
-The description can be modified in the CVM console.
+                     * 获取Description of the SSH key pair.
+Users can modify the description of the key pair in the CVM console.
+                     * @return SSHKeyDescription Description of the SSH key pair.
+Users can modify the description of the key pair in the CVM console.
                      * 
                      */
                     std::string GetSSHKeyDescription() const;
@@ -116,10 +116,10 @@ The description can be modified in the CVM console.
                     bool SSHKeyDescriptionHasBeenSet() const;
 
                     /**
-                     * 获取Name of the SSH key.
-The name can be modified in the CVM console.
-                     * @return SSHKeyName Name of the SSH key.
-The name can be modified in the CVM console.
+                     * 获取Name of the SSH key pair.
+Users can modify the name of the key pair in the CVM console.
+                     * @return SSHKeyName Name of the SSH key pair.
+Users can modify the name of the key pair in the CVM console.
                      * 
                      */
                     std::string GetSSHKeyName() const;
@@ -134,39 +134,39 @@ The name can be modified in the CVM console.
                 private:
 
                     /**
-                     * ID of the SSH key.
+                     * SSH key pair ID.
                      */
                     std::string m_sSHKeyID;
                     bool m_sSHKeyIDHasBeenSet;
 
                     /**
-                     * Plaintext value of the Base64-encoded public key.
+                     * Public key in plaintext, encoded in base64.
                      */
                     std::string m_publicKey;
                     bool m_publicKeyHasBeenSet;
 
                     /**
-                     * Plaintext value of the Base64-encoded private key.
+                     * Private key in plaintext, encoded in base64.
                      */
                     std::string m_privateKey;
                     bool m_privateKeyHasBeenSet;
 
                     /**
-                     * ID of the project to which the SSH key belongs.
+                     * ID of the project to which the key pair belongs.
                      */
                     int64_t m_projectID;
                     bool m_projectIDHasBeenSet;
 
                     /**
-                     * Description of the SSH key.
-The description can be modified in the CVM console.
+                     * Description of the SSH key pair.
+Users can modify the description of the key pair in the CVM console.
                      */
                     std::string m_sSHKeyDescription;
                     bool m_sSHKeyDescriptionHasBeenSet;
 
                     /**
-                     * Name of the SSH key.
-The name can be modified in the CVM console.
+                     * Name of the SSH key pair.
+Users can modify the name of the key pair in the CVM console.
                      */
                     std::string m_sSHKeyName;
                     bool m_sSHKeyNameHasBeenSet;

@@ -48,30 +48,30 @@ namespace TencentCloud
 
                     /**
                      * 获取Operation type
-CreateCfsSnapshot: create a snapshot.
-DeleteCfsSnapshot: delete snapshot.
-CreateCfsFileSystem: create a file system.
-UpdateCfsSnapshotAttribute: update snapshot.
+CreateCfsSnapshot: Creates a snapshot
+DeleteCfsSnapshot: Deletes a snapshot
+CreateCfsFileSystem: Creates a file system
+UpdateCfsSnapshotAttribute: Updates a snapshot
                      * @return Action Operation type
-CreateCfsSnapshot: create a snapshot.
-DeleteCfsSnapshot: delete snapshot.
-CreateCfsFileSystem: create a file system.
-UpdateCfsSnapshotAttribute: update snapshot.
+CreateCfsSnapshot: Creates a snapshot
+DeleteCfsSnapshot: Deletes a snapshot
+CreateCfsFileSystem: Creates a file system
+UpdateCfsSnapshotAttribute: Updates a snapshot
                      * 
                      */
                     std::string GetAction() const;
 
                     /**
                      * 设置Operation type
-CreateCfsSnapshot: create a snapshot.
-DeleteCfsSnapshot: delete snapshot.
-CreateCfsFileSystem: create a file system.
-UpdateCfsSnapshotAttribute: update snapshot.
+CreateCfsSnapshot: Creates a snapshot
+DeleteCfsSnapshot: Deletes a snapshot
+CreateCfsFileSystem: Creates a file system
+UpdateCfsSnapshotAttribute: Updates a snapshot
                      * @param _action Operation type
-CreateCfsSnapshot: create a snapshot.
-DeleteCfsSnapshot: delete snapshot.
-CreateCfsFileSystem: create a file system.
-UpdateCfsSnapshotAttribute: update snapshot.
+CreateCfsSnapshot: Creates a snapshot
+DeleteCfsSnapshot: Deletes a snapshot
+CreateCfsFileSystem: Creates a file system
+UpdateCfsSnapshotAttribute: Updates a snapshot
                      * 
                      */
                     void SetAction(const std::string& _action);
@@ -84,15 +84,15 @@ UpdateCfsSnapshotAttribute: update snapshot.
                     bool ActionHasBeenSet() const;
 
                     /**
-                     * 获取Operation time
-                     * @return ActionTime Operation time
+                     * 获取Operation time.
+                     * @return ActionTime Operation time.
                      * 
                      */
                     std::string GetActionTime() const;
 
                     /**
-                     * 设置Operation time
-                     * @param _actionTime Operation time
+                     * 设置Operation time.
+                     * @param _actionTime Operation time.
                      * 
                      */
                     void SetActionTime(const std::string& _actionTime);
@@ -105,12 +105,12 @@ UpdateCfsSnapshotAttribute: update snapshot.
                     bool ActionTimeHasBeenSet() const;
 
                     /**
-                     * 获取Operation name.
+                     * 获取Operation name
 CreateCfsSnapshot
 DeleteCfsSnapshot
 CreateCfsFileSystem
 UpdateCfsSnapshotAttribute
-                     * @return ActionName Operation name.
+                     * @return ActionName Operation name
 CreateCfsSnapshot
 DeleteCfsSnapshot
 CreateCfsFileSystem
@@ -120,12 +120,12 @@ UpdateCfsSnapshotAttribute
                     std::string GetActionName() const;
 
                     /**
-                     * 设置Operation name.
+                     * 设置Operation name
 CreateCfsSnapshot
 DeleteCfsSnapshot
 CreateCfsFileSystem
 UpdateCfsSnapshotAttribute
-                     * @param _actionName Operation name.
+                     * @param _actionName Operation name
 CreateCfsSnapshot
 DeleteCfsSnapshot
 CreateCfsFileSystem
@@ -163,15 +163,15 @@ UpdateCfsSnapshotAttribute
                     bool OperatorHasBeenSet() const;
 
                     /**
-                     * 获取1- task in progress; 2- task success; 3- task failure.
-                     * @return Result 1- task in progress; 2- task success; 3- task failure.
+                     * 获取1-In progress; 2-Succeeded; 3-Failed.
+                     * @return Result 1-In progress; 2-Succeeded; 3-Failed.
                      * 
                      */
                     uint64_t GetResult() const;
 
                     /**
-                     * 设置1- task in progress; 2- task success; 3- task failure.
-                     * @param _result 1- task in progress; 2- task success; 3- task failure.
+                     * 设置1-In progress; 2-Succeeded; 3-Failed.
+                     * @param _result 1-In progress; 2-Succeeded; 3-Failed.
                      * 
                      */
                     void SetResult(const uint64_t& _result);
@@ -187,22 +187,22 @@ UpdateCfsSnapshotAttribute
 
                     /**
                      * Operation type
-CreateCfsSnapshot: create a snapshot.
-DeleteCfsSnapshot: delete snapshot.
-CreateCfsFileSystem: create a file system.
-UpdateCfsSnapshotAttribute: update snapshot.
+CreateCfsSnapshot: Creates a snapshot
+DeleteCfsSnapshot: Deletes a snapshot
+CreateCfsFileSystem: Creates a file system
+UpdateCfsSnapshotAttribute: Updates a snapshot
                      */
                     std::string m_action;
                     bool m_actionHasBeenSet;
 
                     /**
-                     * Operation time
+                     * Operation time.
                      */
                     std::string m_actionTime;
                     bool m_actionTimeHasBeenSet;
 
                     /**
-                     * Operation name.
+                     * Operation name
 CreateCfsSnapshot
 DeleteCfsSnapshot
 CreateCfsFileSystem
@@ -218,7 +218,7 @@ UpdateCfsSnapshotAttribute
                     bool m_operatorHasBeenSet;
 
                     /**
-                     * 1- task in progress; 2- task success; 3- task failure.
+                     * 1-In progress; 2-Succeeded; 3-Failed.
                      */
                     uint64_t m_result;
                     bool m_resultHasBeenSet;

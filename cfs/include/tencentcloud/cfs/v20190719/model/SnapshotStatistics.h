@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * File system snapshot statistics
+                * File System Snapshot Statistics
                 */
                 class SnapshotStatistics : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Region
-                     * @return Region Region
+                     * 获取Region.
+                     * @return Region Region.
                      * 
                      */
                     std::string GetRegion() const;
 
                     /**
-                     * 设置Region
-                     * @param _region Region
+                     * 设置Region.
+                     * @param _region Region.
                      * 
                      */
                     void SetRegion(const std::string& _region);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool RegionHasBeenSet() const;
 
                     /**
-                     * 获取Total number of snapshots
-                     * @return SnapshotNumber Total number of snapshots
+                     * 获取Total Number of Snapshots
+                     * @return SnapshotNumber Total Number of Snapshots
                      * 
                      */
                     uint64_t GetSnapshotNumber() const;
 
                     /**
-                     * 设置Total number of snapshots
-                     * @param _snapshotNumber Total number of snapshots
+                     * 设置Total Number of Snapshots
+                     * @param _snapshotNumber Total Number of Snapshots
                      * 
                      */
                     void SetSnapshotNumber(const uint64_t& _snapshotNumber);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool SnapshotNumberHasBeenSet() const;
 
                     /**
-                     * 获取Total snapshot capacity in MiB.
-                     * @return SnapshotSize Total snapshot capacity in MiB.
+                     * 获取Total snapshot capacity, in MiB.
+                     * @return SnapshotSize Total snapshot capacity, in MiB.
                      * 
                      */
                     uint64_t GetSnapshotSize() const;
 
                     /**
-                     * 设置Total snapshot capacity in MiB.
-                     * @param _snapshotSize Total snapshot capacity in MiB.
+                     * 设置Total snapshot capacity, in MiB.
+                     * @param _snapshotSize Total snapshot capacity, in MiB.
                      * 
                      */
                     void SetSnapshotSize(const uint64_t& _snapshotSize);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Region
+                     * Region.
                      */
                     std::string m_region;
                     bool m_regionHasBeenSet;
 
                     /**
-                     * Total number of snapshots
+                     * Total Number of Snapshots
                      */
                     uint64_t m_snapshotNumber;
                     bool m_snapshotNumberHasBeenSet;
 
                     /**
-                     * Total snapshot capacity in MiB.
+                     * Total snapshot capacity, in MiB.
                      */
                     uint64_t m_snapshotSize;
                     bool m_snapshotSizeHasBeenSet;

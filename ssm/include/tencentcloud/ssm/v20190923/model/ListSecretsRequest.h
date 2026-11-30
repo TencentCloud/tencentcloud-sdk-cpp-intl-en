@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Starting position of the list, starting at 0. If not specified, 0 is used by default.
-                     * @return Offset Starting position of the list, starting at 0. If not specified, 0 is used by default.
+                     * 获取<p>Start position of the query list, starting from 0. The default value is 0 if not set.</p>
+                     * @return Offset <p>Start position of the query list, starting from 0. The default value is 0 if not set.</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置Starting position of the list, starting at 0. If not specified, 0 is used by default.
-                     * @param _offset Starting position of the list, starting at 0. If not specified, 0 is used by default.
+                     * 设置<p>Start position of the query list, starting from 0. The default value is 0 if not set.</p>
+                     * @param _offset <p>Start position of the query list, starting from 0. The default value is 0 if not set.</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取Maximum number of returned Secrets in a query. If not set or set to 0, 20 is used by default.
-                     * @return Limit Maximum number of returned Secrets in a query. If not set or set to 0, 20 is used by default.
+                     * 获取<p>Maximum number of results returned for a single query. The default value is 20 if it is set to 0 or not set.</p>
+                     * @return Limit <p>Maximum number of results returned for a single query. The default value is 20 if it is set to 0 or not set.</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置Maximum number of returned Secrets in a query. If not set or set to 0, 20 is used by default.
-                     * @param _limit Maximum number of returned Secrets in a query. If not set or set to 0, 20 is used by default.
+                     * 设置<p>Maximum number of results returned for a single query. The default value is 20 if it is set to 0 or not set.</p>
+                     * @param _limit <p>Maximum number of results returned for a single query. The default value is 20 if it is set to 0 or not set.</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取Sorting order according to the creation time. If not set or set to 0, descending order is used; if set to 1, ascending order is used.
-                     * @return OrderType Sorting order according to the creation time. If not set or set to 0, descending order is used; if set to 1, ascending order is used.
+                     * 获取<p>Sorting method by creation time. The default value is 0, which indicates descending order. 1 indicates ascending order.</p>
+                     * @return OrderType <p>Sorting method by creation time. The default value is 0, which indicates descending order. 1 indicates ascending order.</p>
                      * 
                      */
                     uint64_t GetOrderType() const;
 
                     /**
-                     * 设置Sorting order according to the creation time. If not set or set to 0, descending order is used; if set to 1, ascending order is used.
-                     * @param _orderType Sorting order according to the creation time. If not set or set to 0, descending order is used; if set to 1, ascending order is used.
+                     * 设置<p>Sorting method by creation time. The default value is 0, which indicates descending order. 1 indicates ascending order.</p>
+                     * @param _orderType <p>Sorting method by creation time. The default value is 0, which indicates descending order. 1 indicates ascending order.</p>
                      * 
                      */
                     void SetOrderType(const uint64_t& _orderType);
@@ -107,43 +107,15 @@ namespace TencentCloud
                     bool OrderTypeHasBeenSet() const;
 
                     /**
-                     * 获取Filter based on credential status.
-The default value is 0, indicating to query all.
-1: query the list of credentials in `Enabled` status.
-2: query the list of credentials in `Disabled` status.
-3: query the list of credentials in `PendingDelete` status.
-4: query the list of credentials in `PendingCreate` status.
-5: query the list of credentials in `CreateFailed` status.
-The `PendingCreate` and `CreateFailed` status only take effect when `SecretType` is Tencent Cloud service credential
-                     * @return State Filter based on credential status.
-The default value is 0, indicating to query all.
-1: query the list of credentials in `Enabled` status.
-2: query the list of credentials in `Disabled` status.
-3: query the list of credentials in `PendingDelete` status.
-4: query the list of credentials in `PendingCreate` status.
-5: query the list of credentials in `CreateFailed` status.
-The `PendingCreate` and `CreateFailed` status only take effect when `SecretType` is Tencent Cloud service credential
+                     * 获取<p>Filters by credential status.<br>The default value is 0, which indicates querying all.<br>1 -- Indicates querying the list of Enabled credentials.<br>2 -- Indicates querying the list of Disabled credentials.<br>3 -- Indicates querying the list of PendingDelete credentials.<br>4 -- Indicates PendingCreate.<br>5 -- Indicates CreateFailed.<br>The PendingCreate and CreateFailed statuses only take effect when SecretType is a cloud product credential.</p>
+                     * @return State <p>Filters by credential status.<br>The default value is 0, which indicates querying all.<br>1 -- Indicates querying the list of Enabled credentials.<br>2 -- Indicates querying the list of Disabled credentials.<br>3 -- Indicates querying the list of PendingDelete credentials.<br>4 -- Indicates PendingCreate.<br>5 -- Indicates CreateFailed.<br>The PendingCreate and CreateFailed statuses only take effect when SecretType is a cloud product credential.</p>
                      * 
                      */
                     uint64_t GetState() const;
 
                     /**
-                     * 设置Filter based on credential status.
-The default value is 0, indicating to query all.
-1: query the list of credentials in `Enabled` status.
-2: query the list of credentials in `Disabled` status.
-3: query the list of credentials in `PendingDelete` status.
-4: query the list of credentials in `PendingCreate` status.
-5: query the list of credentials in `CreateFailed` status.
-The `PendingCreate` and `CreateFailed` status only take effect when `SecretType` is Tencent Cloud service credential
-                     * @param _state Filter based on credential status.
-The default value is 0, indicating to query all.
-1: query the list of credentials in `Enabled` status.
-2: query the list of credentials in `Disabled` status.
-3: query the list of credentials in `PendingDelete` status.
-4: query the list of credentials in `PendingCreate` status.
-5: query the list of credentials in `CreateFailed` status.
-The `PendingCreate` and `CreateFailed` status only take effect when `SecretType` is Tencent Cloud service credential
+                     * 设置<p>Filters by credential status.<br>The default value is 0, which indicates querying all.<br>1 -- Indicates querying the list of Enabled credentials.<br>2 -- Indicates querying the list of Disabled credentials.<br>3 -- Indicates querying the list of PendingDelete credentials.<br>4 -- Indicates PendingCreate.<br>5 -- Indicates CreateFailed.<br>The PendingCreate and CreateFailed statuses only take effect when SecretType is a cloud product credential.</p>
+                     * @param _state <p>Filters by credential status.<br>The default value is 0, which indicates querying all.<br>1 -- Indicates querying the list of Enabled credentials.<br>2 -- Indicates querying the list of Disabled credentials.<br>3 -- Indicates querying the list of PendingDelete credentials.<br>4 -- Indicates PendingCreate.<br>5 -- Indicates CreateFailed.<br>The PendingCreate and CreateFailed statuses only take effect when SecretType is a cloud product credential.</p>
                      * 
                      */
                     void SetState(const uint64_t& _state);
@@ -156,15 +128,15 @@ The `PendingCreate` and `CreateFailed` status only take effect when `SecretType`
                     bool StateHasBeenSet() const;
 
                     /**
-                     * 获取Filter according to Secret names. If left empty, this filter is not applied.
-                     * @return SearchSecretName Filter according to Secret names. If left empty, this filter is not applied.
+                     * 获取<p>Filters by credential name. An empty value indicates no filtering.</p>
+                     * @return SearchSecretName <p>Filters by credential name. An empty value indicates no filtering.</p>
                      * 
                      */
                     std::string GetSearchSecretName() const;
 
                     /**
-                     * 设置Filter according to Secret names. If left empty, this filter is not applied.
-                     * @param _searchSecretName Filter according to Secret names. If left empty, this filter is not applied.
+                     * 设置<p>Filters by credential name. An empty value indicates no filtering.</p>
+                     * @param _searchSecretName <p>Filters by credential name. An empty value indicates no filtering.</p>
                      * 
                      */
                     void SetSearchSecretName(const std::string& _searchSecretName);
@@ -177,15 +149,15 @@ The `PendingCreate` and `CreateFailed` status only take effect when `SecretType`
                     bool SearchSecretNameHasBeenSet() const;
 
                     /**
-                     * 获取Tag filter.
-                     * @return TagFilters Tag filter.
+                     * 获取<p>Tag filter condition.</p>
+                     * @return TagFilters <p>Tag filter condition.</p>
                      * 
                      */
                     std::vector<TagFilter> GetTagFilters() const;
 
                     /**
-                     * 设置Tag filter.
-                     * @param _tagFilters Tag filter.
+                     * 设置<p>Tag filter condition.</p>
+                     * @param _tagFilters <p>Tag filter condition.</p>
                      * 
                      */
                     void SetTagFilters(const std::vector<TagFilter>& _tagFilters);
@@ -198,27 +170,15 @@ The `PendingCreate` and `CreateFailed` status only take effect when `SecretType`
                     bool TagFiltersHasBeenSet() const;
 
                     /**
-                     * 获取`0` (default): user-defined secret.
-`1`: Tencent Cloud services secret.
-`2`: SSH key secret.
-`3`: Tencent Cloud API key secret.
-                     * @return SecretType `0` (default): user-defined secret.
-`1`: Tencent Cloud services secret.
-`2`: SSH key secret.
-`3`: Tencent Cloud API key secret.
+                     * 获取<p>0 -- Indicates a user-defined credential. The default value is 0.<br>1 -- Indicates a user cloud product credential.<br>2 -- Indicates an SSH key pair credential.<br>3 -- Indicates a cloud API key pair credential.</p>
+                     * @return SecretType <p>0 -- Indicates a user-defined credential. The default value is 0.<br>1 -- Indicates a user cloud product credential.<br>2 -- Indicates an SSH key pair credential.<br>3 -- Indicates a cloud API key pair credential.</p>
                      * 
                      */
                     uint64_t GetSecretType() const;
 
                     /**
-                     * 设置`0` (default): user-defined secret.
-`1`: Tencent Cloud services secret.
-`2`: SSH key secret.
-`3`: Tencent Cloud API key secret.
-                     * @param _secretType `0` (default): user-defined secret.
-`1`: Tencent Cloud services secret.
-`2`: SSH key secret.
-`3`: Tencent Cloud API key secret.
+                     * 设置<p>0 -- Indicates a user-defined credential. The default value is 0.<br>1 -- Indicates a user cloud product credential.<br>2 -- Indicates an SSH key pair credential.<br>3 -- Indicates a cloud API key pair credential.</p>
+                     * @param _secretType <p>0 -- Indicates a user-defined credential. The default value is 0.<br>1 -- Indicates a user cloud product credential.<br>2 -- Indicates an SSH key pair credential.<br>3 -- Indicates a cloud API key pair credential.</p>
                      * 
                      */
                     void SetSecretType(const uint64_t& _secretType);
@@ -231,19 +191,15 @@ The `PendingCreate` and `CreateFailed` status only take effect when `SecretType`
                     bool SecretTypeHasBeenSet() const;
 
                     /**
-                     * 获取This parameter only takes effect when the value of the SecretType parameter is 1.\nWhen the value of SecretType is `1`:
-If the ProductName value is empty, it means querying all types of Tencent Cloud product secrets;If the ProductName value is a specific cloud product value such as MySQL, it means querying MySQL database credential;If the ProductName value is multiple cloud product values, such as: Mysql, Tdsql-mysql, Tdsql_C_Mysql (multiple values are separated by commas in English), it means querying the secrets of three cloud product types;To query the list of supported cloud products, use the interface: `DescribeSupportedProducts`.
-                     * @return ProductName This parameter only takes effect when the value of the SecretType parameter is 1.\nWhen the value of SecretType is `1`:
-If the ProductName value is empty, it means querying all types of Tencent Cloud product secrets;If the ProductName value is a specific cloud product value such as MySQL, it means querying MySQL database credential;If the ProductName value is multiple cloud product values, such as: Mysql, Tdsql-mysql, Tdsql_C_Mysql (multiple values are separated by commas in English), it means querying the secrets of three cloud product types;To query the list of supported cloud products, use the interface: `DescribeSupportedProducts`.
+                     * 获取<p>This parameter only takes effect when the SecretType parameter value is 1.<br>When the SecretType value is 1:<br>If the ProductName value is empty, it indicates querying all types of cloud product credentials.<br>If the ProductName value is a specified cloud product value such as Mysql, it indicates querying Mysql database credentials.<br>If the ProductName value contains multiple cloud product values, such as Mysql,Tdsql-mysql,Tdsql_C_Mysql (multiple values separated by commas), it indicates querying credentials of three cloud product types.<br>For the supported cloud product list, call the DescribeSupportedProducts API.</p>
+                     * @return ProductName <p>This parameter only takes effect when the SecretType parameter value is 1.<br>When the SecretType value is 1:<br>If the ProductName value is empty, it indicates querying all types of cloud product credentials.<br>If the ProductName value is a specified cloud product value such as Mysql, it indicates querying Mysql database credentials.<br>If the ProductName value contains multiple cloud product values, such as Mysql,Tdsql-mysql,Tdsql_C_Mysql (multiple values separated by commas), it indicates querying credentials of three cloud product types.<br>For the supported cloud product list, call the DescribeSupportedProducts API.</p>
                      * 
                      */
                     std::string GetProductName() const;
 
                     /**
-                     * 设置This parameter only takes effect when the value of the SecretType parameter is 1.\nWhen the value of SecretType is `1`:
-If the ProductName value is empty, it means querying all types of Tencent Cloud product secrets;If the ProductName value is a specific cloud product value such as MySQL, it means querying MySQL database credential;If the ProductName value is multiple cloud product values, such as: Mysql, Tdsql-mysql, Tdsql_C_Mysql (multiple values are separated by commas in English), it means querying the secrets of three cloud product types;To query the list of supported cloud products, use the interface: `DescribeSupportedProducts`.
-                     * @param _productName This parameter only takes effect when the value of the SecretType parameter is 1.\nWhen the value of SecretType is `1`:
-If the ProductName value is empty, it means querying all types of Tencent Cloud product secrets;If the ProductName value is a specific cloud product value such as MySQL, it means querying MySQL database credential;If the ProductName value is multiple cloud product values, such as: Mysql, Tdsql-mysql, Tdsql_C_Mysql (multiple values are separated by commas in English), it means querying the secrets of three cloud product types;To query the list of supported cloud products, use the interface: `DescribeSupportedProducts`.
+                     * 设置<p>This parameter only takes effect when the SecretType parameter value is 1.<br>When the SecretType value is 1:<br>If the ProductName value is empty, it indicates querying all types of cloud product credentials.<br>If the ProductName value is a specified cloud product value such as Mysql, it indicates querying Mysql database credentials.<br>If the ProductName value contains multiple cloud product values, such as Mysql,Tdsql-mysql,Tdsql_C_Mysql (multiple values separated by commas), it indicates querying credentials of three cloud product types.<br>For the supported cloud product list, call the DescribeSupportedProducts API.</p>
+                     * @param _productName <p>This parameter only takes effect when the SecretType parameter value is 1.<br>When the SecretType value is 1:<br>If the ProductName value is empty, it indicates querying all types of cloud product credentials.<br>If the ProductName value is a specified cloud product value such as Mysql, it indicates querying Mysql database credentials.<br>If the ProductName value contains multiple cloud product values, such as Mysql,Tdsql-mysql,Tdsql_C_Mysql (multiple values separated by commas), it indicates querying credentials of three cloud product types.<br>For the supported cloud product list, call the DescribeSupportedProducts API.</p>
                      * 
                      */
                     void SetProductName(const std::string& _productName);
@@ -255,66 +211,109 @@ If the ProductName value is empty, it means querying all types of Tencent Cloud 
                      */
                     bool ProductNameHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+                     * @return EncryptType <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+                     * 
+                     */
+                    uint64_t GetEncryptType() const;
+
+                    /**
+                     * 设置<p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+                     * @param _encryptType <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+                     * 
+                     */
+                    void SetEncryptType(const uint64_t& _encryptType);
+
+                    /**
+                     * 判断参数 EncryptType 是否已赋值
+                     * @return EncryptType 是否已赋值
+                     * 
+                     */
+                    bool EncryptTypeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Cloud product instance ID</p>
+                     * @return InstanceID <p>Cloud product instance ID</p>
+                     * 
+                     */
+                    std::string GetInstanceID() const;
+
+                    /**
+                     * 设置<p>Cloud product instance ID</p>
+                     * @param _instanceID <p>Cloud product instance ID</p>
+                     * 
+                     */
+                    void SetInstanceID(const std::string& _instanceID);
+
+                    /**
+                     * 判断参数 InstanceID 是否已赋值
+                     * @return InstanceID 是否已赋值
+                     * 
+                     */
+                    bool InstanceIDHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Starting position of the list, starting at 0. If not specified, 0 is used by default.
+                     * <p>Start position of the query list, starting from 0. The default value is 0 if not set.</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * Maximum number of returned Secrets in a query. If not set or set to 0, 20 is used by default.
+                     * <p>Maximum number of results returned for a single query. The default value is 20 if it is set to 0 or not set.</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * Sorting order according to the creation time. If not set or set to 0, descending order is used; if set to 1, ascending order is used.
+                     * <p>Sorting method by creation time. The default value is 0, which indicates descending order. 1 indicates ascending order.</p>
                      */
                     uint64_t m_orderType;
                     bool m_orderTypeHasBeenSet;
 
                     /**
-                     * Filter based on credential status.
-The default value is 0, indicating to query all.
-1: query the list of credentials in `Enabled` status.
-2: query the list of credentials in `Disabled` status.
-3: query the list of credentials in `PendingDelete` status.
-4: query the list of credentials in `PendingCreate` status.
-5: query the list of credentials in `CreateFailed` status.
-The `PendingCreate` and `CreateFailed` status only take effect when `SecretType` is Tencent Cloud service credential
+                     * <p>Filters by credential status.<br>The default value is 0, which indicates querying all.<br>1 -- Indicates querying the list of Enabled credentials.<br>2 -- Indicates querying the list of Disabled credentials.<br>3 -- Indicates querying the list of PendingDelete credentials.<br>4 -- Indicates PendingCreate.<br>5 -- Indicates CreateFailed.<br>The PendingCreate and CreateFailed statuses only take effect when SecretType is a cloud product credential.</p>
                      */
                     uint64_t m_state;
                     bool m_stateHasBeenSet;
 
                     /**
-                     * Filter according to Secret names. If left empty, this filter is not applied.
+                     * <p>Filters by credential name. An empty value indicates no filtering.</p>
                      */
                     std::string m_searchSecretName;
                     bool m_searchSecretNameHasBeenSet;
 
                     /**
-                     * Tag filter.
+                     * <p>Tag filter condition.</p>
                      */
                     std::vector<TagFilter> m_tagFilters;
                     bool m_tagFiltersHasBeenSet;
 
                     /**
-                     * `0` (default): user-defined secret.
-`1`: Tencent Cloud services secret.
-`2`: SSH key secret.
-`3`: Tencent Cloud API key secret.
+                     * <p>0 -- Indicates a user-defined credential. The default value is 0.<br>1 -- Indicates a user cloud product credential.<br>2 -- Indicates an SSH key pair credential.<br>3 -- Indicates a cloud API key pair credential.</p>
                      */
                     uint64_t m_secretType;
                     bool m_secretTypeHasBeenSet;
 
                     /**
-                     * This parameter only takes effect when the value of the SecretType parameter is 1.\nWhen the value of SecretType is `1`:
-If the ProductName value is empty, it means querying all types of Tencent Cloud product secrets;If the ProductName value is a specific cloud product value such as MySQL, it means querying MySQL database credential;If the ProductName value is multiple cloud product values, such as: Mysql, Tdsql-mysql, Tdsql_C_Mysql (multiple values are separated by commas in English), it means querying the secrets of three cloud product types;To query the list of supported cloud products, use the interface: `DescribeSupportedProducts`.
+                     * <p>This parameter only takes effect when the SecretType parameter value is 1.<br>When the SecretType value is 1:<br>If the ProductName value is empty, it indicates querying all types of cloud product credentials.<br>If the ProductName value is a specified cloud product value such as Mysql, it indicates querying Mysql database credentials.<br>If the ProductName value contains multiple cloud product values, such as Mysql,Tdsql-mysql,Tdsql_C_Mysql (multiple values separated by commas), it indicates querying credentials of three cloud product types.<br>For the supported cloud product list, call the DescribeSupportedProducts API.</p>
                      */
                     std::string m_productName;
                     bool m_productNameHasBeenSet;
+
+                    /**
+                     * <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key encryption</li><li>1: Soft key encryption</li></ul><p>Default value: 0</p>
+                     */
+                    uint64_t m_encryptType;
+                    bool m_encryptTypeHasBeenSet;
+
+                    /**
+                     * <p>Cloud product instance ID</p>
+                     */
+                    std::string m_instanceID;
+                    bool m_instanceIDHasBeenSet;
 
                 };
             }

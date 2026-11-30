@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Name of deleted Secret.
-                     * @return SecretName Name of deleted Secret.
+                     * 获取<p>Specifies the name of the secret to delete.</p>
+                     * @return SecretName <p>Specifies the name of the secret to delete.</p>
                      * 
                      */
                     std::string GetSecretName() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool SecretNameHasBeenSet() const;
 
                     /**
-                     * 获取Secret deletion time, formatted as a Unix timestamp.
-                     * @return DeleteTime Secret deletion time, formatted as a Unix timestamp.
+                     * 获取<p>Date when the secret is deleted, in unix timestamp.</p>
+                     * @return DeleteTime <p>Date when the secret is deleted, in unix timestamp.</p>
                      * 
                      */
                     int64_t GetDeleteTime() const;
@@ -71,19 +71,39 @@ namespace TencentCloud
                      */
                     bool DeleteTimeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Asynchronous deletion task ID.</p>
+                     * @return FlowID <p>Asynchronous deletion task ID.</p>
+                     * 
+                     */
+                    int64_t GetFlowID() const;
+
+                    /**
+                     * 判断参数 FlowID 是否已赋值
+                     * @return FlowID 是否已赋值
+                     * 
+                     */
+                    bool FlowIDHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Name of deleted Secret.
+                     * <p>Specifies the name of the secret to delete.</p>
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;
 
                     /**
-                     * Secret deletion time, formatted as a Unix timestamp.
+                     * <p>Date when the secret is deleted, in unix timestamp.</p>
                      */
                     int64_t m_deleteTime;
                     bool m_deleteTimeHasBeenSet;
+
+                    /**
+                     * <p>Asynchronous deletion task ID.</p>
+                     */
+                    int64_t m_flowID;
+                    bool m_flowIDHasBeenSet;
 
                 };
             }

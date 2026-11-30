@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取File system ID
-                     * @return FileSystemId File system ID
+                     * 获取File System Id
+                     * @return FileSystemId File System Id
                      * 
                      */
                     std::string GetFileSystemId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool FileSystemIdHasBeenSet() const;
 
                     /**
-                     * 获取Target capacity after scale-out (unit GiB).
-                     * @return TargetCapacity Target capacity after scale-out (unit GiB).
+                     * 获取Target capacity for scale-out (in GiB)
+                     * @return TargetCapacity Target capacity for scale-out (in GiB)
                      * 
                      */
                     uint64_t GetTargetCapacity() const;
@@ -74,13 +74,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * File system ID
+                     * File System Id
                      */
                     std::string m_fileSystemId;
                     bool m_fileSystemIdHasBeenSet;
 
                     /**
-                     * Target capacity after scale-out (unit GiB).
+                     * Target capacity for scale-out (in GiB)
                      */
                     uint64_t m_targetCapacity;
                     bool m_targetCapacityHasBeenSet;

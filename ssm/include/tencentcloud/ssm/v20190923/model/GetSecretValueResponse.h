@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Name of the Secret.
-                     * @return SecretName Name of the Secret.
+                     * 获取<p>Credential name.</p>
+                     * @return SecretName <p>Credential name.</p>
                      * 
                      */
                     std::string GetSecretName() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool SecretNameHasBeenSet() const;
 
                     /**
-                     * 获取ID of the Secret version.
-                     * @return VersionId ID of the Secret version.
+                     * 获取<p>Version number of the credential.</p>
+                     * @return VersionId <p>Version number of the credential.</p>
                      * 
                      */
                     std::string GetVersionId() const;
@@ -72,10 +72,8 @@ namespace TencentCloud
                     bool VersionIdHasBeenSet() const;
 
                     /**
-                     * 获取When creating a credential (CreateSecret), if you specify binary data, this field will be the Base64-encoded returned result. The application needs to Base64-decode the result to get the original data.
-Either `SecretBinary` or `SecretString` cannot be empty.
-                     * @return SecretBinary When creating a credential (CreateSecret), if you specify binary data, this field will be the Base64-encoded returned result. The application needs to Base64-decode the result to get the original data.
-Either `SecretBinary` or `SecretString` cannot be empty.
+                     * 获取<p>If binary data is specified when creating a credential (CreateSecret), this field is returned and encoded in base64. The application needs to decode the base64 data to obtain the original data.<br>Only one of SecretBinary and SecretString is not empty.</p>
+                     * @return SecretBinary <p>If binary data is specified when creating a credential (CreateSecret), this field is returned and encoded in base64. The application needs to decode the base64 data to obtain the original data.<br>Only one of SecretBinary and SecretString is not empty.</p>
                      * 
                      */
                     std::string GetSecretBinary() const;
@@ -88,10 +86,8 @@ Either `SecretBinary` or `SecretString` cannot be empty.
                     bool SecretBinaryHasBeenSet() const;
 
                     /**
-                     * 获取When creating a credential (CreateSecret), if you specify general text data, this field will be the returned result.
-Either `SecretBinary` or `SecretString` cannot be empty.
-                     * @return SecretString When creating a credential (CreateSecret), if you specify general text data, this field will be the returned result.
-Either `SecretBinary` or `SecretString` cannot be empty.
+                     * 获取<p>If plaintext data is specified when creating a credential (CreateSecret), this field is returned.<br>Only one of SecretBinary and SecretString is not empty.</p>
+                     * @return SecretString <p>If plaintext data is specified when creating a credential (CreateSecret), this field is returned.<br>Only one of SecretBinary and SecretString is not empty.</p>
                      * 
                      */
                     std::string GetSecretString() const;
@@ -106,27 +102,25 @@ Either `SecretBinary` or `SecretString` cannot be empty.
                 private:
 
                     /**
-                     * Name of the Secret.
+                     * <p>Credential name.</p>
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;
 
                     /**
-                     * ID of the Secret version.
+                     * <p>Version number of the credential.</p>
                      */
                     std::string m_versionId;
                     bool m_versionIdHasBeenSet;
 
                     /**
-                     * When creating a credential (CreateSecret), if you specify binary data, this field will be the Base64-encoded returned result. The application needs to Base64-decode the result to get the original data.
-Either `SecretBinary` or `SecretString` cannot be empty.
+                     * <p>If binary data is specified when creating a credential (CreateSecret), this field is returned and encoded in base64. The application needs to decode the base64 data to obtain the original data.<br>Only one of SecretBinary and SecretString is not empty.</p>
                      */
                     std::string m_secretBinary;
                     bool m_secretBinaryHasBeenSet;
 
                     /**
-                     * When creating a credential (CreateSecret), if you specify general text data, this field will be the returned result.
-Either `SecretBinary` or `SecretString` cannot be empty.
+                     * <p>If plaintext data is specified when creating a credential (CreateSecret), this field is returned.<br>Only one of SecretBinary and SecretString is not empty.</p>
                      */
                     std::string m_secretString;
                     bool m_secretStringHasBeenSet;

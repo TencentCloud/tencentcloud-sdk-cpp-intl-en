@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Secret name. This field is only valid for SSH key secrets.
-                     * @return SecretName Secret name. This field is only valid for SSH key secrets.
+                     * 获取Secret name. This secret can only be of the SSH key pair secret type.
+                     * @return SecretName Secret name. This secret can only be of the SSH key pair secret type.
                      * 
                      */
                     std::string GetSecretName() const;
 
                     /**
-                     * 设置Secret name. This field is only valid for SSH key secrets.
-                     * @param _secretName Secret name. This field is only valid for SSH key secrets.
+                     * 设置Secret name. This secret can only be of the SSH key pair secret type.
+                     * @param _secretName Secret name. This secret can only be of the SSH key pair secret type.
                      * 
                      */
                     void SetSecretName(const std::string& _secretName);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool SecretNameHasBeenSet() const;
 
                     /**
-                     * 获取ID of the key pair, which is the unique identifier of the key pair in the CVM.
-                     * @return SSHKeyId ID of the key pair, which is the unique identifier of the key pair in the CVM.
+                     * 获取SSH key pair ID, which is the unique identifier of the SSH key pair in CVM.
+                     * @return SSHKeyId SSH key pair ID, which is the unique identifier of the SSH key pair in CVM.
                      * 
                      */
                     std::string GetSSHKeyId() const;
 
                     /**
-                     * 设置ID of the key pair, which is the unique identifier of the key pair in the CVM.
-                     * @param _sSHKeyId ID of the key pair, which is the unique identifier of the key pair in the CVM.
+                     * 设置SSH key pair ID, which is the unique identifier of the SSH key pair in CVM.
+                     * @param _sSHKeyId SSH key pair ID, which is the unique identifier of the SSH key pair in CVM.
                      * 
                      */
                     void SetSSHKeyId(const std::string& _sSHKeyId);
@@ -87,13 +87,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Secret name. This field is only valid for SSH key secrets.
+                     * Secret name. This secret can only be of the SSH key pair secret type.
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;
 
                     /**
-                     * ID of the key pair, which is the unique identifier of the key pair in the CVM.
+                     * SSH key pair ID, which is the unique identifier of the SSH key pair in CVM.
                      */
                     std::string m_sSHKeyId;
                     bool m_sSHKeyIdHasBeenSet;

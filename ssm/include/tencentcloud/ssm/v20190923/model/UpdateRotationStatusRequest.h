@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Tencent Cloud service credential name.
-                     * @return SecretName Tencent Cloud service credential name.
+                     * 获取Name of the cloud product credential.
+                     * @return SecretName Name of the cloud product credential.
                      * 
                      */
                     std::string GetSecretName() const;
 
                     /**
-                     * 设置Tencent Cloud service credential name.
-                     * @param _secretName Tencent Cloud service credential name.
+                     * 设置Name of the cloud product credential.
+                     * @param _secretName Name of the cloud product credential.
                      * 
                      */
                     void SetSecretName(const std::string& _secretName);
@@ -64,23 +64,23 @@ namespace TencentCloud
                     bool SecretNameHasBeenSet() const;
 
                     /**
-                     * 获取Specifies whether to enable rotation.
-`true`: enables rotation.
-`false`: disables rotation.
-                     * @return EnableRotation Specifies whether to enable rotation.
-`true`: enables rotation.
-`false`: disables rotation.
+                     * 获取Indicates whether rotation is enabled.
+true -- rotation is enabled;
+false -- rotation is disabled.
+                     * @return EnableRotation Indicates whether rotation is enabled.
+true -- rotation is enabled;
+false -- rotation is disabled.
                      * 
                      */
                     bool GetEnableRotation() const;
 
                     /**
-                     * 设置Specifies whether to enable rotation.
-`true`: enables rotation.
-`false`: disables rotation.
-                     * @param _enableRotation Specifies whether to enable rotation.
-`true`: enables rotation.
-`false`: disables rotation.
+                     * 设置Indicates whether rotation is enabled.
+true -- rotation is enabled;
+false -- rotation is disabled.
+                     * @param _enableRotation Indicates whether rotation is enabled.
+true -- rotation is enabled;
+false -- rotation is disabled.
                      * 
                      */
                     void SetEnableRotation(const bool& _enableRotation);
@@ -93,15 +93,15 @@ namespace TencentCloud
                     bool EnableRotationHasBeenSet() const;
 
                     /**
-                     * 获取Rotation frequency in days. Value range: 30–365.
-                     * @return Frequency Rotation frequency in days. Value range: 30–365.
+                     * 获取Rotation period in days. Valid range: 30 to 365.
+                     * @return Frequency Rotation period in days. Valid range: 30 to 365.
                      * 
                      */
                     int64_t GetFrequency() const;
 
                     /**
-                     * 设置Rotation frequency in days. Value range: 30–365.
-                     * @param _frequency Rotation frequency in days. Value range: 30–365.
+                     * 设置Rotation period in days. Valid range: 30 to 365.
+                     * @param _frequency Rotation period in days. Valid range: 30 to 365.
                      * 
                      */
                     void SetFrequency(const int64_t& _frequency);
@@ -114,19 +114,19 @@ namespace TencentCloud
                     bool FrequencyHasBeenSet() const;
 
                     /**
-                     * 获取User-defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `true` and `RotationBeginTime` is left empty, the current time will be entered by default.
-                     * @return RotationBeginTime User-defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `true` and `RotationBeginTime` is left empty, the current time will be entered by default.
+                     * 获取User-defined expected rotation start time in the format of 2006-01-02 15:04:05.
+If EnableRotation is true and RotationBeginTime is not specified, the current time is used by default.
+                     * @return RotationBeginTime User-defined expected rotation start time in the format of 2006-01-02 15:04:05.
+If EnableRotation is true and RotationBeginTime is not specified, the current time is used by default.
                      * 
                      */
                     std::string GetRotationBeginTime() const;
 
                     /**
-                     * 设置User-defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `true` and `RotationBeginTime` is left empty, the current time will be entered by default.
-                     * @param _rotationBeginTime User-defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `true` and `RotationBeginTime` is left empty, the current time will be entered by default.
+                     * 设置User-defined expected rotation start time in the format of 2006-01-02 15:04:05.
+If EnableRotation is true and RotationBeginTime is not specified, the current time is used by default.
+                     * @param _rotationBeginTime User-defined expected rotation start time in the format of 2006-01-02 15:04:05.
+If EnableRotation is true and RotationBeginTime is not specified, the current time is used by default.
                      * 
                      */
                     void SetRotationBeginTime(const std::string& _rotationBeginTime);
@@ -141,28 +141,28 @@ When `EnableRotation` is `true` and `RotationBeginTime` is left empty, the curre
                 private:
 
                     /**
-                     * Tencent Cloud service credential name.
+                     * Name of the cloud product credential.
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;
 
                     /**
-                     * Specifies whether to enable rotation.
-`true`: enables rotation.
-`false`: disables rotation.
+                     * Indicates whether rotation is enabled.
+true -- rotation is enabled;
+false -- rotation is disabled.
                      */
                     bool m_enableRotation;
                     bool m_enableRotationHasBeenSet;
 
                     /**
-                     * Rotation frequency in days. Value range: 30–365.
+                     * Rotation period in days. Valid range: 30 to 365.
                      */
                     int64_t m_frequency;
                     bool m_frequencyHasBeenSet;
 
                     /**
-                     * User-defined rotation start time in the format of 2006-01-02 15:04:05.
-When `EnableRotation` is `true` and `RotationBeginTime` is left empty, the current time will be entered by default.
+                     * User-defined expected rotation start time in the format of 2006-01-02 15:04:05.
+If EnableRotation is true and RotationBeginTime is not specified, the current time is used by default.
                      */
                     std::string m_rotationBeginTime;
                     bool m_rotationBeginTimeHasBeenSet;

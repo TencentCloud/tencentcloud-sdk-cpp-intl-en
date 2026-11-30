@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Information on the file system client
+                * File System Client Information
                 */
                 class FileSystemClient : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取IP address of the file system
-                     * @return CfsVip IP address of the file system
+                     * 获取File System IP Address
+                     * @return CfsVip File System IP Address
                      * 
                      */
                     std::string GetCfsVip() const;
 
                     /**
-                     * 设置IP address of the file system
-                     * @param _cfsVip IP address of the file system
+                     * 设置File System IP Address
+                     * @param _cfsVip File System IP Address
                      * 
                      */
                     void SetCfsVip(const std::string& _cfsVip);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool CfsVipHasBeenSet() const;
 
                     /**
-                     * 获取Client IP
-                     * @return ClientIp Client IP
+                     * 获取Client IP Address
+                     * @return ClientIp Client IP Address
                      * 
                      */
                     std::string GetClientIp() const;
 
                     /**
-                     * 设置Client IP
-                     * @param _clientIp Client IP
+                     * 设置Client IP Address
+                     * @param _clientIp Client IP Address
                      * 
                      */
                     void SetClientIp(const std::string& _clientIp);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ClientIpHasBeenSet() const;
 
                     /**
-                     * 获取File system VPCID
-                     * @return VpcId File system VPCID
+                     * 获取VPCID That File System Belongs to
+                     * @return VpcId VPCID That File System Belongs to
                      * 
                      */
                     std::string GetVpcId() const;
 
                     /**
-                     * 设置File system VPCID
-                     * @param _vpcId File system VPCID
+                     * 设置VPCID That File System Belongs to
+                     * @param _vpcId VPCID That File System Belongs to
                      * 
                      */
                     void SetVpcId(const std::string& _vpcId);
@@ -110,19 +110,15 @@ namespace TencentCloud
                     bool VpcIdHasBeenSet() const;
 
                     /**
-                     * 获取Availability zone name, such as ap-beijing-1. see the region and availability zone list in the description [Introduction
-](https://www.tencentcloud.com/zh/document/product/582/50830)
-                     * @return Zone Availability zone name, such as ap-beijing-1. see the region and availability zone list in the description [Introduction
-](https://www.tencentcloud.com/zh/document/product/582/50830)
+                     * 获取AZ name, for example, ap-beijing-1. For more information, see [Overview](https://www.tencentcloud.com/document/api/582/38144?from_cn_redirect=1).
+                     * @return Zone AZ name, for example, ap-beijing-1. For more information, see [Overview](https://www.tencentcloud.com/document/api/582/38144?from_cn_redirect=1).
                      * 
                      */
                     std::string GetZone() const;
 
                     /**
-                     * 设置Availability zone name, such as ap-beijing-1. see the region and availability zone list in the description [Introduction
-](https://www.tencentcloud.com/zh/document/product/582/50830)
-                     * @param _zone Availability zone name, such as ap-beijing-1. see the region and availability zone list in the description [Introduction
-](https://www.tencentcloud.com/zh/document/product/582/50830)
+                     * 设置AZ name, for example, ap-beijing-1. For more information, see [Overview](https://www.tencentcloud.com/document/api/582/38144?from_cn_redirect=1).
+                     * @param _zone AZ name, for example, ap-beijing-1. For more information, see [Overview](https://www.tencentcloud.com/document/api/582/38144?from_cn_redirect=1).
                      * 
                      */
                     void SetZone(const std::string& _zone);
@@ -135,15 +131,15 @@ namespace TencentCloud
                     bool ZoneHasBeenSet() const;
 
                     /**
-                     * 获取AZ name
-                     * @return ZoneName AZ name
+                     * 获取AZ Chinese name.
+                     * @return ZoneName AZ Chinese name.
                      * 
                      */
                     std::string GetZoneName() const;
 
                     /**
-                     * 设置AZ name
-                     * @param _zoneName AZ name
+                     * 设置AZ Chinese name.
+                     * @param _zoneName AZ Chinese name.
                      * 
                      */
                     void SetZoneName(const std::string& _zoneName);
@@ -156,15 +152,15 @@ namespace TencentCloud
                     bool ZoneNameHasBeenSet() const;
 
                     /**
-                     * 获取Path in which the file system is mounted to the client
-                     * @return MountDirectory Path in which the file system is mounted to the client
+                     * 获取Path Information About File System Mounted to the Client
+                     * @return MountDirectory Path Information About File System Mounted to the Client
                      * 
                      */
                     std::string GetMountDirectory() const;
 
                     /**
-                     * 设置Path in which the file system is mounted to the client
-                     * @param _mountDirectory Path in which the file system is mounted to the client
+                     * 设置Path Information About File System Mounted to the Client
+                     * @param _mountDirectory Path Information About File System Mounted to the Client
                      * 
                      */
                     void SetMountDirectory(const std::string& _mountDirectory);
@@ -179,38 +175,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * IP address of the file system
+                     * File System IP Address
                      */
                     std::string m_cfsVip;
                     bool m_cfsVipHasBeenSet;
 
                     /**
-                     * Client IP
+                     * Client IP Address
                      */
                     std::string m_clientIp;
                     bool m_clientIpHasBeenSet;
 
                     /**
-                     * File system VPCID
+                     * VPCID That File System Belongs to
                      */
                     std::string m_vpcId;
                     bool m_vpcIdHasBeenSet;
 
                     /**
-                     * Availability zone name, such as ap-beijing-1. see the region and availability zone list in the description [Introduction
-](https://www.tencentcloud.com/zh/document/product/582/50830)
+                     * AZ name, for example, ap-beijing-1. For more information, see [Overview](https://www.tencentcloud.com/document/api/582/38144?from_cn_redirect=1).
                      */
                     std::string m_zone;
                     bool m_zoneHasBeenSet;
 
                     /**
-                     * AZ name
+                     * AZ Chinese name.
                      */
                     std::string m_zoneName;
                     bool m_zoneNameHasBeenSet;
 
                     /**
-                     * Path in which the file system is mounted to the client
+                     * Path Information About File System Mounted to the Client
                      */
                     std::string m_mountDirectory;
                     bool m_mountDirectoryHasBeenSet;

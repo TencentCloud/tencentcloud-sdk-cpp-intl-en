@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Snapshot repeat time point. value range: 0-23 hr.
-                     * @return Hour Snapshot repeat time point. value range: 0-23 hr.
+                     * 获取Snapshot repeat time point, 0-23, in hours.
+                     * @return Hour Snapshot repeat time point, 0-23, in hours.
                      * 
                      */
                     std::string GetHour() const;
 
                     /**
-                     * 设置Snapshot repeat time point. value range: 0-23 hr.
-                     * @param _hour Snapshot repeat time point. value range: 0-23 hr.
+                     * 设置Snapshot repeat time point, 0-23, in hours.
+                     * @param _hour Snapshot repeat time point, 0-23, in hours.
                      * 
                      */
                     void SetHour(const std::string& _hour);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool HourHasBeenSet() const;
 
                     /**
-                     * 获取Policy name, limited to 64 characters, only supports input of chinese, letters, numbers, _, or -.
-                     * @return PolicyName Policy name, limited to 64 characters, only supports input of chinese, letters, numbers, _, or -.
+                     * 获取Policy name. It supports up to 64 characters and can only include Chinese characters, letters, digits, underscores (_), or hyphens (-).
+                     * @return PolicyName Policy name. It supports up to 64 characters and can only include Chinese characters, letters, digits, underscores (_), or hyphens (-).
                      * 
                      */
                     std::string GetPolicyName() const;
 
                     /**
-                     * 设置Policy name, limited to 64 characters, only supports input of chinese, letters, numbers, _, or -.
-                     * @param _policyName Policy name, limited to 64 characters, only supports input of chinese, letters, numbers, _, or -.
+                     * 设置Policy name. It supports up to 64 characters and can only include Chinese characters, letters, digits, underscores (_), or hyphens (-).
+                     * @param _policyName Policy name. It supports up to 64 characters and can only include Chinese characters, letters, digits, underscores (_), or hyphens (-).
                      * 
                      */
                     void SetPolicyName(const std::string& _policyName);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool PolicyNameHasBeenSet() const;
 
                     /**
-                     * 获取Snapshot repeat date, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
-                     * @return DayOfWeek Snapshot repeat date, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
+                     * 获取Snapshot repeat day, from Monday to Sunday. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
+                     * @return DayOfWeek Snapshot repeat day, from Monday to Sunday. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
                      * 
                      */
                     std::string GetDayOfWeek() const;
 
                     /**
-                     * 设置Snapshot repeat date, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
-                     * @param _dayOfWeek Snapshot repeat date, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
+                     * 设置Snapshot repeat day, from Monday to Sunday. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
+                     * @param _dayOfWeek Snapshot repeat day, from Monday to Sunday. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
                      * 
                      */
                     void SetDayOfWeek(const std::string& _dayOfWeek);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool DayOfWeekHasBeenSet() const;
 
                     /**
-                     * 获取Specifies the snapshot retention duration in days. the default value is 0 (permanent).
-                     * @return AliveDays Specifies the snapshot retention duration in days. the default value is 0 (permanent).
+                     * 获取Snapshot retention period in days. Default value: 0, which indicates permanent retention.
+                     * @return AliveDays Snapshot retention period in days. Default value: 0, which indicates permanent retention.
                      * 
                      */
                     uint64_t GetAliveDays() const;
 
                     /**
-                     * 设置Specifies the snapshot retention duration in days. the default value is 0 (permanent).
-                     * @param _aliveDays Specifies the snapshot retention duration in days. the default value is 0 (permanent).
+                     * 设置Snapshot retention period in days. Default value: 0, which indicates permanent retention.
+                     * @param _aliveDays Snapshot retention period in days. Default value: 0, which indicates permanent retention.
                      * 
                      */
                     void SetAliveDays(const uint64_t& _aliveDays);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool AliveDaysHasBeenSet() const;
 
                     /**
-                     * 获取Snapshot monthly recurrence, select a day from the 1st to the 31st of each month, and a snapshot will be automatically created on that day. for example, 1 represents the 1st. choose one of the three: DayOfWeek, IntervalDays.
-                     * @return DayOfMonth Snapshot monthly recurrence, select a day from the 1st to the 31st of each month, and a snapshot will be automatically created on that day. for example, 1 represents the 1st. choose one of the three: DayOfWeek, IntervalDays.
+                     * 获取Snapshot repeats monthly. Select a day from 1 to 31, and a snapshot will be automatically created on that day each month. For example, 1 indicates the 1st day. Choose one among this parameter, DayOfWeek, and IntervalDays.
+                     * @return DayOfMonth Snapshot repeats monthly. Select a day from 1 to 31, and a snapshot will be automatically created on that day each month. For example, 1 indicates the 1st day. Choose one among this parameter, DayOfWeek, and IntervalDays.
                      * 
                      */
                     std::string GetDayOfMonth() const;
 
                     /**
-                     * 设置Snapshot monthly recurrence, select a day from the 1st to the 31st of each month, and a snapshot will be automatically created on that day. for example, 1 represents the 1st. choose one of the three: DayOfWeek, IntervalDays.
-                     * @param _dayOfMonth Snapshot monthly recurrence, select a day from the 1st to the 31st of each month, and a snapshot will be automatically created on that day. for example, 1 represents the 1st. choose one of the three: DayOfWeek, IntervalDays.
+                     * 设置Snapshot repeats monthly. Select a day from 1 to 31, and a snapshot will be automatically created on that day each month. For example, 1 indicates the 1st day. Choose one among this parameter, DayOfWeek, and IntervalDays.
+                     * @param _dayOfMonth Snapshot repeats monthly. Select a day from 1 to 31, and a snapshot will be automatically created on that day each month. For example, 1 indicates the 1st day. Choose one among this parameter, DayOfWeek, and IntervalDays.
                      * 
                      */
                     void SetDayOfMonth(const std::string& _dayOfMonth);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool DayOfMonthHasBeenSet() const;
 
                     /**
-                     * 获取Interval days. choose one of the three with DayOfWeek and DayOfMonth.
-                     * @return IntervalDays Interval days. choose one of the three with DayOfWeek and DayOfMonth.
+                     * 获取Interval in days. Choose one among this parameter, DayOfWeek, and DayOfMonth.
+                     * @return IntervalDays Interval in days. Choose one among this parameter, DayOfWeek, and DayOfMonth.
                      * 
                      */
                     uint64_t GetIntervalDays() const;
 
                     /**
-                     * 设置Interval days. choose one of the three with DayOfWeek and DayOfMonth.
-                     * @param _intervalDays Interval days. choose one of the three with DayOfWeek and DayOfMonth.
+                     * 设置Interval in days. Choose one among this parameter, DayOfWeek, and DayOfMonth.
+                     * @param _intervalDays Interval in days. Choose one among this parameter, DayOfWeek, and DayOfMonth.
                      * 
                      */
                     void SetIntervalDays(const uint64_t& _intervalDays);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool IntervalDaysHasBeenSet() const;
 
                     /**
-                     * 获取Snapshot policy tag.
-                     * @return ResourceTags Snapshot policy tag.
+                     * 获取Snapshot policy tag
+                     * @return ResourceTags Snapshot policy tag
                      * 
                      */
                     std::vector<TagInfo> GetResourceTags() const;
 
                     /**
-                     * 设置Snapshot policy tag.
-                     * @param _resourceTags Snapshot policy tag.
+                     * 设置Snapshot policy tag
+                     * @param _resourceTags Snapshot policy tag
                      * 
                      */
                     void SetResourceTags(const std::vector<TagInfo>& _resourceTags);
@@ -193,43 +193,43 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Snapshot repeat time point. value range: 0-23 hr.
+                     * Snapshot repeat time point, 0-23, in hours.
                      */
                     std::string m_hour;
                     bool m_hourHasBeenSet;
 
                     /**
-                     * Policy name, limited to 64 characters, only supports input of chinese, letters, numbers, _, or -.
+                     * Policy name. It supports up to 64 characters and can only include Chinese characters, letters, digits, underscores (_), or hyphens (-).
                      */
                     std::string m_policyName;
                     bool m_policyNameHasBeenSet;
 
                     /**
-                     * Snapshot repeat date, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
+                     * Snapshot repeat day, from Monday to Sunday. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
                      */
                     std::string m_dayOfWeek;
                     bool m_dayOfWeekHasBeenSet;
 
                     /**
-                     * Specifies the snapshot retention duration in days. the default value is 0 (permanent).
+                     * Snapshot retention period in days. Default value: 0, which indicates permanent retention.
                      */
                     uint64_t m_aliveDays;
                     bool m_aliveDaysHasBeenSet;
 
                     /**
-                     * Snapshot monthly recurrence, select a day from the 1st to the 31st of each month, and a snapshot will be automatically created on that day. for example, 1 represents the 1st. choose one of the three: DayOfWeek, IntervalDays.
+                     * Snapshot repeats monthly. Select a day from 1 to 31, and a snapshot will be automatically created on that day each month. For example, 1 indicates the 1st day. Choose one among this parameter, DayOfWeek, and IntervalDays.
                      */
                     std::string m_dayOfMonth;
                     bool m_dayOfMonthHasBeenSet;
 
                     /**
-                     * Interval days. choose one of the three with DayOfWeek and DayOfMonth.
+                     * Interval in days. Choose one among this parameter, DayOfWeek, and DayOfMonth.
                      */
                     uint64_t m_intervalDays;
                     bool m_intervalDaysHasBeenSet;
 
                     /**
-                     * Snapshot policy tag.
+                     * Snapshot policy tag
                      */
                     std::vector<TagInfo> m_resourceTags;
                     bool m_resourceTagsHasBeenSet;

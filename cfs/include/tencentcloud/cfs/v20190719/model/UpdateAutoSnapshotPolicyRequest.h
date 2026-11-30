@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Unbound snapshot policy ID, which can be obtained by querying through the [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1) api.
-                     * @return AutoSnapshotPolicyId Unbound snapshot policy ID, which can be obtained by querying through the [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1) api.
+                     * 获取ID of the snapshot policy to unbind, which can be obtained through [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1).
+                     * @return AutoSnapshotPolicyId ID of the snapshot policy to unbind, which can be obtained through [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1).
                      * 
                      */
                     std::string GetAutoSnapshotPolicyId() const;
 
                     /**
-                     * 设置Unbound snapshot policy ID, which can be obtained by querying through the [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1) api.
-                     * @param _autoSnapshotPolicyId Unbound snapshot policy ID, which can be obtained by querying through the [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1) api.
+                     * 设置ID of the snapshot policy to unbind, which can be obtained through [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1).
+                     * @param _autoSnapshotPolicyId ID of the snapshot policy to unbind, which can be obtained through [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1).
                      * 
                      */
                     void SetAutoSnapshotPolicyId(const std::string& _autoSnapshotPolicyId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool AutoSnapshotPolicyIdHasBeenSet() const;
 
                     /**
-                     * 获取Snapshot policy name, no more than 64 characters.
-                     * @return PolicyName Snapshot policy name, no more than 64 characters.
+                     * 获取Snapshot policy name, up to 64 characters.
+                     * @return PolicyName Snapshot policy name, up to 64 characters.
                      * 
                      */
                     std::string GetPolicyName() const;
 
                     /**
-                     * 设置Snapshot policy name, no more than 64 characters.
-                     * @param _policyName Snapshot policy name, no more than 64 characters.
+                     * 设置Snapshot policy name, up to 64 characters.
+                     * @param _policyName Snapshot policy name, up to 64 characters.
                      * 
                      */
                     void SetPolicyName(const std::string& _policyName);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool PolicyNameHasBeenSet() const;
 
                     /**
-                     * 获取Snapshot periodic backup, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
-                     * @return DayOfWeek Snapshot periodic backup, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
+                     * 获取Scheduled snapshot backup by day of the week. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
+                     * @return DayOfWeek Scheduled snapshot backup by day of the week. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
                      * 
                      */
                     std::string GetDayOfWeek() const;
 
                     /**
-                     * 设置Snapshot periodic backup, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
-                     * @param _dayOfWeek Snapshot periodic backup, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
+                     * 设置Scheduled snapshot backup by day of the week. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
+                     * @param _dayOfWeek Scheduled snapshot backup by day of the week. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
                      * 
                      */
                     void SetDayOfWeek(const std::string& _dayOfWeek);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool DayOfWeekHasBeenSet() const;
 
                     /**
-                     * 获取The hour of a day at which to regularly back up the snapshot
-                     * @return Hour The hour of a day at which to regularly back up the snapshot
+                     * 获取Hour for scheduled snapshot backups
+                     * @return Hour Hour for scheduled snapshot backups
                      * 
                      */
                     std::string GetHour() const;
 
                     /**
-                     * 设置The hour of a day at which to regularly back up the snapshot
-                     * @param _hour The hour of a day at which to regularly back up the snapshot
+                     * 设置Hour for scheduled snapshot backups
+                     * @param _hour Hour for scheduled snapshot backups
                      * 
                      */
                     void SetHour(const std::string& _hour);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool HourHasBeenSet() const;
 
                     /**
-                     * 获取Snapshot retention days.
-                     * @return AliveDays Snapshot retention days.
+                     * 获取Snapshot retention period in days.
+                     * @return AliveDays Snapshot retention period in days.
                      * 
                      */
                     uint64_t GetAliveDays() const;
 
                     /**
-                     * 设置Snapshot retention days.
-                     * @param _aliveDays Snapshot retention days.
+                     * 设置Snapshot retention period in days.
+                     * @param _aliveDays Snapshot retention period in days.
                      * 
                      */
                     void SetAliveDays(const uint64_t& _aliveDays);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool AliveDaysHasBeenSet() const;
 
                     /**
-                     * 获取Whether the periodic snapshot function is activated; 1 indicates activate, 0 indicates inactive.
-                     * @return IsActivated Whether the periodic snapshot function is activated; 1 indicates activate, 0 indicates inactive.
+                     * 获取Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
+                     * @return IsActivated Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
                      * 
                      */
                     uint64_t GetIsActivated() const;
 
                     /**
-                     * 设置Whether the periodic snapshot function is activated; 1 indicates activate, 0 indicates inactive.
-                     * @param _isActivated Whether the periodic snapshot function is activated; 1 indicates activate, 0 indicates inactive.
+                     * 设置Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
+                     * @param _isActivated Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
                      * 
                      */
                     void SetIsActivated(const uint64_t& _isActivated);
@@ -169,15 +169,15 @@ namespace TencentCloud
                     bool IsActivatedHasBeenSet() const;
 
                     /**
-                     * 获取Scheduled snapshot creates a snapshot on the day of the month. this parameter is used in combination with DayOfWeek and IntervalDays. choose one of the three.
-                     * @return DayOfMonth Scheduled snapshot creates a snapshot on the day of the month. this parameter is used in combination with DayOfWeek and IntervalDays. choose one of the three.
+                     * 获取Day of the month for scheduled snapshot creation. Choose one among this parameter, DayOfWeek, and IntervalDays.
+                     * @return DayOfMonth Day of the month for scheduled snapshot creation. Choose one among this parameter, DayOfWeek, and IntervalDays.
                      * 
                      */
                     std::string GetDayOfMonth() const;
 
                     /**
-                     * 设置Scheduled snapshot creates a snapshot on the day of the month. this parameter is used in combination with DayOfWeek and IntervalDays. choose one of the three.
-                     * @param _dayOfMonth Scheduled snapshot creates a snapshot on the day of the month. this parameter is used in combination with DayOfWeek and IntervalDays. choose one of the three.
+                     * 设置Day of the month for scheduled snapshot creation. Choose one among this parameter, DayOfWeek, and IntervalDays.
+                     * @param _dayOfMonth Day of the month for scheduled snapshot creation. Choose one among this parameter, DayOfWeek, and IntervalDays.
                      * 
                      */
                     void SetDayOfMonth(const std::string& _dayOfMonth);
@@ -190,15 +190,15 @@ namespace TencentCloud
                     bool DayOfMonthHasBeenSet() const;
 
                     /**
-                     * 获取Periodically execute snapshots at interval days. this parameter is used in combination with DayOfWeek and DayOfMonth. choose one of the three.
-                     * @return IntervalDays Periodically execute snapshots at interval days. this parameter is used in combination with DayOfWeek and DayOfMonth. choose one of the three.
+                     * 获取Interval in days for scheduled snapshots. Choose one among this parameter, DayOfWeek, and DayOfMonth.
+                     * @return IntervalDays Interval in days for scheduled snapshots. Choose one among this parameter, DayOfWeek, and DayOfMonth.
                      * 
                      */
                     uint64_t GetIntervalDays() const;
 
                     /**
-                     * 设置Periodically execute snapshots at interval days. this parameter is used in combination with DayOfWeek and DayOfMonth. choose one of the three.
-                     * @param _intervalDays Periodically execute snapshots at interval days. this parameter is used in combination with DayOfWeek and DayOfMonth. choose one of the three.
+                     * 设置Interval in days for scheduled snapshots. Choose one among this parameter, DayOfWeek, and DayOfMonth.
+                     * @param _intervalDays Interval in days for scheduled snapshots. Choose one among this parameter, DayOfWeek, and DayOfMonth.
                      * 
                      */
                     void SetIntervalDays(const uint64_t& _intervalDays);
@@ -213,49 +213,49 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Unbound snapshot policy ID, which can be obtained by querying through the [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1) api.
+                     * ID of the snapshot policy to unbind, which can be obtained through [DescribeAutoSnapshotPolicies](https://www.tencentcloud.com/document/api/582/80208?from_cn_redirect=1).
                      */
                     std::string m_autoSnapshotPolicyId;
                     bool m_autoSnapshotPolicyIdHasBeenSet;
 
                     /**
-                     * Snapshot policy name, no more than 64 characters.
+                     * Snapshot policy name, up to 64 characters.
                      */
                     std::string m_policyName;
                     bool m_policyNameHasBeenSet;
 
                     /**
-                     * Snapshot periodic backup, monday to sunday. 1 represents monday, 7 represents sunday. choose one from three: DayOfMonth, IntervalDays.
+                     * Scheduled snapshot backup by day of the week. 1 indicates Monday and 7 indicates Sunday. Choose one among this parameter, DayOfMonth, and IntervalDays.
                      */
                     std::string m_dayOfWeek;
                     bool m_dayOfWeekHasBeenSet;
 
                     /**
-                     * The hour of a day at which to regularly back up the snapshot
+                     * Hour for scheduled snapshot backups
                      */
                     std::string m_hour;
                     bool m_hourHasBeenSet;
 
                     /**
-                     * Snapshot retention days.
+                     * Snapshot retention period in days.
                      */
                     uint64_t m_aliveDays;
                     bool m_aliveDaysHasBeenSet;
 
                     /**
-                     * Whether the periodic snapshot function is activated; 1 indicates activate, 0 indicates inactive.
+                     * Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
                      */
                     uint64_t m_isActivated;
                     bool m_isActivatedHasBeenSet;
 
                     /**
-                     * Scheduled snapshot creates a snapshot on the day of the month. this parameter is used in combination with DayOfWeek and IntervalDays. choose one of the three.
+                     * Day of the month for scheduled snapshot creation. Choose one among this parameter, DayOfWeek, and IntervalDays.
                      */
                     std::string m_dayOfMonth;
                     bool m_dayOfMonthHasBeenSet;
 
                     /**
-                     * Periodically execute snapshots at interval days. this parameter is used in combination with DayOfWeek and DayOfMonth. choose one of the three.
+                     * Interval in days for scheduled snapshots. Choose one among this parameter, DayOfWeek, and DayOfMonth.
                      */
                     uint64_t m_intervalDays;
                     bool m_intervalDaysHasBeenSet;

@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
-                     * @return FileSystemId File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+                     * 获取File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+                     * @return FileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
                      * 
                      */
                     std::string GetFileSystemId() const;
 
                     /**
-                     * 设置File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
-                     * @param _fileSystemId File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+                     * 设置File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+                     * @param _fileSystemId File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
                      * 
                      */
                     void SetFileSystemId(const std::string& _fileSystemId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool FileSystemIdHasBeenSet() const;
 
                     /**
-                     * 获取Target capacity after scale-out (unit GiB).
-                     * @return TargetCapacity Target capacity after scale-out (unit GiB).
+                     * 获取Target capacity for scale-out (in GiB)
+                     * @return TargetCapacity Target capacity for scale-out (in GiB)
                      * 
                      */
                     uint64_t GetTargetCapacity() const;
 
                     /**
-                     * 设置Target capacity after scale-out (unit GiB).
-                     * @param _targetCapacity Target capacity after scale-out (unit GiB).
+                     * 设置Target capacity for scale-out (in GiB)
+                     * @param _targetCapacity Target capacity for scale-out (in GiB)
                      * 
                      */
                     void SetTargetCapacity(const uint64_t& _targetCapacity);
@@ -87,13 +87,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * File system ID, which can be obtained by querying the file system list; [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
+                     * File system ID, which can be obtained through [DescribeCfsFileSystems](https://www.tencentcloud.com/document/product/582/38170?from_cn_redirect=1).
                      */
                     std::string m_fileSystemId;
                     bool m_fileSystemIdHasBeenSet;
 
                     /**
-                     * Target capacity after scale-out (unit GiB).
+                     * Target capacity for scale-out (in GiB)
                      */
                     uint64_t m_targetCapacity;
                     bool m_targetCapacityHasBeenSet;

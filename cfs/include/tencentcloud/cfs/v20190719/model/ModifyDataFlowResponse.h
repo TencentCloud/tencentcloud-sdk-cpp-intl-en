@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Data flow manage ID.
-                     * @return DataFlowId Data flow manage ID.
+                     * 获取Data flow management ID
+                     * @return DataFlowId Data flow management ID
                      * 
                      */
                     std::string GetDataFlowId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Data flow manage ID.
+                     * Data flow management ID
                      */
                     std::string m_dataFlowId;
                     bool m_dataFlowIdHasBeenSet;

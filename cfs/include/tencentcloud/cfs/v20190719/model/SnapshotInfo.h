@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<P>Snapshot creation time</p>.
-                     * @return CreationTime <P>Snapshot creation time</p>.
+                     * 获取<p>Snapshot creation time.</p>
+                     * @return CreationTime <p>Snapshot creation time.</p>
                      * 
                      */
                     std::string GetCreationTime() const;
 
                     /**
-                     * 设置<P>Snapshot creation time</p>.
-                     * @param _creationTime <P>Snapshot creation time</p>.
+                     * 设置<p>Snapshot creation time.</p>
+                     * @param _creationTime <p>Snapshot creation time.</p>
                      * 
                      */
                     void SetCreationTime(const std::string& _creationTime);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool CreationTimeHasBeenSet() const;
 
                     /**
-                     * 获取<P>Snapshot name</p>.
-                     * @return SnapshotName <P>Snapshot name</p>.
+                     * 获取<p>Snapshot name.</p>
+                     * @return SnapshotName <p>Snapshot name.</p>
                      * 
                      */
                     std::string GetSnapshotName() const;
 
                     /**
-                     * 设置<P>Snapshot name</p>.
-                     * @param _snapshotName <P>Snapshot name</p>.
+                     * 设置<p>Snapshot name.</p>
+                     * @param _snapshotName <p>Snapshot name.</p>
                      * 
                      */
                     void SetSnapshotName(const std::string& _snapshotName);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool SnapshotNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Snapshot ID.</p>.
-                     * @return SnapshotId <p>Snapshot ID.</p>.
+                     * 获取<p>Snapshot ID.</p>
+                     * @return SnapshotId <p>Snapshot ID.</p>
                      * 
                      */
                     std::string GetSnapshotId() const;
 
                     /**
-                     * 设置<p>Snapshot ID.</p>.
-                     * @param _snapshotId <p>Snapshot ID.</p>.
+                     * 设置<p>Snapshot ID.</p>
+                     * @param _snapshotId <p>Snapshot ID.</p>
                      * 
                      */
                     void SetSnapshotId(const std::string& _snapshotId);
@@ -111,15 +111,15 @@ namespace TencentCloud
                     bool SnapshotIdHasBeenSet() const;
 
                     /**
-                     * 获取<P>Snapshot status: creating - creating; available - running; deleting - deleting; rollbacking-new - creating new file system; create-failed - creation failed.</p>.
-                     * @return Status <P>Snapshot status: creating - creating; available - running; deleting - deleting; rollbacking-new - creating new file system; create-failed - creation failed.</p>.
+                     * 获取<p>Snapshot status. creating: Creating; available: Running; deleting: Deleting; rollbacking-new: Creating a new file system; create-failed: Failed to create.</p>
+                     * @return Status <p>Snapshot status. creating: Creating; available: Running; deleting: Deleting; rollbacking-new: Creating a new file system; create-failed: Failed to create.</p>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置<P>Snapshot status: creating - creating; available - running; deleting - deleting; rollbacking-new - creating new file system; create-failed - creation failed.</p>.
-                     * @param _status <P>Snapshot status: creating - creating; available - running; deleting - deleting; rollbacking-new - creating new file system; create-failed - creation failed.</p>.
+                     * 设置<p>Snapshot status. creating: Creating; available: Running; deleting: Deleting; rollbacking-new: Creating a new file system; create-failed: Failed to create.</p>
+                     * @param _status <p>Snapshot status. creating: Creating; available: Running; deleting: Deleting; rollbacking-new: Creating a new file system; create-failed: Failed to create.</p>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -132,15 +132,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取<P>Region name</p>.
-                     * @return RegionName <P>Region name</p>.
+                     * 获取<p>Region name.</p>
+                     * @return RegionName <p>Region name.</p>
                      * 
                      */
                     std::string GetRegionName() const;
 
                     /**
-                     * 设置<P>Region name</p>.
-                     * @param _regionName <P>Region name</p>.
+                     * 设置<p>Region name.</p>
+                     * @param _regionName <p>Region name.</p>
                      * 
                      */
                     void SetRegionName(const std::string& _regionName);
@@ -153,15 +153,15 @@ namespace TencentCloud
                     bool RegionNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>File system ID</p>.
-                     * @return FileSystemId <p>File system ID</p>.
+                     * 获取<p>File system ID</p>
+                     * @return FileSystemId <p>File system ID</p>
                      * 
                      */
                     std::string GetFileSystemId() const;
 
                     /**
-                     * 设置<p>File system ID</p>.
-                     * @param _fileSystemId <p>File system ID</p>.
+                     * 设置<p>File system ID</p>
+                     * @param _fileSystemId <p>File system ID</p>
                      * 
                      */
                     void SetFileSystemId(const std::string& _fileSystemId);
@@ -174,15 +174,15 @@ namespace TencentCloud
                     bool FileSystemIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Snapshot size</p><p>unit: MiB</p>.
-                     * @return Size <p>Snapshot size</p><p>unit: MiB</p>.
+                     * 获取<p>Snapshot size</p><p>Unit: MiB</p>
+                     * @return Size <p>Snapshot size</p><p>Unit: MiB</p>
                      * 
                      */
                     uint64_t GetSize() const;
 
                     /**
-                     * 设置<p>Snapshot size</p><p>unit: MiB</p>.
-                     * @param _size <p>Snapshot size</p><p>unit: MiB</p>.
+                     * 设置<p>Snapshot size</p><p>Unit: MiB</p>
+                     * @param _size <p>Snapshot size</p><p>Unit: MiB</p>
                      * 
                      */
                     void SetSize(const uint64_t& _size);
@@ -195,15 +195,15 @@ namespace TencentCloud
                     bool SizeHasBeenSet() const;
 
                     /**
-                     * 获取<P>Retention duration days</p>.
-                     * @return AliveDay <P>Retention duration days</p>.
+                     * 获取<p>Retention period in days</p>
+                     * @return AliveDay <p>Retention period in days</p>
                      * 
                      */
                     uint64_t GetAliveDay() const;
 
                     /**
-                     * 设置<P>Retention duration days</p>.
-                     * @param _aliveDay <P>Retention duration days</p>.
+                     * 设置<p>Retention period in days</p>
+                     * @param _aliveDay <p>Retention period in days</p>
                      * 
                      */
                     void SetAliveDay(const uint64_t& _aliveDay);
@@ -216,15 +216,15 @@ namespace TencentCloud
                     bool AliveDayHasBeenSet() const;
 
                     /**
-                     * 获取<P>Snapshot progress percentage. 1 means 1%. value range: 1-100.</p>.
-                     * @return Percent <P>Snapshot progress percentage. 1 means 1%. value range: 1-100.</p>.
+                     * 获取<p>Snapshot progress in percentage. 1 indicates 1%. Value range: 1-100.</p>
+                     * @return Percent <p>Snapshot progress in percentage. 1 indicates 1%. Value range: 1-100.</p>
                      * 
                      */
                     uint64_t GetPercent() const;
 
                     /**
-                     * 设置<P>Snapshot progress percentage. 1 means 1%. value range: 1-100.</p>.
-                     * @param _percent <P>Snapshot progress percentage. 1 means 1%. value range: 1-100.</p>.
+                     * 设置<p>Snapshot progress in percentage. 1 indicates 1%. Value range: 1-100.</p>
+                     * @param _percent <p>Snapshot progress in percentage. 1 indicates 1%. Value range: 1-100.</p>
                      * 
                      */
                     void SetPercent(const uint64_t& _percent);
@@ -237,15 +237,15 @@ namespace TencentCloud
                     bool PercentHasBeenSet() const;
 
                     /**
-                     * 获取<p>Account ID.</p>.
-                     * @return AppId <p>Account ID.</p>.
+                     * 获取<p>Account ID</p>
+                     * @return AppId <p>Account ID</p>
                      * 
                      */
                     uint64_t GetAppId() const;
 
                     /**
-                     * 设置<p>Account ID.</p>.
-                     * @param _appId <p>Account ID.</p>.
+                     * 设置<p>Account ID</p>
+                     * @param _appId <p>Account ID</p>
                      * 
                      */
                     void SetAppId(const uint64_t& _appId);
@@ -258,15 +258,15 @@ namespace TencentCloud
                     bool AppIdHasBeenSet() const;
 
                     /**
-                     * 获取<P>Snapshot deletion time</p>.
-                     * @return DeleteTime <P>Snapshot deletion time</p>.
+                     * 获取<p>Snapshot deletion time.</p>
+                     * @return DeleteTime <p>Snapshot deletion time.</p>
                      * 
                      */
                     std::string GetDeleteTime() const;
 
                     /**
-                     * 设置<P>Snapshot deletion time</p>.
-                     * @param _deleteTime <P>Snapshot deletion time</p>.
+                     * 设置<p>Snapshot deletion time.</p>
+                     * @param _deleteTime <p>Snapshot deletion time.</p>
                      * 
                      */
                     void SetDeleteTime(const std::string& _deleteTime);
@@ -279,15 +279,15 @@ namespace TencentCloud
                     bool DeleteTimeHasBeenSet() const;
 
                     /**
-                     * 获取<P>File system name</p>.
-                     * @return FsName <P>File system name</p>.
+                     * 获取<p>File system name</p>
+                     * @return FsName <p>File system name</p>
                      * 
                      */
                     std::string GetFsName() const;
 
                     /**
-                     * 设置<P>File system name</p>.
-                     * @param _fsName <P>File system name</p>.
+                     * 设置<p>File system name</p>
+                     * @param _fsName <p>File system name</p>
                      * 
                      */
                     void SetFsName(const std::string& _fsName);
@@ -300,15 +300,15 @@ namespace TencentCloud
                     bool FsNameHasBeenSet() const;
 
                     /**
-                     * 获取<P>Snapshot tag.</p>.
-                     * @return Tags <P>Snapshot tag.</p>.
+                     * 获取<p>Snapshot tag</p>
+                     * @return Tags <p>Snapshot tag</p>
                      * 
                      */
                     std::vector<TagInfo> GetTags() const;
 
                     /**
-                     * 设置<P>Snapshot tag.</p>.
-                     * @param _tags <P>Snapshot tag.</p>.
+                     * 设置<p>Snapshot tag</p>
+                     * @param _tags <p>Snapshot tag</p>
                      * 
                      */
                     void SetTags(const std::vector<TagInfo>& _tags);
@@ -321,19 +321,15 @@ namespace TencentCloud
                     bool TagsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Snapshot type. general indicates a snapshot of the general series. turbo indicates a snapshot of the turbo series.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @return SnapshotType <p>Snapshot type. general indicates a snapshot of the general series. turbo indicates a snapshot of the turbo series.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 获取<p>Snapshot type. General: General series snapshot; Turbo: Turbo series snapshot.</p>
+                     * @return SnapshotType <p>Snapshot type. General: General series snapshot; Turbo: Turbo series snapshot.</p>
                      * 
                      */
                     std::string GetSnapshotType() const;
 
                     /**
-                     * 设置<p>Snapshot type. general indicates a snapshot of the general series. turbo indicates a snapshot of the turbo series.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @param _snapshotType <p>Snapshot type. general indicates a snapshot of the general series. turbo indicates a snapshot of the turbo series.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 设置<p>Snapshot type. General: General series snapshot; Turbo: Turbo series snapshot.</p>
+                     * @param _snapshotType <p>Snapshot type. General: General series snapshot; Turbo: Turbo series snapshot.</p>
                      * 
                      */
                     void SetSnapshotType(const std::string& _snapshotType);
@@ -346,19 +342,15 @@ Note: This field may return null, indicating that no valid values can be obtaine
                     bool SnapshotTypeHasBeenSet() const;
 
                     /**
-                     * 获取<P>Snapshot time reflects the data of the corresponding file system at a certain moment.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @return SnapshotTime <P>Snapshot time reflects the data of the corresponding file system at a certain moment.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 获取<p>Actual snapshot time, which reflects the data of the file system at a specific point in time.</p>
+                     * @return SnapshotTime <p>Actual snapshot time, which reflects the data of the file system at a specific point in time.</p>
                      * 
                      */
                     std::string GetSnapshotTime() const;
 
                     /**
-                     * 设置<P>Snapshot time reflects the data of the corresponding file system at a certain moment.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @param _snapshotTime <P>Snapshot time reflects the data of the corresponding file system at a certain moment.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 设置<p>Actual snapshot time, which reflects the data of the file system at a specific point in time.</p>
+                     * @param _snapshotTime <p>Actual snapshot time, which reflects the data of the file system at a specific point in time.</p>
                      * 
                      */
                     void SetSnapshotTime(const std::string& _snapshotTime);
@@ -370,99 +362,124 @@ Note: This field may return null, indicating that no valid values can be obtaine
                      */
                     bool SnapshotTimeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Snapshot completion time.</p>
+                     * @return FinishTime <p>Snapshot completion time.</p>
+                     * 
+                     */
+                    std::string GetFinishTime() const;
+
+                    /**
+                     * 设置<p>Snapshot completion time.</p>
+                     * @param _finishTime <p>Snapshot completion time.</p>
+                     * 
+                     */
+                    void SetFinishTime(const std::string& _finishTime);
+
+                    /**
+                     * 判断参数 FinishTime 是否已赋值
+                     * @return FinishTime 是否已赋值
+                     * 
+                     */
+                    bool FinishTimeHasBeenSet() const;
+
                 private:
 
                     /**
-                     * <P>Snapshot creation time</p>.
+                     * <p>Snapshot creation time.</p>
                      */
                     std::string m_creationTime;
                     bool m_creationTimeHasBeenSet;
 
                     /**
-                     * <P>Snapshot name</p>.
+                     * <p>Snapshot name.</p>
                      */
                     std::string m_snapshotName;
                     bool m_snapshotNameHasBeenSet;
 
                     /**
-                     * <p>Snapshot ID.</p>.
+                     * <p>Snapshot ID.</p>
                      */
                     std::string m_snapshotId;
                     bool m_snapshotIdHasBeenSet;
 
                     /**
-                     * <P>Snapshot status: creating - creating; available - running; deleting - deleting; rollbacking-new - creating new file system; create-failed - creation failed.</p>.
+                     * <p>Snapshot status. creating: Creating; available: Running; deleting: Deleting; rollbacking-new: Creating a new file system; create-failed: Failed to create.</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * <P>Region name</p>.
+                     * <p>Region name.</p>
                      */
                     std::string m_regionName;
                     bool m_regionNameHasBeenSet;
 
                     /**
-                     * <p>File system ID</p>.
+                     * <p>File system ID</p>
                      */
                     std::string m_fileSystemId;
                     bool m_fileSystemIdHasBeenSet;
 
                     /**
-                     * <p>Snapshot size</p><p>unit: MiB</p>.
+                     * <p>Snapshot size</p><p>Unit: MiB</p>
                      */
                     uint64_t m_size;
                     bool m_sizeHasBeenSet;
 
                     /**
-                     * <P>Retention duration days</p>.
+                     * <p>Retention period in days</p>
                      */
                     uint64_t m_aliveDay;
                     bool m_aliveDayHasBeenSet;
 
                     /**
-                     * <P>Snapshot progress percentage. 1 means 1%. value range: 1-100.</p>.
+                     * <p>Snapshot progress in percentage. 1 indicates 1%. Value range: 1-100.</p>
                      */
                     uint64_t m_percent;
                     bool m_percentHasBeenSet;
 
                     /**
-                     * <p>Account ID.</p>.
+                     * <p>Account ID</p>
                      */
                     uint64_t m_appId;
                     bool m_appIdHasBeenSet;
 
                     /**
-                     * <P>Snapshot deletion time</p>.
+                     * <p>Snapshot deletion time.</p>
                      */
                     std::string m_deleteTime;
                     bool m_deleteTimeHasBeenSet;
 
                     /**
-                     * <P>File system name</p>.
+                     * <p>File system name</p>
                      */
                     std::string m_fsName;
                     bool m_fsNameHasBeenSet;
 
                     /**
-                     * <P>Snapshot tag.</p>.
+                     * <p>Snapshot tag</p>
                      */
                     std::vector<TagInfo> m_tags;
                     bool m_tagsHasBeenSet;
 
                     /**
-                     * <p>Snapshot type. general indicates a snapshot of the general series. turbo indicates a snapshot of the turbo series.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * <p>Snapshot type. General: General series snapshot; Turbo: Turbo series snapshot.</p>
                      */
                     std::string m_snapshotType;
                     bool m_snapshotTypeHasBeenSet;
 
                     /**
-                     * <P>Snapshot time reflects the data of the corresponding file system at a certain moment.</p>.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * <p>Actual snapshot time, which reflects the data of the file system at a specific point in time.</p>
                      */
                     std::string m_snapshotTime;
                     bool m_snapshotTimeHasBeenSet;
+
+                    /**
+                     * <p>Snapshot completion time.</p>
+                     */
+                    std::string m_finishTime;
+                    bool m_finishTimeHasBeenSet;
 
                 };
             }

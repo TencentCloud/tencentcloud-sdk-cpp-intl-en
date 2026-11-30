@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * List of permission group rules
+                * Permission Group Rule List
                 */
                 class PGroupRuleInfo : public AbstractModel
                 {
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool RuleIdHasBeenSet() const;
 
                     /**
-                     * 获取Client IP allowed for access
-                     * @return AuthClientIp Client IP allowed for access
+                     * 获取Accessible Client IP
+                     * @return AuthClientIp Accessible Client IP
                      * 
                      */
                     std::string GetAuthClientIp() const;
 
                     /**
-                     * 设置Client IP allowed for access
-                     * @param _authClientIp Client IP allowed for access
+                     * 设置Accessible Client IP
+                     * @param _authClientIp Accessible Client IP
                      * 
                      */
                     void SetAuthClientIp(const std::string& _authClientIp);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool AuthClientIpHasBeenSet() const;
 
                     /**
-                     * 获取Read/write permission. ro: read-only; rw: read & write
-                     * @return RWPermission Read/write permission. ro: read-only; rw: read & write
+                     * 获取Read-write permissions. Wherein, "RO" indicates read-only and "RW" indicates read-write.
+                     * @return RWPermission Read-write permissions. Wherein, "RO" indicates read-only and "RW" indicates read-write.
                      * 
                      */
                     std::string GetRWPermission() const;
 
                     /**
-                     * 设置Read/write permission. ro: read-only; rw: read & write
-                     * @param _rWPermission Read/write permission. ro: read-only; rw: read & write
+                     * 设置Read-write permissions. Wherein, "RO" indicates read-only and "RW" indicates read-write.
+                     * @param _rWPermission Read-write permissions. Wherein, "RO" indicates read-only and "RW" indicates read-write.
                      * 
                      */
                     void SetRWPermission(const std::string& _rWPermission);
@@ -110,30 +110,30 @@ namespace TencentCloud
                     bool RWPermissionHasBeenSet() const;
 
                     /**
-                     * 获取All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+                     * 获取all_squash: All access users (including root users) are mapped to anonymous users or groups.
+no_all_squash: All access users (including root users) retain their original UID/GID information.
+root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
 
-                     * @return UserPermission All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+                     * @return UserPermission all_squash: All access users (including root users) are mapped to anonymous users or groups.
+no_all_squash: All access users (including root users) retain their original UID/GID information.
+root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
 
                      * 
                      */
                     std::string GetUserPermission() const;
 
                     /**
-                     * 设置All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+                     * 设置all_squash: All access users (including root users) are mapped to anonymous users or groups.
+no_all_squash: All access users (including root users) retain their original UID/GID information.
+root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
 
-                     * @param _userPermission All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+                     * @param _userPermission all_squash: All access users (including root users) are mapped to anonymous users or groups.
+no_all_squash: All access users (including root users) retain their original UID/GID information.
+root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
 
                      * 
                      */
@@ -147,15 +147,15 @@ no_root_squash: has the same effect as no_all_squash. all accessing users (inclu
                     bool UserPermissionHasBeenSet() const;
 
                     /**
-                     * 获取Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
-                     * @return Priority Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
+                     * 获取Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
+                     * @return Priority Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
                      * 
                      */
                     int64_t GetPriority() const;
 
                     /**
-                     * 设置Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
-                     * @param _priority Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
+                     * 设置Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
+                     * @param _priority Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
                      * 
                      */
                     void SetPriority(const int64_t& _priority);
@@ -176,29 +176,29 @@ no_root_squash: has the same effect as no_all_squash. all accessing users (inclu
                     bool m_ruleIdHasBeenSet;
 
                     /**
-                     * Client IP allowed for access
+                     * Accessible Client IP
                      */
                     std::string m_authClientIp;
                     bool m_authClientIpHasBeenSet;
 
                     /**
-                     * Read/write permission. ro: read-only; rw: read & write
+                     * Read-write permissions. Wherein, "RO" indicates read-only and "RW" indicates read-write.
                      */
                     std::string m_rWPermission;
                     bool m_rWPermissionHasBeenSet;
 
                     /**
-                     * All_squash: all accessing users (including the root user) will be mapped to anonymous users or groups.
-no_all_squash: all accessing users (including the root user) retain original UID/GID information.
-root_squash: maps visiting root user to anonymous user or user group. non-root user keeps original UID/GID information.
-no_root_squash: has the same effect as no_all_squash. all accessing users (including the root user) retain their original UID/GID information.
+                     * all_squash: All access users (including root users) are mapped to anonymous users or groups.
+no_all_squash: All access users (including root users) retain their original UID/GID information.
+root_squash: Maps root users to anonymous users or groups, while non-root users retain their original UID/GID information.
+no_root_squash: The effect is the same as that of no_all_squash. All access users (including root users) retain their original UID/GID information.
 
                      */
                     std::string m_userPermission;
                     bool m_userPermissionHasBeenSet;
 
                     /**
-                     * Rule priority. Value range: 1-100. 1 represents the highest priority, while 100 the lowest
+                     * Rule priority. The parameter range is 1–100. "1" indicates the highest and "100" indicates the lowest.
                      */
                     int64_t m_priority;
                     bool m_priorityHasBeenSet;

@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Lifecycle management policy name, a combination of chinese/english/digits/underscores/hyphens, no more than 64 characters.
-                     * @return LifecyclePolicyName Lifecycle management policy name, a combination of chinese/english/digits/underscores/hyphens, no more than 64 characters.
+                     * 获取Lifecycle management policy name, consisting of Chinese characters/English letters/digits/underscores (_)/hyphens (-), up to 64 characters.
+                     * @return LifecyclePolicyName Lifecycle management policy name, consisting of Chinese characters/English letters/digits/underscores (_)/hyphens (-), up to 64 characters.
                      * 
                      */
                     std::string GetLifecyclePolicyName() const;
 
                     /**
-                     * 设置Lifecycle management policy name, a combination of chinese/english/digits/underscores/hyphens, no more than 64 characters.
-                     * @param _lifecyclePolicyName Lifecycle management policy name, a combination of chinese/english/digits/underscores/hyphens, no more than 64 characters.
+                     * 设置Lifecycle management policy name, consisting of Chinese characters/English letters/digits/underscores (_)/hyphens (-), up to 64 characters.
+                     * @param _lifecyclePolicyName Lifecycle management policy name, consisting of Chinese characters/English letters/digits/underscores (_)/hyphens (-), up to 64 characters.
                      * 
                      */
                     void SetLifecyclePolicyName(const std::string& _lifecyclePolicyName);
@@ -88,7 +88,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Lifecycle management policy name, a combination of chinese/english/digits/underscores/hyphens, no more than 64 characters.
+                     * Lifecycle management policy name, consisting of Chinese characters/English letters/digits/underscores (_)/hyphens (-), up to 64 characters.
                      */
                     std::string m_lifecyclePolicyName;
                     bool m_lifecyclePolicyNameHasBeenSet;

@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool RuleIdHasBeenSet() const;
 
                     /**
-                     * 获取Permission group ID
-                     * @return PGroupId Permission group ID
+                     * 获取Permission Group ID
+                     * @return PGroupId Permission Group ID
                      * 
                      */
                     std::string GetPGroupId() const;
@@ -80,7 +80,7 @@ namespace TencentCloud
                     bool m_ruleIdHasBeenSet;
 
                     /**
-                     * Permission group ID
+                     * Permission Group ID
                      */
                     std::string m_pGroupId;
                     bool m_pGroupIdHasBeenSet;

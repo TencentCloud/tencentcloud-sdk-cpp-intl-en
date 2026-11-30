@@ -70,15 +70,15 @@ namespace TencentCloud
                     bool AutoSnapshotPolicyIdHasBeenSet() const;
 
                     /**
-                     * 获取Snapshot policy name.
-                     * @return PolicyName Snapshot policy name.
+                     * 获取Snapshot policy name
+                     * @return PolicyName Snapshot policy name
                      * 
                      */
                     std::string GetPolicyName() const;
 
                     /**
-                     * 设置Snapshot policy name.
-                     * @param _policyName Snapshot policy name.
+                     * 设置Snapshot policy name
+                     * @param _policyName Snapshot policy name
                      * 
                      */
                     void SetPolicyName(const std::string& _policyName);
@@ -112,15 +112,15 @@ namespace TencentCloud
                     bool CreationTimeHasBeenSet() const;
 
                     /**
-                     * 获取Number of bound file systems
-                     * @return FileSystemNums Number of bound file systems
+                     * 获取Number of Associated File Systems
+                     * @return FileSystemNums Number of Associated File Systems
                      * 
                      */
                     uint64_t GetFileSystemNums() const;
 
                     /**
-                     * 设置Number of bound file systems
-                     * @param _fileSystemNums Number of bound file systems
+                     * 设置Number of Associated File Systems
+                     * @param _fileSystemNums Number of Associated File Systems
                      * 
                      */
                     void SetFileSystemNums(const uint64_t& _fileSystemNums);
@@ -133,15 +133,15 @@ namespace TencentCloud
                     bool FileSystemNumsHasBeenSet() const;
 
                     /**
-                     * 获取The specific day of the week on which to create a snapshot. This parameter is mutually exclusive with `DayOfMonth` and `IntervalDays`.
-                     * @return DayOfWeek The specific day of the week on which to create a snapshot. This parameter is mutually exclusive with `DayOfMonth` and `IntervalDays`.
+                     * 获取Day of the week for scheduled snapshot backups. This parameter is mutually exclusive with DayOfMonth and IntervalDays.
+                     * @return DayOfWeek Day of the week for scheduled snapshot backups. This parameter is mutually exclusive with DayOfMonth and IntervalDays.
                      * 
                      */
                     std::string GetDayOfWeek() const;
 
                     /**
-                     * 设置The specific day of the week on which to create a snapshot. This parameter is mutually exclusive with `DayOfMonth` and `IntervalDays`.
-                     * @param _dayOfWeek The specific day of the week on which to create a snapshot. This parameter is mutually exclusive with `DayOfMonth` and `IntervalDays`.
+                     * 设置Day of the week for scheduled snapshot backups. This parameter is mutually exclusive with DayOfMonth and IntervalDays.
+                     * @param _dayOfWeek Day of the week for scheduled snapshot backups. This parameter is mutually exclusive with DayOfMonth and IntervalDays.
                      * 
                      */
                     void SetDayOfWeek(const std::string& _dayOfWeek);
@@ -154,15 +154,15 @@ namespace TencentCloud
                     bool DayOfWeekHasBeenSet() const;
 
                     /**
-                     * 获取The hour of a day at which to regularly back up the snapshot
-                     * @return Hour The hour of a day at which to regularly back up the snapshot
+                     * 获取Hour for scheduled snapshot backups
+                     * @return Hour Hour for scheduled snapshot backups
                      * 
                      */
                     std::string GetHour() const;
 
                     /**
-                     * 设置The hour of a day at which to regularly back up the snapshot
-                     * @param _hour The hour of a day at which to regularly back up the snapshot
+                     * 设置Hour for scheduled snapshot backups
+                     * @param _hour Hour for scheduled snapshot backups
                      * 
                      */
                     void SetHour(const std::string& _hour);
@@ -175,15 +175,15 @@ namespace TencentCloud
                     bool HourHasBeenSet() const;
 
                     /**
-                     * 获取Whether the periodic snapshot function is activated; 1 indicates activated, 0 indicates inactive.
-                     * @return IsActivated Whether the periodic snapshot function is activated; 1 indicates activated, 0 indicates inactive.
+                     * 获取Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
+                     * @return IsActivated Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
                      * 
                      */
                     uint64_t GetIsActivated() const;
 
                     /**
-                     * 设置Whether the periodic snapshot function is activated; 1 indicates activated, 0 indicates inactive.
-                     * @param _isActivated Whether the periodic snapshot function is activated; 1 indicates activated, 0 indicates inactive.
+                     * 设置Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
+                     * @param _isActivated Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
                      * 
                      */
                     void SetIsActivated(const uint64_t& _isActivated);
@@ -196,15 +196,15 @@ namespace TencentCloud
                     bool IsActivatedHasBeenSet() const;
 
                     /**
-                     * 获取Next time to trigger snapshot
-                     * @return NextActiveTime Next time to trigger snapshot
+                     * 获取Next snapshot trigger time
+                     * @return NextActiveTime Next snapshot trigger time
                      * 
                      */
                     std::string GetNextActiveTime() const;
 
                     /**
-                     * 设置Next time to trigger snapshot
-                     * @param _nextActiveTime Next time to trigger snapshot
+                     * 设置Next snapshot trigger time
+                     * @param _nextActiveTime Next snapshot trigger time
                      * 
                      */
                     void SetNextActiveTime(const std::string& _nextActiveTime);
@@ -217,15 +217,15 @@ namespace TencentCloud
                     bool NextActiveTimeHasBeenSet() const;
 
                     /**
-                     * 获取Snapshot policy status. available represents normal status. only status here.
-                     * @return Status Snapshot policy status. available represents normal status. only status here.
+                     * 获取Snapshot policy status. available indicates that the snapshot policy is in a normal state. This is the only status.
+                     * @return Status Snapshot policy status. available indicates that the snapshot policy is in a normal state. This is the only status.
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置Snapshot policy status. available represents normal status. only status here.
-                     * @param _status Snapshot policy status. available represents normal status. only status here.
+                     * 设置Snapshot policy status. available indicates that the snapshot policy is in a normal state. This is the only status.
+                     * @param _status Snapshot policy status. available indicates that the snapshot policy is in a normal state. This is the only status.
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -259,15 +259,15 @@ namespace TencentCloud
                     bool AppIdHasBeenSet() const;
 
                     /**
-                     * 获取Retention period
-                     * @return AliveDays Retention period
+                     * 获取Retention period.
+                     * @return AliveDays Retention period.
                      * 
                      */
                     uint64_t GetAliveDays() const;
 
                     /**
-                     * 设置Retention period
-                     * @param _aliveDays Retention period
+                     * 设置Retention period.
+                     * @param _aliveDays Retention period.
                      * 
                      */
                     void SetAliveDays(const uint64_t& _aliveDays);
@@ -280,15 +280,15 @@ namespace TencentCloud
                     bool AliveDaysHasBeenSet() const;
 
                     /**
-                     * 获取Region
-                     * @return RegionName Region
+                     * 获取Region.
+                     * @return RegionName Region.
                      * 
                      */
                     std::string GetRegionName() const;
 
                     /**
-                     * 设置Region
-                     * @param _regionName Region
+                     * 设置Region.
+                     * @param _regionName Region.
                      * 
                      */
                     void SetRegionName(const std::string& _regionName);
@@ -301,15 +301,15 @@ namespace TencentCloud
                     bool RegionNameHasBeenSet() const;
 
                     /**
-                     * 获取File system information
-                     * @return FileSystems File system information
+                     * 获取File System Information
+                     * @return FileSystems File System Information
                      * 
                      */
                     std::vector<FileSystemByPolicy> GetFileSystems() const;
 
                     /**
-                     * 设置File system information
-                     * @param _fileSystems File system information
+                     * 设置File System Information
+                     * @param _fileSystems File System Information
                      * 
                      */
                     void SetFileSystems(const std::vector<FileSystemByPolicy>& _fileSystems);
@@ -322,19 +322,15 @@ namespace TencentCloud
                     bool FileSystemsHasBeenSet() const;
 
                     /**
-                     * 获取The specific day of the month on which to create a snapshot. This parameter is mutually exclusive with `DayOfWeek` and `IntervalDays`.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @return DayOfMonth The specific day of the month on which to create a snapshot. This parameter is mutually exclusive with `DayOfWeek` and `IntervalDays`.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 获取Day of the month for scheduled snapshot backups. This parameter is mutually exclusive with DayOfWeek and IntervalDays.
+                     * @return DayOfMonth Day of the month for scheduled snapshot backups. This parameter is mutually exclusive with DayOfWeek and IntervalDays.
                      * 
                      */
                     std::string GetDayOfMonth() const;
 
                     /**
-                     * 设置The specific day of the month on which to create a snapshot. This parameter is mutually exclusive with `DayOfWeek` and `IntervalDays`.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @param _dayOfMonth The specific day of the month on which to create a snapshot. This parameter is mutually exclusive with `DayOfWeek` and `IntervalDays`.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 设置Day of the month for scheduled snapshot backups. This parameter is mutually exclusive with DayOfWeek and IntervalDays.
+                     * @param _dayOfMonth Day of the month for scheduled snapshot backups. This parameter is mutually exclusive with DayOfWeek and IntervalDays.
                      * 
                      */
                     void SetDayOfMonth(const std::string& _dayOfMonth);
@@ -347,19 +343,15 @@ Note: This field may return null, indicating that no valid values can be obtaine
                     bool DayOfMonthHasBeenSet() const;
 
                     /**
-                     * 获取The snapshot interval (1 to 365 days). This parameter is mutually exclusive with `DayOfWeek` and `DayOfMonth`.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @return IntervalDays The snapshot interval (1 to 365 days). This parameter is mutually exclusive with `DayOfWeek` and `DayOfMonth`.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 获取Interval in days for scheduled snapshots. The parameter range is 1-365 days. This parameter is mutually exclusive with DayOfMonth and DayOfWeek.
+                     * @return IntervalDays Interval in days for scheduled snapshots. The parameter range is 1-365 days. This parameter is mutually exclusive with DayOfMonth and DayOfWeek.
                      * 
                      */
                     uint64_t GetIntervalDays() const;
 
                     /**
-                     * 设置The snapshot interval (1 to 365 days). This parameter is mutually exclusive with `DayOfWeek` and `DayOfMonth`.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @param _intervalDays The snapshot interval (1 to 365 days). This parameter is mutually exclusive with `DayOfWeek` and `DayOfMonth`.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 设置Interval in days for scheduled snapshots. The parameter range is 1-365 days. This parameter is mutually exclusive with DayOfMonth and DayOfWeek.
+                     * @param _intervalDays Interval in days for scheduled snapshots. The parameter range is 1-365 days. This parameter is mutually exclusive with DayOfMonth and DayOfWeek.
                      * 
                      */
                     void SetIntervalDays(const uint64_t& _intervalDays);
@@ -372,15 +364,15 @@ Note: This field may return null, indicating that no valid values can be obtaine
                     bool IntervalDaysHasBeenSet() const;
 
                     /**
-                     * 获取Snapshot retention time for cross-region replication, in days.
-                     * @return CrossRegionsAliveDays Snapshot retention time for cross-region replication, in days.
+                     * 获取Retention period of cross-region snapshot replication, in days.
+                     * @return CrossRegionsAliveDays Retention period of cross-region snapshot replication, in days.
                      * 
                      */
                     uint64_t GetCrossRegionsAliveDays() const;
 
                     /**
-                     * 设置Snapshot retention time for cross-region replication, in days.
-                     * @param _crossRegionsAliveDays Snapshot retention time for cross-region replication, in days.
+                     * 设置Retention period of cross-region snapshot replication, in days.
+                     * @param _crossRegionsAliveDays Retention period of cross-region snapshot replication, in days.
                      * 
                      */
                     void SetCrossRegionsAliveDays(const uint64_t& _crossRegionsAliveDays);
@@ -393,15 +385,15 @@ Note: This field may return null, indicating that no valid values can be obtaine
                     bool CrossRegionsAliveDaysHasBeenSet() const;
 
                     /**
-                     * 获取Snapshot policy tag.
-                     * @return Tags Snapshot policy tag.
+                     * 获取Snapshot policy tag
+                     * @return Tags Snapshot policy tag
                      * 
                      */
                     std::vector<TagInfo> GetTags() const;
 
                     /**
-                     * 设置Snapshot policy tag.
-                     * @param _tags Snapshot policy tag.
+                     * 设置Snapshot policy tag
+                     * @param _tags Snapshot policy tag
                      * 
                      */
                     void SetTags(const std::vector<TagInfo>& _tags);
@@ -422,7 +414,7 @@ Note: This field may return null, indicating that no valid values can be obtaine
                     bool m_autoSnapshotPolicyIdHasBeenSet;
 
                     /**
-                     * Snapshot policy name.
+                     * Snapshot policy name
                      */
                     std::string m_policyName;
                     bool m_policyNameHasBeenSet;
@@ -434,37 +426,37 @@ Note: This field may return null, indicating that no valid values can be obtaine
                     bool m_creationTimeHasBeenSet;
 
                     /**
-                     * Number of bound file systems
+                     * Number of Associated File Systems
                      */
                     uint64_t m_fileSystemNums;
                     bool m_fileSystemNumsHasBeenSet;
 
                     /**
-                     * The specific day of the week on which to create a snapshot. This parameter is mutually exclusive with `DayOfMonth` and `IntervalDays`.
+                     * Day of the week for scheduled snapshot backups. This parameter is mutually exclusive with DayOfMonth and IntervalDays.
                      */
                     std::string m_dayOfWeek;
                     bool m_dayOfWeekHasBeenSet;
 
                     /**
-                     * The hour of a day at which to regularly back up the snapshot
+                     * Hour for scheduled snapshot backups
                      */
                     std::string m_hour;
                     bool m_hourHasBeenSet;
 
                     /**
-                     * Whether the periodic snapshot function is activated; 1 indicates activated, 0 indicates inactive.
+                     * Whether the scheduled snapshot feature is activated. 1 indicates activated; 0 indicates not activated.
                      */
                     uint64_t m_isActivated;
                     bool m_isActivatedHasBeenSet;
 
                     /**
-                     * Next time to trigger snapshot
+                     * Next snapshot trigger time
                      */
                     std::string m_nextActiveTime;
                     bool m_nextActiveTimeHasBeenSet;
 
                     /**
-                     * Snapshot policy status. available represents normal status. only status here.
+                     * Snapshot policy status. available indicates that the snapshot policy is in a normal state. This is the only status.
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
@@ -476,45 +468,43 @@ Note: This field may return null, indicating that no valid values can be obtaine
                     bool m_appIdHasBeenSet;
 
                     /**
-                     * Retention period
+                     * Retention period.
                      */
                     uint64_t m_aliveDays;
                     bool m_aliveDaysHasBeenSet;
 
                     /**
-                     * Region
+                     * Region.
                      */
                     std::string m_regionName;
                     bool m_regionNameHasBeenSet;
 
                     /**
-                     * File system information
+                     * File System Information
                      */
                     std::vector<FileSystemByPolicy> m_fileSystems;
                     bool m_fileSystemsHasBeenSet;
 
                     /**
-                     * The specific day of the month on which to create a snapshot. This parameter is mutually exclusive with `DayOfWeek` and `IntervalDays`.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * Day of the month for scheduled snapshot backups. This parameter is mutually exclusive with DayOfWeek and IntervalDays.
                      */
                     std::string m_dayOfMonth;
                     bool m_dayOfMonthHasBeenSet;
 
                     /**
-                     * The snapshot interval (1 to 365 days). This parameter is mutually exclusive with `DayOfWeek` and `DayOfMonth`.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * Interval in days for scheduled snapshots. The parameter range is 1-365 days. This parameter is mutually exclusive with DayOfMonth and DayOfWeek.
                      */
                     uint64_t m_intervalDays;
                     bool m_intervalDaysHasBeenSet;
 
                     /**
-                     * Snapshot retention time for cross-region replication, in days.
+                     * Retention period of cross-region snapshot replication, in days.
                      */
                     uint64_t m_crossRegionsAliveDays;
                     bool m_crossRegionsAliveDaysHasBeenSet;
 
                     /**
-                     * Snapshot policy tag.
+                     * Snapshot policy tag
                      */
                     std::vector<TagInfo> m_tags;
                     bool m_tagsHasBeenSet;

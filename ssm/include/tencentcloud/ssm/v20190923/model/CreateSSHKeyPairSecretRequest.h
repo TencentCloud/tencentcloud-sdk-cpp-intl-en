@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Secret name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens and underscores and must begin with a letter or digit.
-                     * @return SecretName Secret name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens and underscores and must begin with a letter or digit.
+                     * 获取<p>Credential name. It must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
+                     * @return SecretName <p>Credential name. It must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
                      * 
                      */
                     std::string GetSecretName() const;
 
                     /**
-                     * 设置Secret name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens and underscores and must begin with a letter or digit.
-                     * @param _secretName Secret name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens and underscores and must begin with a letter or digit.
+                     * 设置<p>Credential name. It must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
+                     * @param _secretName <p>Credential name. It must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
                      * 
                      */
                     void SetSecretName(const std::string& _secretName);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool SecretNameHasBeenSet() const;
 
                     /**
-                     * 获取ID of the project to which the created SSH key belongs.
-                     * @return ProjectId ID of the project to which the created SSH key belongs.
+                     * 获取<p>ID of the project to which the SSH key pair belongs after creation.</p>
+                     * @return ProjectId <p>ID of the project to which the SSH key pair belongs after creation.</p>
                      * 
                      */
                     int64_t GetProjectId() const;
 
                     /**
-                     * 设置ID of the project to which the created SSH key belongs.
-                     * @param _projectId ID of the project to which the created SSH key belongs.
+                     * 设置<p>ID of the project to which the SSH key pair belongs after creation.</p>
+                     * @param _projectId <p>ID of the project to which the SSH key pair belongs after creation.</p>
                      * 
                      */
                     void SetProjectId(const int64_t& _projectId);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取Description, such as what it is used for. It contains up to 2,048 bytes.
-                     * @return Description Description, such as what it is used for. It contains up to 2,048 bytes.
+                     * 获取<p>Description used to describe the purpose and other details. It can contain up to 2,048 bytes.</p>
+                     * @return Description <p>Description used to describe the purpose and other details. It can contain up to 2,048 bytes.</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置Description, such as what it is used for. It contains up to 2,048 bytes.
-                     * @param _description Description, such as what it is used for. It contains up to 2,048 bytes.
+                     * 设置<p>Description used to describe the purpose and other details. It can contain up to 2,048 bytes.</p>
+                     * @param _description <p>Description used to describe the purpose and other details. It can contain up to 2,048 bytes.</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -107,23 +107,15 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取Specifies a KMS CMK to encrypt the secret.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
-                     * @return KmsKeyId Specifies a KMS CMK to encrypt the secret.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
+                     * 获取<p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
+                     * @return KmsKeyId <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
                      * 
                      */
                     std::string GetKmsKeyId() const;
 
                     /**
-                     * 设置Specifies a KMS CMK to encrypt the secret.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
-                     * @param _kmsKeyId Specifies a KMS CMK to encrypt the secret.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
+                     * 设置<p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
+                     * @param _kmsKeyId <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
                      * 
                      */
                     void SetKmsKeyId(const std::string& _kmsKeyId);
@@ -136,15 +128,15 @@ You can also specify a custom KMS CMK created in the same region for encryption.
                     bool KmsKeyIdHasBeenSet() const;
 
                     /**
-                     * 获取List of tags.
-                     * @return Tags List of tags.
+                     * 获取<p>Tag list.</p>
+                     * @return Tags <p>Tag list.</p>
                      * 
                      */
                     std::vector<Tag> GetTags() const;
 
                     /**
-                     * 设置List of tags.
-                     * @param _tags List of tags.
+                     * 设置<p>Tag list.</p>
+                     * @param _tags <p>Tag list.</p>
                      * 
                      */
                     void SetTags(const std::vector<Tag>& _tags);
@@ -157,15 +149,15 @@ You can also specify a custom KMS CMK created in the same region for encryption.
                     bool TagsHasBeenSet() const;
 
                     /**
-                     * 获取Name of the SSH key pair, which only contains digits, letters and underscores and must start with a digit or letter. The maximum length is 25 characters.
-                     * @return SSHKeyName Name of the SSH key pair, which only contains digits, letters and underscores and must start with a digit or letter. The maximum length is 25 characters.
+                     * 获取<p>User-defined name of the SSH key pair. It can contain digits, letters, and underscores (_), must start with a digit or letter, and can contain up to 25 characters.</p>
+                     * @return SSHKeyName <p>User-defined name of the SSH key pair. It can contain digits, letters, and underscores (_), must start with a digit or letter, and can contain up to 25 characters.</p>
                      * 
                      */
                     std::string GetSSHKeyName() const;
 
                     /**
-                     * 设置Name of the SSH key pair, which only contains digits, letters and underscores and must start with a digit or letter. The maximum length is 25 characters.
-                     * @param _sSHKeyName Name of the SSH key pair, which only contains digits, letters and underscores and must start with a digit or letter. The maximum length is 25 characters.
+                     * 设置<p>User-defined name of the SSH key pair. It can contain digits, letters, and underscores (_), must start with a digit or letter, and can contain up to 25 characters.</p>
+                     * @param _sSHKeyName <p>User-defined name of the SSH key pair. It can contain digits, letters, and underscores (_), must start with a digit or letter, and can contain up to 25 characters.</p>
                      * 
                      */
                     void SetSSHKeyName(const std::string& _sSHKeyName);
@@ -177,45 +169,97 @@ You can also specify a custom KMS CMK created in the same region for encryption.
                      */
                     bool SSHKeyNameHasBeenSet() const;
 
+                    /**
+                     * 获取<p>ID of the dedicated KMS cluster. This parameter is valid only when KmsKeyId is empty and a valid HsmClusterId exists in KMS.</p>
+                     * @return KmsHsmClusterId <p>ID of the dedicated KMS cluster. This parameter is valid only when KmsKeyId is empty and a valid HsmClusterId exists in KMS.</p>
+                     * 
+                     */
+                    std::string GetKmsHsmClusterId() const;
+
+                    /**
+                     * 设置<p>ID of the dedicated KMS cluster. This parameter is valid only when KmsKeyId is empty and a valid HsmClusterId exists in KMS.</p>
+                     * @param _kmsHsmClusterId <p>ID of the dedicated KMS cluster. This parameter is valid only when KmsKeyId is empty and a valid HsmClusterId exists in KMS.</p>
+                     * 
+                     */
+                    void SetKmsHsmClusterId(const std::string& _kmsHsmClusterId);
+
+                    /**
+                     * 判断参数 KmsHsmClusterId 是否已赋值
+                     * @return KmsHsmClusterId 是否已赋值
+                     * 
+                     */
+                    bool KmsHsmClusterIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+                     * @return EncryptType <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+                     * 
+                     */
+                    uint64_t GetEncryptType() const;
+
+                    /**
+                     * 设置<p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+                     * @param _encryptType <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+                     * 
+                     */
+                    void SetEncryptType(const uint64_t& _encryptType);
+
+                    /**
+                     * 判断参数 EncryptType 是否已赋值
+                     * @return EncryptType 是否已赋值
+                     * 
+                     */
+                    bool EncryptTypeHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Secret name, which must be unique in the same region. It can contain 128 bytes of letters, digits, hyphens and underscores and must begin with a letter or digit.
+                     * <p>Credential name. It must be unique within the same region and can contain up to 128 bytes. It can contain only letters, digits, hyphens (-), and underscores (_), and must start with a letter or digit.</p>
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;
 
                     /**
-                     * ID of the project to which the created SSH key belongs.
+                     * <p>ID of the project to which the SSH key pair belongs after creation.</p>
                      */
                     int64_t m_projectId;
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * Description, such as what it is used for. It contains up to 2,048 bytes.
+                     * <p>Description used to describe the purpose and other details. It can contain up to 2,048 bytes.</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * Specifies a KMS CMK to encrypt the secret.
-If this parameter is left empty, the CMK created by Secrets Manager by default will be used for encryption.
-You can also specify a custom KMS CMK created in the same region for encryption.
+                     * <p>Specifies the KMS CMK used to encrypt the credential.<br>If this parameter is empty, the CMK created by Secrets Manager by default is used for encryption.<br>You can also specify a KMS CMK created in the same region for encryption.</p>
                      */
                     std::string m_kmsKeyId;
                     bool m_kmsKeyIdHasBeenSet;
 
                     /**
-                     * List of tags.
+                     * <p>Tag list.</p>
                      */
                     std::vector<Tag> m_tags;
                     bool m_tagsHasBeenSet;
 
                     /**
-                     * Name of the SSH key pair, which only contains digits, letters and underscores and must start with a digit or letter. The maximum length is 25 characters.
+                     * <p>User-defined name of the SSH key pair. It can contain digits, letters, and underscores (_), must start with a digit or letter, and can contain up to 25 characters.</p>
                      */
                     std::string m_sSHKeyName;
                     bool m_sSHKeyNameHasBeenSet;
+
+                    /**
+                     * <p>ID of the dedicated KMS cluster. This parameter is valid only when KmsKeyId is empty and a valid HsmClusterId exists in KMS.</p>
+                     */
+                    std::string m_kmsHsmClusterId;
+                    bool m_kmsHsmClusterIdHasBeenSet;
+
+                    /**
+                     * <p>Credential encryption type</p><p>Valid values:</p><ul><li>0: KMS key</li><li>1: Software key</li></ul><p>Default value: 0</p>
+                     */
+                    uint64_t m_encryptType;
+                    bool m_encryptTypeHasBeenSet;
 
                 };
             }

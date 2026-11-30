@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Name of the Secret to be restored.
-                     * @return SecretName Name of the Secret to be restored.
+                     * 获取Specifies the name of the credential to restore.
+                     * @return SecretName Specifies the name of the credential to restore.
                      * 
                      */
                     std::string GetSecretName() const;
 
                     /**
-                     * 设置Name of the Secret to be restored.
-                     * @param _secretName Name of the Secret to be restored.
+                     * 设置Specifies the name of the credential to restore.
+                     * @param _secretName Specifies the name of the credential to restore.
                      * 
                      */
                     void SetSecretName(const std::string& _secretName);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Name of the Secret to be restored.
+                     * Specifies the name of the credential to restore.
                      */
                     std::string m_secretName;
                     bool m_secretNameHasBeenSet;

@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
-                     * @return PGroupId Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+                     * 获取Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+                     * @return PGroupId Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
                      * 
                      */
                     std::string GetPGroupId() const;
 
                     /**
-                     * 设置Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
-                     * @param _pGroupId Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+                     * 设置Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+                     * @param _pGroupId Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
                      * 
                      */
                     void SetPGroupId(const std::string& _pGroupId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool PGroupIdHasBeenSet() const;
 
                     /**
-                     * 获取Permission group name, which can contain 1-64 Chinese characters, letters, numbers, underscores, or dashes
-                     * @return Name Permission group name, which can contain 1-64 Chinese characters, letters, numbers, underscores, or dashes
+                     * 获取Permission group name. It supports 1–64 characters and can only include Chinese characters, letters, digits, underscores, or hyphens.
+                     * @return Name Permission group name. It supports 1–64 characters and can only include Chinese characters, letters, digits, underscores, or hyphens.
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置Permission group name, which can contain 1-64 Chinese characters, letters, numbers, underscores, or dashes
-                     * @param _name Permission group name, which can contain 1-64 Chinese characters, letters, numbers, underscores, or dashes
+                     * 设置Permission group name. It supports 1–64 characters and can only include Chinese characters, letters, digits, underscores, or hyphens.
+                     * @param _name Permission group name. It supports 1–64 characters and can only include Chinese characters, letters, digits, underscores, or hyphens.
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取Permission group description, 1-255 characters. Name and Descinfo cannot be empty at the same time.
-                     * @return DescInfo Permission group description, 1-255 characters. Name and Descinfo cannot be empty at the same time.
+                     * 获取Permission group description information. It supports 1–255 characters. Name and Descinfo cannot be empty at the same time.
+                     * @return DescInfo Permission group description information. It supports 1–255 characters. Name and Descinfo cannot be empty at the same time.
                      * 
                      */
                     std::string GetDescInfo() const;
 
                     /**
-                     * 设置Permission group description, 1-255 characters. Name and Descinfo cannot be empty at the same time.
-                     * @param _descInfo Permission group description, 1-255 characters. Name and Descinfo cannot be empty at the same time.
+                     * 设置Permission group description information. It supports 1–255 characters. Name and Descinfo cannot be empty at the same time.
+                     * @param _descInfo Permission group description information. It supports 1–255 characters. Name and Descinfo cannot be empty at the same time.
                      * 
                      */
                     void SetDescInfo(const std::string& _descInfo);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Permission group ID, which can be obtained through the api [DescribeCfsPGroups](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
+                     * Permission group ID, which can be obtained through the [DescribeCfsPGroups API](https://www.tencentcloud.com/document/api/582/38157?from_cn_redirect=1).
                      */
                     std::string m_pGroupId;
                     bool m_pGroupIdHasBeenSet;
 
                     /**
-                     * Permission group name, which can contain 1-64 Chinese characters, letters, numbers, underscores, or dashes
+                     * Permission group name. It supports 1–64 characters and can only include Chinese characters, letters, digits, underscores, or hyphens.
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * Permission group description, 1-255 characters. Name and Descinfo cannot be empty at the same time.
+                     * Permission group description information. It supports 1–255 characters. Name and Descinfo cannot be empty at the same time.
                      */
                     std::string m_descInfo;
                     bool m_descInfoHasBeenSet;

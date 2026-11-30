@@ -21,6 +21,7 @@
 #include <vector>
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/ssm/v20190923/model/SecretAccountInfo.h>
 
 
 namespace TencentCloud
@@ -44,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取List of version numbers.
-                     * @return VersionIDs List of version numbers.
+                     * 获取<p>List of version numbers</p>
+                     * @return VersionIDs <p>List of version numbers</p>
                      * 
                      */
                     std::vector<std::string> GetVersionIDs() const;
@@ -58,8 +59,8 @@ namespace TencentCloud
                     bool VersionIDsHasBeenSet() const;
 
                     /**
-                     * 获取Number of version numbers. The maximum number of version numbers that can be shown to users is 10.
-                     * @return TotalCount Number of version numbers. The maximum number of version numbers that can be shown to users is 10.
+                     * 获取<p>Number of version numbers. The maximum number of version numbers that can be displayed to users is 10.</p>
+                     * @return TotalCount <p>Number of version numbers. The maximum number of version numbers that can be displayed to users is 10.</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -71,19 +72,39 @@ namespace TencentCloud
                      */
                     bool TotalCountHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Information about the account associated with the secret</p>
+                     * @return AccountInfoList <p>Information about the account associated with the secret</p>
+                     * 
+                     */
+                    std::vector<SecretAccountInfo> GetAccountInfoList() const;
+
+                    /**
+                     * 判断参数 AccountInfoList 是否已赋值
+                     * @return AccountInfoList 是否已赋值
+                     * 
+                     */
+                    bool AccountInfoListHasBeenSet() const;
+
                 private:
 
                     /**
-                     * List of version numbers.
+                     * <p>List of version numbers</p>
                      */
                     std::vector<std::string> m_versionIDs;
                     bool m_versionIDsHasBeenSet;
 
                     /**
-                     * Number of version numbers. The maximum number of version numbers that can be shown to users is 10.
+                     * <p>Number of version numbers. The maximum number of version numbers that can be displayed to users is 10.</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
+
+                    /**
+                     * <p>Information about the account associated with the secret</p>
+                     */
+                    std::vector<SecretAccountInfo> m_accountInfoList;
+                    bool m_accountInfoListHasBeenSet;
 
                 };
             }

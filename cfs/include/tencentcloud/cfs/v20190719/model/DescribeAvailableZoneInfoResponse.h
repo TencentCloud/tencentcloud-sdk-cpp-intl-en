@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Resource sale status in each availability zone as well as supported storage types, storage protocol, etc.</p>
-                     * @return RegionZones <p>Resource sale status in each availability zone as well as supported storage types, storage protocol, etc.</p>
+                     * 获取<p>Resource availability, supported storage types, storage protocols, and other information of each AZ.</p>
+                     * @return RegionZones <p>Resource availability, supported storage types, storage protocols, and other information of each AZ.</p>
                      * 
                      */
                     std::vector<AvailableRegion> GetRegionZones() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Resource sale status in each availability zone as well as supported storage types, storage protocol, etc.</p>
+                     * <p>Resource availability, supported storage types, storage protocols, and other information of each AZ.</p>
                      */
                     std::vector<AvailableRegion> m_regionZones;
                     bool m_regionZonesHasBeenSet;

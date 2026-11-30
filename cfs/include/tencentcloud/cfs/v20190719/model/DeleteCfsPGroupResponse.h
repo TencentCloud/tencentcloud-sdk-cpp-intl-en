@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Permission group ID
-                     * @return PGroupId Permission group ID
+                     * 获取Permission Group ID
+                     * @return PGroupId Permission Group ID
                      * 
                      */
                     std::string GetPGroupId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool PGroupIdHasBeenSet() const;
 
                     /**
-                     * 获取User ID
-                     * @return AppId User ID
+                     * 获取User ID.
+                     * @return AppId User ID.
                      * 
                      */
                     int64_t GetAppId() const;
@@ -74,13 +74,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Permission group ID
+                     * Permission Group ID
                      */
                     std::string m_pGroupId;
                     bool m_pGroupIdHasBeenSet;
 
                     /**
-                     * User ID
+                     * User ID.
                      */
                     int64_t m_appId;
                     bool m_appIdHasBeenSet;

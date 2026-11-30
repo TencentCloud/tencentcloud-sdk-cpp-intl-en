@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Permission group information list
-                     * @return PGroupList Permission group information list
+                     * 获取Permission Group Information List
+                     * @return PGroupList Permission Group Information List
                      * 
                      */
                     std::vector<PGroupInfo> GetPGroupList() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Permission group information list
+                     * Permission Group Information List
                      */
                     std::vector<PGroupInfo> m_pGroupList;
                     bool m_pGroupListHasBeenSet;
