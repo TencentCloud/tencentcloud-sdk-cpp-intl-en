@@ -17,14 +17,18 @@
 #ifndef TENCENTCLOUD_CORE_HTTP_HTTPCLIENT_H_
 #define TENCENTCLOUD_CORE_HTTP_HTTPCLIENT_H_
 
-#include <curl/curl.h>
 #include <functional>
+#include <mutex>
+#include <string>
 #include <thread>
+#include <vector>
+
+#include <curl/curl.h>
+
 #include <tencentcloud/core/Outcome.h>
 #include <tencentcloud/core/Error.h>
 #include <tencentcloud/core/NetworkProxy.h>
 #include "HttpResponse.h"
-#include <string>
 
 namespace TencentCloud
 {
