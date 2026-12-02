@@ -17,12 +17,14 @@
 #ifndef TENCENTCLOUD_CORE_ABSTRACTCLIENT_H_
 #define TENCENTCLOUD_CORE_ABSTRACTCLIENT_H_
 
-#include "Credential.h"
+#include <map>
+#include <unordered_map>
+
 #include <tencentcloud/core/AsyncCallerContext.h>
 #include <tencentcloud/core/profile/ClientProfile.h>
 #include <tencentcloud/core/http/HttpClient.h>
+#include "Credential.h"
 #include "AbstractModel.h"
-#include <map>
 
 namespace TencentCloud
 {
