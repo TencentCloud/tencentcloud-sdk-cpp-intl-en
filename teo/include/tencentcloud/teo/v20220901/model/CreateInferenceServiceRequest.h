@@ -88,15 +88,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
-                     * @return ListenPort <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
+                     * 获取<p>Model service listening port.</p><p>Valid range: [1024, 9999]</p>
+                     * @return ListenPort <p>Model service listening port.</p><p>Valid range: [1024, 9999]</p>
                      * 
                      */
                     int64_t GetListenPort() const;
 
                     /**
-                     * 设置<p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
-                     * @param _listenPort <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
+                     * 设置<p>Model service listening port.</p><p>Valid range: [1024, 9999]</p>
+                     * @param _listenPort <p>Model service listening port.</p><p>Valid range: [1024, 9999]</p>
                      * 
                      */
                     void SetListenPort(const int64_t& _listenPort);
@@ -228,7 +228,7 @@ namespace TencentCloud
                     bool m_nameHasBeenSet;
 
                     /**
-                     * <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
+                     * <p>Model service listening port.</p><p>Valid range: [1024, 9999]</p>
                      */
                     int64_t m_listenPort;
                     bool m_listenPortHasBeenSet;

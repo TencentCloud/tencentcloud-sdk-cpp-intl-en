@@ -46,15 +46,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Zone ID.</p>
-                     * @return ZoneId <p>Zone ID.</p>
+                     * 获取<p>Site ID.</p>
+                     * @return ZoneId <p>Site ID.</p>
                      * 
                      */
                     std::string GetZoneId() const;
 
                     /**
-                     * 设置<p>Zone ID.</p>
-                     * @param _zoneId <p>Zone ID.</p>
+                     * 设置<p>Site ID.</p>
+                     * @param _zoneId <p>Site ID.</p>
                      * 
                      */
                     void SetZoneId(const std::string& _zoneId);
@@ -88,15 +88,15 @@ namespace TencentCloud
                     bool ServiceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
-                     * @return ListenPort <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
+                     * 获取<p>Port on which the model service listens.</p><p>Value range: [1024, 9999]</p>
+                     * @return ListenPort <p>Port on which the model service listens.</p><p>Value range: [1024, 9999]</p>
                      * 
                      */
                     int64_t GetListenPort() const;
 
                     /**
-                     * 设置<p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
-                     * @param _listenPort <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
+                     * 设置<p>Port on which the model service listens.</p><p>Value range: [1024, 9999]</p>
+                     * @param _listenPort <p>Port on which the model service listens.</p><p>Value range: [1024, 9999]</p>
                      * 
                      */
                     void SetListenPort(const int64_t& _listenPort);
@@ -109,15 +109,15 @@ namespace TencentCloud
                     bool ListenPortHasBeenSet() const;
 
                     /**
-                     * 获取<p>Request path list for the inference service. Supports up to 20 paths.</p>
-                     * @return RequestPaths <p>Request path list for the inference service. Supports up to 20 paths.</p>
+                     * 获取<p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
+                     * @return RequestPaths <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
                      * 
                      */
                     std::vector<std::string> GetRequestPaths() const;
 
                     /**
-                     * 设置<p>Request path list for the inference service. Supports up to 20 paths.</p>
-                     * @param _requestPaths <p>Request path list for the inference service. Supports up to 20 paths.</p>
+                     * 设置<p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
+                     * @param _requestPaths <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
                      * 
                      */
                     void SetRequestPaths(const std::vector<std::string>& _requestPaths);
@@ -130,15 +130,15 @@ namespace TencentCloud
                     bool RequestPathsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Container configuration for the inference service. Currently only support setting 1 container.</p>
-                     * @return Containers <p>Container configuration for the inference service. Currently only support setting 1 container.</p>
+                     * 获取<p>Container configuration for the inference service. Currently, only one container can be configured.</p>
+                     * @return Containers <p>Container configuration for the inference service. Currently, only one container can be configured.</p>
                      * 
                      */
                     std::vector<InferenceContainerConfigForModify> GetContainers() const;
 
                     /**
-                     * 设置<p>Container configuration for the inference service. Currently only support setting 1 container.</p>
-                     * @param _containers <p>Container configuration for the inference service. Currently only support setting 1 container.</p>
+                     * 设置<p>Container configuration for the inference service. Currently, only one container can be configured.</p>
+                     * @param _containers <p>Container configuration for the inference service. Currently, only one container can be configured.</p>
                      * 
                      */
                     void SetContainers(const std::vector<InferenceContainerConfigForModify>& _containers);
@@ -151,15 +151,15 @@ namespace TencentCloud
                     bool ContainersHasBeenSet() const;
 
                     /**
-                     * 获取<p>Resource configuration of the inference service.</p>
-                     * @return ResourceConfig <p>Resource configuration of the inference service.</p>
+                     * 获取<p>Resource configuration for the inference service.</p>
+                     * @return ResourceConfig <p>Resource configuration for the inference service.</p>
                      * 
                      */
                     InferenceResourceConfigForModify GetResourceConfig() const;
 
                     /**
-                     * 设置<p>Resource configuration of the inference service.</p>
-                     * @param _resourceConfig <p>Resource configuration of the inference service.</p>
+                     * 设置<p>Resource configuration for the inference service.</p>
+                     * @param _resourceConfig <p>Resource configuration for the inference service.</p>
                      * 
                      */
                     void SetResourceConfig(const InferenceResourceConfigForModify& _resourceConfig);
@@ -172,15 +172,15 @@ namespace TencentCloud
                     bool ResourceConfigHasBeenSet() const;
 
                     /**
-                     * 获取<p>Inference service affinity configuration</p>
-                     * @return AffinityConfig <p>Inference service affinity configuration</p>
+                     * 获取<p>Affinity configuration for the inference service</p>
+                     * @return AffinityConfig <p>Affinity configuration for the inference service</p>
                      * 
                      */
                     InferenceAffinityConfig GetAffinityConfig() const;
 
                     /**
-                     * 设置<p>Inference service affinity configuration</p>
-                     * @param _affinityConfig <p>Inference service affinity configuration</p>
+                     * 设置<p>Affinity configuration for the inference service</p>
+                     * @param _affinityConfig <p>Affinity configuration for the inference service</p>
                      * 
                      */
                     void SetAffinityConfig(const InferenceAffinityConfig& _affinityConfig);
@@ -193,15 +193,15 @@ namespace TencentCloud
                     bool AffinityConfigHasBeenSet() const;
 
                     /**
-                     * 获取<p>Description. Length limit: no more than 60 characters.</p>
-                     * @return Description <p>Description. Length limit: no more than 60 characters.</p>
+                     * 获取<p>Description. The maximum length is 60 characters.</p>
+                     * @return Description <p>Description. The maximum length is 60 characters.</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置<p>Description. Length limit: no more than 60 characters.</p>
-                     * @param _description <p>Description. Length limit: no more than 60 characters.</p>
+                     * 设置<p>Description. The maximum length is 60 characters.</p>
+                     * @param _description <p>Description. The maximum length is 60 characters.</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -216,7 +216,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Zone ID.</p>
+                     * <p>Site ID.</p>
                      */
                     std::string m_zoneId;
                     bool m_zoneIdHasBeenSet;
@@ -228,37 +228,37 @@ namespace TencentCloud
                     bool m_serviceIdHasBeenSet;
 
                     /**
-                     * <p>Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.</p>
+                     * <p>Port on which the model service listens.</p><p>Value range: [1024, 9999]</p>
                      */
                     int64_t m_listenPort;
                     bool m_listenPortHasBeenSet;
 
                     /**
-                     * <p>Request path list for the inference service. Supports up to 20 paths.</p>
+                     * <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
                      */
                     std::vector<std::string> m_requestPaths;
                     bool m_requestPathsHasBeenSet;
 
                     /**
-                     * <p>Container configuration for the inference service. Currently only support setting 1 container.</p>
+                     * <p>Container configuration for the inference service. Currently, only one container can be configured.</p>
                      */
                     std::vector<InferenceContainerConfigForModify> m_containers;
                     bool m_containersHasBeenSet;
 
                     /**
-                     * <p>Resource configuration of the inference service.</p>
+                     * <p>Resource configuration for the inference service.</p>
                      */
                     InferenceResourceConfigForModify m_resourceConfig;
                     bool m_resourceConfigHasBeenSet;
 
                     /**
-                     * <p>Inference service affinity configuration</p>
+                     * <p>Affinity configuration for the inference service</p>
                      */
                     InferenceAffinityConfig m_affinityConfig;
                     bool m_affinityConfigHasBeenSet;
 
                     /**
-                     * <p>Description. Length limit: no more than 60 characters.</p>
+                     * <p>Description. The maximum length is 60 characters.</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;

@@ -30,6 +30,7 @@ set(intlpartnersmgt_public_header_model
   include/tencentcloud/intlpartnersmgt/v20220928/model/CreateAndSendClientInvitationMailResponse.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/QueryPendingClientsV2Request.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/RegionSummaryOverviewItem.h
+  include/tencentcloud/intlpartnersmgt/v20220928/model/ProductInfo.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/QuerySubAgentsDetailV2Response.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/DescribeCustomerBillDownloadUrlRequest.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/DescribeCustomerUinData.h
@@ -48,7 +49,7 @@ set(intlpartnersmgt_public_header_model
   include/tencentcloud/intlpartnersmgt/v20220928/model/QueryPartnerCreditRequest.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/GetTradeConfigListRequest.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/DescribeBillSummaryByProductRequest.h
-  include/tencentcloud/intlpartnersmgt/v20220928/model/DescribeBillDownloadUrlRequest.h
+  include/tencentcloud/intlpartnersmgt/v20220928/model/ModifyClientRemarkResponse.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/QueryPartnerCreditResponse.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/QueryVoucherListByUinResponse.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/QueryVoucherPoolRequest.h
@@ -65,8 +66,9 @@ set(intlpartnersmgt_public_header_model
   include/tencentcloud/intlpartnersmgt/v20220928/model/AllocateCustomerCreditRequest.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/DescribeCustomerOwnVoucherListResponse.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/DescribeCustomerOwnCostExplorerSummaryResponse.h
-  include/tencentcloud/intlpartnersmgt/v20220928/model/ModifyClientRemarkResponse.h
+  include/tencentcloud/intlpartnersmgt/v20220928/model/DescribeBillDownloadUrlRequest.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/QueryInvitationInfoData.h
+  include/tencentcloud/intlpartnersmgt/v20220928/model/DescribeCustomerOrderResponse.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/DescribeCustomerVoucherUsageDetailsResponse.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/DescribeBillSummaryByPayModeRequest.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/QuerySubAgentsDetailV2Request.h
@@ -133,6 +135,7 @@ set(intlpartnersmgt_public_header_model
   include/tencentcloud/intlpartnersmgt/v20220928/model/QueryCreditByUinListResponse.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/BusinessSummaryOverviewItem.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/ForceQNRequest.h
+  include/tencentcloud/intlpartnersmgt/v20220928/model/DescribeCustomerOrderRequest.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/DescribeCustomerInfoRequest.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/QueryPolicyProductListByCodeResponse.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/QueryVoucherListByUinVoucherItem.h
@@ -142,6 +145,7 @@ set(intlpartnersmgt_public_header_model
   include/tencentcloud/intlpartnersmgt/v20220928/model/DescribeCustomerBillDetailByDayRequest.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/BillDetailData.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/QueryCustomerBillingQuotaRequest.h
+  include/tencentcloud/intlpartnersmgt/v20220928/model/CustomerOrderData.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/DescribeCustomerInfoData.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/CreateAndSendClientInvitationMailRequest.h
   include/tencentcloud/intlpartnersmgt/v20220928/model/DimensionPeriodData.h
@@ -162,6 +166,7 @@ set(intlpartnersmgt_src
   src/v20220928/model/CreateAndSendClientInvitationMailResponse.cpp
   src/v20220928/model/QueryPendingClientsV2Request.cpp
   src/v20220928/model/RegionSummaryOverviewItem.cpp
+  src/v20220928/model/ProductInfo.cpp
   src/v20220928/model/QuerySubAgentsDetailV2Response.cpp
   src/v20220928/model/DescribeCustomerBillDownloadUrlRequest.cpp
   src/v20220928/model/DescribeCustomerUinData.cpp
@@ -180,7 +185,7 @@ set(intlpartnersmgt_src
   src/v20220928/model/QueryPartnerCreditRequest.cpp
   src/v20220928/model/GetTradeConfigListRequest.cpp
   src/v20220928/model/DescribeBillSummaryByProductRequest.cpp
-  src/v20220928/model/DescribeBillDownloadUrlRequest.cpp
+  src/v20220928/model/ModifyClientRemarkResponse.cpp
   src/v20220928/model/QueryPartnerCreditResponse.cpp
   src/v20220928/model/QueryVoucherListByUinResponse.cpp
   src/v20220928/model/QueryVoucherPoolRequest.cpp
@@ -197,8 +202,9 @@ set(intlpartnersmgt_src
   src/v20220928/model/AllocateCustomerCreditRequest.cpp
   src/v20220928/model/DescribeCustomerOwnVoucherListResponse.cpp
   src/v20220928/model/DescribeCustomerOwnCostExplorerSummaryResponse.cpp
-  src/v20220928/model/ModifyClientRemarkResponse.cpp
+  src/v20220928/model/DescribeBillDownloadUrlRequest.cpp
   src/v20220928/model/QueryInvitationInfoData.cpp
+  src/v20220928/model/DescribeCustomerOrderResponse.cpp
   src/v20220928/model/DescribeCustomerVoucherUsageDetailsResponse.cpp
   src/v20220928/model/DescribeBillSummaryByPayModeRequest.cpp
   src/v20220928/model/QuerySubAgentsDetailV2Request.cpp
@@ -265,6 +271,7 @@ set(intlpartnersmgt_src
   src/v20220928/model/QueryCreditByUinListResponse.cpp
   src/v20220928/model/BusinessSummaryOverviewItem.cpp
   src/v20220928/model/ForceQNRequest.cpp
+  src/v20220928/model/DescribeCustomerOrderRequest.cpp
   src/v20220928/model/DescribeCustomerInfoRequest.cpp
   src/v20220928/model/QueryPolicyProductListByCodeResponse.cpp
   src/v20220928/model/QueryVoucherListByUinVoucherItem.cpp
@@ -274,6 +281,7 @@ set(intlpartnersmgt_src
   src/v20220928/model/DescribeCustomerBillDetailByDayRequest.cpp
   src/v20220928/model/BillDetailData.cpp
   src/v20220928/model/QueryCustomerBillingQuotaRequest.cpp
+  src/v20220928/model/CustomerOrderData.cpp
   src/v20220928/model/DescribeCustomerInfoData.cpp
   src/v20220928/model/CreateAndSendClientInvitationMailRequest.cpp
   src/v20220928/model/DimensionPeriodData.cpp

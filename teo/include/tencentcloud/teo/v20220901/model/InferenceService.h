@@ -26,6 +26,7 @@
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/teo/v20220901/model/InferenceContainerConfig.h>
 #include <tencentcloud/teo/v20220901/model/InferenceResourceConfig.h>
+#include <tencentcloud/teo/v20220901/model/InferenceAffinityConfig.h>
 
 
 namespace TencentCloud
@@ -37,7 +38,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Inference service information.
+                * Information about the inference service.
                 */
                 class InferenceService : public AbstractModel
                 {
@@ -49,15 +50,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Inference service ID.
-                     * @return ServiceId Inference service ID.
+                     * 获取<p>Inference service ID.</p>
+                     * @return ServiceId <p>Inference service ID.</p>
                      * 
                      */
                     std::string GetServiceId() const;
 
                     /**
-                     * 设置Inference service ID.
-                     * @param _serviceId Inference service ID.
+                     * 设置<p>Inference service ID.</p>
+                     * @param _serviceId <p>Inference service ID.</p>
                      * 
                      */
                     void SetServiceId(const std::string& _serviceId);
@@ -70,15 +71,15 @@ namespace TencentCloud
                     bool ServiceIdHasBeenSet() const;
 
                     /**
-                     * 获取Name of the inference service.
-                     * @return Name Name of the inference service.
+                     * 获取<p>Inference service name.</p>
+                     * @return Name <p>Inference service name.</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置Name of the inference service.
-                     * @param _name Name of the inference service.
+                     * 设置<p>Inference service name.</p>
+                     * @param _name <p>Inference service name.</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -91,15 +92,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取Description information.
-                     * @return Description Description information.
+                     * 获取<p>Description.</p>
+                     * @return Description <p>Description.</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置Description information.
-                     * @param _description Description information.
+                     * 设置<p>Description.</p>
+                     * @param _description <p>Description.</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -112,15 +113,15 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.
-                     * @return ListenPort Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.
+                     * 获取<p>Model service listening port.</p><p>Value range: [1024, 9999]</p>
+                     * @return ListenPort <p>Model service listening port.</p><p>Value range: [1024, 9999]</p>
                      * 
                      */
                     int64_t GetListenPort() const;
 
                     /**
-                     * 设置Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.
-                     * @param _listenPort Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.
+                     * 设置<p>Model service listening port.</p><p>Value range: [1024, 9999]</p>
+                     * @param _listenPort <p>Model service listening port.</p><p>Value range: [1024, 9999]</p>
                      * 
                      */
                     void SetListenPort(const int64_t& _listenPort);
@@ -133,15 +134,15 @@ namespace TencentCloud
                     bool ListenPortHasBeenSet() const;
 
                     /**
-                     * 获取Request path list for the inference service. Supports up to 20 paths.
-                     * @return RequestPaths Request path list for the inference service. Supports up to 20 paths.
+                     * 获取<p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
+                     * @return RequestPaths <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
                      * 
                      */
                     std::vector<std::string> GetRequestPaths() const;
 
                     /**
-                     * 设置Request path list for the inference service. Supports up to 20 paths.
-                     * @param _requestPaths Request path list for the inference service. Supports up to 20 paths.
+                     * 设置<p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
+                     * @param _requestPaths <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
                      * 
                      */
                     void SetRequestPaths(const std::vector<std::string>& _requestPaths);
@@ -154,15 +155,15 @@ namespace TencentCloud
                     bool RequestPathsHasBeenSet() const;
 
                     /**
-                     * 获取Container configuration of the inference service.
-                     * @return Containers Container configuration of the inference service.
+                     * 获取<p>Container configuration of the inference service.</p>
+                     * @return Containers <p>Container configuration of the inference service.</p>
                      * 
                      */
                     std::vector<InferenceContainerConfig> GetContainers() const;
 
                     /**
-                     * 设置Container configuration of the inference service.
-                     * @param _containers Container configuration of the inference service.
+                     * 设置<p>Container configuration of the inference service.</p>
+                     * @param _containers <p>Container configuration of the inference service.</p>
                      * 
                      */
                     void SetContainers(const std::vector<InferenceContainerConfig>& _containers);
@@ -175,15 +176,15 @@ namespace TencentCloud
                     bool ContainersHasBeenSet() const;
 
                     /**
-                     * 获取Resource configuration of the inference service.
-                     * @return ResourceConfig Resource configuration of the inference service.
+                     * 获取<p>Resource configuration of the inference service.</p>
+                     * @return ResourceConfig <p>Resource configuration of the inference service.</p>
                      * 
                      */
                     InferenceResourceConfig GetResourceConfig() const;
 
                     /**
-                     * 设置Resource configuration of the inference service.
-                     * @param _resourceConfig Resource configuration of the inference service.
+                     * 设置<p>Resource configuration of the inference service.</p>
+                     * @param _resourceConfig <p>Resource configuration of the inference service.</p>
                      * 
                      */
                     void SetResourceConfig(const InferenceResourceConfig& _resourceConfig);
@@ -196,15 +197,36 @@ namespace TencentCloud
                     bool ResourceConfigHasBeenSet() const;
 
                     /**
-                     * 获取Status of the inference service, including the following: <li>Deploying: deployment in progress;</li><li>Running: running;</li><li>Stopping: stopping;</li><li>Stopped: stopped;</li><li>Exception: exception;</li><li>Banned: banned.</li>
-                     * @return Status Status of the inference service, including the following: <li>Deploying: deployment in progress;</li><li>Running: running;</li><li>Stopping: stopping;</li><li>Stopped: stopped;</li><li>Exception: exception;</li><li>Banned: banned.</li>
+                     * 获取<p>Affinity configuration of the inference service.</p>
+                     * @return AffinityConfig <p>Affinity configuration of the inference service.</p>
+                     * 
+                     */
+                    InferenceAffinityConfig GetAffinityConfig() const;
+
+                    /**
+                     * 设置<p>Affinity configuration of the inference service.</p>
+                     * @param _affinityConfig <p>Affinity configuration of the inference service.</p>
+                     * 
+                     */
+                    void SetAffinityConfig(const InferenceAffinityConfig& _affinityConfig);
+
+                    /**
+                     * 判断参数 AffinityConfig 是否已赋值
+                     * @return AffinityConfig 是否已赋值
+                     * 
+                     */
+                    bool AffinityConfigHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Inference service status, including the following: <li>Deploying: Deploying;</li><li>Running: Running;</li><li>Stopping: Stopping;</li><li>Stopped: Stopped;</li><li>Exception: Exception;</li><li>Banned: Banned.</li></p>
+                     * @return Status <p>Inference service status, including the following: <li>Deploying: Deploying;</li><li>Running: Running;</li><li>Stopping: Stopping;</li><li>Stopped: Stopped;</li><li>Exception: Exception;</li><li>Banned: Banned.</li></p>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置Status of the inference service, including the following: <li>Deploying: deployment in progress;</li><li>Running: running;</li><li>Stopping: stopping;</li><li>Stopped: stopped;</li><li>Exception: exception;</li><li>Banned: banned.</li>
-                     * @param _status Status of the inference service, including the following: <li>Deploying: deployment in progress;</li><li>Running: running;</li><li>Stopping: stopping;</li><li>Stopped: stopped;</li><li>Exception: exception;</li><li>Banned: banned.</li>
+                     * 设置<p>Inference service status, including the following: <li>Deploying: Deploying;</li><li>Running: Running;</li><li>Stopping: Stopping;</li><li>Stopped: Stopped;</li><li>Exception: Exception;</li><li>Banned: Banned.</li></p>
+                     * @param _status <p>Inference service status, including the following: <li>Deploying: Deploying;</li><li>Running: Running;</li><li>Stopping: Stopping;</li><li>Stopped: Stopped;</li><li>Exception: Exception;</li><li>Banned: Banned.</li></p>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -217,15 +239,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取Scaling status. Valid values: <li>Normal: running steadily with no scaling operation in progress;</li><li>ScalingOut: scaling out;</li><li>ScalingIn: scaling in.</li>
-                     * @return ScalingStatus Scaling status. Valid values: <li>Normal: running steadily with no scaling operation in progress;</li><li>ScalingOut: scaling out;</li><li>ScalingIn: scaling in.</li>
+                     * 获取<p>Scaling status. Valid values: <li>Normal: Running stably, with no ongoing scaling operations;</li><li>ScalingOut: Scaling out;</li><li>ScalingIn: Scaling in.</li></p>
+                     * @return ScalingStatus <p>Scaling status. Valid values: <li>Normal: Running stably, with no ongoing scaling operations;</li><li>ScalingOut: Scaling out;</li><li>ScalingIn: Scaling in.</li></p>
                      * 
                      */
                     std::string GetScalingStatus() const;
 
                     /**
-                     * 设置Scaling status. Valid values: <li>Normal: running steadily with no scaling operation in progress;</li><li>ScalingOut: scaling out;</li><li>ScalingIn: scaling in.</li>
-                     * @param _scalingStatus Scaling status. Valid values: <li>Normal: running steadily with no scaling operation in progress;</li><li>ScalingOut: scaling out;</li><li>ScalingIn: scaling in.</li>
+                     * 设置<p>Scaling status. Valid values: <li>Normal: Running stably, with no ongoing scaling operations;</li><li>ScalingOut: Scaling out;</li><li>ScalingIn: Scaling in.</li></p>
+                     * @param _scalingStatus <p>Scaling status. Valid values: <li>Normal: Running stably, with no ongoing scaling operations;</li><li>ScalingOut: Scaling out;</li><li>ScalingIn: Scaling in.</li></p>
                      * 
                      */
                     void SetScalingStatus(const std::string& _scalingStatus);
@@ -238,15 +260,15 @@ namespace TencentCloud
                     bool ScalingStatusHasBeenSet() const;
 
                     /**
-                     * 获取Number of currently running instances.
-                     * @return CurrentInstanceCount Number of currently running instances.
+                     * 获取<p>Number of currently running instances.</p>
+                     * @return CurrentInstanceCount <p>Number of currently running instances.</p>
                      * 
                      */
                     int64_t GetCurrentInstanceCount() const;
 
                     /**
-                     * 设置Number of currently running instances.
-                     * @param _currentInstanceCount Number of currently running instances.
+                     * 设置<p>Number of currently running instances.</p>
+                     * @param _currentInstanceCount <p>Number of currently running instances.</p>
                      * 
                      */
                     void SetCurrentInstanceCount(const int64_t& _currentInstanceCount);
@@ -259,15 +281,15 @@ namespace TencentCloud
                     bool CurrentInstanceCountHasBeenSet() const;
 
                     /**
-                     * 获取Inference access address. You can access the underlying model for reasoning via links.
-                     * @return InferenceURL Inference access address. You can access the underlying model for reasoning via links.
+                     * 获取<p>Inference access address. You can access the underlying model for inference through this link.</p>
+                     * @return InferenceURL <p>Inference access address. You can access the underlying model for inference through this link.</p>
                      * 
                      */
                     std::string GetInferenceURL() const;
 
                     /**
-                     * 设置Inference access address. You can access the underlying model for reasoning via links.
-                     * @param _inferenceURL Inference access address. You can access the underlying model for reasoning via links.
+                     * 设置<p>Inference access address. You can access the underlying model for inference through this link.</p>
+                     * @param _inferenceURL <p>Inference access address. You can access the underlying model for inference through this link.</p>
                      * 
                      */
                     void SetInferenceURL(const std::string& _inferenceURL);
@@ -280,15 +302,15 @@ namespace TencentCloud
                     bool InferenceURLHasBeenSet() const;
 
                     /**
-                     * 获取Creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-                     * @return CreateTime Creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * 获取<p>Creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
+                     * @return CreateTime <p>Creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
                      * 
                      */
                     std::string GetCreateTime() const;
 
                     /**
-                     * 设置Creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-                     * @param _createTime Creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * 设置<p>Creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
+                     * @param _createTime <p>Creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
                      * 
                      */
                     void SetCreateTime(const std::string& _createTime);
@@ -301,15 +323,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取Last modification time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-                     * @return UpdateTime Last modification time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * 获取<p>Last modified time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
+                     * @return UpdateTime <p>Last modified time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
                      * 
                      */
                     std::string GetUpdateTime() const;
 
                     /**
-                     * 设置Last modification time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-                     * @param _updateTime Last modification time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * 设置<p>Last modified time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
+                     * @param _updateTime <p>Last modified time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
                      * 
                      */
                     void SetUpdateTime(const std::string& _updateTime);
@@ -324,79 +346,85 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Inference service ID.
+                     * <p>Inference service ID.</p>
                      */
                     std::string m_serviceId;
                     bool m_serviceIdHasBeenSet;
 
                     /**
-                     * Name of the inference service.
+                     * <p>Inference service name.</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * Description information.
+                     * <p>Description.</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * Ports that the model service needs to monitor. Only integers between 1 and 65535 are supported.
+                     * <p>Model service listening port.</p><p>Value range: [1024, 9999]</p>
                      */
                     int64_t m_listenPort;
                     bool m_listenPortHasBeenSet;
 
                     /**
-                     * Request path list for the inference service. Supports up to 20 paths.
+                     * <p>List of request paths for the inference service. A maximum of 20 paths is supported.</p>
                      */
                     std::vector<std::string> m_requestPaths;
                     bool m_requestPathsHasBeenSet;
 
                     /**
-                     * Container configuration of the inference service.
+                     * <p>Container configuration of the inference service.</p>
                      */
                     std::vector<InferenceContainerConfig> m_containers;
                     bool m_containersHasBeenSet;
 
                     /**
-                     * Resource configuration of the inference service.
+                     * <p>Resource configuration of the inference service.</p>
                      */
                     InferenceResourceConfig m_resourceConfig;
                     bool m_resourceConfigHasBeenSet;
 
                     /**
-                     * Status of the inference service, including the following: <li>Deploying: deployment in progress;</li><li>Running: running;</li><li>Stopping: stopping;</li><li>Stopped: stopped;</li><li>Exception: exception;</li><li>Banned: banned.</li>
+                     * <p>Affinity configuration of the inference service.</p>
+                     */
+                    InferenceAffinityConfig m_affinityConfig;
+                    bool m_affinityConfigHasBeenSet;
+
+                    /**
+                     * <p>Inference service status, including the following: <li>Deploying: Deploying;</li><li>Running: Running;</li><li>Stopping: Stopping;</li><li>Stopped: Stopped;</li><li>Exception: Exception;</li><li>Banned: Banned.</li></p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * Scaling status. Valid values: <li>Normal: running steadily with no scaling operation in progress;</li><li>ScalingOut: scaling out;</li><li>ScalingIn: scaling in.</li>
+                     * <p>Scaling status. Valid values: <li>Normal: Running stably, with no ongoing scaling operations;</li><li>ScalingOut: Scaling out;</li><li>ScalingIn: Scaling in.</li></p>
                      */
                     std::string m_scalingStatus;
                     bool m_scalingStatusHasBeenSet;
 
                     /**
-                     * Number of currently running instances.
+                     * <p>Number of currently running instances.</p>
                      */
                     int64_t m_currentInstanceCount;
                     bool m_currentInstanceCountHasBeenSet;
 
                     /**
-                     * Inference access address. You can access the underlying model for reasoning via links.
+                     * <p>Inference access address. You can access the underlying model for inference through this link.</p>
                      */
                     std::string m_inferenceURL;
                     bool m_inferenceURLHasBeenSet;
 
                     /**
-                     * Creation time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * <p>Creation time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
                      */
                     std::string m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * Last modification time in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * <p>Last modified time, in <a href="https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I">ISO date format</a>.</p>
                      */
                     std::string m_updateTime;
                     bool m_updateTimeHasBeenSet;

@@ -47,6 +47,7 @@
 #include <tencentcloud/teo/v20220901/model/NetworkErrorLoggingParameters.h>
 #include <tencentcloud/teo/v20220901/model/AccelerateMainlandParameters.h>
 #include <tencentcloud/teo/v20220901/model/StandardDebugParameters.h>
+#include <tencentcloud/teo/v20220901/model/URLNormalizationParameters.h>
 
 
 namespace TencentCloud
@@ -70,15 +71,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Intelligent acceleration configuration.
-                     * @return SmartRouting Intelligent acceleration configuration.
+                     * 获取<p>Intelligent acceleration configuration.</p>
+                     * @return SmartRouting <p>Intelligent acceleration configuration.</p>
                      * 
                      */
                     SmartRoutingParameters GetSmartRouting() const;
 
                     /**
-                     * 设置Intelligent acceleration configuration.
-                     * @param _smartRouting Intelligent acceleration configuration.
+                     * 设置<p>Intelligent acceleration configuration.</p>
+                     * @param _smartRouting <p>Intelligent acceleration configuration.</p>
                      * 
                      */
                     void SetSmartRouting(const SmartRoutingParameters& _smartRouting);
@@ -91,15 +92,15 @@ namespace TencentCloud
                     bool SmartRoutingHasBeenSet() const;
 
                     /**
-                     * 获取Cache expiration time configuration.
-                     * @return Cache Cache expiration time configuration.
+                     * 获取<p>Cache expiration time configuration.</p>
+                     * @return Cache <p>Cache expiration time configuration.</p>
                      * 
                      */
                     CacheConfigParameters GetCache() const;
 
                     /**
-                     * 设置Cache expiration time configuration.
-                     * @param _cache Cache expiration time configuration.
+                     * 设置<p>Cache expiration time configuration.</p>
+                     * @param _cache <p>Cache expiration time configuration.</p>
                      * 
                      */
                     void SetCache(const CacheConfigParameters& _cache);
@@ -112,15 +113,15 @@ namespace TencentCloud
                     bool CacheHasBeenSet() const;
 
                     /**
-                     * 获取Browser cache configuration.
-                     * @return MaxAge Browser cache configuration.
+                     * 获取<p>Browser cache configuration.</p>
+                     * @return MaxAge <p>Browser cache configuration.</p>
                      * 
                      */
                     MaxAgeParameters GetMaxAge() const;
 
                     /**
-                     * 设置Browser cache configuration.
-                     * @param _maxAge Browser cache configuration.
+                     * 设置<p>Browser cache configuration.</p>
+                     * @param _maxAge <p>Browser cache configuration.</p>
                      * 
                      */
                     void SetMaxAge(const MaxAgeParameters& _maxAge);
@@ -133,15 +134,15 @@ namespace TencentCloud
                     bool MaxAgeHasBeenSet() const;
 
                     /**
-                     * 获取Node cache key configuration.
-                     * @return CacheKey Node cache key configuration.
+                     * 获取<p>Node cache key configuration.</p>
+                     * @return CacheKey <p>Node cache key configuration.</p>
                      * 
                      */
                     CacheKeyConfigParameters GetCacheKey() const;
 
                     /**
-                     * 设置Node cache key configuration.
-                     * @param _cacheKey Node cache key configuration.
+                     * 设置<p>Node cache key configuration.</p>
+                     * @param _cacheKey <p>Node cache key configuration.</p>
                      * 
                      */
                     void SetCacheKey(const CacheKeyConfigParameters& _cacheKey);
@@ -154,15 +155,15 @@ namespace TencentCloud
                     bool CacheKeyHasBeenSet() const;
 
                     /**
-                     * 获取Cache pre-refresh configuration.
-                     * @return CachePrefresh Cache pre-refresh configuration.
+                     * 获取<p>Cache prefresh configuration.</p>
+                     * @return CachePrefresh <p>Cache prefresh configuration.</p>
                      * 
                      */
                     CachePrefreshParameters GetCachePrefresh() const;
 
                     /**
-                     * 设置Cache pre-refresh configuration.
-                     * @param _cachePrefresh Cache pre-refresh configuration.
+                     * 设置<p>Cache prefresh configuration.</p>
+                     * @param _cachePrefresh <p>Cache prefresh configuration.</p>
                      * 
                      */
                     void SetCachePrefresh(const CachePrefreshParameters& _cachePrefresh);
@@ -175,15 +176,15 @@ namespace TencentCloud
                     bool CachePrefreshHasBeenSet() const;
 
                     /**
-                     * 获取Offline cache configuration.
-                     * @return OfflineCache Offline cache configuration.
+                     * 获取<p>Offline cache configuration.</p>
+                     * @return OfflineCache <p>Offline cache configuration.</p>
                      * 
                      */
                     OfflineCacheParameters GetOfflineCache() const;
 
                     /**
-                     * 设置Offline cache configuration.
-                     * @param _offlineCache Offline cache configuration.
+                     * 设置<p>Offline cache configuration.</p>
+                     * @param _offlineCache <p>Offline cache configuration.</p>
                      * 
                      */
                     void SetOfflineCache(const OfflineCacheParameters& _offlineCache);
@@ -196,15 +197,15 @@ namespace TencentCloud
                     bool OfflineCacheHasBeenSet() const;
 
                     /**
-                     * 获取Intelligent compression configuration.
-                     * @return Compression Intelligent compression configuration.
+                     * 获取<p>Intelligent compression configuration.</p>
+                     * @return Compression <p>Intelligent compression configuration.</p>
                      * 
                      */
                     CompressionParameters GetCompression() const;
 
                     /**
-                     * 设置Intelligent compression configuration.
-                     * @param _compression Intelligent compression configuration.
+                     * 设置<p>Intelligent compression configuration.</p>
+                     * @param _compression <p>Intelligent compression configuration.</p>
                      * 
                      */
                     void SetCompression(const CompressionParameters& _compression);
@@ -217,15 +218,15 @@ namespace TencentCloud
                     bool CompressionHasBeenSet() const;
 
                     /**
-                     * 获取Forced HTTPS redirect configuration for access protocols.
-                     * @return ForceRedirectHTTPS Forced HTTPS redirect configuration for access protocols.
+                     * 获取<p>Forced HTTPS redirect configuration for access protocols.</p>
+                     * @return ForceRedirectHTTPS <p>Forced HTTPS redirect configuration for access protocols.</p>
                      * 
                      */
                     ForceRedirectHTTPSParameters GetForceRedirectHTTPS() const;
 
                     /**
-                     * 设置Forced HTTPS redirect configuration for access protocols.
-                     * @param _forceRedirectHTTPS Forced HTTPS redirect configuration for access protocols.
+                     * 设置<p>Forced HTTPS redirect configuration for access protocols.</p>
+                     * @param _forceRedirectHTTPS <p>Forced HTTPS redirect configuration for access protocols.</p>
                      * 
                      */
                     void SetForceRedirectHTTPS(const ForceRedirectHTTPSParameters& _forceRedirectHTTPS);
@@ -238,15 +239,15 @@ namespace TencentCloud
                     bool ForceRedirectHTTPSHasBeenSet() const;
 
                     /**
-                     * 获取HSTS configuration.
-                     * @return HSTS HSTS configuration.
+                     * 获取<p>HSTS-related configuration.</p>
+                     * @return HSTS <p>HSTS-related configuration.</p>
                      * 
                      */
                     HSTSParameters GetHSTS() const;
 
                     /**
-                     * 设置HSTS configuration.
-                     * @param _hSTS HSTS configuration.
+                     * 设置<p>HSTS-related configuration.</p>
+                     * @param _hSTS <p>HSTS-related configuration.</p>
                      * 
                      */
                     void SetHSTS(const HSTSParameters& _hSTS);
@@ -259,15 +260,15 @@ namespace TencentCloud
                     bool HSTSHasBeenSet() const;
 
                     /**
-                     * 获取TLS configuration.
-                     * @return TLSConfig TLS configuration.
+                     * 获取<p>TLS-related configuration.</p>
+                     * @return TLSConfig <p>TLS-related configuration.</p>
                      * 
                      */
                     TLSConfigParameters GetTLSConfig() const;
 
                     /**
-                     * 设置TLS configuration.
-                     * @param _tLSConfig TLS configuration.
+                     * 设置<p>TLS-related configuration.</p>
+                     * @param _tLSConfig <p>TLS-related configuration.</p>
                      * 
                      */
                     void SetTLSConfig(const TLSConfigParameters& _tLSConfig);
@@ -280,15 +281,15 @@ namespace TencentCloud
                     bool TLSConfigHasBeenSet() const;
 
                     /**
-                     * 获取OCSP stapling configuration.
-                     * @return OCSPStapling OCSP stapling configuration.
+                     * 获取<p>OCSP stapling configuration.</p>
+                     * @return OCSPStapling <p>OCSP stapling configuration.</p>
                      * 
                      */
                     OCSPStaplingParameters GetOCSPStapling() const;
 
                     /**
-                     * 设置OCSP stapling configuration.
-                     * @param _oCSPStapling OCSP stapling configuration.
+                     * 设置<p>OCSP stapling configuration.</p>
+                     * @param _oCSPStapling <p>OCSP stapling configuration.</p>
                      * 
                      */
                     void SetOCSPStapling(const OCSPStaplingParameters& _oCSPStapling);
@@ -301,15 +302,15 @@ namespace TencentCloud
                     bool OCSPStaplingHasBeenSet() const;
 
                     /**
-                     * 获取HTTP/2 configuration.
-                     * @return HTTP2 HTTP/2 configuration.
+                     * 获取<p>HTTP/2-related configuration.</p>
+                     * @return HTTP2 <p>HTTP/2-related configuration.</p>
                      * 
                      */
                     HTTP2Parameters GetHTTP2() const;
 
                     /**
-                     * 设置HTTP/2 configuration.
-                     * @param _hTTP2 HTTP/2 configuration.
+                     * 设置<p>HTTP/2-related configuration.</p>
+                     * @param _hTTP2 <p>HTTP/2-related configuration.</p>
                      * 
                      */
                     void SetHTTP2(const HTTP2Parameters& _hTTP2);
@@ -322,15 +323,15 @@ namespace TencentCloud
                     bool HTTP2HasBeenSet() const;
 
                     /**
-                     * 获取QUIC access configuration.
-                     * @return QUIC QUIC access configuration.
+                     * 获取<p>QUIC access configuration.</p>
+                     * @return QUIC <p>QUIC access configuration.</p>
                      * 
                      */
                     QUICParameters GetQUIC() const;
 
                     /**
-                     * 设置QUIC access configuration.
-                     * @param _qUIC QUIC access configuration.
+                     * 设置<p>QUIC access configuration.</p>
+                     * @param _qUIC <p>QUIC access configuration.</p>
                      * 
                      */
                     void SetQUIC(const QUICParameters& _qUIC);
@@ -343,15 +344,15 @@ namespace TencentCloud
                     bool QUICHasBeenSet() const;
 
                     /**
-                     * 获取HTTP/2 origin-pull configuration.
-                     * @return UpstreamHTTP2 HTTP/2 origin-pull configuration.
+                     * 获取<p>HTTP/2 origin-pull configuration.</p>
+                     * @return UpstreamHTTP2 <p>HTTP/2 origin-pull configuration.</p>
                      * 
                      */
                     UpstreamHTTP2Parameters GetUpstreamHTTP2() const;
 
                     /**
-                     * 设置HTTP/2 origin-pull configuration.
-                     * @param _upstreamHTTP2 HTTP/2 origin-pull configuration.
+                     * 设置<p>HTTP/2 origin-pull configuration.</p>
+                     * @param _upstreamHTTP2 <p>HTTP/2 origin-pull configuration.</p>
                      * 
                      */
                     void SetUpstreamHTTP2(const UpstreamHTTP2Parameters& _upstreamHTTP2);
@@ -364,15 +365,15 @@ namespace TencentCloud
                     bool UpstreamHTTP2HasBeenSet() const;
 
                     /**
-                     * 获取IPv6 access configuration.
-                     * @return IPv6 IPv6 access configuration.
+                     * 获取<p>IPv6 access configuration.</p>
+                     * @return IPv6 <p>IPv6 access configuration.</p>
                      * 
                      */
                     IPv6Parameters GetIPv6() const;
 
                     /**
-                     * 设置IPv6 access configuration.
-                     * @param _iPv6 IPv6 access configuration.
+                     * 设置<p>IPv6 access configuration.</p>
+                     * @param _iPv6 <p>IPv6 access configuration.</p>
                      * 
                      */
                     void SetIPv6(const IPv6Parameters& _iPv6);
@@ -385,15 +386,15 @@ namespace TencentCloud
                     bool IPv6HasBeenSet() const;
 
                     /**
-                     * 获取WebSocket configuration.
-                     * @return WebSocket WebSocket configuration.
+                     * 获取<p>WebSocket configuration.</p>
+                     * @return WebSocket <p>WebSocket configuration.</p>
                      * 
                      */
                     WebSocketParameters GetWebSocket() const;
 
                     /**
-                     * 设置WebSocket configuration.
-                     * @param _webSocket WebSocket configuration.
+                     * 设置<p>WebSocket configuration.</p>
+                     * @param _webSocket <p>WebSocket configuration.</p>
                      * 
                      */
                     void SetWebSocket(const WebSocketParameters& _webSocket);
@@ -406,15 +407,15 @@ namespace TencentCloud
                     bool WebSocketHasBeenSet() const;
 
                     /**
-                     * 获取Configuration for POST request transmission.
-                     * @return PostMaxSize Configuration for POST request transmission.
+                     * 获取<p>POST request transmission configuration.</p>
+                     * @return PostMaxSize <p>POST request transmission configuration.</p>
                      * 
                      */
                     PostMaxSizeParameters GetPostMaxSize() const;
 
                     /**
-                     * 设置Configuration for POST request transmission.
-                     * @param _postMaxSize Configuration for POST request transmission.
+                     * 设置<p>POST request transmission configuration.</p>
+                     * @param _postMaxSize <p>POST request transmission configuration.</p>
                      * 
                      */
                     void SetPostMaxSize(const PostMaxSizeParameters& _postMaxSize);
@@ -427,15 +428,15 @@ namespace TencentCloud
                     bool PostMaxSizeHasBeenSet() const;
 
                     /**
-                     * 获取Client IP origin-pull request header configuration.
-                     * @return ClientIPHeader Client IP origin-pull request header configuration.
+                     * 获取<p>Client IP origin-pull request header configuration.</p>
+                     * @return ClientIPHeader <p>Client IP origin-pull request header configuration.</p>
                      * 
                      */
                     ClientIPHeaderParameters GetClientIPHeader() const;
 
                     /**
-                     * 设置Client IP origin-pull request header configuration.
-                     * @param _clientIPHeader Client IP origin-pull request header configuration.
+                     * 设置<p>Client IP origin-pull request header configuration.</p>
+                     * @param _clientIPHeader <p>Client IP origin-pull request header configuration.</p>
                      * 
                      */
                     void SetClientIPHeader(const ClientIPHeaderParameters& _clientIPHeader);
@@ -448,15 +449,15 @@ namespace TencentCloud
                     bool ClientIPHeaderHasBeenSet() const;
 
                     /**
-                     * 获取Configuration of whether to carry the regional information of the client IP during origin-pull.
-                     * @return ClientIPCountry Configuration of whether to carry the regional information of the client IP during origin-pull.
+                     * 获取<p>Configuration of whether to include the region information of the client IP during origin-pull.</p>
+                     * @return ClientIPCountry <p>Configuration of whether to include the region information of the client IP during origin-pull.</p>
                      * 
                      */
                     ClientIPCountryParameters GetClientIPCountry() const;
 
                     /**
-                     * 设置Configuration of whether to carry the regional information of the client IP during origin-pull.
-                     * @param _clientIPCountry Configuration of whether to carry the regional information of the client IP during origin-pull.
+                     * 设置<p>Configuration of whether to include the region information of the client IP during origin-pull.</p>
+                     * @param _clientIPCountry <p>Configuration of whether to include the region information of the client IP during origin-pull.</p>
                      * 
                      */
                     void SetClientIPCountry(const ClientIPCountryParameters& _clientIPCountry);
@@ -469,15 +470,15 @@ namespace TencentCloud
                     bool ClientIPCountryHasBeenSet() const;
 
                     /**
-                     * 获取The gRPC protocol supports configuration.
-                     * @return Grpc The gRPC protocol supports configuration.
+                     * 获取<p>gRPC protocol support configuration.</p>
+                     * @return Grpc <p>gRPC protocol support configuration.</p>
                      * 
                      */
                     GrpcParameters GetGrpc() const;
 
                     /**
-                     * 设置The gRPC protocol supports configuration.
-                     * @param _grpc The gRPC protocol supports configuration.
+                     * 设置<p>gRPC protocol support configuration.</p>
+                     * @param _grpc <p>gRPC protocol support configuration.</p>
                      * 
                      */
                     void SetGrpc(const GrpcParameters& _grpc);
@@ -490,15 +491,15 @@ namespace TencentCloud
                     bool GrpcHasBeenSet() const;
 
                     /**
-                     * 获取Network error log configuration.
-                     * @return NetworkErrorLogging Network error log configuration.
+                     * 获取<p>Network error logging configuration.</p>
+                     * @return NetworkErrorLogging <p>Network error logging configuration.</p>
                      * 
                      */
                     NetworkErrorLoggingParameters GetNetworkErrorLogging() const;
 
                     /**
-                     * 设置Network error log configuration.
-                     * @param _networkErrorLogging Network error log configuration.
+                     * 设置<p>Network error logging configuration.</p>
+                     * @param _networkErrorLogging <p>Network error logging configuration.</p>
                      * 
                      */
                     void SetNetworkErrorLogging(const NetworkErrorLoggingParameters& _networkErrorLogging);
@@ -511,15 +512,15 @@ namespace TencentCloud
                     bool NetworkErrorLoggingHasBeenSet() const;
 
                     /**
-                     * 获取Acceleration optimization configuration in the Chinese mainland.
-                     * @return AccelerateMainland Acceleration optimization configuration in the Chinese mainland.
+                     * 获取<p>Acceleration optimization configuration for the Chinese mainland.</p>
+                     * @return AccelerateMainland <p>Acceleration optimization configuration for the Chinese mainland.</p>
                      * 
                      */
                     AccelerateMainlandParameters GetAccelerateMainland() const;
 
                     /**
-                     * 设置Acceleration optimization configuration in the Chinese mainland.
-                     * @param _accelerateMainland Acceleration optimization configuration in the Chinese mainland.
+                     * 设置<p>Acceleration optimization configuration for the Chinese mainland.</p>
+                     * @param _accelerateMainland <p>Acceleration optimization configuration for the Chinese mainland.</p>
                      * 
                      */
                     void SetAccelerateMainland(const AccelerateMainlandParameters& _accelerateMainland);
@@ -532,15 +533,15 @@ namespace TencentCloud
                     bool AccelerateMainlandHasBeenSet() const;
 
                     /**
-                     * 获取Standard Debug configuration.
-                     * @return StandardDebug Standard Debug configuration.
+                     * 获取<p>Standard Debug configuration.</p>
+                     * @return StandardDebug <p>Standard Debug configuration.</p>
                      * 
                      */
                     StandardDebugParameters GetStandardDebug() const;
 
                     /**
-                     * 设置Standard Debug configuration.
-                     * @param _standardDebug Standard Debug configuration.
+                     * 设置<p>Standard Debug configuration.</p>
+                     * @param _standardDebug <p>Standard Debug configuration.</p>
                      * 
                      */
                     void SetStandardDebug(const StandardDebugParameters& _standardDebug);
@@ -552,145 +553,172 @@ namespace TencentCloud
                      */
                     bool StandardDebugHasBeenSet() const;
 
+                    /**
+                     * 获取<p>URL normalization configuration.</p>
+                     * @return URLNormalization <p>URL normalization configuration.</p>
+                     * 
+                     */
+                    URLNormalizationParameters GetURLNormalization() const;
+
+                    /**
+                     * 设置<p>URL normalization configuration.</p>
+                     * @param _uRLNormalization <p>URL normalization configuration.</p>
+                     * 
+                     */
+                    void SetURLNormalization(const URLNormalizationParameters& _uRLNormalization);
+
+                    /**
+                     * 判断参数 URLNormalization 是否已赋值
+                     * @return URLNormalization 是否已赋值
+                     * 
+                     */
+                    bool URLNormalizationHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Intelligent acceleration configuration.
+                     * <p>Intelligent acceleration configuration.</p>
                      */
                     SmartRoutingParameters m_smartRouting;
                     bool m_smartRoutingHasBeenSet;
 
                     /**
-                     * Cache expiration time configuration.
+                     * <p>Cache expiration time configuration.</p>
                      */
                     CacheConfigParameters m_cache;
                     bool m_cacheHasBeenSet;
 
                     /**
-                     * Browser cache configuration.
+                     * <p>Browser cache configuration.</p>
                      */
                     MaxAgeParameters m_maxAge;
                     bool m_maxAgeHasBeenSet;
 
                     /**
-                     * Node cache key configuration.
+                     * <p>Node cache key configuration.</p>
                      */
                     CacheKeyConfigParameters m_cacheKey;
                     bool m_cacheKeyHasBeenSet;
 
                     /**
-                     * Cache pre-refresh configuration.
+                     * <p>Cache prefresh configuration.</p>
                      */
                     CachePrefreshParameters m_cachePrefresh;
                     bool m_cachePrefreshHasBeenSet;
 
                     /**
-                     * Offline cache configuration.
+                     * <p>Offline cache configuration.</p>
                      */
                     OfflineCacheParameters m_offlineCache;
                     bool m_offlineCacheHasBeenSet;
 
                     /**
-                     * Intelligent compression configuration.
+                     * <p>Intelligent compression configuration.</p>
                      */
                     CompressionParameters m_compression;
                     bool m_compressionHasBeenSet;
 
                     /**
-                     * Forced HTTPS redirect configuration for access protocols.
+                     * <p>Forced HTTPS redirect configuration for access protocols.</p>
                      */
                     ForceRedirectHTTPSParameters m_forceRedirectHTTPS;
                     bool m_forceRedirectHTTPSHasBeenSet;
 
                     /**
-                     * HSTS configuration.
+                     * <p>HSTS-related configuration.</p>
                      */
                     HSTSParameters m_hSTS;
                     bool m_hSTSHasBeenSet;
 
                     /**
-                     * TLS configuration.
+                     * <p>TLS-related configuration.</p>
                      */
                     TLSConfigParameters m_tLSConfig;
                     bool m_tLSConfigHasBeenSet;
 
                     /**
-                     * OCSP stapling configuration.
+                     * <p>OCSP stapling configuration.</p>
                      */
                     OCSPStaplingParameters m_oCSPStapling;
                     bool m_oCSPStaplingHasBeenSet;
 
                     /**
-                     * HTTP/2 configuration.
+                     * <p>HTTP/2-related configuration.</p>
                      */
                     HTTP2Parameters m_hTTP2;
                     bool m_hTTP2HasBeenSet;
 
                     /**
-                     * QUIC access configuration.
+                     * <p>QUIC access configuration.</p>
                      */
                     QUICParameters m_qUIC;
                     bool m_qUICHasBeenSet;
 
                     /**
-                     * HTTP/2 origin-pull configuration.
+                     * <p>HTTP/2 origin-pull configuration.</p>
                      */
                     UpstreamHTTP2Parameters m_upstreamHTTP2;
                     bool m_upstreamHTTP2HasBeenSet;
 
                     /**
-                     * IPv6 access configuration.
+                     * <p>IPv6 access configuration.</p>
                      */
                     IPv6Parameters m_iPv6;
                     bool m_iPv6HasBeenSet;
 
                     /**
-                     * WebSocket configuration.
+                     * <p>WebSocket configuration.</p>
                      */
                     WebSocketParameters m_webSocket;
                     bool m_webSocketHasBeenSet;
 
                     /**
-                     * Configuration for POST request transmission.
+                     * <p>POST request transmission configuration.</p>
                      */
                     PostMaxSizeParameters m_postMaxSize;
                     bool m_postMaxSizeHasBeenSet;
 
                     /**
-                     * Client IP origin-pull request header configuration.
+                     * <p>Client IP origin-pull request header configuration.</p>
                      */
                     ClientIPHeaderParameters m_clientIPHeader;
                     bool m_clientIPHeaderHasBeenSet;
 
                     /**
-                     * Configuration of whether to carry the regional information of the client IP during origin-pull.
+                     * <p>Configuration of whether to include the region information of the client IP during origin-pull.</p>
                      */
                     ClientIPCountryParameters m_clientIPCountry;
                     bool m_clientIPCountryHasBeenSet;
 
                     /**
-                     * The gRPC protocol supports configuration.
+                     * <p>gRPC protocol support configuration.</p>
                      */
                     GrpcParameters m_grpc;
                     bool m_grpcHasBeenSet;
 
                     /**
-                     * Network error log configuration.
+                     * <p>Network error logging configuration.</p>
                      */
                     NetworkErrorLoggingParameters m_networkErrorLogging;
                     bool m_networkErrorLoggingHasBeenSet;
 
                     /**
-                     * Acceleration optimization configuration in the Chinese mainland.
+                     * <p>Acceleration optimization configuration for the Chinese mainland.</p>
                      */
                     AccelerateMainlandParameters m_accelerateMainland;
                     bool m_accelerateMainlandHasBeenSet;
 
                     /**
-                     * Standard Debug configuration.
+                     * <p>Standard Debug configuration.</p>
                      */
                     StandardDebugParameters m_standardDebug;
                     bool m_standardDebugHasBeenSet;
+
+                    /**
+                     * <p>URL normalization configuration.</p>
+                     */
+                    URLNormalizationParameters m_uRLNormalization;
+                    bool m_uRLNormalizationHasBeenSet;
 
                 };
             }

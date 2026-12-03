@@ -890,6 +890,56 @@ IntlpartnersmgtClient::DescribeCustomerInfoOutcomeCallable IntlpartnersmgtClient
     return prom->get_future();
 }
 
+IntlpartnersmgtClient::DescribeCustomerOrderOutcome IntlpartnersmgtClient::DescribeCustomerOrder(const DescribeCustomerOrderRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCustomerOrder");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCustomerOrderResponse rsp = DescribeCustomerOrderResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCustomerOrderOutcome(rsp);
+        else
+            return DescribeCustomerOrderOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCustomerOrderOutcome(outcome.GetError());
+    }
+}
+
+void IntlpartnersmgtClient::DescribeCustomerOrderAsync(const DescribeCustomerOrderRequest& request, const DescribeCustomerOrderAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCustomerOrderRequest&;
+    using Resp = DescribeCustomerOrderResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCustomerOrder", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+IntlpartnersmgtClient::DescribeCustomerOrderOutcomeCallable IntlpartnersmgtClient::DescribeCustomerOrderCallable(const DescribeCustomerOrderRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCustomerOrderOutcome>>();
+    DescribeCustomerOrderAsync(
+    request,
+    [prom](
+        const IntlpartnersmgtClient*,
+        const DescribeCustomerOrderRequest&,
+        DescribeCustomerOrderOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 IntlpartnersmgtClient::DescribeCustomerOwnCostExplorerFilterOutcome IntlpartnersmgtClient::DescribeCustomerOwnCostExplorerFilter(const DescribeCustomerOwnCostExplorerFilterRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeCustomerOwnCostExplorerFilter");

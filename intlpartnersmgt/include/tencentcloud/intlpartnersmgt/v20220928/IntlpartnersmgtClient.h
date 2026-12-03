@@ -57,6 +57,8 @@
 #include <tencentcloud/intlpartnersmgt/v20220928/model/DescribeCustomerBillSummaryResponse.h>
 #include <tencentcloud/intlpartnersmgt/v20220928/model/DescribeCustomerInfoRequest.h>
 #include <tencentcloud/intlpartnersmgt/v20220928/model/DescribeCustomerInfoResponse.h>
+#include <tencentcloud/intlpartnersmgt/v20220928/model/DescribeCustomerOrderRequest.h>
+#include <tencentcloud/intlpartnersmgt/v20220928/model/DescribeCustomerOrderResponse.h>
 #include <tencentcloud/intlpartnersmgt/v20220928/model/DescribeCustomerOwnCostExplorerFilterRequest.h>
 #include <tencentcloud/intlpartnersmgt/v20220928/model/DescribeCustomerOwnCostExplorerFilterResponse.h>
 #include <tencentcloud/intlpartnersmgt/v20220928/model/DescribeCustomerOwnCostExplorerSummaryRequest.h>
@@ -180,6 +182,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeCustomerInfoResponse> DescribeCustomerInfoOutcome;
                 typedef std::future<DescribeCustomerInfoOutcome> DescribeCustomerInfoOutcomeCallable;
                 typedef std::function<void(const IntlpartnersmgtClient*, const Model::DescribeCustomerInfoRequest&, DescribeCustomerInfoOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCustomerInfoAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCustomerOrderResponse> DescribeCustomerOrderOutcome;
+                typedef std::future<DescribeCustomerOrderOutcome> DescribeCustomerOrderOutcomeCallable;
+                typedef std::function<void(const IntlpartnersmgtClient*, const Model::DescribeCustomerOrderRequest&, DescribeCustomerOrderOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCustomerOrderAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeCustomerOwnCostExplorerFilterResponse> DescribeCustomerOwnCostExplorerFilterOutcome;
                 typedef std::future<DescribeCustomerOwnCostExplorerFilterOutcome> DescribeCustomerOwnCostExplorerFilterOutcomeCallable;
                 typedef std::function<void(const IntlpartnersmgtClient*, const Model::DescribeCustomerOwnCostExplorerFilterRequest&, DescribeCustomerOwnCostExplorerFilterOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCustomerOwnCostExplorerFilterAsyncHandler;
@@ -454,6 +459,16 @@ Invocation roles: reseller, first-level distributor.
                 DescribeCustomerInfoOutcome DescribeCustomerInfo(const Model::DescribeCustomerInfoRequest &request);
                 void DescribeCustomerInfoAsync(const Model::DescribeCustomerInfoRequest& request, const DescribeCustomerInfoAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeCustomerInfoOutcomeCallable DescribeCustomerInfoCallable(const Model::DescribeCustomerInfoRequest& request);
+
+                /**
+                 *This API is used to query the order list of sub-customers.
+Data before November 20, 2026 does not support querying indirect sub-customer data. When querying direct sub-customer data, the data of both direct and indirect sub-customers is included. Second-level resellers are not supported to query sub-customer data.
+                 * @param req DescribeCustomerOrderRequest
+                 * @return DescribeCustomerOrderOutcome
+                 */
+                DescribeCustomerOrderOutcome DescribeCustomerOrder(const Model::DescribeCustomerOrderRequest &request);
+                void DescribeCustomerOrderAsync(const Model::DescribeCustomerOrderRequest& request, const DescribeCustomerOrderAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCustomerOrderOutcomeCallable DescribeCustomerOrderCallable(const Model::DescribeCustomerOrderRequest& request);
 
                 /**
                  *Cost analysis API advanced filtering

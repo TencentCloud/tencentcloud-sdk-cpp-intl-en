@@ -38,7 +38,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Parameter modification for inference service resource configuration.
+                * Modification parameters for the inference service resource configuration.
                 */
                 class InferenceResourceConfigForModify : public AbstractModel
                 {
@@ -50,15 +50,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Scaling method. Valid values: <li>Auto: automatically adjust the number of instances based on request volume;</li><li>Manual: manually set a fixed number of instances.</li></p>
-                     * @return ScalingMode <p>Scaling method. Valid values: <li>Auto: automatically adjust the number of instances based on request volume;</li><li>Manual: manually set a fixed number of instances.</li></p>
+                     * 获取<p>Scaling method. Valid values: <li>Auto: Automatically adjusts the number of instances based on the request volume;</li><li>Manual: Manually sets a fixed number of instances.</li></p>
+                     * @return ScalingMode <p>Scaling method. Valid values: <li>Auto: Automatically adjusts the number of instances based on the request volume;</li><li>Manual: Manually sets a fixed number of instances.</li></p>
                      * 
                      */
                     std::string GetScalingMode() const;
 
                     /**
-                     * 设置<p>Scaling method. Valid values: <li>Auto: automatically adjust the number of instances based on request volume;</li><li>Manual: manually set a fixed number of instances.</li></p>
-                     * @param _scalingMode <p>Scaling method. Valid values: <li>Auto: automatically adjust the number of instances based on request volume;</li><li>Manual: manually set a fixed number of instances.</li></p>
+                     * 设置<p>Scaling method. Valid values: <li>Auto: Automatically adjusts the number of instances based on the request volume;</li><li>Manual: Manually sets a fixed number of instances.</li></p>
+                     * @param _scalingMode <p>Scaling method. Valid values: <li>Auto: Automatically adjusts the number of instances based on the request volume;</li><li>Manual: Manually sets a fixed number of instances.</li></p>
                      * 
                      */
                     void SetScalingMode(const std::string& _scalingMode);
@@ -71,15 +71,15 @@ namespace TencentCloud
                     bool ScalingModeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Automatic scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
-                     * @return AutoScalingConfig <p>Automatic scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
+                     * 获取<p>Auto scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
+                     * @return AutoScalingConfig <p>Auto scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
                      * 
                      */
                     InferenceAutoScalingConfig GetAutoScalingConfig() const;
 
                     /**
-                     * 设置<p>Automatic scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
-                     * @param _autoScalingConfig <p>Automatic scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
+                     * 设置<p>Auto scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
+                     * @param _autoScalingConfig <p>Auto scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
                      * 
                      */
                     void SetAutoScalingConfig(const InferenceAutoScalingConfig& _autoScalingConfig);
@@ -92,15 +92,15 @@ namespace TencentCloud
                     bool AutoScalingConfigHasBeenSet() const;
 
                     /**
-                     * 获取<p>Inference service manual setting instance configuration. Required when ScalingMode is Manual.</p>
-                     * @return ManualInstanceConfig <p>Inference service manual setting instance configuration. Required when ScalingMode is Manual.</p>
+                     * 获取<p>Manual instance configuration for the inference service. Required when ScalingMode is Manual.</p>
+                     * @return ManualInstanceConfig <p>Manual instance configuration for the inference service. Required when ScalingMode is Manual.</p>
                      * 
                      */
                     InferenceManualInstanceConfig GetManualInstanceConfig() const;
 
                     /**
-                     * 设置<p>Inference service manual setting instance configuration. Required when ScalingMode is Manual.</p>
-                     * @param _manualInstanceConfig <p>Inference service manual setting instance configuration. Required when ScalingMode is Manual.</p>
+                     * 设置<p>Manual instance configuration for the inference service. Required when ScalingMode is Manual.</p>
+                     * @param _manualInstanceConfig <p>Manual instance configuration for the inference service. Required when ScalingMode is Manual.</p>
                      * 
                      */
                     void SetManualInstanceConfig(const InferenceManualInstanceConfig& _manualInstanceConfig);
@@ -113,15 +113,15 @@ namespace TencentCloud
                     bool ManualInstanceConfigHasBeenSet() const;
 
                     /**
-                     * 获取<p>Concurrency of a single instance. Default value: 1.</p>
-                     * @return Concurrency <p>Concurrency of a single instance. Default value: 1.</p>
+                     * 获取<p>Number of concurrent requests per instance. Default value: 1.</p>
+                     * @return Concurrency <p>Number of concurrent requests per instance. Default value: 1.</p>
                      * 
                      */
                     int64_t GetConcurrency() const;
 
                     /**
-                     * 设置<p>Concurrency of a single instance. Default value: 1.</p>
-                     * @param _concurrency <p>Concurrency of a single instance. Default value: 1.</p>
+                     * 设置<p>Number of concurrent requests per instance. Default value: 1.</p>
+                     * @param _concurrency <p>Number of concurrent requests per instance. Default value: 1.</p>
                      * 
                      */
                     void SetConcurrency(const int64_t& _concurrency);
@@ -134,15 +134,15 @@ namespace TencentCloud
                     bool ConcurrencyHasBeenSet() const;
 
                     /**
-                     * 获取<p>Hardware resource configuration of the inference service.</p>
-                     * @return HardwareConfig <p>Hardware resource configuration of the inference service.</p>
+                     * 获取<p>Hardware resource configuration for the inference service.</p>
+                     * @return HardwareConfig <p>Hardware resource configuration for the inference service.</p>
                      * 
                      */
                     InferenceHardwareConfigForModify GetHardwareConfig() const;
 
                     /**
-                     * 设置<p>Hardware resource configuration of the inference service.</p>
-                     * @param _hardwareConfig <p>Hardware resource configuration of the inference service.</p>
+                     * 设置<p>Hardware resource configuration for the inference service.</p>
+                     * @param _hardwareConfig <p>Hardware resource configuration for the inference service.</p>
                      * 
                      */
                     void SetHardwareConfig(const InferenceHardwareConfigForModify& _hardwareConfig);
@@ -157,31 +157,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Scaling method. Valid values: <li>Auto: automatically adjust the number of instances based on request volume;</li><li>Manual: manually set a fixed number of instances.</li></p>
+                     * <p>Scaling method. Valid values: <li>Auto: Automatically adjusts the number of instances based on the request volume;</li><li>Manual: Manually sets a fixed number of instances.</li></p>
                      */
                     std::string m_scalingMode;
                     bool m_scalingModeHasBeenSet;
 
                     /**
-                     * <p>Automatic scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
+                     * <p>Auto scaling configuration for the inference service. Required when ScalingMode is Auto.</p>
                      */
                     InferenceAutoScalingConfig m_autoScalingConfig;
                     bool m_autoScalingConfigHasBeenSet;
 
                     /**
-                     * <p>Inference service manual setting instance configuration. Required when ScalingMode is Manual.</p>
+                     * <p>Manual instance configuration for the inference service. Required when ScalingMode is Manual.</p>
                      */
                     InferenceManualInstanceConfig m_manualInstanceConfig;
                     bool m_manualInstanceConfigHasBeenSet;
 
                     /**
-                     * <p>Concurrency of a single instance. Default value: 1.</p>
+                     * <p>Number of concurrent requests per instance. Default value: 1.</p>
                      */
                     int64_t m_concurrency;
                     bool m_concurrencyHasBeenSet;
 
                     /**
-                     * <p>Hardware resource configuration of the inference service.</p>
+                     * <p>Hardware resource configuration for the inference service.</p>
                      */
                     InferenceHardwareConfigForModify m_hardwareConfig;
                     bool m_hardwareConfigHasBeenSet;
