@@ -12890,6 +12890,56 @@ CsipClient::DescribeCWPMachineOsListOutcomeCallable CsipClient::DescribeCWPMachi
     return prom->get_future();
 }
 
+CsipClient::DescribeCWPMachinePortsOutcome CsipClient::DescribeCWPMachinePorts(const DescribeCWPMachinePortsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCWPMachinePorts");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCWPMachinePortsResponse rsp = DescribeCWPMachinePortsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCWPMachinePortsOutcome(rsp);
+        else
+            return DescribeCWPMachinePortsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCWPMachinePortsOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeCWPMachinePortsAsync(const DescribeCWPMachinePortsRequest& request, const DescribeCWPMachinePortsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCWPMachinePortsRequest&;
+    using Resp = DescribeCWPMachinePortsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCWPMachinePorts", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeCWPMachinePortsOutcomeCallable CsipClient::DescribeCWPMachinePortsCallable(const DescribeCWPMachinePortsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCWPMachinePortsOutcome>>();
+    DescribeCWPMachinePortsAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeCWPMachinePortsRequest&,
+        DescribeCWPMachinePortsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CsipClient::DescribeCWPMachinesOutcome CsipClient::DescribeCWPMachines(const DescribeCWPMachinesRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeCWPMachines");

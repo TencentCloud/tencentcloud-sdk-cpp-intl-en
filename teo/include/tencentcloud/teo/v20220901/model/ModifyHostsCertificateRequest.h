@@ -216,15 +216,15 @@ If this field is not specified, the default value 'none' will be used.
                     bool ClientCertInfoHasBeenSet() const;
 
                     /**
-                     * 获取Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, contact us (https://www.tencentcloud.com/online?from_cn_redirect=1-service).
-                     * @return UpstreamCertInfo Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, contact us (https://www.tencentcloud.com/online?from_cn_redirect=1-service).
+                     * 获取Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, [contact us](https://www.tencentcloud.com/contact-us).
+                     * @return UpstreamCertInfo Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, [contact us](https://www.tencentcloud.com/contact-us).
                      * 
                      */
                     UpstreamCertInfo GetUpstreamCertInfo() const;
 
                     /**
-                     * 设置Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, contact us (https://www.tencentcloud.com/online?from_cn_redirect=1-service).
-                     * @param _upstreamCertInfo Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, contact us (https://www.tencentcloud.com/online?from_cn_redirect=1-service).
+                     * 设置Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, [contact us](https://www.tencentcloud.com/contact-us).
+                     * @param _upstreamCertInfo Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, [contact us](https://www.tencentcloud.com/contact-us).
                      * 
                      */
                     void SetUpstreamCertInfo(const UpstreamCertInfo& _upstreamCertInfo);
@@ -286,7 +286,7 @@ If this field is not specified, the default value 'none' will be used.
                     bool m_clientCertInfoHasBeenSet;
 
                     /**
-                     * Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, contact us (https://www.tencentcloud.com/online?from_cn_redirect=1-service).
+                     * Used to enable or disable origin-pull mutual authentication and origin certificate verification respectively. Off by default. Leave blank to indicate retaining the original configuration. The origin-pull mutual authentication configuration is currently in internal allowlist testing. If needed, [contact us](https://www.tencentcloud.com/contact-us).
                      */
                     UpstreamCertInfo m_upstreamCertInfo;
                     bool m_upstreamCertInfoHasBeenSet;

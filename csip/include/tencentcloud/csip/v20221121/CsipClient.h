@@ -537,6 +537,8 @@
 #include <tencentcloud/csip/v20221121/model/DescribeCWPMachineDetailResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPMachineOsListRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPMachineOsListResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachinePortsRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachinePortsResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPMachinesRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPMachinesResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPOrderListRequest.h>
@@ -2338,6 +2340,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeCWPMachineOsListResponse> DescribeCWPMachineOsListOutcome;
                 typedef std::future<DescribeCWPMachineOsListOutcome> DescribeCWPMachineOsListOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachineOsListRequest&, DescribeCWPMachineOsListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachineOsListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCWPMachinePortsResponse> DescribeCWPMachinePortsOutcome;
+                typedef std::future<DescribeCWPMachinePortsOutcome> DescribeCWPMachinePortsOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachinePortsRequest&, DescribeCWPMachinePortsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachinePortsAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeCWPMachinesResponse> DescribeCWPMachinesOutcome;
                 typedef std::future<DescribeCWPMachinesOutcome> DescribeCWPMachinesOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachinesRequest&, DescribeCWPMachinesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachinesAsyncHandler;
@@ -6193,6 +6198,15 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
                 DescribeCWPMachineOsListOutcome DescribeCWPMachineOsList(const Model::DescribeCWPMachineOsListRequest &request);
                 void DescribeCWPMachineOsListAsync(const Model::DescribeCWPMachineOsListRequest& request, const DescribeCWPMachineOsListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeCWPMachineOsListOutcomeCallable DescribeCWPMachineOsListCallable(const Model::DescribeCWPMachineOsListRequest& request);
+
+                /**
+                 *Host asset fingerprint - port
+                 * @param req DescribeCWPMachinePortsRequest
+                 * @return DescribeCWPMachinePortsOutcome
+                 */
+                DescribeCWPMachinePortsOutcome DescribeCWPMachinePorts(const Model::DescribeCWPMachinePortsRequest &request);
+                void DescribeCWPMachinePortsAsync(const Model::DescribeCWPMachinePortsRequest& request, const DescribeCWPMachinePortsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCWPMachinePortsOutcomeCallable DescribeCWPMachinePortsCallable(const Model::DescribeCWPMachinePortsRequest& request);
 
                 /**
                  *Host list
