@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Returned results</p>
-                     * @return Result <p>Returned results</p>
+                     * 获取<p>Response result</p>
+                     * @return Result <p>Response result</p>
                      * 
                      */
                     std::string GetResult() const;
@@ -102,7 +102,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Returned results</p>
+                     * <p>Response result</p>
                      */
                     std::string m_result;
                     bool m_resultHasBeenSet;

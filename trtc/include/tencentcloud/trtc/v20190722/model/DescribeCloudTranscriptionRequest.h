@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool SdkAppIdHasBeenSet() const;
 
                     /**
-                     * 获取The unique Id of the transcription task will be returned upon successful startup.
-                     * @return TaskId The unique Id of the transcription task will be returned upon successful startup.
+                     * 获取The unique Id of the transcription task will be returned upon creation.
+                     * @return TaskId The unique Id of the transcription task will be returned upon creation.
                      * 
                      */
                     std::string GetTaskId() const;
 
                     /**
-                     * 设置The unique Id of the transcription task will be returned upon successful startup.
-                     * @param _taskId The unique Id of the transcription task will be returned upon successful startup.
+                     * 设置The unique Id of the transcription task will be returned upon creation.
+                     * @param _taskId The unique Id of the transcription task will be returned upon creation.
                      * 
                      */
                     void SetTaskId(const std::string& _taskId);
@@ -93,7 +93,7 @@ namespace TencentCloud
                     bool m_sdkAppIdHasBeenSet;
 
                     /**
-                     * The unique Id of the transcription task will be returned upon successful startup.
+                     * The unique Id of the transcription task will be returned upon creation.
                      */
                     std::string m_taskId;
                     bool m_taskIdHasBeenSet;

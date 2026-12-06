@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Function parameter, usually a json string</p>
-                     * @return Arguments <p>Function parameter, usually a json string</p>
+                     * 获取<p>Function parameter, generally a json string</p>
+                     * @return Arguments <p>Function parameter, generally a json string</p>
                      * 
                      */
                     std::string GetArguments() const;
 
                     /**
-                     * 设置<p>Function parameter, usually a json string</p>
-                     * @param _arguments <p>Function parameter, usually a json string</p>
+                     * 设置<p>Function parameter, generally a json string</p>
+                     * @param _arguments <p>Function parameter, generally a json string</p>
                      * 
                      */
                     void SetArguments(const std::string& _arguments);
@@ -97,7 +97,7 @@ namespace TencentCloud
                     bool m_nameHasBeenSet;
 
                     /**
-                     * <p>Function parameter, usually a json string</p>
+                     * <p>Function parameter, generally a json string</p>
                      */
                     std::string m_arguments;
                     bool m_argumentsHasBeenSet;

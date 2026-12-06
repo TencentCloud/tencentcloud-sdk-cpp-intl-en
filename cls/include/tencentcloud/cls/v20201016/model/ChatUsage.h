@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * consumption
+                * Usage
                 */
                 class ChatUsage : public AbstractModel
                 {

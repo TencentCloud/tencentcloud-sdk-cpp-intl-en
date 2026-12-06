@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Template ID.
-                     * @return TemplateId Template ID.
+                     * 获取<p>Template Id.</p>
+                     * @return TemplateId <p>Template Id.</p>
                      * 
                      */
                     int64_t GetTemplateId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Template ID.
+                     * <p>Template Id.</p>
                      */
                     int64_t m_templateId;
                     bool m_templateIdHasBeenSet;

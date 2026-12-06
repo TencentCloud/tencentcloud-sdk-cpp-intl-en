@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Visual dynamic range information.
+                * Dynamic range information of the image.
                 */
                 class DynamicRangeInfo : public AbstractModel
                 {
@@ -47,23 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Frame dynamic range information. Valid values:
-<li>SDR: Standard Dynamic Range;</li>
-<li>HDR: High Dynamic Range.</li>
-                     * @return Type Frame dynamic range information. Valid values:
-<li>SDR: Standard Dynamic Range;</li>
-<li>HDR: High Dynamic Range.</li>
+                     * 获取<p>Dynamic range information of the image.</p><p>Valid values:</p><ul><li>SDR: Standard Dynamic Range</li><li>HDR: High Dynamic Range</li><li>Unknown: The dynamic range of the video cannot be determined, for example, no recognizable HDR/SDR attributes are detected or detection fails.</li></ul>
+                     * @return Type <p>Dynamic range information of the image.</p><p>Valid values:</p><ul><li>SDR: Standard Dynamic Range</li><li>HDR: High Dynamic Range</li><li>Unknown: The dynamic range of the video cannot be determined, for example, no recognizable HDR/SDR attributes are detected or detection fails.</li></ul>
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置Frame dynamic range information. Valid values:
-<li>SDR: Standard Dynamic Range;</li>
-<li>HDR: High Dynamic Range.</li>
-                     * @param _type Frame dynamic range information. Valid values:
-<li>SDR: Standard Dynamic Range;</li>
-<li>HDR: High Dynamic Range.</li>
+                     * 设置<p>Dynamic range information of the image.</p><p>Valid values:</p><ul><li>SDR: Standard Dynamic Range</li><li>HDR: High Dynamic Range</li><li>Unknown: The dynamic range of the video cannot be determined, for example, no recognizable HDR/SDR attributes are detected or detection fails.</li></ul>
+                     * @param _type <p>Dynamic range information of the image.</p><p>Valid values:</p><ul><li>SDR: Standard Dynamic Range</li><li>HDR: High Dynamic Range</li><li>Unknown: The dynamic range of the video cannot be determined, for example, no recognizable HDR/SDR attributes are detected or detection fails.</li></ul>
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -76,23 +68,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取High dynamic range type. Valid when Type is HDR. Currently supports the following valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
-                     * @return HDRType High dynamic range type. Valid when Type is HDR. Currently supports the following valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
+                     * 获取<p>High dynamic range type. This parameter is valid only when Type is HDR. Currently supported values:</p><li>hdr10: hdr10 standard</li><li>hlg: hlg standard</li>
+                     * @return HDRType <p>High dynamic range type. This parameter is valid only when Type is HDR. Currently supported values:</p><li>hdr10: hdr10 standard</li><li>hlg: hlg standard</li>
                      * 
                      */
                     std::string GetHDRType() const;
 
                     /**
-                     * 设置High dynamic range type. Valid when Type is HDR. Currently supports the following valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
-                     * @param _hDRType High dynamic range type. Valid when Type is HDR. Currently supports the following valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
+                     * 设置<p>High dynamic range type. This parameter is valid only when Type is HDR. Currently supported values:</p><li>hdr10: hdr10 standard</li><li>hlg: hlg standard</li>
+                     * @param _hDRType <p>High dynamic range type. This parameter is valid only when Type is HDR. Currently supported values:</p><li>hdr10: hdr10 standard</li><li>hlg: hlg standard</li>
                      * 
                      */
                     void SetHDRType(const std::string& _hDRType);
@@ -107,17 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Frame dynamic range information. Valid values:
-<li>SDR: Standard Dynamic Range;</li>
-<li>HDR: High Dynamic Range.</li>
+                     * <p>Dynamic range information of the image.</p><p>Valid values:</p><ul><li>SDR: Standard Dynamic Range</li><li>HDR: High Dynamic Range</li><li>Unknown: The dynamic range of the video cannot be determined, for example, no recognizable HDR/SDR attributes are detected or detection fails.</li></ul>
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * High dynamic range type. Valid when Type is HDR. Currently supports the following valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
+                     * <p>High dynamic range type. This parameter is valid only when Type is HDR. Currently supported values:</p><li>hdr10: hdr10 standard</li><li>hlg: hlg standard</li>
                      */
                     std::string m_hDRType;
                     bool m_hDRTypeHasBeenSet;

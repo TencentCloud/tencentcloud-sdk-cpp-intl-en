@@ -69,6 +69,10 @@
 #include <tencentcloud/live/v20180801/model/CreateRecordTaskResponse.h>
 #include <tencentcloud/live/v20180801/model/CreateScreenshotTaskRequest.h>
 #include <tencentcloud/live/v20180801/model/CreateScreenshotTaskResponse.h>
+#include <tencentcloud/live/v20180801/model/CreateSubtitleTemplateRequest.h>
+#include <tencentcloud/live/v20180801/model/CreateSubtitleTemplateResponse.h>
+#include <tencentcloud/live/v20180801/model/DeleteCustomDictTemplateRequest.h>
+#include <tencentcloud/live/v20180801/model/DeleteCustomDictTemplateResponse.h>
 #include <tencentcloud/live/v20180801/model/DeleteLiveCallbackRuleRequest.h>
 #include <tencentcloud/live/v20180801/model/DeleteLiveCallbackRuleResponse.h>
 #include <tencentcloud/live/v20180801/model/DeleteLiveCallbackTemplateRequest.h>
@@ -101,12 +105,16 @@
 #include <tencentcloud/live/v20180801/model/DeleteLiveWatermarkRuleResponse.h>
 #include <tencentcloud/live/v20180801/model/DeleteRecordTaskRequest.h>
 #include <tencentcloud/live/v20180801/model/DeleteRecordTaskResponse.h>
+#include <tencentcloud/live/v20180801/model/DeleteSubtitleTemplateRequest.h>
+#include <tencentcloud/live/v20180801/model/DeleteSubtitleTemplateResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeAllStreamPlayInfoListRequest.h>
 #include <tencentcloud/live/v20180801/model/DescribeAllStreamPlayInfoListResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeBillBandwidthAndFluxListRequest.h>
 #include <tencentcloud/live/v20180801/model/DescribeBillBandwidthAndFluxListResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeConcurrentRecordStreamNumRequest.h>
 #include <tencentcloud/live/v20180801/model/DescribeConcurrentRecordStreamNumResponse.h>
+#include <tencentcloud/live/v20180801/model/DescribeCustomDictTemplatesRequest.h>
+#include <tencentcloud/live/v20180801/model/DescribeCustomDictTemplatesResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeDeliverBandwidthListRequest.h>
 #include <tencentcloud/live/v20180801/model/DescribeDeliverBandwidthListResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeGroupProIspPlayInfoListRequest.h>
@@ -205,6 +213,10 @@
 #include <tencentcloud/live/v20180801/model/DescribeStreamPlayInfoListResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeStreamPushInfoListRequest.h>
 #include <tencentcloud/live/v20180801/model/DescribeStreamPushInfoListResponse.h>
+#include <tencentcloud/live/v20180801/model/DescribeSubtitleTemplateRequest.h>
+#include <tencentcloud/live/v20180801/model/DescribeSubtitleTemplateResponse.h>
+#include <tencentcloud/live/v20180801/model/DescribeSubtitleTemplatesRequest.h>
+#include <tencentcloud/live/v20180801/model/DescribeSubtitleTemplatesResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeTimeShiftRecordDetailRequest.h>
 #include <tencentcloud/live/v20180801/model/DescribeTimeShiftRecordDetailResponse.h>
 #include <tencentcloud/live/v20180801/model/DescribeTimeShiftStreamListRequest.h>
@@ -225,6 +237,8 @@
 #include <tencentcloud/live/v20180801/model/ForbidLiveDomainResponse.h>
 #include <tencentcloud/live/v20180801/model/ForbidLiveStreamRequest.h>
 #include <tencentcloud/live/v20180801/model/ForbidLiveStreamResponse.h>
+#include <tencentcloud/live/v20180801/model/ModifyCustomDictTemplateRequest.h>
+#include <tencentcloud/live/v20180801/model/ModifyCustomDictTemplateResponse.h>
 #include <tencentcloud/live/v20180801/model/ModifyLiveCallbackTemplateRequest.h>
 #include <tencentcloud/live/v20180801/model/ModifyLiveCallbackTemplateResponse.h>
 #include <tencentcloud/live/v20180801/model/ModifyLiveDomainCertBindingsRequest.h>
@@ -247,6 +261,8 @@
 #include <tencentcloud/live/v20180801/model/ModifyLiveTimeShiftTemplateResponse.h>
 #include <tencentcloud/live/v20180801/model/ModifyLiveTranscodeTemplateRequest.h>
 #include <tencentcloud/live/v20180801/model/ModifyLiveTranscodeTemplateResponse.h>
+#include <tencentcloud/live/v20180801/model/ModifySubtitleTemplateRequest.h>
+#include <tencentcloud/live/v20180801/model/ModifySubtitleTemplateResponse.h>
 #include <tencentcloud/live/v20180801/model/RestartLivePullStreamTaskRequest.h>
 #include <tencentcloud/live/v20180801/model/RestartLivePullStreamTaskResponse.h>
 #include <tencentcloud/live/v20180801/model/ResumeDelayLiveStreamRequest.h>
@@ -350,6 +366,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateScreenshotTaskResponse> CreateScreenshotTaskOutcome;
                 typedef std::future<CreateScreenshotTaskOutcome> CreateScreenshotTaskOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::CreateScreenshotTaskRequest&, CreateScreenshotTaskOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateScreenshotTaskAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateSubtitleTemplateResponse> CreateSubtitleTemplateOutcome;
+                typedef std::future<CreateSubtitleTemplateOutcome> CreateSubtitleTemplateOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::CreateSubtitleTemplateRequest&, CreateSubtitleTemplateOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateSubtitleTemplateAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteCustomDictTemplateResponse> DeleteCustomDictTemplateOutcome;
+                typedef std::future<DeleteCustomDictTemplateOutcome> DeleteCustomDictTemplateOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::DeleteCustomDictTemplateRequest&, DeleteCustomDictTemplateOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteCustomDictTemplateAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteLiveCallbackRuleResponse> DeleteLiveCallbackRuleOutcome;
                 typedef std::future<DeleteLiveCallbackRuleOutcome> DeleteLiveCallbackRuleOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::DeleteLiveCallbackRuleRequest&, DeleteLiveCallbackRuleOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteLiveCallbackRuleAsyncHandler;
@@ -398,6 +420,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteRecordTaskResponse> DeleteRecordTaskOutcome;
                 typedef std::future<DeleteRecordTaskOutcome> DeleteRecordTaskOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::DeleteRecordTaskRequest&, DeleteRecordTaskOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteRecordTaskAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteSubtitleTemplateResponse> DeleteSubtitleTemplateOutcome;
+                typedef std::future<DeleteSubtitleTemplateOutcome> DeleteSubtitleTemplateOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::DeleteSubtitleTemplateRequest&, DeleteSubtitleTemplateOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteSubtitleTemplateAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeAllStreamPlayInfoListResponse> DescribeAllStreamPlayInfoListOutcome;
                 typedef std::future<DescribeAllStreamPlayInfoListOutcome> DescribeAllStreamPlayInfoListOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::DescribeAllStreamPlayInfoListRequest&, DescribeAllStreamPlayInfoListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAllStreamPlayInfoListAsyncHandler;
@@ -407,6 +432,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeConcurrentRecordStreamNumResponse> DescribeConcurrentRecordStreamNumOutcome;
                 typedef std::future<DescribeConcurrentRecordStreamNumOutcome> DescribeConcurrentRecordStreamNumOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::DescribeConcurrentRecordStreamNumRequest&, DescribeConcurrentRecordStreamNumOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeConcurrentRecordStreamNumAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCustomDictTemplatesResponse> DescribeCustomDictTemplatesOutcome;
+                typedef std::future<DescribeCustomDictTemplatesOutcome> DescribeCustomDictTemplatesOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::DescribeCustomDictTemplatesRequest&, DescribeCustomDictTemplatesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCustomDictTemplatesAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeDeliverBandwidthListResponse> DescribeDeliverBandwidthListOutcome;
                 typedef std::future<DescribeDeliverBandwidthListOutcome> DescribeDeliverBandwidthListOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::DescribeDeliverBandwidthListRequest&, DescribeDeliverBandwidthListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeDeliverBandwidthListAsyncHandler;
@@ -554,6 +582,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeStreamPushInfoListResponse> DescribeStreamPushInfoListOutcome;
                 typedef std::future<DescribeStreamPushInfoListOutcome> DescribeStreamPushInfoListOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::DescribeStreamPushInfoListRequest&, DescribeStreamPushInfoListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeStreamPushInfoListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeSubtitleTemplateResponse> DescribeSubtitleTemplateOutcome;
+                typedef std::future<DescribeSubtitleTemplateOutcome> DescribeSubtitleTemplateOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::DescribeSubtitleTemplateRequest&, DescribeSubtitleTemplateOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeSubtitleTemplateAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeSubtitleTemplatesResponse> DescribeSubtitleTemplatesOutcome;
+                typedef std::future<DescribeSubtitleTemplatesOutcome> DescribeSubtitleTemplatesOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::DescribeSubtitleTemplatesRequest&, DescribeSubtitleTemplatesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeSubtitleTemplatesAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeTimeShiftRecordDetailResponse> DescribeTimeShiftRecordDetailOutcome;
                 typedef std::future<DescribeTimeShiftRecordDetailOutcome> DescribeTimeShiftRecordDetailOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::DescribeTimeShiftRecordDetailRequest&, DescribeTimeShiftRecordDetailOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeTimeShiftRecordDetailAsyncHandler;
@@ -584,6 +618,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ForbidLiveStreamResponse> ForbidLiveStreamOutcome;
                 typedef std::future<ForbidLiveStreamOutcome> ForbidLiveStreamOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::ForbidLiveStreamRequest&, ForbidLiveStreamOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ForbidLiveStreamAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyCustomDictTemplateResponse> ModifyCustomDictTemplateOutcome;
+                typedef std::future<ModifyCustomDictTemplateOutcome> ModifyCustomDictTemplateOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::ModifyCustomDictTemplateRequest&, ModifyCustomDictTemplateOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyCustomDictTemplateAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyLiveCallbackTemplateResponse> ModifyLiveCallbackTemplateOutcome;
                 typedef std::future<ModifyLiveCallbackTemplateOutcome> ModifyLiveCallbackTemplateOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::ModifyLiveCallbackTemplateRequest&, ModifyLiveCallbackTemplateOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLiveCallbackTemplateAsyncHandler;
@@ -617,6 +654,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyLiveTranscodeTemplateResponse> ModifyLiveTranscodeTemplateOutcome;
                 typedef std::future<ModifyLiveTranscodeTemplateOutcome> ModifyLiveTranscodeTemplateOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::ModifyLiveTranscodeTemplateRequest&, ModifyLiveTranscodeTemplateOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLiveTranscodeTemplateAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifySubtitleTemplateResponse> ModifySubtitleTemplateOutcome;
+                typedef std::future<ModifySubtitleTemplateOutcome> ModifySubtitleTemplateOutcomeCallable;
+                typedef std::function<void(const LiveClient*, const Model::ModifySubtitleTemplateRequest&, ModifySubtitleTemplateOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifySubtitleTemplateAsyncHandler;
                 typedef Outcome<Core::Error, Model::RestartLivePullStreamTaskResponse> RestartLivePullStreamTaskOutcome;
                 typedef std::future<RestartLivePullStreamTaskOutcome> RestartLivePullStreamTaskOutcomeCallable;
                 typedef std::function<void(const LiveClient*, const Model::RestartLivePullStreamTaskRequest&, RestartLivePullStreamTaskOutcome, const std::shared_ptr<const AsyncCallerContext>&)> RestartLivePullStreamTaskAsyncHandler;
@@ -859,8 +899,8 @@ Note: only one screencapturing template can be associated with one domain name.
                 CreateLiveTranscodeRuleOutcomeCallable CreateLiveTranscodeRuleCallable(const Model::CreateLiveTranscodeRuleRequest& request);
 
                 /**
-                 *This API is used to create a transcoding template. Up to 50 transcoding templates can be created in total. To use a template, you need to call [CreateLiveTranscodeRule](https://intl.cloud.tencent.com/document/product/267/32647?from_cn_redirect=1) to bind the template ID returned by this API to a stream.
-<br>For more information about transcoding, see [Live Remuxing and Transcoding](https://intl.cloud.tencent.com/document/product/267/32736?from_cn_redirect=1).
+                 *This API is used to create a transcoding template. The maximum number of templates is 50. After the template id is returned, call [CreateLiveTranscodeRule](https://www.tencentcloud.com/document/product/267/32647?from_cn_redirect=1) to bind the returned template id to a stream for use.
+<br>Transcoding-related documentation: [Live Remuxing and Transcoding](https://www.tencentcloud.com/document/product/267/32736?from_cn_redirect=1).
                  * @param req CreateLiveTranscodeTemplateRequest
                  * @return CreateLiveTranscodeTemplateOutcome
                  */
@@ -909,6 +949,24 @@ Note: only one screencapturing template can be associated with one domain name.
                 CreateScreenshotTaskOutcome CreateScreenshotTask(const Model::CreateScreenshotTaskRequest &request);
                 void CreateScreenshotTaskAsync(const Model::CreateScreenshotTaskRequest& request, const CreateScreenshotTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 CreateScreenshotTaskOutcomeCallable CreateScreenshotTaskCallable(const Model::CreateScreenshotTaskRequest& request);
+
+                /**
+                 *This API is used to create a single subtitle template.
+                 * @param req CreateSubtitleTemplateRequest
+                 * @return CreateSubtitleTemplateOutcome
+                 */
+                CreateSubtitleTemplateOutcome CreateSubtitleTemplate(const Model::CreateSubtitleTemplateRequest &request);
+                void CreateSubtitleTemplateAsync(const Model::CreateSubtitleTemplateRequest& request, const CreateSubtitleTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateSubtitleTemplateOutcomeCallable CreateSubtitleTemplateCallable(const Model::CreateSubtitleTemplateRequest& request);
+
+                /**
+                 *This API is used to delete a subtitle hotword template.
+                 * @param req DeleteCustomDictTemplateRequest
+                 * @return DeleteCustomDictTemplateOutcome
+                 */
+                DeleteCustomDictTemplateOutcome DeleteCustomDictTemplate(const Model::DeleteCustomDictTemplateRequest &request);
+                void DeleteCustomDictTemplateAsync(const Model::DeleteCustomDictTemplateRequest& request, const DeleteCustomDictTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteCustomDictTemplateOutcomeCallable DeleteCustomDictTemplateCallable(const Model::DeleteCustomDictTemplateRequest& request);
 
                 /**
                  *This API is used to delete a callback rule.
@@ -1059,6 +1117,15 @@ Notes:
                 DeleteRecordTaskOutcomeCallable DeleteRecordTaskCallable(const Model::DeleteRecordTaskRequest& request);
 
                 /**
+                 *This API is used to delete a subtitle template.
+                 * @param req DeleteSubtitleTemplateRequest
+                 * @return DeleteSubtitleTemplateOutcome
+                 */
+                DeleteSubtitleTemplateOutcome DeleteSubtitleTemplate(const Model::DeleteSubtitleTemplateRequest &request);
+                void DeleteSubtitleTemplateAsync(const Model::DeleteSubtitleTemplateRequest& request, const DeleteSubtitleTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteSubtitleTemplateOutcomeCallable DeleteSubtitleTemplateCallable(const Model::DeleteSubtitleTemplateRequest& request);
+
+                /**
                  *This API is used to get the playback data of all streams at a specified time point (accurate to the minute).
                  * @param req DescribeAllStreamPlayInfoListRequest
                  * @return DescribeAllStreamPlayInfoListOutcome
@@ -1084,6 +1151,15 @@ Notes:
                 DescribeConcurrentRecordStreamNumOutcome DescribeConcurrentRecordStreamNum(const Model::DescribeConcurrentRecordStreamNumRequest &request);
                 void DescribeConcurrentRecordStreamNumAsync(const Model::DescribeConcurrentRecordStreamNumRequest& request, const DescribeConcurrentRecordStreamNumAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeConcurrentRecordStreamNumOutcomeCallable DescribeConcurrentRecordStreamNumCallable(const Model::DescribeConcurrentRecordStreamNumRequest& request);
+
+                /**
+                 *This API is used to return the subtitle hotword template list of the current user.
+                 * @param req DescribeCustomDictTemplatesRequest
+                 * @return DescribeCustomDictTemplatesOutcome
+                 */
+                DescribeCustomDictTemplatesOutcome DescribeCustomDictTemplates(const Model::DescribeCustomDictTemplatesRequest &request);
+                void DescribeCustomDictTemplatesAsync(const Model::DescribeCustomDictTemplatesRequest& request, const DescribeCustomDictTemplatesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCustomDictTemplatesOutcomeCallable DescribeCustomDictTemplatesCallable(const Model::DescribeCustomDictTemplatesRequest& request);
 
                 /**
                  *This API is used to query the billable bandwidth of live stream relaying in the last 3 months. The query period is up to 31 days.
@@ -1405,7 +1481,7 @@ This API allows you to query the status of a stream in real time. Given external
                 DescribeLiveTranscodeRulesOutcomeCallable DescribeLiveTranscodeRulesCallable(const Model::DescribeLiveTranscodeRulesRequest& request);
 
                 /**
-                 *This API is used to get a single transcoding template.
+                 *This API is used to obtain a single transcoding template.
                  * @param req DescribeLiveTranscodeTemplateRequest
                  * @return DescribeLiveTranscodeTemplateOutcome
                  */
@@ -1414,7 +1490,7 @@ This API allows you to query the status of a stream in real time. Given external
                 DescribeLiveTranscodeTemplateOutcomeCallable DescribeLiveTranscodeTemplateCallable(const Model::DescribeLiveTranscodeTemplateRequest& request);
 
                 /**
-                 *This API is used to get the transcoding template list.
+                 *This API is used to obtain the transcoding template list.
                  * @param req DescribeLiveTranscodeTemplatesRequest
                  * @return DescribeLiveTranscodeTemplatesOutcome
                  */
@@ -1556,6 +1632,24 @@ Note: to query by `AppName`, you need to submit a ticket first. After your appli
                 DescribeStreamPushInfoListOutcomeCallable DescribeStreamPushInfoListCallable(const Model::DescribeStreamPushInfoListRequest& request);
 
                 /**
+                 *This API is used to obtain a single subtitle template.
+                 * @param req DescribeSubtitleTemplateRequest
+                 * @return DescribeSubtitleTemplateOutcome
+                 */
+                DescribeSubtitleTemplateOutcome DescribeSubtitleTemplate(const Model::DescribeSubtitleTemplateRequest &request);
+                void DescribeSubtitleTemplateAsync(const Model::DescribeSubtitleTemplateRequest& request, const DescribeSubtitleTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeSubtitleTemplateOutcomeCallable DescribeSubtitleTemplateCallable(const Model::DescribeSubtitleTemplateRequest& request);
+
+                /**
+                 *This API is used to return the subtitle template list of the current user.
+                 * @param req DescribeSubtitleTemplatesRequest
+                 * @return DescribeSubtitleTemplatesOutcome
+                 */
+                DescribeSubtitleTemplatesOutcome DescribeSubtitleTemplates(const Model::DescribeSubtitleTemplatesRequest &request);
+                void DescribeSubtitleTemplatesAsync(const Model::DescribeSubtitleTemplatesRequest& request, const DescribeSubtitleTemplatesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeSubtitleTemplatesOutcomeCallable DescribeSubtitleTemplatesCallable(const Model::DescribeSubtitleTemplatesRequest& request);
+
+                /**
                  *This API is used to query the time shifting details of a specific time period (up to 24 hours). You need to call `DescribeTimeShiftStreamList` first to get the request parameters of this API.
                  * @param req DescribeTimeShiftRecordDetailRequest
                  * @return DescribeTimeShiftRecordDetailOutcome
@@ -1649,6 +1743,15 @@ Note:
                 ForbidLiveStreamOutcome ForbidLiveStream(const Model::ForbidLiveStreamRequest &request);
                 void ForbidLiveStreamAsync(const Model::ForbidLiveStreamRequest& request, const ForbidLiveStreamAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ForbidLiveStreamOutcomeCallable ForbidLiveStreamCallable(const Model::ForbidLiveStreamRequest& request);
+
+                /**
+                 *This API is used to create a custom lexicon template.
+                 * @param req ModifyCustomDictTemplateRequest
+                 * @return ModifyCustomDictTemplateOutcome
+                 */
+                ModifyCustomDictTemplateOutcome ModifyCustomDictTemplate(const Model::ModifyCustomDictTemplateRequest &request);
+                void ModifyCustomDictTemplateAsync(const Model::ModifyCustomDictTemplateRequest& request, const ModifyCustomDictTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyCustomDictTemplateOutcomeCallable ModifyCustomDictTemplateCallable(const Model::ModifyCustomDictTemplateRequest& request);
 
                 /**
                  *This API is used to modify a callback template.
@@ -1745,13 +1848,22 @@ Referer information is included in HTTP requests. After you enable referer confi
                 ModifyLiveTimeShiftTemplateOutcomeCallable ModifyLiveTimeShiftTemplateCallable(const Model::ModifyLiveTimeShiftTemplateRequest& request);
 
                 /**
-                 *This API is used to modify the transcoding template configuration.
+                 *This API is used to modify a transcoding template configuration.
                  * @param req ModifyLiveTranscodeTemplateRequest
                  * @return ModifyLiveTranscodeTemplateOutcome
                  */
                 ModifyLiveTranscodeTemplateOutcome ModifyLiveTranscodeTemplate(const Model::ModifyLiveTranscodeTemplateRequest &request);
                 void ModifyLiveTranscodeTemplateAsync(const Model::ModifyLiveTranscodeTemplateRequest& request, const ModifyLiveTranscodeTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyLiveTranscodeTemplateOutcomeCallable ModifyLiveTranscodeTemplateCallable(const Model::ModifyLiveTranscodeTemplateRequest& request);
+
+                /**
+                 *This API is used to modify a subtitle template.
+                 * @param req ModifySubtitleTemplateRequest
+                 * @return ModifySubtitleTemplateOutcome
+                 */
+                ModifySubtitleTemplateOutcome ModifySubtitleTemplate(const Model::ModifySubtitleTemplateRequest &request);
+                void ModifySubtitleTemplateAsync(const Model::ModifySubtitleTemplateRequest& request, const ModifySubtitleTemplateAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifySubtitleTemplateOutcomeCallable ModifySubtitleTemplateCallable(const Model::ModifySubtitleTemplateRequest& request);
 
                 /**
                  *Restart the running live streaming pull task.

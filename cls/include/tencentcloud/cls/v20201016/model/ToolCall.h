@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Invocation type of the tool, currently only support function</p>
-                     * @return Type <p>Invocation type of the tool, currently only support function</p>
+                     * 获取<p>Tool call type. Currently, only function is supported.</p>
+                     * @return Type <p>Tool call type. Currently, only function is supported.</p>
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置<p>Invocation type of the tool, currently only support function</p>
-                     * @param _type <p>Invocation type of the tool, currently only support function</p>
+                     * 设置<p>Tool call type. Currently, only function is supported.</p>
+                     * @param _type <p>Tool call type. Currently, only function is supported.</p>
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -131,6 +131,27 @@ namespace TencentCloud
                      */
                     bool IndexHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Thinking signature returned by the model. After executing the tool, it needs to be passed back unchanged in subsequent requests.</p>
+                     * @return ThoughtSignature <p>Thinking signature returned by the model. After executing the tool, it needs to be passed back unchanged in subsequent requests.</p>
+                     * 
+                     */
+                    std::string GetThoughtSignature() const;
+
+                    /**
+                     * 设置<p>Thinking signature returned by the model. After executing the tool, it needs to be passed back unchanged in subsequent requests.</p>
+                     * @param _thoughtSignature <p>Thinking signature returned by the model. After executing the tool, it needs to be passed back unchanged in subsequent requests.</p>
+                     * 
+                     */
+                    void SetThoughtSignature(const std::string& _thoughtSignature);
+
+                    /**
+                     * 判断参数 ThoughtSignature 是否已赋值
+                     * @return ThoughtSignature 是否已赋值
+                     * 
+                     */
+                    bool ThoughtSignatureHasBeenSet() const;
+
                 private:
 
                     /**
@@ -140,7 +161,7 @@ namespace TencentCloud
                     bool m_idHasBeenSet;
 
                     /**
-                     * <p>Invocation type of the tool, currently only support function</p>
+                     * <p>Tool call type. Currently, only function is supported.</p>
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
@@ -156,6 +177,12 @@ namespace TencentCloud
                      */
                     uint64_t m_index;
                     bool m_indexHasBeenSet;
+
+                    /**
+                     * <p>Thinking signature returned by the model. After executing the tool, it needs to be passed back unchanged in subsequent requests.</p>
+                     */
+                    std::string m_thoughtSignature;
+                    bool m_thoughtSignatureHasBeenSet;
 
                 };
             }

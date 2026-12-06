@@ -60,8 +60,8 @@ namespace TencentCloud
                     bool CreatedHasBeenSet() const;
 
                     /**
-                     * 获取<p>Token statistical information.</p>
-                     * @return Usage <p>Token statistical information.</p>
+                     * 获取<p>Token usage statistics.</p>
+                     * @return Usage <p>Token usage statistics.</p>
                      * 
                      */
                     ChatUsage GetUsage() const;
@@ -74,8 +74,8 @@ namespace TencentCloud
                     bool UsageHasBeenSet() const;
 
                     /**
-                     * 获取<p>Id of the current request.</p>
-                     * @return Id <p>Id of the current request.</p>
+                     * 获取<p>Id of this request.</p>
+                     * @return Id <p>Id of this request.</p>
                      * 
                      */
                     std::string GetId() const;
@@ -88,8 +88,8 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Reply content.</p>
-                     * @return Choices <p>Reply content.</p>
+                     * 获取<p>Response content.</p>
+                     * @return Choices <p>Response content.</p>
                      * 
                      */
                     std::vector<Choice> GetChoices() const;
@@ -102,8 +102,8 @@ namespace TencentCloud
                     bool ChoicesHasBeenSet() const;
 
                     /**
-                     * 获取<p>Feature name</p><p>Enumeration value:</p><ul><li>text2sql: Intelligent generation of retrieval analysis statement</li><li>text2sql-reasoning: Intelligent generation of retrieval analysis statement - deep thinking</li></ul>
-                     * @return Model <p>Feature name</p><p>Enumeration value:</p><ul><li>text2sql: Intelligent generation of retrieval analysis statement</li><li>text2sql-reasoning: Intelligent generation of retrieval analysis statement - deep thinking</li></ul>
+                     * 获取<p>Feature name</p><p>Valid values:</p><ul><li>text2sql: Intelligently generates search and analysis statements</li><li>text2insight: Intelligently analyzes logs to gain insights into root causes</li></ul>
+                     * @return Model <p>Feature name</p><p>Valid values:</p><ul><li>text2sql: Intelligently generates search and analysis statements</li><li>text2insight: Intelligently analyzes logs to gain insights into root causes</li></ul>
                      * 
                      */
                     std::string GetModel() const;
@@ -124,25 +124,25 @@ namespace TencentCloud
                     bool m_createdHasBeenSet;
 
                     /**
-                     * <p>Token statistical information.</p>
+                     * <p>Token usage statistics.</p>
                      */
                     ChatUsage m_usage;
                     bool m_usageHasBeenSet;
 
                     /**
-                     * <p>Id of the current request.</p>
+                     * <p>Id of this request.</p>
                      */
                     std::string m_id;
                     bool m_idHasBeenSet;
 
                     /**
-                     * <p>Reply content.</p>
+                     * <p>Response content.</p>
                      */
                     std::vector<Choice> m_choices;
                     bool m_choicesHasBeenSet;
 
                     /**
-                     * <p>Feature name</p><p>Enumeration value:</p><ul><li>text2sql: Intelligent generation of retrieval analysis statement</li><li>text2sql-reasoning: Intelligent generation of retrieval analysis statement - deep thinking</li></ul>
+                     * <p>Feature name</p><p>Valid values:</p><ul><li>text2sql: Intelligently generates search and analysis statements</li><li>text2insight: Intelligently analyzes logs to gain insights into root causes</li></ul>
                      */
                     std::string m_model;
                     bool m_modelHasBeenSet;

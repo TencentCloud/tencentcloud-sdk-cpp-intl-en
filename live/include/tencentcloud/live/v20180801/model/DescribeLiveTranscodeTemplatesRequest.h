@@ -42,7 +42,44 @@ namespace TencentCloud
                     std::string ToJsonString() const;
 
 
+                    /**
+                     * 获取Transcoding template type. Default value: 0.
+0: Standard transcoding template.
+1: Adaptive bitrate transcoding template.
+                     * @return TemplateType Transcoding template type. Default value: 0.
+0: Standard transcoding template.
+1: Adaptive bitrate transcoding template.
+                     * 
+                     */
+                    int64_t GetTemplateType() const;
+
+                    /**
+                     * 设置Transcoding template type. Default value: 0.
+0: Standard transcoding template.
+1: Adaptive bitrate transcoding template.
+                     * @param _templateType Transcoding template type. Default value: 0.
+0: Standard transcoding template.
+1: Adaptive bitrate transcoding template.
+                     * 
+                     */
+                    void SetTemplateType(const int64_t& _templateType);
+
+                    /**
+                     * 判断参数 TemplateType 是否已赋值
+                     * @return TemplateType 是否已赋值
+                     * 
+                     */
+                    bool TemplateTypeHasBeenSet() const;
+
                 private:
+
+                    /**
+                     * Transcoding template type. Default value: 0.
+0: Standard transcoding template.
+1: Adaptive bitrate transcoding template.
+                     */
+                    int64_t m_templateType;
+                    bool m_templateTypeHasBeenSet;
 
                 };
             }

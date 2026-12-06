@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Time of starting the transcription task.
-                     * @return StartTime Time of starting the transcription task.
+                     * 获取The time when the transcription task starts.
+                     * @return StartTime The time when the transcription task starts.
                      * 
                      */
                     uint64_t GetStartTime() const;
@@ -96,7 +96,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Time of starting the transcription task.
+                     * The time when the transcription task starts.
                      */
                     uint64_t m_startTime;
                     bool m_startTimeHasBeenSet;

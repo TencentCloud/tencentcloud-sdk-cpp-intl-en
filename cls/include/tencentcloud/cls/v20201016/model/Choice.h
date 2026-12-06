@@ -49,15 +49,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>End flag, which may be stop, sensitive, or tool_calls.<br>stop means the output ends normally.<br>sensitive means the security review is not passed.<br>tool_calls identifies a function call.</p><p>Note:<br>Partial content may have been output, but if the FinishReason value in the middle of the response is sensitive, it means the security review is not passed. If the business scenario requires real-time text display on the screen, manually withdraw the displayed content and recommend replacing it with a custom reminder, such as "I can't answer this issue. Let's try another topic," to ensure terminal experience.</p>
-                     * @return FinishReason <p>End flag, which may be stop, sensitive, or tool_calls.<br>stop means the output ends normally.<br>sensitive means the security review is not passed.<br>tool_calls identifies a function call.</p><p>Note:<br>Partial content may have been output, but if the FinishReason value in the middle of the response is sensitive, it means the security review is not passed. If the business scenario requires real-time text display on the screen, manually withdraw the displayed content and recommend replacing it with a custom reminder, such as "I can't answer this issue. Let's try another topic," to ensure terminal experience.</p>
+                     * 获取<p>End flag, which can be stop, sensitive, or tool_calls.<br>stop indicates that the output ended normally.<br>sensitive indicates that the content failed security review.<br>tool_calls indicates a function call.</p><p>Note:<br>Some content may have been output, but the FinishReason value in a middle response segment is sensitive, indicating that the content failed security review. If your business scenario requires real-time text display, you need to withdraw the displayed content and replace it with a custom prompt, such as "I'm not able to answer this question. Let's talk about something else", to ensure the end-user experience.</p>
+                     * @return FinishReason <p>End flag, which can be stop, sensitive, or tool_calls.<br>stop indicates that the output ended normally.<br>sensitive indicates that the content failed security review.<br>tool_calls indicates a function call.</p><p>Note:<br>Some content may have been output, but the FinishReason value in a middle response segment is sensitive, indicating that the content failed security review. If your business scenario requires real-time text display, you need to withdraw the displayed content and replace it with a custom prompt, such as "I'm not able to answer this question. Let's talk about something else", to ensure the end-user experience.</p>
                      * 
                      */
                     std::string GetFinishReason() const;
 
                     /**
-                     * 设置<p>End flag, which may be stop, sensitive, or tool_calls.<br>stop means the output ends normally.<br>sensitive means the security review is not passed.<br>tool_calls identifies a function call.</p><p>Note:<br>Partial content may have been output, but if the FinishReason value in the middle of the response is sensitive, it means the security review is not passed. If the business scenario requires real-time text display on the screen, manually withdraw the displayed content and recommend replacing it with a custom reminder, such as "I can't answer this issue. Let's try another topic," to ensure terminal experience.</p>
-                     * @param _finishReason <p>End flag, which may be stop, sensitive, or tool_calls.<br>stop means the output ends normally.<br>sensitive means the security review is not passed.<br>tool_calls identifies a function call.</p><p>Note:<br>Partial content may have been output, but if the FinishReason value in the middle of the response is sensitive, it means the security review is not passed. If the business scenario requires real-time text display on the screen, manually withdraw the displayed content and recommend replacing it with a custom reminder, such as "I can't answer this issue. Let's try another topic," to ensure terminal experience.</p>
+                     * 设置<p>End flag, which can be stop, sensitive, or tool_calls.<br>stop indicates that the output ended normally.<br>sensitive indicates that the content failed security review.<br>tool_calls indicates a function call.</p><p>Note:<br>Some content may have been output, but the FinishReason value in a middle response segment is sensitive, indicating that the content failed security review. If your business scenario requires real-time text display, you need to withdraw the displayed content and replace it with a custom prompt, such as "I'm not able to answer this question. Let's talk about something else", to ensure the end-user experience.</p>
+                     * @param _finishReason <p>End flag, which can be stop, sensitive, or tool_calls.<br>stop indicates that the output ended normally.<br>sensitive indicates that the content failed security review.<br>tool_calls indicates a function call.</p><p>Note:<br>Some content may have been output, but the FinishReason value in a middle response segment is sensitive, indicating that the content failed security review. If your business scenario requires real-time text display, you need to withdraw the displayed content and replace it with a custom prompt, such as "I'm not able to answer this question. Let's talk about something else", to ensure the end-user experience.</p>
                      * 
                      */
                     void SetFinishReason(const std::string& _finishReason);
@@ -70,15 +70,15 @@ namespace TencentCloud
                     bool FinishReasonHasBeenSet() const;
 
                     /**
-                     * 获取<p>Incremental return value. This field is used when streaming.</p>
-                     * @return Delta <p>Incremental return value. This field is used when streaming.</p>
+                     * 获取<p>Incremental return value, used for streaming calls.</p>
+                     * @return Delta <p>Incremental return value, used for streaming calls.</p>
                      * 
                      */
                     Delta GetDelta() const;
 
                     /**
-                     * 设置<p>Incremental return value. This field is used when streaming.</p>
-                     * @param _delta <p>Incremental return value. This field is used when streaming.</p>
+                     * 设置<p>Incremental return value, used for streaming calls.</p>
+                     * @param _delta <p>Incremental return value, used for streaming calls.</p>
                      * 
                      */
                     void SetDelta(const Delta& _delta);
@@ -91,15 +91,15 @@ namespace TencentCloud
                     bool DeltaHasBeenSet() const;
 
                     /**
-                     * 获取<p>Return value, used when Non-streaming calls.</p>
-                     * @return Message <p>Return value, used when Non-streaming calls.</p>
+                     * 获取<p>Return value, used for non-streaming calls.</p>
+                     * @return Message <p>Return value, used for non-streaming calls.</p>
                      * 
                      */
                     Message GetMessage() const;
 
                     /**
-                     * 设置<p>Return value, used when Non-streaming calls.</p>
-                     * @param _message <p>Return value, used when Non-streaming calls.</p>
+                     * 设置<p>Return value, used for non-streaming calls.</p>
+                     * @param _message <p>Return value, used for non-streaming calls.</p>
                      * 
                      */
                     void SetMessage(const Message& _message);
@@ -112,15 +112,15 @@ namespace TencentCloud
                     bool MessageHasBeenSet() const;
 
                     /**
-                     * 获取<p>Index value. This field is used when streaming.</p>
-                     * @return Index <p>Index value. This field is used when streaming.</p>
+                     * 获取<p>Index value, used for streaming calls.</p>
+                     * @return Index <p>Index value, used for streaming calls.</p>
                      * 
                      */
                     int64_t GetIndex() const;
 
                     /**
-                     * 设置<p>Index value. This field is used when streaming.</p>
-                     * @param _index <p>Index value. This field is used when streaming.</p>
+                     * 设置<p>Index value, used for streaming calls.</p>
+                     * @param _index <p>Index value, used for streaming calls.</p>
                      * 
                      */
                     void SetIndex(const int64_t& _index);
@@ -135,25 +135,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>End flag, which may be stop, sensitive, or tool_calls.<br>stop means the output ends normally.<br>sensitive means the security review is not passed.<br>tool_calls identifies a function call.</p><p>Note:<br>Partial content may have been output, but if the FinishReason value in the middle of the response is sensitive, it means the security review is not passed. If the business scenario requires real-time text display on the screen, manually withdraw the displayed content and recommend replacing it with a custom reminder, such as "I can't answer this issue. Let's try another topic," to ensure terminal experience.</p>
+                     * <p>End flag, which can be stop, sensitive, or tool_calls.<br>stop indicates that the output ended normally.<br>sensitive indicates that the content failed security review.<br>tool_calls indicates a function call.</p><p>Note:<br>Some content may have been output, but the FinishReason value in a middle response segment is sensitive, indicating that the content failed security review. If your business scenario requires real-time text display, you need to withdraw the displayed content and replace it with a custom prompt, such as "I'm not able to answer this question. Let's talk about something else", to ensure the end-user experience.</p>
                      */
                     std::string m_finishReason;
                     bool m_finishReasonHasBeenSet;
 
                     /**
-                     * <p>Incremental return value. This field is used when streaming.</p>
+                     * <p>Incremental return value, used for streaming calls.</p>
                      */
                     Delta m_delta;
                     bool m_deltaHasBeenSet;
 
                     /**
-                     * <p>Return value, used when Non-streaming calls.</p>
+                     * <p>Return value, used for non-streaming calls.</p>
                      */
                     Message m_message;
                     bool m_messageHasBeenSet;
 
                     /**
-                     * <p>Index value. This field is used when streaming.</p>
+                     * <p>Index value, used for streaming calls.</p>
                      */
                     int64_t m_index;
                     bool m_indexHasBeenSet;

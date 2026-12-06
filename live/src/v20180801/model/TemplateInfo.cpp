@@ -43,7 +43,11 @@ TemplateInfo::TemplateInfo() :
     m_adaptBitratePercentHasBeenSet(false),
     m_shortEdgeAsHeightHasBeenSet(false),
     m_dRMTypeHasBeenSet(false),
-    m_dRMTracksHasBeenSet(false)
+    m_dRMTracksHasBeenSet(false),
+    m_isAdaptiveBitRateHasBeenSet(false),
+    m_adaptiveChildrenHasBeenSet(false),
+    m_audienceDrivenTranscodeHasBeenSet(false),
+    m_audienceThresholdHasBeenSet(false)
 {
 }
 
@@ -282,6 +286,56 @@ CoreInternalOutcome TemplateInfo::Deserialize(const rapidjson::Value &value)
         m_dRMTracksHasBeenSet = true;
     }
 
+    if (value.HasMember("IsAdaptiveBitRate") && !value["IsAdaptiveBitRate"].IsNull())
+    {
+        if (!value["IsAdaptiveBitRate"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `TemplateInfo.IsAdaptiveBitRate` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_isAdaptiveBitRate = value["IsAdaptiveBitRate"].GetInt64();
+        m_isAdaptiveBitRateHasBeenSet = true;
+    }
+
+    if (value.HasMember("AdaptiveChildren") && !value["AdaptiveChildren"].IsNull())
+    {
+        if (!value["AdaptiveChildren"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `TemplateInfo.AdaptiveChildren` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["AdaptiveChildren"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            ChildTemplateInfo item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_adaptiveChildren.push_back(item);
+        }
+        m_adaptiveChildrenHasBeenSet = true;
+    }
+
+    if (value.HasMember("AudienceDrivenTranscode") && !value["AudienceDrivenTranscode"].IsNull())
+    {
+        if (!value["AudienceDrivenTranscode"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `TemplateInfo.AudienceDrivenTranscode` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_audienceDrivenTranscode = value["AudienceDrivenTranscode"].GetInt64();
+        m_audienceDrivenTranscodeHasBeenSet = true;
+    }
+
+    if (value.HasMember("AudienceThreshold") && !value["AudienceThreshold"].IsNull())
+    {
+        if (!value["AudienceThreshold"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `TemplateInfo.AudienceThreshold` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_audienceThreshold = value["AudienceThreshold"].GetInt64();
+        m_audienceThresholdHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -471,6 +525,45 @@ void TemplateInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::Al
         string key = "DRMTracks";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_dRMTracks.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_isAdaptiveBitRateHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "IsAdaptiveBitRate";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_isAdaptiveBitRate, allocator);
+    }
+
+    if (m_adaptiveChildrenHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AdaptiveChildren";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_adaptiveChildren.begin(); itr != m_adaptiveChildren.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_audienceDrivenTranscodeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AudienceDrivenTranscode";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_audienceDrivenTranscode, allocator);
+    }
+
+    if (m_audienceThresholdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AudienceThreshold";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_audienceThreshold, allocator);
     }
 
 }
@@ -842,5 +935,69 @@ void TemplateInfo::SetDRMTracks(const string& _dRMTracks)
 bool TemplateInfo::DRMTracksHasBeenSet() const
 {
     return m_dRMTracksHasBeenSet;
+}
+
+int64_t TemplateInfo::GetIsAdaptiveBitRate() const
+{
+    return m_isAdaptiveBitRate;
+}
+
+void TemplateInfo::SetIsAdaptiveBitRate(const int64_t& _isAdaptiveBitRate)
+{
+    m_isAdaptiveBitRate = _isAdaptiveBitRate;
+    m_isAdaptiveBitRateHasBeenSet = true;
+}
+
+bool TemplateInfo::IsAdaptiveBitRateHasBeenSet() const
+{
+    return m_isAdaptiveBitRateHasBeenSet;
+}
+
+vector<ChildTemplateInfo> TemplateInfo::GetAdaptiveChildren() const
+{
+    return m_adaptiveChildren;
+}
+
+void TemplateInfo::SetAdaptiveChildren(const vector<ChildTemplateInfo>& _adaptiveChildren)
+{
+    m_adaptiveChildren = _adaptiveChildren;
+    m_adaptiveChildrenHasBeenSet = true;
+}
+
+bool TemplateInfo::AdaptiveChildrenHasBeenSet() const
+{
+    return m_adaptiveChildrenHasBeenSet;
+}
+
+int64_t TemplateInfo::GetAudienceDrivenTranscode() const
+{
+    return m_audienceDrivenTranscode;
+}
+
+void TemplateInfo::SetAudienceDrivenTranscode(const int64_t& _audienceDrivenTranscode)
+{
+    m_audienceDrivenTranscode = _audienceDrivenTranscode;
+    m_audienceDrivenTranscodeHasBeenSet = true;
+}
+
+bool TemplateInfo::AudienceDrivenTranscodeHasBeenSet() const
+{
+    return m_audienceDrivenTranscodeHasBeenSet;
+}
+
+int64_t TemplateInfo::GetAudienceThreshold() const
+{
+    return m_audienceThreshold;
+}
+
+void TemplateInfo::SetAudienceThreshold(const int64_t& _audienceThreshold)
+{
+    m_audienceThreshold = _audienceThreshold;
+    m_audienceThresholdHasBeenSet = true;
+}
+
+bool TemplateInfo::AudienceThresholdHasBeenSet() const
+{
+    return m_audienceThresholdHasBeenSet;
 }
 

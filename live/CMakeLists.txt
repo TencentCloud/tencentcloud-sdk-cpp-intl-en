@@ -19,10 +19,13 @@ set(live_public_header
   )
 
 set(live_public_header_model
+  include/tencentcloud/live/v20180801/model/CreateSubtitleTemplateResponse.h
   include/tencentcloud/live/v20180801/model/CreateLiveSnapshotRuleRequest.h
   include/tencentcloud/live/v20180801/model/BillDataInfo.h
+  include/tencentcloud/live/v20180801/model/ModifyCustomDictTemplateResponse.h
   include/tencentcloud/live/v20180801/model/EnableLiveDomainResponse.h
   include/tencentcloud/live/v20180801/model/DescribeUploadStreamNumsResponse.h
+  include/tencentcloud/live/v20180801/model/DescribeSubtitleTemplateResponse.h
   include/tencentcloud/live/v20180801/model/HlsSpecialParam.h
   include/tencentcloud/live/v20180801/model/TranscodeTotalInfo.h
   include/tencentcloud/live/v20180801/model/StopRecordTaskResponse.h
@@ -30,10 +33,11 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/DeleteLiveRecordRuleRequest.h
   include/tencentcloud/live/v20180801/model/ResumeLiveStreamRequest.h
   include/tencentcloud/live/v20180801/model/DeleteLiveTranscodeTemplateResponse.h
-  include/tencentcloud/live/v20180801/model/FlvSpecialParam.h
+  include/tencentcloud/live/v20180801/model/DescribeSubtitleTemplatesRequest.h
   include/tencentcloud/live/v20180801/model/DescribeBillBandwidthAndFluxListResponse.h
   include/tencentcloud/live/v20180801/model/CreateScreenshotTaskResponse.h
   include/tencentcloud/live/v20180801/model/DeleteLiveCallbackRuleResponse.h
+  include/tencentcloud/live/v20180801/model/UnBindLiveDomainCertRequest.h
   include/tencentcloud/live/v20180801/model/ResumeDelayLiveStreamRequest.h
   include/tencentcloud/live/v20180801/model/DescribeLiveStreamPublishedListRequest.h
   include/tencentcloud/live/v20180801/model/DescribeLiveCallbackTemplateResponse.h
@@ -63,9 +67,11 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/DescribeLiveCallbackTemplatesRequest.h
   include/tencentcloud/live/v20180801/model/CreateLivePadRuleRequest.h
   include/tencentcloud/live/v20180801/model/DescribeLiveTranscodeRulesRequest.h
+  include/tencentcloud/live/v20180801/model/DescribeSubtitleTemplatesResponse.h
   include/tencentcloud/live/v20180801/model/DeleteLiveSnapshotRuleRequest.h
   include/tencentcloud/live/v20180801/model/DescribePlayErrorCodeDetailInfoListRequest.h
   include/tencentcloud/live/v20180801/model/DeleteLivePullStreamTaskRequest.h
+  include/tencentcloud/live/v20180801/model/CreateSubtitleTemplateRequest.h
   include/tencentcloud/live/v20180801/model/CreateLiveTimeShiftRuleRequest.h
   include/tencentcloud/live/v20180801/model/CommonMixOutputParams.h
   include/tencentcloud/live/v20180801/model/DescribePushBandwidthAndFluxListResponse.h
@@ -90,11 +96,12 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/PlayCodeTotalInfo.h
   include/tencentcloud/live/v20180801/model/AddLiveWatermarkRequest.h
   include/tencentcloud/live/v20180801/model/TranscodeTaskNum.h
+  include/tencentcloud/live/v20180801/model/FlvSpecialParam.h
   include/tencentcloud/live/v20180801/model/ModifyLivePlayDomainRequest.h
   include/tencentcloud/live/v20180801/model/DeleteLiveRecordTemplateResponse.h
   include/tencentcloud/live/v20180801/model/DescribeLiveWatermarkRequest.h
   include/tencentcloud/live/v20180801/model/ProIspPlayCodeDataInfo.h
-  include/tencentcloud/live/v20180801/model/AddDelayLiveStreamRequest.h
+  include/tencentcloud/live/v20180801/model/CommonMixLayoutParams.h
   include/tencentcloud/live/v20180801/model/DescribeLiveDomainCertRequest.h
   include/tencentcloud/live/v20180801/model/DescribeLiveStreamEventListRequest.h
   include/tencentcloud/live/v20180801/model/CallBackTemplateInfo.h
@@ -113,8 +120,9 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/UpdateLiveWatermarkResponse.h
   include/tencentcloud/live/v20180801/model/ModifyLiveDomainCertBindingsRequest.h
   include/tencentcloud/live/v20180801/model/DescribeRecordTaskRequest.h
+  include/tencentcloud/live/v20180801/model/StopLivePadStreamRequest.h
   include/tencentcloud/live/v20180801/model/CreateLiveTranscodeTemplateResponse.h
-  include/tencentcloud/live/v20180801/model/TimeShiftTemplate.h
+  include/tencentcloud/live/v20180801/model/SubtitleTemplate.h
   include/tencentcloud/live/v20180801/model/LiveCertDomainInfo.h
   include/tencentcloud/live/v20180801/model/DescribeLiveTimeShiftRulesRequest.h
   include/tencentcloud/live/v20180801/model/DescribeVisitTopSumInfoListRequest.h
@@ -136,7 +144,7 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/CreateLiveCallbackTemplateRequest.h
   include/tencentcloud/live/v20180801/model/DescribeOriginWhiteIpListResponse.h
   include/tencentcloud/live/v20180801/model/DescribeTopClientIpSumInfoListResponse.h
-  include/tencentcloud/live/v20180801/model/DropLiveStreamResponse.h
+  include/tencentcloud/live/v20180801/model/CreateLiveTranscodeRuleRequest.h
   include/tencentcloud/live/v20180801/model/DescribeLiveStreamStateResponse.h
   include/tencentcloud/live/v20180801/model/StopLiveRecordRequest.h
   include/tencentcloud/live/v20180801/model/TranscodeDetailInfo.h
@@ -144,17 +152,17 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/StreamEventInfo.h
   include/tencentcloud/live/v20180801/model/DeleteRecordTaskResponse.h
   include/tencentcloud/live/v20180801/model/DescribeLiveWatermarksRequest.h
-  include/tencentcloud/live/v20180801/model/CreateLiveTranscodeRuleRequest.h
+  include/tencentcloud/live/v20180801/model/DeleteCustomDictTemplateRequest.h
   include/tencentcloud/live/v20180801/model/DescribeLiveWatermarkRulesRequest.h
   include/tencentcloud/live/v20180801/model/DropLiveStreamRequest.h
   include/tencentcloud/live/v20180801/model/DeleteLiveTimeShiftRuleResponse.h
   include/tencentcloud/live/v20180801/model/PullPushWatermarkInfo.h
-  include/tencentcloud/live/v20180801/model/UnBindLiveDomainCertRequest.h
+  include/tencentcloud/live/v20180801/model/TermPhrase.h
   include/tencentcloud/live/v20180801/model/CreateCommonMixStreamRequest.h
   include/tencentcloud/live/v20180801/model/RefererAuthConfig.h
   include/tencentcloud/live/v20180801/model/DescribeTimeShiftRecordDetailRequest.h
   include/tencentcloud/live/v20180801/model/PushDataInfo.h
-  include/tencentcloud/live/v20180801/model/CommonMixLayoutParams.h
+  include/tencentcloud/live/v20180801/model/AddDelayLiveStreamRequest.h
   include/tencentcloud/live/v20180801/model/DescribeGroupProIspPlayInfoListRequest.h
   include/tencentcloud/live/v20180801/model/RestartLivePullStreamTaskResponse.h
   include/tencentcloud/live/v20180801/model/DescribeStreamDayPlayInfoListRequest.h
@@ -163,7 +171,7 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/DescribeLiveTranscodeRulesResponse.h
   include/tencentcloud/live/v20180801/model/CreateLiveTimeShiftTemplateRequest.h
   include/tencentcloud/live/v20180801/model/DescribeLiveDomainRefererResponse.h
-  include/tencentcloud/live/v20180801/model/StopLivePadStreamRequest.h
+  include/tencentcloud/live/v20180801/model/ModifySubtitleTemplateResponse.h
   include/tencentcloud/live/v20180801/model/AddLiveDomainRequest.h
   include/tencentcloud/live/v20180801/model/StreamName.h
   include/tencentcloud/live/v20180801/model/DescribeStreamPushInfoListRequest.h
@@ -192,15 +200,18 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/DescribeLiveStreamPushInfoListRequest.h
   include/tencentcloud/live/v20180801/model/StopLiveRecordResponse.h
   include/tencentcloud/live/v20180801/model/DescribeLiveWatermarksResponse.h
-  include/tencentcloud/live/v20180801/model/TimeShiftBillData.h
+  include/tencentcloud/live/v20180801/model/ModifyCustomDictTemplateRequest.h
   include/tencentcloud/live/v20180801/model/DescribeProvinceIspPlayInfoListResponse.h
   include/tencentcloud/live/v20180801/model/DescribeTopClientIpSumInfoListRequest.h
   include/tencentcloud/live/v20180801/model/CreateLiveCallbackRuleRequest.h
   include/tencentcloud/live/v20180801/model/DeleteLiveWatermarkRuleResponse.h
   include/tencentcloud/live/v20180801/model/TimeShiftRecord.h
+  include/tencentcloud/live/v20180801/model/ModifySubtitleTemplateRequest.h
   include/tencentcloud/live/v20180801/model/PublishTime.h
+  include/tencentcloud/live/v20180801/model/ChildTemplateInfo.h
   include/tencentcloud/live/v20180801/model/ModifyLiveTranscodeTemplateResponse.h
   include/tencentcloud/live/v20180801/model/ModifyLivePullStreamTaskRequest.h
+  include/tencentcloud/live/v20180801/model/DescribePlayErrorCodeSumInfoListRequest.h
   include/tencentcloud/live/v20180801/model/DescribeLiveTranscodeDetailInfoRequest.h
   include/tencentcloud/live/v20180801/model/ModifyLiveDomainRefererResponse.h
   include/tencentcloud/live/v20180801/model/DeleteLiveWatermarkRequest.h
@@ -212,6 +223,7 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/DescribeLiveTimeShiftBillInfoListResponse.h
   include/tencentcloud/live/v20180801/model/BandwidthInfo.h
   include/tencentcloud/live/v20180801/model/CancelCommonMixStreamRequest.h
+  include/tencentcloud/live/v20180801/model/DomainInfo.h
   include/tencentcloud/live/v20180801/model/UpdateLiveWatermarkRequest.h
   include/tencentcloud/live/v20180801/model/CertInfo.h
   include/tencentcloud/live/v20180801/model/StartLivePadStreamRequest.h
@@ -223,7 +235,8 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/DescribeLiveTranscodeTemplateResponse.h
   include/tencentcloud/live/v20180801/model/CreateLiveSnapshotTemplateResponse.h
   include/tencentcloud/live/v20180801/model/DescribeConcurrentRecordStreamNumRequest.h
-  include/tencentcloud/live/v20180801/model/DescribePlayErrorCodeSumInfoListRequest.h
+  include/tencentcloud/live/v20180801/model/ResumeDelayLiveStreamResponse.h
+  include/tencentcloud/live/v20180801/model/DeleteCustomDictTemplateResponse.h
   include/tencentcloud/live/v20180801/model/ModifyLiveRecordTemplateResponse.h
   include/tencentcloud/live/v20180801/model/CommonMixControlParams.h
   include/tencentcloud/live/v20180801/model/ModifyLiveRecordTemplateRequest.h
@@ -265,10 +278,11 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/CreateRecordTaskRequest.h
   include/tencentcloud/live/v20180801/model/DescribeLivePullStreamTasksResponse.h
   include/tencentcloud/live/v20180801/model/CreateLiveTranscodeRuleResponse.h
-  include/tencentcloud/live/v20180801/model/ResumeDelayLiveStreamResponse.h
+  include/tencentcloud/live/v20180801/model/DescribeTimeShiftRecordDetailResponse.h
   include/tencentcloud/live/v20180801/model/CreateLiveCallbackRuleResponse.h
   include/tencentcloud/live/v20180801/model/DescribeLiveRecordTemplateResponse.h
   include/tencentcloud/live/v20180801/model/DescribeVisitTopSumInfoListResponse.h
+  include/tencentcloud/live/v20180801/model/DropLiveStreamResponse.h
   include/tencentcloud/live/v20180801/model/CallBackRuleInfo.h
   include/tencentcloud/live/v20180801/model/PlaySumStatInfo.h
   include/tencentcloud/live/v20180801/model/DescribeLiveTranscodeTemplatesRequest.h
@@ -278,12 +292,13 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/TemplateInfo.h
   include/tencentcloud/live/v20180801/model/DescribeLivePullStreamTasksRequest.h
   include/tencentcloud/live/v20180801/model/DescribeLiveStreamOnlineListRequest.h
+  include/tencentcloud/live/v20180801/model/TimeShiftBillData.h
   include/tencentcloud/live/v20180801/model/DeleteLiveCallbackTemplateRequest.h
   include/tencentcloud/live/v20180801/model/DescribeLiveSnapshotTemplateRequest.h
   include/tencentcloud/live/v20180801/model/LiveDomainCertBindings.h
   include/tencentcloud/live/v20180801/model/CreateCommonMixStreamResponse.h
   include/tencentcloud/live/v20180801/model/ModifyLiveDomainRefererRequest.h
-  include/tencentcloud/live/v20180801/model/DomainInfo.h
+  include/tencentcloud/live/v20180801/model/DescribeCustomDictTemplatesResponse.h
   include/tencentcloud/live/v20180801/model/CreateLiveCallbackTemplateResponse.h
   include/tencentcloud/live/v20180801/model/DescribeLivePushAuthKeyRequest.h
   include/tencentcloud/live/v20180801/model/PlayStatInfo.h
@@ -303,8 +318,10 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/PullStreamTaskInfo.h
   include/tencentcloud/live/v20180801/model/DescribeOriginWhiteIpListRequest.h
   include/tencentcloud/live/v20180801/model/CreateLiveTimeShiftTemplateResponse.h
+  include/tencentcloud/live/v20180801/model/DeleteSubtitleTemplateResponse.h
   include/tencentcloud/live/v20180801/model/DescribeStreamDayPlayInfoListResponse.h
   include/tencentcloud/live/v20180801/model/RecordTemplateInfo.h
+  include/tencentcloud/live/v20180801/model/TimeShiftTemplate.h
   include/tencentcloud/live/v20180801/model/ModifyLivePullStreamTaskResponse.h
   include/tencentcloud/live/v20180801/model/CreateLiveSnapshotRuleResponse.h
   include/tencentcloud/live/v20180801/model/DelayInfo.h
@@ -313,24 +330,30 @@ set(live_public_header_model
   include/tencentcloud/live/v20180801/model/DescribeTranscodeTaskNumRequest.h
   include/tencentcloud/live/v20180801/model/DescribeLiveCallbackRulesResponse.h
   include/tencentcloud/live/v20180801/model/DescribeLiveTranscodeTotalInfoRequest.h
+  include/tencentcloud/live/v20180801/model/DeleteSubtitleTemplateRequest.h
   include/tencentcloud/live/v20180801/model/StopScreenshotTaskResponse.h
   include/tencentcloud/live/v20180801/model/CreateRecordTaskResponse.h
   include/tencentcloud/live/v20180801/model/RecordTask.h
-  include/tencentcloud/live/v20180801/model/DescribeTimeShiftRecordDetailResponse.h
+  include/tencentcloud/live/v20180801/model/DescribeCustomDictTemplatesRequest.h
   include/tencentcloud/live/v20180801/model/DescribeLiveDomainCertBindingsRequest.h
   include/tencentcloud/live/v20180801/model/DeleteLiveDomainResponse.h
+  include/tencentcloud/live/v20180801/model/DescribeSubtitleTemplateRequest.h
   include/tencentcloud/live/v20180801/model/CommonMixCropParams.h
   include/tencentcloud/live/v20180801/model/CreateLiveRecordTemplateRequest.h
+  include/tencentcloud/live/v20180801/model/HotWordsTemplate.h
   include/tencentcloud/live/v20180801/model/DescribeHttpStatusInfoListResponse.h
   include/tencentcloud/live/v20180801/model/DeleteLiveRecordRuleResponse.h
   )
 
 set(live_src
   src/v20180801/LiveClient.cpp
+  src/v20180801/model/CreateSubtitleTemplateResponse.cpp
   src/v20180801/model/CreateLiveSnapshotRuleRequest.cpp
   src/v20180801/model/BillDataInfo.cpp
+  src/v20180801/model/ModifyCustomDictTemplateResponse.cpp
   src/v20180801/model/EnableLiveDomainResponse.cpp
   src/v20180801/model/DescribeUploadStreamNumsResponse.cpp
+  src/v20180801/model/DescribeSubtitleTemplateResponse.cpp
   src/v20180801/model/HlsSpecialParam.cpp
   src/v20180801/model/TranscodeTotalInfo.cpp
   src/v20180801/model/StopRecordTaskResponse.cpp
@@ -338,10 +361,11 @@ set(live_src
   src/v20180801/model/DeleteLiveRecordRuleRequest.cpp
   src/v20180801/model/ResumeLiveStreamRequest.cpp
   src/v20180801/model/DeleteLiveTranscodeTemplateResponse.cpp
-  src/v20180801/model/FlvSpecialParam.cpp
+  src/v20180801/model/DescribeSubtitleTemplatesRequest.cpp
   src/v20180801/model/DescribeBillBandwidthAndFluxListResponse.cpp
   src/v20180801/model/CreateScreenshotTaskResponse.cpp
   src/v20180801/model/DeleteLiveCallbackRuleResponse.cpp
+  src/v20180801/model/UnBindLiveDomainCertRequest.cpp
   src/v20180801/model/ResumeDelayLiveStreamRequest.cpp
   src/v20180801/model/DescribeLiveStreamPublishedListRequest.cpp
   src/v20180801/model/DescribeLiveCallbackTemplateResponse.cpp
@@ -371,9 +395,11 @@ set(live_src
   src/v20180801/model/DescribeLiveCallbackTemplatesRequest.cpp
   src/v20180801/model/CreateLivePadRuleRequest.cpp
   src/v20180801/model/DescribeLiveTranscodeRulesRequest.cpp
+  src/v20180801/model/DescribeSubtitleTemplatesResponse.cpp
   src/v20180801/model/DeleteLiveSnapshotRuleRequest.cpp
   src/v20180801/model/DescribePlayErrorCodeDetailInfoListRequest.cpp
   src/v20180801/model/DeleteLivePullStreamTaskRequest.cpp
+  src/v20180801/model/CreateSubtitleTemplateRequest.cpp
   src/v20180801/model/CreateLiveTimeShiftRuleRequest.cpp
   src/v20180801/model/CommonMixOutputParams.cpp
   src/v20180801/model/DescribePushBandwidthAndFluxListResponse.cpp
@@ -398,11 +424,12 @@ set(live_src
   src/v20180801/model/PlayCodeTotalInfo.cpp
   src/v20180801/model/AddLiveWatermarkRequest.cpp
   src/v20180801/model/TranscodeTaskNum.cpp
+  src/v20180801/model/FlvSpecialParam.cpp
   src/v20180801/model/ModifyLivePlayDomainRequest.cpp
   src/v20180801/model/DeleteLiveRecordTemplateResponse.cpp
   src/v20180801/model/DescribeLiveWatermarkRequest.cpp
   src/v20180801/model/ProIspPlayCodeDataInfo.cpp
-  src/v20180801/model/AddDelayLiveStreamRequest.cpp
+  src/v20180801/model/CommonMixLayoutParams.cpp
   src/v20180801/model/DescribeLiveDomainCertRequest.cpp
   src/v20180801/model/DescribeLiveStreamEventListRequest.cpp
   src/v20180801/model/CallBackTemplateInfo.cpp
@@ -421,8 +448,9 @@ set(live_src
   src/v20180801/model/UpdateLiveWatermarkResponse.cpp
   src/v20180801/model/ModifyLiveDomainCertBindingsRequest.cpp
   src/v20180801/model/DescribeRecordTaskRequest.cpp
+  src/v20180801/model/StopLivePadStreamRequest.cpp
   src/v20180801/model/CreateLiveTranscodeTemplateResponse.cpp
-  src/v20180801/model/TimeShiftTemplate.cpp
+  src/v20180801/model/SubtitleTemplate.cpp
   src/v20180801/model/LiveCertDomainInfo.cpp
   src/v20180801/model/DescribeLiveTimeShiftRulesRequest.cpp
   src/v20180801/model/DescribeVisitTopSumInfoListRequest.cpp
@@ -444,7 +472,7 @@ set(live_src
   src/v20180801/model/CreateLiveCallbackTemplateRequest.cpp
   src/v20180801/model/DescribeOriginWhiteIpListResponse.cpp
   src/v20180801/model/DescribeTopClientIpSumInfoListResponse.cpp
-  src/v20180801/model/DropLiveStreamResponse.cpp
+  src/v20180801/model/CreateLiveTranscodeRuleRequest.cpp
   src/v20180801/model/DescribeLiveStreamStateResponse.cpp
   src/v20180801/model/StopLiveRecordRequest.cpp
   src/v20180801/model/TranscodeDetailInfo.cpp
@@ -452,17 +480,17 @@ set(live_src
   src/v20180801/model/StreamEventInfo.cpp
   src/v20180801/model/DeleteRecordTaskResponse.cpp
   src/v20180801/model/DescribeLiveWatermarksRequest.cpp
-  src/v20180801/model/CreateLiveTranscodeRuleRequest.cpp
+  src/v20180801/model/DeleteCustomDictTemplateRequest.cpp
   src/v20180801/model/DescribeLiveWatermarkRulesRequest.cpp
   src/v20180801/model/DropLiveStreamRequest.cpp
   src/v20180801/model/DeleteLiveTimeShiftRuleResponse.cpp
   src/v20180801/model/PullPushWatermarkInfo.cpp
-  src/v20180801/model/UnBindLiveDomainCertRequest.cpp
+  src/v20180801/model/TermPhrase.cpp
   src/v20180801/model/CreateCommonMixStreamRequest.cpp
   src/v20180801/model/RefererAuthConfig.cpp
   src/v20180801/model/DescribeTimeShiftRecordDetailRequest.cpp
   src/v20180801/model/PushDataInfo.cpp
-  src/v20180801/model/CommonMixLayoutParams.cpp
+  src/v20180801/model/AddDelayLiveStreamRequest.cpp
   src/v20180801/model/DescribeGroupProIspPlayInfoListRequest.cpp
   src/v20180801/model/RestartLivePullStreamTaskResponse.cpp
   src/v20180801/model/DescribeStreamDayPlayInfoListRequest.cpp
@@ -471,7 +499,7 @@ set(live_src
   src/v20180801/model/DescribeLiveTranscodeRulesResponse.cpp
   src/v20180801/model/CreateLiveTimeShiftTemplateRequest.cpp
   src/v20180801/model/DescribeLiveDomainRefererResponse.cpp
-  src/v20180801/model/StopLivePadStreamRequest.cpp
+  src/v20180801/model/ModifySubtitleTemplateResponse.cpp
   src/v20180801/model/AddLiveDomainRequest.cpp
   src/v20180801/model/StreamName.cpp
   src/v20180801/model/DescribeStreamPushInfoListRequest.cpp
@@ -500,15 +528,18 @@ set(live_src
   src/v20180801/model/DescribeLiveStreamPushInfoListRequest.cpp
   src/v20180801/model/StopLiveRecordResponse.cpp
   src/v20180801/model/DescribeLiveWatermarksResponse.cpp
-  src/v20180801/model/TimeShiftBillData.cpp
+  src/v20180801/model/ModifyCustomDictTemplateRequest.cpp
   src/v20180801/model/DescribeProvinceIspPlayInfoListResponse.cpp
   src/v20180801/model/DescribeTopClientIpSumInfoListRequest.cpp
   src/v20180801/model/CreateLiveCallbackRuleRequest.cpp
   src/v20180801/model/DeleteLiveWatermarkRuleResponse.cpp
   src/v20180801/model/TimeShiftRecord.cpp
+  src/v20180801/model/ModifySubtitleTemplateRequest.cpp
   src/v20180801/model/PublishTime.cpp
+  src/v20180801/model/ChildTemplateInfo.cpp
   src/v20180801/model/ModifyLiveTranscodeTemplateResponse.cpp
   src/v20180801/model/ModifyLivePullStreamTaskRequest.cpp
+  src/v20180801/model/DescribePlayErrorCodeSumInfoListRequest.cpp
   src/v20180801/model/DescribeLiveTranscodeDetailInfoRequest.cpp
   src/v20180801/model/ModifyLiveDomainRefererResponse.cpp
   src/v20180801/model/DeleteLiveWatermarkRequest.cpp
@@ -520,6 +551,7 @@ set(live_src
   src/v20180801/model/DescribeLiveTimeShiftBillInfoListResponse.cpp
   src/v20180801/model/BandwidthInfo.cpp
   src/v20180801/model/CancelCommonMixStreamRequest.cpp
+  src/v20180801/model/DomainInfo.cpp
   src/v20180801/model/UpdateLiveWatermarkRequest.cpp
   src/v20180801/model/CertInfo.cpp
   src/v20180801/model/StartLivePadStreamRequest.cpp
@@ -531,7 +563,8 @@ set(live_src
   src/v20180801/model/DescribeLiveTranscodeTemplateResponse.cpp
   src/v20180801/model/CreateLiveSnapshotTemplateResponse.cpp
   src/v20180801/model/DescribeConcurrentRecordStreamNumRequest.cpp
-  src/v20180801/model/DescribePlayErrorCodeSumInfoListRequest.cpp
+  src/v20180801/model/ResumeDelayLiveStreamResponse.cpp
+  src/v20180801/model/DeleteCustomDictTemplateResponse.cpp
   src/v20180801/model/ModifyLiveRecordTemplateResponse.cpp
   src/v20180801/model/CommonMixControlParams.cpp
   src/v20180801/model/ModifyLiveRecordTemplateRequest.cpp
@@ -573,10 +606,11 @@ set(live_src
   src/v20180801/model/CreateRecordTaskRequest.cpp
   src/v20180801/model/DescribeLivePullStreamTasksResponse.cpp
   src/v20180801/model/CreateLiveTranscodeRuleResponse.cpp
-  src/v20180801/model/ResumeDelayLiveStreamResponse.cpp
+  src/v20180801/model/DescribeTimeShiftRecordDetailResponse.cpp
   src/v20180801/model/CreateLiveCallbackRuleResponse.cpp
   src/v20180801/model/DescribeLiveRecordTemplateResponse.cpp
   src/v20180801/model/DescribeVisitTopSumInfoListResponse.cpp
+  src/v20180801/model/DropLiveStreamResponse.cpp
   src/v20180801/model/CallBackRuleInfo.cpp
   src/v20180801/model/PlaySumStatInfo.cpp
   src/v20180801/model/DescribeLiveTranscodeTemplatesRequest.cpp
@@ -586,12 +620,13 @@ set(live_src
   src/v20180801/model/TemplateInfo.cpp
   src/v20180801/model/DescribeLivePullStreamTasksRequest.cpp
   src/v20180801/model/DescribeLiveStreamOnlineListRequest.cpp
+  src/v20180801/model/TimeShiftBillData.cpp
   src/v20180801/model/DeleteLiveCallbackTemplateRequest.cpp
   src/v20180801/model/DescribeLiveSnapshotTemplateRequest.cpp
   src/v20180801/model/LiveDomainCertBindings.cpp
   src/v20180801/model/CreateCommonMixStreamResponse.cpp
   src/v20180801/model/ModifyLiveDomainRefererRequest.cpp
-  src/v20180801/model/DomainInfo.cpp
+  src/v20180801/model/DescribeCustomDictTemplatesResponse.cpp
   src/v20180801/model/CreateLiveCallbackTemplateResponse.cpp
   src/v20180801/model/DescribeLivePushAuthKeyRequest.cpp
   src/v20180801/model/PlayStatInfo.cpp
@@ -611,8 +646,10 @@ set(live_src
   src/v20180801/model/PullStreamTaskInfo.cpp
   src/v20180801/model/DescribeOriginWhiteIpListRequest.cpp
   src/v20180801/model/CreateLiveTimeShiftTemplateResponse.cpp
+  src/v20180801/model/DeleteSubtitleTemplateResponse.cpp
   src/v20180801/model/DescribeStreamDayPlayInfoListResponse.cpp
   src/v20180801/model/RecordTemplateInfo.cpp
+  src/v20180801/model/TimeShiftTemplate.cpp
   src/v20180801/model/ModifyLivePullStreamTaskResponse.cpp
   src/v20180801/model/CreateLiveSnapshotRuleResponse.cpp
   src/v20180801/model/DelayInfo.cpp
@@ -621,14 +658,17 @@ set(live_src
   src/v20180801/model/DescribeTranscodeTaskNumRequest.cpp
   src/v20180801/model/DescribeLiveCallbackRulesResponse.cpp
   src/v20180801/model/DescribeLiveTranscodeTotalInfoRequest.cpp
+  src/v20180801/model/DeleteSubtitleTemplateRequest.cpp
   src/v20180801/model/StopScreenshotTaskResponse.cpp
   src/v20180801/model/CreateRecordTaskResponse.cpp
   src/v20180801/model/RecordTask.cpp
-  src/v20180801/model/DescribeTimeShiftRecordDetailResponse.cpp
+  src/v20180801/model/DescribeCustomDictTemplatesRequest.cpp
   src/v20180801/model/DescribeLiveDomainCertBindingsRequest.cpp
   src/v20180801/model/DeleteLiveDomainResponse.cpp
+  src/v20180801/model/DescribeSubtitleTemplateRequest.cpp
   src/v20180801/model/CommonMixCropParams.cpp
   src/v20180801/model/CreateLiveRecordTemplateRequest.cpp
+  src/v20180801/model/HotWordsTemplate.cpp
   src/v20180801/model/DescribeHttpStatusInfoListResponse.cpp
   src/v20180801/model/DeleteLiveRecordRuleResponse.cpp
   )

@@ -24,6 +24,7 @@
 #include <tencentcloud/core/utils/rapidjson/writer.h>
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/live/v20180801/model/ChildTemplateInfo.h>
 
 
 namespace TencentCloud
@@ -47,23 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Codec: h264/h265/origin. Default value: h264.
-
-origin: keep the original codec.
-                     * @return Vcodec Codec: h264/h265/origin. Default value: h264.
-
-origin: keep the original codec.
+                     * 获取<p>Video codec: h264/h265/origin. Default value: h264.</p><p>origin: Keep the original codec.</p>
+                     * @return Vcodec <p>Video codec: h264/h265/origin. Default value: h264.</p><p>origin: Keep the original codec.</p>
                      * 
                      */
                     std::string GetVcodec() const;
 
                     /**
-                     * 设置Codec: h264/h265/origin. Default value: h264.
-
-origin: keep the original codec.
-                     * @param _vcodec Codec: h264/h265/origin. Default value: h264.
-
-origin: keep the original codec.
+                     * 设置<p>Video codec: h264/h265/origin. Default value: h264.</p><p>origin: Keep the original codec.</p>
+                     * @param _vcodec <p>Video codec: h264/h265/origin. Default value: h264.</p><p>origin: Keep the original codec.</p>
                      * 
                      */
                     void SetVcodec(const std::string& _vcodec);
@@ -76,23 +69,15 @@ origin: keep the original codec.
                     bool VcodecHasBeenSet() const;
 
                     /**
-                     * 获取Video bitrate. Value range: 0–8,000 Kbps.
-If the value is 0, the original bitrate will be retained.
-Note: transcoding templates require a unique bitrate. The final saved bitrate may differ from the input bitrate.
-                     * @return VideoBitrate Video bitrate. Value range: 0–8,000 Kbps.
-If the value is 0, the original bitrate will be retained.
-Note: transcoding templates require a unique bitrate. The final saved bitrate may differ from the input bitrate.
+                     * 获取<p>Video bitrate. Value range: 0kbps - 8000kbps.<br>0 means keeping the original bitrate.<br>Note: Transcoding templates require a unique bitrate, so the final saved bitrate may differ from the input bitrate.</p>
+                     * @return VideoBitrate <p>Video bitrate. Value range: 0kbps - 8000kbps.<br>0 means keeping the original bitrate.<br>Note: Transcoding templates require a unique bitrate, so the final saved bitrate may differ from the input bitrate.</p>
                      * 
                      */
                     int64_t GetVideoBitrate() const;
 
                     /**
-                     * 设置Video bitrate. Value range: 0–8,000 Kbps.
-If the value is 0, the original bitrate will be retained.
-Note: transcoding templates require a unique bitrate. The final saved bitrate may differ from the input bitrate.
-                     * @param _videoBitrate Video bitrate. Value range: 0–8,000 Kbps.
-If the value is 0, the original bitrate will be retained.
-Note: transcoding templates require a unique bitrate. The final saved bitrate may differ from the input bitrate.
+                     * 设置<p>Video bitrate. Value range: 0kbps - 8000kbps.<br>0 means keeping the original bitrate.<br>Note: Transcoding templates require a unique bitrate, so the final saved bitrate may differ from the input bitrate.</p>
+                     * @param _videoBitrate <p>Video bitrate. Value range: 0kbps - 8000kbps.<br>0 means keeping the original bitrate.<br>Note: Transcoding templates require a unique bitrate, so the final saved bitrate may differ from the input bitrate.</p>
                      * 
                      */
                     void SetVideoBitrate(const int64_t& _videoBitrate);
@@ -105,19 +90,15 @@ Note: transcoding templates require a unique bitrate. The final saved bitrate ma
                     bool VideoBitrateHasBeenSet() const;
 
                     /**
-                     * 获取Audio codec: aac. Default value: aac.
-Note: This parameter will not take effect for now and will be supported soon.
-                     * @return Acodec Audio codec: aac. Default value: aac.
-Note: This parameter will not take effect for now and will be supported soon.
+                     * 获取<p>Audio coding. Default value: Auto.</p>
+                     * @return Acodec <p>Audio coding. Default value: Auto.</p>
                      * 
                      */
                     std::string GetAcodec() const;
 
                     /**
-                     * 设置Audio codec: aac. Default value: aac.
-Note: This parameter will not take effect for now and will be supported soon.
-                     * @param _acodec Audio codec: aac. Default value: aac.
-Note: This parameter will not take effect for now and will be supported soon.
+                     * 设置<p>Audio coding. Default value: Auto.</p>
+                     * @param _acodec <p>Audio coding. Default value: Auto.</p>
                      * 
                      */
                     void SetAcodec(const std::string& _acodec);
@@ -130,19 +111,15 @@ Note: This parameter will not take effect for now and will be supported soon.
                     bool AcodecHasBeenSet() const;
 
                     /**
-                     * 获取Audio bitrate. Value range: 0–500 Kbps.
-0 by default.
-                     * @return AudioBitrate Audio bitrate. Value range: 0–500 Kbps.
-0 by default.
+                     * 获取<p>Audio bitrate. Value range: 0kbps - 500kbps.<br>Default value: 0.</p>
+                     * @return AudioBitrate <p>Audio bitrate. Value range: 0kbps - 500kbps.<br>Default value: 0.</p>
                      * 
                      */
                     int64_t GetAudioBitrate() const;
 
                     /**
-                     * 设置Audio bitrate. Value range: 0–500 Kbps.
-0 by default.
-                     * @param _audioBitrate Audio bitrate. Value range: 0–500 Kbps.
-0 by default.
+                     * 设置<p>Audio bitrate. Value range: 0kbps - 500kbps.<br>Default value: 0.</p>
+                     * @param _audioBitrate <p>Audio bitrate. Value range: 0kbps - 500kbps.<br>Default value: 0.</p>
                      * 
                      */
                     void SetAudioBitrate(const int64_t& _audioBitrate);
@@ -155,23 +132,15 @@ Note: This parameter will not take effect for now and will be supported soon.
                     bool AudioBitrateHasBeenSet() const;
 
                     /**
-                     * 获取Width. Default value: 0.
-Value range: [0-3,000].
-The value must be a multiple of 2. The original width is 0.
-                     * @return Width Width. Default value: 0.
-Value range: [0-3,000].
-The value must be a multiple of 2. The original width is 0.
+                     * 获取<p>Width. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original width.</p>
+                     * @return Width <p>Width. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original width.</p>
                      * 
                      */
                     int64_t GetWidth() const;
 
                     /**
-                     * 设置Width. Default value: 0.
-Value range: [0-3,000].
-The value must be a multiple of 2. The original width is 0.
-                     * @param _width Width. Default value: 0.
-Value range: [0-3,000].
-The value must be a multiple of 2. The original width is 0.
+                     * 设置<p>Width. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original width.</p>
+                     * @param _width <p>Width. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original width.</p>
                      * 
                      */
                     void SetWidth(const int64_t& _width);
@@ -184,23 +153,15 @@ The value must be a multiple of 2. The original width is 0.
                     bool WidthHasBeenSet() const;
 
                     /**
-                     * 获取Height. Default value: 0.
-Value range: [0-3,000].
-The value must be a multiple of 2. The original width is 0.
-                     * @return Height Height. Default value: 0.
-Value range: [0-3,000].
-The value must be a multiple of 2. The original width is 0.
+                     * 获取<p>Height. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original height.</p>
+                     * @return Height <p>Height. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original height.</p>
                      * 
                      */
                     int64_t GetHeight() const;
 
                     /**
-                     * 设置Height. Default value: 0.
-Value range: [0-3,000].
-The value must be a multiple of 2. The original width is 0.
-                     * @param _height Height. Default value: 0.
-Value range: [0-3,000].
-The value must be a multiple of 2. The original width is 0.
+                     * 设置<p>Height. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original height.</p>
+                     * @param _height <p>Height. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original height.</p>
                      * 
                      */
                     void SetHeight(const int64_t& _height);
@@ -213,19 +174,15 @@ The value must be a multiple of 2. The original width is 0.
                     bool HeightHasBeenSet() const;
 
                     /**
-                     * 获取Frame rate. Default value: 0.
-Range: 0-60 Fps.
-                     * @return Fps Frame rate. Default value: 0.
-Range: 0-60 Fps.
+                     * 获取<p>Frame rate. Default value: 0.<br>Range: 0-60fps</p>
+                     * @return Fps <p>Frame rate. Default value: 0.<br>Range: 0-60fps</p>
                      * 
                      */
                     int64_t GetFps() const;
 
                     /**
-                     * 设置Frame rate. Default value: 0.
-Range: 0-60 Fps.
-                     * @param _fps Frame rate. Default value: 0.
-Range: 0-60 Fps.
+                     * 设置<p>Frame rate. Default value: 0.<br>Range: 0-60fps</p>
+                     * @param _fps <p>Frame rate. Default value: 0.<br>Range: 0-60fps</p>
                      * 
                      */
                     void SetFps(const int64_t& _fps);
@@ -238,23 +195,15 @@ Range: 0-60 Fps.
                     bool FpsHasBeenSet() const;
 
                     /**
-                     * 获取Keyframe interval, unit: second.
-Original interval by default
-Range: 2-6
-                     * @return Gop Keyframe interval, unit: second.
-Original interval by default
-Range: 2-6
+                     * 获取<p>Keyframe interval, in seconds.<br>Default value: original interval.<br>Range: 2-6.</p>
+                     * @return Gop <p>Keyframe interval, in seconds.<br>Default value: original interval.<br>Range: 2-6.</p>
                      * 
                      */
                     int64_t GetGop() const;
 
                     /**
-                     * 设置Keyframe interval, unit: second.
-Original interval by default
-Range: 2-6
-                     * @param _gop Keyframe interval, unit: second.
-Original interval by default
-Range: 2-6
+                     * 设置<p>Keyframe interval, in seconds.<br>Default value: original interval.<br>Range: 2-6.</p>
+                     * @param _gop <p>Keyframe interval, in seconds.<br>Default value: original interval.<br>Range: 2-6.</p>
                      * 
                      */
                     void SetGop(const int64_t& _gop);
@@ -267,19 +216,15 @@ Range: 2-6
                     bool GopHasBeenSet() const;
 
                     /**
-                     * 获取Rotation angle. Default value: 0.
-Value range: 0, 90, 180, 270
-                     * @return Rotate Rotation angle. Default value: 0.
-Value range: 0, 90, 180, 270
+                     * 获取<p>Rotation angle. Default value: 0.<br>Valid values: 0, 90, 180, and 270.</p>
+                     * @return Rotate <p>Rotation angle. Default value: 0.<br>Valid values: 0, 90, 180, and 270.</p>
                      * 
                      */
                     int64_t GetRotate() const;
 
                     /**
-                     * 设置Rotation angle. Default value: 0.
-Value range: 0, 90, 180, 270
-                     * @param _rotate Rotation angle. Default value: 0.
-Value range: 0, 90, 180, 270
+                     * 设置<p>Rotation angle. Default value: 0.<br>Valid values: 0, 90, 180, and 270.</p>
+                     * @param _rotate <p>Rotation angle. Default value: 0.<br>Valid values: 0, 90, 180, and 270.</p>
                      * 
                      */
                     void SetRotate(const int64_t& _rotate);
@@ -292,19 +237,15 @@ Value range: 0, 90, 180, 270
                     bool RotateHasBeenSet() const;
 
                     /**
-                     * 获取Encoding quality:
-baseline/main/high. Default value: baseline.
-                     * @return Profile Encoding quality:
-baseline/main/high. Default value: baseline.
+                     * 获取<p>Encoding quality:<br>baseline/main/high. Default value: baseline.</p>
+                     * @return Profile <p>Encoding quality:<br>baseline/main/high. Default value: baseline.</p>
                      * 
                      */
                     std::string GetProfile() const;
 
                     /**
-                     * 设置Encoding quality:
-baseline/main/high. Default value: baseline.
-                     * @param _profile Encoding quality:
-baseline/main/high. Default value: baseline.
+                     * 设置<p>Encoding quality:<br>baseline/main/high. Default value: baseline.</p>
+                     * @param _profile <p>Encoding quality:<br>baseline/main/high. Default value: baseline.</p>
                      * 
                      */
                     void SetProfile(const std::string& _profile);
@@ -317,23 +258,15 @@ baseline/main/high. Default value: baseline.
                     bool ProfileHasBeenSet() const;
 
                     /**
-                     * 获取Whether to use the original bitrate when the set bitrate is larger than the original bitrate.
-0: no, 1: yes
-Default value: 0.
-                     * @return BitrateToOrig Whether to use the original bitrate when the set bitrate is larger than the original bitrate.
-0: no, 1: yes
-Default value: 0.
+                     * 获取<p>Whether to use the original bitrate when the specified bitrate &gt; the original bitrate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
+                     * @return BitrateToOrig <p>Whether to use the original bitrate when the specified bitrate &gt; the original bitrate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
                      * 
                      */
                     int64_t GetBitrateToOrig() const;
 
                     /**
-                     * 设置Whether to use the original bitrate when the set bitrate is larger than the original bitrate.
-0: no, 1: yes
-Default value: 0.
-                     * @param _bitrateToOrig Whether to use the original bitrate when the set bitrate is larger than the original bitrate.
-0: no, 1: yes
-Default value: 0.
+                     * 设置<p>Whether to use the original bitrate when the specified bitrate &gt; the original bitrate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
+                     * @param _bitrateToOrig <p>Whether to use the original bitrate when the specified bitrate &gt; the original bitrate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
                      * 
                      */
                     void SetBitrateToOrig(const int64_t& _bitrateToOrig);
@@ -346,23 +279,15 @@ Default value: 0.
                     bool BitrateToOrigHasBeenSet() const;
 
                     /**
-                     * 获取Whether to use the original height when the set height is higher than the original height.
-0: no, 1: yes
-Default value: 0.
-                     * @return HeightToOrig Whether to use the original height when the set height is higher than the original height.
-0: no, 1: yes
-Default value: 0.
+                     * 获取<p>Whether to use the original height when the specified height &gt; the original height.<br>0: No; 1: Yes.<br>Default value: 0.</p>
+                     * @return HeightToOrig <p>Whether to use the original height when the specified height &gt; the original height.<br>0: No; 1: Yes.<br>Default value: 0.</p>
                      * 
                      */
                     int64_t GetHeightToOrig() const;
 
                     /**
-                     * 设置Whether to use the original height when the set height is higher than the original height.
-0: no, 1: yes
-Default value: 0.
-                     * @param _heightToOrig Whether to use the original height when the set height is higher than the original height.
-0: no, 1: yes
-Default value: 0.
+                     * 设置<p>Whether to use the original height when the specified height &gt; the original height.<br>0: No; 1: Yes.<br>Default value: 0.</p>
+                     * @param _heightToOrig <p>Whether to use the original height when the specified height &gt; the original height.<br>0: No; 1: Yes.<br>Default value: 0.</p>
                      * 
                      */
                     void SetHeightToOrig(const int64_t& _heightToOrig);
@@ -375,23 +300,15 @@ Default value: 0.
                     bool HeightToOrigHasBeenSet() const;
 
                     /**
-                     * 获取Whether to use the original frame rate when the set frame rate is larger than the original frame rate.
-0: no, 1: yes
-Default value: 0.
-                     * @return FpsToOrig Whether to use the original frame rate when the set frame rate is larger than the original frame rate.
-0: no, 1: yes
-Default value: 0.
+                     * 获取<p>Whether to use the original frame rate when the specified frame rate &gt; the original frame rate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
+                     * @return FpsToOrig <p>Whether to use the original frame rate when the specified frame rate &gt; the original frame rate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
                      * 
                      */
                     int64_t GetFpsToOrig() const;
 
                     /**
-                     * 设置Whether to use the original frame rate when the set frame rate is larger than the original frame rate.
-0: no, 1: yes
-Default value: 0.
-                     * @param _fpsToOrig Whether to use the original frame rate when the set frame rate is larger than the original frame rate.
-0: no, 1: yes
-Default value: 0.
+                     * 设置<p>Whether to use the original frame rate when the specified frame rate &gt; the original frame rate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
+                     * @param _fpsToOrig <p>Whether to use the original frame rate when the specified frame rate &gt; the original frame rate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
                      * 
                      */
                     void SetFpsToOrig(const int64_t& _fpsToOrig);
@@ -404,15 +321,15 @@ Default value: 0.
                     bool FpsToOrigHasBeenSet() const;
 
                     /**
-                     * 获取Whether to keep the video. 0: no; 1: yes.
-                     * @return NeedVideo Whether to keep the video. 0: no; 1: yes.
+                     * 获取<p>Whether to keep the video. 0: No; 1: Yes.</p>
+                     * @return NeedVideo <p>Whether to keep the video. 0: No; 1: Yes.</p>
                      * 
                      */
                     int64_t GetNeedVideo() const;
 
                     /**
-                     * 设置Whether to keep the video. 0: no; 1: yes.
-                     * @param _needVideo Whether to keep the video. 0: no; 1: yes.
+                     * 设置<p>Whether to keep the video. 0: No; 1: Yes.</p>
+                     * @param _needVideo <p>Whether to keep the video. 0: No; 1: Yes.</p>
                      * 
                      */
                     void SetNeedVideo(const int64_t& _needVideo);
@@ -425,15 +342,15 @@ Default value: 0.
                     bool NeedVideoHasBeenSet() const;
 
                     /**
-                     * 获取Whether to keep the audio. 0: no; 1: yes.
-                     * @return NeedAudio Whether to keep the audio. 0: no; 1: yes.
+                     * 获取<p>Whether to keep the audio. 0: No; 1: Yes.</p>
+                     * @return NeedAudio <p>Whether to keep the audio. 0: No; 1: Yes.</p>
                      * 
                      */
                     int64_t GetNeedAudio() const;
 
                     /**
-                     * 设置Whether to keep the audio. 0: no; 1: yes.
-                     * @param _needAudio Whether to keep the audio. 0: no; 1: yes.
+                     * 设置<p>Whether to keep the audio. 0: No; 1: Yes.</p>
+                     * @param _needAudio <p>Whether to keep the audio. 0: No; 1: Yes.</p>
                      * 
                      */
                     void SetNeedAudio(const int64_t& _needAudio);
@@ -446,15 +363,15 @@ Default value: 0.
                     bool NeedAudioHasBeenSet() const;
 
                     /**
-                     * 获取Template ID.
-                     * @return TemplateId Template ID.
+                     * 获取<p>Template ID.</p>
+                     * @return TemplateId <p>Template ID.</p>
                      * 
                      */
                     int64_t GetTemplateId() const;
 
                     /**
-                     * 设置Template ID.
-                     * @param _templateId Template ID.
+                     * 设置<p>Template ID.</p>
+                     * @param _templateId <p>Template ID.</p>
                      * 
                      */
                     void SetTemplateId(const int64_t& _templateId);
@@ -467,15 +384,15 @@ Default value: 0.
                     bool TemplateIdHasBeenSet() const;
 
                     /**
-                     * 获取Template name.
-                     * @return TemplateName Template name.
+                     * 获取<p>Template name.</p>
+                     * @return TemplateName <p>Template name.</p>
                      * 
                      */
                     std::string GetTemplateName() const;
 
                     /**
-                     * 设置Template name.
-                     * @param _templateName Template name.
+                     * 设置<p>Template name.</p>
+                     * @param _templateName <p>Template name.</p>
                      * 
                      */
                     void SetTemplateName(const std::string& _templateName);
@@ -488,15 +405,15 @@ Default value: 0.
                     bool TemplateNameHasBeenSet() const;
 
                     /**
-                     * 获取Template description.
-                     * @return Description Template description.
+                     * 获取<p>Template description.</p>
+                     * @return Description <p>Template description.</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置Template description.
-                     * @param _description Template description.
+                     * 设置<p>Template description.</p>
+                     * @param _description <p>Template description.</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -509,15 +426,15 @@ Default value: 0.
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取Whether it is a top speed codec template. 0: no, 1: yes. Default value: 0.
-                     * @return AiTransCode Whether it is a top speed codec template. 0: no, 1: yes. Default value: 0.
+                     * 获取<p>Whether it is a TSC template. 0: No; 1: Yes. Default value: 0.</p>
+                     * @return AiTransCode <p>Whether it is a TSC template. 0: No; 1: Yes. Default value: 0.</p>
                      * 
                      */
                     int64_t GetAiTransCode() const;
 
                     /**
-                     * 设置Whether it is a top speed codec template. 0: no, 1: yes. Default value: 0.
-                     * @param _aiTransCode Whether it is a top speed codec template. 0: no, 1: yes. Default value: 0.
+                     * 设置<p>Whether it is a TSC template. 0: No; 1: Yes. Default value: 0.</p>
+                     * @param _aiTransCode <p>Whether it is a TSC template. 0: No; 1: Yes. Default value: 0.</p>
                      * 
                      */
                     void SetAiTransCode(const int64_t& _aiTransCode);
@@ -530,27 +447,15 @@ Default value: 0.
                     bool AiTransCodeHasBeenSet() const;
 
                     /**
-                     * 获取Bitrate compression ratio of top speed code video.
-Target bitrate of top speed code = VideoBitrate * (1-AdaptBitratePercent)
-
-Value range: 0.0-0.5.
-                     * @return AdaptBitratePercent Bitrate compression ratio of top speed code video.
-Target bitrate of top speed code = VideoBitrate * (1-AdaptBitratePercent)
-
-Value range: 0.0-0.5.
+                     * 获取<p>TSC video bitrate compression ratio.<br>TSC target bitrate = VideoBitrate * (1-AdaptBitratePercent)</p><p>Value range: 0.0 to 0.5</p>
+                     * @return AdaptBitratePercent <p>TSC video bitrate compression ratio.<br>TSC target bitrate = VideoBitrate * (1-AdaptBitratePercent)</p><p>Value range: 0.0 to 0.5</p>
                      * 
                      */
                     double GetAdaptBitratePercent() const;
 
                     /**
-                     * 设置Bitrate compression ratio of top speed code video.
-Target bitrate of top speed code = VideoBitrate * (1-AdaptBitratePercent)
-
-Value range: 0.0-0.5.
-                     * @param _adaptBitratePercent Bitrate compression ratio of top speed code video.
-Target bitrate of top speed code = VideoBitrate * (1-AdaptBitratePercent)
-
-Value range: 0.0-0.5.
+                     * 设置<p>TSC video bitrate compression ratio.<br>TSC target bitrate = VideoBitrate * (1-AdaptBitratePercent)</p><p>Value range: 0.0 to 0.5</p>
+                     * @param _adaptBitratePercent <p>TSC video bitrate compression ratio.<br>TSC target bitrate = VideoBitrate * (1-AdaptBitratePercent)</p><p>Value range: 0.0 to 0.5</p>
                      * 
                      */
                     void SetAdaptBitratePercent(const double& _adaptBitratePercent);
@@ -563,19 +468,15 @@ Value range: 0.0-0.5.
                     bool AdaptBitratePercentHasBeenSet() const;
 
                     /**
-                     * 获取Whether to take the shorter side as height. 0: no, 1: yes. Default value: 0.
-Note: this field may return `null`, indicating that no valid value is obtained.
-                     * @return ShortEdgeAsHeight Whether to take the shorter side as height. 0: no, 1: yes. Default value: 0.
-Note: this field may return `null`, indicating that no valid value is obtained.
+                     * 获取<p>Whether to use the short side as the height. 0: No; 1: Yes. Default value: 0.</p>
+                     * @return ShortEdgeAsHeight <p>Whether to use the short side as the height. 0: No; 1: Yes. Default value: 0.</p>
                      * 
                      */
                     int64_t GetShortEdgeAsHeight() const;
 
                     /**
-                     * 设置Whether to take the shorter side as height. 0: no, 1: yes. Default value: 0.
-Note: this field may return `null`, indicating that no valid value is obtained.
-                     * @param _shortEdgeAsHeight Whether to take the shorter side as height. 0: no, 1: yes. Default value: 0.
-Note: this field may return `null`, indicating that no valid value is obtained.
+                     * 设置<p>Whether to use the short side as the height. 0: No; 1: Yes. Default value: 0.</p>
+                     * @param _shortEdgeAsHeight <p>Whether to use the short side as the height. 0: No; 1: Yes. Default value: 0.</p>
                      * 
                      */
                     void SetShortEdgeAsHeight(const int64_t& _shortEdgeAsHeight);
@@ -588,19 +489,15 @@ Note: this field may return `null`, indicating that no valid value is obtained.
                     bool ShortEdgeAsHeightHasBeenSet() const;
 
                     /**
-                     * 获取The DRM encryption type. Valid values: fairplay, normalaes, widevine.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @return DRMType The DRM encryption type. Valid values: fairplay, normalaes, widevine.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 获取<p>DRM encryption type. Valid values: fairplay, normalaes, and widevine.</p>
+                     * @return DRMType <p>DRM encryption type. Valid values: fairplay, normalaes, and widevine.</p>
                      * 
                      */
                     std::string GetDRMType() const;
 
                     /**
-                     * 设置The DRM encryption type. Valid values: fairplay, normalaes, widevine.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @param _dRMType The DRM encryption type. Valid values: fairplay, normalaes, widevine.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 设置<p>DRM encryption type. Valid values: fairplay, normalaes, and widevine.</p>
+                     * @param _dRMType <p>DRM encryption type. Valid values: fairplay, normalaes, and widevine.</p>
                      * 
                      */
                     void SetDRMType(const std::string& _dRMType);
@@ -613,19 +510,15 @@ Note: This field may return null, indicating that no valid values can be obtaine
                     bool DRMTypeHasBeenSet() const;
 
                     /**
-                     * 获取The tracks to encrypt. Valid values: AUDIO, SD, HD, UHD1, UHD2. Separate multiple tracks with “|”. You can choose only one video track (SD, HD, UHD1, or UHD2).
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @return DRMTracks The tracks to encrypt. Valid values: AUDIO, SD, HD, UHD1, UHD2. Separate multiple tracks with “|”. You can choose only one video track (SD, HD, UHD1, or UHD2).
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 获取<p>DRM encryption items, separated by |. Valid values: AUDIO, SD, HD, UHD1, and UHD2. The last four values form a group, and only one of them can be selected.</p>
+                     * @return DRMTracks <p>DRM encryption items, separated by |. Valid values: AUDIO, SD, HD, UHD1, and UHD2. The last four values form a group, and only one of them can be selected.</p>
                      * 
                      */
                     std::string GetDRMTracks() const;
 
                     /**
-                     * 设置The tracks to encrypt. Valid values: AUDIO, SD, HD, UHD1, UHD2. Separate multiple tracks with “|”. You can choose only one video track (SD, HD, UHD1, or UHD2).
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @param _dRMTracks The tracks to encrypt. Valid values: AUDIO, SD, HD, UHD1, UHD2. Separate multiple tracks with “|”. You can choose only one video track (SD, HD, UHD1, or UHD2).
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 设置<p>DRM encryption items, separated by |. Valid values: AUDIO, SD, HD, UHD1, and UHD2. The last four values form a group, and only one of them can be selected.</p>
+                     * @param _dRMTracks <p>DRM encryption items, separated by |. Valid values: AUDIO, SD, HD, UHD1, and UHD2. The last four values form a group, and only one of them can be selected.</p>
                      * 
                      */
                     void SetDRMTracks(const std::string& _dRMTracks);
@@ -637,172 +530,253 @@ Note: This field may return null, indicating that no valid values can be obtaine
                      */
                     bool DRMTracksHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Whether to create adaptive bitrate. Default value: 0.<br>0: No.<br>1: Yes.</p>
+                     * @return IsAdaptiveBitRate <p>Whether to create adaptive bitrate. Default value: 0.<br>0: No.<br>1: Yes.</p>
+                     * 
+                     */
+                    int64_t GetIsAdaptiveBitRate() const;
+
+                    /**
+                     * 设置<p>Whether to create adaptive bitrate. Default value: 0.<br>0: No.<br>1: Yes.</p>
+                     * @param _isAdaptiveBitRate <p>Whether to create adaptive bitrate. Default value: 0.<br>0: No.<br>1: Yes.</p>
+                     * 
+                     */
+                    void SetIsAdaptiveBitRate(const int64_t& _isAdaptiveBitRate);
+
+                    /**
+                     * 判断参数 IsAdaptiveBitRate 是否已赋值
+                     * @return IsAdaptiveBitRate 是否已赋值
+                     * 
+                     */
+                    bool IsAdaptiveBitRateHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Adaptive bitrate, sub-transcoding template information. This parameter is valid only when IsAdaptiveBitRate is 1.</p>
+                     * @return AdaptiveChildren <p>Adaptive bitrate, sub-transcoding template information. This parameter is valid only when IsAdaptiveBitRate is 1.</p>
+                     * 
+                     */
+                    std::vector<ChildTemplateInfo> GetAdaptiveChildren() const;
+
+                    /**
+                     * 设置<p>Adaptive bitrate, sub-transcoding template information. This parameter is valid only when IsAdaptiveBitRate is 1.</p>
+                     * @param _adaptiveChildren <p>Adaptive bitrate, sub-transcoding template information. This parameter is valid only when IsAdaptiveBitRate is 1.</p>
+                     * 
+                     */
+                    void SetAdaptiveChildren(const std::vector<ChildTemplateInfo>& _adaptiveChildren);
+
+                    /**
+                     * 判断参数 AdaptiveChildren 是否已赋值
+                     * @return AdaptiveChildren 是否已赋值
+                     * 
+                     */
+                    bool AdaptiveChildrenHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Whether to transcode on demand. 0: No; 1: Yes.</p>
+                     * @return AudienceDrivenTranscode <p>Whether to transcode on demand. 0: No; 1: Yes.</p>
+                     * 
+                     */
+                    int64_t GetAudienceDrivenTranscode() const;
+
+                    /**
+                     * 设置<p>Whether to transcode on demand. 0: No; 1: Yes.</p>
+                     * @param _audienceDrivenTranscode <p>Whether to transcode on demand. 0: No; 1: Yes.</p>
+                     * 
+                     */
+                    void SetAudienceDrivenTranscode(const int64_t& _audienceDrivenTranscode);
+
+                    /**
+                     * 判断参数 AudienceDrivenTranscode 是否已赋值
+                     * @return AudienceDrivenTranscode 是否已赋值
+                     * 
+                     */
+                    bool AudienceDrivenTranscodeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Threshold of the number of viewers for on-demand transcoding.</p>
+                     * @return AudienceThreshold <p>Threshold of the number of viewers for on-demand transcoding.</p>
+                     * 
+                     */
+                    int64_t GetAudienceThreshold() const;
+
+                    /**
+                     * 设置<p>Threshold of the number of viewers for on-demand transcoding.</p>
+                     * @param _audienceThreshold <p>Threshold of the number of viewers for on-demand transcoding.</p>
+                     * 
+                     */
+                    void SetAudienceThreshold(const int64_t& _audienceThreshold);
+
+                    /**
+                     * 判断参数 AudienceThreshold 是否已赋值
+                     * @return AudienceThreshold 是否已赋值
+                     * 
+                     */
+                    bool AudienceThresholdHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Codec: h264/h265/origin. Default value: h264.
-
-origin: keep the original codec.
+                     * <p>Video codec: h264/h265/origin. Default value: h264.</p><p>origin: Keep the original codec.</p>
                      */
                     std::string m_vcodec;
                     bool m_vcodecHasBeenSet;
 
                     /**
-                     * Video bitrate. Value range: 0–8,000 Kbps.
-If the value is 0, the original bitrate will be retained.
-Note: transcoding templates require a unique bitrate. The final saved bitrate may differ from the input bitrate.
+                     * <p>Video bitrate. Value range: 0kbps - 8000kbps.<br>0 means keeping the original bitrate.<br>Note: Transcoding templates require a unique bitrate, so the final saved bitrate may differ from the input bitrate.</p>
                      */
                     int64_t m_videoBitrate;
                     bool m_videoBitrateHasBeenSet;
 
                     /**
-                     * Audio codec: aac. Default value: aac.
-Note: This parameter will not take effect for now and will be supported soon.
+                     * <p>Audio coding. Default value: Auto.</p>
                      */
                     std::string m_acodec;
                     bool m_acodecHasBeenSet;
 
                     /**
-                     * Audio bitrate. Value range: 0–500 Kbps.
-0 by default.
+                     * <p>Audio bitrate. Value range: 0kbps - 500kbps.<br>Default value: 0.</p>
                      */
                     int64_t m_audioBitrate;
                     bool m_audioBitrateHasBeenSet;
 
                     /**
-                     * Width. Default value: 0.
-Value range: [0-3,000].
-The value must be a multiple of 2. The original width is 0.
+                     * <p>Width. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original width.</p>
                      */
                     int64_t m_width;
                     bool m_widthHasBeenSet;
 
                     /**
-                     * Height. Default value: 0.
-Value range: [0-3,000].
-The value must be a multiple of 2. The original width is 0.
+                     * <p>Height. Default value: 0.<br>Value range: [0-3000].<br>The value must be a multiple of 2. 0 means the original height.</p>
                      */
                     int64_t m_height;
                     bool m_heightHasBeenSet;
 
                     /**
-                     * Frame rate. Default value: 0.
-Range: 0-60 Fps.
+                     * <p>Frame rate. Default value: 0.<br>Range: 0-60fps</p>
                      */
                     int64_t m_fps;
                     bool m_fpsHasBeenSet;
 
                     /**
-                     * Keyframe interval, unit: second.
-Original interval by default
-Range: 2-6
+                     * <p>Keyframe interval, in seconds.<br>Default value: original interval.<br>Range: 2-6.</p>
                      */
                     int64_t m_gop;
                     bool m_gopHasBeenSet;
 
                     /**
-                     * Rotation angle. Default value: 0.
-Value range: 0, 90, 180, 270
+                     * <p>Rotation angle. Default value: 0.<br>Valid values: 0, 90, 180, and 270.</p>
                      */
                     int64_t m_rotate;
                     bool m_rotateHasBeenSet;
 
                     /**
-                     * Encoding quality:
-baseline/main/high. Default value: baseline.
+                     * <p>Encoding quality:<br>baseline/main/high. Default value: baseline.</p>
                      */
                     std::string m_profile;
                     bool m_profileHasBeenSet;
 
                     /**
-                     * Whether to use the original bitrate when the set bitrate is larger than the original bitrate.
-0: no, 1: yes
-Default value: 0.
+                     * <p>Whether to use the original bitrate when the specified bitrate &gt; the original bitrate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
                      */
                     int64_t m_bitrateToOrig;
                     bool m_bitrateToOrigHasBeenSet;
 
                     /**
-                     * Whether to use the original height when the set height is higher than the original height.
-0: no, 1: yes
-Default value: 0.
+                     * <p>Whether to use the original height when the specified height &gt; the original height.<br>0: No; 1: Yes.<br>Default value: 0.</p>
                      */
                     int64_t m_heightToOrig;
                     bool m_heightToOrigHasBeenSet;
 
                     /**
-                     * Whether to use the original frame rate when the set frame rate is larger than the original frame rate.
-0: no, 1: yes
-Default value: 0.
+                     * <p>Whether to use the original frame rate when the specified frame rate &gt; the original frame rate.<br>0: No; 1: Yes.<br>Default value: 0.</p>
                      */
                     int64_t m_fpsToOrig;
                     bool m_fpsToOrigHasBeenSet;
 
                     /**
-                     * Whether to keep the video. 0: no; 1: yes.
+                     * <p>Whether to keep the video. 0: No; 1: Yes.</p>
                      */
                     int64_t m_needVideo;
                     bool m_needVideoHasBeenSet;
 
                     /**
-                     * Whether to keep the audio. 0: no; 1: yes.
+                     * <p>Whether to keep the audio. 0: No; 1: Yes.</p>
                      */
                     int64_t m_needAudio;
                     bool m_needAudioHasBeenSet;
 
                     /**
-                     * Template ID.
+                     * <p>Template ID.</p>
                      */
                     int64_t m_templateId;
                     bool m_templateIdHasBeenSet;
 
                     /**
-                     * Template name.
+                     * <p>Template name.</p>
                      */
                     std::string m_templateName;
                     bool m_templateNameHasBeenSet;
 
                     /**
-                     * Template description.
+                     * <p>Template description.</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * Whether it is a top speed codec template. 0: no, 1: yes. Default value: 0.
+                     * <p>Whether it is a TSC template. 0: No; 1: Yes. Default value: 0.</p>
                      */
                     int64_t m_aiTransCode;
                     bool m_aiTransCodeHasBeenSet;
 
                     /**
-                     * Bitrate compression ratio of top speed code video.
-Target bitrate of top speed code = VideoBitrate * (1-AdaptBitratePercent)
-
-Value range: 0.0-0.5.
+                     * <p>TSC video bitrate compression ratio.<br>TSC target bitrate = VideoBitrate * (1-AdaptBitratePercent)</p><p>Value range: 0.0 to 0.5</p>
                      */
                     double m_adaptBitratePercent;
                     bool m_adaptBitratePercentHasBeenSet;
 
                     /**
-                     * Whether to take the shorter side as height. 0: no, 1: yes. Default value: 0.
-Note: this field may return `null`, indicating that no valid value is obtained.
+                     * <p>Whether to use the short side as the height. 0: No; 1: Yes. Default value: 0.</p>
                      */
                     int64_t m_shortEdgeAsHeight;
                     bool m_shortEdgeAsHeightHasBeenSet;
 
                     /**
-                     * The DRM encryption type. Valid values: fairplay, normalaes, widevine.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * <p>DRM encryption type. Valid values: fairplay, normalaes, and widevine.</p>
                      */
                     std::string m_dRMType;
                     bool m_dRMTypeHasBeenSet;
 
                     /**
-                     * The tracks to encrypt. Valid values: AUDIO, SD, HD, UHD1, UHD2. Separate multiple tracks with “|”. You can choose only one video track (SD, HD, UHD1, or UHD2).
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * <p>DRM encryption items, separated by |. Valid values: AUDIO, SD, HD, UHD1, and UHD2. The last four values form a group, and only one of them can be selected.</p>
                      */
                     std::string m_dRMTracks;
                     bool m_dRMTracksHasBeenSet;
+
+                    /**
+                     * <p>Whether to create adaptive bitrate. Default value: 0.<br>0: No.<br>1: Yes.</p>
+                     */
+                    int64_t m_isAdaptiveBitRate;
+                    bool m_isAdaptiveBitRateHasBeenSet;
+
+                    /**
+                     * <p>Adaptive bitrate, sub-transcoding template information. This parameter is valid only when IsAdaptiveBitRate is 1.</p>
+                     */
+                    std::vector<ChildTemplateInfo> m_adaptiveChildren;
+                    bool m_adaptiveChildrenHasBeenSet;
+
+                    /**
+                     * <p>Whether to transcode on demand. 0: No; 1: Yes.</p>
+                     */
+                    int64_t m_audienceDrivenTranscode;
+                    bool m_audienceDrivenTranscodeHasBeenSet;
+
+                    /**
+                     * <p>Threshold of the number of viewers for on-demand transcoding.</p>
+                     */
+                    int64_t m_audienceThreshold;
+                    bool m_audienceThresholdHasBeenSet;
 
                 };
             }
