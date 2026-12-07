@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Incremental migration of origin address prefix configuration.
+                * Incremental migration origin server address prefix configuration.
                 */
                 class IncrementalMigrationOriginPrefixConfig : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Origin address prefix: If you fill in `test/`, the origin-pull address will be `http(s)://<origin domain>/test/<file name>`.
-                     * @return Prefix Origin address prefix: If you fill in `test/`, the origin-pull address will be `http(s)://<origin domain>/test/<file name>`.
+                     * 获取Prefix of the origin server address. For example, if you fill in `test/`, the back-to-source address will be `http(s)://<back-to-source domain name>/test/<file name>`.
+                     * @return Prefix Prefix of the origin server address. For example, if you fill in `test/`, the back-to-source address will be `http(s)://<back-to-source domain name>/test/<file name>`.
                      * 
                      */
                     std::string GetPrefix() const;
 
                     /**
-                     * 设置Origin address prefix: If you fill in `test/`, the origin-pull address will be `http(s)://<origin domain>/test/<file name>`.
-                     * @param _prefix Origin address prefix: If you fill in `test/`, the origin-pull address will be `http(s)://<origin domain>/test/<file name>`.
+                     * 设置Prefix of the origin server address. For example, if you fill in `test/`, the back-to-source address will be `http(s)://<back-to-source domain name>/test/<file name>`.
+                     * @param _prefix Prefix of the origin server address. For example, if you fill in `test/`, the back-to-source address will be `http(s)://<back-to-source domain name>/test/<file name>`.
                      * 
                      */
                     void SetPrefix(const std::string& _prefix);
@@ -70,7 +70,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Origin address prefix: If you fill in `test/`, the origin-pull address will be `http(s)://<origin domain>/test/<file name>`.
+                     * Prefix of the origin server address. For example, if you fill in `test/`, the back-to-source address will be `http(s)://<back-to-source domain name>/test/<file name>`.
                      */
                     std::string m_prefix;
                     bool m_prefixHasBeenSet;

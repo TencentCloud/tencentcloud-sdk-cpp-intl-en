@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Incremental migration of origin fixed file path configuration.
+                * Incremental migration origin server fixed file path configuration.
                 */
                 class IncrementalMigrationOriginFixedFileConfig : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Fixed file path: If you fill in `example/test.png`, the origin-pull address will be: `http(s)://<origin domain>/example/test.png`.
-                     * @return FixedFilePath Fixed file path: If you fill in `example/test.png`, the origin-pull address will be: `http(s)://<origin domain>/example/test.png`.
+                     * 获取Fixed file path. For example, if you fill in `example/test.png`, the back-to-source address will be `http(s)://<back-to-source domain name>/example/test.png`.
+                     * @return FixedFilePath Fixed file path. For example, if you fill in `example/test.png`, the back-to-source address will be `http(s)://<back-to-source domain name>/example/test.png`.
                      * 
                      */
                     std::string GetFixedFilePath() const;
 
                     /**
-                     * 设置Fixed file path: If you fill in `example/test.png`, the origin-pull address will be: `http(s)://<origin domain>/example/test.png`.
-                     * @param _fixedFilePath Fixed file path: If you fill in `example/test.png`, the origin-pull address will be: `http(s)://<origin domain>/example/test.png`.
+                     * 设置Fixed file path. For example, if you fill in `example/test.png`, the back-to-source address will be `http(s)://<back-to-source domain name>/example/test.png`.
+                     * @param _fixedFilePath Fixed file path. For example, if you fill in `example/test.png`, the back-to-source address will be `http(s)://<back-to-source domain name>/example/test.png`.
                      * 
                      */
                     void SetFixedFilePath(const std::string& _fixedFilePath);
@@ -70,7 +70,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Fixed file path: If you fill in `example/test.png`, the origin-pull address will be: `http(s)://<origin domain>/example/test.png`.
+                     * Fixed file path. For example, if you fill in `example/test.png`, the back-to-source address will be `http(s)://<back-to-source domain name>/example/test.png`.
                      */
                     std::string m_fixedFilePath;
                     bool m_fixedFilePathHasBeenSet;

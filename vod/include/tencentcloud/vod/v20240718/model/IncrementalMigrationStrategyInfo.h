@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Incremental migration strategy information.
+                * Incremental migration policy information.
                 */
                 class IncrementalMigrationStrategyInfo : public AbstractModel
                 {
@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取The ID of the incremental migration strategy.
-                     * @return StrategyId The ID of the incremental migration strategy.
+                     * 获取Policy ID.
+                     * @return StrategyId Policy ID.
                      * 
                      */
                     std::string GetStrategyId() const;
 
                     /**
-                     * 设置The ID of the incremental migration strategy.
-                     * @param _strategyId The ID of the incremental migration strategy.
+                     * 设置Policy ID.
+                     * @param _strategyId Policy ID.
                      * 
                      */
                     void SetStrategyId(const std::string& _strategyId);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool StrategyIdHasBeenSet() const;
 
                     /**
-                     * 获取The name of the incremental migration strategy.
-                     * @return StrategyName The name of the incremental migration strategy.
+                     * 获取Policy name.
+                     * @return StrategyName Policy name.
                      * 
                      */
                     std::string GetStrategyName() const;
 
                     /**
-                     * 设置The name of the incremental migration strategy.
-                     * @param _strategyName The name of the incremental migration strategy.
+                     * 设置Policy name.
+                     * @param _strategyName Policy name.
                      * 
                      */
                     void SetStrategyName(const std::string& _strategyName);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool StrategyNameHasBeenSet() const;
 
                     /**
-                     * 获取<b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-                     * @return SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+                     * 获取<b>Application ID of the on-demand video Pro Edition with policy enforcement.</b>
+                     * @return SubAppId <b>Application ID of the on-demand video Pro Edition with policy enforcement.</b>
                      * 
                      */
                     uint64_t GetSubAppId() const;
 
                     /**
-                     * 设置<b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-                     * @param _subAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+                     * 设置<b>Application ID of the on-demand video Pro Edition with policy enforcement.</b>
+                     * @param _subAppId <b>Application ID of the on-demand video Pro Edition with policy enforcement.</b>
                      * 
                      */
                     void SetSubAppId(const uint64_t& _subAppId);
@@ -111,15 +111,15 @@ namespace TencentCloud
                     bool SubAppIdHasBeenSet() const;
 
                     /**
-                     * 获取The bucket ID where the strategy takes effect.
-                     * @return BucketId The bucket ID where the strategy takes effect.
+                     * 获取Bucket ID for policy enforcement.
+                     * @return BucketId Bucket ID for policy enforcement.
                      * 
                      */
                     std::string GetBucketId() const;
 
                     /**
-                     * 设置The bucket ID where the strategy takes effect.
-                     * @param _bucketId The bucket ID where the strategy takes effect.
+                     * 设置Bucket ID for policy enforcement.
+                     * @param _bucketId Bucket ID for policy enforcement.
                      * 
                      */
                     void SetBucketId(const std::string& _bucketId);
@@ -132,15 +132,15 @@ namespace TencentCloud
                     bool BucketIdHasBeenSet() const;
 
                     /**
-                     * 获取Source type.
-                     * @return OriginType Source type.
+                     * 获取Origin server type. Valid values: <li>HTTP: HTTP origin.</li>
+                     * @return OriginType Origin server type. Valid values: <li>HTTP: HTTP origin.</li>
                      * 
                      */
                     std::string GetOriginType() const;
 
                     /**
-                     * 设置Source type.
-                     * @param _originType Source type.
+                     * 设置Origin server type. Valid values: <li>HTTP: HTTP origin.</li>
+                     * @param _originType Origin server type. Valid values: <li>HTTP: HTTP origin.</li>
                      * 
                      */
                     void SetOriginType(const std::string& _originType);
@@ -153,15 +153,15 @@ namespace TencentCloud
                     bool OriginTypeHasBeenSet() const;
 
                     /**
-                     * 获取Incremental migration HTTP origin source configuration.
-                     * @return HttpOriginConfig Incremental migration HTTP origin source configuration.
+                     * 获取Origin server configuration.
+                     * @return HttpOriginConfig Origin server configuration.
                      * 
                      */
                     IncrementalMigrationHttpOriginConfig GetHttpOriginConfig() const;
 
                     /**
-                     * 设置Incremental migration HTTP origin source configuration.
-                     * @param _httpOriginConfig Incremental migration HTTP origin source configuration.
+                     * 设置Origin server configuration.
+                     * @param _httpOriginConfig Origin server configuration.
                      * 
                      */
                     void SetHttpOriginConfig(const IncrementalMigrationHttpOriginConfig& _httpOriginConfig);
@@ -176,37 +176,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * The ID of the incremental migration strategy.
+                     * Policy ID.
                      */
                     std::string m_strategyId;
                     bool m_strategyIdHasBeenSet;
 
                     /**
-                     * The name of the incremental migration strategy.
+                     * Policy name.
                      */
                     std::string m_strategyName;
                     bool m_strategyNameHasBeenSet;
 
                     /**
-                     * <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+                     * <b>Application ID of the on-demand video Pro Edition with policy enforcement.</b>
                      */
                     uint64_t m_subAppId;
                     bool m_subAppIdHasBeenSet;
 
                     /**
-                     * The bucket ID where the strategy takes effect.
+                     * Bucket ID for policy enforcement.
                      */
                     std::string m_bucketId;
                     bool m_bucketIdHasBeenSet;
 
                     /**
-                     * Source type.
+                     * Origin server type. Valid values: <li>HTTP: HTTP origin.</li>
                      */
                     std::string m_originType;
                     bool m_originTypeHasBeenSet;
 
                     /**
-                     * Incremental migration HTTP origin source configuration.
+                     * Origin server configuration.
                      */
                     IncrementalMigrationHttpOriginConfig m_httpOriginConfig;
                     bool m_httpOriginConfigHasBeenSet;

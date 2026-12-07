@@ -37,7 +37,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Incremental migration source information.
+                * Incremental migration origin server information.
                 */
                 class IncrementalMigrationHttpOriginInfo : public AbstractModel
                 {
@@ -49,15 +49,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Incremental migration source address information.
-                     * @return EndpointInfo Incremental migration source address information.
+                     * 获取Incremental migration origin server address info.
+                     * @return EndpointInfo Incremental migration origin server address info.
                      * 
                      */
                     IncrementalMigrationHttpEndpointInfo GetEndpointInfo() const;
 
                     /**
-                     * 设置Incremental migration source address information.
-                     * @param _endpointInfo Incremental migration source address information.
+                     * 设置Incremental migration origin server address info.
+                     * @param _endpointInfo Incremental migration origin server address info.
                      * 
                      */
                     void SetEndpointInfo(const IncrementalMigrationHttpEndpointInfo& _endpointInfo);
@@ -70,15 +70,15 @@ namespace TencentCloud
                     bool EndpointInfoHasBeenSet() const;
 
                     /**
-                     * 获取Incremental migration source file information.
-                     * @return FileInfo Incremental migration source file information.
+                     * 获取Incremental migration origin server file info.
+                     * @return FileInfo Incremental migration origin server file info.
                      * 
                      */
                     IncrementalMigrationOriginFileInfo GetFileInfo() const;
 
                     /**
-                     * 设置Incremental migration source file information.
-                     * @param _fileInfo Incremental migration source file information.
+                     * 设置Incremental migration origin server file info.
+                     * @param _fileInfo Incremental migration origin server file info.
                      * 
                      */
                     void SetFileInfo(const IncrementalMigrationOriginFileInfo& _fileInfo);
@@ -93,13 +93,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Incremental migration source address information.
+                     * Incremental migration origin server address info.
                      */
                     IncrementalMigrationHttpEndpointInfo m_endpointInfo;
                     bool m_endpointInfoHasBeenSet;
 
                     /**
-                     * Incremental migration source file information.
+                     * Incremental migration origin server file info.
                      */
                     IncrementalMigrationOriginFileInfo m_fileInfo;
                     bool m_fileInfoHasBeenSet;

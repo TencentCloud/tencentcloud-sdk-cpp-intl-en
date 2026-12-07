@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>AZ ID. For more information, see https://document.capi.woa.com/document/api/1605/76892.</p>
-                     * @return ZoneId <p>AZ ID. For more information, see https://document.capi.woa.com/document/api/1605/76892.</p>
+                     * 获取<p>AZ Id. You can query relevant information through the <a href="https://www.tencentcloud.com/document/product/1596/77929?from_cn_redirect=1">list of AZs</a>.</p>
+                     * @return ZoneId <p>AZ Id. You can query relevant information through the <a href="https://www.tencentcloud.com/document/product/1596/77929?from_cn_redirect=1">list of AZs</a>.</p>
                      * 
                      */
                     int64_t GetZoneId() const;
 
                     /**
-                     * 设置<p>AZ ID. For more information, see https://document.capi.woa.com/document/api/1605/76892.</p>
-                     * @param _zoneId <p>AZ ID. For more information, see https://document.capi.woa.com/document/api/1605/76892.</p>
+                     * 设置<p>AZ Id. You can query relevant information through the <a href="https://www.tencentcloud.com/document/product/1596/77929?from_cn_redirect=1">list of AZs</a>.</p>
+                     * @param _zoneId <p>AZ Id. You can query relevant information through the <a href="https://www.tencentcloud.com/document/product/1596/77929?from_cn_redirect=1">list of AZs</a>.</p>
                      * 
                      */
                     void SetZoneId(const int64_t& _zoneId);
@@ -210,10 +210,31 @@ namespace TencentCloud
                      */
                     bool ComputeResourceIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>EMR resource node type</p><p>Valid values:</p><ul><li>common: common node</li><li>native: native node</li></ul>
+                     * @return NativeNodeType <p>EMR resource node type</p><p>Valid values:</p><ul><li>common: common node</li><li>native: native node</li></ul>
+                     * 
+                     */
+                    std::string GetNativeNodeType() const;
+
+                    /**
+                     * 设置<p>EMR resource node type</p><p>Valid values:</p><ul><li>common: common node</li><li>native: native node</li></ul>
+                     * @param _nativeNodeType <p>EMR resource node type</p><p>Valid values:</p><ul><li>common: common node</li><li>native: native node</li></ul>
+                     * 
+                     */
+                    void SetNativeNodeType(const std::string& _nativeNodeType);
+
+                    /**
+                     * 判断参数 NativeNodeType 是否已赋值
+                     * @return NativeNodeType 是否已赋值
+                     * 
+                     */
+                    bool NativeNodeTypeHasBeenSet() const;
+
                 private:
 
                     /**
-                     * <p>AZ ID. For more information, see https://document.capi.woa.com/document/api/1605/76892.</p>
+                     * <p>AZ Id. You can query relevant information through the <a href="https://www.tencentcloud.com/document/product/1596/77929?from_cn_redirect=1">list of AZs</a>.</p>
                      */
                     int64_t m_zoneId;
                     bool m_zoneIdHasBeenSet;
@@ -259,6 +280,12 @@ namespace TencentCloud
                      */
                     std::string m_computeResourceId;
                     bool m_computeResourceIdHasBeenSet;
+
+                    /**
+                     * <p>EMR resource node type</p><p>Valid values:</p><ul><li>common: common node</li><li>native: native node</li></ul>
+                     */
+                    std::string m_nativeNodeType;
+                    bool m_nativeNodeTypeHasBeenSet;
 
                 };
             }

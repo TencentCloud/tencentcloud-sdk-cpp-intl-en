@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-                     * @return SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+                     * 获取<b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+                     * @return SubAppId <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
                      * 
                      */
                     uint64_t GetSubAppId() const;
 
                     /**
-                     * 设置<b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-                     * @param _subAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+                     * 设置<b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+                     * @param _subAppId <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
                      * 
                      */
                     void SetSubAppId(const uint64_t& _subAppId);
@@ -64,15 +64,19 @@ namespace TencentCloud
                     bool SubAppIdHasBeenSet() const;
 
                     /**
-                     * 获取Storage region, which must be a region supported by the system. All storage regions and the regions where storage buckets have already been enabled can be queried using the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/46542) API.
-                     * @return StorageRegion Storage region, which must be a region supported by the system. All storage regions and the regions where storage buckets have already been enabled can be queried using the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/46542) API.
+                     * 获取Storage region must be a region supported by the system.
+You can query ALL storage regions and regions of the storage bucket that have already been enabled via the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/72480?from_cn_redirect=1) API.
+                     * @return StorageRegion Storage region must be a region supported by the system.
+You can query ALL storage regions and regions of the storage bucket that have already been enabled via the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/72480?from_cn_redirect=1) API.
                      * 
                      */
                     std::string GetStorageRegion() const;
 
                     /**
-                     * 设置Storage region, which must be a region supported by the system. All storage regions and the regions where storage buckets have already been enabled can be queried using the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/46542) API.
-                     * @param _storageRegion Storage region, which must be a region supported by the system. All storage regions and the regions where storage buckets have already been enabled can be queried using the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/46542) API.
+                     * 设置Storage region must be a region supported by the system.
+You can query ALL storage regions and regions of the storage bucket that have already been enabled via the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/72480?from_cn_redirect=1) API.
+                     * @param _storageRegion Storage region must be a region supported by the system.
+You can query ALL storage regions and regions of the storage bucket that have already been enabled via the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/72480?from_cn_redirect=1) API.
                      * 
                      */
                     void SetStorageRegion(const std::string& _storageRegion);
@@ -85,27 +89,27 @@ namespace TencentCloud
                     bool StorageRegionHasBeenSet() const;
 
                     /**
-                     * 获取The name of the storage.
-<li>Only lowercase English letters, numbers, hyphens "-", and their combinations are supported.</li>
-<li>The storage name cannot start or end with a "-".</li>
-<li>The maximum length of the storage name is 64 characters.</li>
-                     * @return StorageName The name of the storage.
-<li>Only lowercase English letters, numbers, hyphens "-", and their combinations are supported.</li>
-<li>The storage name cannot start or end with a "-".</li>
-<li>The maximum length of the storage name is 64 characters.</li>
+                     * 获取Storage name.
+<li>Only lowercase letters, digits, hyphens "-" and their combinations are supported;</li>
+<li>Storage naming cannot begin or end with "-".</li>
+<li>The maximum length of a storage name is 64 characters.</li>
+                     * @return StorageName Storage name.
+<li>Only lowercase letters, digits, hyphens "-" and their combinations are supported;</li>
+<li>Storage naming cannot begin or end with "-".</li>
+<li>The maximum length of a storage name is 64 characters.</li>
                      * 
                      */
                     std::string GetStorageName() const;
 
                     /**
-                     * 设置The name of the storage.
-<li>Only lowercase English letters, numbers, hyphens "-", and their combinations are supported.</li>
-<li>The storage name cannot start or end with a "-".</li>
-<li>The maximum length of the storage name is 64 characters.</li>
-                     * @param _storageName The name of the storage.
-<li>Only lowercase English letters, numbers, hyphens "-", and their combinations are supported.</li>
-<li>The storage name cannot start or end with a "-".</li>
-<li>The maximum length of the storage name is 64 characters.</li>
+                     * 设置Storage name.
+<li>Only lowercase letters, digits, hyphens "-" and their combinations are supported;</li>
+<li>Storage naming cannot begin or end with "-".</li>
+<li>The maximum length of a storage name is 64 characters.</li>
+                     * @param _storageName Storage name.
+<li>Only lowercase letters, digits, hyphens "-" and their combinations are supported;</li>
+<li>Storage naming cannot begin or end with "-".</li>
+<li>The maximum length of a storage name is 64 characters.</li>
                      * 
                      */
                     void SetStorageName(const std::string& _storageName);
@@ -120,22 +124,23 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+                     * <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
                      */
                     uint64_t m_subAppId;
                     bool m_subAppIdHasBeenSet;
 
                     /**
-                     * Storage region, which must be a region supported by the system. All storage regions and the regions where storage buckets have already been enabled can be queried using the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/46542) API.
+                     * Storage region must be a region supported by the system.
+You can query ALL storage regions and regions of the storage bucket that have already been enabled via the [DescribeStorageRegions](https://www.tencentcloud.com/document/product/266/72480?from_cn_redirect=1) API.
                      */
                     std::string m_storageRegion;
                     bool m_storageRegionHasBeenSet;
 
                     /**
-                     * The name of the storage.
-<li>Only lowercase English letters, numbers, hyphens "-", and their combinations are supported.</li>
-<li>The storage name cannot start or end with a "-".</li>
-<li>The maximum length of the storage name is 64 characters.</li>
+                     * Storage name.
+<li>Only lowercase letters, digits, hyphens "-" and their combinations are supported;</li>
+<li>Storage naming cannot begin or end with "-".</li>
+<li>The maximum length of a storage name is 64 characters.</li>
                      */
                     std::string m_storageName;
                     bool m_storageNameHasBeenSet;

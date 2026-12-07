@@ -48,27 +48,27 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取HTTP Header Passthrough Mode. Values valid:
-<li>FOLLOW_ALL: Pass through all header information;<\li>
-<li>FOLLOW_PART: Pass through partial header information;<\li>
-<li>IGNORE_PART: Ignore partial header information.<\li>
-                     * @return HeaderFollowMode HTTP Header Passthrough Mode. Values valid:
-<li>FOLLOW_ALL: Pass through all header information;<\li>
-<li>FOLLOW_PART: Pass through partial header information;<\li>
-<li>IGNORE_PART: Ignore partial header information.<\li>
+                     * 获取Http Header passthrough mode. Valid values:
+<li>FOLLOW_ALL: Pass through ALL header information.</li>
+<li>FOLLOW_PART: Pass through partial header info;</li>
+<li>IGNORE_PART: Ignore partial header information.</li> Parameter required.
+                     * @return HeaderFollowMode Http Header passthrough mode. Valid values:
+<li>FOLLOW_ALL: Pass through ALL header information.</li>
+<li>FOLLOW_PART: Pass through partial header info;</li>
+<li>IGNORE_PART: Ignore partial header information.</li> Parameter required.
                      * 
                      */
                     std::string GetHeaderFollowMode() const;
 
                     /**
-                     * 设置HTTP Header Passthrough Mode. Values valid:
-<li>FOLLOW_ALL: Pass through all header information;<\li>
-<li>FOLLOW_PART: Pass through partial header information;<\li>
-<li>IGNORE_PART: Ignore partial header information.<\li>
-                     * @param _headerFollowMode HTTP Header Passthrough Mode. Values valid:
-<li>FOLLOW_ALL: Pass through all header information;<\li>
-<li>FOLLOW_PART: Pass through partial header information;<\li>
-<li>IGNORE_PART: Ignore partial header information.<\li>
+                     * 设置Http Header passthrough mode. Valid values:
+<li>FOLLOW_ALL: Pass through ALL header information.</li>
+<li>FOLLOW_PART: Pass through partial header info;</li>
+<li>IGNORE_PART: Ignore partial header information.</li> Parameter required.
+                     * @param _headerFollowMode Http Header passthrough mode. Valid values:
+<li>FOLLOW_ALL: Pass through ALL header information.</li>
+<li>FOLLOW_PART: Pass through partial header info;</li>
+<li>IGNORE_PART: Ignore partial header information.</li> Parameter required.
                      * 
                      */
                     void SetHeaderFollowMode(const std::string& _headerFollowMode);
@@ -81,15 +81,15 @@ namespace TencentCloud
                     bool HeaderFollowModeHasBeenSet() const;
 
                     /**
-                     * 获取Header Key Set for Passthrough. This field is required only when the HeaderFollowMode is set to `FOLLOW_PART`.
-                     * @return FollowHttpHeaderKeySet Header Key Set for Passthrough. This field is required only when the HeaderFollowMode is set to `FOLLOW_PART`.
+                     * 获取Header Key collection to be passed through. Padding is required only when HeaderFollowMode takes value `FOLLOW_PART`.
+                     * @return FollowHttpHeaderKeySet Header Key collection to be passed through. Padding is required only when HeaderFollowMode takes value `FOLLOW_PART`.
                      * 
                      */
                     std::vector<std::string> GetFollowHttpHeaderKeySet() const;
 
                     /**
-                     * 设置Header Key Set for Passthrough. This field is required only when the HeaderFollowMode is set to `FOLLOW_PART`.
-                     * @param _followHttpHeaderKeySet Header Key Set for Passthrough. This field is required only when the HeaderFollowMode is set to `FOLLOW_PART`.
+                     * 设置Header Key collection to be passed through. Padding is required only when HeaderFollowMode takes value `FOLLOW_PART`.
+                     * @param _followHttpHeaderKeySet Header Key collection to be passed through. Padding is required only when HeaderFollowMode takes value `FOLLOW_PART`.
                      * 
                      */
                     void SetFollowHttpHeaderKeySet(const std::vector<std::string>& _followHttpHeaderKeySet);
@@ -102,15 +102,15 @@ namespace TencentCloud
                     bool FollowHttpHeaderKeySetHasBeenSet() const;
 
                     /**
-                     * 获取Add Header Key-Value Pair Collection.
-                     * @return NewHttpHeaderSet Add Header Key-Value Pair Collection.
+                     * 获取Add new collection of key-value pairs for Header.
+                     * @return NewHttpHeaderSet Add new collection of key-value pairs for Header.
                      * 
                      */
                     std::vector<IncrementalMigrationHttpHeader> GetNewHttpHeaderSet() const;
 
                     /**
-                     * 设置Add Header Key-Value Pair Collection.
-                     * @param _newHttpHeaderSet Add Header Key-Value Pair Collection.
+                     * 设置Add new collection of key-value pairs for Header.
+                     * @param _newHttpHeaderSet Add new collection of key-value pairs for Header.
                      * 
                      */
                     void SetNewHttpHeaderSet(const std::vector<IncrementalMigrationHttpHeader>& _newHttpHeaderSet);
@@ -125,22 +125,22 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * HTTP Header Passthrough Mode. Values valid:
-<li>FOLLOW_ALL: Pass through all header information;<\li>
-<li>FOLLOW_PART: Pass through partial header information;<\li>
-<li>IGNORE_PART: Ignore partial header information.<\li>
+                     * Http Header passthrough mode. Valid values:
+<li>FOLLOW_ALL: Pass through ALL header information.</li>
+<li>FOLLOW_PART: Pass through partial header info;</li>
+<li>IGNORE_PART: Ignore partial header information.</li> Parameter required.
                      */
                     std::string m_headerFollowMode;
                     bool m_headerFollowModeHasBeenSet;
 
                     /**
-                     * Header Key Set for Passthrough. This field is required only when the HeaderFollowMode is set to `FOLLOW_PART`.
+                     * Header Key collection to be passed through. Padding is required only when HeaderFollowMode takes value `FOLLOW_PART`.
                      */
                     std::vector<std::string> m_followHttpHeaderKeySet;
                     bool m_followHttpHeaderKeySetHasBeenSet;
 
                     /**
-                     * Add Header Key-Value Pair Collection.
+                     * Add new collection of key-value pairs for Header.
                      */
                     std::vector<IncrementalMigrationHttpHeader> m_newHttpHeaderSet;
                     bool m_newHttpHeaderSetHasBeenSet;

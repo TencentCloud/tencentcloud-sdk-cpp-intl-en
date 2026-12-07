@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取HTTP header passthrough information.
-                     * @return HttpHeaderInfo HTTP header passthrough information.
+                     * 获取HTTP header transparent transmission info.
+                     * @return HttpHeaderInfo HTTP header transparent transmission info.
                      * 
                      */
                     IncrementalMigrationHttpHeaderInfo GetHttpHeaderInfo() const;
 
                     /**
-                     * 设置HTTP header passthrough information.
-                     * @param _httpHeaderInfo HTTP header passthrough information.
+                     * 设置HTTP header transparent transmission info.
+                     * @param _httpHeaderInfo HTTP header transparent transmission info.
                      * 
                      */
                     void SetHttpHeaderInfo(const IncrementalMigrationHttpHeaderInfo& _httpHeaderInfo);
@@ -69,27 +69,27 @@ namespace TencentCloud
                     bool HttpHeaderInfoHasBeenSet() const;
 
                     /**
-                     * 获取Back-to-source protocol. Valid values:
+                     * 获取Origin-pull protocol. Valid values:
 <li>HTTP: Force HTTP;</li>
 <li>HTTPS: Force HTTPS;</li>
-<li>FOLLOW: Follow the request protocol.</li>
-                     * @return Protocol Back-to-source protocol. Valid values:
+<li>FOLLOW: Follow request protocol.</li>If left blank, the default value is `FOLLOW`.
+                     * @return Protocol Origin-pull protocol. Valid values:
 <li>HTTP: Force HTTP;</li>
 <li>HTTPS: Force HTTPS;</li>
-<li>FOLLOW: Follow the request protocol.</li>
+<li>FOLLOW: Follow request protocol.</li>If left blank, the default value is `FOLLOW`.
                      * 
                      */
                     std::string GetProtocol() const;
 
                     /**
-                     * 设置Back-to-source protocol. Valid values:
+                     * 设置Origin-pull protocol. Valid values:
 <li>HTTP: Force HTTP;</li>
 <li>HTTPS: Force HTTPS;</li>
-<li>FOLLOW: Follow the request protocol.</li>
-                     * @param _protocol Back-to-source protocol. Valid values:
+<li>FOLLOW: Follow request protocol.</li>If left blank, the default value is `FOLLOW`.
+                     * @param _protocol Origin-pull protocol. Valid values:
 <li>HTTP: Force HTTP;</li>
 <li>HTTPS: Force HTTPS;</li>
-<li>FOLLOW: Follow the request protocol.</li>
+<li>FOLLOW: Follow request protocol.</li>If left blank, the default value is `FOLLOW`.
                      * 
                      */
                     void SetProtocol(const std::string& _protocol);
@@ -102,23 +102,23 @@ namespace TencentCloud
                     bool ProtocolHasBeenSet() const;
 
                     /**
-                     * 获取Query string passthrough mode. Valid values
-<li>FOLLOW: Fully passthrough;</li>
-<li>IGNORE: No passthrough at all.</li>
-                     * @return QueryStringFollowMode Query string passthrough mode. Valid values
-<li>FOLLOW: Fully passthrough;</li>
-<li>IGNORE: No passthrough at all.</li>
+                     * 获取Request parameter passthrough mode. Valid values:
+<li>FOLLOW: All passthrough;</li>
+<li>IGNORE: Ignore, no passthrough for all.</li> Default value `FOLLOW`.
+                     * @return QueryStringFollowMode Request parameter passthrough mode. Valid values:
+<li>FOLLOW: All passthrough;</li>
+<li>IGNORE: Ignore, no passthrough for all.</li> Default value `FOLLOW`.
                      * 
                      */
                     std::string GetQueryStringFollowMode() const;
 
                     /**
-                     * 设置Query string passthrough mode. Valid values
-<li>FOLLOW: Fully passthrough;</li>
-<li>IGNORE: No passthrough at all.</li>
-                     * @param _queryStringFollowMode Query string passthrough mode. Valid values
-<li>FOLLOW: Fully passthrough;</li>
-<li>IGNORE: No passthrough at all.</li>
+                     * 设置Request parameter passthrough mode. Valid values:
+<li>FOLLOW: All passthrough;</li>
+<li>IGNORE: Ignore, no passthrough for all.</li> Default value `FOLLOW`.
+                     * @param _queryStringFollowMode Request parameter passthrough mode. Valid values:
+<li>FOLLOW: All passthrough;</li>
+<li>IGNORE: Ignore, no passthrough for all.</li> Default value `FOLLOW`.
                      * 
                      */
                     void SetQueryStringFollowMode(const std::string& _queryStringFollowMode);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool QueryStringFollowModeHasBeenSet() const;
 
                     /**
-                     * 获取HTTP Code for redirection. Currently, only `301`, `302`, and `307` are supported. The default value is `302`.
-                     * @return HttpRedirectCode HTTP Code for redirection. Currently, only `301`, `302`, and `307` are supported. The default value is `302`.
+                     * 获取HTTP Code for redirection, currently only support `301`, `302` and `307`. Default value is `302`.
+                     * @return HttpRedirectCode HTTP Code for redirection, currently only support `301`, `302` and `307`. Default value is `302`.
                      * 
                      */
                     uint64_t GetHttpRedirectCode() const;
 
                     /**
-                     * 设置HTTP Code for redirection. Currently, only `301`, `302`, and `307` are supported. The default value is `302`.
-                     * @param _httpRedirectCode HTTP Code for redirection. Currently, only `301`, `302`, and `307` are supported. The default value is `302`.
+                     * 设置HTTP Code for redirection, currently only support `301`, `302` and `307`. Default value is `302`.
+                     * @param _httpRedirectCode HTTP Code for redirection, currently only support `301`, `302` and `307`. Default value is `302`.
                      * 
                      */
                     void SetHttpRedirectCode(const uint64_t& _httpRedirectCode);
@@ -153,22 +153,22 @@ namespace TencentCloud
 
                     /**
                      * 获取Origin server redirection follow mode. Valid values:
-<li>FOLLOW: Follow origin server redirection;</li>
-<li>IGNORE: Ignore origin server redirection.</li>
+<li>FOLLOW: Follow origin redirection;</li>
+<li>IGNORE: Ignore origin server redirection.</li> Default value `FOLLOW` follows origin server redirection, meaning when the origin server returns `3xx`, it will follow to the corresponding origin server to pull data by default.
                      * @return OriginRedirectionFollowMode Origin server redirection follow mode. Valid values:
-<li>FOLLOW: Follow origin server redirection;</li>
-<li>IGNORE: Ignore origin server redirection.</li>
+<li>FOLLOW: Follow origin redirection;</li>
+<li>IGNORE: Ignore origin server redirection.</li> Default value `FOLLOW` follows origin server redirection, meaning when the origin server returns `3xx`, it will follow to the corresponding origin server to pull data by default.
                      * 
                      */
                     std::string GetOriginRedirectionFollowMode() const;
 
                     /**
                      * 设置Origin server redirection follow mode. Valid values:
-<li>FOLLOW: Follow origin server redirection;</li>
-<li>IGNORE: Ignore origin server redirection.</li>
+<li>FOLLOW: Follow origin redirection;</li>
+<li>IGNORE: Ignore origin server redirection.</li> Default value `FOLLOW` follows origin server redirection, meaning when the origin server returns `3xx`, it will follow to the corresponding origin server to pull data by default.
                      * @param _originRedirectionFollowMode Origin server redirection follow mode. Valid values:
-<li>FOLLOW: Follow origin server redirection;</li>
-<li>IGNORE: Ignore origin server redirection.</li>
+<li>FOLLOW: Follow origin redirection;</li>
+<li>IGNORE: Ignore origin server redirection.</li> Default value `FOLLOW` follows origin server redirection, meaning when the origin server returns `3xx`, it will follow to the corresponding origin server to pull data by default.
                      * 
                      */
                     void SetOriginRedirectionFollowMode(const std::string& _originRedirectionFollowMode);
@@ -183,38 +183,38 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * HTTP header passthrough information.
+                     * HTTP header transparent transmission info.
                      */
                     IncrementalMigrationHttpHeaderInfo m_httpHeaderInfo;
                     bool m_httpHeaderInfoHasBeenSet;
 
                     /**
-                     * Back-to-source protocol. Valid values:
+                     * Origin-pull protocol. Valid values:
 <li>HTTP: Force HTTP;</li>
 <li>HTTPS: Force HTTPS;</li>
-<li>FOLLOW: Follow the request protocol.</li>
+<li>FOLLOW: Follow request protocol.</li>If left blank, the default value is `FOLLOW`.
                      */
                     std::string m_protocol;
                     bool m_protocolHasBeenSet;
 
                     /**
-                     * Query string passthrough mode. Valid values
-<li>FOLLOW: Fully passthrough;</li>
-<li>IGNORE: No passthrough at all.</li>
+                     * Request parameter passthrough mode. Valid values:
+<li>FOLLOW: All passthrough;</li>
+<li>IGNORE: Ignore, no passthrough for all.</li> Default value `FOLLOW`.
                      */
                     std::string m_queryStringFollowMode;
                     bool m_queryStringFollowModeHasBeenSet;
 
                     /**
-                     * HTTP Code for redirection. Currently, only `301`, `302`, and `307` are supported. The default value is `302`.
+                     * HTTP Code for redirection, currently only support `301`, `302` and `307`. Default value is `302`.
                      */
                     uint64_t m_httpRedirectCode;
                     bool m_httpRedirectCodeHasBeenSet;
 
                     /**
                      * Origin server redirection follow mode. Valid values:
-<li>FOLLOW: Follow origin server redirection;</li>
-<li>IGNORE: Ignore origin server redirection.</li>
+<li>FOLLOW: Follow origin redirection;</li>
+<li>IGNORE: Ignore origin server redirection.</li> Default value `FOLLOW` follows origin server redirection, meaning when the origin server returns `3xx`, it will follow to the corresponding origin server to pull data by default.
                      */
                     std::string m_originRedirectionFollowMode;
                     bool m_originRedirectionFollowModeHasBeenSet;

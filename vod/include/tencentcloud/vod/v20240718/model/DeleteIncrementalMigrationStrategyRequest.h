@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-                     * @return SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+                     * 获取<b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+                     * @return SubAppId <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
                      * 
                      */
                     uint64_t GetSubAppId() const;
 
                     /**
-                     * 设置<b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-                     * @param _subAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+                     * 设置<b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+                     * @param _subAppId <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
                      * 
                      */
                     void SetSubAppId(const uint64_t& _subAppId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool SubAppIdHasBeenSet() const;
 
                     /**
-                     * 获取The bucket ID where the strategy takes effect.
-                     * @return BucketId The bucket ID where the strategy takes effect.
+                     * 获取Bucket ID for policy enforcement.
+                     * @return BucketId Bucket ID for policy enforcement.
                      * 
                      */
                     std::string GetBucketId() const;
 
                     /**
-                     * 设置The bucket ID where the strategy takes effect.
-                     * @param _bucketId The bucket ID where the strategy takes effect.
+                     * 设置Bucket ID for policy enforcement.
+                     * @param _bucketId Bucket ID for policy enforcement.
                      * 
                      */
                     void SetBucketId(const std::string& _bucketId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool BucketIdHasBeenSet() const;
 
                     /**
-                     * 获取The ID of the incremental migration strategy.
-                     * @return StrategyId The ID of the incremental migration strategy.
+                     * 获取Incremental migration policy ID.
+                     * @return StrategyId Incremental migration policy ID.
                      * 
                      */
                     std::string GetStrategyId() const;
 
                     /**
-                     * 设置The ID of the incremental migration strategy.
-                     * @param _strategyId The ID of the incremental migration strategy.
+                     * 设置Incremental migration policy ID.
+                     * @param _strategyId Incremental migration policy ID.
                      * 
                      */
                     void SetStrategyId(const std::string& _strategyId);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+                     * <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
                      */
                     uint64_t m_subAppId;
                     bool m_subAppIdHasBeenSet;
 
                     /**
-                     * The bucket ID where the strategy takes effect.
+                     * Bucket ID for policy enforcement.
                      */
                     std::string m_bucketId;
                     bool m_bucketIdHasBeenSet;
 
                     /**
-                     * The ID of the incremental migration strategy.
+                     * Incremental migration policy ID.
                      */
                     std::string m_strategyId;
                     bool m_strategyIdHasBeenSet;

@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Credentials.
-                     * @return Credentials Credentials.
+                     * 获取<p>Temporary access credentials.</p>
+                     * @return Credentials <p>Temporary access credentials.</p>
                      * 
                      */
                     Credentials GetCredentials() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Credentials.
+                     * <p>Temporary access credentials.</p>
                      */
                     Credentials m_credentials;
                     bool m_credentialsHasBeenSet;

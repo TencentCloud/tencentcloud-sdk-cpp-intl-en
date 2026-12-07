@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Total count of matched storage.
-                     * @return TotalCount Total count of matched storage.
+                     * 获取The number of eligible storage entries.
+                     * @return TotalCount The number of eligible storage entries.
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取Information of all matched storage.
-                     * @return StorageInfoSet Information of all matched storage.
+                     * 获取List of eligible storage information.
+                     * @return StorageInfoSet List of eligible storage information.
                      * 
                      */
                     std::vector<StorageInfo> GetStorageInfoSet() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Total count of matched storage.
+                     * The number of eligible storage entries.
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * Information of all matched storage.
+                     * List of eligible storage information.
                      */
                     std::vector<StorageInfo> m_storageInfoSet;
                     bool m_storageInfoSetHasBeenSet;

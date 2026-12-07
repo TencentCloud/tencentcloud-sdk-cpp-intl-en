@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Storage information for the professional application.
+                * Storage information of the professional edition application.
                 */
                 class StorageInfo : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取The ID of bucket.
-                     * @return BucketId The ID of bucket.
+                     * 获取Bucket ID.
+                     * @return BucketId Bucket ID.
                      * 
                      */
                     std::string GetBucketId() const;
 
                     /**
-                     * 设置The ID of bucket.
-                     * @param _bucketId The ID of bucket.
+                     * 设置Bucket ID.
+                     * @param _bucketId Bucket ID.
                      * 
                      */
                     void SetBucketId(const std::string& _bucketId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool BucketIdHasBeenSet() const;
 
                     /**
-                     * 获取The name of bucket.
-                     * @return StorageName The name of bucket.
+                     * 获取Storage name.
+                     * @return StorageName Storage name.
                      * 
                      */
                     std::string GetStorageName() const;
 
                     /**
-                     * 设置The name of bucket.
-                     * @param _storageName The name of bucket.
+                     * 设置Storage name.
+                     * @param _storageName Storage name.
                      * 
                      */
                     void SetStorageName(const std::string& _storageName);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool StorageNameHasBeenSet() const;
 
                     /**
-                     * 获取The region of storage.
-                     * @return StorageRegion The region of storage.
+                     * 获取Storage region.
+                     * @return StorageRegion Storage region.
                      * 
                      */
                     std::string GetStorageRegion() const;
 
                     /**
-                     * 设置The region of storage.
-                     * @param _storageRegion The region of storage.
+                     * 设置Storage region.
+                     * @param _storageRegion Storage region.
                      * 
                      */
                     void SetStorageRegion(const std::string& _storageRegion);
@@ -110,15 +110,23 @@ namespace TencentCloud
                     bool StorageRegionHasBeenSet() const;
 
                     /**
-                     * 获取The status of the internet access domain name is stored. Valid values: <li>ONLINE: Active;</li> <li>DEPLOYING: In deployment.</li>
-                     * @return InternetAccessDomainStatus The status of the internet access domain name is stored. Valid values: <li>ONLINE: Active;</li> <li>DEPLOYING: In deployment.</li>
+                     * 获取Storage state of the public network origin server access domain. Valid values:
+<li>ONLINE: in effect;</li>
+<li>DEPLOYING: Deployment in progress.</li>
+                     * @return InternetAccessDomainStatus Storage state of the public network origin server access domain. Valid values:
+<li>ONLINE: in effect;</li>
+<li>DEPLOYING: Deployment in progress.</li>
                      * 
                      */
                     std::string GetInternetAccessDomainStatus() const;
 
                     /**
-                     * 设置The status of the internet access domain name is stored. Valid values: <li>ONLINE: Active;</li> <li>DEPLOYING: In deployment.</li>
-                     * @param _internetAccessDomainStatus The status of the internet access domain name is stored. Valid values: <li>ONLINE: Active;</li> <li>DEPLOYING: In deployment.</li>
+                     * 设置Storage state of the public network origin server access domain. Valid values:
+<li>ONLINE: in effect;</li>
+<li>DEPLOYING: Deployment in progress.</li>
+                     * @param _internetAccessDomainStatus Storage state of the public network origin server access domain. Valid values:
+<li>ONLINE: in effect;</li>
+<li>DEPLOYING: Deployment in progress.</li>
                      * 
                      */
                     void SetInternetAccessDomainStatus(const std::string& _internetAccessDomainStatus);
@@ -131,15 +139,15 @@ namespace TencentCloud
                     bool InternetAccessDomainStatusHasBeenSet() const;
 
                     /**
-                     * 获取The internet access domain name of storage.
-                     * @return InternetAccessDomain The internet access domain name of storage.
+                     * 获取Access domain of the public network origin server.
+                     * @return InternetAccessDomain Access domain of the public network origin server.
                      * 
                      */
                     std::string GetInternetAccessDomain() const;
 
                     /**
-                     * 设置The internet access domain name of storage.
-                     * @param _internetAccessDomain The internet access domain name of storage.
+                     * 设置Access domain of the public network origin server.
+                     * @param _internetAccessDomain Access domain of the public network origin server.
                      * 
                      */
                     void SetInternetAccessDomain(const std::string& _internetAccessDomain);
@@ -152,15 +160,15 @@ namespace TencentCloud
                     bool InternetAccessDomainHasBeenSet() const;
 
                     /**
-                     * 获取The creation time of the storage.
-                     * @return CreateTime The creation time of the storage.
+                     * 获取Creation time of the storage.
+                     * @return CreateTime Creation time of the storage.
                      * 
                      */
                     std::string GetCreateTime() const;
 
                     /**
-                     * 设置The creation time of the storage.
-                     * @param _createTime The creation time of the storage.
+                     * 设置Creation time of the storage.
+                     * @param _createTime Creation time of the storage.
                      * 
                      */
                     void SetCreateTime(const std::string& _createTime);
@@ -175,37 +183,39 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * The ID of bucket.
+                     * Bucket ID.
                      */
                     std::string m_bucketId;
                     bool m_bucketIdHasBeenSet;
 
                     /**
-                     * The name of bucket.
+                     * Storage name.
                      */
                     std::string m_storageName;
                     bool m_storageNameHasBeenSet;
 
                     /**
-                     * The region of storage.
+                     * Storage region.
                      */
                     std::string m_storageRegion;
                     bool m_storageRegionHasBeenSet;
 
                     /**
-                     * The status of the internet access domain name is stored. Valid values: <li>ONLINE: Active;</li> <li>DEPLOYING: In deployment.</li>
+                     * Storage state of the public network origin server access domain. Valid values:
+<li>ONLINE: in effect;</li>
+<li>DEPLOYING: Deployment in progress.</li>
                      */
                     std::string m_internetAccessDomainStatus;
                     bool m_internetAccessDomainStatusHasBeenSet;
 
                     /**
-                     * The internet access domain name of storage.
+                     * Access domain of the public network origin server.
                      */
                     std::string m_internetAccessDomain;
                     bool m_internetAccessDomainHasBeenSet;
 
                     /**
-                     * The creation time of the storage.
+                     * Creation time of the storage.
                      */
                     std::string m_createTime;
                     bool m_createTimeHasBeenSet;

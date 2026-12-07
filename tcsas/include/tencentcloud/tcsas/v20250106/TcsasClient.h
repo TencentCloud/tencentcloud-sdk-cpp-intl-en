@@ -107,6 +107,18 @@
 #include <tencentcloud/tcsas/v20250106/model/DescribeAdvertisingLineChartResponse.h>
 #include <tencentcloud/tcsas/v20250106/model/DescribeAdvertisingOverviewRequest.h>
 #include <tencentcloud/tcsas/v20250106/model/DescribeAdvertisingOverviewResponse.h>
+#include <tencentcloud/tcsas/v20250106/model/DescribeAppAdvertChartRequest.h>
+#include <tencentcloud/tcsas/v20250106/model/DescribeAppAdvertChartResponse.h>
+#include <tencentcloud/tcsas/v20250106/model/DescribeAppDeviceRankingRequest.h>
+#include <tencentcloud/tcsas/v20250106/model/DescribeAppDeviceRankingResponse.h>
+#include <tencentcloud/tcsas/v20250106/model/DescribeAppReportDetailedDataRequest.h>
+#include <tencentcloud/tcsas/v20250106/model/DescribeAppReportDetailedDataResponse.h>
+#include <tencentcloud/tcsas/v20250106/model/DescribeAppReportOverviewDataRequest.h>
+#include <tencentcloud/tcsas/v20250106/model/DescribeAppReportOverviewDataResponse.h>
+#include <tencentcloud/tcsas/v20250106/model/DescribeAppReportOverviewTrendChartRequest.h>
+#include <tencentcloud/tcsas/v20250106/model/DescribeAppReportOverviewTrendChartResponse.h>
+#include <tencentcloud/tcsas/v20250106/model/DescribeAppUsageAnalysisTrendChartRequest.h>
+#include <tencentcloud/tcsas/v20250106/model/DescribeAppUsageAnalysisTrendChartResponse.h>
 #include <tencentcloud/tcsas/v20250106/model/DescribeApplicationRequest.h>
 #include <tencentcloud/tcsas/v20250106/model/DescribeApplicationResponse.h>
 #include <tencentcloud/tcsas/v20250106/model/DescribeApplicationConfigFileRequest.h>
@@ -119,6 +131,8 @@
 #include <tencentcloud/tcsas/v20250106/model/DescribeApplicationMNPListResponse.h>
 #include <tencentcloud/tcsas/v20250106/model/DescribeApplicationSensitiveAPIListRequest.h>
 #include <tencentcloud/tcsas/v20250106/model/DescribeApplicationSensitiveAPIListResponse.h>
+#include <tencentcloud/tcsas/v20250106/model/DescribeApplicationUsageAnalysisRequest.h>
+#include <tencentcloud/tcsas/v20250106/model/DescribeApplicationUsageAnalysisResponse.h>
 #include <tencentcloud/tcsas/v20250106/model/DescribeGlobalDomainACLRequest.h>
 #include <tencentcloud/tcsas/v20250106/model/DescribeGlobalDomainACLResponse.h>
 #include <tencentcloud/tcsas/v20250106/model/DescribeGlobalOverviewDataSummaryRequest.h>
@@ -473,6 +487,24 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeAdvertisingOverviewResponse> DescribeAdvertisingOverviewOutcome;
                 typedef std::future<DescribeAdvertisingOverviewOutcome> DescribeAdvertisingOverviewOutcomeCallable;
                 typedef std::function<void(const TcsasClient*, const Model::DescribeAdvertisingOverviewRequest&, DescribeAdvertisingOverviewOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAdvertisingOverviewAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAppAdvertChartResponse> DescribeAppAdvertChartOutcome;
+                typedef std::future<DescribeAppAdvertChartOutcome> DescribeAppAdvertChartOutcomeCallable;
+                typedef std::function<void(const TcsasClient*, const Model::DescribeAppAdvertChartRequest&, DescribeAppAdvertChartOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAppAdvertChartAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAppDeviceRankingResponse> DescribeAppDeviceRankingOutcome;
+                typedef std::future<DescribeAppDeviceRankingOutcome> DescribeAppDeviceRankingOutcomeCallable;
+                typedef std::function<void(const TcsasClient*, const Model::DescribeAppDeviceRankingRequest&, DescribeAppDeviceRankingOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAppDeviceRankingAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAppReportDetailedDataResponse> DescribeAppReportDetailedDataOutcome;
+                typedef std::future<DescribeAppReportDetailedDataOutcome> DescribeAppReportDetailedDataOutcomeCallable;
+                typedef std::function<void(const TcsasClient*, const Model::DescribeAppReportDetailedDataRequest&, DescribeAppReportDetailedDataOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAppReportDetailedDataAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAppReportOverviewDataResponse> DescribeAppReportOverviewDataOutcome;
+                typedef std::future<DescribeAppReportOverviewDataOutcome> DescribeAppReportOverviewDataOutcomeCallable;
+                typedef std::function<void(const TcsasClient*, const Model::DescribeAppReportOverviewDataRequest&, DescribeAppReportOverviewDataOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAppReportOverviewDataAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAppReportOverviewTrendChartResponse> DescribeAppReportOverviewTrendChartOutcome;
+                typedef std::future<DescribeAppReportOverviewTrendChartOutcome> DescribeAppReportOverviewTrendChartOutcomeCallable;
+                typedef std::function<void(const TcsasClient*, const Model::DescribeAppReportOverviewTrendChartRequest&, DescribeAppReportOverviewTrendChartOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAppReportOverviewTrendChartAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAppUsageAnalysisTrendChartResponse> DescribeAppUsageAnalysisTrendChartOutcome;
+                typedef std::future<DescribeAppUsageAnalysisTrendChartOutcome> DescribeAppUsageAnalysisTrendChartOutcomeCallable;
+                typedef std::function<void(const TcsasClient*, const Model::DescribeAppUsageAnalysisTrendChartRequest&, DescribeAppUsageAnalysisTrendChartOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAppUsageAnalysisTrendChartAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeApplicationResponse> DescribeApplicationOutcome;
                 typedef std::future<DescribeApplicationOutcome> DescribeApplicationOutcomeCallable;
                 typedef std::function<void(const TcsasClient*, const Model::DescribeApplicationRequest&, DescribeApplicationOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeApplicationAsyncHandler;
@@ -491,6 +523,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeApplicationSensitiveAPIListResponse> DescribeApplicationSensitiveAPIListOutcome;
                 typedef std::future<DescribeApplicationSensitiveAPIListOutcome> DescribeApplicationSensitiveAPIListOutcomeCallable;
                 typedef std::function<void(const TcsasClient*, const Model::DescribeApplicationSensitiveAPIListRequest&, DescribeApplicationSensitiveAPIListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeApplicationSensitiveAPIListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeApplicationUsageAnalysisResponse> DescribeApplicationUsageAnalysisOutcome;
+                typedef std::future<DescribeApplicationUsageAnalysisOutcome> DescribeApplicationUsageAnalysisOutcomeCallable;
+                typedef std::function<void(const TcsasClient*, const Model::DescribeApplicationUsageAnalysisRequest&, DescribeApplicationUsageAnalysisOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeApplicationUsageAnalysisAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeGlobalDomainACLResponse> DescribeGlobalDomainACLOutcome;
                 typedef std::future<DescribeGlobalDomainACLOutcome> DescribeGlobalDomainACLOutcomeCallable;
                 typedef std::function<void(const TcsasClient*, const Model::DescribeGlobalDomainACLRequest&, DescribeGlobalDomainACLOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeGlobalDomainACLAsyncHandler;
@@ -1194,6 +1229,60 @@ namespace TencentCloud
                 DescribeAdvertisingOverviewOutcomeCallable DescribeAdvertisingOverviewCallable(const Model::DescribeAdvertisingOverviewRequest& request);
 
                 /**
+                 *This API is used to query the time series data of ad metrics for a superapp within a specified date range.
+                 * @param req DescribeAppAdvertChartRequest
+                 * @return DescribeAppAdvertChartOutcome
+                 */
+                DescribeAppAdvertChartOutcome DescribeAppAdvertChart(const Model::DescribeAppAdvertChartRequest &request);
+                void DescribeAppAdvertChartAsync(const Model::DescribeAppAdvertChartRequest& request, const DescribeAppAdvertChartAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAppAdvertChartOutcomeCallable DescribeAppAdvertChartCallable(const Model::DescribeAppAdvertChartRequest& request);
+
+                /**
+                 *This API is used to query the rankings of mini programs and mini games in a superapp by the number of active devices and the number of new devices within a specified time range.
+                 * @param req DescribeAppDeviceRankingRequest
+                 * @return DescribeAppDeviceRankingOutcome
+                 */
+                DescribeAppDeviceRankingOutcome DescribeAppDeviceRanking(const Model::DescribeAppDeviceRankingRequest &request);
+                void DescribeAppDeviceRankingAsync(const Model::DescribeAppDeviceRankingRequest& request, const DescribeAppDeviceRankingAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAppDeviceRankingOutcomeCallable DescribeAppDeviceRankingCallable(const Model::DescribeAppDeviceRankingRequest& request);
+
+                /**
+                 *This API is used to query the daily report data of a superapp within a specified time range.
+                 * @param req DescribeAppReportDetailedDataRequest
+                 * @return DescribeAppReportDetailedDataOutcome
+                 */
+                DescribeAppReportDetailedDataOutcome DescribeAppReportDetailedData(const Model::DescribeAppReportDetailedDataRequest &request);
+                void DescribeAppReportDetailedDataAsync(const Model::DescribeAppReportDetailedDataRequest& request, const DescribeAppReportDetailedDataAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAppReportDetailedDataOutcomeCallable DescribeAppReportDetailedDataCallable(const Model::DescribeAppReportDetailedDataRequest& request);
+
+                /**
+                 *This API is used to query overview data for a specified superapp.
+                 * @param req DescribeAppReportOverviewDataRequest
+                 * @return DescribeAppReportOverviewDataOutcome
+                 */
+                DescribeAppReportOverviewDataOutcome DescribeAppReportOverviewData(const Model::DescribeAppReportOverviewDataRequest &request);
+                void DescribeAppReportOverviewDataAsync(const Model::DescribeAppReportOverviewDataRequest& request, const DescribeAppReportOverviewDataAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAppReportOverviewDataOutcomeCallable DescribeAppReportOverviewDataCallable(const Model::DescribeAppReportOverviewDataRequest& request);
+
+                /**
+                 *This API is used to query the time-series data of specified metrics in the superapp overview.
+                 * @param req DescribeAppReportOverviewTrendChartRequest
+                 * @return DescribeAppReportOverviewTrendChartOutcome
+                 */
+                DescribeAppReportOverviewTrendChartOutcome DescribeAppReportOverviewTrendChart(const Model::DescribeAppReportOverviewTrendChartRequest &request);
+                void DescribeAppReportOverviewTrendChartAsync(const Model::DescribeAppReportOverviewTrendChartRequest& request, const DescribeAppReportOverviewTrendChartAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAppReportOverviewTrendChartOutcomeCallable DescribeAppReportOverviewTrendChartCallable(const Model::DescribeAppReportOverviewTrendChartRequest& request);
+
+                /**
+                 *This API is used to query the time-series data of a specified usage metric for a superapp within a specified time range.
+                 * @param req DescribeAppUsageAnalysisTrendChartRequest
+                 * @return DescribeAppUsageAnalysisTrendChartOutcome
+                 */
+                DescribeAppUsageAnalysisTrendChartOutcome DescribeAppUsageAnalysisTrendChart(const Model::DescribeAppUsageAnalysisTrendChartRequest &request);
+                void DescribeAppUsageAnalysisTrendChartAsync(const Model::DescribeAppUsageAnalysisTrendChartRequest& request, const DescribeAppUsageAnalysisTrendChartAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAppUsageAnalysisTrendChartOutcomeCallable DescribeAppUsageAnalysisTrendChartCallable(const Model::DescribeAppUsageAnalysisTrendChartRequest& request);
+
+                /**
                  *This API is used to query the superapp details.
                  * @param req DescribeApplicationRequest
                  * @return DescribeApplicationOutcome
@@ -1246,6 +1335,15 @@ namespace TencentCloud
                 DescribeApplicationSensitiveAPIListOutcome DescribeApplicationSensitiveAPIList(const Model::DescribeApplicationSensitiveAPIListRequest &request);
                 void DescribeApplicationSensitiveAPIListAsync(const Model::DescribeApplicationSensitiveAPIListRequest& request, const DescribeApplicationSensitiveAPIListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeApplicationSensitiveAPIListOutcomeCallable DescribeApplicationSensitiveAPIListCallable(const Model::DescribeApplicationSensitiveAPIListRequest& request);
+
+                /**
+                 *This API is used to query usage analytics for a specified superapp within a specified date range.
+                 * @param req DescribeApplicationUsageAnalysisRequest
+                 * @return DescribeApplicationUsageAnalysisOutcome
+                 */
+                DescribeApplicationUsageAnalysisOutcome DescribeApplicationUsageAnalysis(const Model::DescribeApplicationUsageAnalysisRequest &request);
+                void DescribeApplicationUsageAnalysisAsync(const Model::DescribeApplicationUsageAnalysisRequest& request, const DescribeApplicationUsageAnalysisAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeApplicationUsageAnalysisOutcomeCallable DescribeApplicationUsageAnalysisCallable(const Model::DescribeApplicationUsageAnalysisRequest& request);
 
                 /**
                  *This API is used to query the global domain allowlist and blocklist.

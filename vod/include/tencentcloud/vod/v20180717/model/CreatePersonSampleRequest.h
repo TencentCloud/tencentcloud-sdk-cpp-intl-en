@@ -140,18 +140,18 @@ namespace TencentCloud
 
                     /**
                      * 获取String encoded from the material image in [Base64](https://tools.ietf.org/html/rfc4648). Only jpeg and png image formats are supported. Array length limit: 5 images.
-Note: The image must be a single portrait with clear facial features, with pixels not less than 200×200.
+Note: The image must be a single portrait with clear facial features, with pixels not less than 200*200.
                      * @return FaceContents String encoded from the material image in [Base64](https://tools.ietf.org/html/rfc4648). Only jpeg and png image formats are supported. Array length limit: 5 images.
-Note: The image must be a single portrait with clear facial features, with pixels not less than 200×200.
+Note: The image must be a single portrait with clear facial features, with pixels not less than 200*200.
                      * 
                      */
                     std::vector<std::string> GetFaceContents() const;
 
                     /**
                      * 设置String encoded from the material image in [Base64](https://tools.ietf.org/html/rfc4648). Only jpeg and png image formats are supported. Array length limit: 5 images.
-Note: The image must be a single portrait with clear facial features, with pixels not less than 200×200.
+Note: The image must be a single portrait with clear facial features, with pixels not less than 200*200.
                      * @param _faceContents String encoded from the material image in [Base64](https://tools.ietf.org/html/rfc4648). Only jpeg and png image formats are supported. Array length limit: 5 images.
-Note: The image must be a single portrait with clear facial features, with pixels not less than 200×200.
+Note: The image must be a single portrait with clear facial features, with pixels not less than 200*200.
                      * 
                      */
                     void SetFaceContents(const std::vector<std::string>& _faceContents);
@@ -223,7 +223,7 @@ Note: The image must be a single portrait with clear facial features, with pixel
 
                     /**
                      * String encoded from the material image in [Base64](https://tools.ietf.org/html/rfc4648). Only jpeg and png image formats are supported. Array length limit: 5 images.
-Note: The image must be a single portrait with clear facial features, with pixels not less than 200×200.
+Note: The image must be a single portrait with clear facial features, with pixels not less than 200*200.
                      */
                     std::vector<std::string> m_faceContents;
                     bool m_faceContentsHasBeenSet;

@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取The ID of the incremental migration strategy.
-                     * @return StrategyId The ID of the incremental migration strategy.
+                     * 获取Incremental migration policy ID.
+                     * @return StrategyId Incremental migration policy ID.
                      * 
                      */
                     std::string GetStrategyId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * The ID of the incremental migration strategy.
+                     * Incremental migration policy ID.
                      */
                     std::string m_strategyId;
                     bool m_strategyIdHasBeenSet;

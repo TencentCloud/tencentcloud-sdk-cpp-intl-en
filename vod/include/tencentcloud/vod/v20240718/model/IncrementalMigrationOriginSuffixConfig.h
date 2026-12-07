@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Incremental migration of origin file suffix configuration.
+                * Incremental file migration origin server file suffix configuration.
                 */
                 class IncrementalMigrationOriginSuffixConfig : public AbstractModel
                 {
@@ -47,19 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取File suffix.
-if filled with `.ts`, the origin-pull address will be: `http(s)://<origin domain>/<file name>.ts`.
-                     * @return Suffix File suffix.
-if filled with `.ts`, the origin-pull address will be: `http(s)://<origin domain>/<file name>.ts`.
+                     * 获取File suffix. For example, if you fill in `.ts`, the back-to-source address will be `http(s)://<back-to-source domain name>/<file name>.ts`.
+                     * @return Suffix File suffix. For example, if you fill in `.ts`, the back-to-source address will be `http(s)://<back-to-source domain name>/<file name>.ts`.
                      * 
                      */
                     std::string GetSuffix() const;
 
                     /**
-                     * 设置File suffix.
-if filled with `.ts`, the origin-pull address will be: `http(s)://<origin domain>/<file name>.ts`.
-                     * @param _suffix File suffix.
-if filled with `.ts`, the origin-pull address will be: `http(s)://<origin domain>/<file name>.ts`.
+                     * 设置File suffix. For example, if you fill in `.ts`, the back-to-source address will be `http(s)://<back-to-source domain name>/<file name>.ts`.
+                     * @param _suffix File suffix. For example, if you fill in `.ts`, the back-to-source address will be `http(s)://<back-to-source domain name>/<file name>.ts`.
                      * 
                      */
                     void SetSuffix(const std::string& _suffix);
@@ -74,8 +70,7 @@ if filled with `.ts`, the origin-pull address will be: `http(s)://<origin domain
                 private:
 
                     /**
-                     * File suffix.
-if filled with `.ts`, the origin-pull address will be: `http(s)://<origin domain>/<file name>.ts`.
+                     * File suffix. For example, if you fill in `.ts`, the back-to-source address will be `http(s)://<back-to-source domain name>/<file name>.ts`.
                      */
                     std::string m_suffix;
                     bool m_suffixHasBeenSet;

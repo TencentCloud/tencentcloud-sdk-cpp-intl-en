@@ -91,6 +91,27 @@ namespace TencentCloud
                     bool ProcedureTaskIdsHasBeenSet() const;
 
                     /**
+                     * 获取<p>Input video duration.</p>
+                     * @return TotalInputVideoDuration <p>Input video duration.</p>
+                     * 
+                     */
+                    uint64_t GetTotalInputVideoDuration() const;
+
+                    /**
+                     * 设置<p>Input video duration.</p>
+                     * @param _totalInputVideoDuration <p>Input video duration.</p>
+                     * 
+                     */
+                    void SetTotalInputVideoDuration(const uint64_t& _totalInputVideoDuration);
+
+                    /**
+                     * 判断参数 TotalInputVideoDuration 是否已赋值
+                     * @return TotalInputVideoDuration 是否已赋值
+                     * 
+                     */
+                    bool TotalInputVideoDurationHasBeenSet() const;
+
+                    /**
                      * 获取<p>Usage information of AIGC video tasks.</p>
                      * @return Usage <p>Usage information of AIGC video tasks.</p>
                      * 
@@ -124,6 +145,12 @@ namespace TencentCloud
                      */
                     std::vector<std::string> m_procedureTaskIds;
                     bool m_procedureTaskIdsHasBeenSet;
+
+                    /**
+                     * <p>Input video duration.</p>
+                     */
+                    uint64_t m_totalInputVideoDuration;
+                    bool m_totalInputVideoDurationHasBeenSet;
 
                     /**
                      * <p>Usage information of AIGC video tasks.</p>

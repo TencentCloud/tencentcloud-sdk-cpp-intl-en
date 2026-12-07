@@ -2140,6 +2140,306 @@ TcsasClient::DescribeAdvertisingOverviewOutcomeCallable TcsasClient::DescribeAdv
     return prom->get_future();
 }
 
+TcsasClient::DescribeAppAdvertChartOutcome TcsasClient::DescribeAppAdvertChart(const DescribeAppAdvertChartRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAppAdvertChart");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAppAdvertChartResponse rsp = DescribeAppAdvertChartResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAppAdvertChartOutcome(rsp);
+        else
+            return DescribeAppAdvertChartOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAppAdvertChartOutcome(outcome.GetError());
+    }
+}
+
+void TcsasClient::DescribeAppAdvertChartAsync(const DescribeAppAdvertChartRequest& request, const DescribeAppAdvertChartAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAppAdvertChartRequest&;
+    using Resp = DescribeAppAdvertChartResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAppAdvertChart", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcsasClient::DescribeAppAdvertChartOutcomeCallable TcsasClient::DescribeAppAdvertChartCallable(const DescribeAppAdvertChartRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAppAdvertChartOutcome>>();
+    DescribeAppAdvertChartAsync(
+    request,
+    [prom](
+        const TcsasClient*,
+        const DescribeAppAdvertChartRequest&,
+        DescribeAppAdvertChartOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TcsasClient::DescribeAppDeviceRankingOutcome TcsasClient::DescribeAppDeviceRanking(const DescribeAppDeviceRankingRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAppDeviceRanking");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAppDeviceRankingResponse rsp = DescribeAppDeviceRankingResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAppDeviceRankingOutcome(rsp);
+        else
+            return DescribeAppDeviceRankingOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAppDeviceRankingOutcome(outcome.GetError());
+    }
+}
+
+void TcsasClient::DescribeAppDeviceRankingAsync(const DescribeAppDeviceRankingRequest& request, const DescribeAppDeviceRankingAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAppDeviceRankingRequest&;
+    using Resp = DescribeAppDeviceRankingResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAppDeviceRanking", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcsasClient::DescribeAppDeviceRankingOutcomeCallable TcsasClient::DescribeAppDeviceRankingCallable(const DescribeAppDeviceRankingRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAppDeviceRankingOutcome>>();
+    DescribeAppDeviceRankingAsync(
+    request,
+    [prom](
+        const TcsasClient*,
+        const DescribeAppDeviceRankingRequest&,
+        DescribeAppDeviceRankingOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TcsasClient::DescribeAppReportDetailedDataOutcome TcsasClient::DescribeAppReportDetailedData(const DescribeAppReportDetailedDataRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAppReportDetailedData");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAppReportDetailedDataResponse rsp = DescribeAppReportDetailedDataResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAppReportDetailedDataOutcome(rsp);
+        else
+            return DescribeAppReportDetailedDataOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAppReportDetailedDataOutcome(outcome.GetError());
+    }
+}
+
+void TcsasClient::DescribeAppReportDetailedDataAsync(const DescribeAppReportDetailedDataRequest& request, const DescribeAppReportDetailedDataAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAppReportDetailedDataRequest&;
+    using Resp = DescribeAppReportDetailedDataResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAppReportDetailedData", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcsasClient::DescribeAppReportDetailedDataOutcomeCallable TcsasClient::DescribeAppReportDetailedDataCallable(const DescribeAppReportDetailedDataRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAppReportDetailedDataOutcome>>();
+    DescribeAppReportDetailedDataAsync(
+    request,
+    [prom](
+        const TcsasClient*,
+        const DescribeAppReportDetailedDataRequest&,
+        DescribeAppReportDetailedDataOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TcsasClient::DescribeAppReportOverviewDataOutcome TcsasClient::DescribeAppReportOverviewData(const DescribeAppReportOverviewDataRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAppReportOverviewData");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAppReportOverviewDataResponse rsp = DescribeAppReportOverviewDataResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAppReportOverviewDataOutcome(rsp);
+        else
+            return DescribeAppReportOverviewDataOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAppReportOverviewDataOutcome(outcome.GetError());
+    }
+}
+
+void TcsasClient::DescribeAppReportOverviewDataAsync(const DescribeAppReportOverviewDataRequest& request, const DescribeAppReportOverviewDataAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAppReportOverviewDataRequest&;
+    using Resp = DescribeAppReportOverviewDataResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAppReportOverviewData", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcsasClient::DescribeAppReportOverviewDataOutcomeCallable TcsasClient::DescribeAppReportOverviewDataCallable(const DescribeAppReportOverviewDataRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAppReportOverviewDataOutcome>>();
+    DescribeAppReportOverviewDataAsync(
+    request,
+    [prom](
+        const TcsasClient*,
+        const DescribeAppReportOverviewDataRequest&,
+        DescribeAppReportOverviewDataOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TcsasClient::DescribeAppReportOverviewTrendChartOutcome TcsasClient::DescribeAppReportOverviewTrendChart(const DescribeAppReportOverviewTrendChartRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAppReportOverviewTrendChart");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAppReportOverviewTrendChartResponse rsp = DescribeAppReportOverviewTrendChartResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAppReportOverviewTrendChartOutcome(rsp);
+        else
+            return DescribeAppReportOverviewTrendChartOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAppReportOverviewTrendChartOutcome(outcome.GetError());
+    }
+}
+
+void TcsasClient::DescribeAppReportOverviewTrendChartAsync(const DescribeAppReportOverviewTrendChartRequest& request, const DescribeAppReportOverviewTrendChartAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAppReportOverviewTrendChartRequest&;
+    using Resp = DescribeAppReportOverviewTrendChartResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAppReportOverviewTrendChart", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcsasClient::DescribeAppReportOverviewTrendChartOutcomeCallable TcsasClient::DescribeAppReportOverviewTrendChartCallable(const DescribeAppReportOverviewTrendChartRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAppReportOverviewTrendChartOutcome>>();
+    DescribeAppReportOverviewTrendChartAsync(
+    request,
+    [prom](
+        const TcsasClient*,
+        const DescribeAppReportOverviewTrendChartRequest&,
+        DescribeAppReportOverviewTrendChartOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TcsasClient::DescribeAppUsageAnalysisTrendChartOutcome TcsasClient::DescribeAppUsageAnalysisTrendChart(const DescribeAppUsageAnalysisTrendChartRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeAppUsageAnalysisTrendChart");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeAppUsageAnalysisTrendChartResponse rsp = DescribeAppUsageAnalysisTrendChartResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeAppUsageAnalysisTrendChartOutcome(rsp);
+        else
+            return DescribeAppUsageAnalysisTrendChartOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeAppUsageAnalysisTrendChartOutcome(outcome.GetError());
+    }
+}
+
+void TcsasClient::DescribeAppUsageAnalysisTrendChartAsync(const DescribeAppUsageAnalysisTrendChartRequest& request, const DescribeAppUsageAnalysisTrendChartAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeAppUsageAnalysisTrendChartRequest&;
+    using Resp = DescribeAppUsageAnalysisTrendChartResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeAppUsageAnalysisTrendChart", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcsasClient::DescribeAppUsageAnalysisTrendChartOutcomeCallable TcsasClient::DescribeAppUsageAnalysisTrendChartCallable(const DescribeAppUsageAnalysisTrendChartRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeAppUsageAnalysisTrendChartOutcome>>();
+    DescribeAppUsageAnalysisTrendChartAsync(
+    request,
+    [prom](
+        const TcsasClient*,
+        const DescribeAppUsageAnalysisTrendChartRequest&,
+        DescribeAppUsageAnalysisTrendChartOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TcsasClient::DescribeApplicationOutcome TcsasClient::DescribeApplication(const DescribeApplicationRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeApplication");
@@ -2432,6 +2732,56 @@ TcsasClient::DescribeApplicationSensitiveAPIListOutcomeCallable TcsasClient::Des
         const TcsasClient*,
         const DescribeApplicationSensitiveAPIListRequest&,
         DescribeApplicationSensitiveAPIListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TcsasClient::DescribeApplicationUsageAnalysisOutcome TcsasClient::DescribeApplicationUsageAnalysis(const DescribeApplicationUsageAnalysisRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeApplicationUsageAnalysis");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeApplicationUsageAnalysisResponse rsp = DescribeApplicationUsageAnalysisResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeApplicationUsageAnalysisOutcome(rsp);
+        else
+            return DescribeApplicationUsageAnalysisOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeApplicationUsageAnalysisOutcome(outcome.GetError());
+    }
+}
+
+void TcsasClient::DescribeApplicationUsageAnalysisAsync(const DescribeApplicationUsageAnalysisRequest& request, const DescribeApplicationUsageAnalysisAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeApplicationUsageAnalysisRequest&;
+    using Resp = DescribeApplicationUsageAnalysisResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeApplicationUsageAnalysis", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TcsasClient::DescribeApplicationUsageAnalysisOutcomeCallable TcsasClient::DescribeApplicationUsageAnalysisCallable(const DescribeApplicationUsageAnalysisRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeApplicationUsageAnalysisOutcome>>();
+    DescribeApplicationUsageAnalysisAsync(
+    request,
+    [prom](
+        const TcsasClient*,
+        const DescribeApplicationUsageAnalysisRequest&,
+        DescribeApplicationUsageAnalysisOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

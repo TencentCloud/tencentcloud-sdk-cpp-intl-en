@@ -38,7 +38,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Configuration of the origin for incremental migration back-to-source.
+                * Incremental migration origin server configuration.
                 */
                 class IncrementalMigrationHttpOriginConfig : public AbstractModel
                 {
@@ -50,15 +50,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Origin information for back-to-source.
-                     * @return OriginInfo Origin information for back-to-source.
+                     * 获取Origin server information.
+                     * @return OriginInfo Origin server information.
                      * 
                      */
                     IncrementalMigrationHttpOriginInfo GetOriginInfo() const;
 
                     /**
-                     * 设置Origin information for back-to-source.
-                     * @param _originInfo Origin information for back-to-source.
+                     * 设置Origin server information.
+                     * @param _originInfo Origin server information.
                      * 
                      */
                     void SetOriginInfo(const IncrementalMigrationHttpOriginInfo& _originInfo);
@@ -71,15 +71,15 @@ namespace TencentCloud
                     bool OriginInfoHasBeenSet() const;
 
                     /**
-                     * 获取Back-to-source parameters.
-                     * @return OriginParameter Back-to-source parameters.
+                     * 获取Origin parameters.
+                     * @return OriginParameter Origin parameters.
                      * 
                      */
                     IncrementalMigrationHttpOriginParameter GetOriginParameter() const;
 
                     /**
-                     * 设置Back-to-source parameters.
-                     * @param _originParameter Back-to-source parameters.
+                     * 设置Origin parameters.
+                     * @param _originParameter Origin parameters.
                      * 
                      */
                     void SetOriginParameter(const IncrementalMigrationHttpOriginParameter& _originParameter);
@@ -92,23 +92,23 @@ namespace TencentCloud
                     bool OriginParameterHasBeenSet() const;
 
                     /**
-                     * 获取Back-to-source mode. Valid values:
-<li>SYNC: Synchronous back-to-source;</li>
-<li>ASYNC: Asynchronous back-to-source.</li>
-                     * @return Mode Back-to-source mode. Valid values:
-<li>SYNC: Synchronous back-to-source;</li>
-<li>ASYNC: Asynchronous back-to-source.</li>
+                     * 获取Origin-pull mode. Valid values:
+<li>SYNC: Sync origin-pull;</li>
+<li>ASYNC: asynchronous origin-pull.</li>If left blank, the default value is `SYNC` sync origin-pull.
+                     * @return Mode Origin-pull mode. Valid values:
+<li>SYNC: Sync origin-pull;</li>
+<li>ASYNC: asynchronous origin-pull.</li>If left blank, the default value is `SYNC` sync origin-pull.
                      * 
                      */
                     std::string GetMode() const;
 
                     /**
-                     * 设置Back-to-source mode. Valid values:
-<li>SYNC: Synchronous back-to-source;</li>
-<li>ASYNC: Asynchronous back-to-source.</li>
-                     * @param _mode Back-to-source mode. Valid values:
-<li>SYNC: Synchronous back-to-source;</li>
-<li>ASYNC: Asynchronous back-to-source.</li>
+                     * 设置Origin-pull mode. Valid values:
+<li>SYNC: Sync origin-pull;</li>
+<li>ASYNC: asynchronous origin-pull.</li>If left blank, the default value is `SYNC` sync origin-pull.
+                     * @param _mode Origin-pull mode. Valid values:
+<li>SYNC: Sync origin-pull;</li>
+<li>ASYNC: asynchronous origin-pull.</li>If left blank, the default value is `SYNC` sync origin-pull.
                      * 
                      */
                     void SetMode(const std::string& _mode);
@@ -121,15 +121,15 @@ namespace TencentCloud
                     bool ModeHasBeenSet() const;
 
                     /**
-                     * 获取Back-to-source conditions.
-                     * @return OriginCondition Back-to-source conditions.
+                     * 获取Origin-pull condition.
+                     * @return OriginCondition Origin-pull condition.
                      * 
                      */
                     IncrementalMigrationHttpOriginCondition GetOriginCondition() const;
 
                     /**
-                     * 设置Back-to-source conditions.
-                     * @param _originCondition Back-to-source conditions.
+                     * 设置Origin-pull condition.
+                     * @param _originCondition Origin-pull condition.
                      * 
                      */
                     void SetOriginCondition(const IncrementalMigrationHttpOriginCondition& _originCondition);
@@ -144,27 +144,27 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Origin information for back-to-source.
+                     * Origin server information.
                      */
                     IncrementalMigrationHttpOriginInfo m_originInfo;
                     bool m_originInfoHasBeenSet;
 
                     /**
-                     * Back-to-source parameters.
+                     * Origin parameters.
                      */
                     IncrementalMigrationHttpOriginParameter m_originParameter;
                     bool m_originParameterHasBeenSet;
 
                     /**
-                     * Back-to-source mode. Valid values:
-<li>SYNC: Synchronous back-to-source;</li>
-<li>ASYNC: Asynchronous back-to-source.</li>
+                     * Origin-pull mode. Valid values:
+<li>SYNC: Sync origin-pull;</li>
+<li>ASYNC: asynchronous origin-pull.</li>If left blank, the default value is `SYNC` sync origin-pull.
                      */
                     std::string m_mode;
                     bool m_modeHasBeenSet;
 
                     /**
-                     * Back-to-source conditions.
+                     * Origin-pull condition.
                      */
                     IncrementalMigrationHttpOriginCondition m_originCondition;
                     bool m_originConditionHasBeenSet;

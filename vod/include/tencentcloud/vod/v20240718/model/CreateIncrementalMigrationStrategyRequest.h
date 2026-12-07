@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-                     * @return SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+                     * 获取<b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+                     * @return SubAppId <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
                      * 
                      */
                     uint64_t GetSubAppId() const;
 
                     /**
-                     * 设置<b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-                     * @param _subAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+                     * 设置<b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+                     * @param _subAppId <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
                      * 
                      */
                     void SetSubAppId(const uint64_t& _subAppId);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool SubAppIdHasBeenSet() const;
 
                     /**
-                     * 获取The bucket ID where the strategy takes effect.
-                     * @return BucketId The bucket ID where the strategy takes effect.
+                     * 获取Bucket ID for policy enforcement.
+                     * @return BucketId Bucket ID for policy enforcement.
                      * 
                      */
                     std::string GetBucketId() const;
 
                     /**
-                     * 设置The bucket ID where the strategy takes effect.
-                     * @param _bucketId The bucket ID where the strategy takes effect.
+                     * 设置Bucket ID for policy enforcement.
+                     * @param _bucketId Bucket ID for policy enforcement.
                      * 
                      */
                     void SetBucketId(const std::string& _bucketId);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool BucketIdHasBeenSet() const;
 
                     /**
-                     * 获取Incremental migration strategy name. The name length should not exceed 100 characters. Allowed characters include: Chinese characters, English characters, `0-9`,` _` and ` -`.
-                     * @return StrategyName Incremental migration strategy name. The name length should not exceed 100 characters. Allowed characters include: Chinese characters, English characters, `0-9`,` _` and ` -`.
+                     * 获取Incremental migration strategy name. Name length not exceeding 100 characters. Allowed characters: `Chinese, English, 0-9, _, -`.
+                     * @return StrategyName Incremental migration strategy name. Name length not exceeding 100 characters. Allowed characters: `Chinese, English, 0-9, _, -`.
                      * 
                      */
                     std::string GetStrategyName() const;
 
                     /**
-                     * 设置Incremental migration strategy name. The name length should not exceed 100 characters. Allowed characters include: Chinese characters, English characters, `0-9`,` _` and ` -`.
-                     * @param _strategyName Incremental migration strategy name. The name length should not exceed 100 characters. Allowed characters include: Chinese characters, English characters, `0-9`,` _` and ` -`.
+                     * 设置Incremental migration strategy name. Name length not exceeding 100 characters. Allowed characters: `Chinese, English, 0-9, _, -`.
+                     * @param _strategyName Incremental migration strategy name. Name length not exceeding 100 characters. Allowed characters: `Chinese, English, 0-9, _, -`.
                      * 
                      */
                     void SetStrategyName(const std::string& _strategyName);
@@ -107,19 +107,19 @@ namespace TencentCloud
                     bool StrategyNameHasBeenSet() const;
 
                     /**
-                     * 获取Source type. Valid values: 
-<li>HTTP: the source type is HTTP.</li>
-                     * @return OriginType Source type. Valid values: 
-<li>HTTP: the source type is HTTP.</li>
+                     * 获取Origin server type. Valid values:
+<li>HTTP: HTTP source.</li>
+                     * @return OriginType Origin server type. Valid values:
+<li>HTTP: HTTP source.</li>
                      * 
                      */
                     std::string GetOriginType() const;
 
                     /**
-                     * 设置Source type. Valid values: 
-<li>HTTP: the source type is HTTP.</li>
-                     * @param _originType Source type. Valid values: 
-<li>HTTP: the source type is HTTP.</li>
+                     * 设置Origin server type. Valid values:
+<li>HTTP: HTTP source.</li>
+                     * @param _originType Origin server type. Valid values:
+<li>HTTP: HTTP source.</li>
                      * 
                      */
                     void SetOriginType(const std::string& _originType);
@@ -132,15 +132,15 @@ namespace TencentCloud
                     bool OriginTypeHasBeenSet() const;
 
                     /**
-                     * 获取Incremental migration HTTP origin source configuration. This field is required when the OriginType value is `HTTP`.
-                     * @return HttpOriginConfig Incremental migration HTTP origin source configuration. This field is required when the OriginType value is `HTTP`.
+                     * 获取Incremental migration HTTP origin server configuration. Required when OriginType takes value `HTTP`.
+                     * @return HttpOriginConfig Incremental migration HTTP origin server configuration. Required when OriginType takes value `HTTP`.
                      * 
                      */
                     IncrementalMigrationHttpOriginConfig GetHttpOriginConfig() const;
 
                     /**
-                     * 设置Incremental migration HTTP origin source configuration. This field is required when the OriginType value is `HTTP`.
-                     * @param _httpOriginConfig Incremental migration HTTP origin source configuration. This field is required when the OriginType value is `HTTP`.
+                     * 设置Incremental migration HTTP origin server configuration. Required when OriginType takes value `HTTP`.
+                     * @param _httpOriginConfig Incremental migration HTTP origin server configuration. Required when OriginType takes value `HTTP`.
                      * 
                      */
                     void SetHttpOriginConfig(const IncrementalMigrationHttpOriginConfig& _httpOriginConfig);
@@ -155,32 +155,32 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+                     * <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
                      */
                     uint64_t m_subAppId;
                     bool m_subAppIdHasBeenSet;
 
                     /**
-                     * The bucket ID where the strategy takes effect.
+                     * Bucket ID for policy enforcement.
                      */
                     std::string m_bucketId;
                     bool m_bucketIdHasBeenSet;
 
                     /**
-                     * Incremental migration strategy name. The name length should not exceed 100 characters. Allowed characters include: Chinese characters, English characters, `0-9`,` _` and ` -`.
+                     * Incremental migration strategy name. Name length not exceeding 100 characters. Allowed characters: `Chinese, English, 0-9, _, -`.
                      */
                     std::string m_strategyName;
                     bool m_strategyNameHasBeenSet;
 
                     /**
-                     * Source type. Valid values: 
-<li>HTTP: the source type is HTTP.</li>
+                     * Origin server type. Valid values:
+<li>HTTP: HTTP source.</li>
                      */
                     std::string m_originType;
                     bool m_originTypeHasBeenSet;
 
                     /**
-                     * Incremental migration HTTP origin source configuration. This field is required when the OriginType value is `HTTP`.
+                     * Incremental migration HTTP origin server configuration. Required when OriginType takes value `HTTP`.
                      */
                     IncrementalMigrationHttpOriginConfig m_httpOriginConfig;
                     bool m_httpOriginConfigHasBeenSet;

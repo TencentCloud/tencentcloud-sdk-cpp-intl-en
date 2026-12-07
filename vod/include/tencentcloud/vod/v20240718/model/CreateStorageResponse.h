@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取The unique identifier ID of the storage bucket.
-                     * @return BucketId The unique identifier ID of the storage bucket.
+                     * 获取Bucket ID.
+                     * @return BucketId Bucket ID.
                      * 
                      */
                     std::string GetBucketId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * The unique identifier ID of the storage bucket.
+                     * Bucket ID.
                      */
                     std::string m_bucketId;
                     bool m_bucketIdHasBeenSet;

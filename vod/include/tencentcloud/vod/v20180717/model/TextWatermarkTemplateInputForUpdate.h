@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Text watermarking template
+                * Text watermarking template.
                 */
                 class TextWatermarkTemplateInputForUpdate : public AbstractModel
                 {
@@ -48,10 +48,10 @@ namespace TencentCloud
 
                     /**
                      * 获取Font type. Currently two are supported:
-<li>simkai.ttf: support Chinese and English;</li>
+<li>simkai.ttf: Chinese and English supported;</li>
 <li>arial.ttf: English only.</li>
                      * @return FontType Font type. Currently two are supported:
-<li>simkai.ttf: support Chinese and English;</li>
+<li>simkai.ttf: Chinese and English supported;</li>
 <li>arial.ttf: English only.</li>
                      * 
                      */
@@ -59,10 +59,10 @@ namespace TencentCloud
 
                     /**
                      * 设置Font type. Currently two are supported:
-<li>simkai.ttf: support Chinese and English;</li>
+<li>simkai.ttf: Chinese and English supported;</li>
 <li>arial.ttf: English only.</li>
                      * @param _fontType Font type. Currently two are supported:
-<li>simkai.ttf: support Chinese and English;</li>
+<li>simkai.ttf: Chinese and English supported;</li>
 <li>arial.ttf: English only.</li>
                      * 
                      */
@@ -97,15 +97,15 @@ namespace TencentCloud
                     bool FontSizeHasBeenSet() const;
 
                     /**
-                     * 获取Text color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
-                     * @return FontColor Text color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
+                     * 获取Font color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
+                     * @return FontColor Font color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
                      * 
                      */
                     std::string GetFontColor() const;
 
                     /**
-                     * 设置Text color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
-                     * @param _fontColor Text color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
+                     * 设置Font color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
+                     * @param _fontColor Font color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
                      * 
                      */
                     void SetFontColor(const std::string& _fontColor);
@@ -150,7 +150,7 @@ namespace TencentCloud
 
                     /**
                      * Font type. Currently two are supported:
-<li>simkai.ttf: support Chinese and English;</li>
+<li>simkai.ttf: Chinese and English supported;</li>
 <li>arial.ttf: English only.</li>
                      */
                     std::string m_fontType;
@@ -163,7 +163,7 @@ namespace TencentCloud
                     bool m_fontSizeHasBeenSet;
 
                     /**
-                     * Text color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
+                     * Font color. Format: 0xRRGGBB. Default value: 0xFFFFFF (white).
                      */
                     std::string m_fontColor;
                     bool m_fontColorHasBeenSet;

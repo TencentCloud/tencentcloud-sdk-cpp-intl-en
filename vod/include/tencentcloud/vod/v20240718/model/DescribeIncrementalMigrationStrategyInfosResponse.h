@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Total count of matched strategies.
-                     * @return TotalCount Total count of matched strategies.
+                     * 获取Total quantity.
+                     * @return TotalCount Total quantity.
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取Information of all matched strategies.
-                     * @return StrategyInfoSet Information of all matched strategies.
+                     * 获取Policy information collection.
+                     * @return StrategyInfoSet Policy information collection.
                      * 
                      */
                     std::vector<IncrementalMigrationStrategyInfo> GetStrategyInfoSet() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Total count of matched strategies.
+                     * Total quantity.
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * Information of all matched strategies.
+                     * Policy information collection.
                      */
                     std::vector<IncrementalMigrationStrategyInfo> m_strategyInfoSet;
                     bool m_strategyInfoSetHasBeenSet;

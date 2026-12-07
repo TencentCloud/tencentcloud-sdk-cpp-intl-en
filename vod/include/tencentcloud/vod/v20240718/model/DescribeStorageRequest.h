@@ -45,15 +45,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-                     * @return SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+                     * 获取<b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+                     * @return SubAppId <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
                      * 
                      */
                     uint64_t GetSubAppId() const;
 
                     /**
-                     * 设置<b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-                     * @param _subAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+                     * 设置<b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+                     * @param _subAppId <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
                      * 
                      */
                     void SetSubAppId(const uint64_t& _subAppId);
@@ -66,23 +66,23 @@ namespace TencentCloud
                     bool SubAppIdHasBeenSet() const;
 
                     /**
-                     * 获取Filter criteria. The maximum number of Filters.Values is `20`. If this parameter is not input, all storage under the current SubAppId will be returned. The detailed filter criteria are as follows:
-<li>BucketId: Filter by the ID of bucket;</li>
-<li>StorageName: Filter by the name of storage.</li>
-                     * @return Filters Filter criteria. The maximum number of Filters.Values is `20`. If this parameter is not input, all storage under the current SubAppId will be returned. The detailed filter criteria are as follows:
-<li>BucketId: Filter by the ID of bucket;</li>
-<li>StorageName: Filter by the name of storage.</li>
+                     * 获取Filter criteria. The maximum number of Filters.Values is 20. If the length of Filters is 0, perform a paging query for the storage information under sub-app SubAppId. The detailed filter criteria are as follows:
+<li>BucketId<br>   Filter by [<strong>bucket ID</strong>].<br>   Type: String<br>   Required: No</li>
+<li>StorageName<br>   Filter by <strong>storage name</strong>.<br>   Type: String<br>   Required: No</li>
+                     * @return Filters Filter criteria. The maximum number of Filters.Values is 20. If the length of Filters is 0, perform a paging query for the storage information under sub-app SubAppId. The detailed filter criteria are as follows:
+<li>BucketId<br>   Filter by [<strong>bucket ID</strong>].<br>   Type: String<br>   Required: No</li>
+<li>StorageName<br>   Filter by <strong>storage name</strong>.<br>   Type: String<br>   Required: No</li>
                      * 
                      */
                     std::vector<Filter> GetFilters() const;
 
                     /**
-                     * 设置Filter criteria. The maximum number of Filters.Values is `20`. If this parameter is not input, all storage under the current SubAppId will be returned. The detailed filter criteria are as follows:
-<li>BucketId: Filter by the ID of bucket;</li>
-<li>StorageName: Filter by the name of storage.</li>
-                     * @param _filters Filter criteria. The maximum number of Filters.Values is `20`. If this parameter is not input, all storage under the current SubAppId will be returned. The detailed filter criteria are as follows:
-<li>BucketId: Filter by the ID of bucket;</li>
-<li>StorageName: Filter by the name of storage.</li>
+                     * 设置Filter criteria. The maximum number of Filters.Values is 20. If the length of Filters is 0, perform a paging query for the storage information under sub-app SubAppId. The detailed filter criteria are as follows:
+<li>BucketId<br>   Filter by [<strong>bucket ID</strong>].<br>   Type: String<br>   Required: No</li>
+<li>StorageName<br>   Filter by <strong>storage name</strong>.<br>   Type: String<br>   Required: No</li>
+                     * @param _filters Filter criteria. The maximum number of Filters.Values is 20. If the length of Filters is 0, perform a paging query for the storage information under sub-app SubAppId. The detailed filter criteria are as follows:
+<li>BucketId<br>   Filter by [<strong>bucket ID</strong>].<br>   Type: String<br>   Required: No</li>
+<li>StorageName<br>   Filter by <strong>storage name</strong>.<br>   Type: String<br>   Required: No</li>
                      * 
                      */
                     void SetFilters(const std::vector<Filter>& _filters);
@@ -95,31 +95,19 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取Sort the returned results according to this field. 
-SortBy.Field Values include: 
-<li>UpdateTime: (Default) Create time of the storage.</li>SortBy.Order Values include: 
-<li>Asc: (Default) The order is ascend.</li> 
-
-                     * @return SortBy Sort the returned results according to this field. 
-SortBy.Field Values include: 
-<li>UpdateTime: (Default) Create time of the storage.</li>SortBy.Order Values include: 
-<li>Asc: (Default) The order is ascend.</li> 
-
+                     * 获取Sorting of returned results. Valid values of SortBy.Field:
+<li>CreateTime: Creation time.</li>If left blank, the default value of SortBy.Field is CreateTime, and the default value of SortBy.Order is Asc.
+                     * @return SortBy Sorting of returned results. Valid values of SortBy.Field:
+<li>CreateTime: Creation time.</li>If left blank, the default value of SortBy.Field is CreateTime, and the default value of SortBy.Order is Asc.
                      * 
                      */
                     SortBy GetSortBy() const;
 
                     /**
-                     * 设置Sort the returned results according to this field. 
-SortBy.Field Values include: 
-<li>UpdateTime: (Default) Create time of the storage.</li>SortBy.Order Values include: 
-<li>Asc: (Default) The order is ascend.</li> 
-
-                     * @param _sortBy Sort the returned results according to this field. 
-SortBy.Field Values include: 
-<li>UpdateTime: (Default) Create time of the storage.</li>SortBy.Order Values include: 
-<li>Asc: (Default) The order is ascend.</li> 
-
+                     * 设置Sorting of returned results. Valid values of SortBy.Field:
+<li>CreateTime: Creation time.</li>If left blank, the default value of SortBy.Field is CreateTime, and the default value of SortBy.Order is Asc.
+                     * @param _sortBy Sorting of returned results. Valid values of SortBy.Field:
+<li>CreateTime: Creation time.</li>If left blank, the default value of SortBy.Field is CreateTime, and the default value of SortBy.Order is Asc.
                      * 
                      */
                     void SetSortBy(const SortBy& _sortBy);
@@ -132,15 +120,15 @@ SortBy.Field Values include:
                     bool SortByHasBeenSet() const;
 
                     /**
-                     * 获取Offset for paginated queries. Default value: `0`.
-                     * @return Offset Offset for paginated queries. Default value: `0`.
+                     * 获取Starting offset amount for pagination return. Default value: 0.
+                     * @return Offset Starting offset amount for pagination return. Default value: 0.
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置Offset for paginated queries. Default value: `0`.
-                     * @param _offset Offset for paginated queries. Default value: `0`.
+                     * 设置Starting offset amount for pagination return. Default value: 0.
+                     * @param _offset Starting offset amount for pagination return. Default value: 0.
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -153,15 +141,15 @@ SortBy.Field Values include:
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取Limit on paginated queries. Default value: `20`. Maximum value: `1000`.
-                     * @return Limit Limit on paginated queries. Default value: `20`. Maximum value: `1000`.
+                     * 获取Number of records returned in pages. Default value is 20. Maximum value is 1000.
+                     * @return Limit Number of records returned in pages. Default value is 20. Maximum value is 1000.
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置Limit on paginated queries. Default value: `20`. Maximum value: `1000`.
-                     * @param _limit Limit on paginated queries. Default value: `20`. Maximum value: `1000`.
+                     * 设置Number of records returned in pages. Default value is 20. Maximum value is 1000.
+                     * @param _limit Number of records returned in pages. Default value is 20. Maximum value is 1000.
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -176,37 +164,34 @@ SortBy.Field Values include:
                 private:
 
                     /**
-                     * <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+                     * <b>Video-on-demand (VOD) Professional Edition [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
                      */
                     uint64_t m_subAppId;
                     bool m_subAppIdHasBeenSet;
 
                     /**
-                     * Filter criteria. The maximum number of Filters.Values is `20`. If this parameter is not input, all storage under the current SubAppId will be returned. The detailed filter criteria are as follows:
-<li>BucketId: Filter by the ID of bucket;</li>
-<li>StorageName: Filter by the name of storage.</li>
+                     * Filter criteria. The maximum number of Filters.Values is 20. If the length of Filters is 0, perform a paging query for the storage information under sub-app SubAppId. The detailed filter criteria are as follows:
+<li>BucketId<br>   Filter by [<strong>bucket ID</strong>].<br>   Type: String<br>   Required: No</li>
+<li>StorageName<br>   Filter by <strong>storage name</strong>.<br>   Type: String<br>   Required: No</li>
                      */
                     std::vector<Filter> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * Sort the returned results according to this field. 
-SortBy.Field Values include: 
-<li>UpdateTime: (Default) Create time of the storage.</li>SortBy.Order Values include: 
-<li>Asc: (Default) The order is ascend.</li> 
-
+                     * Sorting of returned results. Valid values of SortBy.Field:
+<li>CreateTime: Creation time.</li>If left blank, the default value of SortBy.Field is CreateTime, and the default value of SortBy.Order is Asc.
                      */
                     SortBy m_sortBy;
                     bool m_sortByHasBeenSet;
 
                     /**
-                     * Offset for paginated queries. Default value: `0`.
+                     * Starting offset amount for pagination return. Default value: 0.
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * Limit on paginated queries. Default value: `20`. Maximum value: `1000`.
+                     * Number of records returned in pages. Default value is 20. Maximum value is 1000.
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;

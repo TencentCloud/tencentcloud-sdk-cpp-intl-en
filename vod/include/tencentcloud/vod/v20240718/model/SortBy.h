@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Sort by criterion
+                * Attribute for sorting.
                 */
                 class SortBy : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Sort by field
-                     * @return Field Sort by field
+                     * 获取Order field.
+                     * @return Field Order field.
                      * 
                      */
                     std::string GetField() const;
 
                     /**
-                     * 设置Sort by field
-                     * @param _field Sort by field
+                     * 设置Order field.
+                     * @param _field Order field.
                      * 
                      */
                     void SetField(const std::string& _field);
@@ -68,15 +68,23 @@ namespace TencentCloud
                     bool FieldHasBeenSet() const;
 
                     /**
-                     * 获取Sorting order. Valid values: Asc (ascending), Desc (descending)
-                     * @return Order Sorting order. Valid values: Asc (ascending), Desc (descending)
+                     * 获取Sorting method. Optional values:
+<li>Asc: ascending order;</li>
+<li>Desc: descending order.</li>
+                     * @return Order Sorting method. Optional values:
+<li>Asc: ascending order;</li>
+<li>Desc: descending order.</li>
                      * 
                      */
                     std::string GetOrder() const;
 
                     /**
-                     * 设置Sorting order. Valid values: Asc (ascending), Desc (descending)
-                     * @param _order Sorting order. Valid values: Asc (ascending), Desc (descending)
+                     * 设置Sorting method. Optional values:
+<li>Asc: ascending order;</li>
+<li>Desc: descending order.</li>
+                     * @param _order Sorting method. Optional values:
+<li>Asc: ascending order;</li>
+<li>Desc: descending order.</li>
                      * 
                      */
                     void SetOrder(const std::string& _order);
@@ -91,13 +99,15 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Sort by field
+                     * Order field.
                      */
                     std::string m_field;
                     bool m_fieldHasBeenSet;
 
                     /**
-                     * Sorting order. Valid values: Asc (ascending), Desc (descending)
+                     * Sorting method. Optional values:
+<li>Asc: ascending order;</li>
+<li>Desc: descending order.</li>
                      */
                     std::string m_order;
                     bool m_orderHasBeenSet;

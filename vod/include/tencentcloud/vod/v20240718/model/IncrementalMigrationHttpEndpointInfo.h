@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Incremental migration source address information.
+                * Incremental migration origin server address info.
                 */
                 class IncrementalMigrationHttpEndpointInfo : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Address information, supporting domain names or IP addresses.
-                     * @return Endpoint Address information, supporting domain names or IP addresses.
+                     * 获取Address information supports IP address.
+                     * @return Endpoint Address information supports IP address.
                      * 
                      */
                     std::string GetEndpoint() const;
 
                     /**
-                     * 设置Address information, supporting domain names or IP addresses.
-                     * @param _endpoint Address information, supporting domain names or IP addresses.
+                     * 设置Address information supports IP address.
+                     * @param _endpoint Address information supports IP address.
                      * 
                      */
                     void SetEndpoint(const std::string& _endpoint);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool EndpointHasBeenSet() const;
 
                     /**
-                     * 获取Backup address information.
-                     * @return StandbyEndpointSet Backup address information.
+                     * 获取Backup address info.
+                     * @return StandbyEndpointSet Backup address info.
                      * 
                      */
                     std::vector<std::string> GetStandbyEndpointSet() const;
 
                     /**
-                     * 设置Backup address information.
-                     * @param _standbyEndpointSet Backup address information.
+                     * 设置Backup address info.
+                     * @param _standbyEndpointSet Backup address info.
                      * 
                      */
                     void SetStandbyEndpointSet(const std::vector<std::string>& _standbyEndpointSet);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Address information, supporting domain names or IP addresses.
+                     * Address information supports IP address.
                      */
                     std::string m_endpoint;
                     bool m_endpointHasBeenSet;
 
                     /**
-                     * Backup address information.
+                     * Backup address info.
                      */
                     std::vector<std::string> m_standbyEndpointSet;
                     bool m_standbyEndpointSetHasBeenSet;

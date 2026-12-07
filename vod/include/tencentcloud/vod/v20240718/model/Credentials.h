@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Credentials.
+                * Temporary access credential.
                 */
                 class Credentials : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Access Key ID.
-                     * @return AccessKeyId Access Key ID.
+                     * 获取<p>Access credential ID.</p>
+                     * @return AccessKeyId <p>Access credential ID.</p>
                      * 
                      */
                     std::string GetAccessKeyId() const;
 
                     /**
-                     * 设置Access Key ID.
-                     * @param _accessKeyId Access Key ID.
+                     * 设置<p>Access credential ID.</p>
+                     * @param _accessKeyId <p>Access credential ID.</p>
                      * 
                      */
                     void SetAccessKeyId(const std::string& _accessKeyId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool AccessKeyIdHasBeenSet() const;
 
                     /**
-                     * 获取Secret Access Key.
-                     * @return SecretAccessKey Secret Access Key.
+                     * 获取<p>Access credential Key.</p>
+                     * @return SecretAccessKey <p>Access credential Key.</p>
                      * 
                      */
                     std::string GetSecretAccessKey() const;
 
                     /**
-                     * 设置Secret Access Key.
-                     * @param _secretAccessKey Secret Access Key.
+                     * 设置<p>Access credential Key.</p>
+                     * @param _secretAccessKey <p>Access credential Key.</p>
                      * 
                      */
                     void SetSecretAccessKey(const std::string& _secretAccessKey);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool SecretAccessKeyHasBeenSet() const;
 
                     /**
-                     * 获取The session token length depends on the binding policy and is no longer than 4096 bytes.
-                     * @return SessionToken The session token length depends on the binding policy and is no longer than 4096 bytes.
+                     * 获取<p>Access credential Token. Its length is related to the bound policy, with a maximum of no more than 4096 bytes.</p>
+                     * @return SessionToken <p>Access credential Token. Its length is related to the bound policy, with a maximum of no more than 4096 bytes.</p>
                      * 
                      */
                     std::string GetSessionToken() const;
 
                     /**
-                     * 设置The session token length depends on the binding policy and is no longer than 4096 bytes.
-                     * @param _sessionToken The session token length depends on the binding policy and is no longer than 4096 bytes.
+                     * 设置<p>Access credential Token. Its length is related to the bound policy, with a maximum of no more than 4096 bytes.</p>
+                     * @param _sessionToken <p>Access credential Token. Its length is related to the bound policy, with a maximum of no more than 4096 bytes.</p>
                      * 
                      */
                     void SetSessionToken(const std::string& _sessionToken);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool SessionTokenHasBeenSet() const;
 
                     /**
-                     * 获取The expiration time of the credentials.
-                     * @return Expiration The expiration time of the credentials.
+                     * 获取<p>Expiration time of the access credential.</p>
+                     * @return Expiration <p>Expiration time of the access credential.</p>
                      * 
                      */
                     std::string GetExpiration() const;
 
                     /**
-                     * 设置The expiration time of the credentials.
-                     * @param _expiration The expiration time of the credentials.
+                     * 设置<p>Expiration time of the access credential.</p>
+                     * @param _expiration <p>Expiration time of the access credential.</p>
                      * 
                      */
                     void SetExpiration(const std::string& _expiration);
@@ -133,25 +133,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Access Key ID.
+                     * <p>Access credential ID.</p>
                      */
                     std::string m_accessKeyId;
                     bool m_accessKeyIdHasBeenSet;
 
                     /**
-                     * Secret Access Key.
+                     * <p>Access credential Key.</p>
                      */
                     std::string m_secretAccessKey;
                     bool m_secretAccessKeyHasBeenSet;
 
                     /**
-                     * The session token length depends on the binding policy and is no longer than 4096 bytes.
+                     * <p>Access credential Token. Its length is related to the bound policy, with a maximum of no more than 4096 bytes.</p>
                      */
                     std::string m_sessionToken;
                     bool m_sessionTokenHasBeenSet;
 
                     /**
-                     * The expiration time of the credentials.
+                     * <p>Expiration time of the access credential.</p>
                      */
                     std::string m_expiration;
                     bool m_expirationHasBeenSet;

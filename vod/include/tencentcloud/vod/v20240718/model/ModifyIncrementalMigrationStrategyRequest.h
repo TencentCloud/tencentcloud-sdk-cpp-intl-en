@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-                     * @return SubAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+                     * 获取<b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+                     * @return SubAppId <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
                      * 
                      */
                     uint64_t GetSubAppId() const;
 
                     /**
-                     * 设置<b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
-                     * @param _subAppId <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+                     * 设置<b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
+                     * @param _subAppId <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
                      * 
                      */
                     void SetSubAppId(const uint64_t& _subAppId);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool SubAppIdHasBeenSet() const;
 
                     /**
-                     * 获取The bucket ID where the strategy takes effect.
-                     * @return BucketId The bucket ID where the strategy takes effect.
+                     * 获取Bucket ID for policy enforcement.
+                     * @return BucketId Bucket ID for policy enforcement.
                      * 
                      */
                     std::string GetBucketId() const;
 
                     /**
-                     * 设置The bucket ID where the strategy takes effect.
-                     * @param _bucketId The bucket ID where the strategy takes effect.
+                     * 设置Bucket ID for policy enforcement.
+                     * @param _bucketId Bucket ID for policy enforcement.
                      * 
                      */
                     void SetBucketId(const std::string& _bucketId);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool BucketIdHasBeenSet() const;
 
                     /**
-                     * 获取The ID of the incremental migration strategy.
-                     * @return StrategyId The ID of the incremental migration strategy.
+                     * 获取Incremental migration policy ID.
+                     * @return StrategyId Incremental migration policy ID.
                      * 
                      */
                     std::string GetStrategyId() const;
 
                     /**
-                     * 设置The ID of the incremental migration strategy.
-                     * @param _strategyId The ID of the incremental migration strategy.
+                     * 设置Incremental migration policy ID.
+                     * @param _strategyId Incremental migration policy ID.
                      * 
                      */
                     void SetStrategyId(const std::string& _strategyId);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool StrategyIdHasBeenSet() const;
 
                     /**
-                     * 获取The name of the incremental migration strategy.
-                     * @return StrategyName The name of the incremental migration strategy.
+                     * 获取Policy Name. If not filled or filled with an empty string, do not modify.
+                     * @return StrategyName Policy Name. If not filled or filled with an empty string, do not modify.
                      * 
                      */
                     std::string GetStrategyName() const;
 
                     /**
-                     * 设置The name of the incremental migration strategy.
-                     * @param _strategyName The name of the incremental migration strategy.
+                     * 设置Policy Name. If not filled or filled with an empty string, do not modify.
+                     * @param _strategyName Policy Name. If not filled or filled with an empty string, do not modify.
                      * 
                      */
                     void SetStrategyName(const std::string& _strategyName);
@@ -128,19 +128,15 @@ namespace TencentCloud
                     bool StrategyNameHasBeenSet() const;
 
                     /**
-                     * 获取Source type. Valid values: 
-<li>HTTP: (Default) the source type is HTTP.</li>
-                     * @return OriginType Source type. Valid values: 
-<li>HTTP: (Default) the source type is HTTP.</li>
+                     * 获取Origin server type. Valid values: <li>HTTP: HTTP origin.</li> If left blank or filled with an empty string, no modification will be made.
+                     * @return OriginType Origin server type. Valid values: <li>HTTP: HTTP origin.</li> If left blank or filled with an empty string, no modification will be made.
                      * 
                      */
                     std::string GetOriginType() const;
 
                     /**
-                     * 设置Source type. Valid values: 
-<li>HTTP: (Default) the source type is HTTP.</li>
-                     * @param _originType Source type. Valid values: 
-<li>HTTP: (Default) the source type is HTTP.</li>
+                     * 设置Origin server type. Valid values: <li>HTTP: HTTP origin.</li> If left blank or filled with an empty string, no modification will be made.
+                     * @param _originType Origin server type. Valid values: <li>HTTP: HTTP origin.</li> If left blank or filled with an empty string, no modification will be made.
                      * 
                      */
                     void SetOriginType(const std::string& _originType);
@@ -153,15 +149,15 @@ namespace TencentCloud
                     bool OriginTypeHasBeenSet() const;
 
                     /**
-                     * 获取Incremental migration HTTP origin source configuration. If left blank, it will default to no modification.
-                     * @return HttpOriginConfig Incremental migration HTTP origin source configuration. If left blank, it will default to no modification.
+                     * 获取HTTP origin server configuration, unchanged by default if left blank.
+                     * @return HttpOriginConfig HTTP origin server configuration, unchanged by default if left blank.
                      * 
                      */
                     IncrementalMigrationHttpOriginConfig GetHttpOriginConfig() const;
 
                     /**
-                     * 设置Incremental migration HTTP origin source configuration. If left blank, it will default to no modification.
-                     * @param _httpOriginConfig Incremental migration HTTP origin source configuration. If left blank, it will default to no modification.
+                     * 设置HTTP origin server configuration, unchanged by default if left blank.
+                     * @param _httpOriginConfig HTTP origin server configuration, unchanged by default if left blank.
                      * 
                      */
                     void SetHttpOriginConfig(const IncrementalMigrationHttpOriginConfig& _httpOriginConfig);
@@ -176,38 +172,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <b>The ID of [VOD Professional Application](http://tencentcloud.com/document/product/266/67977).</b>
+                     * <b>Video-on-demand (VOD) [Professional Edition](https://www.tencentcloud.com/document/product/266/115396?from_cn_redirect=1) [application](https://www.tencentcloud.com/document/product/266/14574?from_cn_redirect=1) ID.</b>
                      */
                     uint64_t m_subAppId;
                     bool m_subAppIdHasBeenSet;
 
                     /**
-                     * The bucket ID where the strategy takes effect.
+                     * Bucket ID for policy enforcement.
                      */
                     std::string m_bucketId;
                     bool m_bucketIdHasBeenSet;
 
                     /**
-                     * The ID of the incremental migration strategy.
+                     * Incremental migration policy ID.
                      */
                     std::string m_strategyId;
                     bool m_strategyIdHasBeenSet;
 
                     /**
-                     * The name of the incremental migration strategy.
+                     * Policy Name. If not filled or filled with an empty string, do not modify.
                      */
                     std::string m_strategyName;
                     bool m_strategyNameHasBeenSet;
 
                     /**
-                     * Source type. Valid values: 
-<li>HTTP: (Default) the source type is HTTP.</li>
+                     * Origin server type. Valid values: <li>HTTP: HTTP origin.</li> If left blank or filled with an empty string, no modification will be made.
                      */
                     std::string m_originType;
                     bool m_originTypeHasBeenSet;
 
                     /**
-                     * Incremental migration HTTP origin source configuration. If left blank, it will default to no modification.
+                     * HTTP origin server configuration, unchanged by default if left blank.
                      */
                     IncrementalMigrationHttpOriginConfig m_httpOriginConfig;
                     bool m_httpOriginConfigHasBeenSet;

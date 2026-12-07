@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * General response for data query reports.
+                * Common response of data report queries.
                 */
                 class ReportDataResult : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Result data in Base64 encoding.
-                     * @return DataResult Result data in Base64 encoding.
+                     * 获取<p>Base64-encoded result data.</p>
+                     * @return DataResult <p>Base64-encoded result data.</p>
                      * 
                      */
                     std::string GetDataResult() const;
 
                     /**
-                     * 设置Result data in Base64 encoding.
-                     * @param _dataResult Result data in Base64 encoding.
+                     * 设置<p>Base64-encoded result data.</p>
+                     * @param _dataResult <p>Base64-encoded result data.</p>
                      * 
                      */
                     void SetDataResult(const std::string& _dataResult);
@@ -68,19 +68,15 @@ namespace TencentCloud
                     bool DataResultHasBeenSet() const;
 
                     /**
-                     * 获取Executed SQL.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @return ExecSql Executed SQL.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 获取<p>Executed SQL statement.</p>
+                     * @return ExecSql <p>Executed SQL statement.</p>
                      * 
                      */
                     std::string GetExecSql() const;
 
                     /**
-                     * 设置Executed SQL.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @param _execSql Executed SQL.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 设置<p>Executed SQL statement.</p>
+                     * @param _execSql <p>Executed SQL statement.</p>
                      * 
                      */
                     void SetExecSql(const std::string& _execSql);
@@ -93,19 +89,15 @@ Note: This field may return null, indicating that no valid values can be obtaine
                     bool ExecSqlHasBeenSet() const;
 
                     /**
-                     * 获取Execution time.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @return ExecTime Execution time.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 获取<p>Execution duration, in milliseconds.</p>
+                     * @return ExecTime <p>Execution duration, in milliseconds.</p>
                      * 
                      */
                     int64_t GetExecTime() const;
 
                     /**
-                     * 设置Execution time.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @param _execTime Execution time.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 设置<p>Execution duration, in milliseconds.</p>
+                     * @param _execTime <p>Execution duration, in milliseconds.</p>
                      * 
                      */
                     void SetExecTime(const int64_t& _execTime);
@@ -118,19 +110,15 @@ Note: This field may return null, indicating that no valid values can be obtaine
                     bool ExecTimeHasBeenSet() const;
 
                     /**
-                     * 获取Query index ID.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @return IndexId Query index ID.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 获取<p>Metric ID.</p>
+                     * @return IndexId <p>Metric ID.</p>
                      * 
                      */
                     std::string GetIndexId() const;
 
                     /**
-                     * 设置Query index ID.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @param _indexId Query index ID.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 设置<p>Metric ID.</p>
+                     * @param _indexId <p>Metric ID.</p>
                      * 
                      */
                     void SetIndexId(const std::string& _indexId);
@@ -145,28 +133,25 @@ Note: This field may return null, indicating that no valid values can be obtaine
                 private:
 
                     /**
-                     * Result data in Base64 encoding.
+                     * <p>Base64-encoded result data.</p>
                      */
                     std::string m_dataResult;
                     bool m_dataResultHasBeenSet;
 
                     /**
-                     * Executed SQL.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * <p>Executed SQL statement.</p>
                      */
                     std::string m_execSql;
                     bool m_execSqlHasBeenSet;
 
                     /**
-                     * Execution time.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * <p>Execution duration, in milliseconds.</p>
                      */
                     int64_t m_execTime;
                     bool m_execTimeHasBeenSet;
 
                     /**
-                     * Query index ID.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * <p>Metric ID.</p>
                      */
                     std::string m_indexId;
                     bool m_indexIdHasBeenSet;

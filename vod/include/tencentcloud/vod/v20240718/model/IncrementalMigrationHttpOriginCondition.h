@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Incremental migration back-to-source conditions.
+                * Incremental migration origin-pull condition.
                 */
                 class IncrementalMigrationHttpOriginCondition : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取HTTP code to trigger back-to-source conditions. If not filled, the default value is `404`.
-                     * @return HttpStatusCode HTTP code to trigger back-to-source conditions. If not filled, the default value is `404`.
+                     * 获取HTTP Code that triggers the origin-pull condition. If left blank, the default value is `404`.
+                     * @return HttpStatusCode HTTP Code that triggers the origin-pull condition. If left blank, the default value is `404`.
                      * 
                      */
                     uint64_t GetHttpStatusCode() const;
 
                     /**
-                     * 设置HTTP code to trigger back-to-source conditions. If not filled, the default value is `404`.
-                     * @param _httpStatusCode HTTP code to trigger back-to-source conditions. If not filled, the default value is `404`.
+                     * 设置HTTP Code that triggers the origin-pull condition. If left blank, the default value is `404`.
+                     * @param _httpStatusCode HTTP Code that triggers the origin-pull condition. If left blank, the default value is `404`.
                      * 
                      */
                     void SetHttpStatusCode(const uint64_t& _httpStatusCode);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool HttpStatusCodeHasBeenSet() const;
 
                     /**
-                     * 获取Object key prefix to trigger back-to-source conditions
-                     * @return Prefix Object key prefix to trigger back-to-source conditions
+                     * 获取Object key prefix that triggers the origin-pull condition.
+                     * @return Prefix Object key prefix that triggers the origin-pull condition.
                      * 
                      */
                     std::string GetPrefix() const;
 
                     /**
-                     * 设置Object key prefix to trigger back-to-source conditions
-                     * @param _prefix Object key prefix to trigger back-to-source conditions
+                     * 设置Object key prefix that triggers the origin-pull condition.
+                     * @param _prefix Object key prefix that triggers the origin-pull condition.
                      * 
                      */
                     void SetPrefix(const std::string& _prefix);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * HTTP code to trigger back-to-source conditions. If not filled, the default value is `404`.
+                     * HTTP Code that triggers the origin-pull condition. If left blank, the default value is `404`.
                      */
                     uint64_t m_httpStatusCode;
                     bool m_httpStatusCodeHasBeenSet;
 
                     /**
-                     * Object key prefix to trigger back-to-source conditions
+                     * Object key prefix that triggers the origin-pull condition.
                      */
                     std::string m_prefix;
                     bool m_prefixHasBeenSet;

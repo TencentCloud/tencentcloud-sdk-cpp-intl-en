@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Input parameters of an image watermark template
+                * Input parameters of the image watermark template
                 */
                 class ImageWatermarkInputForUpdate : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. Supports jpeg and png image formats.
-                     * @return ImageContent Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. Supports jpeg and png image formats.
+                     * 获取Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. jpeg and png image formats are supported.
+                     * @return ImageContent Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. jpeg and png image formats are supported.
                      * 
                      */
                     std::string GetImageContent() const;
 
                     /**
-                     * 设置Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. Supports jpeg and png image formats.
-                     * @param _imageContent Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. Supports jpeg and png image formats.
+                     * 设置Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. jpeg and png image formats are supported.
+                     * @param _imageContent Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. jpeg and png image formats are supported.
                      * 
                      */
                     void SetImageContent(const std::string& _imageContent);
@@ -97,10 +97,10 @@ namespace TencentCloud
                     bool WidthHasBeenSet() const;
 
                     /**
-                     * 获取Height of a watermark, supporting two formats: % and px.
+                     * 获取Height of the watermark. Supports two formats: % and px.
 <li>If a string ends with %, it indicates that the `Height` of a watermark is a percentage of a video's height. For example, `10%` means that `Height` is 10% of a video's height.</li>
 <li>If a string ends with px, it means the watermark Height is in pixels. For example, 100px means the Height is 100 pixels. Value range: 0 or [8, 4096].</li>
-                     * @return Height Height of a watermark, supporting two formats: % and px.
+                     * @return Height Height of the watermark. Supports two formats: % and px.
 <li>If a string ends with %, it indicates that the `Height` of a watermark is a percentage of a video's height. For example, `10%` means that `Height` is 10% of a video's height.</li>
 <li>If a string ends with px, it means the watermark Height is in pixels. For example, 100px means the Height is 100 pixels. Value range: 0 or [8, 4096].</li>
                      * 
@@ -108,10 +108,10 @@ namespace TencentCloud
                     std::string GetHeight() const;
 
                     /**
-                     * 设置Height of a watermark, supporting two formats: % and px.
+                     * 设置Height of the watermark. Supports two formats: % and px.
 <li>If a string ends with %, it indicates that the `Height` of a watermark is a percentage of a video's height. For example, `10%` means that `Height` is 10% of a video's height.</li>
 <li>If a string ends with px, it means the watermark Height is in pixels. For example, 100px means the Height is 100 pixels. Value range: 0 or [8, 4096].</li>
-                     * @param _height Height of a watermark, supporting two formats: % and px.
+                     * @param _height Height of the watermark. Supports two formats: % and px.
 <li>If a string ends with %, it indicates that the `Height` of a watermark is a percentage of a video's height. For example, `10%` means that `Height` is 10% of a video's height.</li>
 <li>If a string ends with px, it means the watermark Height is in pixels. For example, 100px means the Height is 100 pixels. Value range: 0 or [8, 4096].</li>
                      * 
@@ -127,26 +127,26 @@ namespace TencentCloud
 
                     /**
                      * 获取Watermark repeat type. Usage scenario: the watermark is a dynamic image. Value range:
-<li>once: The dynamic watermark no longer appears after it is finished playing;</li>
-<li>repeat_last_frame: After the watermark finished playing, stay on the last frame;</li>
-<li>repeat: The watermark loops until the video ends.</li>
+<li>once: The dynamic watermark will no longer appear after it has finished playing;</li>
+<li>repeat_last_frame: After the watermark finishes playing, stay on the last frame;</li>
+<li>repeat: Watermark loops until the video ends.</li>
                      * @return RepeatType Watermark repeat type. Usage scenario: the watermark is a dynamic image. Value range:
-<li>once: The dynamic watermark no longer appears after it is finished playing;</li>
-<li>repeat_last_frame: After the watermark finished playing, stay on the last frame;</li>
-<li>repeat: The watermark loops until the video ends.</li>
+<li>once: The dynamic watermark will no longer appear after it has finished playing;</li>
+<li>repeat_last_frame: After the watermark finishes playing, stay on the last frame;</li>
+<li>repeat: Watermark loops until the video ends.</li>
                      * 
                      */
                     std::string GetRepeatType() const;
 
                     /**
                      * 设置Watermark repeat type. Usage scenario: the watermark is a dynamic image. Value range:
-<li>once: The dynamic watermark no longer appears after it is finished playing;</li>
-<li>repeat_last_frame: After the watermark finished playing, stay on the last frame;</li>
-<li>repeat: The watermark loops until the video ends.</li>
+<li>once: The dynamic watermark will no longer appear after it has finished playing;</li>
+<li>repeat_last_frame: After the watermark finishes playing, stay on the last frame;</li>
+<li>repeat: Watermark loops until the video ends.</li>
                      * @param _repeatType Watermark repeat type. Usage scenario: the watermark is a dynamic image. Value range:
-<li>once: The dynamic watermark no longer appears after it is finished playing;</li>
-<li>repeat_last_frame: After the watermark finished playing, stay on the last frame;</li>
-<li>repeat: The watermark loops until the video ends.</li>
+<li>once: The dynamic watermark will no longer appear after it has finished playing;</li>
+<li>repeat_last_frame: After the watermark finishes playing, stay on the last frame;</li>
+<li>repeat: Watermark loops until the video ends.</li>
                      * 
                      */
                     void SetRepeatType(const std::string& _repeatType);
@@ -190,7 +190,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. Supports jpeg and png image formats.
+                     * Base64-encoded string (https://tools.ietf.org/html/rfc4648) of the watermark image. jpeg and png image formats are supported.
                      */
                     std::string m_imageContent;
                     bool m_imageContentHasBeenSet;
@@ -204,7 +204,7 @@ namespace TencentCloud
                     bool m_widthHasBeenSet;
 
                     /**
-                     * Height of a watermark, supporting two formats: % and px.
+                     * Height of the watermark. Supports two formats: % and px.
 <li>If a string ends with %, it indicates that the `Height` of a watermark is a percentage of a video's height. For example, `10%` means that `Height` is 10% of a video's height.</li>
 <li>If a string ends with px, it means the watermark Height is in pixels. For example, 100px means the Height is 100 pixels. Value range: 0 or [8, 4096].</li>
                      */
@@ -213,9 +213,9 @@ namespace TencentCloud
 
                     /**
                      * Watermark repeat type. Usage scenario: the watermark is a dynamic image. Value range:
-<li>once: The dynamic watermark no longer appears after it is finished playing;</li>
-<li>repeat_last_frame: After the watermark finished playing, stay on the last frame;</li>
-<li>repeat: The watermark loops until the video ends.</li>
+<li>once: The dynamic watermark will no longer appear after it has finished playing;</li>
+<li>repeat_last_frame: After the watermark finishes playing, stay on the last frame;</li>
+<li>repeat: Watermark loops until the video ends.</li>
                      */
                     std::string m_repeatType;
                     bool m_repeatTypeHasBeenSet;

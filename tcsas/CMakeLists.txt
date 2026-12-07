@@ -42,9 +42,10 @@ set(tcsas_public_header_model
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGListResp.h
   include/tencentcloud/tcsas/v20250106/model/DeleteApplicationResponse.h
   include/tencentcloud/tcsas/v20250106/model/ResetMNPAppSecretResp.h
-  include/tencentcloud/tcsas/v20250106/model/DeleteUserRequest.h
+  include/tencentcloud/tcsas/v20250106/model/DescribePaymentDataLineChartResponse.h
   include/tencentcloud/tcsas/v20250106/model/MNPVersionSubPackageInfo.h
   include/tencentcloud/tcsas/v20250106/model/CreateMNPVersionRequest.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeAppReportDetailedData.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNPAccessAnalysisOverviewRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeApplicationConfigInfosResponse.h
   include/tencentcloud/tcsas/v20250106/model/DescribeGlobalOverviewReportDetailResponse.h
@@ -81,7 +82,7 @@ set(tcsas_public_header_model
   include/tencentcloud/tcsas/v20250106/model/DescribeMNPSensitiveAPIPermissionListResp.h
   include/tencentcloud/tcsas/v20250106/model/ChangePaymentBoundMerchantResponse.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNPSubscribeMessageTemplateListResp.h
-  include/tencentcloud/tcsas/v20250106/model/DescribeMNGVersionResponse.h
+  include/tencentcloud/tcsas/v20250106/model/DescribePaymentDataDetailResponse.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGSubscribeMessageTemplateLibraryListResponse.h
   include/tencentcloud/tcsas/v20250106/model/CreateDomainParam.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNPAdvertisingDetailResponse.h
@@ -99,9 +100,12 @@ set(tcsas_public_header_model
   include/tencentcloud/tcsas/v20250106/model/MNPSubscribeMessageTemplateDetailResp.h
   include/tencentcloud/tcsas/v20250106/model/DescribePaymentDataLineChartRequest.h
   include/tencentcloud/tcsas/v20250106/model/MNPI18NSyncDto.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeAppDeviceRankingRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNPSensitiveAPIPermissionListResponse.h
-  include/tencentcloud/tcsas/v20250106/model/DescribePaymentDataDetailResponse.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeMNGVersionResponse.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNPApprovalListResp.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeApplicationUsageAnalysisResponse.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeAppAdvertChartRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNPAccessAnalysisOverviewResponse.h
   include/tencentcloud/tcsas/v20250106/model/ProcessMNPSensitiveAPIPermissionApprovalResponse.h
   include/tencentcloud/tcsas/v20250106/model/CreateMNPAppSecretResp.h
@@ -114,6 +118,7 @@ set(tcsas_public_header_model
   include/tencentcloud/tcsas/v20250106/model/CreateMNPApprovalResp.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGVersionRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeApplicationConfigInfo.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeAppReportOverviewDataRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGSubscribeMessageTemplateListResponse.h
   include/tencentcloud/tcsas/v20250106/model/AccessAnalysisDetail.h
   include/tencentcloud/tcsas/v20250106/model/CreateMNGApprovalRequest.h
@@ -190,6 +195,7 @@ set(tcsas_public_header_model
   include/tencentcloud/tcsas/v20250106/model/TeamAdminUserInfo.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGVersionAuditListResp.h
   include/tencentcloud/tcsas/v20250106/model/DescribeTempSecret4UploadFile2CosResponse.h
+  include/tencentcloud/tcsas/v20250106/model/AnalysisDataData.h
   include/tencentcloud/tcsas/v20250106/model/ApproveMNPPaymentEnableResponse.h
   include/tencentcloud/tcsas/v20250106/model/DescribeUserDetailResp.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNPReleasedVersionHistoryRequest.h
@@ -197,6 +203,7 @@ set(tcsas_public_header_model
   include/tencentcloud/tcsas/v20250106/model/ModifyTeamMemberRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeAPPDataDetailLineChartRequest.h
   include/tencentcloud/tcsas/v20250106/model/ResetMNGAppSecretRequest.h
+  include/tencentcloud/tcsas/v20250106/model/SubscribeMessageTemplateLibraryKeywordI18nInfoResp.h
   include/tencentcloud/tcsas/v20250106/model/DescribeSubscribeMessageTemplateLibraryKeywordData.h
   include/tencentcloud/tcsas/v20250106/model/DescribeRevertOnlineVersionPageResp.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGAccessAnalysisDetailResponse.h
@@ -208,7 +215,7 @@ set(tcsas_public_header_model
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGAccessAnalysisLineChartResponse.h
   include/tencentcloud/tcsas/v20250106/model/CreateMNGVersionResp.h
   include/tencentcloud/tcsas/v20250106/model/RollbackMNPVersionResponse.h
-  include/tencentcloud/tcsas/v20250106/model/DescribeMNPApprovalListRequest.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeSubscribeMessageTemplateLibraryResp.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGPaymentRetentionAnalysisResponse.h
   include/tencentcloud/tcsas/v20250106/model/DescribeGlobalDomainsListData.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNPManagerDetailData.h
@@ -247,12 +254,14 @@ set(tcsas_public_header_model
   include/tencentcloud/tcsas/v20250106/model/DescribeMNPVersionAuditListResponse.h
   include/tencentcloud/tcsas/v20250106/model/DeleteGlobalDomainRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGSubscribeMessageTemplateLibraryResp.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeDeviceRankRes.h
   include/tencentcloud/tcsas/v20250106/model/CreateGlobalDomainACLRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeTeamMemberListResponse.h
   include/tencentcloud/tcsas/v20250106/model/CreatePresetKeyResponse.h
   include/tencentcloud/tcsas/v20250106/model/DescribeTeamMemberListRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGMAUMonthlyComparisonMetricCardRequest.h
-  include/tencentcloud/tcsas/v20250106/model/DescribePaymentDataLineChartResponse.h
+  include/tencentcloud/tcsas/v20250106/model/DeleteUserRequest.h
+  include/tencentcloud/tcsas/v20250106/model/AdvertTrendChart.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGAdvertisingDetailRequest.h
   include/tencentcloud/tcsas/v20250106/model/QueryMNPMerchantInfoResponse.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNPPreviewResponse.h
@@ -271,6 +280,7 @@ set(tcsas_public_header_model
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGSubscribeMessageTemplateLibraryRequest.h
   include/tencentcloud/tcsas/v20250106/model/MAUDetail.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGPreviewResponse.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeAppDeviceRankingResponse.h
   include/tencentcloud/tcsas/v20250106/model/DescribeAPPDataDetailLineChartResponse.h
   include/tencentcloud/tcsas/v20250106/model/DescribeApplicationListResponse.h
   include/tencentcloud/tcsas/v20250106/model/DescribeRoleListResp.h
@@ -281,7 +291,7 @@ set(tcsas_public_header_model
   include/tencentcloud/tcsas/v20250106/model/QueryOnlineVersionResp.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNPVersionAuditListResp.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGCategoryRequest.h
-  include/tencentcloud/tcsas/v20250106/model/DescribeSubscribeMessageTemplateLibraryResp.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeMNPApprovalListRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeApplicationConfigInfosRequest.h
   include/tencentcloud/tcsas/v20250106/model/CreateTeamMemberInfoReq.h
   include/tencentcloud/tcsas/v20250106/model/DownloadApplicationConfigResp.h
@@ -345,18 +355,21 @@ set(tcsas_public_header_model
   include/tencentcloud/tcsas/v20250106/model/CreateMNGAppSecretResp.h
   include/tencentcloud/tcsas/v20250106/model/AccessAnalysisOverview.h
   include/tencentcloud/tcsas/v20250106/model/CreateMNPAppSecretRequest.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeApplicationUsageAnalysisRes.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeAppReportOverviewTrendChartResponse.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGCategoryResponse.h
   include/tencentcloud/tcsas/v20250106/model/MNPAdOverview.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGPaymentOverviewRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeUserResponse.h
   include/tencentcloud/tcsas/v20250106/model/DescribeApplicationSensitiveAPIListData.h
   include/tencentcloud/tcsas/v20250106/model/DescribeGlobalOverviewDataSummaryRequest.h
-  include/tencentcloud/tcsas/v20250106/model/SubscribeMessageTemplateLibraryKeywordI18nInfoResp.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeAppReportOverviewTrendChartRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNPSubscribeMessageTemplateLibraryListRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGAdvertisingDetailResponse.h
   include/tencentcloud/tcsas/v20250106/model/EnableApplicationSensitiveAPIRequest.h
   include/tencentcloud/tcsas/v20250106/model/GlobalDomainDeleteResp.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNPAppSecretResp.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeAppAdvertChartResponse.h
   include/tencentcloud/tcsas/v20250106/model/CreateGlobalDomainResp.h
   include/tencentcloud/tcsas/v20250106/model/DescribeApplicationSensitiveAPIListRequest.h
   include/tencentcloud/tcsas/v20250106/model/ModifyMNPAppSecretStatusResponse.h
@@ -365,15 +378,18 @@ set(tcsas_public_header_model
   include/tencentcloud/tcsas/v20250106/model/RequestPaymentMerchantBindingResponse.h
   include/tencentcloud/tcsas/v20250106/model/CreateApplicationSensitiveAPIReq.h
   include/tencentcloud/tcsas/v20250106/model/CreateMNGVersionResponse.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeAppReportOverviewDataResponse.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGSensitiveAPIPermissionApprovalResponse.h
   include/tencentcloud/tcsas/v20250106/model/EnableApplicationSensitiveAPIResponse.h
   include/tencentcloud/tcsas/v20250106/model/ProcessMNPApprovalResponse.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeDeviceRankData.h
   include/tencentcloud/tcsas/v20250106/model/ModifyMNGAppSecretStatusRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGAccessAnalysisLineChartRequest.h
   include/tencentcloud/tcsas/v20250106/model/RemoveMNPResponse.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNPSensitiveAPIPermissionApprovalListData.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNPVersionRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeApplicationListRequest.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeAppUsageAnalysisTrendChartRequest.h
   include/tencentcloud/tcsas/v20250106/model/MNGPaymentOverview.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGVersionResp.h
   include/tencentcloud/tcsas/v20250106/model/ModifyApplicationConfigResponse.h
@@ -405,6 +421,7 @@ set(tcsas_public_header_model
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGSubscribeMessageTemplateLibraryInfoResp.h
   include/tencentcloud/tcsas/v20250106/model/ChangePaymentBoundMerchantRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNPSensitiveAPIPermissionApprovalListRequest.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeAppReportDetailedDataResponse.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGListRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGAdvertisingOverviewRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGManagerDetailData.h
@@ -431,7 +448,9 @@ set(tcsas_public_header_model
   include/tencentcloud/tcsas/v20250106/model/DescribeAPPDataOverviewRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGDomainACLResponse.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNPSensitiveAPIPermissionApprovalData.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeAppReportDetailedDataRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNPSensitiveAPIPermissionApprovalListResponse.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeAppUsageAnalysisTrendChartResponse.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNPOfflinePackageURLRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeApplicationSensitiveAPIListResp.h
   include/tencentcloud/tcsas/v20250106/model/ModifyMNGResponse.h
@@ -441,6 +460,7 @@ set(tcsas_public_header_model
   include/tencentcloud/tcsas/v20250106/model/DescribeTempSecret4UploadFile2CosRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGSensitiveAPIPermissionListData.h
   include/tencentcloud/tcsas/v20250106/model/CreateMNGSubscribeMessageTemplateResponse.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeAppReportOverviewDataRes.h
   include/tencentcloud/tcsas/v20250106/model/DescribeApplicationRequest.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNPDomainACLResponse.h
   include/tencentcloud/tcsas/v20250106/model/CreateMNGDomainACLRequest.h
@@ -476,6 +496,8 @@ set(tcsas_public_header_model
   include/tencentcloud/tcsas/v20250106/model/MNGMAULineChartData.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGPaymentOverviewResponse.h
   include/tencentcloud/tcsas/v20250106/model/DescribeMNGSubscribeMessageTemplateResponse.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeAppReportDetailRes.h
+  include/tencentcloud/tcsas/v20250106/model/DescribeApplicationUsageAnalysisRequest.h
   )
 
 set(tcsas_src
@@ -503,9 +525,10 @@ set(tcsas_src
   src/v20250106/model/DescribeMNGListResp.cpp
   src/v20250106/model/DeleteApplicationResponse.cpp
   src/v20250106/model/ResetMNPAppSecretResp.cpp
-  src/v20250106/model/DeleteUserRequest.cpp
+  src/v20250106/model/DescribePaymentDataLineChartResponse.cpp
   src/v20250106/model/MNPVersionSubPackageInfo.cpp
   src/v20250106/model/CreateMNPVersionRequest.cpp
+  src/v20250106/model/DescribeAppReportDetailedData.cpp
   src/v20250106/model/DescribeMNPAccessAnalysisOverviewRequest.cpp
   src/v20250106/model/DescribeApplicationConfigInfosResponse.cpp
   src/v20250106/model/DescribeGlobalOverviewReportDetailResponse.cpp
@@ -542,7 +565,7 @@ set(tcsas_src
   src/v20250106/model/DescribeMNPSensitiveAPIPermissionListResp.cpp
   src/v20250106/model/ChangePaymentBoundMerchantResponse.cpp
   src/v20250106/model/DescribeMNPSubscribeMessageTemplateListResp.cpp
-  src/v20250106/model/DescribeMNGVersionResponse.cpp
+  src/v20250106/model/DescribePaymentDataDetailResponse.cpp
   src/v20250106/model/DescribeMNGSubscribeMessageTemplateLibraryListResponse.cpp
   src/v20250106/model/CreateDomainParam.cpp
   src/v20250106/model/DescribeMNPAdvertisingDetailResponse.cpp
@@ -560,9 +583,12 @@ set(tcsas_src
   src/v20250106/model/MNPSubscribeMessageTemplateDetailResp.cpp
   src/v20250106/model/DescribePaymentDataLineChartRequest.cpp
   src/v20250106/model/MNPI18NSyncDto.cpp
+  src/v20250106/model/DescribeAppDeviceRankingRequest.cpp
   src/v20250106/model/DescribeMNPSensitiveAPIPermissionListResponse.cpp
-  src/v20250106/model/DescribePaymentDataDetailResponse.cpp
+  src/v20250106/model/DescribeMNGVersionResponse.cpp
   src/v20250106/model/DescribeMNPApprovalListResp.cpp
+  src/v20250106/model/DescribeApplicationUsageAnalysisResponse.cpp
+  src/v20250106/model/DescribeAppAdvertChartRequest.cpp
   src/v20250106/model/DescribeMNPAccessAnalysisOverviewResponse.cpp
   src/v20250106/model/ProcessMNPSensitiveAPIPermissionApprovalResponse.cpp
   src/v20250106/model/CreateMNPAppSecretResp.cpp
@@ -575,6 +601,7 @@ set(tcsas_src
   src/v20250106/model/CreateMNPApprovalResp.cpp
   src/v20250106/model/DescribeMNGVersionRequest.cpp
   src/v20250106/model/DescribeApplicationConfigInfo.cpp
+  src/v20250106/model/DescribeAppReportOverviewDataRequest.cpp
   src/v20250106/model/DescribeMNGSubscribeMessageTemplateListResponse.cpp
   src/v20250106/model/AccessAnalysisDetail.cpp
   src/v20250106/model/CreateMNGApprovalRequest.cpp
@@ -651,6 +678,7 @@ set(tcsas_src
   src/v20250106/model/TeamAdminUserInfo.cpp
   src/v20250106/model/DescribeMNGVersionAuditListResp.cpp
   src/v20250106/model/DescribeTempSecret4UploadFile2CosResponse.cpp
+  src/v20250106/model/AnalysisDataData.cpp
   src/v20250106/model/ApproveMNPPaymentEnableResponse.cpp
   src/v20250106/model/DescribeUserDetailResp.cpp
   src/v20250106/model/DescribeMNPReleasedVersionHistoryRequest.cpp
@@ -658,6 +686,7 @@ set(tcsas_src
   src/v20250106/model/ModifyTeamMemberRequest.cpp
   src/v20250106/model/DescribeAPPDataDetailLineChartRequest.cpp
   src/v20250106/model/ResetMNGAppSecretRequest.cpp
+  src/v20250106/model/SubscribeMessageTemplateLibraryKeywordI18nInfoResp.cpp
   src/v20250106/model/DescribeSubscribeMessageTemplateLibraryKeywordData.cpp
   src/v20250106/model/DescribeRevertOnlineVersionPageResp.cpp
   src/v20250106/model/DescribeMNGAccessAnalysisDetailResponse.cpp
@@ -669,7 +698,7 @@ set(tcsas_src
   src/v20250106/model/DescribeMNGAccessAnalysisLineChartResponse.cpp
   src/v20250106/model/CreateMNGVersionResp.cpp
   src/v20250106/model/RollbackMNPVersionResponse.cpp
-  src/v20250106/model/DescribeMNPApprovalListRequest.cpp
+  src/v20250106/model/DescribeSubscribeMessageTemplateLibraryResp.cpp
   src/v20250106/model/DescribeMNGPaymentRetentionAnalysisResponse.cpp
   src/v20250106/model/DescribeGlobalDomainsListData.cpp
   src/v20250106/model/DescribeMNPManagerDetailData.cpp
@@ -708,12 +737,14 @@ set(tcsas_src
   src/v20250106/model/DescribeMNPVersionAuditListResponse.cpp
   src/v20250106/model/DeleteGlobalDomainRequest.cpp
   src/v20250106/model/DescribeMNGSubscribeMessageTemplateLibraryResp.cpp
+  src/v20250106/model/DescribeDeviceRankRes.cpp
   src/v20250106/model/CreateGlobalDomainACLRequest.cpp
   src/v20250106/model/DescribeTeamMemberListResponse.cpp
   src/v20250106/model/CreatePresetKeyResponse.cpp
   src/v20250106/model/DescribeTeamMemberListRequest.cpp
   src/v20250106/model/DescribeMNGMAUMonthlyComparisonMetricCardRequest.cpp
-  src/v20250106/model/DescribePaymentDataLineChartResponse.cpp
+  src/v20250106/model/DeleteUserRequest.cpp
+  src/v20250106/model/AdvertTrendChart.cpp
   src/v20250106/model/DescribeMNGAdvertisingDetailRequest.cpp
   src/v20250106/model/QueryMNPMerchantInfoResponse.cpp
   src/v20250106/model/DescribeMNPPreviewResponse.cpp
@@ -732,6 +763,7 @@ set(tcsas_src
   src/v20250106/model/DescribeMNGSubscribeMessageTemplateLibraryRequest.cpp
   src/v20250106/model/MAUDetail.cpp
   src/v20250106/model/DescribeMNGPreviewResponse.cpp
+  src/v20250106/model/DescribeAppDeviceRankingResponse.cpp
   src/v20250106/model/DescribeAPPDataDetailLineChartResponse.cpp
   src/v20250106/model/DescribeApplicationListResponse.cpp
   src/v20250106/model/DescribeRoleListResp.cpp
@@ -742,7 +774,7 @@ set(tcsas_src
   src/v20250106/model/QueryOnlineVersionResp.cpp
   src/v20250106/model/DescribeMNPVersionAuditListResp.cpp
   src/v20250106/model/DescribeMNGCategoryRequest.cpp
-  src/v20250106/model/DescribeSubscribeMessageTemplateLibraryResp.cpp
+  src/v20250106/model/DescribeMNPApprovalListRequest.cpp
   src/v20250106/model/DescribeApplicationConfigInfosRequest.cpp
   src/v20250106/model/CreateTeamMemberInfoReq.cpp
   src/v20250106/model/DownloadApplicationConfigResp.cpp
@@ -806,18 +838,21 @@ set(tcsas_src
   src/v20250106/model/CreateMNGAppSecretResp.cpp
   src/v20250106/model/AccessAnalysisOverview.cpp
   src/v20250106/model/CreateMNPAppSecretRequest.cpp
+  src/v20250106/model/DescribeApplicationUsageAnalysisRes.cpp
+  src/v20250106/model/DescribeAppReportOverviewTrendChartResponse.cpp
   src/v20250106/model/DescribeMNGCategoryResponse.cpp
   src/v20250106/model/MNPAdOverview.cpp
   src/v20250106/model/DescribeMNGPaymentOverviewRequest.cpp
   src/v20250106/model/DescribeUserResponse.cpp
   src/v20250106/model/DescribeApplicationSensitiveAPIListData.cpp
   src/v20250106/model/DescribeGlobalOverviewDataSummaryRequest.cpp
-  src/v20250106/model/SubscribeMessageTemplateLibraryKeywordI18nInfoResp.cpp
+  src/v20250106/model/DescribeAppReportOverviewTrendChartRequest.cpp
   src/v20250106/model/DescribeMNPSubscribeMessageTemplateLibraryListRequest.cpp
   src/v20250106/model/DescribeMNGAdvertisingDetailResponse.cpp
   src/v20250106/model/EnableApplicationSensitiveAPIRequest.cpp
   src/v20250106/model/GlobalDomainDeleteResp.cpp
   src/v20250106/model/DescribeMNPAppSecretResp.cpp
+  src/v20250106/model/DescribeAppAdvertChartResponse.cpp
   src/v20250106/model/CreateGlobalDomainResp.cpp
   src/v20250106/model/DescribeApplicationSensitiveAPIListRequest.cpp
   src/v20250106/model/ModifyMNPAppSecretStatusResponse.cpp
@@ -826,15 +861,18 @@ set(tcsas_src
   src/v20250106/model/RequestPaymentMerchantBindingResponse.cpp
   src/v20250106/model/CreateApplicationSensitiveAPIReq.cpp
   src/v20250106/model/CreateMNGVersionResponse.cpp
+  src/v20250106/model/DescribeAppReportOverviewDataResponse.cpp
   src/v20250106/model/DescribeMNGSensitiveAPIPermissionApprovalResponse.cpp
   src/v20250106/model/EnableApplicationSensitiveAPIResponse.cpp
   src/v20250106/model/ProcessMNPApprovalResponse.cpp
+  src/v20250106/model/DescribeDeviceRankData.cpp
   src/v20250106/model/ModifyMNGAppSecretStatusRequest.cpp
   src/v20250106/model/DescribeMNGAccessAnalysisLineChartRequest.cpp
   src/v20250106/model/RemoveMNPResponse.cpp
   src/v20250106/model/DescribeMNPSensitiveAPIPermissionApprovalListData.cpp
   src/v20250106/model/DescribeMNPVersionRequest.cpp
   src/v20250106/model/DescribeApplicationListRequest.cpp
+  src/v20250106/model/DescribeAppUsageAnalysisTrendChartRequest.cpp
   src/v20250106/model/MNGPaymentOverview.cpp
   src/v20250106/model/DescribeMNGVersionResp.cpp
   src/v20250106/model/ModifyApplicationConfigResponse.cpp
@@ -866,6 +904,7 @@ set(tcsas_src
   src/v20250106/model/DescribeMNGSubscribeMessageTemplateLibraryInfoResp.cpp
   src/v20250106/model/ChangePaymentBoundMerchantRequest.cpp
   src/v20250106/model/DescribeMNPSensitiveAPIPermissionApprovalListRequest.cpp
+  src/v20250106/model/DescribeAppReportDetailedDataResponse.cpp
   src/v20250106/model/DescribeMNGListRequest.cpp
   src/v20250106/model/DescribeMNGAdvertisingOverviewRequest.cpp
   src/v20250106/model/DescribeMNGManagerDetailData.cpp
@@ -892,7 +931,9 @@ set(tcsas_src
   src/v20250106/model/DescribeAPPDataOverviewRequest.cpp
   src/v20250106/model/DescribeMNGDomainACLResponse.cpp
   src/v20250106/model/DescribeMNPSensitiveAPIPermissionApprovalData.cpp
+  src/v20250106/model/DescribeAppReportDetailedDataRequest.cpp
   src/v20250106/model/DescribeMNPSensitiveAPIPermissionApprovalListResponse.cpp
+  src/v20250106/model/DescribeAppUsageAnalysisTrendChartResponse.cpp
   src/v20250106/model/DescribeMNPOfflinePackageURLRequest.cpp
   src/v20250106/model/DescribeApplicationSensitiveAPIListResp.cpp
   src/v20250106/model/ModifyMNGResponse.cpp
@@ -902,6 +943,7 @@ set(tcsas_src
   src/v20250106/model/DescribeTempSecret4UploadFile2CosRequest.cpp
   src/v20250106/model/DescribeMNGSensitiveAPIPermissionListData.cpp
   src/v20250106/model/CreateMNGSubscribeMessageTemplateResponse.cpp
+  src/v20250106/model/DescribeAppReportOverviewDataRes.cpp
   src/v20250106/model/DescribeApplicationRequest.cpp
   src/v20250106/model/DescribeMNPDomainACLResponse.cpp
   src/v20250106/model/CreateMNGDomainACLRequest.cpp
@@ -937,6 +979,8 @@ set(tcsas_src
   src/v20250106/model/MNGMAULineChartData.cpp
   src/v20250106/model/DescribeMNGPaymentOverviewResponse.cpp
   src/v20250106/model/DescribeMNGSubscribeMessageTemplateResponse.cpp
+  src/v20250106/model/DescribeAppReportDetailRes.cpp
+  src/v20250106/model/DescribeApplicationUsageAnalysisRequest.cpp
   )
 
 set(tcsas_include

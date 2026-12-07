@@ -509,6 +509,8 @@
 #include <tencentcloud/vod/v20180717/model/UpdateVoiceResponse.h>
 #include <tencentcloud/vod/v20180717/model/VerifyDomainRecordRequest.h>
 #include <tencentcloud/vod/v20180717/model/VerifyDomainRecordResponse.h>
+#include <tencentcloud/vod/v20180717/model/VideoDepthEstimationRequest.h>
+#include <tencentcloud/vod/v20180717/model/VideoDepthEstimationResponse.h>
 
 
 namespace TencentCloud
@@ -1252,6 +1254,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::VerifyDomainRecordResponse> VerifyDomainRecordOutcome;
                 typedef std::future<VerifyDomainRecordOutcome> VerifyDomainRecordOutcomeCallable;
                 typedef std::function<void(const VodClient*, const Model::VerifyDomainRecordRequest&, VerifyDomainRecordOutcome, const std::shared_ptr<const AsyncCallerContext>&)> VerifyDomainRecordAsyncHandler;
+                typedef Outcome<Core::Error, Model::VideoDepthEstimationResponse> VideoDepthEstimationOutcome;
+                typedef std::future<VideoDepthEstimationOutcome> VideoDepthEstimationOutcomeCallable;
+                typedef std::function<void(const VodClient*, const Model::VideoDepthEstimationRequest&, VideoDepthEstimationOutcome, const std::shared_ptr<const AsyncCallerContext>&)> VideoDepthEstimationAsyncHandler;
 
 
 
@@ -3656,7 +3661,7 @@ If event notification is used, its type is [audio/video moderation completed](ht
                 SearchMediaOutcomeCallable SearchMediaCallable(const Model::SearchMediaRequest& request);
 
                 /**
-                 *Use natural language to conduct semantic search on media.
+                 *This API is used to perform semantic search on media using natural language.
                  * @param req SearchMediaBySemanticsRequest
                  * @return SearchMediaBySemanticsOutcome
                  */
@@ -3795,6 +3800,15 @@ Note: Newly designed or cloned voice types cannot be updated before activation. 
                 VerifyDomainRecordOutcome VerifyDomainRecord(const Model::VerifyDomainRecordRequest &request);
                 void VerifyDomainRecordAsync(const Model::VerifyDomainRecordRequest& request, const VerifyDomainRecordAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 VerifyDomainRecordOutcomeCallable VerifyDomainRecordCallable(const Model::VerifyDomainRecordRequest& request);
+
+                /**
+                 *This API is used to estimate the depth of a video. It takes a video as input and outputs a grayscale depth video, where white indicates near and black indicates far. The depth values are relative depths normalized within a single video. The output storage is controlled by OutputConfig, and the default temporary storage expires after 7 days. After the task is submitted successfully, a task ID is returned, and the result can be queried through DescribeTaskDetail.
+                 * @param req VideoDepthEstimationRequest
+                 * @return VideoDepthEstimationOutcome
+                 */
+                VideoDepthEstimationOutcome VideoDepthEstimation(const Model::VideoDepthEstimationRequest &request);
+                void VideoDepthEstimationAsync(const Model::VideoDepthEstimationRequest& request, const VideoDepthEstimationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                VideoDepthEstimationOutcomeCallable VideoDepthEstimationCallable(const Model::VideoDepthEstimationRequest& request);
 
             };
         }

@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Header Key.
-                     * @return Key Header Key.
+                     * 获取Header key.
+                     * @return Key Header key.
                      * 
                      */
                     std::string GetKey() const;
 
                     /**
-                     * 设置Header Key.
-                     * @param _key Header Key.
+                     * 设置Header key.
+                     * @param _key Header key.
                      * 
                      */
                     void SetKey(const std::string& _key);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool KeyHasBeenSet() const;
 
                     /**
-                     * 获取Header Value.
-                     * @return Value Header Value.
+                     * 获取Header value.
+                     * @return Value Header value.
                      * 
                      */
                     std::string GetValue() const;
 
                     /**
-                     * 设置Header Value.
-                     * @param _value Header Value.
+                     * 设置Header value.
+                     * @param _value Header value.
                      * 
                      */
                     void SetValue(const std::string& _value);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Header Key.
+                     * Header key.
                      */
                     std::string m_key;
                     bool m_keyHasBeenSet;
 
                     /**
-                     * Header Value.
+                     * Header value.
                      */
                     std::string m_value;
                     bool m_valueHasBeenSet;

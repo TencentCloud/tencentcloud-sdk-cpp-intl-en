@@ -25,9 +25,12 @@ using namespace std;
 SearchMediaBySemanticsRequest::SearchMediaBySemanticsRequest() :
     m_subAppIdHasBeenSet(false),
     m_textHasBeenSet(false),
+    m_fileIdHasBeenSet(false),
+    m_urlHasBeenSet(false),
     m_knowledgeBaseIdHasBeenSet(false),
     m_limitHasBeenSet(false),
     m_categoriesHasBeenSet(false),
+    m_classIdsHasBeenSet(false),
     m_tagsHasBeenSet(false),
     m_personsHasBeenSet(false),
     m_taskTypesHasBeenSet(false)
@@ -57,6 +60,22 @@ string SearchMediaBySemanticsRequest::ToJsonString() const
         d.AddMember(iKey, rapidjson::Value(m_text.c_str(), allocator).Move(), allocator);
     }
 
+    if (m_fileIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "FileId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_fileId.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_urlHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Url";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_url.c_str(), allocator).Move(), allocator);
+    }
+
     if (m_knowledgeBaseIdHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -83,6 +102,19 @@ string SearchMediaBySemanticsRequest::ToJsonString() const
         for (auto itr = m_categories.begin(); itr != m_categories.end(); ++itr)
         {
             d[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
+        }
+    }
+
+    if (m_classIdsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ClassIds";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_classIds.begin(); itr != m_classIds.end(); ++itr)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value().SetInt64(*itr), allocator);
         }
     }
 
@@ -165,6 +197,38 @@ bool SearchMediaBySemanticsRequest::TextHasBeenSet() const
     return m_textHasBeenSet;
 }
 
+string SearchMediaBySemanticsRequest::GetFileId() const
+{
+    return m_fileId;
+}
+
+void SearchMediaBySemanticsRequest::SetFileId(const string& _fileId)
+{
+    m_fileId = _fileId;
+    m_fileIdHasBeenSet = true;
+}
+
+bool SearchMediaBySemanticsRequest::FileIdHasBeenSet() const
+{
+    return m_fileIdHasBeenSet;
+}
+
+string SearchMediaBySemanticsRequest::GetUrl() const
+{
+    return m_url;
+}
+
+void SearchMediaBySemanticsRequest::SetUrl(const string& _url)
+{
+    m_url = _url;
+    m_urlHasBeenSet = true;
+}
+
+bool SearchMediaBySemanticsRequest::UrlHasBeenSet() const
+{
+    return m_urlHasBeenSet;
+}
+
 string SearchMediaBySemanticsRequest::GetKnowledgeBaseId() const
 {
     return m_knowledgeBaseId;
@@ -211,6 +275,22 @@ void SearchMediaBySemanticsRequest::SetCategories(const vector<string>& _categor
 bool SearchMediaBySemanticsRequest::CategoriesHasBeenSet() const
 {
     return m_categoriesHasBeenSet;
+}
+
+vector<int64_t> SearchMediaBySemanticsRequest::GetClassIds() const
+{
+    return m_classIds;
+}
+
+void SearchMediaBySemanticsRequest::SetClassIds(const vector<int64_t>& _classIds)
+{
+    m_classIds = _classIds;
+    m_classIdsHasBeenSet = true;
+}
+
+bool SearchMediaBySemanticsRequest::ClassIdsHasBeenSet() const
+{
+    return m_classIdsHasBeenSet;
 }
 
 vector<string> SearchMediaBySemanticsRequest::GetTags() const

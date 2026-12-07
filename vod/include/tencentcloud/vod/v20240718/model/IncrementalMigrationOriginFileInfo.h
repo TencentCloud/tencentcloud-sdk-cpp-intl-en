@@ -38,7 +38,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Incremental migration of origin file information.
+                * Incremental migration origin server file info.
                 */
                 class IncrementalMigrationOriginFileInfo : public AbstractModel
                 {
@@ -71,15 +71,15 @@ namespace TencentCloud
                     bool PrefixConfigHasBeenSet() const;
 
                     /**
-                     * 获取File 	suffix configuration.
-                     * @return SuffixConfig File 	suffix configuration.
+                     * 获取File suffix configuration.
+                     * @return SuffixConfig File suffix configuration.
                      * 
                      */
                     IncrementalMigrationOriginSuffixConfig GetSuffixConfig() const;
 
                     /**
-                     * 设置File 	suffix configuration.
-                     * @param _suffixConfig File 	suffix configuration.
+                     * 设置File suffix configuration.
+                     * @param _suffixConfig File suffix configuration.
                      * 
                      */
                     void SetSuffixConfig(const IncrementalMigrationOriginSuffixConfig& _suffixConfig);
@@ -121,7 +121,7 @@ namespace TencentCloud
                     bool m_prefixConfigHasBeenSet;
 
                     /**
-                     * File 	suffix configuration.
+                     * File suffix configuration.
                      */
                     IncrementalMigrationOriginSuffixConfig m_suffixConfig;
                     bool m_suffixConfigHasBeenSet;
