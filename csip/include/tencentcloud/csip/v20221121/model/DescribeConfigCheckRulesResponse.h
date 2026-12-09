@@ -46,8 +46,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Number of risk rules
-                     * @return TotalCount Number of risk rules
+                     * 获取<p>Number of risk rules.</p>
+                     * @return TotalCount <p>Number of risk rules.</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -60,8 +60,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取List of risk rules
-                     * @return RuleList List of risk rules
+                     * 获取<p>List of risk rules.</p>
+                     * @return RuleList <p>List of risk rules.</p>
                      * 
                      */
                     std::vector<RiskRuleInfo> GetRuleList() const;
@@ -74,8 +74,8 @@ namespace TencentCloud
                     bool RuleListHasBeenSet() const;
 
                     /**
-                     * 获取Cloud vendor type option
-                     * @return ProviderList Cloud vendor type option
+                     * 获取<p>Cloud vendor type options.</p>
+                     * @return ProviderList <p>Cloud vendor type options.</p>
                      * 
                      */
                     std::vector<AttributeOptionSet> GetProviderList() const;
@@ -88,8 +88,8 @@ namespace TencentCloud
                     bool ProviderListHasBeenSet() const;
 
                     /**
-                     * 获取Risk level type option
-                     * @return RiskLevelList Risk level type option
+                     * 获取<p>Risk level type options.</p>
+                     * @return RiskLevelList <p>Risk level type options.</p>
                      * 
                      */
                     std::vector<AttributeOptionSet> GetRiskLevelList() const;
@@ -102,8 +102,8 @@ namespace TencentCloud
                     bool RiskLevelListHasBeenSet() const;
 
                     /**
-                     * 获取Disposal category options
-                     * @return DispositionTypeList Disposal category options
+                     * 获取<p>Disposal category options.</p>
+                     * @return DispositionTypeList <p>Disposal category options.</p>
                      * 
                      */
                     std::vector<AttributeOptionSet> GetDispositionTypeList() const;
@@ -116,8 +116,8 @@ namespace TencentCloud
                     bool DispositionTypeListHasBeenSet() const;
 
                     /**
-                     * 获取Check type options
-                     * @return CheckTypeList Check type options
+                     * 获取<p>Check type options.</p>
+                     * @return CheckTypeList <p>Check type options.</p>
                      * 
                      */
                     std::vector<AttributeOptionSet> GetCheckTypeList() const;
@@ -132,37 +132,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Number of risk rules
+                     * <p>Number of risk rules.</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * List of risk rules
+                     * <p>List of risk rules.</p>
                      */
                     std::vector<RiskRuleInfo> m_ruleList;
                     bool m_ruleListHasBeenSet;
 
                     /**
-                     * Cloud vendor type option
+                     * <p>Cloud vendor type options.</p>
                      */
                     std::vector<AttributeOptionSet> m_providerList;
                     bool m_providerListHasBeenSet;
 
                     /**
-                     * Risk level type option
+                     * <p>Risk level type options.</p>
                      */
                     std::vector<AttributeOptionSet> m_riskLevelList;
                     bool m_riskLevelListHasBeenSet;
 
                     /**
-                     * Disposal category options
+                     * <p>Disposal category options.</p>
                      */
                     std::vector<AttributeOptionSet> m_dispositionTypeList;
                     bool m_dispositionTypeListHasBeenSet;
 
                     /**
-                     * Check type options
+                     * <p>Check type options.</p>
                      */
                     std::vector<AttributeOptionSet> m_checkTypeList;
                     bool m_checkTypeListHasBeenSet;

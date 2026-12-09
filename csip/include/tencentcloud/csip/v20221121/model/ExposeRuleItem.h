@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Rule type
-                     * @return RuleType Rule type
+                     * 获取<p>Rule type.</p><p>Valid values:</p><ul><li>backendhost_high_baseline_risk: The backend host has weak passwords or unauthorized access.</li><li>all_port_open: All ports are open to the public.</li><li>use_high_risk_port: High-risk port numbers are used.</li><li>port_range_open: A range of ports is open to the public.</li><li>waf_access_no_acl: Waf is connected but no origin-pull ACL is configured.</li><li>use_unstandard_port: Non-standard port numbers are used.</li><li>unknown_asset: Shadow assets are detected.</li><li>unaccess_asset: The asset is currently inaccessible.</li></ul>
+                     * @return RuleType <p>Rule type.</p><p>Valid values:</p><ul><li>backendhost_high_baseline_risk: The backend host has weak passwords or unauthorized access.</li><li>all_port_open: All ports are open to the public.</li><li>use_high_risk_port: High-risk port numbers are used.</li><li>port_range_open: A range of ports is open to the public.</li><li>waf_access_no_acl: Waf is connected but no origin-pull ACL is configured.</li><li>use_unstandard_port: Non-standard port numbers are used.</li><li>unknown_asset: Shadow assets are detected.</li><li>unaccess_asset: The asset is currently inaccessible.</li></ul>
                      * 
                      */
                     std::string GetRuleType() const;
 
                     /**
-                     * 设置Rule type
-                     * @param _ruleType Rule type
+                     * 设置<p>Rule type.</p><p>Valid values:</p><ul><li>backendhost_high_baseline_risk: The backend host has weak passwords or unauthorized access.</li><li>all_port_open: All ports are open to the public.</li><li>use_high_risk_port: High-risk port numbers are used.</li><li>port_range_open: A range of ports is open to the public.</li><li>waf_access_no_acl: Waf is connected but no origin-pull ACL is configured.</li><li>use_unstandard_port: Non-standard port numbers are used.</li><li>unknown_asset: Shadow assets are detected.</li><li>unaccess_asset: The asset is currently inaccessible.</li></ul>
+                     * @param _ruleType <p>Rule type.</p><p>Valid values:</p><ul><li>backendhost_high_baseline_risk: The backend host has weak passwords or unauthorized access.</li><li>all_port_open: All ports are open to the public.</li><li>use_high_risk_port: High-risk port numbers are used.</li><li>port_range_open: A range of ports is open to the public.</li><li>waf_access_no_acl: Waf is connected but no origin-pull ACL is configured.</li><li>use_unstandard_port: Non-standard port numbers are used.</li><li>unknown_asset: Shadow assets are detected.</li><li>unaccess_asset: The asset is currently inaccessible.</li></ul>
                      * 
                      */
                     void SetRuleType(const std::string& _ruleType);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool RuleTypeHasBeenSet() const;
 
                     /**
-                     * 获取Risk level
-                     * @return Severity Risk level
+                     * 获取<p>Risk level.</p><p>Valid values:</p><ul><li>emergency: Emergency</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
+                     * @return Severity <p>Risk level.</p><p>Valid values:</p><ul><li>emergency: Emergency</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
                      * 
                      */
                     std::string GetSeverity() const;
 
                     /**
-                     * 设置Risk level
-                     * @param _severity Risk level
+                     * 设置<p>Risk level.</p><p>Valid values:</p><ul><li>emergency: Emergency</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
+                     * @param _severity <p>Risk level.</p><p>Valid values:</p><ul><li>emergency: Emergency</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
                      * 
                      */
                     void SetSeverity(const std::string& _severity);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool SeverityHasBeenSet() const;
 
                     /**
-                     * 获取Rule name
-                     * @return Title Rule name
+                     * 获取<p>rule name</p>
+                     * @return Title <p>rule name</p>
                      * 
                      */
                     std::string GetTitle() const;
 
                     /**
-                     * 设置Rule name
-                     * @param _title Rule name
+                     * 设置<p>rule name</p>
+                     * @param _title <p>rule name</p>
                      * 
                      */
                     void SetTitle(const std::string& _title);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool TitleHasBeenSet() const;
 
                     /**
-                     * 获取Fixing suggestion
-                     * @return FixAdvice Fixing suggestion
+                     * 获取<p>Fix suggestion.</p>
+                     * @return FixAdvice <p>Fix suggestion.</p>
                      * 
                      */
                     std::string GetFixAdvice() const;
 
                     /**
-                     * 设置Fixing suggestion
-                     * @param _fixAdvice Fixing suggestion
+                     * 设置<p>Fix suggestion.</p>
+                     * @param _fixAdvice <p>Fix suggestion.</p>
                      * 
                      */
                     void SetFixAdvice(const std::string& _fixAdvice);
@@ -133,25 +133,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Rule type
+                     * <p>Rule type.</p><p>Valid values:</p><ul><li>backendhost_high_baseline_risk: The backend host has weak passwords or unauthorized access.</li><li>all_port_open: All ports are open to the public.</li><li>use_high_risk_port: High-risk port numbers are used.</li><li>port_range_open: A range of ports is open to the public.</li><li>waf_access_no_acl: Waf is connected but no origin-pull ACL is configured.</li><li>use_unstandard_port: Non-standard port numbers are used.</li><li>unknown_asset: Shadow assets are detected.</li><li>unaccess_asset: The asset is currently inaccessible.</li></ul>
                      */
                     std::string m_ruleType;
                     bool m_ruleTypeHasBeenSet;
 
                     /**
-                     * Risk level
+                     * <p>Risk level.</p><p>Valid values:</p><ul><li>emergency: Emergency</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
                      */
                     std::string m_severity;
                     bool m_severityHasBeenSet;
 
                     /**
-                     * Rule name
+                     * <p>rule name</p>
                      */
                     std::string m_title;
                     bool m_titleHasBeenSet;
 
                     /**
-                     * Fixing suggestion
+                     * <p>Fix suggestion.</p>
                      */
                     std::string m_fixAdvice;
                     bool m_fixAdviceHasBeenSet;

@@ -656,7 +656,7 @@ set(wedata_public_header_model
   include/tencentcloud/wedata/v20210820/model/ModifyDimensionWeightResponse.h
   include/tencentcloud/wedata/v20210820/model/BatchResumeIntegrationTasksResponse.h
   include/tencentcloud/wedata/v20210820/model/DescribeFieldBasicInfoResponse.h
-  include/tencentcloud/wedata/v20210820/model/DescribeStatisticInstanceStatusTrendOpsResponse.h
+  include/tencentcloud/wedata/v20210820/model/ColumnItem.h
   include/tencentcloud/wedata/v20210820/model/RuleGroupExecResult.h
   include/tencentcloud/wedata/v20210820/model/AlarmEventInfo.h
   include/tencentcloud/wedata/v20210820/model/BytesSpeed.h
@@ -680,6 +680,7 @@ set(wedata_public_header_model
   include/tencentcloud/wedata/v20210820/model/DescribeRuleExecResultsRequest.h
   include/tencentcloud/wedata/v20210820/model/InstanceDownloadLogInfo.h
   include/tencentcloud/wedata/v20210820/model/EventCaseDTO.h
+  include/tencentcloud/wedata/v20210820/model/TableScoreStatisticsInfo.h
   include/tencentcloud/wedata/v20210820/model/InstanceOpsDto.h
   include/tencentcloud/wedata/v20210820/model/SubmitWorkflowResponse.h
   include/tencentcloud/wedata/v20210820/model/TriggerEventRequest.h
@@ -725,9 +726,7 @@ set(wedata_public_header_model
   include/tencentcloud/wedata/v20210820/model/DescribeInstanceLogDetailRequest.h
   include/tencentcloud/wedata/v20210820/model/BatchSuspendIntegrationTasksRequest.h
   include/tencentcloud/wedata/v20210820/model/DeleteDsFolderResponse.h
-  include/tencentcloud/wedata/v20210820/model/DescribeDrInstancePageResponse.h
   include/tencentcloud/wedata/v20210820/model/MoveTasksToFolderRequest.h
-  include/tencentcloud/wedata/v20210820/model/OrderFields.h
   include/tencentcloud/wedata/v20210820/model/MoveTasksToFolderResponse.h
   include/tencentcloud/wedata/v20210820/model/UpdateWorkflowOwnerRequest.h
   include/tencentcloud/wedata/v20210820/model/DescribeSchedulerTaskTypeCntResponse.h
@@ -736,7 +735,7 @@ set(wedata_public_header_model
   include/tencentcloud/wedata/v20210820/model/DescribeTaskScriptResponse.h
   include/tencentcloud/wedata/v20210820/model/InstancePageVO.h
   include/tencentcloud/wedata/v20210820/model/CollectionInstanceOpsDto.h
-  include/tencentcloud/wedata/v20210820/model/DrInstanceOpsDtoPage.h
+  include/tencentcloud/wedata/v20210820/model/OrderFields.h
   include/tencentcloud/wedata/v20210820/model/TableLineageInfo.h
   include/tencentcloud/wedata/v20210820/model/DescribeSchedulerInstanceStatusResponse.h
   include/tencentcloud/wedata/v20210820/model/CountOpsInstanceStateRequest.h
@@ -841,7 +840,6 @@ set(wedata_public_header_model
   include/tencentcloud/wedata/v20210820/model/DescribeInstanceListRequest.h
   include/tencentcloud/wedata/v20210820/model/ModifyWorkflowScheduleResponse.h
   include/tencentcloud/wedata/v20210820/model/DeleteCustomFunctionRequest.h
-  include/tencentcloud/wedata/v20210820/model/DrInstanceOpsDto.h
   include/tencentcloud/wedata/v20210820/model/InstanceLogInfo.h
   include/tencentcloud/wedata/v20210820/model/GetFileInfoRequest.h
   include/tencentcloud/wedata/v20210820/model/TableLineageBaseInfo.h
@@ -857,7 +855,7 @@ set(wedata_public_header_model
   include/tencentcloud/wedata/v20210820/model/TableConfig.h
   include/tencentcloud/wedata/v20210820/model/FilterOptional.h
   include/tencentcloud/wedata/v20210820/model/TaskInstanceCountDto.h
-  include/tencentcloud/wedata/v20210820/model/TableScoreStatisticsInfo.h
+  include/tencentcloud/wedata/v20210820/model/LogDiagnosisRules.h
   include/tencentcloud/wedata/v20210820/model/BatchForceSuccessIntegrationTaskInstancesResponse.h
   include/tencentcloud/wedata/v20210820/model/InstanceLifeCycleOpsDto.h
   include/tencentcloud/wedata/v20210820/model/AlarmReceiverInfo.h
@@ -938,7 +936,7 @@ set(wedata_public_header_model
   include/tencentcloud/wedata/v20210820/model/SetTaskAlarmNewResponse.h
   include/tencentcloud/wedata/v20210820/model/GetOfflineDIInstanceListResponse.h
   include/tencentcloud/wedata/v20210820/model/DescribeDatasourceResponse.h
-  include/tencentcloud/wedata/v20210820/model/BatchOperationOpsDto.h
+  include/tencentcloud/wedata/v20210820/model/DescribeStatisticInstanceStatusTrendOpsRequest.h
   include/tencentcloud/wedata/v20210820/model/RuleExecConfig.h
   include/tencentcloud/wedata/v20210820/model/SuspendIntegrationTaskResponse.h
   include/tencentcloud/wedata/v20210820/model/ListInstancesRequest.h
@@ -966,7 +964,7 @@ set(wedata_public_header_model
   include/tencentcloud/wedata/v20210820/model/DescribeOrganizationalFunctionsResponse.h
   include/tencentcloud/wedata/v20210820/model/CollectionFolderOpsDto.h
   include/tencentcloud/wedata/v20210820/model/FreezeTasksByWorkflowIdsRequest.h
-  include/tencentcloud/wedata/v20210820/model/DescribeTaskByCycleReportResponse.h
+  include/tencentcloud/wedata/v20210820/model/SubmitCustomFunctionRequest.h
   include/tencentcloud/wedata/v20210820/model/BatchDeleteOpsTasksResponse.h
   include/tencentcloud/wedata/v20210820/model/CheckIntegrationTaskNameExistsResponse.h
   include/tencentcloud/wedata/v20210820/model/BatchOperateResultOpsDto.h
@@ -1091,7 +1089,7 @@ set(wedata_public_header_model
   include/tencentcloud/wedata/v20210820/model/DlcMergeManifestsInfo.h
   include/tencentcloud/wedata/v20210820/model/DescribeWorkflowListByProjectIdRequest.h
   include/tencentcloud/wedata/v20210820/model/AlarmIndicatorInfo.h
-  include/tencentcloud/wedata/v20210820/model/ColumnItem.h
+  include/tencentcloud/wedata/v20210820/model/DescribeStatisticInstanceStatusTrendOpsResponse.h
   include/tencentcloud/wedata/v20210820/model/TableMeta.h
   include/tencentcloud/wedata/v20210820/model/RegisterEventResponse.h
   include/tencentcloud/wedata/v20210820/model/CountOpsInstanceStateResponse.h
@@ -1135,7 +1133,6 @@ set(wedata_public_header_model
   include/tencentcloud/wedata/v20210820/model/IntegrationInstanceLog.h
   include/tencentcloud/wedata/v20210820/model/EventDsDto.h
   include/tencentcloud/wedata/v20210820/model/IntegrationStatisticsTrendResult.h
-  include/tencentcloud/wedata/v20210820/model/DescribeDrInstancePageRequest.h
   include/tencentcloud/wedata/v20210820/model/RuntimeInstanceCntTop.h
   include/tencentcloud/wedata/v20210820/model/ColumnMeta.h
   include/tencentcloud/wedata/v20210820/model/GenHiveTableDDLSqlResponse.h
@@ -1167,7 +1164,6 @@ set(wedata_public_header_model
   include/tencentcloud/wedata/v20210820/model/ModifyExecStrategyRequest.h
   include/tencentcloud/wedata/v20210820/model/BatchForceSuccessIntegrationTaskInstancesRequest.h
   include/tencentcloud/wedata/v20210820/model/DescribeRealTimeTaskInstanceNodeInfoResponse.h
-  include/tencentcloud/wedata/v20210820/model/DescribeTaskByCycleReportRequest.h
   include/tencentcloud/wedata/v20210820/model/DescribeInstanceLogDetailResponse.h
   include/tencentcloud/wedata/v20210820/model/DescribeApproveListRequest.h
   include/tencentcloud/wedata/v20210820/model/DescribeBatchOperateTaskRequest.h
@@ -1186,7 +1182,7 @@ set(wedata_public_header_model
   include/tencentcloud/wedata/v20210820/model/DescribeTableBasicInfoRequest.h
   include/tencentcloud/wedata/v20210820/model/DescribeDatasourceRequest.h
   include/tencentcloud/wedata/v20210820/model/RuleExecStat.h
-  include/tencentcloud/wedata/v20210820/model/DescribeStatisticInstanceStatusTrendOpsRequest.h
+  include/tencentcloud/wedata/v20210820/model/BatchOperationOpsDto.h
   include/tencentcloud/wedata/v20210820/model/DescribeEventCasesResponse.h
   include/tencentcloud/wedata/v20210820/model/DescribeTableSchemaInfoResponse.h
   include/tencentcloud/wedata/v20210820/model/DiagnoseProResponse.h
@@ -1327,7 +1323,6 @@ set(wedata_public_header_model
   include/tencentcloud/wedata/v20210820/model/DescribeApproveListResponse.h
   include/tencentcloud/wedata/v20210820/model/DescribeIntegrationTasksRequest.h
   include/tencentcloud/wedata/v20210820/model/BatchMakeUpIntegrationTasksResponse.h
-  include/tencentcloud/wedata/v20210820/model/SubmitCustomFunctionRequest.h
   include/tencentcloud/wedata/v20210820/model/TaskLockStatus.h
   include/tencentcloud/wedata/v20210820/model/EventCaseConsumeLogOptDto.h
   )
@@ -1971,7 +1966,7 @@ set(wedata_src
   src/v20210820/model/ModifyDimensionWeightResponse.cpp
   src/v20210820/model/BatchResumeIntegrationTasksResponse.cpp
   src/v20210820/model/DescribeFieldBasicInfoResponse.cpp
-  src/v20210820/model/DescribeStatisticInstanceStatusTrendOpsResponse.cpp
+  src/v20210820/model/ColumnItem.cpp
   src/v20210820/model/RuleGroupExecResult.cpp
   src/v20210820/model/AlarmEventInfo.cpp
   src/v20210820/model/BytesSpeed.cpp
@@ -1995,6 +1990,7 @@ set(wedata_src
   src/v20210820/model/DescribeRuleExecResultsRequest.cpp
   src/v20210820/model/InstanceDownloadLogInfo.cpp
   src/v20210820/model/EventCaseDTO.cpp
+  src/v20210820/model/TableScoreStatisticsInfo.cpp
   src/v20210820/model/InstanceOpsDto.cpp
   src/v20210820/model/SubmitWorkflowResponse.cpp
   src/v20210820/model/TriggerEventRequest.cpp
@@ -2040,9 +2036,7 @@ set(wedata_src
   src/v20210820/model/DescribeInstanceLogDetailRequest.cpp
   src/v20210820/model/BatchSuspendIntegrationTasksRequest.cpp
   src/v20210820/model/DeleteDsFolderResponse.cpp
-  src/v20210820/model/DescribeDrInstancePageResponse.cpp
   src/v20210820/model/MoveTasksToFolderRequest.cpp
-  src/v20210820/model/OrderFields.cpp
   src/v20210820/model/MoveTasksToFolderResponse.cpp
   src/v20210820/model/UpdateWorkflowOwnerRequest.cpp
   src/v20210820/model/DescribeSchedulerTaskTypeCntResponse.cpp
@@ -2051,7 +2045,7 @@ set(wedata_src
   src/v20210820/model/DescribeTaskScriptResponse.cpp
   src/v20210820/model/InstancePageVO.cpp
   src/v20210820/model/CollectionInstanceOpsDto.cpp
-  src/v20210820/model/DrInstanceOpsDtoPage.cpp
+  src/v20210820/model/OrderFields.cpp
   src/v20210820/model/TableLineageInfo.cpp
   src/v20210820/model/DescribeSchedulerInstanceStatusResponse.cpp
   src/v20210820/model/CountOpsInstanceStateRequest.cpp
@@ -2156,7 +2150,6 @@ set(wedata_src
   src/v20210820/model/DescribeInstanceListRequest.cpp
   src/v20210820/model/ModifyWorkflowScheduleResponse.cpp
   src/v20210820/model/DeleteCustomFunctionRequest.cpp
-  src/v20210820/model/DrInstanceOpsDto.cpp
   src/v20210820/model/InstanceLogInfo.cpp
   src/v20210820/model/GetFileInfoRequest.cpp
   src/v20210820/model/TableLineageBaseInfo.cpp
@@ -2172,7 +2165,7 @@ set(wedata_src
   src/v20210820/model/TableConfig.cpp
   src/v20210820/model/FilterOptional.cpp
   src/v20210820/model/TaskInstanceCountDto.cpp
-  src/v20210820/model/TableScoreStatisticsInfo.cpp
+  src/v20210820/model/LogDiagnosisRules.cpp
   src/v20210820/model/BatchForceSuccessIntegrationTaskInstancesResponse.cpp
   src/v20210820/model/InstanceLifeCycleOpsDto.cpp
   src/v20210820/model/AlarmReceiverInfo.cpp
@@ -2253,7 +2246,7 @@ set(wedata_src
   src/v20210820/model/SetTaskAlarmNewResponse.cpp
   src/v20210820/model/GetOfflineDIInstanceListResponse.cpp
   src/v20210820/model/DescribeDatasourceResponse.cpp
-  src/v20210820/model/BatchOperationOpsDto.cpp
+  src/v20210820/model/DescribeStatisticInstanceStatusTrendOpsRequest.cpp
   src/v20210820/model/RuleExecConfig.cpp
   src/v20210820/model/SuspendIntegrationTaskResponse.cpp
   src/v20210820/model/ListInstancesRequest.cpp
@@ -2281,7 +2274,7 @@ set(wedata_src
   src/v20210820/model/DescribeOrganizationalFunctionsResponse.cpp
   src/v20210820/model/CollectionFolderOpsDto.cpp
   src/v20210820/model/FreezeTasksByWorkflowIdsRequest.cpp
-  src/v20210820/model/DescribeTaskByCycleReportResponse.cpp
+  src/v20210820/model/SubmitCustomFunctionRequest.cpp
   src/v20210820/model/BatchDeleteOpsTasksResponse.cpp
   src/v20210820/model/CheckIntegrationTaskNameExistsResponse.cpp
   src/v20210820/model/BatchOperateResultOpsDto.cpp
@@ -2406,7 +2399,7 @@ set(wedata_src
   src/v20210820/model/DlcMergeManifestsInfo.cpp
   src/v20210820/model/DescribeWorkflowListByProjectIdRequest.cpp
   src/v20210820/model/AlarmIndicatorInfo.cpp
-  src/v20210820/model/ColumnItem.cpp
+  src/v20210820/model/DescribeStatisticInstanceStatusTrendOpsResponse.cpp
   src/v20210820/model/TableMeta.cpp
   src/v20210820/model/RegisterEventResponse.cpp
   src/v20210820/model/CountOpsInstanceStateResponse.cpp
@@ -2450,7 +2443,6 @@ set(wedata_src
   src/v20210820/model/IntegrationInstanceLog.cpp
   src/v20210820/model/EventDsDto.cpp
   src/v20210820/model/IntegrationStatisticsTrendResult.cpp
-  src/v20210820/model/DescribeDrInstancePageRequest.cpp
   src/v20210820/model/RuntimeInstanceCntTop.cpp
   src/v20210820/model/ColumnMeta.cpp
   src/v20210820/model/GenHiveTableDDLSqlResponse.cpp
@@ -2482,7 +2474,6 @@ set(wedata_src
   src/v20210820/model/ModifyExecStrategyRequest.cpp
   src/v20210820/model/BatchForceSuccessIntegrationTaskInstancesRequest.cpp
   src/v20210820/model/DescribeRealTimeTaskInstanceNodeInfoResponse.cpp
-  src/v20210820/model/DescribeTaskByCycleReportRequest.cpp
   src/v20210820/model/DescribeInstanceLogDetailResponse.cpp
   src/v20210820/model/DescribeApproveListRequest.cpp
   src/v20210820/model/DescribeBatchOperateTaskRequest.cpp
@@ -2501,7 +2492,7 @@ set(wedata_src
   src/v20210820/model/DescribeTableBasicInfoRequest.cpp
   src/v20210820/model/DescribeDatasourceRequest.cpp
   src/v20210820/model/RuleExecStat.cpp
-  src/v20210820/model/DescribeStatisticInstanceStatusTrendOpsRequest.cpp
+  src/v20210820/model/BatchOperationOpsDto.cpp
   src/v20210820/model/DescribeEventCasesResponse.cpp
   src/v20210820/model/DescribeTableSchemaInfoResponse.cpp
   src/v20210820/model/DiagnoseProResponse.cpp
@@ -2642,7 +2633,6 @@ set(wedata_src
   src/v20210820/model/DescribeApproveListResponse.cpp
   src/v20210820/model/DescribeIntegrationTasksRequest.cpp
   src/v20210820/model/BatchMakeUpIntegrationTasksResponse.cpp
-  src/v20210820/model/SubmitCustomFunctionRequest.cpp
   src/v20210820/model/TaskLockStatus.cpp
   src/v20210820/model/EventCaseConsumeLogOptDto.cpp
   )

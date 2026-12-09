@@ -46,8 +46,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取All Alarm List
-                     * @return AlertList All Alarm List
+                     * 获取<p>Full alarm list</p>
+                     * @return AlertList <p>Full alarm list</p>
                      * 
                      */
                     std::vector<AlertInfo> GetAlertList() const;
@@ -60,8 +60,8 @@ namespace TencentCloud
                     bool AlertListHasBeenSet() const;
 
                     /**
-                     * 获取Number of major alarm categories
-                     * @return AlertTypeCount Number of major alarm categories
+                     * 获取<p>Number of alarm categories</p>
+                     * @return AlertTypeCount <p>Number of alarm categories</p>
                      * 
                      */
                     std::vector<TagCount> GetAlertTypeCount() const;
@@ -74,8 +74,8 @@ namespace TencentCloud
                     bool AlertTypeCountHasBeenSet() const;
 
                     /**
-                     * 获取Total number of alarms
-                     * @return TotalCount Total number of alarms
+                     * 获取<p>Total number of alarms</p>
+                     * @return TotalCount <p>Total number of alarms</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -88,8 +88,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取0:succeed 1:timeout
-                     * @return ReturnCode 0:succeed 1:timeout
+                     * 获取<p>0:succeed 1:timeout</p>
+                     * @return ReturnCode <p>0:succeed 1:timeout</p>
                      * 
                      */
                     int64_t GetReturnCode() const;
@@ -102,8 +102,8 @@ namespace TencentCloud
                     bool ReturnCodeHasBeenSet() const;
 
                     /**
-                     * 获取Returned status information.
-                     * @return ReturnMsg Returned status information.
+                     * 获取<p>Returned status information</p>
+                     * @return ReturnMsg <p>Returned status information</p>
                      * 
                      */
                     std::string GetReturnMsg() const;
@@ -118,31 +118,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * All Alarm List
+                     * <p>Full alarm list</p>
                      */
                     std::vector<AlertInfo> m_alertList;
                     bool m_alertListHasBeenSet;
 
                     /**
-                     * Number of major alarm categories
+                     * <p>Number of alarm categories</p>
                      */
                     std::vector<TagCount> m_alertTypeCount;
                     bool m_alertTypeCountHasBeenSet;
 
                     /**
-                     * Total number of alarms
+                     * <p>Total number of alarms</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * 0:succeed 1:timeout
+                     * <p>0:succeed 1:timeout</p>
                      */
                     int64_t m_returnCode;
                     bool m_returnCodeHasBeenSet;
 
                     /**
-                     * Returned status information.
+                     * <p>Returned status information</p>
                      */
                     std::string m_returnMsg;
                     bool m_returnMsgHasBeenSet;

@@ -3940,56 +3940,6 @@ WedataClient::DescribeDimensionScoreOutcomeCallable WedataClient::DescribeDimens
     return prom->get_future();
 }
 
-WedataClient::DescribeDrInstancePageOutcome WedataClient::DescribeDrInstancePage(const DescribeDrInstancePageRequest &request)
-{
-    auto outcome = MakeRequest(request, "DescribeDrInstancePage");
-    if (outcome.IsSuccess())
-    {
-        auto r = outcome.GetResult();
-        string payload = string(r.Body(), r.BodySize());
-        DescribeDrInstancePageResponse rsp = DescribeDrInstancePageResponse();
-        auto o = rsp.Deserialize(payload);
-        if (o.IsSuccess())
-            return DescribeDrInstancePageOutcome(rsp);
-        else
-            return DescribeDrInstancePageOutcome(o.GetError());
-    }
-    else
-    {
-        return DescribeDrInstancePageOutcome(outcome.GetError());
-    }
-}
-
-void WedataClient::DescribeDrInstancePageAsync(const DescribeDrInstancePageRequest& request, const DescribeDrInstancePageAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
-{
-    using Req = const DescribeDrInstancePageRequest&;
-    using Resp = DescribeDrInstancePageResponse;
-
-    DoRequestAsync<Req, Resp>(
-        "DescribeDrInstancePage", request, {{{"Content-Type", "application/json"}}},
-        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
-        {
-            handler(this, req, std::move(resp), context);
-        });
-}
-
-WedataClient::DescribeDrInstancePageOutcomeCallable WedataClient::DescribeDrInstancePageCallable(const DescribeDrInstancePageRequest &request)
-{
-    const auto prom = std::make_shared<std::promise<DescribeDrInstancePageOutcome>>();
-    DescribeDrInstancePageAsync(
-    request,
-    [prom](
-        const WedataClient*,
-        const DescribeDrInstancePageRequest&,
-        DescribeDrInstancePageOutcome resp,
-        const std::shared_ptr<const AsyncCallerContext>&
-    )
-    {
-        prom->set_value(resp);
-    });
-    return prom->get_future();
-}
-
 WedataClient::DescribeDsFolderTreeOutcome WedataClient::DescribeDsFolderTree(const DescribeDsFolderTreeRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeDsFolderTree");
@@ -7932,56 +7882,6 @@ WedataClient::DescribeTaskByCycleOutcomeCallable WedataClient::DescribeTaskByCyc
         const WedataClient*,
         const DescribeTaskByCycleRequest&,
         DescribeTaskByCycleOutcome resp,
-        const std::shared_ptr<const AsyncCallerContext>&
-    )
-    {
-        prom->set_value(resp);
-    });
-    return prom->get_future();
-}
-
-WedataClient::DescribeTaskByCycleReportOutcome WedataClient::DescribeTaskByCycleReport(const DescribeTaskByCycleReportRequest &request)
-{
-    auto outcome = MakeRequest(request, "DescribeTaskByCycleReport");
-    if (outcome.IsSuccess())
-    {
-        auto r = outcome.GetResult();
-        string payload = string(r.Body(), r.BodySize());
-        DescribeTaskByCycleReportResponse rsp = DescribeTaskByCycleReportResponse();
-        auto o = rsp.Deserialize(payload);
-        if (o.IsSuccess())
-            return DescribeTaskByCycleReportOutcome(rsp);
-        else
-            return DescribeTaskByCycleReportOutcome(o.GetError());
-    }
-    else
-    {
-        return DescribeTaskByCycleReportOutcome(outcome.GetError());
-    }
-}
-
-void WedataClient::DescribeTaskByCycleReportAsync(const DescribeTaskByCycleReportRequest& request, const DescribeTaskByCycleReportAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
-{
-    using Req = const DescribeTaskByCycleReportRequest&;
-    using Resp = DescribeTaskByCycleReportResponse;
-
-    DoRequestAsync<Req, Resp>(
-        "DescribeTaskByCycleReport", request, {{{"Content-Type", "application/json"}}},
-        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
-        {
-            handler(this, req, std::move(resp), context);
-        });
-}
-
-WedataClient::DescribeTaskByCycleReportOutcomeCallable WedataClient::DescribeTaskByCycleReportCallable(const DescribeTaskByCycleReportRequest &request)
-{
-    const auto prom = std::make_shared<std::promise<DescribeTaskByCycleReportOutcome>>();
-    DescribeTaskByCycleReportAsync(
-    request,
-    [prom](
-        const WedataClient*,
-        const DescribeTaskByCycleReportRequest&,
-        DescribeTaskByCycleReportOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

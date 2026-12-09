@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool PortHasBeenSet() const;
 
                     /**
-                     * 获取<p>Open</p>
-                     * @return Status <p>Open</p>
+                     * 获取<p>Open.</p><p>Valid values:</p><ul><li>close: Inaccessible</li><li>open: Fully open</li><li>acl: Restricted access</li></ul>
+                     * @return Status <p>Open.</p><p>Valid values:</p><ul><li>close: Inaccessible</li><li>open: Fully open</li><li>acl: Restricted access</li></ul>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置<p>Open</p>
-                     * @param _status <p>Open</p>
+                     * 设置<p>Open.</p><p>Valid values:</p><ul><li>close: Inaccessible</li><li>open: Fully open</li><li>acl: Restricted access</li></ul>
+                     * @param _status <p>Open.</p><p>Valid values:</p><ul><li>close: Inaccessible</li><li>open: Fully open</li><li>acl: Restricted access</li></ul>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>Risk type</p>
-                     * @return RiskType <p>Risk type</p>
+                     * 获取<p>Risk type.</p><p>Valid values:</p><ul><li>high_risk_port: High-risk port</li><li>no_standard_port: Non-standard port</li><li>no_waf_protection: No WAF protection</li><li>other: Other</li></ul>
+                     * @return RiskType <p>Risk type.</p><p>Valid values:</p><ul><li>high_risk_port: High-risk port</li><li>no_standard_port: Non-standard port</li><li>no_waf_protection: No WAF protection</li><li>other: Other</li></ul>
                      * 
                      */
                     std::string GetRiskType() const;
 
                     /**
-                     * 设置<p>Risk type</p>
-                     * @param _riskType <p>Risk type</p>
+                     * 设置<p>Risk type.</p><p>Valid values:</p><ul><li>high_risk_port: High-risk port</li><li>no_standard_port: Non-standard port</li><li>no_waf_protection: No WAF protection</li><li>other: Other</li></ul>
+                     * @param _riskType <p>Risk type.</p><p>Valid values:</p><ul><li>high_risk_port: High-risk port</li><li>no_standard_port: Non-standard port</li><li>no_waf_protection: No WAF protection</li><li>other: Other</li></ul>
                      * 
                      */
                     void SetRiskType(const std::string& _riskType);
@@ -551,15 +551,15 @@ namespace TencentCloud
                     bool DisplayRiskTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Scan task status</p>
-                     * @return ScanTaskStatus <p>Scan task status</p>
+                     * 获取<p>Scan task status.</p><p>Valid values:</p><ul><li>running: Task running</li><li>finish: Task completed</li><li>fail: Task failed</li><li>stop: Task stopped</li><li>unknown: Unknown</li></ul>
+                     * @return ScanTaskStatus <p>Scan task status.</p><p>Valid values:</p><ul><li>running: Task running</li><li>finish: Task completed</li><li>fail: Task failed</li><li>stop: Task stopped</li><li>unknown: Unknown</li></ul>
                      * 
                      */
                     std::string GetScanTaskStatus() const;
 
                     /**
-                     * 设置<p>Scan task status</p>
-                     * @param _scanTaskStatus <p>Scan task status</p>
+                     * 设置<p>Scan task status.</p><p>Valid values:</p><ul><li>running: Task running</li><li>finish: Task completed</li><li>fail: Task failed</li><li>stop: Task stopped</li><li>unknown: Unknown</li></ul>
+                     * @param _scanTaskStatus <p>Scan task status.</p><p>Valid values:</p><ul><li>running: Task running</li><li>finish: Task completed</li><li>fail: Task failed</li><li>stop: Task stopped</li><li>unknown: Unknown</li></ul>
                      * 
                      */
                     void SetScanTaskStatus(const std::string& _scanTaskStatus);
@@ -719,15 +719,15 @@ namespace TencentCloud
                     bool PortDetectResultHasBeenSet() const;
 
                     /**
-                     * 获取<p>Tag.</p>
-                     * @return Tag <p>Tag.</p>
+                     * 获取<p>Tag.</p><p>Valid values:</p><ul><li>legit_business: Legitimate business</li><li>to_governance: Governance required</li><li>temporary_open: Temporarily open</li></ul>
+                     * @return Tag <p>Tag.</p><p>Valid values:</p><ul><li>legit_business: Legitimate business</li><li>to_governance: Governance required</li><li>temporary_open: Temporarily open</li></ul>
                      * 
                      */
                     std::string GetTag() const;
 
                     /**
-                     * 设置<p>Tag.</p>
-                     * @param _tag <p>Tag.</p>
+                     * 设置<p>Tag.</p><p>Valid values:</p><ul><li>legit_business: Legitimate business</li><li>to_governance: Governance required</li><li>temporary_open: Temporarily open</li></ul>
+                     * @param _tag <p>Tag.</p><p>Valid values:</p><ul><li>legit_business: Legitimate business</li><li>to_governance: Governance required</li><li>temporary_open: Temporarily open</li></ul>
                      * 
                      */
                     void SetTag(const std::string& _tag);
@@ -883,13 +883,13 @@ namespace TencentCloud
                     bool m_portHasBeenSet;
 
                     /**
-                     * <p>Open</p>
+                     * <p>Open.</p><p>Valid values:</p><ul><li>close: Inaccessible</li><li>open: Fully open</li><li>acl: Restricted access</li></ul>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * <p>Risk type</p>
+                     * <p>Risk type.</p><p>Valid values:</p><ul><li>high_risk_port: High-risk port</li><li>no_standard_port: Non-standard port</li><li>no_waf_protection: No WAF protection</li><li>other: Other</li></ul>
                      */
                     std::string m_riskType;
                     bool m_riskTypeHasBeenSet;
@@ -991,7 +991,7 @@ namespace TencentCloud
                     bool m_displayRiskTypeHasBeenSet;
 
                     /**
-                     * <p>Scan task status</p>
+                     * <p>Scan task status.</p><p>Valid values:</p><ul><li>running: Task running</li><li>finish: Task completed</li><li>fail: Task failed</li><li>stop: Task stopped</li><li>unknown: Unknown</li></ul>
                      */
                     std::string m_scanTaskStatus;
                     bool m_scanTaskStatusHasBeenSet;
@@ -1039,7 +1039,7 @@ namespace TencentCloud
                     bool m_portDetectResultHasBeenSet;
 
                     /**
-                     * <p>Tag.</p>
+                     * <p>Tag.</p><p>Valid values:</p><ul><li>legit_business: Legitimate business</li><li>to_governance: Governance required</li><li>temporary_open: Temporarily open</li></ul>
                      */
                     std::string m_tag;
                     bool m_tagHasBeenSet;

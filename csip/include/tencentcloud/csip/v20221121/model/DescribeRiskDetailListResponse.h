@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Number of risk details from the asset's perspective
-                     * @return TotalCount Number of risk details from the asset's perspective
+                     * 获取<p>Number of risk details from the asset perspective.</p>
+                     * @return TotalCount <p>Number of risk details from the asset perspective.</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取Risk Detail List from Asset's Perspective
-                     * @return AssetRiskDetailList Risk Detail List from Asset's Perspective
+                     * 获取<p>List of risk details from the asset perspective.</p>
+                     * @return AssetRiskDetailList <p>List of risk details from the asset perspective.</p>
                      * 
                      */
                     std::vector<RiskDetailItem> GetAssetRiskDetailList() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Number of risk details from the asset's perspective
+                     * <p>Number of risk details from the asset perspective.</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * Risk Detail List from Asset's Perspective
+                     * <p>List of risk details from the asset perspective.</p>
                      */
                     std::vector<RiskDetailItem> m_assetRiskDetailList;
                     bool m_assetRiskDetailListHasBeenSet;

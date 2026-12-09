@@ -533,18 +533,52 @@
 #include <tencentcloud/csip/v20221121/model/DescribeCWPExposuresResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPLicenseBindScheduleRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPLicenseBindScheduleResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineAppsRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineAppsResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineCoreModulesRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineCoreModulesResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineDatabasesRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineDatabasesResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPMachineDetailRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPMachineDetailResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineEnvsRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineEnvsResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineInitServicesRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineInitServicesResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineJarsRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineJarsResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPMachineOsListRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPMachineOsListResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachinePlanTasksRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachinePlanTasksResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPMachinePortsRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPMachinePortsResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineProcessRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineProcessResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineSystemPkgsRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineSystemPkgsResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineSystemsRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineSystemsResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineUsersRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineUsersResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineVersionStatisticsRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineVersionStatisticsResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineWebAppsRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineWebAppsResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineWebFramesRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineWebFramesResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineWebLocationsRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineWebLocationsResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineWebServicesRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPMachineWebServicesResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPMachinesRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPMachinesResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPOrderListRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPOrderListResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPScanIpInfoRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPScanIpInfoResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPSummaryRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCWPSummaryResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPTaskDurationRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCWPTaskDurationResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCallRecordRequest.h>
@@ -695,6 +729,8 @@
 #include <tencentcloud/csip/v20221121/model/DescribeDspmAccessTopologyAssetsResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeDspmAccessTopologyIpsRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeDspmAccessTopologyIpsResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeDspmAccessTopologySummaryRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeDspmAccessTopologySummaryResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeDspmApplyHistoryRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeDspmApplyHistoryResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeDspmApplyOrderListRequest.h>
@@ -1183,6 +1219,8 @@
 #include <tencentcloud/csip/v20221121/model/DescribeVpcAssetsResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeVulComponentRelateHostRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeVulComponentRelateHostResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeVulFixRecommendListRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeVulFixRecommendListResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeVulFixTaskDetailRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeVulFixTaskDetailResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeVulFixTaskListRequest.h>
@@ -1287,6 +1325,8 @@
 #include <tencentcloud/csip/v20221121/model/ModifyCSIPRaspLicenseBindsResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyCSIPRaspLicenseUnBindsRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyCSIPRaspLicenseUnBindsResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyClusterAuditLogStatusRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyClusterAuditLogStatusResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyClusterDefendStatusRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyClusterDefendStatusResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyCosAuditBucketMonitorStatusRequest.h>
@@ -1395,6 +1435,8 @@
 #include <tencentcloud/csip/v20221121/model/ModifyImageVirusWhitelistResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyImageVulWhitelistRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyImageVulWhitelistResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisCLSDeliveryDetailRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisCLSDeliveryDetailResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLoginWhiteCustomEDRRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLoginWhiteCustomEDRResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLoginWhiteLearnEDRRequest.h>
@@ -2334,15 +2376,63 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeCWPLicenseBindScheduleResponse> DescribeCWPLicenseBindScheduleOutcome;
                 typedef std::future<DescribeCWPLicenseBindScheduleOutcome> DescribeCWPLicenseBindScheduleOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeCWPLicenseBindScheduleRequest&, DescribeCWPLicenseBindScheduleOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPLicenseBindScheduleAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCWPMachineAppsResponse> DescribeCWPMachineAppsOutcome;
+                typedef std::future<DescribeCWPMachineAppsOutcome> DescribeCWPMachineAppsOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachineAppsRequest&, DescribeCWPMachineAppsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachineAppsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCWPMachineCoreModulesResponse> DescribeCWPMachineCoreModulesOutcome;
+                typedef std::future<DescribeCWPMachineCoreModulesOutcome> DescribeCWPMachineCoreModulesOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachineCoreModulesRequest&, DescribeCWPMachineCoreModulesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachineCoreModulesAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCWPMachineDatabasesResponse> DescribeCWPMachineDatabasesOutcome;
+                typedef std::future<DescribeCWPMachineDatabasesOutcome> DescribeCWPMachineDatabasesOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachineDatabasesRequest&, DescribeCWPMachineDatabasesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachineDatabasesAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeCWPMachineDetailResponse> DescribeCWPMachineDetailOutcome;
                 typedef std::future<DescribeCWPMachineDetailOutcome> DescribeCWPMachineDetailOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachineDetailRequest&, DescribeCWPMachineDetailOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachineDetailAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCWPMachineEnvsResponse> DescribeCWPMachineEnvsOutcome;
+                typedef std::future<DescribeCWPMachineEnvsOutcome> DescribeCWPMachineEnvsOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachineEnvsRequest&, DescribeCWPMachineEnvsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachineEnvsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCWPMachineInitServicesResponse> DescribeCWPMachineInitServicesOutcome;
+                typedef std::future<DescribeCWPMachineInitServicesOutcome> DescribeCWPMachineInitServicesOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachineInitServicesRequest&, DescribeCWPMachineInitServicesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachineInitServicesAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCWPMachineJarsResponse> DescribeCWPMachineJarsOutcome;
+                typedef std::future<DescribeCWPMachineJarsOutcome> DescribeCWPMachineJarsOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachineJarsRequest&, DescribeCWPMachineJarsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachineJarsAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeCWPMachineOsListResponse> DescribeCWPMachineOsListOutcome;
                 typedef std::future<DescribeCWPMachineOsListOutcome> DescribeCWPMachineOsListOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachineOsListRequest&, DescribeCWPMachineOsListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachineOsListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCWPMachinePlanTasksResponse> DescribeCWPMachinePlanTasksOutcome;
+                typedef std::future<DescribeCWPMachinePlanTasksOutcome> DescribeCWPMachinePlanTasksOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachinePlanTasksRequest&, DescribeCWPMachinePlanTasksOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachinePlanTasksAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeCWPMachinePortsResponse> DescribeCWPMachinePortsOutcome;
                 typedef std::future<DescribeCWPMachinePortsOutcome> DescribeCWPMachinePortsOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachinePortsRequest&, DescribeCWPMachinePortsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachinePortsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCWPMachineProcessResponse> DescribeCWPMachineProcessOutcome;
+                typedef std::future<DescribeCWPMachineProcessOutcome> DescribeCWPMachineProcessOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachineProcessRequest&, DescribeCWPMachineProcessOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachineProcessAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCWPMachineSystemPkgsResponse> DescribeCWPMachineSystemPkgsOutcome;
+                typedef std::future<DescribeCWPMachineSystemPkgsOutcome> DescribeCWPMachineSystemPkgsOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachineSystemPkgsRequest&, DescribeCWPMachineSystemPkgsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachineSystemPkgsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCWPMachineSystemsResponse> DescribeCWPMachineSystemsOutcome;
+                typedef std::future<DescribeCWPMachineSystemsOutcome> DescribeCWPMachineSystemsOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachineSystemsRequest&, DescribeCWPMachineSystemsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachineSystemsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCWPMachineUsersResponse> DescribeCWPMachineUsersOutcome;
+                typedef std::future<DescribeCWPMachineUsersOutcome> DescribeCWPMachineUsersOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachineUsersRequest&, DescribeCWPMachineUsersOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachineUsersAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCWPMachineVersionStatisticsResponse> DescribeCWPMachineVersionStatisticsOutcome;
+                typedef std::future<DescribeCWPMachineVersionStatisticsOutcome> DescribeCWPMachineVersionStatisticsOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachineVersionStatisticsRequest&, DescribeCWPMachineVersionStatisticsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachineVersionStatisticsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCWPMachineWebAppsResponse> DescribeCWPMachineWebAppsOutcome;
+                typedef std::future<DescribeCWPMachineWebAppsOutcome> DescribeCWPMachineWebAppsOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachineWebAppsRequest&, DescribeCWPMachineWebAppsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachineWebAppsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCWPMachineWebFramesResponse> DescribeCWPMachineWebFramesOutcome;
+                typedef std::future<DescribeCWPMachineWebFramesOutcome> DescribeCWPMachineWebFramesOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachineWebFramesRequest&, DescribeCWPMachineWebFramesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachineWebFramesAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCWPMachineWebLocationsResponse> DescribeCWPMachineWebLocationsOutcome;
+                typedef std::future<DescribeCWPMachineWebLocationsOutcome> DescribeCWPMachineWebLocationsOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachineWebLocationsRequest&, DescribeCWPMachineWebLocationsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachineWebLocationsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCWPMachineWebServicesResponse> DescribeCWPMachineWebServicesOutcome;
+                typedef std::future<DescribeCWPMachineWebServicesOutcome> DescribeCWPMachineWebServicesOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachineWebServicesRequest&, DescribeCWPMachineWebServicesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachineWebServicesAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeCWPMachinesResponse> DescribeCWPMachinesOutcome;
                 typedef std::future<DescribeCWPMachinesOutcome> DescribeCWPMachinesOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeCWPMachinesRequest&, DescribeCWPMachinesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPMachinesAsyncHandler;
@@ -2352,6 +2442,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeCWPScanIpInfoResponse> DescribeCWPScanIpInfoOutcome;
                 typedef std::future<DescribeCWPScanIpInfoOutcome> DescribeCWPScanIpInfoOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeCWPScanIpInfoRequest&, DescribeCWPScanIpInfoOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPScanIpInfoAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCWPSummaryResponse> DescribeCWPSummaryOutcome;
+                typedef std::future<DescribeCWPSummaryOutcome> DescribeCWPSummaryOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeCWPSummaryRequest&, DescribeCWPSummaryOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPSummaryAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeCWPTaskDurationResponse> DescribeCWPTaskDurationOutcome;
                 typedef std::future<DescribeCWPTaskDurationOutcome> DescribeCWPTaskDurationOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeCWPTaskDurationRequest&, DescribeCWPTaskDurationOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCWPTaskDurationAsyncHandler;
@@ -2577,6 +2670,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeDspmAccessTopologyIpsResponse> DescribeDspmAccessTopologyIpsOutcome;
                 typedef std::future<DescribeDspmAccessTopologyIpsOutcome> DescribeDspmAccessTopologyIpsOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeDspmAccessTopologyIpsRequest&, DescribeDspmAccessTopologyIpsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeDspmAccessTopologyIpsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeDspmAccessTopologySummaryResponse> DescribeDspmAccessTopologySummaryOutcome;
+                typedef std::future<DescribeDspmAccessTopologySummaryOutcome> DescribeDspmAccessTopologySummaryOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeDspmAccessTopologySummaryRequest&, DescribeDspmAccessTopologySummaryOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeDspmAccessTopologySummaryAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeDspmApplyHistoryResponse> DescribeDspmApplyHistoryOutcome;
                 typedef std::future<DescribeDspmApplyHistoryOutcome> DescribeDspmApplyHistoryOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeDspmApplyHistoryRequest&, DescribeDspmApplyHistoryOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeDspmApplyHistoryAsyncHandler;
@@ -3309,6 +3405,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeVulComponentRelateHostResponse> DescribeVulComponentRelateHostOutcome;
                 typedef std::future<DescribeVulComponentRelateHostOutcome> DescribeVulComponentRelateHostOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeVulComponentRelateHostRequest&, DescribeVulComponentRelateHostOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeVulComponentRelateHostAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeVulFixRecommendListResponse> DescribeVulFixRecommendListOutcome;
+                typedef std::future<DescribeVulFixRecommendListOutcome> DescribeVulFixRecommendListOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeVulFixRecommendListRequest&, DescribeVulFixRecommendListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeVulFixRecommendListAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeVulFixTaskDetailResponse> DescribeVulFixTaskDetailOutcome;
                 typedef std::future<DescribeVulFixTaskDetailOutcome> DescribeVulFixTaskDetailOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeVulFixTaskDetailRequest&, DescribeVulFixTaskDetailOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeVulFixTaskDetailAsyncHandler;
@@ -3465,6 +3564,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyCSIPRaspLicenseUnBindsResponse> ModifyCSIPRaspLicenseUnBindsOutcome;
                 typedef std::future<ModifyCSIPRaspLicenseUnBindsOutcome> ModifyCSIPRaspLicenseUnBindsOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyCSIPRaspLicenseUnBindsRequest&, ModifyCSIPRaspLicenseUnBindsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyCSIPRaspLicenseUnBindsAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyClusterAuditLogStatusResponse> ModifyClusterAuditLogStatusOutcome;
+                typedef std::future<ModifyClusterAuditLogStatusOutcome> ModifyClusterAuditLogStatusOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyClusterAuditLogStatusRequest&, ModifyClusterAuditLogStatusOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyClusterAuditLogStatusAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyClusterDefendStatusResponse> ModifyClusterDefendStatusOutcome;
                 typedef std::future<ModifyClusterDefendStatusOutcome> ModifyClusterDefendStatusOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyClusterDefendStatusRequest&, ModifyClusterDefendStatusOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyClusterDefendStatusAsyncHandler;
@@ -3627,6 +3729,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyImageVulWhitelistResponse> ModifyImageVulWhitelistOutcome;
                 typedef std::future<ModifyImageVulWhitelistOutcome> ModifyImageVulWhitelistOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyImageVulWhitelistRequest&, ModifyImageVulWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyImageVulWhitelistAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyLogAnalysisCLSDeliveryDetailResponse> ModifyLogAnalysisCLSDeliveryDetailOutcome;
+                typedef std::future<ModifyLogAnalysisCLSDeliveryDetailOutcome> ModifyLogAnalysisCLSDeliveryDetailOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyLogAnalysisCLSDeliveryDetailRequest&, ModifyLogAnalysisCLSDeliveryDetailOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogAnalysisCLSDeliveryDetailAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyLoginWhiteCustomEDRResponse> ModifyLoginWhiteCustomEDROutcome;
                 typedef std::future<ModifyLoginWhiteCustomEDROutcome> ModifyLoginWhiteCustomEDROutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyLoginWhiteCustomEDRRequest&, ModifyLoginWhiteCustomEDROutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLoginWhiteCustomEDRAsyncHandler;
@@ -6182,6 +6287,33 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
                 DescribeCWPLicenseBindScheduleOutcomeCallable DescribeCWPLicenseBindScheduleCallable(const Model::DescribeCWPLicenseBindScheduleRequest& request);
 
                 /**
+                 *Host asset fingerprint - software application list.
+                 * @param req DescribeCWPMachineAppsRequest
+                 * @return DescribeCWPMachineAppsOutcome
+                 */
+                DescribeCWPMachineAppsOutcome DescribeCWPMachineApps(const Model::DescribeCWPMachineAppsRequest &request);
+                void DescribeCWPMachineAppsAsync(const Model::DescribeCWPMachineAppsRequest& request, const DescribeCWPMachineAppsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCWPMachineAppsOutcomeCallable DescribeCWPMachineAppsCallable(const Model::DescribeCWPMachineAppsRequest& request);
+
+                /**
+                 *Host asset fingerprint - kernel module list.
+                 * @param req DescribeCWPMachineCoreModulesRequest
+                 * @return DescribeCWPMachineCoreModulesOutcome
+                 */
+                DescribeCWPMachineCoreModulesOutcome DescribeCWPMachineCoreModules(const Model::DescribeCWPMachineCoreModulesRequest &request);
+                void DescribeCWPMachineCoreModulesAsync(const Model::DescribeCWPMachineCoreModulesRequest& request, const DescribeCWPMachineCoreModulesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCWPMachineCoreModulesOutcomeCallable DescribeCWPMachineCoreModulesCallable(const Model::DescribeCWPMachineCoreModulesRequest& request);
+
+                /**
+                 *Host asset fingerprint - database list.
+                 * @param req DescribeCWPMachineDatabasesRequest
+                 * @return DescribeCWPMachineDatabasesOutcome
+                 */
+                DescribeCWPMachineDatabasesOutcome DescribeCWPMachineDatabases(const Model::DescribeCWPMachineDatabasesRequest &request);
+                void DescribeCWPMachineDatabasesAsync(const Model::DescribeCWPMachineDatabasesRequest& request, const DescribeCWPMachineDatabasesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCWPMachineDatabasesOutcomeCallable DescribeCWPMachineDatabasesCallable(const Model::DescribeCWPMachineDatabasesRequest& request);
+
+                /**
                  *Host details
                  * @param req DescribeCWPMachineDetailRequest
                  * @return DescribeCWPMachineDetailOutcome
@@ -6189,6 +6321,33 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
                 DescribeCWPMachineDetailOutcome DescribeCWPMachineDetail(const Model::DescribeCWPMachineDetailRequest &request);
                 void DescribeCWPMachineDetailAsync(const Model::DescribeCWPMachineDetailRequest& request, const DescribeCWPMachineDetailAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeCWPMachineDetailOutcomeCallable DescribeCWPMachineDetailCallable(const Model::DescribeCWPMachineDetailRequest& request);
+
+                /**
+                 *Host asset fingerprint - environment variable list
+                 * @param req DescribeCWPMachineEnvsRequest
+                 * @return DescribeCWPMachineEnvsOutcome
+                 */
+                DescribeCWPMachineEnvsOutcome DescribeCWPMachineEnvs(const Model::DescribeCWPMachineEnvsRequest &request);
+                void DescribeCWPMachineEnvsAsync(const Model::DescribeCWPMachineEnvsRequest& request, const DescribeCWPMachineEnvsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCWPMachineEnvsOutcomeCallable DescribeCWPMachineEnvsCallable(const Model::DescribeCWPMachineEnvsRequest& request);
+
+                /**
+                 *Host asset fingerprint - start service list
+                 * @param req DescribeCWPMachineInitServicesRequest
+                 * @return DescribeCWPMachineInitServicesOutcome
+                 */
+                DescribeCWPMachineInitServicesOutcome DescribeCWPMachineInitServices(const Model::DescribeCWPMachineInitServicesRequest &request);
+                void DescribeCWPMachineInitServicesAsync(const Model::DescribeCWPMachineInitServicesRequest& request, const DescribeCWPMachineInitServicesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCWPMachineInitServicesOutcomeCallable DescribeCWPMachineInitServicesCallable(const Model::DescribeCWPMachineInitServicesRequest& request);
+
+                /**
+                 *Host asset fingerprint - Jar package list
+                 * @param req DescribeCWPMachineJarsRequest
+                 * @return DescribeCWPMachineJarsOutcome
+                 */
+                DescribeCWPMachineJarsOutcome DescribeCWPMachineJars(const Model::DescribeCWPMachineJarsRequest &request);
+                void DescribeCWPMachineJarsAsync(const Model::DescribeCWPMachineJarsRequest& request, const DescribeCWPMachineJarsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCWPMachineJarsOutcomeCallable DescribeCWPMachineJarsCallable(const Model::DescribeCWPMachineJarsRequest& request);
 
                 /**
                  *This API is used to query the machine operating system list.
@@ -6200,6 +6359,15 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
                 DescribeCWPMachineOsListOutcomeCallable DescribeCWPMachineOsListCallable(const Model::DescribeCWPMachineOsListRequest& request);
 
                 /**
+                 *Host asset fingerprint - Scheduled task list.
+                 * @param req DescribeCWPMachinePlanTasksRequest
+                 * @return DescribeCWPMachinePlanTasksOutcome
+                 */
+                DescribeCWPMachinePlanTasksOutcome DescribeCWPMachinePlanTasks(const Model::DescribeCWPMachinePlanTasksRequest &request);
+                void DescribeCWPMachinePlanTasksAsync(const Model::DescribeCWPMachinePlanTasksRequest& request, const DescribeCWPMachinePlanTasksAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCWPMachinePlanTasksOutcomeCallable DescribeCWPMachinePlanTasksCallable(const Model::DescribeCWPMachinePlanTasksRequest& request);
+
+                /**
                  *Host asset fingerprint - port
                  * @param req DescribeCWPMachinePortsRequest
                  * @return DescribeCWPMachinePortsOutcome
@@ -6207,6 +6375,87 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
                 DescribeCWPMachinePortsOutcome DescribeCWPMachinePorts(const Model::DescribeCWPMachinePortsRequest &request);
                 void DescribeCWPMachinePortsAsync(const Model::DescribeCWPMachinePortsRequest& request, const DescribeCWPMachinePortsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeCWPMachinePortsOutcomeCallable DescribeCWPMachinePortsCallable(const Model::DescribeCWPMachinePortsRequest& request);
+
+                /**
+                 *Host asset fingerprint - Process list.
+                 * @param req DescribeCWPMachineProcessRequest
+                 * @return DescribeCWPMachineProcessOutcome
+                 */
+                DescribeCWPMachineProcessOutcome DescribeCWPMachineProcess(const Model::DescribeCWPMachineProcessRequest &request);
+                void DescribeCWPMachineProcessAsync(const Model::DescribeCWPMachineProcessRequest& request, const DescribeCWPMachineProcessAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCWPMachineProcessOutcomeCallable DescribeCWPMachineProcessCallable(const Model::DescribeCWPMachineProcessRequest& request);
+
+                /**
+                 *Host asset fingerprint - system installation package list
+                 * @param req DescribeCWPMachineSystemPkgsRequest
+                 * @return DescribeCWPMachineSystemPkgsOutcome
+                 */
+                DescribeCWPMachineSystemPkgsOutcome DescribeCWPMachineSystemPkgs(const Model::DescribeCWPMachineSystemPkgsRequest &request);
+                void DescribeCWPMachineSystemPkgsAsync(const Model::DescribeCWPMachineSystemPkgsRequest& request, const DescribeCWPMachineSystemPkgsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCWPMachineSystemPkgsOutcomeCallable DescribeCWPMachineSystemPkgsCallable(const Model::DescribeCWPMachineSystemPkgsRequest& request);
+
+                /**
+                 *Host asset fingerprint - resource monitoring list
+                 * @param req DescribeCWPMachineSystemsRequest
+                 * @return DescribeCWPMachineSystemsOutcome
+                 */
+                DescribeCWPMachineSystemsOutcome DescribeCWPMachineSystems(const Model::DescribeCWPMachineSystemsRequest &request);
+                void DescribeCWPMachineSystemsAsync(const Model::DescribeCWPMachineSystemsRequest& request, const DescribeCWPMachineSystemsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCWPMachineSystemsOutcomeCallable DescribeCWPMachineSystemsCallable(const Model::DescribeCWPMachineSystemsRequest& request);
+
+                /**
+                 *Host list
+                 * @param req DescribeCWPMachineUsersRequest
+                 * @return DescribeCWPMachineUsersOutcome
+                 */
+                DescribeCWPMachineUsersOutcome DescribeCWPMachineUsers(const Model::DescribeCWPMachineUsersRequest &request);
+                void DescribeCWPMachineUsersAsync(const Model::DescribeCWPMachineUsersRequest& request, const DescribeCWPMachineUsersAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCWPMachineUsersOutcomeCallable DescribeCWPMachineUsersCallable(const Model::DescribeCWPMachineUsersRequest& request);
+
+                /**
+                 *This API is used to collect statistics on the number of host protection versions.
+                 * @param req DescribeCWPMachineVersionStatisticsRequest
+                 * @return DescribeCWPMachineVersionStatisticsOutcome
+                 */
+                DescribeCWPMachineVersionStatisticsOutcome DescribeCWPMachineVersionStatistics(const Model::DescribeCWPMachineVersionStatisticsRequest &request);
+                void DescribeCWPMachineVersionStatisticsAsync(const Model::DescribeCWPMachineVersionStatisticsRequest& request, const DescribeCWPMachineVersionStatisticsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCWPMachineVersionStatisticsOutcomeCallable DescribeCWPMachineVersionStatisticsCallable(const Model::DescribeCWPMachineVersionStatisticsRequest& request);
+
+                /**
+                 *Host asset fingerprint - Web application list
+                 * @param req DescribeCWPMachineWebAppsRequest
+                 * @return DescribeCWPMachineWebAppsOutcome
+                 */
+                DescribeCWPMachineWebAppsOutcome DescribeCWPMachineWebApps(const Model::DescribeCWPMachineWebAppsRequest &request);
+                void DescribeCWPMachineWebAppsAsync(const Model::DescribeCWPMachineWebAppsRequest& request, const DescribeCWPMachineWebAppsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCWPMachineWebAppsOutcomeCallable DescribeCWPMachineWebAppsCallable(const Model::DescribeCWPMachineWebAppsRequest& request);
+
+                /**
+                 *Host asset fingerprint - Web framework list
+                 * @param req DescribeCWPMachineWebFramesRequest
+                 * @return DescribeCWPMachineWebFramesOutcome
+                 */
+                DescribeCWPMachineWebFramesOutcome DescribeCWPMachineWebFrames(const Model::DescribeCWPMachineWebFramesRequest &request);
+                void DescribeCWPMachineWebFramesAsync(const Model::DescribeCWPMachineWebFramesRequest& request, const DescribeCWPMachineWebFramesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCWPMachineWebFramesOutcomeCallable DescribeCWPMachineWebFramesCallable(const Model::DescribeCWPMachineWebFramesRequest& request);
+
+                /**
+                 *Host asset fingerprint - Web site list
+                 * @param req DescribeCWPMachineWebLocationsRequest
+                 * @return DescribeCWPMachineWebLocationsOutcome
+                 */
+                DescribeCWPMachineWebLocationsOutcome DescribeCWPMachineWebLocations(const Model::DescribeCWPMachineWebLocationsRequest &request);
+                void DescribeCWPMachineWebLocationsAsync(const Model::DescribeCWPMachineWebLocationsRequest& request, const DescribeCWPMachineWebLocationsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCWPMachineWebLocationsOutcomeCallable DescribeCWPMachineWebLocationsCallable(const Model::DescribeCWPMachineWebLocationsRequest& request);
+
+                /**
+                 *Host asset fingerprint - Web application list
+                 * @param req DescribeCWPMachineWebServicesRequest
+                 * @return DescribeCWPMachineWebServicesOutcome
+                 */
+                DescribeCWPMachineWebServicesOutcome DescribeCWPMachineWebServices(const Model::DescribeCWPMachineWebServicesRequest &request);
+                void DescribeCWPMachineWebServicesAsync(const Model::DescribeCWPMachineWebServicesRequest& request, const DescribeCWPMachineWebServicesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCWPMachineWebServicesOutcomeCallable DescribeCWPMachineWebServicesCallable(const Model::DescribeCWPMachineWebServicesRequest& request);
 
                 /**
                  *Host list
@@ -6234,6 +6483,15 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
                 DescribeCWPScanIpInfoOutcome DescribeCWPScanIpInfo(const Model::DescribeCWPScanIpInfoRequest &request);
                 void DescribeCWPScanIpInfoAsync(const Model::DescribeCWPScanIpInfoRequest& request, const DescribeCWPScanIpInfoAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeCWPScanIpInfoOutcomeCallable DescribeCWPScanIpInfoCallable(const Model::DescribeCWPScanIpInfoRequest& request);
+
+                /**
+                 *This API is used to provide an overview of host data.
+                 * @param req DescribeCWPSummaryRequest
+                 * @return DescribeCWPSummaryOutcome
+                 */
+                DescribeCWPSummaryOutcome DescribeCWPSummary(const Model::DescribeCWPSummaryRequest &request);
+                void DescribeCWPSummaryAsync(const Model::DescribeCWPSummaryRequest& request, const DescribeCWPSummaryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCWPSummaryOutcomeCallable DescribeCWPSummaryCallable(const Model::DescribeCWPSummaryRequest& request);
 
                 /**
                  *Obtain Task Distribution Duration
@@ -6909,6 +7167,16 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
                 DescribeDspmAccessTopologyIpsOutcome DescribeDspmAccessTopologyIps(const Model::DescribeDspmAccessTopologyIpsRequest &request);
                 void DescribeDspmAccessTopologyIpsAsync(const Model::DescribeDspmAccessTopologyIpsRequest& request, const DescribeDspmAccessTopologyIpsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeDspmAccessTopologyIpsOutcomeCallable DescribeDspmAccessTopologyIpsCallable(const Model::DescribeDspmAccessTopologyIpsRequest& request);
+
+                /**
+                 *This API is used to query the overview card data of database access topology (database-level/table-level), including the number of source IPs, access accounts, accessed databases/tables, and access counts in the last 7 days and last 30 days.
+The data is pre-aggregated in the backend, so there is no aggregation overhead on the query side. The output parameter LastCalcTime indicates the last calculation time of the data, which can be used to determine data freshness.
+                 * @param req DescribeDspmAccessTopologySummaryRequest
+                 * @return DescribeDspmAccessTopologySummaryOutcome
+                 */
+                DescribeDspmAccessTopologySummaryOutcome DescribeDspmAccessTopologySummary(const Model::DescribeDspmAccessTopologySummaryRequest &request);
+                void DescribeDspmAccessTopologySummaryAsync(const Model::DescribeDspmAccessTopologySummaryRequest& request, const DescribeDspmAccessTopologySummaryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeDspmAccessTopologySummaryOutcomeCallable DescribeDspmAccessTopologySummaryCallable(const Model::DescribeDspmAccessTopologySummaryRequest& request);
 
                 /**
                  *Queries Dspm application history
@@ -9107,6 +9375,15 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
                 DescribeVulComponentRelateHostOutcomeCallable DescribeVulComponentRelateHostCallable(const Model::DescribeVulComponentRelateHostRequest& request);
 
                 /**
+                 *This API is used to query other vulnerabilities that are within the same "asset + component" scope as the current vulnerability to be fixed and support one-click fixing. It is used to guide users to consolidate and deliver fixes before submitting a fix task, reducing duplicate snapshot creation and fix task queuing for the same asset.
+                 * @param req DescribeVulFixRecommendListRequest
+                 * @return DescribeVulFixRecommendListOutcome
+                 */
+                DescribeVulFixRecommendListOutcome DescribeVulFixRecommendList(const Model::DescribeVulFixRecommendListRequest &request);
+                void DescribeVulFixRecommendListAsync(const Model::DescribeVulFixRecommendListRequest& request, const DescribeVulFixRecommendListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeVulFixRecommendListOutcomeCallable DescribeVulFixRecommendListCallable(const Model::DescribeVulFixRecommendListRequest& request);
+
+                /**
                  *This API is used to query details of a specified vulnerability repair task, including remediation status and snapshot status of each host, and supports pagination and filtering.
                  * @param req DescribeVulFixTaskDetailRequest
                  * @return DescribeVulFixTaskDetailOutcome
@@ -9585,6 +9862,15 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
                 ModifyCSIPRaspLicenseUnBindsOutcome ModifyCSIPRaspLicenseUnBinds(const Model::ModifyCSIPRaspLicenseUnBindsRequest &request);
                 void ModifyCSIPRaspLicenseUnBindsAsync(const Model::ModifyCSIPRaspLicenseUnBindsRequest& request, const ModifyCSIPRaspLicenseUnBindsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyCSIPRaspLicenseUnBindsOutcomeCallable ModifyCSIPRaspLicenseUnBindsCallable(const Model::ModifyCSIPRaspLicenseUnBindsRequest& request);
+
+                /**
+                 *This API is used to modify the cluster audit log status.
+                 * @param req ModifyClusterAuditLogStatusRequest
+                 * @return ModifyClusterAuditLogStatusOutcome
+                 */
+                ModifyClusterAuditLogStatusOutcome ModifyClusterAuditLogStatus(const Model::ModifyClusterAuditLogStatusRequest &request);
+                void ModifyClusterAuditLogStatusAsync(const Model::ModifyClusterAuditLogStatusRequest& request, const ModifyClusterAuditLogStatusAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyClusterAuditLogStatusOutcomeCallable ModifyClusterAuditLogStatusCallable(const Model::ModifyClusterAuditLogStatusRequest& request);
 
                 /**
                  *Modify the cluster protection status.
@@ -10071,6 +10357,15 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
                 ModifyImageVulWhitelistOutcome ModifyImageVulWhitelist(const Model::ModifyImageVulWhitelistRequest &request);
                 void ModifyImageVulWhitelistAsync(const Model::ModifyImageVulWhitelistRequest& request, const ModifyImageVulWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyImageVulWhitelistOutcomeCallable ModifyImageVulWhitelistCallable(const Model::ModifyImageVulWhitelistRequest& request);
+
+                /**
+                 *This API is used to save a CLS shipping rule.
+                 * @param req ModifyLogAnalysisCLSDeliveryDetailRequest
+                 * @return ModifyLogAnalysisCLSDeliveryDetailOutcome
+                 */
+                ModifyLogAnalysisCLSDeliveryDetailOutcome ModifyLogAnalysisCLSDeliveryDetail(const Model::ModifyLogAnalysisCLSDeliveryDetailRequest &request);
+                void ModifyLogAnalysisCLSDeliveryDetailAsync(const Model::ModifyLogAnalysisCLSDeliveryDetailRequest& request, const ModifyLogAnalysisCLSDeliveryDetailAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyLogAnalysisCLSDeliveryDetailOutcomeCallable ModifyLogAnalysisCLSDeliveryDetailCallable(const Model::ModifyLogAnalysisCLSDeliveryDetailRequest& request);
 
                 /**
                  *Modify the CSC abnormal login custom allowlist with full coverage saving (fields not passed are deemed as cleared). This API does not trigger historical alarm rescanning. Exclude itself during deduplication. If the rule does not exist, return ResourceNotFound.

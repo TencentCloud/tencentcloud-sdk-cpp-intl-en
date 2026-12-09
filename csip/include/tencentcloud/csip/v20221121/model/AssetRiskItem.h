@@ -237,15 +237,15 @@ namespace TencentCloud
                     bool UpdateTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Risk status</p>
-                     * @return RiskStatus <p>Risk status</p>
+                     * 获取<p>Risk status.</p><p>Enumeration values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked for handling</li><li>4: No risk</li></ul>
+                     * @return RiskStatus <p>Risk status.</p><p>Enumeration values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked for handling</li><li>4: No risk</li></ul>
                      * 
                      */
                     int64_t GetRiskStatus() const;
 
                     /**
-                     * 设置<p>Risk status</p>
-                     * @param _riskStatus <p>Risk status</p>
+                     * 设置<p>Risk status.</p><p>Enumeration values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked for handling</li><li>4: No risk</li></ul>
+                     * @param _riskStatus <p>Risk status.</p><p>Enumeration values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked for handling</li><li>4: No risk</li></ul>
                      * 
                      */
                     void SetRiskStatus(const int64_t& _riskStatus);
@@ -279,15 +279,15 @@ namespace TencentCloud
                     bool RiskTitleHasBeenSet() const;
 
                     /**
-                     * 获取<p>Check type</p>
-                     * @return CheckType <p>Check type</p>
+                     * 获取<p>Check type.</p><p>Enumeration values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
+                     * @return CheckType <p>Check type.</p><p>Enumeration values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
                      * 
                      */
                     std::string GetCheckType() const;
 
                     /**
-                     * 设置<p>Check type</p>
-                     * @param _checkType <p>Check type</p>
+                     * 设置<p>Check type.</p><p>Enumeration values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
+                     * @param _checkType <p>Check type.</p><p>Enumeration values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
                      * 
                      */
                     void SetCheckType(const std::string& _checkType);
@@ -300,15 +300,15 @@ namespace TencentCloud
                     bool CheckTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Risk level.</p>
-                     * @return Severity <p>Risk level.</p>
+                     * 获取<p>Risk level.</p><p>Enumeration values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
+                     * @return Severity <p>Risk level.</p><p>Enumeration values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
                      * 
                      */
                     std::string GetSeverity() const;
 
                     /**
-                     * 设置<p>Risk level.</p>
-                     * @param _severity <p>Risk level.</p>
+                     * 设置<p>Risk level.</p><p>Enumeration values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
+                     * @param _severity <p>Risk level.</p><p>Enumeration values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
                      * 
                      */
                     void SetSeverity(const std::string& _severity);
@@ -342,15 +342,15 @@ namespace TencentCloud
                     bool RiskRuleIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Handling category</p>
-                     * @return Classify <p>Handling category</p>
+                     * 获取<p>Handling category.</p><p>Enumeration values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
+                     * @return Classify <p>Handling category.</p><p>Enumeration values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
                      * 
                      */
                     std::string GetClassify() const;
 
                     /**
-                     * 设置<p>Handling category</p>
-                     * @param _classify <p>Handling category</p>
+                     * 设置<p>Handling category.</p><p>Enumeration values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
+                     * @param _classify <p>Handling category.</p><p>Enumeration values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
                      * 
                      */
                     void SetClassify(const std::string& _classify);
@@ -503,7 +503,7 @@ namespace TencentCloud
                     bool m_updateTimeHasBeenSet;
 
                     /**
-                     * <p>Risk status</p>
+                     * <p>Risk status.</p><p>Enumeration values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked for handling</li><li>4: No risk</li></ul>
                      */
                     int64_t m_riskStatus;
                     bool m_riskStatusHasBeenSet;
@@ -515,13 +515,13 @@ namespace TencentCloud
                     bool m_riskTitleHasBeenSet;
 
                     /**
-                     * <p>Check type</p>
+                     * <p>Check type.</p><p>Enumeration values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
                      */
                     std::string m_checkType;
                     bool m_checkTypeHasBeenSet;
 
                     /**
-                     * <p>Risk level.</p>
+                     * <p>Risk level.</p><p>Enumeration values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
                      */
                     std::string m_severity;
                     bool m_severityHasBeenSet;
@@ -533,7 +533,7 @@ namespace TencentCloud
                     bool m_riskRuleIdHasBeenSet;
 
                     /**
-                     * <p>Handling category</p>
+                     * <p>Handling category.</p><p>Enumeration values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
                      */
                     std::string m_classify;
                     bool m_classifyHasBeenSet;

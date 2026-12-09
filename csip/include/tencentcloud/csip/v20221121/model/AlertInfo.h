@@ -697,6 +697,27 @@ CSIP: Cloud Security Center
                      */
                     bool LogSearchHasBeenSet() const;
 
+                    /**
+                     * 获取Alarm name in English (temporarily supported for the English version of the China site).
+                     * @return NameEn Alarm name in English (temporarily supported for the English version of the China site).
+                     * 
+                     */
+                    std::string GetNameEn() const;
+
+                    /**
+                     * 设置Alarm name in English (temporarily supported for the English version of the China site).
+                     * @param _nameEn Alarm name in English (temporarily supported for the English version of the China site).
+                     * 
+                     */
+                    void SetNameEn(const std::string& _nameEn);
+
+                    /**
+                     * 判断参数 NameEn 是否已赋值
+                     * @return NameEn 是否已赋值
+                     * 
+                     */
+                    bool NameEnHasBeenSet() const;
+
                 private:
 
                     /**
@@ -882,6 +903,12 @@ CSIP: Cloud Security Center
                      */
                     std::string m_logSearch;
                     bool m_logSearchHasBeenSet;
+
+                    /**
+                     * Alarm name in English (temporarily supported for the English version of the China site).
+                     */
+                    std::string m_nameEn;
+                    bool m_nameEnHasBeenSet;
 
                 };
             }

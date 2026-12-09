@@ -43,19 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取SHA256 Hash of the ZIP file
-Parameter format: sha256:<64-bit hex>
-                     * @return ContentHash SHA256 Hash of the ZIP file
-Parameter format: sha256:<64-bit hex>
+                     * 获取<p>SHA256 Hash of the ZIP file.<br>Parameter format: sha256:&lt;64-bit hex&gt;</p>
+                     * @return ContentHash <p>SHA256 Hash of the ZIP file.<br>Parameter format: sha256:&lt;64-bit hex&gt;</p>
                      * 
                      */
                     std::string GetContentHash() const;
 
                     /**
-                     * 设置SHA256 Hash of the ZIP file
-Parameter format: sha256:<64-bit hex>
-                     * @param _contentHash SHA256 Hash of the ZIP file
-Parameter format: sha256:<64-bit hex>
+                     * 设置<p>SHA256 Hash of the ZIP file.<br>Parameter format: sha256:&lt;64-bit hex&gt;</p>
+                     * @param _contentHash <p>SHA256 Hash of the ZIP file.<br>Parameter format: sha256:&lt;64-bit hex&gt;</p>
                      * 
                      */
                     void SetContentHash(const std::string& _contentHash);
@@ -68,19 +64,15 @@ Parameter format: sha256:<64-bit hex>
                     bool ContentHashHasBeenSet() const;
 
                     /**
-                     * 获取Specify the engine version number.
-Parameter value for reference: returned by the CreateSkillScan API.
-                     * @return EngineVersion Specify the engine version number.
-Parameter value for reference: returned by the CreateSkillScan API.
+                     * 获取<p>Specifies the engine version number.<br>For valid values, see the response of the CreateSkillScan API.</p>
+                     * @return EngineVersion <p>Specifies the engine version number.<br>For valid values, see the response of the CreateSkillScan API.</p>
                      * 
                      */
                     int64_t GetEngineVersion() const;
 
                     /**
-                     * 设置Specify the engine version number.
-Parameter value for reference: returned by the CreateSkillScan API.
-                     * @param _engineVersion Specify the engine version number.
-Parameter value for reference: returned by the CreateSkillScan API.
+                     * 设置<p>Specifies the engine version number.<br>For valid values, see the response of the CreateSkillScan API.</p>
+                     * @param _engineVersion <p>Specifies the engine version number.<br>For valid values, see the response of the CreateSkillScan API.</p>
                      * 
                      */
                     void SetEngineVersion(const int64_t& _engineVersion);
@@ -93,27 +85,15 @@ Parameter value for reference: returned by the CreateSkillScan API.
                     bool EngineVersionHasBeenSet() const;
 
                     /**
-                     * 获取Address validity period of the report signature
-Unit: hr
-Default value: 8760 (1 year)
-Supplementary description: It takes effect on the returned ReportURL.
-                     * @return ReportURLExpireHours Address validity period of the report signature
-Unit: hr
-Default value: 8760 (1 year)
-Supplementary description: It takes effect on the returned ReportURL.
+                     * 获取<p>Validity period of the signed report URL.<br>Unit: hour.<br>Default value: 8760 (1 year).<br>Note: This parameter takes effect on the returned ReportURL.</p>
+                     * @return ReportURLExpireHours <p>Validity period of the signed report URL.<br>Unit: hour.<br>Default value: 8760 (1 year).<br>Note: This parameter takes effect on the returned ReportURL.</p>
                      * 
                      */
                     int64_t GetReportURLExpireHours() const;
 
                     /**
-                     * 设置Address validity period of the report signature
-Unit: hr
-Default value: 8760 (1 year)
-Supplementary description: It takes effect on the returned ReportURL.
-                     * @param _reportURLExpireHours Address validity period of the report signature
-Unit: hr
-Default value: 8760 (1 year)
-Supplementary description: It takes effect on the returned ReportURL.
+                     * 设置<p>Validity period of the signed report URL.<br>Unit: hour.<br>Default value: 8760 (1 year).<br>Note: This parameter takes effect on the returned ReportURL.</p>
+                     * @param _reportURLExpireHours <p>Validity period of the signed report URL.<br>Unit: hour.<br>Default value: 8760 (1 year).<br>Note: This parameter takes effect on the returned ReportURL.</p>
                      * 
                      */
                     void SetReportURLExpireHours(const int64_t& _reportURLExpireHours);
@@ -128,24 +108,19 @@ Supplementary description: It takes effect on the returned ReportURL.
                 private:
 
                     /**
-                     * SHA256 Hash of the ZIP file
-Parameter format: sha256:<64-bit hex>
+                     * <p>SHA256 Hash of the ZIP file.<br>Parameter format: sha256:&lt;64-bit hex&gt;</p>
                      */
                     std::string m_contentHash;
                     bool m_contentHashHasBeenSet;
 
                     /**
-                     * Specify the engine version number.
-Parameter value for reference: returned by the CreateSkillScan API.
+                     * <p>Specifies the engine version number.<br>For valid values, see the response of the CreateSkillScan API.</p>
                      */
                     int64_t m_engineVersion;
                     bool m_engineVersionHasBeenSet;
 
                     /**
-                     * Address validity period of the report signature
-Unit: hr
-Default value: 8760 (1 year)
-Supplementary description: It takes effect on the returned ReportURL.
+                     * <p>Validity period of the signed report URL.<br>Unit: hour.<br>Default value: 8760 (1 year).<br>Note: This parameter takes effect on the returned ReportURL.</p>
                      */
                     int64_t m_reportURLExpireHours;
                     bool m_reportURLExpireHoursHasBeenSet;

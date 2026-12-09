@@ -26,7 +26,13 @@ InstanceLogInfoOpsDto::InstanceLogInfoOpsDto() :
     m_dataLogInfoHasBeenSet(false),
     m_thirdTaskRunLogInfoHasBeenSet(false),
     m_thirdTaskLogUrlDescHasBeenSet(false),
-    m_lineCountHasBeenSet(false)
+    m_lineCountHasBeenSet(false),
+    m_extInfoHasBeenSet(false),
+    m_isEndHasBeenSet(false),
+    m_fileSizeHasBeenSet(false),
+    m_matchedBrokerIpHasBeenSet(false),
+    m_executionExtendedPropsHasBeenSet(false),
+    m_logDiagnosisRulesHasBeenSet(false)
 {
 }
 
@@ -98,6 +104,83 @@ CoreInternalOutcome InstanceLogInfoOpsDto::Deserialize(const rapidjson::Value &v
         m_lineCountHasBeenSet = true;
     }
 
+    if (value.HasMember("ExtInfo") && !value["ExtInfo"].IsNull())
+    {
+        if (!value["ExtInfo"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `InstanceLogInfoOpsDto.ExtInfo` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_extInfo = string(value["ExtInfo"].GetString());
+        m_extInfoHasBeenSet = true;
+    }
+
+    if (value.HasMember("IsEnd") && !value["IsEnd"].IsNull())
+    {
+        if (!value["IsEnd"].IsBool())
+        {
+            return CoreInternalOutcome(Core::Error("response `InstanceLogInfoOpsDto.IsEnd` IsBool=false incorrectly").SetRequestId(requestId));
+        }
+        m_isEnd = value["IsEnd"].GetBool();
+        m_isEndHasBeenSet = true;
+    }
+
+    if (value.HasMember("FileSize") && !value["FileSize"].IsNull())
+    {
+        if (!value["FileSize"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `InstanceLogInfoOpsDto.FileSize` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_fileSize = string(value["FileSize"].GetString());
+        m_fileSizeHasBeenSet = true;
+    }
+
+    if (value.HasMember("MatchedBrokerIp") && !value["MatchedBrokerIp"].IsNull())
+    {
+        if (!value["MatchedBrokerIp"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `InstanceLogInfoOpsDto.MatchedBrokerIp` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_matchedBrokerIp = string(value["MatchedBrokerIp"].GetString());
+        m_matchedBrokerIpHasBeenSet = true;
+    }
+
+    if (value.HasMember("ExecutionExtendedProps") && !value["ExecutionExtendedProps"].IsNull())
+    {
+        if (!value["ExecutionExtendedProps"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `InstanceLogInfoOpsDto.ExecutionExtendedProps` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["ExecutionExtendedProps"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            PairDto item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_executionExtendedProps.push_back(item);
+        }
+        m_executionExtendedPropsHasBeenSet = true;
+    }
+
+    if (value.HasMember("LogDiagnosisRules") && !value["LogDiagnosisRules"].IsNull())
+    {
+        if (!value["LogDiagnosisRules"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `InstanceLogInfoOpsDto.LogDiagnosisRules` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_logDiagnosisRules.Deserialize(value["LogDiagnosisRules"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_logDiagnosisRulesHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -156,6 +239,62 @@ void InstanceLogInfoOpsDto::ToJsonObject(rapidjson::Value &value, rapidjson::Doc
         string key = "LineCount";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, m_lineCount, allocator);
+    }
+
+    if (m_extInfoHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExtInfo";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_extInfo.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_isEndHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "IsEnd";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_isEnd, allocator);
+    }
+
+    if (m_fileSizeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "FileSize";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_fileSize.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_matchedBrokerIpHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MatchedBrokerIp";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_matchedBrokerIp.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_executionExtendedPropsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExecutionExtendedProps";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_executionExtendedProps.begin(); itr != m_executionExtendedProps.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_logDiagnosisRulesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LogDiagnosisRules";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_logDiagnosisRules.ToJsonObject(value[key.c_str()], allocator);
     }
 
 }
@@ -255,5 +394,101 @@ void InstanceLogInfoOpsDto::SetLineCount(const int64_t& _lineCount)
 bool InstanceLogInfoOpsDto::LineCountHasBeenSet() const
 {
     return m_lineCountHasBeenSet;
+}
+
+string InstanceLogInfoOpsDto::GetExtInfo() const
+{
+    return m_extInfo;
+}
+
+void InstanceLogInfoOpsDto::SetExtInfo(const string& _extInfo)
+{
+    m_extInfo = _extInfo;
+    m_extInfoHasBeenSet = true;
+}
+
+bool InstanceLogInfoOpsDto::ExtInfoHasBeenSet() const
+{
+    return m_extInfoHasBeenSet;
+}
+
+bool InstanceLogInfoOpsDto::GetIsEnd() const
+{
+    return m_isEnd;
+}
+
+void InstanceLogInfoOpsDto::SetIsEnd(const bool& _isEnd)
+{
+    m_isEnd = _isEnd;
+    m_isEndHasBeenSet = true;
+}
+
+bool InstanceLogInfoOpsDto::IsEndHasBeenSet() const
+{
+    return m_isEndHasBeenSet;
+}
+
+string InstanceLogInfoOpsDto::GetFileSize() const
+{
+    return m_fileSize;
+}
+
+void InstanceLogInfoOpsDto::SetFileSize(const string& _fileSize)
+{
+    m_fileSize = _fileSize;
+    m_fileSizeHasBeenSet = true;
+}
+
+bool InstanceLogInfoOpsDto::FileSizeHasBeenSet() const
+{
+    return m_fileSizeHasBeenSet;
+}
+
+string InstanceLogInfoOpsDto::GetMatchedBrokerIp() const
+{
+    return m_matchedBrokerIp;
+}
+
+void InstanceLogInfoOpsDto::SetMatchedBrokerIp(const string& _matchedBrokerIp)
+{
+    m_matchedBrokerIp = _matchedBrokerIp;
+    m_matchedBrokerIpHasBeenSet = true;
+}
+
+bool InstanceLogInfoOpsDto::MatchedBrokerIpHasBeenSet() const
+{
+    return m_matchedBrokerIpHasBeenSet;
+}
+
+vector<PairDto> InstanceLogInfoOpsDto::GetExecutionExtendedProps() const
+{
+    return m_executionExtendedProps;
+}
+
+void InstanceLogInfoOpsDto::SetExecutionExtendedProps(const vector<PairDto>& _executionExtendedProps)
+{
+    m_executionExtendedProps = _executionExtendedProps;
+    m_executionExtendedPropsHasBeenSet = true;
+}
+
+bool InstanceLogInfoOpsDto::ExecutionExtendedPropsHasBeenSet() const
+{
+    return m_executionExtendedPropsHasBeenSet;
+}
+
+LogDiagnosisRules InstanceLogInfoOpsDto::GetLogDiagnosisRules() const
+{
+    return m_logDiagnosisRules;
+}
+
+void InstanceLogInfoOpsDto::SetLogDiagnosisRules(const LogDiagnosisRules& _logDiagnosisRules)
+{
+    m_logDiagnosisRules = _logDiagnosisRules;
+    m_logDiagnosisRulesHasBeenSet = true;
+}
+
+bool InstanceLogInfoOpsDto::LogDiagnosisRulesHasBeenSet() const
+{
+    return m_logDiagnosisRulesHasBeenSet;
 }
 

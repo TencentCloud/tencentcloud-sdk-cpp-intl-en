@@ -46,8 +46,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Number of risk rules
-                     * @return TotalCount Number of risk rules
+                     * 获取<p>Number of risk rules.</p>
+                     * @return TotalCount <p>Number of risk rules.</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -60,8 +60,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取Risk rule list
-                     * @return RiskRuleList Risk rule list
+                     * 获取<p>List of risk rules.</p>
+                     * @return RiskRuleList <p>List of risk rules.</p>
                      * 
                      */
                     std::vector<RiskRuleItem> GetRiskRuleList() const;
@@ -74,8 +74,8 @@ namespace TencentCloud
                     bool RiskRuleListHasBeenSet() const;
 
                     /**
-                     * 获取Instance type options
-                     * @return InstanceTypeList Instance type options
+                     * 获取<p>Instance type option.</p>
+                     * @return InstanceTypeList <p>Instance type option.</p>
                      * 
                      */
                     std::vector<AttributeOptionSet> GetInstanceTypeList() const;
@@ -90,19 +90,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Number of risk rules
+                     * <p>Number of risk rules.</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * Risk rule list
+                     * <p>List of risk rules.</p>
                      */
                     std::vector<RiskRuleItem> m_riskRuleList;
                     bool m_riskRuleListHasBeenSet;
 
                     /**
-                     * Instance type options
+                     * <p>Instance type option.</p>
                      */
                     std::vector<AttributeOptionSet> m_instanceTypeList;
                     bool m_instanceTypeListHasBeenSet;

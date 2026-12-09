@@ -28,7 +28,10 @@ MigrateOption::MigrateOption() :
     m_isOverrideRootHasBeenSet(false),
     m_isDstReadOnlyHasBeenSet(false),
     m_extraAttrHasBeenSet(false),
-    m_migrateWayHasBeenSet(false)
+    m_migrateWayHasBeenSet(false),
+    m_rateLimitHasBeenSet(false),
+    m_skipDdlOnErrorHasBeenSet(false),
+    m_accountListHasBeenSet(false)
 {
 }
 
@@ -141,6 +144,60 @@ CoreInternalOutcome MigrateOption::Deserialize(const rapidjson::Value &value)
         m_migrateWayHasBeenSet = true;
     }
 
+    if (value.HasMember("RateLimit") && !value["RateLimit"].IsNull())
+    {
+        if (!value["RateLimit"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `MigrateOption.RateLimit` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_rateLimit.Deserialize(value["RateLimit"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_rateLimitHasBeenSet = true;
+    }
+
+    if (value.HasMember("SkipDdlOnError") && !value["SkipDdlOnError"].IsNull())
+    {
+        if (!value["SkipDdlOnError"].IsObject())
+        {
+            return CoreInternalOutcome(Core::Error("response `MigrateOption.SkipDdlOnError` is not object type").SetRequestId(requestId));
+        }
+
+        CoreInternalOutcome outcome = m_skipDdlOnError.Deserialize(value["SkipDdlOnError"]);
+        if (!outcome.IsSuccess())
+        {
+            outcome.GetError().SetRequestId(requestId);
+            return outcome;
+        }
+
+        m_skipDdlOnErrorHasBeenSet = true;
+    }
+
+    if (value.HasMember("AccountList") && !value["AccountList"].IsNull())
+    {
+        if (!value["AccountList"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `MigrateOption.AccountList` is not array type"));
+
+        const rapidjson::Value &tmpValue = value["AccountList"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            AccountOption item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_accountList.push_back(item);
+        }
+        m_accountListHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -219,6 +276,39 @@ void MigrateOption::ToJsonObject(rapidjson::Value &value, rapidjson::Document::A
         string key = "MigrateWay";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_migrateWay.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_rateLimitHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RateLimit";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_rateLimit.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_skipDdlOnErrorHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "SkipDdlOnError";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+        m_skipDdlOnError.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_accountListHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AccountList";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_accountList.begin(); itr != m_accountList.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
     }
 
 }
@@ -350,5 +440,53 @@ void MigrateOption::SetMigrateWay(const string& _migrateWay)
 bool MigrateOption::MigrateWayHasBeenSet() const
 {
     return m_migrateWayHasBeenSet;
+}
+
+RateLimit MigrateOption::GetRateLimit() const
+{
+    return m_rateLimit;
+}
+
+void MigrateOption::SetRateLimit(const RateLimit& _rateLimit)
+{
+    m_rateLimit = _rateLimit;
+    m_rateLimitHasBeenSet = true;
+}
+
+bool MigrateOption::RateLimitHasBeenSet() const
+{
+    return m_rateLimitHasBeenSet;
+}
+
+SkipDdlOnError MigrateOption::GetSkipDdlOnError() const
+{
+    return m_skipDdlOnError;
+}
+
+void MigrateOption::SetSkipDdlOnError(const SkipDdlOnError& _skipDdlOnError)
+{
+    m_skipDdlOnError = _skipDdlOnError;
+    m_skipDdlOnErrorHasBeenSet = true;
+}
+
+bool MigrateOption::SkipDdlOnErrorHasBeenSet() const
+{
+    return m_skipDdlOnErrorHasBeenSet;
+}
+
+vector<AccountOption> MigrateOption::GetAccountList() const
+{
+    return m_accountList;
+}
+
+void MigrateOption::SetAccountList(const vector<AccountOption>& _accountList)
+{
+    m_accountList = _accountList;
+    m_accountListHasBeenSet = true;
+}
+
+bool MigrateOption::AccountListHasBeenSet() const
+{
+    return m_accountListHasBeenSet;
 }
 

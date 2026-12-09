@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Project ID</p>
-                     * @return ProjectId <p>Project ID</p>
+                     * 获取<p>Project ID.</p>
+                     * @return ProjectId <p>Project ID.</p>
                      * 
                      */
                     std::string GetProjectId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Project ID</p>
+                     * <p>Project ID.</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;

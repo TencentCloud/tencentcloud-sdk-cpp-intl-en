@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取List of boundary rules
-                     * @return ExposeRuleList List of boundary rules
+                     * 获取<p>List of boundary rules.</p>
+                     * @return ExposeRuleList <p>List of boundary rules.</p>
                      * 
                      */
                     std::vector<ExposeRuleItem> GetExposeRuleList() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * List of boundary rules
+                     * <p>List of boundary rules.</p>
                      */
                     std::vector<ExposeRuleItem> m_exposeRuleList;
                     bool m_exposeRuleListHasBeenSet;

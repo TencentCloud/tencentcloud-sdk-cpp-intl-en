@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Boundary analysis ID
-                     * @return ExposureID Boundary analysis ID
+                     * 获取<p>Boundary analysis ID.</p>
+                     * @return ExposureID <p>Boundary analysis ID.</p>
                      * 
                      */
                     uint64_t GetExposureID() const;
 
                     /**
-                     * 设置Boundary analysis ID
-                     * @param _exposureID Boundary analysis ID
+                     * 设置<p>Boundary analysis ID.</p>
+                     * @param _exposureID <p>Boundary analysis ID.</p>
                      * 
                      */
                     void SetExposureID(const uint64_t& _exposureID);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool MemberIdHasBeenSet() const;
 
                     /**
-                     * 获取Pagination size.
-                     * @return Limit Pagination size.
+                     * 获取<p>Page size.</p>
+                     * @return Limit <p>Page size.</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置Pagination size.
-                     * @param _limit Pagination size.
+                     * 设置<p>Page size.</p>
+                     * @param _limit <p>Page size.</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取Offset.
-                     * @return Offset Offset.
+                     * 获取<p>Offset.</p>
+                     * @return Offset <p>Offset.</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置Offset.
-                     * @param _offset Offset.
+                     * 设置<p>Offset.</p>
+                     * @param _offset <p>Offset.</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -129,7 +129,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Boundary analysis ID
+                     * <p>Boundary analysis ID.</p>
                      */
                     uint64_t m_exposureID;
                     bool m_exposureIDHasBeenSet;
@@ -141,13 +141,13 @@ namespace TencentCloud
                     bool m_memberIdHasBeenSet;
 
                     /**
-                     * Pagination size.
+                     * <p>Page size.</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * Offset.
+                     * <p>Offset.</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;

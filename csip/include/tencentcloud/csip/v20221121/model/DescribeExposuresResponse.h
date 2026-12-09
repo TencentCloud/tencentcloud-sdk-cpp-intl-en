@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Number of assets in cloud boundary analysis
-                     * @return TotalCount Number of assets in cloud boundary analysis
+                     * 获取<p>Number of assets in cloud boundary analysis</p>
+                     * @return TotalCount <p>Number of assets in cloud boundary analysis</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取Cloud boundary analysis asset list
-                     * @return ExposeList Cloud boundary analysis asset list
+                     * 获取<p>List of assets in cloud boundary analysis</p>
+                     * @return ExposeList <p>List of assets in cloud boundary analysis</p>
                      * 
                      */
                     std::vector<ExposesItem> GetExposeList() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Number of assets in cloud boundary analysis
+                     * <p>Number of assets in cloud boundary analysis</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * Cloud boundary analysis asset list
+                     * <p>List of assets in cloud boundary analysis</p>
                      */
                     std::vector<ExposesItem> m_exposeList;
                     bool m_exposeListHasBeenSet;

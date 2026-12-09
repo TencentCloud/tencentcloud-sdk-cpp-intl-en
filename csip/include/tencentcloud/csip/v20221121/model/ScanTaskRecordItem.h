@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool TaskIDHasBeenSet() const;
 
                     /**
-                     * 获取<p>Task status.</p>
-                     * @return Status <p>Task status.</p>
+                     * 获取<p>Task status.</p><p>Valid values:</p><ul><li>completed: The task is completed.</li><li>failed: The task failed.</li><li>running: The task is running.</li></ul>
+                     * @return Status <p>Task status.</p><p>Valid values:</p><ul><li>completed: The task is completed.</li><li>failed: The task failed.</li><li>running: The task is running.</li></ul>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置<p>Task status.</p>
-                     * @param _status <p>Task status.</p>
+                     * 设置<p>Task status.</p><p>Valid values:</p><ul><li>completed: The task is completed.</li><li>failed: The task failed.</li><li>running: The task is running.</li></ul>
+                     * @param _status <p>Task status.</p><p>Valid values:</p><ul><li>completed: The task is completed.</li><li>failed: The task failed.</li><li>running: The task is running.</li></ul>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool EndTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Task source</p>
-                     * @return TaskSource <p>Task source</p>
+                     * 获取<p>Task source.</p><p>Valid values:</p><ul><li>cspm_cron: Scheduled detection task</li><li>cspm_manual: Manual detection task</li><li>cspm_increment_asset: Incremental asset detection task</li></ul>
+                     * @return TaskSource <p>Task source.</p><p>Valid values:</p><ul><li>cspm_cron: Scheduled detection task</li><li>cspm_manual: Manual detection task</li><li>cspm_increment_asset: Incremental asset detection task</li></ul>
                      * 
                      */
                     std::string GetTaskSource() const;
 
                     /**
-                     * 设置<p>Task source</p>
-                     * @param _taskSource <p>Task source</p>
+                     * 设置<p>Task source.</p><p>Valid values:</p><ul><li>cspm_cron: Scheduled detection task</li><li>cspm_manual: Manual detection task</li><li>cspm_increment_asset: Incremental asset detection task</li></ul>
+                     * @param _taskSource <p>Task source.</p><p>Valid values:</p><ul><li>cspm_cron: Scheduled detection task</li><li>cspm_manual: Manual detection task</li><li>cspm_increment_asset: Incremental asset detection task</li></ul>
                      * 
                      */
                     void SetTaskSource(const std::string& _taskSource);
@@ -202,7 +202,7 @@ namespace TencentCloud
                     bool m_taskIDHasBeenSet;
 
                     /**
-                     * <p>Task status.</p>
+                     * <p>Task status.</p><p>Valid values:</p><ul><li>completed: The task is completed.</li><li>failed: The task failed.</li><li>running: The task is running.</li></ul>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
@@ -232,7 +232,7 @@ namespace TencentCloud
                     bool m_endTimeHasBeenSet;
 
                     /**
-                     * <p>Task source</p>
+                     * <p>Task source.</p><p>Valid values:</p><ul><li>cspm_cron: Scheduled detection task</li><li>cspm_manual: Manual detection task</li><li>cspm_increment_asset: Incremental asset detection task</li></ul>
                      */
                     std::string m_taskSource;
                     bool m_taskSourceHasBeenSet;

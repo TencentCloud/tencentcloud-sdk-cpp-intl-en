@@ -45,18 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Detection status
-Enumeration value:
-SUCCESS: Detection complete, results returned
-SCANNING: detection in progress
-NOT_FOUND: No detection record
-FAILED: Detection failed
-                     * @return Status Detection status
-Enumeration value:
-SUCCESS: Detection complete, results returned
-SCANNING: detection in progress
-NOT_FOUND: No detection record
-FAILED: Detection failed
+                     * 获取<p>Detection status.<br>Valid values:<br>SUCCESS: Detection completed with results.<br>SCANNING: Detection in progress.<br>NOT_FOUND: No detection record.<br>FAILED: Detection failed.</p>
+                     * @return Status <p>Detection status.<br>Valid values:<br>SUCCESS: Detection completed with results.<br>SCANNING: Detection in progress.<br>NOT_FOUND: No detection record.<br>FAILED: Detection failed.</p>
                      * 
                      */
                     std::string GetStatus() const;
@@ -69,8 +59,8 @@ FAILED: Detection failed
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取Detection result details. When Status=SUCCESS, most fields have values. When Status=SCANNING, it contains only ContentHash and CreatedAt. When Status=FAILED, it contains only ContentHash, FailedAt, and Message. When Status=NOT_FOUND, it contains only ContentHash.
-                     * @return Data Detection result details. When Status=SUCCESS, most fields have values. When Status=SCANNING, it contains only ContentHash and CreatedAt. When Status=FAILED, it contains only ContentHash, FailedAt, and Message. When Status=NOT_FOUND, it contains only ContentHash.
+                     * 获取<p>Detection result details. When Status=SUCCESS, most fields have values. When Status=SCANNING, only ContentHash and CreatedAt are included. When Status=FAILED, only ContentHash, FailedAt, and Message are included. When Status=NOT_FOUND, only ContentHash is included.</p>
+                     * @return Data <p>Detection result details. When Status=SUCCESS, most fields have values. When Status=SCANNING, only ContentHash and CreatedAt are included. When Status=FAILED, only ContentHash, FailedAt, and Message are included. When Status=NOT_FOUND, only ContentHash is included.</p>
                      * 
                      */
                     SkillScanItem GetData() const;
@@ -85,18 +75,13 @@ FAILED: Detection failed
                 private:
 
                     /**
-                     * Detection status
-Enumeration value:
-SUCCESS: Detection complete, results returned
-SCANNING: detection in progress
-NOT_FOUND: No detection record
-FAILED: Detection failed
+                     * <p>Detection status.<br>Valid values:<br>SUCCESS: Detection completed with results.<br>SCANNING: Detection in progress.<br>NOT_FOUND: No detection record.<br>FAILED: Detection failed.</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * Detection result details. When Status=SUCCESS, most fields have values. When Status=SCANNING, it contains only ContentHash and CreatedAt. When Status=FAILED, it contains only ContentHash, FailedAt, and Message. When Status=NOT_FOUND, it contains only ContentHash.
+                     * <p>Detection result details. When Status=SUCCESS, most fields have values. When Status=SCANNING, only ContentHash and CreatedAt are included. When Status=FAILED, only ContentHash, FailedAt, and Message are included. When Status=NOT_FOUND, only ContentHash is included.</p>
                      */
                     SkillScanItem m_data;
                     bool m_dataHasBeenSet;

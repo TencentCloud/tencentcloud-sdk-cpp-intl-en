@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Asset sync task status
-                     * @return TaskStatus Asset sync task status
+                     * 获取<p>Asset sync task status.</p><p>Valid values:</p><ul><li>completed: Task completed</li><li>failed: Task failed</li><li>running: Task in progress</li></ul>
+                     * @return TaskStatus <p>Asset sync task status.</p><p>Valid values:</p><ul><li>completed: Task completed</li><li>failed: Task failed</li><li>running: Task in progress</li></ul>
                      * 
                      */
                     std::string GetTaskStatus() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Asset sync task status
+                     * <p>Asset sync task status.</p><p>Valid values:</p><ul><li>completed: Task completed</li><li>failed: Task failed</li><li>running: Task in progress</li></ul>
                      */
                     std::string m_taskStatus;
                     bool m_taskStatusHasBeenSet;

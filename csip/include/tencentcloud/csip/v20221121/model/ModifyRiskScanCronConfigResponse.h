@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Operation return</p>
-                     * @return Message <p>Operation return</p>
+                     * 获取<p>Operation return.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
+                     * @return Message <p>Operation return.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
                      * 
                      */
                     std::string GetMessage() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Operation return</p>
+                     * <p>Operation return.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
                      */
                     std::string m_message;
                     bool m_messageHasBeenSet;

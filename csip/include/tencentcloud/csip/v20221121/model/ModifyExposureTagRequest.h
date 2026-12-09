@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Boundary analysis ID set
-                     * @return ExposureIDs Boundary analysis ID set
+                     * 获取<p>Set of cloud boundary analysis IDs.</p>
+                     * @return ExposureIDs <p>Set of cloud boundary analysis IDs.</p>
                      * 
                      */
                     std::vector<uint64_t> GetExposureIDs() const;
 
                     /**
-                     * 设置Boundary analysis ID set
-                     * @param _exposureIDs Boundary analysis ID set
+                     * 设置<p>Set of cloud boundary analysis IDs.</p>
+                     * @param _exposureIDs <p>Set of cloud boundary analysis IDs.</p>
                      * 
                      */
                     void SetExposureIDs(const std::vector<uint64_t>& _exposureIDs);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ExposureIDsHasBeenSet() const;
 
                     /**
-                     * 获取Tag.
-                     * @return Tag Tag.
+                     * 获取<p>Tag.</p>
+                     * @return Tag <p>Tag.</p>
                      * 
                      */
                     std::string GetTag() const;
 
                     /**
-                     * 设置Tag.
-                     * @param _tag Tag.
+                     * 设置<p>Tag.</p>
+                     * @param _tag <p>Tag.</p>
                      * 
                      */
                     void SetTag(const std::string& _tag);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool MemberIdHasBeenSet() const;
 
                     /**
-                     * 获取Remarks
-                     * @return Comment Remarks
+                     * 获取<p>Remarks.</p>
+                     * @return Comment <p>Remarks.</p>
                      * 
                      */
                     std::string GetComment() const;
 
                     /**
-                     * 设置Remarks
-                     * @param _comment Remarks
+                     * 设置<p>Remarks.</p>
+                     * @param _comment <p>Remarks.</p>
                      * 
                      */
                     void SetComment(const std::string& _comment);
@@ -129,13 +129,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Boundary analysis ID set
+                     * <p>Set of cloud boundary analysis IDs.</p>
                      */
                     std::vector<uint64_t> m_exposureIDs;
                     bool m_exposureIDsHasBeenSet;
 
                     /**
-                     * Tag.
+                     * <p>Tag.</p>
                      */
                     std::string m_tag;
                     bool m_tagHasBeenSet;
@@ -147,7 +147,7 @@ namespace TencentCloud
                     bool m_memberIdHasBeenSet;
 
                     /**
-                     * Remarks
+                     * <p>Remarks.</p>
                      */
                     std::string m_comment;
                     bool m_commentHasBeenSet;

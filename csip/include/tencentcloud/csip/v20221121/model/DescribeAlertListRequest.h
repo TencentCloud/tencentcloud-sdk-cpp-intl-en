@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Filter criteria for tag search
-                     * @return Filter Filter criteria for tag search
+                     * 获取<p>Tag search filter.</p>
+                     * @return Filter <p>Tag search filter.</p>
                      * 
                      */
                     Filter GetFilter() const;
 
                     /**
-                     * 设置Filter criteria for tag search
-                     * @param _filter Filter criteria for tag search
+                     * 设置<p>Tag search filter.</p>
+                     * @param _filter <p>Tag search filter.</p>
                      * 
                      */
                     void SetFilter(const Filter& _filter);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool FilterHasBeenSet() const;
 
                     /**
-                     * 获取Group Account Member ID
-                     * @return MemberId Group Account Member ID
+                     * 获取<p>Member id of the organization account.</p>
+                     * @return MemberId <p>Member id of the organization account.</p>
                      * 
                      */
                     std::vector<std::string> GetMemberId() const;
 
                     /**
-                     * 设置Group Account Member ID
-                     * @param _memberId Group Account Member ID
+                     * 设置<p>Member id of the organization account.</p>
+                     * @param _memberId <p>Member id of the organization account.</p>
                      * 
                      */
                     void SetMemberId(const std::vector<std::string>& _memberId);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool OperatedMemberIdHasBeenSet() const;
 
                     /**
-                     * 获取0: Default: All; 1: Asset ID; 2: Domain name
-                     * @return AssetType 0: Default: All; 1: Asset ID; 2: Domain name
+                     * 获取<p>0: all by default; 1: asset ID; 2: domain.</p>
+                     * @return AssetType <p>0: all by default; 1: asset ID; 2: domain.</p>
                      * 
                      */
                     int64_t GetAssetType() const;
 
                     /**
-                     * 设置0: Default: All; 1: Asset ID; 2: Domain name
-                     * @param _assetType 0: Default: All; 1: Asset ID; 2: Domain name
+                     * 设置<p>0: all by default; 1: asset ID; 2: domain.</p>
+                     * @param _assetType <p>0: all by default; 1: asset ID; 2: domain.</p>
                      * 
                      */
                     void SetAssetType(const int64_t& _assetType);
@@ -130,13 +130,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Filter criteria for tag search
+                     * <p>Tag search filter.</p>
                      */
                     Filter m_filter;
                     bool m_filterHasBeenSet;
 
                     /**
-                     * Group Account Member ID
+                     * <p>Member id of the organization account.</p>
                      */
                     std::vector<std::string> m_memberId;
                     bool m_memberIdHasBeenSet;
@@ -148,7 +148,7 @@ namespace TencentCloud
                     bool m_operatedMemberIdHasBeenSet;
 
                     /**
-                     * 0: Default: All; 1: Asset ID; 2: Domain name
+                     * <p>0: all by default; 1: asset ID; 2: domain.</p>
                      */
                     int64_t m_assetType;
                     bool m_assetTypeHasBeenSet;

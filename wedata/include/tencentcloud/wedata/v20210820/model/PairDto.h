@@ -47,19 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Key Name
-Note: This field may return null, indicating that no valid value can be obtained.
-                     * @return Key Key Name
-Note: This field may return null, indicating that no valid value can be obtained.
+                     * 获取Key name
+                     * @return Key Key name
                      * 
                      */
                     std::string GetKey() const;
 
                     /**
-                     * 设置Key Name
-Note: This field may return null, indicating that no valid value can be obtained.
-                     * @param _key Key Name
-Note: This field may return null, indicating that no valid value can be obtained.
+                     * 设置Key name
+                     * @param _key Key name
                      * 
                      */
                     void SetKey(const std::string& _key);
@@ -72,15 +68,15 @@ Note: This field may return null, indicating that no valid value can be obtained
                     bool KeyHasBeenSet() const;
 
                     /**
-                     * 获取ValueNote: This field may return null, indicating that no valid value can be obtained.
-                     * @return Value ValueNote: This field may return null, indicating that no valid value can be obtained.
+                     * 获取Value.
+                     * @return Value Value.
                      * 
                      */
                     std::string GetValue() const;
 
                     /**
-                     * 设置ValueNote: This field may return null, indicating that no valid value can be obtained.
-                     * @param _value ValueNote: This field may return null, indicating that no valid value can be obtained.
+                     * 设置Value.
+                     * @param _value Value.
                      * 
                      */
                     void SetValue(const std::string& _value);
@@ -92,20 +88,46 @@ Note: This field may return null, indicating that no valid value can be obtained
                      */
                     bool ValueHasBeenSet() const;
 
+                    /**
+                     * 获取Description.
+                     * @return Description Description.
+                     * 
+                     */
+                    std::string GetDescription() const;
+
+                    /**
+                     * 设置Description.
+                     * @param _description Description.
+                     * 
+                     */
+                    void SetDescription(const std::string& _description);
+
+                    /**
+                     * 判断参数 Description 是否已赋值
+                     * @return Description 是否已赋值
+                     * 
+                     */
+                    bool DescriptionHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Key Name
-Note: This field may return null, indicating that no valid value can be obtained.
+                     * Key name
                      */
                     std::string m_key;
                     bool m_keyHasBeenSet;
 
                     /**
-                     * ValueNote: This field may return null, indicating that no valid value can be obtained.
+                     * Value.
                      */
                     std::string m_value;
                     bool m_valueHasBeenSet;
+
+                    /**
+                     * Description.
+                     */
+                    std::string m_description;
+                    bool m_descriptionHasBeenSet;
 
                 };
             }

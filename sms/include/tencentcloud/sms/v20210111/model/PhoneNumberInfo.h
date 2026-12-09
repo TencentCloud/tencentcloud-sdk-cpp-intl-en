@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool PhoneNumberHasBeenSet() const;
 
                     /**
-                     * 获取Country or region code such as CN and US. If the country or region code cannot be identified, `DEF` will be returned by default.
-                     * @return IsoCode Country or region code such as CN and US. If the country or region code cannot be identified, `DEF` will be returned by default.
+                     * 获取Country or region code such as SG and US. If the country or region code cannot be identified, `DEF` will be returned by default.
+                     * @return IsoCode Country or region code such as SG and US. If the country or region code cannot be identified, `DEF` will be returned by default.
                      * 
                      */
                     std::string GetIsoCode() const;
 
                     /**
-                     * 设置Country or region code such as CN and US. If the country or region code cannot be identified, `DEF` will be returned by default.
-                     * @param _isoCode Country or region code such as CN and US. If the country or region code cannot be identified, `DEF` will be returned by default.
+                     * 设置Country or region code such as SG and US. If the country or region code cannot be identified, `DEF` will be returned by default.
+                     * @param _isoCode Country or region code such as SG and US. If the country or region code cannot be identified, `DEF` will be returned by default.
                      * 
                      */
                     void SetIsoCode(const std::string& _isoCode);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool IsoCodeHasBeenSet() const;
 
                     /**
-                     * 获取Country code or region name such as China. For more information, see [Global SMS Price Overview](https://www.tencentcloud.com/document/product/382/8414?pg=#3c47bbea-5699-48a6-83d3-6b97cf2a23bc)
-                     * @return IsoName Country code or region name such as China. For more information, see [Global SMS Price Overview](https://www.tencentcloud.com/document/product/382/8414?pg=#3c47bbea-5699-48a6-83d3-6b97cf2a23bc)
+                     * 获取Country code or region name such as Singapore. For more information, see [Global SMS Price Overview](https://www.tencentcloud.com/document/product/382/8414?pg=#3c47bbea-5699-48a6-83d3-6b97cf2a23bc)
+                     * @return IsoName Country code or region name such as Singapore. For more information, see [Global SMS Price Overview](https://www.tencentcloud.com/document/product/382/8414?pg=#3c47bbea-5699-48a6-83d3-6b97cf2a23bc)
                      * 
                      */
                     std::string GetIsoName() const;
 
                     /**
-                     * 设置Country code or region name such as China. For more information, see [Global SMS Price Overview](https://www.tencentcloud.com/document/product/382/8414?pg=#3c47bbea-5699-48a6-83d3-6b97cf2a23bc)
-                     * @param _isoName Country code or region name such as China. For more information, see [Global SMS Price Overview](https://www.tencentcloud.com/document/product/382/8414?pg=#3c47bbea-5699-48a6-83d3-6b97cf2a23bc)
+                     * 设置Country code or region name such as Singapore. For more information, see [Global SMS Price Overview](https://www.tencentcloud.com/document/product/382/8414?pg=#3c47bbea-5699-48a6-83d3-6b97cf2a23bc)
+                     * @param _isoName Country code or region name such as Singapore. For more information, see [Global SMS Price Overview](https://www.tencentcloud.com/document/product/382/8414?pg=#3c47bbea-5699-48a6-83d3-6b97cf2a23bc)
                      * 
                      */
                     void SetIsoName(const std::string& _isoName);
@@ -226,13 +226,13 @@ namespace TencentCloud
                     bool m_phoneNumberHasBeenSet;
 
                     /**
-                     * Country or region code such as CN and US. If the country or region code cannot be identified, `DEF` will be returned by default.
+                     * Country or region code such as SG and US. If the country or region code cannot be identified, `DEF` will be returned by default.
                      */
                     std::string m_isoCode;
                     bool m_isoCodeHasBeenSet;
 
                     /**
-                     * Country code or region name such as China. For more information, see [Global SMS Price Overview](https://www.tencentcloud.com/document/product/382/8414?pg=#3c47bbea-5699-48a6-83d3-6b97cf2a23bc)
+                     * Country code or region name such as Singapore. For more information, see [Global SMS Price Overview](https://www.tencentcloud.com/document/product/382/8414?pg=#3c47bbea-5699-48a6-83d3-6b97cf2a23bc)
                      */
                     std::string m_isoName;
                     bool m_isoNameHasBeenSet;

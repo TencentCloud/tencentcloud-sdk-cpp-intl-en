@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool MemberIdHasBeenSet() const;
 
                     /**
-                     * 获取Boundary asset ID
-                     * @return ExposureID Boundary asset ID
+                     * 获取<p>Boundary asset ID.</p>
+                     * @return ExposureID <p>Boundary asset ID.</p>
                      * 
                      */
                     uint64_t GetExposureID() const;
 
                     /**
-                     * 设置Boundary asset ID
-                     * @param _exposureID Boundary asset ID
+                     * 设置<p>Boundary asset ID.</p>
+                     * @param _exposureID <p>Boundary asset ID.</p>
                      * 
                      */
                     void SetExposureID(const uint64_t& _exposureID);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool ExposureIDHasBeenSet() const;
 
                     /**
-                     * 获取Filter criteria.
-                     * @return Filters Filter criteria.
+                     * 获取<p>Filter conditions.</p>
+                     * @return Filters <p>Filter conditions.</p>
                      * 
                      */
                     std::vector<Filters> GetFilters() const;
 
                     /**
-                     * 设置Filter criteria.
-                     * @param _filters Filter criteria.
+                     * 设置<p>Filter conditions.</p>
+                     * @param _filters <p>Filter conditions.</p>
                      * 
                      */
                     void SetFilters(const std::vector<Filters>& _filters);
@@ -115,13 +115,13 @@ namespace TencentCloud
                     bool m_memberIdHasBeenSet;
 
                     /**
-                     * Boundary asset ID
+                     * <p>Boundary asset ID.</p>
                      */
                     uint64_t m_exposureID;
                     bool m_exposureIDHasBeenSet;
 
                     /**
-                     * Filter criteria.
+                     * <p>Filter conditions.</p>
                      */
                     std::vector<Filters> m_filters;
                     bool m_filtersHasBeenSet;

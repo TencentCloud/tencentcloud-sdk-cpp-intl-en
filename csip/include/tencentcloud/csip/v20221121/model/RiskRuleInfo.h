@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Risk check item ID
-                     * @return RuleID Risk check item ID
+                     * 获取<p>Risk check item ID</p>
+                     * @return RuleID <p>Risk check item ID</p>
                      * 
                      */
                     std::string GetRuleID() const;
 
                     /**
-                     * 设置Risk check item ID
-                     * @param _ruleID Risk check item ID
+                     * 设置<p>Risk check item ID</p>
+                     * @param _ruleID <p>Risk check item ID</p>
                      * 
                      */
                     void SetRuleID(const std::string& _ruleID);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool RuleIDHasBeenSet() const;
 
                     /**
-                     * 获取Vendor name
-                     * @return Provider Vendor name
+                     * 获取<p>Cloud vendor name</p>
+                     * @return Provider <p>Cloud vendor name</p>
                      * 
                      */
                     std::string GetProvider() const;
 
                     /**
-                     * 设置Vendor name
-                     * @param _provider Vendor name
+                     * 设置<p>Cloud vendor name</p>
+                     * @param _provider <p>Cloud vendor name</p>
                      * 
                      */
                     void SetProvider(const std::string& _provider);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ProviderHasBeenSet() const;
 
                     /**
-                     * 获取Instance type
-                     * @return InstanceType Instance type
+                     * 获取<p>Instance type</p>
+                     * @return InstanceType <p>Instance type</p>
                      * 
                      */
                     std::string GetInstanceType() const;
 
                     /**
-                     * 设置Instance type
-                     * @param _instanceType Instance type
+                     * 设置<p>Instance type</p>
+                     * @param _instanceType <p>Instance type</p>
                      * 
                      */
                     void SetInstanceType(const std::string& _instanceType);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool InstanceTypeHasBeenSet() const;
 
                     /**
-                     * 获取Risk name
-                     * @return RiskTitle Risk name
+                     * 获取<p>Risk name</p>
+                     * @return RiskTitle <p>Risk name</p>
                      * 
                      */
                     std::string GetRiskTitle() const;
 
                     /**
-                     * 设置Risk name
-                     * @param _riskTitle Risk name
+                     * 设置<p>Risk name</p>
+                     * @param _riskTitle <p>Risk name</p>
                      * 
                      */
                     void SetRiskTitle(const std::string& _riskTitle);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool RiskTitleHasBeenSet() const;
 
                     /**
-                     * 获取Check type
-                     * @return CheckType Check type
+                     * 获取<p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
+                     * @return CheckType <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
                      * 
                      */
                     std::string GetCheckType() const;
 
                     /**
-                     * 设置Check type
-                     * @param _checkType Check type
+                     * 设置<p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
+                     * @param _checkType <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
                      * 
                      */
                     void SetCheckType(const std::string& _checkType);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool CheckTypeHasBeenSet() const;
 
                     /**
-                     * 获取Risk level
-                     * @return RiskLevel Risk level
+                     * 获取<p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
+                     * @return RiskLevel <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
                      * 
                      */
                     std::string GetRiskLevel() const;
 
                     /**
-                     * 设置Risk level
-                     * @param _riskLevel Risk level
+                     * 设置<p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
+                     * @param _riskLevel <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
                      * 
                      */
                     void SetRiskLevel(const std::string& _riskLevel);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool RiskLevelHasBeenSet() const;
 
                     /**
-                     * 获取Risk damage
-                     * @return RiskInfluence Risk damage
+                     * 获取<p>Risk impact</p>
+                     * @return RiskInfluence <p>Risk impact</p>
                      * 
                      */
                     std::string GetRiskInfluence() const;
 
                     /**
-                     * 设置Risk damage
-                     * @param _riskInfluence Risk damage
+                     * 设置<p>Risk impact</p>
+                     * @param _riskInfluence <p>Risk impact</p>
                      * 
                      */
                     void SetRiskInfluence(const std::string& _riskInfluence);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool RiskInfluenceHasBeenSet() const;
 
                     /**
-                     * 获取Risk remediation guide report link
-                     * @return RiskFixAdvance Risk remediation guide report link
+                     * 获取<p>Link to the risk remediation guide report</p>
+                     * @return RiskFixAdvance <p>Link to the risk remediation guide report</p>
                      * 
                      */
                     std::string GetRiskFixAdvance() const;
 
                     /**
-                     * 设置Risk remediation guide report link
-                     * @param _riskFixAdvance Risk remediation guide report link
+                     * 设置<p>Link to the risk remediation guide report</p>
+                     * @param _riskFixAdvance <p>Link to the risk remediation guide report</p>
                      * 
                      */
                     void SetRiskFixAdvance(const std::string& _riskFixAdvance);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool RiskFixAdvanceHasBeenSet() const;
 
                     /**
-                     * 获取Boundary management and control
-                     * @return DispositionType Boundary management and control
+                     * 获取<p>Boundary control.</p><p>Valid values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
+                     * @return DispositionType <p>Boundary control.</p><p>Valid values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
                      * 
                      */
                     std::string GetDispositionType() const;
 
                     /**
-                     * 设置Boundary management and control
-                     * @param _dispositionType Boundary management and control
+                     * 设置<p>Boundary control.</p><p>Valid values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
+                     * @param _dispositionType <p>Boundary control.</p><p>Valid values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
                      * 
                      */
                     void SetDispositionType(const std::string& _dispositionType);
@@ -238,55 +238,55 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Risk check item ID
+                     * <p>Risk check item ID</p>
                      */
                     std::string m_ruleID;
                     bool m_ruleIDHasBeenSet;
 
                     /**
-                     * Vendor name
+                     * <p>Cloud vendor name</p>
                      */
                     std::string m_provider;
                     bool m_providerHasBeenSet;
 
                     /**
-                     * Instance type
+                     * <p>Instance type</p>
                      */
                     std::string m_instanceType;
                     bool m_instanceTypeHasBeenSet;
 
                     /**
-                     * Risk name
+                     * <p>Risk name</p>
                      */
                     std::string m_riskTitle;
                     bool m_riskTitleHasBeenSet;
 
                     /**
-                     * Check type
+                     * <p>Check type.</p><p>Valid values:</p><ul><li>network_security: Network security</li><li>data_security: Data security</li><li>account_security: Account security</li><li>basic_security: Basic security</li><li>security_audit: Security audit</li><li>config_security: Configuration security</li><li>auth_control: Authentication control</li><li>permission_control: Permission control</li></ul>
                      */
                     std::string m_checkType;
                     bool m_checkTypeHasBeenSet;
 
                     /**
-                     * Risk level
+                     * <p>Risk level.</p><p>Valid values:</p><ul><li>critical: Critical</li><li>high: High</li><li>medium: Medium</li><li>low: Low</li></ul>
                      */
                     std::string m_riskLevel;
                     bool m_riskLevelHasBeenSet;
 
                     /**
-                     * Risk damage
+                     * <p>Risk impact</p>
                      */
                     std::string m_riskInfluence;
                     bool m_riskInfluenceHasBeenSet;
 
                     /**
-                     * Risk remediation guide report link
+                     * <p>Link to the risk remediation guide report</p>
                      */
                     std::string m_riskFixAdvance;
                     bool m_riskFixAdvanceHasBeenSet;
 
                     /**
-                     * Boundary management and control
+                     * <p>Boundary control.</p><p>Valid values:</p><ul><li>emergency: Emergency risk governance</li><li>expose: Boundary control</li><li>asset_weakness: Cloud asset hardening</li><li>safety_protection: Security protection improvement</li><li>optimize: Deep optimization</li></ul>
                      */
                     std::string m_dispositionType;
                     bool m_dispositionTypeHasBeenSet;

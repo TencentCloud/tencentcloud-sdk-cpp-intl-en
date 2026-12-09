@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Risk rule ID
-                     * @return RiskRuleId Risk rule ID
+                     * 获取<p>Risk rule ID.</p>
+                     * @return RiskRuleId <p>Risk rule ID.</p>
                      * 
                      */
                     std::string GetRiskRuleId() const;
 
                     /**
-                     * 设置Risk rule ID
-                     * @param _riskRuleId Risk rule ID
+                     * 设置<p>Risk rule ID.</p>
+                     * @param _riskRuleId <p>Risk rule ID.</p>
                      * 
                      */
                     void SetRiskRuleId(const std::string& _riskRuleId);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool MemberIdHasBeenSet() const;
 
                     /**
-                     * 获取Filtered Content
-                     * @return Filters Filtered Content
+                     * 获取<p>Filter content.</p>
+                     * @return Filters <p>Filter content.</p>
                      * 
                      */
                     std::vector<Filters> GetFilters() const;
 
                     /**
-                     * 设置Filtered Content
-                     * @param _filters Filtered Content
+                     * 设置<p>Filter content.</p>
+                     * @param _filters <p>Filter content.</p>
                      * 
                      */
                     void SetFilters(const std::vector<Filters>& _filters);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取Pagination size.
-                     * @return Limit Pagination size.
+                     * 获取<p>Page size.</p>
+                     * @return Limit <p>Page size.</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置Pagination size.
-                     * @param _limit Pagination size.
+                     * 设置<p>Page size.</p>
+                     * @param _limit <p>Page size.</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取Offset.
-                     * @return Offset Offset.
+                     * 获取<p>Offset.</p>
+                     * @return Offset <p>Offset.</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置Offset.
-                     * @param _offset Offset.
+                     * 设置<p>Offset.</p>
+                     * @param _offset <p>Offset.</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取Sorting type
-                     * @return Order Sorting type
+                     * 获取<p>Sorting type.</p>
+                     * @return Order <p>Sorting type.</p>
                      * 
                      */
                     std::string GetOrder() const;
 
                     /**
-                     * 设置Sorting type
-                     * @param _order Sorting type
+                     * 设置<p>Sorting type.</p>
+                     * @param _order <p>Sorting type.</p>
                      * 
                      */
                     void SetOrder(const std::string& _order);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool OrderHasBeenSet() const;
 
                     /**
-                     * 获取Sorting field.
-                     * @return By Sorting field.
+                     * 获取<p>Sorting field.</p>
+                     * @return By <p>Sorting field.</p>
                      * 
                      */
                     std::string GetBy() const;
 
                     /**
-                     * 设置Sorting field.
-                     * @param _by Sorting field.
+                     * 设置<p>Sorting field.</p>
+                     * @param _by <p>Sorting field.</p>
                      * 
                      */
                     void SetBy(const std::string& _by);
@@ -191,15 +191,15 @@ namespace TencentCloud
                     bool ByHasBeenSet() const;
 
                     /**
-                     * 获取Instance ID.
-                     * @return InstanceId Instance ID.
+                     * 获取<p>Instance ID.</p>
+                     * @return InstanceId <p>Instance ID.</p>
                      * 
                      */
                     std::string GetInstanceId() const;
 
                     /**
-                     * 设置Instance ID.
-                     * @param _instanceId Instance ID.
+                     * 设置<p>Instance ID.</p>
+                     * @param _instanceId <p>Instance ID.</p>
                      * 
                      */
                     void SetInstanceId(const std::string& _instanceId);
@@ -214,7 +214,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Risk rule ID
+                     * <p>Risk rule ID.</p>
                      */
                     std::string m_riskRuleId;
                     bool m_riskRuleIdHasBeenSet;
@@ -226,37 +226,37 @@ namespace TencentCloud
                     bool m_memberIdHasBeenSet;
 
                     /**
-                     * Filtered Content
+                     * <p>Filter content.</p>
                      */
                     std::vector<Filters> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * Pagination size.
+                     * <p>Page size.</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * Offset.
+                     * <p>Offset.</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * Sorting type
+                     * <p>Sorting type.</p>
                      */
                     std::string m_order;
                     bool m_orderHasBeenSet;
 
                     /**
-                     * Sorting field.
+                     * <p>Sorting field.</p>
                      */
                     std::string m_by;
                     bool m_byHasBeenSet;
 
                     /**
-                     * Instance ID.
+                     * <p>Instance ID.</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;

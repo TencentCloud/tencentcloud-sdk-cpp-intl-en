@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool UpdateTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Risk status</p>
-                     * @return RiskStatus <p>Risk status</p>
+                     * 获取<p>Risk status.</p><p>Valid values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked as handled</li><li>4: No risk</li></ul>
+                     * @return RiskStatus <p>Risk status.</p><p>Valid values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked as handled</li><li>4: No risk</li></ul>
                      * 
                      */
                     int64_t GetRiskStatus() const;
 
                     /**
-                     * 设置<p>Risk status</p>
-                     * @param _riskStatus <p>Risk status</p>
+                     * 设置<p>Risk status.</p><p>Valid values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked as handled</li><li>4: No risk</li></ul>
+                     * @param _riskStatus <p>Risk status.</p><p>Valid values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked as handled</li><li>4: No risk</li></ul>
                      * 
                      */
                     void SetRiskStatus(const int64_t& _riskStatus);
@@ -299,15 +299,15 @@ namespace TencentCloud
                     bool RiskRuleIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Risk verification status</p>
-                     * @return CheckStatus <p>Risk verification status</p>
+                     * 获取<p>Risk verification status.</p><p>Valid values:</p><ul><li>completed: Completed</li><li>failed: Failed</li><li>running: In progress</li></ul>
+                     * @return CheckStatus <p>Risk verification status.</p><p>Valid values:</p><ul><li>completed: Completed</li><li>failed: Failed</li><li>running: In progress</li></ul>
                      * 
                      */
                     std::string GetCheckStatus() const;
 
                     /**
-                     * 设置<p>Risk verification status</p>
-                     * @param _checkStatus <p>Risk verification status</p>
+                     * 设置<p>Risk verification status.</p><p>Valid values:</p><ul><li>completed: Completed</li><li>failed: Failed</li><li>running: In progress</li></ul>
+                     * @param _checkStatus <p>Risk verification status.</p><p>Valid values:</p><ul><li>completed: Completed</li><li>failed: Failed</li><li>running: In progress</li></ul>
                      * 
                      */
                     void SetCheckStatus(const std::string& _checkStatus);
@@ -397,7 +397,7 @@ namespace TencentCloud
                     bool m_updateTimeHasBeenSet;
 
                     /**
-                     * <p>Risk status</p>
+                     * <p>Risk status.</p><p>Valid values:</p><ul><li>0: Unfixed</li><li>1: Ignored</li><li>2: Fixed</li><li>3: Marked as handled</li><li>4: No risk</li></ul>
                      */
                     int64_t m_riskStatus;
                     bool m_riskStatusHasBeenSet;
@@ -457,7 +457,7 @@ namespace TencentCloud
                     bool m_riskRuleIdHasBeenSet;
 
                     /**
-                     * <p>Risk verification status</p>
+                     * <p>Risk verification status.</p><p>Valid values:</p><ul><li>completed: Completed</li><li>failed: Failed</li><li>running: In progress</li></ul>
                      */
                     std::string m_checkStatus;
                     bool m_checkStatusHasBeenSet;

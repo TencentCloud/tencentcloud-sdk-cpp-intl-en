@@ -45,10 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Log results
-Note: This field may return null, indicating that no valid value can be obtained.
-                     * @return Data Log results
-Note: This field may return null, indicating that no valid value can be obtained.
+                     * 获取<p>Log result</p>
+                     * @return Data <p>Log result</p>
                      * 
                      */
                     InstanceLogInfoOpsDto GetData() const;
@@ -63,8 +61,7 @@ Note: This field may return null, indicating that no valid value can be obtained
                 private:
 
                     /**
-                     * Log results
-Note: This field may return null, indicating that no valid value can be obtained.
+                     * <p>Log result</p>
                      */
                     InstanceLogInfoOpsDto m_data;
                     bool m_dataHasBeenSet;

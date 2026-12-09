@@ -871,7 +871,7 @@ For customers with large-scale consumption detail (for example, monthly consumpt
                 DescribeTagListOutcomeCallable DescribeTagListCallable(const Model::DescribeTagListRequest& request);
 
                 /**
-                 *This API is used to query vouchers.
+                 *This API is used to query voucher information for the past two years.
                  * @param req DescribeVoucherInfoRequest
                  * @return DescribeVoucherInfoOutcome
                  */
@@ -880,7 +880,7 @@ For customers with large-scale consumption detail (for example, monthly consumpt
                 DescribeVoucherInfoOutcomeCallable DescribeVoucherInfoCallable(const Model::DescribeVoucherInfoRequest& request);
 
                 /**
-                 *This API is used to query voucher usage details.
+                 *This API is used to query voucher usage records for the past two years.
                  * @param req DescribeVoucherUsageDetailsRequest
                  * @return DescribeVoucherUsageDetailsOutcome
                  */

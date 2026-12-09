@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Environment variable. An empty or default Env array means global. When writing, it unfolds to all current environments of the project.
+                * Environment variables. If Env is omitted or an empty array, it indicates global. When writing, it is expanded to all current environments of the project.
                 */
                 class EnvVar : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Variable name, up to 255 characters</p>
-                     * @return Key <p>Variable name, up to 255 characters</p>
+                     * 获取<p>Variable name, up to 255 characters.</p>
+                     * @return Key <p>Variable name, up to 255 characters.</p>
                      * 
                      */
                     std::string GetKey() const;
 
                     /**
-                     * 设置<p>Variable name, up to 255 characters</p>
-                     * @param _key <p>Variable name, up to 255 characters</p>
+                     * 设置<p>Variable name, up to 255 characters.</p>
+                     * @param _key <p>Variable name, up to 255 characters.</p>
                      * 
                      */
                     void SetKey(const std::string& _key);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool KeyHasBeenSet() const;
 
                     /**
-                     * 获取<p>Variable value, up to 1000</p>
-                     * @return Value <p>Variable value, up to 1000</p>
+                     * 获取<p>Variable value, up to 1000 characters.</p>
+                     * @return Value <p>Variable value, up to 1000 characters.</p>
                      * 
                      */
                     std::string GetValue() const;
 
                     /**
-                     * 设置<p>Variable value, up to 1000</p>
-                     * @param _value <p>Variable value, up to 1000</p>
+                     * 设置<p>Variable value, up to 1000 characters.</p>
+                     * @param _value <p>Variable value, up to 1000 characters.</p>
                      * 
                      */
                     void SetValue(const std::string& _value);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ValueHasBeenSet() const;
 
                     /**
-                     * 获取<p>Variable ID. It is not passed in upon creation.</p>
-                     * @return Id <p>Variable ID. It is not passed in upon creation.</p>
+                     * 获取<p>Variable ID. Do not pass this parameter when creating.</p>
+                     * @return Id <p>Variable ID. Do not pass this parameter when creating.</p>
                      * 
                      */
                     int64_t GetId() const;
 
                     /**
-                     * 设置<p>Variable ID. It is not passed in upon creation.</p>
-                     * @param _id <p>Variable ID. It is not passed in upon creation.</p>
+                     * 设置<p>Variable ID. Do not pass this parameter when creating.</p>
+                     * @param _id <p>Variable ID. Do not pass this parameter when creating.</p>
                      * 
                      */
                     void SetId(const int64_t& _id);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Remark. Up to 255 characters</p>
-                     * @return Comment <p>Remark. Up to 255 characters</p>
+                     * 获取<p>Remarks, up to 255 characters.</p>
+                     * @return Comment <p>Remarks, up to 255 characters.</p>
                      * 
                      */
                     std::string GetComment() const;
 
                     /**
-                     * 设置<p>Remark. Up to 255 characters</p>
-                     * @param _comment <p>Remark. Up to 255 characters</p>
+                     * 设置<p>Remarks, up to 255 characters.</p>
+                     * @param _comment <p>Remarks, up to 255 characters.</p>
                      * 
                      */
                     void SetComment(const std::string& _comment);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool CommentHasBeenSet() const;
 
                     /**
-                     * 获取<p>Effective environment slug, for example, Production, Preview. Multi-line environments with the same Key must not overlap</p>
-                     * @return Env <p>Effective environment slug, for example, Production, Preview. Multi-line environments with the same Key must not overlap</p>
+                     * 获取<p>slug of the effective environment, such as Production and Preview. Environments of multiple rows with the same Key cannot overlap.</p>
+                     * @return Env <p>slug of the effective environment, such as Production and Preview. Environments of multiple rows with the same Key cannot overlap.</p>
                      * 
                      */
                     std::vector<std::string> GetEnv() const;
 
                     /**
-                     * 设置<p>Effective environment slug, for example, Production, Preview. Multi-line environments with the same Key must not overlap</p>
-                     * @param _env <p>Effective environment slug, for example, Production, Preview. Multi-line environments with the same Key must not overlap</p>
+                     * 设置<p>slug of the effective environment, such as Production and Preview. Environments of multiple rows with the same Key cannot overlap.</p>
+                     * @param _env <p>slug of the effective environment, such as Production and Preview. Environments of multiple rows with the same Key cannot overlap.</p>
                      * 
                      */
                     void SetEnv(const std::vector<std::string>& _env);
@@ -154,31 +154,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Variable name, up to 255 characters</p>
+                     * <p>Variable name, up to 255 characters.</p>
                      */
                     std::string m_key;
                     bool m_keyHasBeenSet;
 
                     /**
-                     * <p>Variable value, up to 1000</p>
+                     * <p>Variable value, up to 1000 characters.</p>
                      */
                     std::string m_value;
                     bool m_valueHasBeenSet;
 
                     /**
-                     * <p>Variable ID. It is not passed in upon creation.</p>
+                     * <p>Variable ID. Do not pass this parameter when creating.</p>
                      */
                     int64_t m_id;
                     bool m_idHasBeenSet;
 
                     /**
-                     * <p>Remark. Up to 255 characters</p>
+                     * <p>Remarks, up to 255 characters.</p>
                      */
                     std::string m_comment;
                     bool m_commentHasBeenSet;
 
                     /**
-                     * <p>Effective environment slug, for example, Production, Preview. Multi-line environments with the same Key must not overlap</p>
+                     * <p>slug of the effective environment, such as Production and Preview. Environments of multiple rows with the same Key cannot overlap.</p>
                      */
                     std::vector<std::string> m_env;
                     bool m_envHasBeenSet;

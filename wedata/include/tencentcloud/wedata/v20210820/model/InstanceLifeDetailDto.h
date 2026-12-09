@@ -47,51 +47,47 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Indicates the status of an instance.
--[0] Indicates waiting for event.
--[12] indicates waiting for upstream.
--[6, 7, 9, 10, 18] indicates awaiting execution.
--[1, 19, 22]  indicate running.
--[21] skip running.
--[3] indicates retry on failure.
--[8, 4, 5, 13] indicates a failure.
--[2] indicates a success.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @return State Indicates the status of an instance.
--[0] Indicates waiting for event.
--[12] indicates waiting for upstream.
--[6, 7, 9, 10, 18] indicates awaiting execution.
--[1, 19, 22]  indicate running.
--[21] skip running.
--[3] indicates retry on failure.
--[8, 4, 5, 13] indicates a failure.
--[2] indicates a success.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 获取**Instance status**
+- [0] indicates waiting for an event
+- [12] indicates waiting for upstream
+- [6, 7, 9, 10, 18] indicates waiting to run
+- [1, 19, 22] indicates running
+- [21] indicates skipped
+- [3] indicates failed retry
+- [8, 4, 5, 13] indicates failed
+- [2] indicates success
+                     * @return State **Instance status**
+- [0] indicates waiting for an event
+- [12] indicates waiting for upstream
+- [6, 7, 9, 10, 18] indicates waiting to run
+- [1, 19, 22] indicates running
+- [21] indicates skipped
+- [3] indicates failed retry
+- [8, 4, 5, 13] indicates failed
+- [2] indicates success
                      * 
                      */
                     std::string GetState() const;
 
                     /**
-                     * 设置Indicates the status of an instance.
--[0] Indicates waiting for event.
--[12] indicates waiting for upstream.
--[6, 7, 9, 10, 18] indicates awaiting execution.
--[1, 19, 22]  indicate running.
--[21] skip running.
--[3] indicates retry on failure.
--[8, 4, 5, 13] indicates a failure.
--[2] indicates a success.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @param _state Indicates the status of an instance.
--[0] Indicates waiting for event.
--[12] indicates waiting for upstream.
--[6, 7, 9, 10, 18] indicates awaiting execution.
--[1, 19, 22]  indicate running.
--[21] skip running.
--[3] indicates retry on failure.
--[8, 4, 5, 13] indicates a failure.
--[2] indicates a success.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 设置**Instance status**
+- [0] indicates waiting for an event
+- [12] indicates waiting for upstream
+- [6, 7, 9, 10, 18] indicates waiting to run
+- [1, 19, 22] indicates running
+- [21] indicates skipped
+- [3] indicates failed retry
+- [8, 4, 5, 13] indicates failed
+- [2] indicates success
+                     * @param _state **Instance status**
+- [0] indicates waiting for an event
+- [12] indicates waiting for upstream
+- [6, 7, 9, 10, 18] indicates waiting to run
+- [1, 19, 22] indicates running
+- [21] indicates skipped
+- [3] indicates failed retry
+- [8, 4, 5, 13] indicates failed
+- [2] indicates success
                      * 
                      */
                     void SetState(const std::string& _state);
@@ -104,19 +100,15 @@ Note: This field may return null, indicating that no valid values can be obtaine
                     bool StateHasBeenSet() const;
 
                     /**
-                     * 获取Start Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
-                     * @return StartTime Start Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
+                     * 获取Time when the status started
+                     * @return StartTime Time when the status started
                      * 
                      */
                     std::string GetStartTime() const;
 
                     /**
-                     * 设置Start Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
-                     * @param _startTime Start Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
+                     * 设置Time when the status started
+                     * @param _startTime Time when the status started
                      * 
                      */
                     void SetStartTime(const std::string& _startTime);
@@ -129,55 +121,51 @@ Note: This field may return null, indicating that no valid value can be obtained
                     bool StartTimeHasBeenSet() const;
 
                     /**
-                     * 获取Instance lifecycle phase status.
+                     * 获取**Instance lifecycle stage status**
 
--WAIT_UPSTREAM indicates waiting for an event or upstream status.
--WAIT_RUN indicates waiting for running status.
--RUNNING indicates the running state.
--COMPLETE indicates terminal state - completed.
--FAILED indicates terminal state - retry after failure.
--EXPIRED indicates terminal state - failure.
--SKIP_RUNNING indicates terminal state - a branch skipped by the upstream branch node.
--HISTORY indicates compatibility with historical instances before march 30, 2024. no need to pay attention to this enumeration type for instances afterward.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @return DetailState Instance lifecycle phase status.
+- WAIT_UPSTREAM indicates waiting for event/upstream status
+- WAIT_RUN indicates waiting for running status
+- RUNNING indicates running status
+- COMPLETE indicates final state - completed
+- FAILED indicates final state - failed retry
+- EXPIRED indicates final state - failed
+- SKIP_RUNNING indicates final state - branch skipped by upstream branch node
+- HISTORY indicates compatibility with historical instances before 2024-03-30. Instances after that date do not need to pay attention to this enum type.
+                     * @return DetailState **Instance lifecycle stage status**
 
--WAIT_UPSTREAM indicates waiting for an event or upstream status.
--WAIT_RUN indicates waiting for running status.
--RUNNING indicates the running state.
--COMPLETE indicates terminal state - completed.
--FAILED indicates terminal state - retry after failure.
--EXPIRED indicates terminal state - failure.
--SKIP_RUNNING indicates terminal state - a branch skipped by the upstream branch node.
--HISTORY indicates compatibility with historical instances before march 30, 2024. no need to pay attention to this enumeration type for instances afterward.
-Note: This field may return null, indicating that no valid values can be obtained.
+- WAIT_UPSTREAM indicates waiting for event/upstream status
+- WAIT_RUN indicates waiting for running status
+- RUNNING indicates running status
+- COMPLETE indicates final state - completed
+- FAILED indicates final state - failed retry
+- EXPIRED indicates final state - failed
+- SKIP_RUNNING indicates final state - branch skipped by upstream branch node
+- HISTORY indicates compatibility with historical instances before 2024-03-30. Instances after that date do not need to pay attention to this enum type.
                      * 
                      */
                     std::string GetDetailState() const;
 
                     /**
-                     * 设置Instance lifecycle phase status.
+                     * 设置**Instance lifecycle stage status**
 
--WAIT_UPSTREAM indicates waiting for an event or upstream status.
--WAIT_RUN indicates waiting for running status.
--RUNNING indicates the running state.
--COMPLETE indicates terminal state - completed.
--FAILED indicates terminal state - retry after failure.
--EXPIRED indicates terminal state - failure.
--SKIP_RUNNING indicates terminal state - a branch skipped by the upstream branch node.
--HISTORY indicates compatibility with historical instances before march 30, 2024. no need to pay attention to this enumeration type for instances afterward.
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @param _detailState Instance lifecycle phase status.
+- WAIT_UPSTREAM indicates waiting for event/upstream status
+- WAIT_RUN indicates waiting for running status
+- RUNNING indicates running status
+- COMPLETE indicates final state - completed
+- FAILED indicates final state - failed retry
+- EXPIRED indicates final state - failed
+- SKIP_RUNNING indicates final state - branch skipped by upstream branch node
+- HISTORY indicates compatibility with historical instances before 2024-03-30. Instances after that date do not need to pay attention to this enum type.
+                     * @param _detailState **Instance lifecycle stage status**
 
--WAIT_UPSTREAM indicates waiting for an event or upstream status.
--WAIT_RUN indicates waiting for running status.
--RUNNING indicates the running state.
--COMPLETE indicates terminal state - completed.
--FAILED indicates terminal state - retry after failure.
--EXPIRED indicates terminal state - failure.
--SKIP_RUNNING indicates terminal state - a branch skipped by the upstream branch node.
--HISTORY indicates compatibility with historical instances before march 30, 2024. no need to pay attention to this enumeration type for instances afterward.
-Note: This field may return null, indicating that no valid values can be obtained.
+- WAIT_UPSTREAM indicates waiting for event/upstream status
+- WAIT_RUN indicates waiting for running status
+- RUNNING indicates running status
+- COMPLETE indicates final state - completed
+- FAILED indicates final state - failed retry
+- EXPIRED indicates final state - failed
+- SKIP_RUNNING indicates final state - branch skipped by upstream branch node
+- HISTORY indicates compatibility with historical instances before 2024-03-30. Instances after that date do not need to pay attention to this enum type.
                      * 
                      */
                     void SetDetailState(const std::string& _detailState);
@@ -190,19 +178,15 @@ Note: This field may return null, indicating that no valid values can be obtaine
                     bool DetailStateHasBeenSet() const;
 
                     /**
-                     * 获取End Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
-                     * @return EndTime End Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
+                     * 获取Time when the status ended
+                     * @return EndTime Time when the status ended
                      * 
                      */
                     std::string GetEndTime() const;
 
                     /**
-                     * 设置End Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
-                     * @param _endTime End Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
+                     * 设置Time when the status ended
+                     * @param _endTime Time when the status ended
                      * 
                      */
                     void SetEndTime(const std::string& _endTime);
@@ -217,46 +201,42 @@ Note: This field may return null, indicating that no valid value can be obtained
                 private:
 
                     /**
-                     * Indicates the status of an instance.
--[0] Indicates waiting for event.
--[12] indicates waiting for upstream.
--[6, 7, 9, 10, 18] indicates awaiting execution.
--[1, 19, 22]  indicate running.
--[21] skip running.
--[3] indicates retry on failure.
--[8, 4, 5, 13] indicates a failure.
--[2] indicates a success.
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * **Instance status**
+- [0] indicates waiting for an event
+- [12] indicates waiting for upstream
+- [6, 7, 9, 10, 18] indicates waiting to run
+- [1, 19, 22] indicates running
+- [21] indicates skipped
+- [3] indicates failed retry
+- [8, 4, 5, 13] indicates failed
+- [2] indicates success
                      */
                     std::string m_state;
                     bool m_stateHasBeenSet;
 
                     /**
-                     * Start Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
+                     * Time when the status started
                      */
                     std::string m_startTime;
                     bool m_startTimeHasBeenSet;
 
                     /**
-                     * Instance lifecycle phase status.
+                     * **Instance lifecycle stage status**
 
--WAIT_UPSTREAM indicates waiting for an event or upstream status.
--WAIT_RUN indicates waiting for running status.
--RUNNING indicates the running state.
--COMPLETE indicates terminal state - completed.
--FAILED indicates terminal state - retry after failure.
--EXPIRED indicates terminal state - failure.
--SKIP_RUNNING indicates terminal state - a branch skipped by the upstream branch node.
--HISTORY indicates compatibility with historical instances before march 30, 2024. no need to pay attention to this enumeration type for instances afterward.
-Note: This field may return null, indicating that no valid values can be obtained.
+- WAIT_UPSTREAM indicates waiting for event/upstream status
+- WAIT_RUN indicates waiting for running status
+- RUNNING indicates running status
+- COMPLETE indicates final state - completed
+- FAILED indicates final state - failed retry
+- EXPIRED indicates final state - failed
+- SKIP_RUNNING indicates final state - branch skipped by upstream branch node
+- HISTORY indicates compatibility with historical instances before 2024-03-30. Instances after that date do not need to pay attention to this enum type.
                      */
                     std::string m_detailState;
                     bool m_detailStateHasBeenSet;
 
                     /**
-                     * End Time of the State
-Note: This field may return null, indicating that no valid value can be obtained.
+                     * Time when the status ended
                      */
                     std::string m_endTime;
                     bool m_endTimeHasBeenSet;

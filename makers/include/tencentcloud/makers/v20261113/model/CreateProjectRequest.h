@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Makers site ID</p>
-                     * @return ZoneId <p>Makers site ID</p>
+                     * 获取<p>Makers site ID.</p>
+                     * @return ZoneId <p>Makers site ID.</p>
                      * 
                      */
                     std::string GetZoneId() const;
 
                     /**
-                     * 设置<p>Makers site ID</p>
-                     * @param _zoneId <p>Makers site ID</p>
+                     * 设置<p>Makers site ID.</p>
+                     * @param _zoneId <p>Makers site ID.</p>
                      * 
                      */
                     void SetZoneId(const std::string& _zoneId);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Create Source. Template, Custom, CLI, Guest</p>
-                     * @return Channel <p>Create Source. Template, Custom, CLI, Guest</p>
+                     * 获取<p>Creation source. Valid values: Template, Custom, CLI, and Guest.</p>
+                     * @return Channel <p>Creation source. Valid values: Template, Custom, CLI, and Guest.</p>
                      * 
                      */
                     std::string GetChannel() const;
 
                     /**
-                     * 设置<p>Create Source. Template, Custom, CLI, Guest</p>
-                     * @param _channel <p>Create Source. Template, Custom, CLI, Guest</p>
+                     * 设置<p>Creation source. Valid values: Template, Custom, CLI, and Guest.</p>
+                     * @param _channel <p>Creation source. Valid values: Template, Custom, CLI, and Guest.</p>
                      * 
                      */
                     void SetChannel(const std::string& _channel);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool ChannelHasBeenSet() const;
 
                     /**
-                     * 获取<p>Code source. Upload, Github, Gitee, Gitlab, Coding</p>
-                     * @return Provider <p>Code source. Upload, Github, Gitee, Gitlab, Coding</p>
+                     * 获取<p>Code source. Valid values: Upload, Github, Gitee, Gitlab, and Coding.</p>
+                     * @return Provider <p>Code source. Valid values: Upload, Github, Gitee, Gitlab, and Coding.</p>
                      * 
                      */
                     std::string GetProvider() const;
 
                     /**
-                     * 设置<p>Code source. Upload, Github, Gitee, Gitlab, Coding</p>
-                     * @param _provider <p>Code source. Upload, Github, Gitee, Gitlab, Coding</p>
+                     * 设置<p>Code source. Valid values: Upload, Github, Gitee, Gitlab, and Coding.</p>
+                     * @param _provider <p>Code source. Valid values: Upload, Github, Gitee, Gitlab, and Coding.</p>
                      * 
                      */
                     void SetProvider(const std::string& _provider);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool ProviderHasBeenSet() const;
 
                     /**
-                     * 获取<p>Accessing party identifier.</p>
-                     * @return Source <p>Accessing party identifier.</p>
+                     * 获取<p>Access party identifier.</p>
+                     * @return Source <p>Access party identifier.</p>
                      * 
                      */
                     std::string GetSource() const;
 
                     /**
-                     * 设置<p>Accessing party identifier.</p>
-                     * @param _source <p>Accessing party identifier.</p>
+                     * 设置<p>Access party identifier.</p>
+                     * @param _source <p>Access party identifier.</p>
                      * 
                      */
                     void SetSource(const std::string& _source);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool SourceHasBeenSet() const;
 
                     /**
-                     * 获取<p>Acceleration region. mainland, overseas, global</p>
-                     * @return Area <p>Acceleration region. mainland, overseas, global</p>
+                     * 获取<p>Acceleration region. Valid values: mainland, overseas, and global.</p>
+                     * @return Area <p>Acceleration region. Valid values: mainland, overseas, and global.</p>
                      * 
                      */
                     std::string GetArea() const;
 
                     /**
-                     * 设置<p>Acceleration region. mainland, overseas, global</p>
-                     * @param _area <p>Acceleration region. mainland, overseas, global</p>
+                     * 设置<p>Acceleration region. Valid values: mainland, overseas, and global.</p>
+                     * @param _area <p>Acceleration region. Valid values: mainland, overseas, and global.</p>
                      * 
                      */
                     void SetArea(const std::string& _area);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool AreaHasBeenSet() const;
 
                     /**
-                     * 获取<p>Node.js version. 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, 24.18.0</p>
-                     * @return NodeJsVersion <p>Node.js version. 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, 24.18.0</p>
+                     * 获取<p>Node.js version. Valid values: 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, and 24.18.0.</p>
+                     * @return NodeJsVersion <p>Node.js version. Valid values: 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, and 24.18.0.</p>
                      * 
                      */
                     std::string GetNodeJsVersion() const;
 
                     /**
-                     * 设置<p>Node.js version. 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, 24.18.0</p>
-                     * @param _nodeJsVersion <p>Node.js version. 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, 24.18.0</p>
+                     * 设置<p>Node.js version. Valid values: 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, and 24.18.0.</p>
+                     * @param _nodeJsVersion <p>Node.js version. Valid values: 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, and 24.18.0.</p>
                      * 
                      */
                     void SetNodeJsVersion(const std::string& _nodeJsVersion);
@@ -191,15 +191,15 @@ namespace TencentCloud
                     bool NodeJsVersionHasBeenSet() const;
 
                     /**
-                     * 获取<p>Project root directory</p>
-                     * @return RootDir <p>Project root directory</p>
+                     * 获取<p>Project root directory.</p>
+                     * @return RootDir <p>Project root directory.</p>
                      * 
                      */
                     std::string GetRootDir() const;
 
                     /**
-                     * 设置<p>Project root directory</p>
-                     * @param _rootDir <p>Project root directory</p>
+                     * 设置<p>Project root directory.</p>
+                     * @param _rootDir <p>Project root directory.</p>
                      * 
                      */
                     void SetRootDir(const std::string& _rootDir);
@@ -212,15 +212,15 @@ namespace TencentCloud
                     bool RootDirHasBeenSet() const;
 
                     /**
-                     * 获取<p>Build artifact directory</p>
-                     * @return OutputDir <p>Build artifact directory</p>
+                     * 获取<p>Build artifact directory.</p>
+                     * @return OutputDir <p>Build artifact directory.</p>
                      * 
                      */
                     std::string GetOutputDir() const;
 
                     /**
-                     * 设置<p>Build artifact directory</p>
-                     * @param _outputDir <p>Build artifact directory</p>
+                     * 设置<p>Build artifact directory.</p>
+                     * @param _outputDir <p>Build artifact directory.</p>
                      * 
                      */
                     void SetOutputDir(const std::string& _outputDir);
@@ -233,15 +233,15 @@ namespace TencentCloud
                     bool OutputDirHasBeenSet() const;
 
                     /**
-                     * 获取<p>Build command</p>
-                     * @return BuildCmd <p>Build command</p>
+                     * 获取<p>Build command.</p>
+                     * @return BuildCmd <p>Build command.</p>
                      * 
                      */
                     std::string GetBuildCmd() const;
 
                     /**
-                     * 设置<p>Build command</p>
-                     * @param _buildCmd <p>Build command</p>
+                     * 设置<p>Build command.</p>
+                     * @param _buildCmd <p>Build command.</p>
                      * 
                      */
                     void SetBuildCmd(const std::string& _buildCmd);
@@ -254,15 +254,15 @@ namespace TencentCloud
                     bool BuildCmdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Installation command</p>
-                     * @return InstallCmd <p>Installation command</p>
+                     * 获取<p>Install command.</p>
+                     * @return InstallCmd <p>Install command.</p>
                      * 
                      */
                     std::string GetInstallCmd() const;
 
                     /**
-                     * 设置<p>Installation command</p>
-                     * @param _installCmd <p>Installation command</p>
+                     * 设置<p>Install command.</p>
+                     * @param _installCmd <p>Install command.</p>
                      * 
                      */
                     void SetInstallCmd(const std::string& _installCmd);
@@ -275,15 +275,15 @@ namespace TencentCloud
                     bool InstallCmdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Framework</p>
-                     * @return Framework <p>Framework</p>
+                     * 获取<p>Framework.</p>
+                     * @return Framework <p>Framework.</p>
                      * 
                      */
                     std::string GetFramework() const;
 
                     /**
-                     * 设置<p>Framework</p>
-                     * @param _framework <p>Framework</p>
+                     * 设置<p>Framework.</p>
+                     * @param _framework <p>Framework.</p>
                      * 
                      */
                     void SetFramework(const std::string& _framework);
@@ -296,15 +296,15 @@ namespace TencentCloud
                     bool FrameworkHasBeenSet() const;
 
                     /**
-                     * 获取<p>Template ID</p>
-                     * @return TemplateId <p>Template ID</p>
+                     * 获取<p>Template ID.</p>
+                     * @return TemplateId <p>Template ID.</p>
                      * 
                      */
                     std::string GetTemplateId() const;
 
                     /**
-                     * 设置<p>Template ID</p>
-                     * @param _templateId <p>Template ID</p>
+                     * 设置<p>Template ID.</p>
+                     * @param _templateId <p>Template ID.</p>
                      * 
                      */
                     void SetTemplateId(const std::string& _templateId);
@@ -317,15 +317,15 @@ namespace TencentCloud
                     bool TemplateIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Repository address</p>
-                     * @return RepoUrl <p>Repository address</p>
+                     * 获取<p>Repository URL.</p>
+                     * @return RepoUrl <p>Repository URL.</p>
                      * 
                      */
                     std::string GetRepoUrl() const;
 
                     /**
-                     * 设置<p>Repository address</p>
-                     * @param _repoUrl <p>Repository address</p>
+                     * 设置<p>Repository URL.</p>
+                     * @param _repoUrl <p>Repository URL.</p>
                      * 
                      */
                     void SetRepoUrl(const std::string& _repoUrl);
@@ -338,15 +338,15 @@ namespace TencentCloud
                     bool RepoUrlHasBeenSet() const;
 
                     /**
-                     * 获取<p>Repository owner</p>
-                     * @return RepoOwner <p>Repository owner</p>
+                     * 获取<p>Repository owner.</p>
+                     * @return RepoOwner <p>Repository owner.</p>
                      * 
                      */
                     std::string GetRepoOwner() const;
 
                     /**
-                     * 设置<p>Repository owner</p>
-                     * @param _repoOwner <p>Repository owner</p>
+                     * 设置<p>Repository owner.</p>
+                     * @param _repoOwner <p>Repository owner.</p>
                      * 
                      */
                     void SetRepoOwner(const std::string& _repoOwner);
@@ -359,15 +359,15 @@ namespace TencentCloud
                     bool RepoOwnerHasBeenSet() const;
 
                     /**
-                     * 获取<p>Repository name</p>
-                     * @return RepoName <p>Repository name</p>
+                     * 获取<p>Repository name.</p>
+                     * @return RepoName <p>Repository name.</p>
                      * 
                      */
                     std::string GetRepoName() const;
 
                     /**
-                     * 设置<p>Repository name</p>
-                     * @param _repoName <p>Repository name</p>
+                     * 设置<p>Repository name.</p>
+                     * @param _repoName <p>Repository name.</p>
                      * 
                      */
                     void SetRepoName(const std::string& _repoName);
@@ -380,15 +380,15 @@ namespace TencentCloud
                     bool RepoNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Production branch</p>
-                     * @return RepoBranch <p>Production branch</p>
+                     * 获取<p>Production branch.</p>
+                     * @return RepoBranch <p>Production branch.</p>
                      * 
                      */
                     std::string GetRepoBranch() const;
 
                     /**
-                     * 设置<p>Production branch</p>
-                     * @param _repoBranch <p>Production branch</p>
+                     * 设置<p>Production branch.</p>
+                     * @param _repoBranch <p>Production branch.</p>
                      * 
                      */
                     void SetRepoBranch(const std::string& _repoBranch);
@@ -422,15 +422,15 @@ namespace TencentCloud
                     bool EnvVarsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Coding namespace. Used when the Provider is Coding.</p>
-                     * @return Namespace <p>Coding namespace. Used when the Provider is Coding.</p>
+                     * 获取<p>Coding namespace. Used when Provider is Coding.</p>
+                     * @return Namespace <p>Coding namespace. Used when Provider is Coding.</p>
                      * 
                      */
                     std::string GetNamespace() const;
 
                     /**
-                     * 设置<p>Coding namespace. Used when the Provider is Coding.</p>
-                     * @param _namespace <p>Coding namespace. Used when the Provider is Coding.</p>
+                     * 设置<p>Coding namespace. Used when Provider is Coding.</p>
+                     * @param _namespace <p>Coding namespace. Used when Provider is Coding.</p>
                      * 
                      */
                     void SetNamespace(const std::string& _namespace);
@@ -443,15 +443,15 @@ namespace TencentCloud
                     bool NamespaceHasBeenSet() const;
 
                     /**
-                     * 获取<p>Coding project ID. Used when the Provider is Coding</p>
-                     * @return CodingProjectId <p>Coding project ID. Used when the Provider is Coding</p>
+                     * 获取<p>Coding project ID. Used when Provider is Coding.</p>
+                     * @return CodingProjectId <p>Coding project ID. Used when Provider is Coding.</p>
                      * 
                      */
                     int64_t GetCodingProjectId() const;
 
                     /**
-                     * 设置<p>Coding project ID. Used when the Provider is Coding</p>
-                     * @param _codingProjectId <p>Coding project ID. Used when the Provider is Coding</p>
+                     * 设置<p>Coding project ID. Used when Provider is Coding.</p>
+                     * @param _codingProjectId <p>Coding project ID. Used when Provider is Coding.</p>
                      * 
                      */
                     void SetCodingProjectId(const int64_t& _codingProjectId);
@@ -463,10 +463,31 @@ namespace TencentCloud
                      */
                     bool CodingProjectIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+                     * @return BuildMachine <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+                     * 
+                     */
+                    std::string GetBuildMachine() const;
+
+                    /**
+                     * 设置<p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+                     * @param _buildMachine <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+                     * 
+                     */
+                    void SetBuildMachine(const std::string& _buildMachine);
+
+                    /**
+                     * 判断参数 BuildMachine 是否已赋值
+                     * @return BuildMachine 是否已赋值
+                     * 
+                     */
+                    bool BuildMachineHasBeenSet() const;
+
                 private:
 
                     /**
-                     * <p>Makers site ID</p>
+                     * <p>Makers site ID.</p>
                      */
                     std::string m_zoneId;
                     bool m_zoneIdHasBeenSet;
@@ -478,91 +499,91 @@ namespace TencentCloud
                     bool m_nameHasBeenSet;
 
                     /**
-                     * <p>Create Source. Template, Custom, CLI, Guest</p>
+                     * <p>Creation source. Valid values: Template, Custom, CLI, and Guest.</p>
                      */
                     std::string m_channel;
                     bool m_channelHasBeenSet;
 
                     /**
-                     * <p>Code source. Upload, Github, Gitee, Gitlab, Coding</p>
+                     * <p>Code source. Valid values: Upload, Github, Gitee, Gitlab, and Coding.</p>
                      */
                     std::string m_provider;
                     bool m_providerHasBeenSet;
 
                     /**
-                     * <p>Accessing party identifier.</p>
+                     * <p>Access party identifier.</p>
                      */
                     std::string m_source;
                     bool m_sourceHasBeenSet;
 
                     /**
-                     * <p>Acceleration region. mainland, overseas, global</p>
+                     * <p>Acceleration region. Valid values: mainland, overseas, and global.</p>
                      */
                     std::string m_area;
                     bool m_areaHasBeenSet;
 
                     /**
-                     * <p>Node.js version. 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, 24.18.0</p>
+                     * <p>Node.js version. Valid values: 14.21.3, 16.20.2, 18.20.4, 20.18.0, 22.11.0, 22.17.1, 22.21.1, 24.5.0, 24.11.0, and 24.18.0.</p>
                      */
                     std::string m_nodeJsVersion;
                     bool m_nodeJsVersionHasBeenSet;
 
                     /**
-                     * <p>Project root directory</p>
+                     * <p>Project root directory.</p>
                      */
                     std::string m_rootDir;
                     bool m_rootDirHasBeenSet;
 
                     /**
-                     * <p>Build artifact directory</p>
+                     * <p>Build artifact directory.</p>
                      */
                     std::string m_outputDir;
                     bool m_outputDirHasBeenSet;
 
                     /**
-                     * <p>Build command</p>
+                     * <p>Build command.</p>
                      */
                     std::string m_buildCmd;
                     bool m_buildCmdHasBeenSet;
 
                     /**
-                     * <p>Installation command</p>
+                     * <p>Install command.</p>
                      */
                     std::string m_installCmd;
                     bool m_installCmdHasBeenSet;
 
                     /**
-                     * <p>Framework</p>
+                     * <p>Framework.</p>
                      */
                     std::string m_framework;
                     bool m_frameworkHasBeenSet;
 
                     /**
-                     * <p>Template ID</p>
+                     * <p>Template ID.</p>
                      */
                     std::string m_templateId;
                     bool m_templateIdHasBeenSet;
 
                     /**
-                     * <p>Repository address</p>
+                     * <p>Repository URL.</p>
                      */
                     std::string m_repoUrl;
                     bool m_repoUrlHasBeenSet;
 
                     /**
-                     * <p>Repository owner</p>
+                     * <p>Repository owner.</p>
                      */
                     std::string m_repoOwner;
                     bool m_repoOwnerHasBeenSet;
 
                     /**
-                     * <p>Repository name</p>
+                     * <p>Repository name.</p>
                      */
                     std::string m_repoName;
                     bool m_repoNameHasBeenSet;
 
                     /**
-                     * <p>Production branch</p>
+                     * <p>Production branch.</p>
                      */
                     std::string m_repoBranch;
                     bool m_repoBranchHasBeenSet;
@@ -574,16 +595,22 @@ namespace TencentCloud
                     bool m_envVarsHasBeenSet;
 
                     /**
-                     * <p>Coding namespace. Used when the Provider is Coding.</p>
+                     * <p>Coding namespace. Used when Provider is Coding.</p>
                      */
                     std::string m_namespace;
                     bool m_namespaceHasBeenSet;
 
                     /**
-                     * <p>Coding project ID. Used when the Provider is Coding</p>
+                     * <p>Coding project ID. Used when Provider is Coding.</p>
                      */
                     int64_t m_codingProjectId;
                     bool m_codingProjectIdHasBeenSet;
+
+                    /**
+                     * <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+                     */
+                    std::string m_buildMachine;
+                    bool m_buildMachineHasBeenSet;
 
                 };
             }

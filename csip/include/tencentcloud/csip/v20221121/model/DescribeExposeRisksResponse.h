@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取List of pending risks for the boundary
-                     * @return ExposeRiskList List of pending risks for the boundary
+                     * 获取<p>List of pending boundary risks.</p>
+                     * @return ExposeRiskList <p>List of pending boundary risks.</p>
                      * 
                      */
                     std::vector<ExposeRiskItem> GetExposeRiskList() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * List of pending risks for the boundary
+                     * <p>List of pending boundary risks.</p>
                      */
                     std::vector<ExposeRiskItem> m_exposeRiskList;
                     bool m_exposeRiskListHasBeenSet;

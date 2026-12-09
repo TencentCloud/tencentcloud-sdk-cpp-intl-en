@@ -26,10 +26,20 @@ DescribeInstanceLogDetailRequest::DescribeInstanceLogDetailRequest() :
     m_projectIdHasBeenSet(false),
     m_taskIdHasBeenSet(false),
     m_curRunDateHasBeenSet(false),
+    m_logLevelTypeHasBeenSet(false),
+    m_executionFileTypeHasBeenSet(false),
+    m_executionJobIdHasBeenSet(false),
     m_brokerIpHasBeenSet(false),
     m_originFileNameHasBeenSet(false),
     m_startCountHasBeenSet(false),
-    m_lineCountHasBeenSet(false)
+    m_lineCountHasBeenSet(false),
+    m_extInfoHasBeenSet(false),
+    m_requestFromSourceHasBeenSet(false),
+    m_instanceLifeDetailDtoListHasBeenSet(false),
+    m_currentLifeRoundHasBeenSet(false),
+    m_maxLifeRoundHasBeenSet(false),
+    m_triesHasBeenSet(false),
+    m_dynamicHasBeenSet(false)
 {
 }
 
@@ -64,6 +74,30 @@ string DescribeInstanceLogDetailRequest::ToJsonString() const
         d.AddMember(iKey, rapidjson::Value(m_curRunDate.c_str(), allocator).Move(), allocator);
     }
 
+    if (m_logLevelTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LogLevelType";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_logLevelType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_executionFileTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExecutionFileType";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_executionFileType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_executionJobIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExecutionJobId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_executionJobId.c_str(), allocator).Move(), allocator);
+    }
+
     if (m_brokerIpHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -94,6 +128,69 @@ string DescribeInstanceLogDetailRequest::ToJsonString() const
         string key = "LineCount";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_lineCount, allocator);
+    }
+
+    if (m_extInfoHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ExtInfo";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_extInfo.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_requestFromSourceHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "RequestFromSource";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_requestFromSource.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_instanceLifeDetailDtoListHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "InstanceLifeDetailDtoList";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_instanceLifeDetailDtoList.begin(); itr != m_instanceLifeDetailDtoList.end(); ++itr, ++i)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(d[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_currentLifeRoundHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "CurrentLifeRound";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_currentLifeRound, allocator);
+    }
+
+    if (m_maxLifeRoundHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MaxLifeRound";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_maxLifeRound, allocator);
+    }
+
+    if (m_triesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Tries";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_tries, allocator);
+    }
+
+    if (m_dynamicHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "Dynamic";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_dynamic, allocator);
     }
 
 
@@ -150,6 +247,54 @@ void DescribeInstanceLogDetailRequest::SetCurRunDate(const string& _curRunDate)
 bool DescribeInstanceLogDetailRequest::CurRunDateHasBeenSet() const
 {
     return m_curRunDateHasBeenSet;
+}
+
+string DescribeInstanceLogDetailRequest::GetLogLevelType() const
+{
+    return m_logLevelType;
+}
+
+void DescribeInstanceLogDetailRequest::SetLogLevelType(const string& _logLevelType)
+{
+    m_logLevelType = _logLevelType;
+    m_logLevelTypeHasBeenSet = true;
+}
+
+bool DescribeInstanceLogDetailRequest::LogLevelTypeHasBeenSet() const
+{
+    return m_logLevelTypeHasBeenSet;
+}
+
+string DescribeInstanceLogDetailRequest::GetExecutionFileType() const
+{
+    return m_executionFileType;
+}
+
+void DescribeInstanceLogDetailRequest::SetExecutionFileType(const string& _executionFileType)
+{
+    m_executionFileType = _executionFileType;
+    m_executionFileTypeHasBeenSet = true;
+}
+
+bool DescribeInstanceLogDetailRequest::ExecutionFileTypeHasBeenSet() const
+{
+    return m_executionFileTypeHasBeenSet;
+}
+
+string DescribeInstanceLogDetailRequest::GetExecutionJobId() const
+{
+    return m_executionJobId;
+}
+
+void DescribeInstanceLogDetailRequest::SetExecutionJobId(const string& _executionJobId)
+{
+    m_executionJobId = _executionJobId;
+    m_executionJobIdHasBeenSet = true;
+}
+
+bool DescribeInstanceLogDetailRequest::ExecutionJobIdHasBeenSet() const
+{
+    return m_executionJobIdHasBeenSet;
 }
 
 string DescribeInstanceLogDetailRequest::GetBrokerIp() const
@@ -214,6 +359,118 @@ void DescribeInstanceLogDetailRequest::SetLineCount(const int64_t& _lineCount)
 bool DescribeInstanceLogDetailRequest::LineCountHasBeenSet() const
 {
     return m_lineCountHasBeenSet;
+}
+
+string DescribeInstanceLogDetailRequest::GetExtInfo() const
+{
+    return m_extInfo;
+}
+
+void DescribeInstanceLogDetailRequest::SetExtInfo(const string& _extInfo)
+{
+    m_extInfo = _extInfo;
+    m_extInfoHasBeenSet = true;
+}
+
+bool DescribeInstanceLogDetailRequest::ExtInfoHasBeenSet() const
+{
+    return m_extInfoHasBeenSet;
+}
+
+string DescribeInstanceLogDetailRequest::GetRequestFromSource() const
+{
+    return m_requestFromSource;
+}
+
+void DescribeInstanceLogDetailRequest::SetRequestFromSource(const string& _requestFromSource)
+{
+    m_requestFromSource = _requestFromSource;
+    m_requestFromSourceHasBeenSet = true;
+}
+
+bool DescribeInstanceLogDetailRequest::RequestFromSourceHasBeenSet() const
+{
+    return m_requestFromSourceHasBeenSet;
+}
+
+vector<InstanceLifeDetailDto> DescribeInstanceLogDetailRequest::GetInstanceLifeDetailDtoList() const
+{
+    return m_instanceLifeDetailDtoList;
+}
+
+void DescribeInstanceLogDetailRequest::SetInstanceLifeDetailDtoList(const vector<InstanceLifeDetailDto>& _instanceLifeDetailDtoList)
+{
+    m_instanceLifeDetailDtoList = _instanceLifeDetailDtoList;
+    m_instanceLifeDetailDtoListHasBeenSet = true;
+}
+
+bool DescribeInstanceLogDetailRequest::InstanceLifeDetailDtoListHasBeenSet() const
+{
+    return m_instanceLifeDetailDtoListHasBeenSet;
+}
+
+int64_t DescribeInstanceLogDetailRequest::GetCurrentLifeRound() const
+{
+    return m_currentLifeRound;
+}
+
+void DescribeInstanceLogDetailRequest::SetCurrentLifeRound(const int64_t& _currentLifeRound)
+{
+    m_currentLifeRound = _currentLifeRound;
+    m_currentLifeRoundHasBeenSet = true;
+}
+
+bool DescribeInstanceLogDetailRequest::CurrentLifeRoundHasBeenSet() const
+{
+    return m_currentLifeRoundHasBeenSet;
+}
+
+int64_t DescribeInstanceLogDetailRequest::GetMaxLifeRound() const
+{
+    return m_maxLifeRound;
+}
+
+void DescribeInstanceLogDetailRequest::SetMaxLifeRound(const int64_t& _maxLifeRound)
+{
+    m_maxLifeRound = _maxLifeRound;
+    m_maxLifeRoundHasBeenSet = true;
+}
+
+bool DescribeInstanceLogDetailRequest::MaxLifeRoundHasBeenSet() const
+{
+    return m_maxLifeRoundHasBeenSet;
+}
+
+int64_t DescribeInstanceLogDetailRequest::GetTries() const
+{
+    return m_tries;
+}
+
+void DescribeInstanceLogDetailRequest::SetTries(const int64_t& _tries)
+{
+    m_tries = _tries;
+    m_triesHasBeenSet = true;
+}
+
+bool DescribeInstanceLogDetailRequest::TriesHasBeenSet() const
+{
+    return m_triesHasBeenSet;
+}
+
+bool DescribeInstanceLogDetailRequest::GetDynamic() const
+{
+    return m_dynamic;
+}
+
+void DescribeInstanceLogDetailRequest::SetDynamic(const bool& _dynamic)
+{
+    m_dynamic = _dynamic;
+    m_dynamicHasBeenSet = true;
+}
+
+bool DescribeInstanceLogDetailRequest::DynamicHasBeenSet() const
+{
+    return m_dynamicHasBeenSet;
 }
 
 

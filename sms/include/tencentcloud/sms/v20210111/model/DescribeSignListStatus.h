@@ -176,6 +176,109 @@ namespace TencentCloud
                      */
                     bool CreateTimeHasBeenSet() const;
 
+                    /**
+                     * 获取Qualification ID for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+                     * @return QualificationId Qualification ID for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+                     * 
+                     */
+                    uint64_t GetQualificationId() const;
+
+                    /**
+                     * 设置Qualification ID for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+                     * @param _qualificationId Qualification ID for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+                     * 
+                     */
+                    void SetQualificationId(const uint64_t& _qualificationId);
+
+                    /**
+                     * 判断参数 QualificationId 是否已赋值
+                     * @return QualificationId 是否已赋值
+                     * 
+                     */
+                    bool QualificationIdHasBeenSet() const;
+
+                    /**
+                     * 获取Qualification name for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is an empty string.
+                     * @return QualificationName Qualification name for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is an empty string.
+                     * 
+                     */
+                    std::string GetQualificationName() const;
+
+                    /**
+                     * 设置Qualification name for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is an empty string.
+                     * @param _qualificationName Qualification name for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is an empty string.
+                     * 
+                     */
+                    void SetQualificationName(const std::string& _qualificationName);
+
+                    /**
+                     * 判断参数 QualificationName 是否已赋值
+                     * @return QualificationName 是否已赋值
+                     * 
+                     */
+                    bool QualificationNameHasBeenSet() const;
+
+                    /**
+                     * 获取Qualification status for Mainland China SMS. Valid values:
+0: under review;
+1: approved;
+2: rejected;
+3: pending resubmission after supplementation;
+4: under review after modification;
+5: rejected after modification.
+This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+                     * @return QualificationStatusCode Qualification status for Mainland China SMS. Valid values:
+0: under review;
+1: approved;
+2: rejected;
+3: pending resubmission after supplementation;
+4: under review after modification;
+5: rejected after modification.
+This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+                     * 
+                     */
+                    int64_t GetQualificationStatusCode() const;
+
+                    /**
+                     * 设置Qualification status for Mainland China SMS. Valid values:
+0: under review;
+1: approved;
+2: rejected;
+3: pending resubmission after supplementation;
+4: under review after modification;
+5: rejected after modification.
+This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+                     * @param _qualificationStatusCode Qualification status for Mainland China SMS. Valid values:
+0: under review;
+1: approved;
+2: rejected;
+3: pending resubmission after supplementation;
+4: under review after modification;
+5: rejected after modification.
+This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+                     * 
+                     */
+                    void SetQualificationStatusCode(const int64_t& _qualificationStatusCode);
+
+                    /**
+                     * 判断参数 QualificationStatusCode 是否已赋值
+                     * @return QualificationStatusCode 是否已赋值
+                     * 
+                     */
+                    bool QualificationStatusCodeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -214,6 +317,34 @@ namespace TencentCloud
                      */
                     uint64_t m_createTime;
                     bool m_createTimeHasBeenSet;
+
+                    /**
+                     * Qualification ID for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+                     */
+                    uint64_t m_qualificationId;
+                    bool m_qualificationIdHasBeenSet;
+
+                    /**
+                     * Qualification name for Mainland China SMS. This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is an empty string.
+                     */
+                    std::string m_qualificationName;
+                    bool m_qualificationNameHasBeenSet;
+
+                    /**
+                     * Qualification status for Mainland China SMS. Valid values:
+0: under review;
+1: approved;
+2: rejected;
+3: pending resubmission after supplementation;
+4: under review after modification;
+5: rejected after modification.
+This field is not currently supported by this API and can be ignored.
+Note: Not applicable to Global SMS. The default value is 0.
+                     */
+                    int64_t m_qualificationStatusCode;
+                    bool m_qualificationStatusCodeHasBeenSet;
 
                 };
             }

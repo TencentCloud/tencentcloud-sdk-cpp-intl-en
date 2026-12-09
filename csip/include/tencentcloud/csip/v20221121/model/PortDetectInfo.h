@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Host address (ip or domain name)
-                     * @return Host Host address (ip or domain name)
+                     * 获取<p>Host address (ip or domain name)</p>
+                     * @return Host <p>Host address (ip or domain name)</p>
                      * 
                      */
                     std::string GetHost() const;
 
                     /**
-                     * 设置Host address (ip or domain name)
-                     * @param _host Host address (ip or domain name)
+                     * 设置<p>Host address (ip or domain name)</p>
+                     * @param _host <p>Host address (ip or domain name)</p>
                      * 
                      */
                     void SetHost(const std::string& _host);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool HostHasBeenSet() const;
 
                     /**
-                     * 获取Port.
-                     * @return Port Port.
+                     * 获取<p>Port</p>
+                     * @return Port <p>Port</p>
                      * 
                      */
                     uint64_t GetPort() const;
 
                     /**
-                     * 设置Port.
-                     * @param _port Port.
+                     * 设置<p>Port</p>
+                     * @param _port <p>Port</p>
                      * 
                      */
                     void SetPort(const uint64_t& _port);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool PortHasBeenSet() const;
 
                     /**
-                     * 获取Protocol
-                     * @return Protocol Protocol
+                     * 获取<p>Protocol.</p>
+                     * @return Protocol <p>Protocol.</p>
                      * 
                      */
                     std::string GetProtocol() const;
 
                     /**
-                     * 设置Protocol
-                     * @param _protocol Protocol
+                     * 设置<p>Protocol.</p>
+                     * @param _protocol <p>Protocol.</p>
                      * 
                      */
                     void SetProtocol(const std::string& _protocol);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool ProtocolHasBeenSet() const;
 
                     /**
-                     * 获取Status.
-                     * @return Status Status.
+                     * 获取<p>Status.</p><p>Valid values:</p><ul><li>open: Open</li><li>acl: Restricted access</li><li>close: Inaccessible</li></ul>
+                     * @return Status <p>Status.</p><p>Valid values:</p><ul><li>open: Open</li><li>acl: Restricted access</li><li>close: Inaccessible</li></ul>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置Status.
-                     * @param _status Status.
+                     * 设置<p>Status.</p><p>Valid values:</p><ul><li>open: Open</li><li>acl: Restricted access</li><li>close: Inaccessible</li></ul>
+                     * @param _status <p>Status.</p><p>Valid values:</p><ul><li>open: Open</li><li>acl: Restricted access</li><li>close: Inaccessible</li></ul>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取Last discovery time
-                     * @return UpdateTime Last discovery time
+                     * 获取<p>Last discovery time</p>
+                     * @return UpdateTime <p>Last discovery time</p>
                      * 
                      */
                     std::string GetUpdateTime() const;
 
                     /**
-                     * 设置Last discovery time
-                     * @param _updateTime Last discovery time
+                     * 设置<p>Last discovery time</p>
+                     * @param _updateTime <p>Last discovery time</p>
                      * 
                      */
                     void SetUpdateTime(const std::string& _updateTime);
@@ -154,31 +154,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Host address (ip or domain name)
+                     * <p>Host address (ip or domain name)</p>
                      */
                     std::string m_host;
                     bool m_hostHasBeenSet;
 
                     /**
-                     * Port.
+                     * <p>Port</p>
                      */
                     uint64_t m_port;
                     bool m_portHasBeenSet;
 
                     /**
-                     * Protocol
+                     * <p>Protocol.</p>
                      */
                     std::string m_protocol;
                     bool m_protocolHasBeenSet;
 
                     /**
-                     * Status.
+                     * <p>Status.</p><p>Valid values:</p><ul><li>open: Open</li><li>acl: Restricted access</li><li>close: Inaccessible</li></ul>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * Last discovery time
+                     * <p>Last discovery time</p>
                      */
                     std::string m_updateTime;
                     bool m_updateTimeHasBeenSet;

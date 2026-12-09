@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Information returned by tag update operation
-                     * @return Message Information returned by tag update operation
+                     * 获取<p>Return information of the tag update operation.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
+                     * @return Message <p>Return information of the tag update operation.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
                      * 
                      */
                     std::string GetMessage() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Information returned by tag update operation
+                     * <p>Return information of the tag update operation.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
                      */
                     std::string m_message;
                     bool m_messageHasBeenSet;

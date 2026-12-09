@@ -47,8 +47,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Number of risks from the asset perspective
-                     * @return TotalCount Number of risks from the asset perspective
+                     * 获取<p>Number of risks from the asset perspective.</p>
+                     * @return TotalCount <p>Number of risks from the asset perspective.</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -61,8 +61,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取Risk list from the asset perspective
-                     * @return AssetRiskList Risk list from the asset perspective
+                     * 获取<p>List of risks from the asset perspective.</p>
+                     * @return AssetRiskList <p>List of risks from the asset perspective.</p>
                      * 
                      */
                     std::vector<AssetRiskItem> GetAssetRiskList() const;
@@ -75,8 +75,8 @@ namespace TencentCloud
                     bool AssetRiskListHasBeenSet() const;
 
                     /**
-                     * 获取Collection of MLPS standard names
-                     * @return StandardNameList Collection of MLPS standard names
+                     * 获取<p>Set of MLPS compliance standard names.</p>
+                     * @return StandardNameList <p>Set of MLPS compliance standard names.</p>
                      * 
                      */
                     std::vector<StandardItem> GetStandardNameList() const;
@@ -89,8 +89,8 @@ namespace TencentCloud
                     bool StandardNameListHasBeenSet() const;
 
                     /**
-                     * 获取Asset type collection
-                     * @return AssetTypeList Asset type collection
+                     * 获取<p>Set of asset types.</p>
+                     * @return AssetTypeList <p>Set of asset types.</p>
                      * 
                      */
                     std::vector<AttributeOptionSet> GetAssetTypeList() const;
@@ -105,25 +105,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Number of risks from the asset perspective
+                     * <p>Number of risks from the asset perspective.</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * Risk list from the asset perspective
+                     * <p>List of risks from the asset perspective.</p>
                      */
                     std::vector<AssetRiskItem> m_assetRiskList;
                     bool m_assetRiskListHasBeenSet;
 
                     /**
-                     * Collection of MLPS standard names
+                     * <p>Set of MLPS compliance standard names.</p>
                      */
                     std::vector<StandardItem> m_standardNameList;
                     bool m_standardNameListHasBeenSet;
 
                     /**
-                     * Asset type collection
+                     * <p>Set of asset types.</p>
                      */
                     std::vector<AttributeOptionSet> m_assetTypeList;
                     bool m_assetTypeListHasBeenSet;
