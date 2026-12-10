@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Operation result
-                     * @return Data Operation result
+                     * 获取Operation result.
+                     * @return Data Operation result.
                      * 
                      */
                     DeleteCatalogRsp GetData() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Operation result
+                     * Operation result.
                      */
                     DeleteCatalogRsp m_data;
                     bool m_dataHasBeenSet;

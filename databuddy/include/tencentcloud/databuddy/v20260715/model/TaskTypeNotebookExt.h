@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * (This object is abandoned in TaskType. Use TaskType.TaskTypePropertyList instead.) Notebook task extension
+                * (This object is deprecated in TaskType. Use TaskType.TaskTypePropertyList instead.) Notebook type task extension
                 */
                 class TaskTypeNotebookExt : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>SCRIPT SOURCE. Value: SCRIPT_SOURCE_LOCAL (LOCAL) / SCRIPT_SOURCE_GIT (GIT repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (cloud object storage) /<br>SCRIPT_SOURCE_WORKSPACE (WORKSPACE)</p>
-                     * @return Source <p>SCRIPT SOURCE. Value: SCRIPT_SOURCE_LOCAL (LOCAL) / SCRIPT_SOURCE_GIT (GIT repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (cloud object storage) /<br>SCRIPT_SOURCE_WORKSPACE (WORKSPACE)</p>
+                     * 获取<p>Script source. Valid values: SCRIPT_SOURCE_LOCAL (local) / SCRIPT_SOURCE_GIT (Git repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (COS object storage) /<br>SCRIPT_SOURCE_WORKSPACE (workspace)</p>
+                     * @return Source <p>Script source. Valid values: SCRIPT_SOURCE_LOCAL (local) / SCRIPT_SOURCE_GIT (Git repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (COS object storage) /<br>SCRIPT_SOURCE_WORKSPACE (workspace)</p>
                      * @deprecated
                      */
                     std::string GetSource() const;
 
                     /**
-                     * 设置<p>SCRIPT SOURCE. Value: SCRIPT_SOURCE_LOCAL (LOCAL) / SCRIPT_SOURCE_GIT (GIT repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (cloud object storage) /<br>SCRIPT_SOURCE_WORKSPACE (WORKSPACE)</p>
-                     * @param _source <p>SCRIPT SOURCE. Value: SCRIPT_SOURCE_LOCAL (LOCAL) / SCRIPT_SOURCE_GIT (GIT repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (cloud object storage) /<br>SCRIPT_SOURCE_WORKSPACE (WORKSPACE)</p>
+                     * 设置<p>Script source. Valid values: SCRIPT_SOURCE_LOCAL (local) / SCRIPT_SOURCE_GIT (Git repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (COS object storage) /<br>SCRIPT_SOURCE_WORKSPACE (workspace)</p>
+                     * @param _source <p>Script source. Valid values: SCRIPT_SOURCE_LOCAL (local) / SCRIPT_SOURCE_GIT (Git repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (COS object storage) /<br>SCRIPT_SOURCE_WORKSPACE (workspace)</p>
                      * @deprecated
                      */
                     void SetSource(const std::string& _source);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool SourceHasBeenSet() const;
 
                     /**
-                     * 获取<p>For frontend display usage, meaningless to the execution platform</p>
-                     * @return DisplayPath <p>For frontend display usage, meaningless to the execution platform</p>
+                     * 获取<p>Used for frontend display only and has no meaning for the execution platform.</p>
+                     * @return DisplayPath <p>Used for frontend display only and has no meaning for the execution platform.</p>
                      * @deprecated
                      */
                     std::string GetDisplayPath() const;
 
                     /**
-                     * 设置<p>For frontend display usage, meaningless to the execution platform</p>
-                     * @param _displayPath <p>For frontend display usage, meaningless to the execution platform</p>
+                     * 设置<p>Used for frontend display only and has no meaning for the execution platform.</p>
+                     * @param _displayPath <p>Used for frontend display only and has no meaning for the execution platform.</p>
                      * @deprecated
                      */
                     void SetDisplayPath(const std::string& _displayPath);
@@ -133,13 +133,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>SCRIPT SOURCE. Value: SCRIPT_SOURCE_LOCAL (LOCAL) / SCRIPT_SOURCE_GIT (GIT repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (cloud object storage) /<br>SCRIPT_SOURCE_WORKSPACE (WORKSPACE)</p>
+                     * <p>Script source. Valid values: SCRIPT_SOURCE_LOCAL (local) / SCRIPT_SOURCE_GIT (Git repository) /<br>SCRIPT_SOURCE_CFS (CFS file system) / SCRIPT_SOURCE_COS (COS object storage) /<br>SCRIPT_SOURCE_WORKSPACE (workspace)</p>
                      */
                     std::string m_source;
                     bool m_sourceHasBeenSet;
 
                     /**
-                     * <p>For frontend display usage, meaningless to the execution platform</p>
+                     * <p>Used for frontend display only and has no meaning for the execution platform.</p>
                      */
                     std::string m_displayPath;
                     bool m_displayPathHasBeenSet;

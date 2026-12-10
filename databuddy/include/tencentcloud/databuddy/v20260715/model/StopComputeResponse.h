@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Terminate the computational resource and return the result.
-                     * @return Data Terminate the computational resource and return the result.
+                     * 获取Result of stopping the compute resource
+                     * @return Data Result of stopping the compute resource
                      * 
                      */
                     StopComputeRsp GetData() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Terminate the computational resource and return the result.
+                     * Result of stopping the compute resource
                      */
                     StopComputeRsp m_data;
                     bool m_dataHasBeenSet;

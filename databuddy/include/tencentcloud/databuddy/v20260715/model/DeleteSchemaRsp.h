@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * for deleting a Schema
+                * Response to Schema deletion
                 */
                 class DeleteSchemaRsp : public AbstractModel
                 {

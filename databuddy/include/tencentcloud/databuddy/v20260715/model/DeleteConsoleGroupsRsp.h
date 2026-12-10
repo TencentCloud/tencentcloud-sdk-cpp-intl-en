@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * to deletion of a console user group
+                * Response to deleting a console user group
                 */
                 class DeleteConsoleGroupsRsp : public AbstractModel
                 {

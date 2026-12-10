@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>List of user UINs, up to 100 at a time</p>
-                     * @return UserUins <p>List of user UINs, up to 100 at a time</p>
+                     * 获取<p>List of user UINs. A maximum of 100 UINs can be added at a time.</p>
+                     * @return UserUins <p>List of user UINs. A maximum of 100 UINs can be added at a time.</p>
                      * 
                      */
                     std::vector<std::string> GetUserUins() const;
 
                     /**
-                     * 设置<p>List of user UINs, up to 100 at a time</p>
-                     * @param _userUins <p>List of user UINs, up to 100 at a time</p>
+                     * 设置<p>List of user UINs. A maximum of 100 UINs can be added at a time.</p>
+                     * @param _userUins <p>List of user UINs. A maximum of 100 UINs can be added at a time.</p>
                      * 
                      */
                     void SetUserUins(const std::vector<std::string>& _userUins);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool UserUinsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Role ID list</p><p>Enumeration values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul>
-                     * @return RoleIds <p>Role ID list</p><p>Enumeration values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul>
+                     * 获取<p>List of role IDs.</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>It can be obtained through the ListConsoleRoles API.</p>
+                     * @return RoleIds <p>List of role IDs.</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>It can be obtained through the ListConsoleRoles API.</p>
                      * 
                      */
                     std::vector<std::string> GetRoleIds() const;
 
                     /**
-                     * 设置<p>Role ID list</p><p>Enumeration values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul>
-                     * @param _roleIds <p>Role ID list</p><p>Enumeration values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul>
+                     * 设置<p>List of role IDs.</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>It can be obtained through the ListConsoleRoles API.</p>
+                     * @param _roleIds <p>List of role IDs.</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>It can be obtained through the ListConsoleRoles API.</p>
                      * 
                      */
                     void SetRoleIds(const std::vector<std::string>& _roleIds);
@@ -87,13 +87,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>List of user UINs, up to 100 at a time</p>
+                     * <p>List of user UINs. A maximum of 100 UINs can be added at a time.</p>
                      */
                     std::vector<std::string> m_userUins;
                     bool m_userUinsHasBeenSet;
 
                     /**
-                     * <p>Role ID list</p><p>Enumeration values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul>
+                     * <p>List of role IDs.</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>It can be obtained through the ListConsoleRoles API.</p>
                      */
                     std::vector<std::string> m_roleIds;
                     bool m_roleIdsHasBeenSet;

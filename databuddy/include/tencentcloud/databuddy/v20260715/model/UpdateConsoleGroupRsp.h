@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * of modifying a console user group
+                * Response to modifying a console user group
                 */
                 class UpdateConsoleGroupRsp : public AbstractModel
                 {

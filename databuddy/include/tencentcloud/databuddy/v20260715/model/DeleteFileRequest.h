@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool WorkspaceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile APIs</p>
-                     * @return FileId <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile APIs</p>
+                     * 获取<p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile API</p>
+                     * @return FileId <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile API</p>
                      * 
                      */
                     std::string GetFileId() const;
 
                     /**
-                     * 设置<p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile APIs</p>
-                     * @param _fileId <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile APIs</p>
+                     * 设置<p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile API</p>
+                     * @param _fileId <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile API</p>
                      * 
                      */
                     void SetFileId(const std::string& _fileId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool FileIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
-                     * @return FileType <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+                     * 获取<p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
+                     * @return FileType <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
                      * 
                      */
                     std::string GetFileType() const;
 
                     /**
-                     * 设置<p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
-                     * @param _fileType <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+                     * 设置<p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
+                     * @param _fileType <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
                      * 
                      */
                     void SetFileType(const std::string& _fileType);
@@ -114,13 +114,13 @@ namespace TencentCloud
                     bool m_workspaceIdHasBeenSet;
 
                     /**
-                     * <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile APIs</p>
+                     * <p>File ID. Source: FileId returned by the CreateFile / ListFiles / GetFile API</p>
                      */
                     std::string m_fileId;
                     bool m_fileIdHasBeenSet;
 
                     /**
-                     * <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+                     * <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
                      */
                     std::string m_fileType;
                     bool m_fileTypeHasBeenSet;

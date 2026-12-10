@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Data catalog name.</p>
-                     * @return CatalogName <p>Data catalog name.</p>
+                     * 获取<p>Catalog name.</p>
+                     * @return CatalogName <p>Catalog name.</p>
                      * 
                      */
                     std::string GetCatalogName() const;
 
                     /**
-                     * 设置<p>Data catalog name.</p>
-                     * @param _catalogName <p>Data catalog name.</p>
+                     * 设置<p>Catalog name.</p>
+                     * @param _catalogName <p>Catalog name.</p>
                      * 
                      */
                     void SetCatalogName(const std::string& _catalogName);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool WorkspaceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Data directory id</p>
-                     * @return CatalogId <p>Data directory id</p>
+                     * 获取<p>Catalog id.</p>
+                     * @return CatalogId <p>Catalog id.</p>
                      * 
                      */
                     std::string GetCatalogId() const;
 
                     /**
-                     * 设置<p>Data directory id</p>
-                     * @param _catalogId <p>Data directory id</p>
+                     * 设置<p>Catalog id.</p>
+                     * @param _catalogId <p>Catalog id.</p>
                      * 
                      */
                     void SetCatalogId(const std::string& _catalogId);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool CatalogIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
-                     * @return FetchOption <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
+                     * 获取<p>Data retrieval options. Optional. Controls whether to return permission information and filter by permission.</p>
+                     * @return FetchOption <p>Data retrieval options. Optional. Controls whether to return permission information and filter by permission.</p>
                      * 
                      */
                     FetchOption GetFetchOption() const;
 
                     /**
-                     * 设置<p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
-                     * @param _fetchOption <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
+                     * 设置<p>Data retrieval options. Optional. Controls whether to return permission information and filter by permission.</p>
+                     * @param _fetchOption <p>Data retrieval options. Optional. Controls whether to return permission information and filter by permission.</p>
                      * 
                      */
                     void SetFetchOption(const FetchOption& _fetchOption);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool FetchOptionHasBeenSet() const;
 
                     /**
-                     * 获取<p>Data source connection ID, selectable (additional field in fusion edition). Non-empty → use the analytical path; empty/default → use the professional edition TcLake path</p>
-                     * @return ConnectionId <p>Data source connection ID, selectable (additional field in fusion edition). Non-empty → use the analytical path; empty/default → use the professional edition TcLake path</p>
+                     * 获取<p>Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used. If empty or default, the professional edition TcLake path is used.</p>
+                     * @return ConnectionId <p>Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used. If empty or default, the professional edition TcLake path is used.</p>
                      * 
                      */
                     std::string GetConnectionId() const;
 
                     /**
-                     * 设置<p>Data source connection ID, selectable (additional field in fusion edition). Non-empty → use the analytical path; empty/default → use the professional edition TcLake path</p>
-                     * @param _connectionId <p>Data source connection ID, selectable (additional field in fusion edition). Non-empty → use the analytical path; empty/default → use the professional edition TcLake path</p>
+                     * 设置<p>Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used. If empty or default, the professional edition TcLake path is used.</p>
+                     * @param _connectionId <p>Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used. If empty or default, the professional edition TcLake path is used.</p>
                      * 
                      */
                     void SetConnectionId(const std::string& _connectionId);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool ConnectionIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Data Catalog source, selectable (additional field for Setats fusion). Value: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / Setats (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deem as CONNECTION) > default METALAKE; ConnectionId will be ignored when CatalogSource is non-empty.</p>
-                     * @return CatalogSource <p>Data Catalog source, selectable (additional field for Setats fusion). Value: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / Setats (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deem as CONNECTION) > default METALAKE; ConnectionId will be ignored when CatalogSource is non-empty.</p>
+                     * 获取<p>Catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake), CONNECTION (analysis edition Linked Catalog), and SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource &gt; non-empty ConnectionId (treated as CONNECTION) &gt; default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.</p>
+                     * @return CatalogSource <p>Catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake), CONNECTION (analysis edition Linked Catalog), and SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource &gt; non-empty ConnectionId (treated as CONNECTION) &gt; default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.</p>
                      * 
                      */
                     std::string GetCatalogSource() const;
 
                     /**
-                     * 设置<p>Data Catalog source, selectable (additional field for Setats fusion). Value: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / Setats (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deem as CONNECTION) > default METALAKE; ConnectionId will be ignored when CatalogSource is non-empty.</p>
-                     * @param _catalogSource <p>Data Catalog source, selectable (additional field for Setats fusion). Value: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / Setats (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deem as CONNECTION) > default METALAKE; ConnectionId will be ignored when CatalogSource is non-empty.</p>
+                     * 设置<p>Catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake), CONNECTION (analysis edition Linked Catalog), and SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource &gt; non-empty ConnectionId (treated as CONNECTION) &gt; default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.</p>
+                     * @param _catalogSource <p>Catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake), CONNECTION (analysis edition Linked Catalog), and SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource &gt; non-empty ConnectionId (treated as CONNECTION) &gt; default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.</p>
                      * 
                      */
                     void SetCatalogSource(const std::string& _catalogSource);
@@ -172,7 +172,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Data catalog name.</p>
+                     * <p>Catalog name.</p>
                      */
                     std::string m_catalogName;
                     bool m_catalogNameHasBeenSet;
@@ -184,25 +184,25 @@ namespace TencentCloud
                     bool m_workspaceIdHasBeenSet;
 
                     /**
-                     * <p>Data directory id</p>
+                     * <p>Catalog id.</p>
                      */
                     std::string m_catalogId;
                     bool m_catalogIdHasBeenSet;
 
                     /**
-                     * <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
+                     * <p>Data retrieval options. Optional. Controls whether to return permission information and filter by permission.</p>
                      */
                     FetchOption m_fetchOption;
                     bool m_fetchOptionHasBeenSet;
 
                     /**
-                     * <p>Data source connection ID, selectable (additional field in fusion edition). Non-empty → use the analytical path; empty/default → use the professional edition TcLake path</p>
+                     * <p>Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used. If empty or default, the professional edition TcLake path is used.</p>
                      */
                     std::string m_connectionId;
                     bool m_connectionIdHasBeenSet;
 
                     /**
-                     * <p>Data Catalog source, selectable (additional field for Setats fusion). Value: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / Setats (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deem as CONNECTION) > default METALAKE; ConnectionId will be ignored when CatalogSource is non-empty.</p>
+                     * <p>Catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake), CONNECTION (analysis edition Linked Catalog), and SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource &gt; non-empty ConnectionId (treated as CONNECTION) &gt; default METALAKE. If CatalogSource is not empty, ConnectionId will be ignored.</p>
                      */
                     std::string m_catalogSource;
                     bool m_catalogSourceHasBeenSet;

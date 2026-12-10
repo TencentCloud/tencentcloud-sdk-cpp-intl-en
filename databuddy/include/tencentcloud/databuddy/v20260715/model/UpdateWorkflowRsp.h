@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Update status. `true` indicates success.
-                     * @return Status Update status. `true` indicates success.
+                     * 获取Update status. true indicates success.
+                     * @return Status Update status. true indicates success.
                      * 
                      */
                     bool GetStatus() const;
 
                     /**
-                     * 设置Update status. `true` indicates success.
-                     * @param _status Update status. `true` indicates success.
+                     * 设置Update status. true indicates success.
+                     * @param _status Update status. true indicates success.
                      * 
                      */
                     void SetStatus(const bool& _status);
@@ -70,7 +70,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Update status. `true` indicates success.
+                     * Update status. true indicates success.
                      */
                     bool m_status;
                     bool m_statusHasBeenSet;

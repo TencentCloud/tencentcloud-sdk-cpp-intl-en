@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Start up the computational resource and return the result.
+                * Start compute resource response result
                 */
                 class StartComputeRsp : public AbstractModel
                 {

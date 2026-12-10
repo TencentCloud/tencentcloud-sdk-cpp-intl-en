@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>ID of the successfully created workspace</p>
-                     * @return Data <p>ID of the successfully created workspace</p>
+                     * 获取<p>ID of the successfully created workspace.</p>
+                     * @return Data <p>ID of the successfully created workspace.</p>
                      * 
                      */
                     CreateWorkspaceRsp GetData() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>ID of the successfully created workspace</p>
+                     * <p>ID of the successfully created workspace.</p>
                      */
                     CreateWorkspaceRsp m_data;
                     bool m_dataHasBeenSet;

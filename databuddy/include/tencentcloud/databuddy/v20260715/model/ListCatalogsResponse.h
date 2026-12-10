@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Operation result</p>
-                     * @return Data <p>Operation result</p>
+                     * 获取<p>Operation result.</p>
+                     * @return Data <p>Operation result.</p>
                      * 
                      */
                     ListCatalogsRsp GetData() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Operation result</p>
+                     * <p>Operation result.</p>
                      */
                     ListCatalogsRsp m_data;
                     bool m_dataHasBeenSet;

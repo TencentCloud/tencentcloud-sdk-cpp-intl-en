@@ -43,36 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Computational resource ID
-                     * @return ResourceId Computational resource ID
-                     * 
-                     */
-                    std::string GetResourceId() const;
-
-                    /**
-                     * 设置Computational resource ID
-                     * @param _resourceId Computational resource ID
-                     * 
-                     */
-                    void SetResourceId(const std::string& _resourceId);
-
-                    /**
-                     * 判断参数 ResourceId 是否已赋值
-                     * @return ResourceId 是否已赋值
-                     * 
-                     */
-                    bool ResourceIdHasBeenSet() const;
-
-                    /**
-                     * 获取Workspace ID
-                     * @return WorkspaceId Workspace ID
+                     * 获取<p>Workspace ID.</p>
+                     * @return WorkspaceId <p>Workspace ID.</p>
                      * 
                      */
                     std::string GetWorkspaceId() const;
 
                     /**
-                     * 设置Workspace ID
-                     * @param _workspaceId Workspace ID
+                     * 设置<p>Workspace ID.</p>
+                     * @param _workspaceId <p>Workspace ID.</p>
                      * 
                      */
                     void SetWorkspaceId(const std::string& _workspaceId);
@@ -84,19 +63,40 @@ namespace TencentCloud
                      */
                     bool WorkspaceIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Compute resource ID, which can be obtained through the ListComputes API (response field Items[].BasicInfo.ResourceId). This parameter replaces the deprecated ResourceId. During the transition period, at least one of ComputeResourceId and ResourceId must be passed. If both are passed, they must be consistent.</p>
+                     * @return ComputeResourceId <p>Compute resource ID, which can be obtained through the ListComputes API (response field Items[].BasicInfo.ResourceId). This parameter replaces the deprecated ResourceId. During the transition period, at least one of ComputeResourceId and ResourceId must be passed. If both are passed, they must be consistent.</p>
+                     * 
+                     */
+                    std::string GetComputeResourceId() const;
+
+                    /**
+                     * 设置<p>Compute resource ID, which can be obtained through the ListComputes API (response field Items[].BasicInfo.ResourceId). This parameter replaces the deprecated ResourceId. During the transition period, at least one of ComputeResourceId and ResourceId must be passed. If both are passed, they must be consistent.</p>
+                     * @param _computeResourceId <p>Compute resource ID, which can be obtained through the ListComputes API (response field Items[].BasicInfo.ResourceId). This parameter replaces the deprecated ResourceId. During the transition period, at least one of ComputeResourceId and ResourceId must be passed. If both are passed, they must be consistent.</p>
+                     * 
+                     */
+                    void SetComputeResourceId(const std::string& _computeResourceId);
+
+                    /**
+                     * 判断参数 ComputeResourceId 是否已赋值
+                     * @return ComputeResourceId 是否已赋值
+                     * 
+                     */
+                    bool ComputeResourceIdHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Computational resource ID
-                     */
-                    std::string m_resourceId;
-                    bool m_resourceIdHasBeenSet;
-
-                    /**
-                     * Workspace ID
+                     * <p>Workspace ID.</p>
                      */
                     std::string m_workspaceId;
                     bool m_workspaceIdHasBeenSet;
+
+                    /**
+                     * <p>Compute resource ID, which can be obtained through the ListComputes API (response field Items[].BasicInfo.ResourceId). This parameter replaces the deprecated ResourceId. During the transition period, at least one of ComputeResourceId and ResourceId must be passed. If both are passed, they must be consistent.</p>
+                     */
+                    std::string m_computeResourceId;
+                    bool m_computeResourceIdHasBeenSet;
 
                 };
             }

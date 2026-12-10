@@ -69,6 +69,27 @@ namespace TencentCloud
                     bool CallCountHasBeenSet() const;
 
                     /**
+                     * 获取<p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
+                     * @return ConsumptionPU <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
+                     * 
+                     */
+                    double GetConsumptionPU() const;
+
+                    /**
+                     * 设置<p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
+                     * @param _consumptionPU <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
+                     * 
+                     */
+                    void SetConsumptionPU(const double& _consumptionPU);
+
+                    /**
+                     * 判断参数 ConsumptionPU 是否已赋值
+                     * @return ConsumptionPU 是否已赋值
+                     * 
+                     */
+                    bool ConsumptionPUHasBeenSet() const;
+
+                    /**
                      * 获取<p>Whether it is the default knowledge base</p>
                      * @return IsDefaultKB <p>Whether it is the default knowledge base</p>
                      * 
@@ -111,15 +132,15 @@ namespace TencentCloud
                     bool ModelNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_* /cache_*), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
-                     * @return ResourceConsumptionList <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_* /cache_*), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
+                     * 获取<p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input, output, avg, cache), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
+                     * @return ResourceConsumptionList <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input, output, avg, cache), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
                      * 
                      */
                     std::vector<ResourceConsumption> GetResourceConsumptionList() const;
 
                     /**
-                     * 设置<p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_* /cache_*), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
-                     * @param _resourceConsumptionList <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_* /cache_*), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
+                     * 设置<p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input, output, avg, cache), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
+                     * @param _resourceConsumptionList <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input, output, avg, cache), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
                      * 
                      */
                     void SetResourceConsumptionList(const std::vector<ResourceConsumption>& _resourceConsumptionList);
@@ -131,27 +152,6 @@ namespace TencentCloud
                      */
                     bool ResourceConsumptionListHasBeenSet() const;
 
-                    /**
-                     * 获取<p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
-                     * @return ConsumptionPU <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
-                     * 
-                     */
-                    double GetConsumptionPU() const;
-
-                    /**
-                     * 设置<p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
-                     * @param _consumptionPU <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
-                     * 
-                     */
-                    void SetConsumptionPU(const double& _consumptionPU);
-
-                    /**
-                     * 判断参数 ConsumptionPU 是否已赋值
-                     * @return ConsumptionPU 是否已赋值
-                     * 
-                     */
-                    bool ConsumptionPUHasBeenSet() const;
-
                 private:
 
                     /**
@@ -159,6 +159,12 @@ namespace TencentCloud
                      */
                     double m_callCount;
                     bool m_callCountHasBeenSet;
+
+                    /**
+                     * <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
+                     */
+                    double m_consumptionPU;
+                    bool m_consumptionPUHasBeenSet;
 
                     /**
                      * <p>Whether it is the default knowledge base</p>
@@ -173,16 +179,10 @@ namespace TencentCloud
                     bool m_modelNameHasBeenSet;
 
                     /**
-                     * <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_* /cache_*), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
+                     * <p>MODEL domain consumption measurement list (authoritative field): lists each measurement category by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input, output, avg, cache), with an empty label indicating total_tokens; unit=PAGE_COUNT refers to the model's consumed page count</p>
                      */
                     std::vector<ResourceConsumption> m_resourceConsumptionList;
                     bool m_resourceConsumptionListHasBeenSet;
-
-                    /**
-                     * <p>Total model PU consumption (sum of PU consumption within the aggregate dimension)</p>
-                     */
-                    double m_consumptionPU;
-                    bool m_consumptionPUHasBeenSet;
 
                 };
             }

@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * to workspace modification
+                * Modify workspace response.
                 */
                 class UpdateWorkspaceRsp : public AbstractModel
                 {

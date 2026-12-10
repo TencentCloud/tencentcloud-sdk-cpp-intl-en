@@ -72,15 +72,15 @@ namespace TencentCloud
                     bool WorkspaceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow basic info. Required, where WorkflowName is required and unique within the workspace</p>
-                     * @return BaseInfo <p>Workflow basic info. Required, where WorkflowName is required and unique within the workspace</p>
+                     * 获取<p>Basic workflow information. Required. WorkflowName is required and must be unique within the workspace.</p>
+                     * @return BaseInfo <p>Basic workflow information. Required. WorkflowName is required and must be unique within the workspace.</p>
                      * 
                      */
                     WorkflowBaseInfo GetBaseInfo() const;
 
                     /**
-                     * 设置<p>Workflow basic info. Required, where WorkflowName is required and unique within the workspace</p>
-                     * @param _baseInfo <p>Workflow basic info. Required, where WorkflowName is required and unique within the workspace</p>
+                     * 设置<p>Basic workflow information. Required. WorkflowName is required and must be unique within the workspace.</p>
+                     * @param _baseInfo <p>Basic workflow information. Required. WorkflowName is required and must be unique within the workspace.</p>
                      * 
                      */
                     void SetBaseInfo(const WorkflowBaseInfo& _baseInfo);
@@ -114,15 +114,15 @@ namespace TencentCloud
                     bool TriggerHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow parameter list</p>
-                     * @return ParamList <p>Workflow parameter list</p>
+                     * 获取<p>Workflow parameter list.</p>
+                     * @return ParamList <p>Workflow parameter list.</p>
                      * 
                      */
                     std::vector<ParamInfo> GetParamList() const;
 
                     /**
-                     * 设置<p>Workflow parameter list</p>
-                     * @param _paramList <p>Workflow parameter list</p>
+                     * 设置<p>Workflow parameter list.</p>
+                     * @param _paramList <p>Workflow parameter list.</p>
                      * 
                      */
                     void SetParamList(const std::vector<ParamInfo>& _paramList);
@@ -156,15 +156,15 @@ namespace TencentCloud
                     bool LabelListHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow alert configuration.</p>
-                     * @return Alarm <p>Workflow alert configuration.</p>
+                     * 获取<p>Workflow alarm configuration.</p>
+                     * @return Alarm <p>Workflow alarm configuration.</p>
                      * 
                      */
                     AlarmBrief GetAlarm() const;
 
                     /**
-                     * 设置<p>Workflow alert configuration.</p>
-                     * @param _alarm <p>Workflow alert configuration.</p>
+                     * 设置<p>Workflow alarm configuration.</p>
+                     * @param _alarm <p>Workflow alarm configuration.</p>
                      * 
                      */
                     void SetAlarm(const AlarmBrief& _alarm);
@@ -177,15 +177,15 @@ namespace TencentCloud
                     bool AlarmHasBeenSet() const;
 
                     /**
-                     * 获取<p>Monitoring metrics configuration. If monitoring and alerting is selected in the alarm condition, this field is required.</p>
-                     * @return MonitorMetric <p>Monitoring metrics configuration. If monitoring and alerting is selected in the alarm condition, this field is required.</p>
+                     * 获取<p>Monitoring metric configuration. This field is required if monitoring alarm is selected in the alarm conditions.</p>
+                     * @return MonitorMetric <p>Monitoring metric configuration. This field is required if monitoring alarm is selected in the alarm conditions.</p>
                      * 
                      */
                     MonitorMetricBrief GetMonitorMetric() const;
 
                     /**
-                     * 设置<p>Monitoring metrics configuration. If monitoring and alerting is selected in the alarm condition, this field is required.</p>
-                     * @param _monitorMetric <p>Monitoring metrics configuration. If monitoring and alerting is selected in the alarm condition, this field is required.</p>
+                     * 设置<p>Monitoring metric configuration. This field is required if monitoring alarm is selected in the alarm conditions.</p>
+                     * @param _monitorMetric <p>Monitoring metric configuration. This field is required if monitoring alarm is selected in the alarm conditions.</p>
                      * 
                      */
                     void SetMonitorMetric(const MonitorMetricBrief& _monitorMetric);
@@ -198,15 +198,15 @@ namespace TencentCloud
                     bool MonitorMetricHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow advanced setting.</p>
-                     * @return AdvanceConfig <p>Workflow advanced setting.</p>
+                     * 获取<p>Advanced workflow settings.</p>
+                     * @return AdvanceConfig <p>Advanced workflow settings.</p>
                      * 
                      */
                     WorkflowAdvanceConfig GetAdvanceConfig() const;
 
                     /**
-                     * 设置<p>Workflow advanced setting.</p>
-                     * @param _advanceConfig <p>Workflow advanced setting.</p>
+                     * 设置<p>Advanced workflow settings.</p>
+                     * @param _advanceConfig <p>Advanced workflow settings.</p>
                      * 
                      */
                     void SetAdvanceConfig(const WorkflowAdvanceConfig& _advanceConfig);
@@ -219,15 +219,15 @@ namespace TencentCloud
                     bool AdvanceConfigHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow task list</p>
-                     * @return TaskList <p>Workflow task list</p>
+                     * 获取<p>Workflow task list.</p>
+                     * @return TaskList <p>Workflow task list.</p>
                      * 
                      */
                     std::vector<WorkflowTask> GetTaskList() const;
 
                     /**
-                     * 设置<p>Workflow task list</p>
-                     * @param _taskList <p>Workflow task list</p>
+                     * 设置<p>Workflow task list.</p>
+                     * @param _taskList <p>Workflow task list.</p>
                      * 
                      */
                     void SetTaskList(const std::vector<WorkflowTask>& _taskList);
@@ -240,15 +240,15 @@ namespace TencentCloud
                     bool TaskListHasBeenSet() const;
 
                     /**
-                     * 获取<p>BundleId, obtainable through the Bundle API</p>
-                     * @return BundleId <p>BundleId, obtainable through the Bundle API</p>
+                     * 获取<p>BundleId, which can be obtained through Bundle-related APIs.</p>
+                     * @return BundleId <p>BundleId, which can be obtained through Bundle-related APIs.</p>
                      * 
                      */
                     std::string GetBundleId() const;
 
                     /**
-                     * 设置<p>BundleId, obtainable through the Bundle API</p>
-                     * @param _bundleId <p>BundleId, obtainable through the Bundle API</p>
+                     * 设置<p>BundleId, which can be obtained through Bundle-related APIs.</p>
+                     * @param _bundleId <p>BundleId, which can be obtained through Bundle-related APIs.</p>
                      * 
                      */
                     void SetBundleId(const std::string& _bundleId);
@@ -261,15 +261,15 @@ namespace TencentCloud
                     bool BundleIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Bundle information</p>
-                     * @return BundleInfo <p>Bundle information</p>
+                     * 获取<p>Bundle information.</p>
+                     * @return BundleInfo <p>Bundle information.</p>
                      * 
                      */
                     std::string GetBundleInfo() const;
 
                     /**
-                     * 设置<p>Bundle information</p>
-                     * @param _bundleInfo <p>Bundle information</p>
+                     * 设置<p>Bundle information.</p>
+                     * @param _bundleInfo <p>Bundle information.</p>
                      * 
                      */
                     void SetBundleInfo(const std::string& _bundleInfo);
@@ -282,15 +282,15 @@ namespace TencentCloud
                     bool BundleInfoHasBeenSet() const;
 
                     /**
-                     * 获取<p>Git configuration ID, which can be obtained through Git configuration APIs.</p>
-                     * @return GitConfigId <p>Git configuration ID, which can be obtained through Git configuration APIs.</p>
+                     * 获取<p>Git configuration ID, which can be obtained through Git configuration-related APIs.</p>
+                     * @return GitConfigId <p>Git configuration ID, which can be obtained through Git configuration-related APIs.</p>
                      * 
                      */
                     std::string GetGitConfigId() const;
 
                     /**
-                     * 设置<p>Git configuration ID, which can be obtained through Git configuration APIs.</p>
-                     * @param _gitConfigId <p>Git configuration ID, which can be obtained through Git configuration APIs.</p>
+                     * 设置<p>Git configuration ID, which can be obtained through Git configuration-related APIs.</p>
+                     * @param _gitConfigId <p>Git configuration ID, which can be obtained through Git configuration-related APIs.</p>
                      * 
                      */
                     void SetGitConfigId(const std::string& _gitConfigId);
@@ -332,7 +332,7 @@ namespace TencentCloud
                     bool m_workspaceIdHasBeenSet;
 
                     /**
-                     * <p>Workflow basic info. Required, where WorkflowName is required and unique within the workspace</p>
+                     * <p>Basic workflow information. Required. WorkflowName is required and must be unique within the workspace.</p>
                      */
                     WorkflowBaseInfo m_baseInfo;
                     bool m_baseInfoHasBeenSet;
@@ -344,7 +344,7 @@ namespace TencentCloud
                     bool m_triggerHasBeenSet;
 
                     /**
-                     * <p>Workflow parameter list</p>
+                     * <p>Workflow parameter list.</p>
                      */
                     std::vector<ParamInfo> m_paramList;
                     bool m_paramListHasBeenSet;
@@ -356,43 +356,43 @@ namespace TencentCloud
                     bool m_labelListHasBeenSet;
 
                     /**
-                     * <p>Workflow alert configuration.</p>
+                     * <p>Workflow alarm configuration.</p>
                      */
                     AlarmBrief m_alarm;
                     bool m_alarmHasBeenSet;
 
                     /**
-                     * <p>Monitoring metrics configuration. If monitoring and alerting is selected in the alarm condition, this field is required.</p>
+                     * <p>Monitoring metric configuration. This field is required if monitoring alarm is selected in the alarm conditions.</p>
                      */
                     MonitorMetricBrief m_monitorMetric;
                     bool m_monitorMetricHasBeenSet;
 
                     /**
-                     * <p>Workflow advanced setting.</p>
+                     * <p>Advanced workflow settings.</p>
                      */
                     WorkflowAdvanceConfig m_advanceConfig;
                     bool m_advanceConfigHasBeenSet;
 
                     /**
-                     * <p>Workflow task list</p>
+                     * <p>Workflow task list.</p>
                      */
                     std::vector<WorkflowTask> m_taskList;
                     bool m_taskListHasBeenSet;
 
                     /**
-                     * <p>BundleId, obtainable through the Bundle API</p>
+                     * <p>BundleId, which can be obtained through Bundle-related APIs.</p>
                      */
                     std::string m_bundleId;
                     bool m_bundleIdHasBeenSet;
 
                     /**
-                     * <p>Bundle information</p>
+                     * <p>Bundle information.</p>
                      */
                     std::string m_bundleInfo;
                     bool m_bundleInfoHasBeenSet;
 
                     /**
-                     * <p>Git configuration ID, which can be obtained through Git configuration APIs.</p>
+                     * <p>Git configuration ID, which can be obtained through Git configuration-related APIs.</p>
                      */
                     std::string m_gitConfigId;
                     bool m_gitConfigIdHasBeenSet;

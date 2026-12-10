@@ -214,6 +214,27 @@ namespace TencentCloud
                      */
                     bool FetchDimensionsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Whether to obtain snapshot file information of the tclake table (file size, number of files, and last modified time).<br>Default behavior varies by API:</p><ul><li>GetTable: If this parameter is not passed or not set, the information is obtained by default (true). If false is explicitly passed, the information is skipped.</li><li>GetTables: If this parameter is not passed or not set, the information is not obtained by default (false). If true is explicitly passed, the information is obtained. Obtaining the information significantly increases API latency.</li></ul>
+                     * @return FetchTableFilesInfo <p>Whether to obtain snapshot file information of the tclake table (file size, number of files, and last modified time).<br>Default behavior varies by API:</p><ul><li>GetTable: If this parameter is not passed or not set, the information is obtained by default (true). If false is explicitly passed, the information is skipped.</li><li>GetTables: If this parameter is not passed or not set, the information is not obtained by default (false). If true is explicitly passed, the information is obtained. Obtaining the information significantly increases API latency.</li></ul>
+                     * 
+                     */
+                    bool GetFetchTableFilesInfo() const;
+
+                    /**
+                     * 设置<p>Whether to obtain snapshot file information of the tclake table (file size, number of files, and last modified time).<br>Default behavior varies by API:</p><ul><li>GetTable: If this parameter is not passed or not set, the information is obtained by default (true). If false is explicitly passed, the information is skipped.</li><li>GetTables: If this parameter is not passed or not set, the information is not obtained by default (false). If true is explicitly passed, the information is obtained. Obtaining the information significantly increases API latency.</li></ul>
+                     * @param _fetchTableFilesInfo <p>Whether to obtain snapshot file information of the tclake table (file size, number of files, and last modified time).<br>Default behavior varies by API:</p><ul><li>GetTable: If this parameter is not passed or not set, the information is obtained by default (true). If false is explicitly passed, the information is skipped.</li><li>GetTables: If this parameter is not passed or not set, the information is not obtained by default (false). If true is explicitly passed, the information is obtained. Obtaining the information significantly increases API latency.</li></ul>
+                     * 
+                     */
+                    void SetFetchTableFilesInfo(const bool& _fetchTableFilesInfo);
+
+                    /**
+                     * 判断参数 FetchTableFilesInfo 是否已赋值
+                     * @return FetchTableFilesInfo 是否已赋值
+                     * 
+                     */
+                    bool FetchTableFilesInfoHasBeenSet() const;
+
                 private:
 
                     /**
@@ -263,6 +284,12 @@ namespace TencentCloud
                      */
                     bool m_fetchDimensions;
                     bool m_fetchDimensionsHasBeenSet;
+
+                    /**
+                     * <p>Whether to obtain snapshot file information of the tclake table (file size, number of files, and last modified time).<br>Default behavior varies by API:</p><ul><li>GetTable: If this parameter is not passed or not set, the information is obtained by default (true). If false is explicitly passed, the information is skipped.</li><li>GetTables: If this parameter is not passed or not set, the information is not obtained by default (false). If true is explicitly passed, the information is obtained. Obtaining the information significantly increases API latency.</li></ul>
+                     */
+                    bool m_fetchTableFilesInfo;
+                    bool m_fetchTableFilesInfoHasBeenSet;
 
                 };
             }

@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Item-by-item result of a batch asynchronous operation
+                * Item-by-item results of the batch asynchronous operation.
                 */
                 class AsyncActionRsp : public AbstractModel
                 {
@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Result list of multiple action items
-                     * @return ActionResults Result list of multiple action items
+                     * 获取List of results for multiple operation items.
+                     * @return ActionResults List of results for multiple operation items.
                      * 
                      */
                     std::vector<RunActionBrief> GetActionResults() const;
 
                     /**
-                     * 设置Result list of multiple action items
-                     * @param _actionResults Result list of multiple action items
+                     * 设置List of results for multiple operation items.
+                     * @param _actionResults List of results for multiple operation items.
                      * 
                      */
                     void SetActionResults(const std::vector<RunActionBrief>& _actionResults);
@@ -71,7 +71,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Result list of multiple action items
+                     * List of results for multiple operation items.
                      */
                     std::vector<RunActionBrief> m_actionResults;
                     bool m_actionResultsHasBeenSet;

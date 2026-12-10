@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * for retrieving the data catalog list
+                * Response for obtaining the data catalog list
                 */
                 class ListCatalogsRsp : public AbstractModel
                 {
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool ItemsHasBeenSet() const;
 
                     /**
-                     * 获取Next page pagination token
-                     * @return NextPageToken Next page pagination token
+                     * 获取Pagination token for the next page
+                     * @return NextPageToken Pagination token for the next page
                      * 
                      */
                     std::string GetNextPageToken() const;
 
                     /**
-                     * 设置Next page pagination token
-                     * @param _nextPageToken Next page pagination token
+                     * 设置Pagination token for the next page
+                     * @param _nextPageToken Pagination token for the next page
                      * 
                      */
                     void SetNextPageToken(const std::string& _nextPageToken);
@@ -98,7 +98,7 @@ namespace TencentCloud
                     bool m_itemsHasBeenSet;
 
                     /**
-                     * Next page pagination token
+                     * Pagination token for the next page
                      */
                     std::string m_nextPageToken;
                     bool m_nextPageTokenHasBeenSet;

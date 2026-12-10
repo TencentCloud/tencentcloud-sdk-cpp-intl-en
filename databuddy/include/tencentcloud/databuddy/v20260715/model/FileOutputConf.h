@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Notebook/Python cell output configuration
+                * Notebook/Python cell output configuration.
                 */
                 class FileOutputConf : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Cell ID
-                     * @return CellId Cell ID
+                     * 获取Cell ID.
+                     * @return CellId Cell ID.
                      * 
                      */
                     std::string GetCellId() const;
 
                     /**
-                     * 设置Cell ID
-                     * @param _cellId Cell ID
+                     * 设置Cell ID.
+                     * @param _cellId Cell ID.
                      * 
                      */
                     void SetCellId(const std::string& _cellId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool CellIdHasBeenSet() const;
 
                     /**
-                     * 获取Dashboard chart configuration, JSON string
-                     * @return DashboardConf Dashboard chart configuration, JSON string
+                     * 获取Dashboard chart configuration, a JSON string.
+                     * @return DashboardConf Dashboard chart configuration, a JSON string.
                      * 
                      */
                     std::string GetDashboardConf() const;
 
                     /**
-                     * 设置Dashboard chart configuration, JSON string
-                     * @param _dashboardConf Dashboard chart configuration, JSON string
+                     * 设置Dashboard chart configuration, a JSON string.
+                     * @param _dashboardConf Dashboard chart configuration, a JSON string.
                      * 
                      */
                     void SetDashboardConf(const std::string& _dashboardConf);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool DashboardConfHasBeenSet() const;
 
                     /**
-                     * 获取Pre-signed download URL of the execution result file
-                     * @return OutputPath Pre-signed download URL of the execution result file
+                     * 获取Presigned download link of the execution result file.
+                     * @return OutputPath Presigned download link of the execution result file.
                      * 
                      */
                     std::string GetOutputPath() const;
 
                     /**
-                     * 设置Pre-signed download URL of the execution result file
-                     * @param _outputPath Pre-signed download URL of the execution result file
+                     * 设置Presigned download link of the execution result file.
+                     * @param _outputPath Presigned download link of the execution result file.
                      * 
                      */
                     void SetOutputPath(const std::string& _outputPath);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Cell ID
+                     * Cell ID.
                      */
                     std::string m_cellId;
                     bool m_cellIdHasBeenSet;
 
                     /**
-                     * Dashboard chart configuration, JSON string
+                     * Dashboard chart configuration, a JSON string.
                      */
                     std::string m_dashboardConf;
                     bool m_dashboardConfHasBeenSet;
 
                     /**
-                     * Pre-signed download URL of the execution result file
+                     * Presigned download link of the execution result file.
                      */
                     std::string m_outputPath;
                     bool m_outputPathHasBeenSet;

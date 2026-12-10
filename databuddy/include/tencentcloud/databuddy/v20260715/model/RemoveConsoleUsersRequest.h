@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Required. List of user UINs to be removed, up to 10 at a time</p>
-                     * @return UserUins <p>Required. List of user UINs to be removed, up to 10 at a time</p>
+                     * 获取<p>Required. List of UINs of the users to remove. A maximum of 10 UINs can be removed at a time.</p>
+                     * @return UserUins <p>Required. List of UINs of the users to remove. A maximum of 10 UINs can be removed at a time.</p>
                      * 
                      */
                     std::vector<std::string> GetUserUins() const;
 
                     /**
-                     * 设置<p>Required. List of user UINs to be removed, up to 10 at a time</p>
-                     * @param _userUins <p>Required. List of user UINs to be removed, up to 10 at a time</p>
+                     * 设置<p>Required. List of UINs of the users to remove. A maximum of 10 UINs can be removed at a time.</p>
+                     * @param _userUins <p>Required. List of UINs of the users to remove. A maximum of 10 UINs can be removed at a time.</p>
                      * 
                      */
                     void SetUserUins(const std::vector<std::string>& _userUins);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Required. List of user UINs to be removed, up to 10 at a time</p>
+                     * <p>Required. List of UINs of the users to remove. A maximum of 10 UINs can be removed at a time.</p>
                      */
                     std::vector<std::string> m_userUins;
                     bool m_userUinsHasBeenSet;

@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取List of user group IDs to delete, up to 100 at a time; obtain through the ListConsoleGroups API.
-                     * @return GroupIds List of user group IDs to delete, up to 100 at a time; obtain through the ListConsoleGroups API.
+                     * 获取List of user group IDs to delete, with a maximum of 100 at a time. You can obtain the IDs through the ListConsoleGroups API.
+                     * @return GroupIds List of user group IDs to delete, with a maximum of 100 at a time. You can obtain the IDs through the ListConsoleGroups API.
                      * 
                      */
                     std::vector<std::string> GetGroupIds() const;
 
                     /**
-                     * 设置List of user group IDs to delete, up to 100 at a time; obtain through the ListConsoleGroups API.
-                     * @param _groupIds List of user group IDs to delete, up to 100 at a time; obtain through the ListConsoleGroups API.
+                     * 设置List of user group IDs to delete, with a maximum of 100 at a time. You can obtain the IDs through the ListConsoleGroups API.
+                     * @param _groupIds List of user group IDs to delete, with a maximum of 100 at a time. You can obtain the IDs through the ListConsoleGroups API.
                      * 
                      */
                     void SetGroupIds(const std::vector<std::string>& _groupIds);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * List of user group IDs to delete, up to 100 at a time; obtain through the ListConsoleGroups API.
+                     * List of user group IDs to delete, with a maximum of 100 at a time. You can obtain the IDs through the ListConsoleGroups API.
                      */
                     std::vector<std::string> m_groupIds;
                     bool m_groupIdsHasBeenSet;

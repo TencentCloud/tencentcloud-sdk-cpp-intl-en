@@ -1,0 +1,194 @@
+/*
+ * Copyright (c) 2017-2025 Tencent. All Rights Reserved.
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *    http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+#ifndef TENCENTCLOUD_MAKERS_V20261113_MODEL_CLOUDFUNCTIONPROJECTREQUESTCOUNTDATA_H_
+#define TENCENTCLOUD_MAKERS_V20261113_MODEL_CLOUDFUNCTIONPROJECTREQUESTCOUNTDATA_H_
+
+#include <string>
+#include <vector>
+#include <map>
+#include <tencentcloud/core/utils/rapidjson/document.h>
+#include <tencentcloud/core/utils/rapidjson/writer.h>
+#include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
+#include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/makers/v20261113/model/CloudFunctionProjectRequestCountScope.h>
+#include <tencentcloud/makers/v20261113/model/CloudFunctionProjectRequestCountItem.h>
+
+
+namespace TencentCloud
+{
+    namespace Makers
+    {
+        namespace V20261113
+        {
+            namespace Model
+            {
+                /**
+                * Response body of cloud function and Agent request count aggregated by project
+                */
+                class CloudFunctionProjectRequestCountData : public AbstractModel
+                {
+                public:
+                    CloudFunctionProjectRequestCountData();
+                    ~CloudFunctionProjectRequestCountData() = default;
+                    void ToJsonObject(rapidjson::Value &value, rapidjson::Document::AllocatorType& allocator) const;
+                    CoreInternalOutcome Deserialize(const rapidjson::Value &value);
+
+
+                    /**
+                     * 获取<p>Site region: mainland or intl</p>
+                     * @return Site <p>Site region: mainland or intl</p>
+                     * 
+                     */
+                    std::string GetSite() const;
+
+                    /**
+                     * 设置<p>Site region: mainland or intl</p>
+                     * @param _site <p>Site region: mainland or intl</p>
+                     * 
+                     */
+                    void SetSite(const std::string& _site);
+
+                    /**
+                     * 判断参数 Site 是否已赋值
+                     * @return Site 是否已赋值
+                     * 
+                     */
+                    bool SiteHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Query scope</p>
+                     * @return Scope <p>Query scope</p>
+                     * 
+                     */
+                    CloudFunctionProjectRequestCountScope GetScope() const;
+
+                    /**
+                     * 设置<p>Query scope</p>
+                     * @param _scope <p>Query scope</p>
+                     * 
+                     */
+                    void SetScope(const CloudFunctionProjectRequestCountScope& _scope);
+
+                    /**
+                     * 判断参数 Scope 是否已赋值
+                     * @return Scope 是否已赋值
+                     * 
+                     */
+                    bool ScopeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Aligned query start UTC millisecond timestamp</p>
+                     * @return StartTime <p>Aligned query start UTC millisecond timestamp</p>
+                     * 
+                     */
+                    int64_t GetStartTime() const;
+
+                    /**
+                     * 设置<p>Aligned query start UTC millisecond timestamp</p>
+                     * @param _startTime <p>Aligned query start UTC millisecond timestamp</p>
+                     * 
+                     */
+                    void SetStartTime(const int64_t& _startTime);
+
+                    /**
+                     * 判断参数 StartTime 是否已赋值
+                     * @return StartTime 是否已赋值
+                     * 
+                     */
+                    bool StartTimeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Aligned query end UTC millisecond timestamp</p>
+                     * @return EndTime <p>Aligned query end UTC millisecond timestamp</p>
+                     * 
+                     */
+                    int64_t GetEndTime() const;
+
+                    /**
+                     * 设置<p>Aligned query end UTC millisecond timestamp</p>
+                     * @param _endTime <p>Aligned query end UTC millisecond timestamp</p>
+                     * 
+                     */
+                    void SetEndTime(const int64_t& _endTime);
+
+                    /**
+                     * 判断参数 EndTime 是否已赋值
+                     * @return EndTime 是否已赋值
+                     * 
+                     */
+                    bool EndTimeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>List of projects sorted by request count in descending order, up to 1,000 entries</p>
+                     * @return Items <p>List of projects sorted by request count in descending order, up to 1,000 entries</p>
+                     * 
+                     */
+                    std::vector<CloudFunctionProjectRequestCountItem> GetItems() const;
+
+                    /**
+                     * 设置<p>List of projects sorted by request count in descending order, up to 1,000 entries</p>
+                     * @param _items <p>List of projects sorted by request count in descending order, up to 1,000 entries</p>
+                     * 
+                     */
+                    void SetItems(const std::vector<CloudFunctionProjectRequestCountItem>& _items);
+
+                    /**
+                     * 判断参数 Items 是否已赋值
+                     * @return Items 是否已赋值
+                     * 
+                     */
+                    bool ItemsHasBeenSet() const;
+
+                private:
+
+                    /**
+                     * <p>Site region: mainland or intl</p>
+                     */
+                    std::string m_site;
+                    bool m_siteHasBeenSet;
+
+                    /**
+                     * <p>Query scope</p>
+                     */
+                    CloudFunctionProjectRequestCountScope m_scope;
+                    bool m_scopeHasBeenSet;
+
+                    /**
+                     * <p>Aligned query start UTC millisecond timestamp</p>
+                     */
+                    int64_t m_startTime;
+                    bool m_startTimeHasBeenSet;
+
+                    /**
+                     * <p>Aligned query end UTC millisecond timestamp</p>
+                     */
+                    int64_t m_endTime;
+                    bool m_endTimeHasBeenSet;
+
+                    /**
+                     * <p>List of projects sorted by request count in descending order, up to 1,000 entries</p>
+                     */
+                    std::vector<CloudFunctionProjectRequestCountItem> m_items;
+                    bool m_itemsHasBeenSet;
+
+                };
+            }
+        }
+    }
+}
+
+#endif // !TENCENTCLOUD_MAKERS_V20261113_MODEL_CLOUDFUNCTIONPROJECTREQUESTCOUNTDATA_H_

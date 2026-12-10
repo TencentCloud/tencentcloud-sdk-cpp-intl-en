@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Workspace ID exact match</p>
-                     * @return WorkspaceId <p>Workspace ID exact match</p>
+                     * 获取<p>Exact match by workspace ID.</p>
+                     * @return WorkspaceId <p>Exact match by workspace ID.</p>
                      * 
                      */
                     std::string GetWorkspaceId() const;
 
                     /**
-                     * 设置<p>Workspace ID exact match</p>
-                     * @param _workspaceId <p>Workspace ID exact match</p>
+                     * 设置<p>Exact match by workspace ID.</p>
+                     * @param _workspaceId <p>Exact match by workspace ID.</p>
                      * 
                      */
                     void SetWorkspaceId(const std::string& _workspaceId);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool WorkspaceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Fuzzy matching by workspace name</p>
-                     * @return WorkspaceKeyword <p>Fuzzy matching by workspace name</p>
+                     * 获取<p>Fuzzy match by workspace name.</p>
+                     * @return WorkspaceKeyword <p>Fuzzy match by workspace name.</p>
                      * 
                      */
                     std::string GetWorkspaceKeyword() const;
 
                     /**
-                     * 设置<p>Fuzzy matching by workspace name</p>
-                     * @param _workspaceKeyword <p>Fuzzy matching by workspace name</p>
+                     * 设置<p>Fuzzy match by workspace name.</p>
+                     * @param _workspaceKeyword <p>Fuzzy match by workspace name.</p>
                      * 
                      */
                     void SetWorkspaceKeyword(const std::string& _workspaceKeyword);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool WorkspaceKeywordHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workspace status filtering (multiple selection): 0=not specified 1=creating 2=creation failure 3=operating normally 4=deleted</p>
-                     * @return StatusList <p>Workspace status filtering (multiple selection): 0=not specified 1=creating 2=creation failure 3=operating normally 4=deleted</p>
+                     * 获取<p>Filter by workspace status (multiple selection): 0=Unspecified 1=Creating 2=Failed to create 3=Running normally 4=Deleted</p>
+                     * @return StatusList <p>Filter by workspace status (multiple selection): 0=Unspecified 1=Creating 2=Failed to create 3=Running normally 4=Deleted</p>
                      * 
                      */
                     std::vector<int64_t> GetStatusList() const;
 
                     /**
-                     * 设置<p>Workspace status filtering (multiple selection): 0=not specified 1=creating 2=creation failure 3=operating normally 4=deleted</p>
-                     * @param _statusList <p>Workspace status filtering (multiple selection): 0=not specified 1=creating 2=creation failure 3=operating normally 4=deleted</p>
+                     * 设置<p>Filter by workspace status (multiple selection): 0=Unspecified 1=Creating 2=Failed to create 3=Running normally 4=Deleted</p>
+                     * @param _statusList <p>Filter by workspace status (multiple selection): 0=Unspecified 1=Creating 2=Failed to create 3=Running normally 4=Deleted</p>
                      * 
                      */
                     void SetStatusList(const std::vector<int64_t>& _statusList);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool StatusListHasBeenSet() const;
 
                     /**
-                     * 获取<p>Multi-field sorting, for example, [{Name: 'CreateTime', Direction: 'Desc'}]; import one for single-field sorting. Default: in descending order by creation time.</p>
-                     * @return OrderBys <p>Multi-field sorting, for example, [{Name: 'CreateTime', Direction: 'Desc'}]; import one for single-field sorting. Default: in descending order by creation time.</p>
+                     * 获取<p>Sort by multiple fields, for example, [{Name: 'CreateTime', Direction: 'Desc'}]. If a single field is passed in, sorting is performed by that field. By default, sorting is performed by creation time in descending order.</p>
+                     * @return OrderBys <p>Sort by multiple fields, for example, [{Name: 'CreateTime', Direction: 'Desc'}]. If a single field is passed in, sorting is performed by that field. By default, sorting is performed by creation time in descending order.</p>
                      * 
                      */
                     std::vector<OrderBy> GetOrderBys() const;
 
                     /**
-                     * 设置<p>Multi-field sorting, for example, [{Name: 'CreateTime', Direction: 'Desc'}]; import one for single-field sorting. Default: in descending order by creation time.</p>
-                     * @param _orderBys <p>Multi-field sorting, for example, [{Name: 'CreateTime', Direction: 'Desc'}]; import one for single-field sorting. Default: in descending order by creation time.</p>
+                     * 设置<p>Sort by multiple fields, for example, [{Name: 'CreateTime', Direction: 'Desc'}]. If a single field is passed in, sorting is performed by that field. By default, sorting is performed by creation time in descending order.</p>
+                     * @param _orderBys <p>Sort by multiple fields, for example, [{Name: 'CreateTime', Direction: 'Desc'}]. If a single field is passed in, sorting is performed by that field. By default, sorting is performed by creation time in descending order.</p>
                      * 
                      */
                     void SetOrderBys(const std::vector<OrderBy>& _orderBys);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool OrderBysHasBeenSet() const;
 
                     /**
-                     * 获取<p>Page number. Value range: starts from 1. Default value: 1.</p>
-                     * @return PageNumber <p>Page number. Value range: starts from 1. Default value: 1.</p>
+                     * 获取<p>Page number, starting from 1. Default value: 1.</p>
+                     * @return PageNumber <p>Page number, starting from 1. Default value: 1.</p>
                      * 
                      */
                     int64_t GetPageNumber() const;
 
                     /**
-                     * 设置<p>Page number. Value range: starts from 1. Default value: 1.</p>
-                     * @param _pageNumber <p>Page number. Value range: starts from 1. Default value: 1.</p>
+                     * 设置<p>Page number, starting from 1. Default value: 1.</p>
+                     * @param _pageNumber <p>Page number, starting from 1. Default value: 1.</p>
                      * 
                      */
                     void SetPageNumber(const int64_t& _pageNumber);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool PageNumberHasBeenSet() const;
 
                     /**
-                     * 获取<p>Size per page. Default: 10. Minimum: 10. Maximum: 100</p>
-                     * @return PageSize <p>Size per page. Default: 10. Minimum: 10. Maximum: 100</p>
+                     * 获取<p>Number of items per page. Default value: 10. Minimum value: 10. Maximum value: 100.</p>
+                     * @return PageSize <p>Number of items per page. Default value: 10. Minimum value: 10. Maximum value: 100.</p>
                      * 
                      */
                     int64_t GetPageSize() const;
 
                     /**
-                     * 设置<p>Size per page. Default: 10. Minimum: 10. Maximum: 100</p>
-                     * @param _pageSize <p>Size per page. Default: 10. Minimum: 10. Maximum: 100</p>
+                     * 设置<p>Number of items per page. Default value: 10. Minimum value: 10. Maximum value: 100.</p>
+                     * @param _pageSize <p>Number of items per page. Default value: 10. Minimum value: 10. Maximum value: 100.</p>
                      * 
                      */
                     void SetPageSize(const int64_t& _pageSize);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool PageSizeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workspace region filtering (multiple selection), for example, ap-guangzhou</p>
-                     * @return WorkspaceRegion <p>Workspace region filtering (multiple selection), for example, ap-guangzhou</p>
+                     * 获取<p>Filter by workspace region (multiple selection), for example, ap-guangzhou.</p>
+                     * @return WorkspaceRegion <p>Filter by workspace region (multiple selection), for example, ap-guangzhou.</p>
                      * 
                      */
                     std::vector<std::string> GetWorkspaceRegion() const;
 
                     /**
-                     * 设置<p>Workspace region filtering (multiple selection), for example, ap-guangzhou</p>
-                     * @param _workspaceRegion <p>Workspace region filtering (multiple selection), for example, ap-guangzhou</p>
+                     * 设置<p>Filter by workspace region (multiple selection), for example, ap-guangzhou.</p>
+                     * @param _workspaceRegion <p>Filter by workspace region (multiple selection), for example, ap-guangzhou.</p>
                      * 
                      */
                     void SetWorkspaceRegion(const std::vector<std::string>& _workspaceRegion);
@@ -191,15 +191,15 @@ namespace TencentCloud
                     bool WorkspaceRegionHasBeenSet() const;
 
                     /**
-                     * 获取<p>Creator UIN filter (multi-option)</p>
-                     * @return Creator <p>Creator UIN filter (multi-option)</p>
+                     * 获取<p>Filter by creator UIN (multiple selection).</p>
+                     * @return Creator <p>Filter by creator UIN (multiple selection).</p>
                      * 
                      */
                     std::vector<std::string> GetCreator() const;
 
                     /**
-                     * 设置<p>Creator UIN filter (multi-option)</p>
-                     * @param _creator <p>Creator UIN filter (multi-option)</p>
+                     * 设置<p>Filter by creator UIN (multiple selection).</p>
+                     * @param _creator <p>Filter by creator UIN (multiple selection).</p>
                      * 
                      */
                     void SetCreator(const std::vector<std::string>& _creator);
@@ -214,49 +214,49 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Workspace ID exact match</p>
+                     * <p>Exact match by workspace ID.</p>
                      */
                     std::string m_workspaceId;
                     bool m_workspaceIdHasBeenSet;
 
                     /**
-                     * <p>Fuzzy matching by workspace name</p>
+                     * <p>Fuzzy match by workspace name.</p>
                      */
                     std::string m_workspaceKeyword;
                     bool m_workspaceKeywordHasBeenSet;
 
                     /**
-                     * <p>Workspace status filtering (multiple selection): 0=not specified 1=creating 2=creation failure 3=operating normally 4=deleted</p>
+                     * <p>Filter by workspace status (multiple selection): 0=Unspecified 1=Creating 2=Failed to create 3=Running normally 4=Deleted</p>
                      */
                     std::vector<int64_t> m_statusList;
                     bool m_statusListHasBeenSet;
 
                     /**
-                     * <p>Multi-field sorting, for example, [{Name: 'CreateTime', Direction: 'Desc'}]; import one for single-field sorting. Default: in descending order by creation time.</p>
+                     * <p>Sort by multiple fields, for example, [{Name: 'CreateTime', Direction: 'Desc'}]. If a single field is passed in, sorting is performed by that field. By default, sorting is performed by creation time in descending order.</p>
                      */
                     std::vector<OrderBy> m_orderBys;
                     bool m_orderBysHasBeenSet;
 
                     /**
-                     * <p>Page number. Value range: starts from 1. Default value: 1.</p>
+                     * <p>Page number, starting from 1. Default value: 1.</p>
                      */
                     int64_t m_pageNumber;
                     bool m_pageNumberHasBeenSet;
 
                     /**
-                     * <p>Size per page. Default: 10. Minimum: 10. Maximum: 100</p>
+                     * <p>Number of items per page. Default value: 10. Minimum value: 10. Maximum value: 100.</p>
                      */
                     int64_t m_pageSize;
                     bool m_pageSizeHasBeenSet;
 
                     /**
-                     * <p>Workspace region filtering (multiple selection), for example, ap-guangzhou</p>
+                     * <p>Filter by workspace region (multiple selection), for example, ap-guangzhou.</p>
                      */
                     std::vector<std::string> m_workspaceRegion;
                     bool m_workspaceRegionHasBeenSet;
 
                     /**
-                     * <p>Creator UIN filter (multi-option)</p>
+                     * <p>Filter by creator UIN (multiple selection).</p>
                      */
                     std::vector<std::string> m_creator;
                     bool m_creatorHasBeenSet;

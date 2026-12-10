@@ -49,6 +49,14 @@
 #include <tencentcloud/makers/v20261113/model/DeleteProjectEnvsResponse.h>
 #include <tencentcloud/makers/v20261113/model/DeleteTokensRequest.h>
 #include <tencentcloud/makers/v20261113/model/DeleteTokensResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeAgentMetricsByZoneRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeAgentMetricsByZoneResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeBlobStatsRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeBlobStatsResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeCloudFunctionMetricsRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeCloudFunctionMetricsResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeCloudFunctionProjectRequestCountRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeCloudFunctionProjectRequestCountResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeCosTempTokenRequest.h>
 #include <tencentcloud/makers/v20261113/model/DescribeCosTempTokenResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeDatabaseBindingsRequest.h>
@@ -73,8 +81,16 @@
 #include <tencentcloud/makers/v20261113/model/DescribeProjectEnvsResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeProjectsRequest.h>
 #include <tencentcloud/makers/v20261113/model/DescribeProjectsResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeTimingFunctionAnalysisDataRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeTimingFunctionAnalysisDataResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeTimingFunctionRequestCountDataRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeTimingFunctionRequestCountDataResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeTimingL7StatusCategoryDataRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeTimingL7StatusCategoryDataResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeZoneCustomDomainsRequest.h>
 #include <tencentcloud/makers/v20261113/model/DescribeZoneCustomDomainsResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeZoneL7AnalysisDataRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeZoneL7AnalysisDataResponse.h>
 #include <tencentcloud/makers/v20261113/model/ExecuteDatabaseStatementRequest.h>
 #include <tencentcloud/makers/v20261113/model/ExecuteDatabaseStatementResponse.h>
 #include <tencentcloud/makers/v20261113/model/ModifyDatabaseBindingRequest.h>
@@ -146,6 +162,18 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteTokensResponse> DeleteTokensOutcome;
                 typedef std::future<DeleteTokensOutcome> DeleteTokensOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DeleteTokensRequest&, DeleteTokensOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteTokensAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAgentMetricsByZoneResponse> DescribeAgentMetricsByZoneOutcome;
+                typedef std::future<DescribeAgentMetricsByZoneOutcome> DescribeAgentMetricsByZoneOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeAgentMetricsByZoneRequest&, DescribeAgentMetricsByZoneOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAgentMetricsByZoneAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeBlobStatsResponse> DescribeBlobStatsOutcome;
+                typedef std::future<DescribeBlobStatsOutcome> DescribeBlobStatsOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeBlobStatsRequest&, DescribeBlobStatsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeBlobStatsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCloudFunctionMetricsResponse> DescribeCloudFunctionMetricsOutcome;
+                typedef std::future<DescribeCloudFunctionMetricsOutcome> DescribeCloudFunctionMetricsOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeCloudFunctionMetricsRequest&, DescribeCloudFunctionMetricsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCloudFunctionMetricsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCloudFunctionProjectRequestCountResponse> DescribeCloudFunctionProjectRequestCountOutcome;
+                typedef std::future<DescribeCloudFunctionProjectRequestCountOutcome> DescribeCloudFunctionProjectRequestCountOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeCloudFunctionProjectRequestCountRequest&, DescribeCloudFunctionProjectRequestCountOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCloudFunctionProjectRequestCountAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeCosTempTokenResponse> DescribeCosTempTokenOutcome;
                 typedef std::future<DescribeCosTempTokenOutcome> DescribeCosTempTokenOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DescribeCosTempTokenRequest&, DescribeCosTempTokenOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCosTempTokenAsyncHandler;
@@ -182,9 +210,21 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeProjectsResponse> DescribeProjectsOutcome;
                 typedef std::future<DescribeProjectsOutcome> DescribeProjectsOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DescribeProjectsRequest&, DescribeProjectsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeProjectsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeTimingFunctionAnalysisDataResponse> DescribeTimingFunctionAnalysisDataOutcome;
+                typedef std::future<DescribeTimingFunctionAnalysisDataOutcome> DescribeTimingFunctionAnalysisDataOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeTimingFunctionAnalysisDataRequest&, DescribeTimingFunctionAnalysisDataOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeTimingFunctionAnalysisDataAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeTimingFunctionRequestCountDataResponse> DescribeTimingFunctionRequestCountDataOutcome;
+                typedef std::future<DescribeTimingFunctionRequestCountDataOutcome> DescribeTimingFunctionRequestCountDataOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeTimingFunctionRequestCountDataRequest&, DescribeTimingFunctionRequestCountDataOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeTimingFunctionRequestCountDataAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeTimingL7StatusCategoryDataResponse> DescribeTimingL7StatusCategoryDataOutcome;
+                typedef std::future<DescribeTimingL7StatusCategoryDataOutcome> DescribeTimingL7StatusCategoryDataOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeTimingL7StatusCategoryDataRequest&, DescribeTimingL7StatusCategoryDataOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeTimingL7StatusCategoryDataAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeZoneCustomDomainsResponse> DescribeZoneCustomDomainsOutcome;
                 typedef std::future<DescribeZoneCustomDomainsOutcome> DescribeZoneCustomDomainsOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DescribeZoneCustomDomainsRequest&, DescribeZoneCustomDomainsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeZoneCustomDomainsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeZoneL7AnalysisDataResponse> DescribeZoneL7AnalysisDataOutcome;
+                typedef std::future<DescribeZoneL7AnalysisDataOutcome> DescribeZoneL7AnalysisDataOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeZoneL7AnalysisDataRequest&, DescribeZoneL7AnalysisDataOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeZoneL7AnalysisDataAsyncHandler;
                 typedef Outcome<Core::Error, Model::ExecuteDatabaseStatementResponse> ExecuteDatabaseStatementOutcome;
                 typedef std::future<ExecuteDatabaseStatementOutcome> ExecuteDatabaseStatementOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::ExecuteDatabaseStatementRequest&, ExecuteDatabaseStatementOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ExecuteDatabaseStatementAsyncHandler;
@@ -333,6 +373,42 @@ namespace TencentCloud
                 DeleteTokensOutcomeCallable DeleteTokensCallable(const Model::DeleteTokensRequest& request);
 
                 /**
+                 *This API is used to query site-level Agent invocations, model invocations, error rate, average latency, Token consumption KPI overview, time series charts, and paginated details by project.
+                 * @param req DescribeAgentMetricsByZoneRequest
+                 * @return DescribeAgentMetricsByZoneOutcome
+                 */
+                DescribeAgentMetricsByZoneOutcome DescribeAgentMetricsByZone(const Model::DescribeAgentMetricsByZoneRequest &request);
+                void DescribeAgentMetricsByZoneAsync(const Model::DescribeAgentMetricsByZoneRequest& request, const DescribeAgentMetricsByZoneAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAgentMetricsByZoneOutcomeCallable DescribeAgentMetricsByZoneCallable(const Model::DescribeAgentMetricsByZoneRequest& request);
+
+                /**
+                 *This API is used to query the read/write request count, upstream/downstream traffic time series, and storage capacity snapshot curves of Blobs under a site or a specified project.
+                 * @param req DescribeBlobStatsRequest
+                 * @return DescribeBlobStatsOutcome
+                 */
+                DescribeBlobStatsOutcome DescribeBlobStats(const Model::DescribeBlobStatsRequest &request);
+                void DescribeBlobStatsAsync(const Model::DescribeBlobStatsRequest& request, const DescribeBlobStatsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeBlobStatsOutcomeCallable DescribeBlobStatsCallable(const Model::DescribeBlobStatsRequest& request);
+
+                /**
+                 *This API is used to query the invocation count, execution duration, memory usage, resource usage, status code distribution, error rate, and Top path time series data of cloud functions or agents.
+                 * @param req DescribeCloudFunctionMetricsRequest
+                 * @return DescribeCloudFunctionMetricsOutcome
+                 */
+                DescribeCloudFunctionMetricsOutcome DescribeCloudFunctionMetrics(const Model::DescribeCloudFunctionMetricsRequest &request);
+                void DescribeCloudFunctionMetricsAsync(const Model::DescribeCloudFunctionMetricsRequest& request, const DescribeCloudFunctionMetricsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCloudFunctionMetricsOutcomeCallable DescribeCloudFunctionMetricsCallable(const Model::DescribeCloudFunctionMetricsRequest& request);
+
+                /**
+                 *This API is used to query the total number of cloud function or Agent requests for each project under a site within a specified time range, and return up to 1,000 projects in descending order by request count.
+                 * @param req DescribeCloudFunctionProjectRequestCountRequest
+                 * @return DescribeCloudFunctionProjectRequestCountOutcome
+                 */
+                DescribeCloudFunctionProjectRequestCountOutcome DescribeCloudFunctionProjectRequestCount(const Model::DescribeCloudFunctionProjectRequestCountRequest &request);
+                void DescribeCloudFunctionProjectRequestCountAsync(const Model::DescribeCloudFunctionProjectRequestCountRequest& request, const DescribeCloudFunctionProjectRequestCountAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCloudFunctionProjectRequestCountOutcomeCallable DescribeCloudFunctionProjectRequestCountCallable(const Model::DescribeCloudFunctionProjectRequestCountRequest& request);
+
+                /**
                  *Get the COS bucket, region, target path, and temporary key for uploading artifacts.
                  * @param req DescribeCosTempTokenRequest
                  * @return DescribeCosTempTokenOutcome
@@ -441,6 +517,33 @@ namespace TencentCloud
                 DescribeProjectsOutcomeCallable DescribeProjectsCallable(const Model::DescribeProjectsRequest& request);
 
                 /**
+                 *This API is used to query the execution count, CPU time, wall-clock time, and quantile time series data of edge functions under a site or project.
+                 * @param req DescribeTimingFunctionAnalysisDataRequest
+                 * @return DescribeTimingFunctionAnalysisDataOutcome
+                 */
+                DescribeTimingFunctionAnalysisDataOutcome DescribeTimingFunctionAnalysisData(const Model::DescribeTimingFunctionAnalysisDataRequest &request);
+                void DescribeTimingFunctionAnalysisDataAsync(const Model::DescribeTimingFunctionAnalysisDataRequest& request, const DescribeTimingFunctionAnalysisDataAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeTimingFunctionAnalysisDataOutcomeCallable DescribeTimingFunctionAnalysisDataCallable(const Model::DescribeTimingFunctionAnalysisDataRequest& request);
+
+                /**
+                 *This API is used to query the three time series curves of total requests, successful executions, and abnormal executions of edge functions under a site or project.
+                 * @param req DescribeTimingFunctionRequestCountDataRequest
+                 * @return DescribeTimingFunctionRequestCountDataOutcome
+                 */
+                DescribeTimingFunctionRequestCountDataOutcome DescribeTimingFunctionRequestCountData(const Model::DescribeTimingFunctionRequestCountDataRequest &request);
+                void DescribeTimingFunctionRequestCountDataAsync(const Model::DescribeTimingFunctionRequestCountDataRequest& request, const DescribeTimingFunctionRequestCountDataAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeTimingFunctionRequestCountDataOutcomeCallable DescribeTimingFunctionRequestCountDataCallable(const Model::DescribeTimingFunctionRequestCountDataRequest& request);
+
+                /**
+                 *This API is used to query the time series curves of L7 status code request counts for the five categories 1XX, 2XX, 3XX, 4XX, and 5XX under a site or a specified project.
+                 * @param req DescribeTimingL7StatusCategoryDataRequest
+                 * @return DescribeTimingL7StatusCategoryDataOutcome
+                 */
+                DescribeTimingL7StatusCategoryDataOutcome DescribeTimingL7StatusCategoryData(const Model::DescribeTimingL7StatusCategoryDataRequest &request);
+                void DescribeTimingL7StatusCategoryDataAsync(const Model::DescribeTimingL7StatusCategoryDataRequest& request, const DescribeTimingL7StatusCategoryDataAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeTimingL7StatusCategoryDataOutcomeCallable DescribeTimingL7StatusCategoryDataCallable(const Model::DescribeTimingL7StatusCategoryDataRequest& request);
+
+                /**
                  *Queries the custom and preset domain names of a project under a site.
                  * @param req DescribeZoneCustomDomainsRequest
                  * @return DescribeZoneCustomDomainsOutcome
@@ -448,6 +551,15 @@ namespace TencentCloud
                 DescribeZoneCustomDomainsOutcome DescribeZoneCustomDomains(const Model::DescribeZoneCustomDomainsRequest &request);
                 void DescribeZoneCustomDomainsAsync(const Model::DescribeZoneCustomDomainsRequest& request, const DescribeZoneCustomDomainsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeZoneCustomDomainsOutcomeCallable DescribeZoneCustomDomainsCallable(const Model::DescribeZoneCustomDomainsRequest& request);
+
+                /**
+                 *This API is used to query site-level L7 access time series data (traffic, number of requests, and bandwidth) for Makers. Usage of wildcard domains and non-wildcard domains is automatically merged in the backend.
+                 * @param req DescribeZoneL7AnalysisDataRequest
+                 * @return DescribeZoneL7AnalysisDataOutcome
+                 */
+                DescribeZoneL7AnalysisDataOutcome DescribeZoneL7AnalysisData(const Model::DescribeZoneL7AnalysisDataRequest &request);
+                void DescribeZoneL7AnalysisDataAsync(const Model::DescribeZoneL7AnalysisDataRequest& request, const DescribeZoneL7AnalysisDataAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeZoneL7AnalysisDataOutcomeCallable DescribeZoneL7AnalysisDataCallable(const Model::DescribeZoneL7AnalysisDataRequest& request);
 
                 /**
                  *This API is used to perform PostgreSQL database management operations through the customer's own admin account.

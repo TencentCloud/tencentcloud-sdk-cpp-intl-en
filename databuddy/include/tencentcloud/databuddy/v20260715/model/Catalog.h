@@ -40,7 +40,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Data catalog entity structure
+                * Data catalog entity structure.
                 */
                 class Catalog : public AbstractModel
                 {
@@ -94,15 +94,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Data catalog type</p>
-                     * @return Type <p>Data catalog type</p>
+                     * 获取<p>Data catalog type.</p>
+                     * @return Type <p>Data catalog type.</p>
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置<p>Data catalog type</p>
-                     * @param _type <p>Data catalog type</p>
+                     * 设置<p>Data catalog type.</p>
+                     * @param _type <p>Data catalog type.</p>
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -115,15 +115,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Data catalog description</p>
-                     * @return Comment <p>Data catalog description</p>
+                     * 获取<p>Data catalog description.</p>
+                     * @return Comment <p>Data catalog description.</p>
                      * 
                      */
                     std::string GetComment() const;
 
                     /**
-                     * 设置<p>Data catalog description</p>
-                     * @param _comment <p>Data catalog description</p>
+                     * 设置<p>Data catalog description.</p>
+                     * @param _comment <p>Data catalog description.</p>
                      * 
                      */
                     void SetComment(const std::string& _comment);
@@ -136,15 +136,15 @@ namespace TencentCloud
                     bool CommentHasBeenSet() const;
 
                     /**
-                     * 获取<p>Status info: being registered 0, trial 1, connected successfully 2, connection failure 3, deleting 4, deleted 5</p>
-                     * @return Status <p>Status info: being registered 0, trial 1, connected successfully 2, connection failure 3, deleting 4, deleted 5</p>
+                     * 获取<p>Status information: Registering: 0, pending test: 1, connected: 2, connection failed: 3, deleting: 4, deleted: 5.</p>
+                     * @return Status <p>Status information: Registering: 0, pending test: 1, connected: 2, connection failed: 3, deleting: 4, deleted: 5.</p>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置<p>Status info: being registered 0, trial 1, connected successfully 2, connection failure 3, deleting 4, deleted 5</p>
-                     * @param _status <p>Status info: being registered 0, trial 1, connected successfully 2, connection failure 3, deleting 4, deleted 5</p>
+                     * 设置<p>Status information: Registering: 0, pending test: 1, connected: 2, connection failed: 3, deleting: 4, deleted: 5.</p>
+                     * @param _status <p>Status information: Registering: 0, pending test: 1, connected: 2, connection failed: 3, deleting: 4, deleted: 5.</p>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -157,15 +157,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>Data catalog properties</p>
-                     * @return Properties <p>Data catalog properties</p>
+                     * 获取<p>Data catalog attributes.</p>
+                     * @return Properties <p>Data catalog attributes.</p>
                      * 
                      */
                     std::vector<KVPair> GetProperties() const;
 
                     /**
-                     * 设置<p>Data catalog properties</p>
-                     * @param _properties <p>Data catalog properties</p>
+                     * 设置<p>Data catalog attributes.</p>
+                     * @param _properties <p>Data catalog attributes.</p>
                      * 
                      */
                     void SetProperties(const std::vector<KVPair>& _properties);
@@ -178,15 +178,15 @@ namespace TencentCloud
                     bool PropertiesHasBeenSet() const;
 
                     /**
-                     * 获取<p>Operator</p>
-                     * @return Operator <p>Operator</p>
+                     * 获取<p>Operator.</p>
+                     * @return Operator <p>Operator.</p>
                      * 
                      */
                     std::string GetOperator() const;
 
                     /**
-                     * 设置<p>Operator</p>
-                     * @param _operator <p>Operator</p>
+                     * 设置<p>Operator.</p>
+                     * @param _operator <p>Operator.</p>
                      * 
                      */
                     void SetOperator(const std::string& _operator);
@@ -199,15 +199,15 @@ namespace TencentCloud
                     bool OperatorHasBeenSet() const;
 
                     /**
-                     * 获取<p>Responsible person information.</p>
-                     * @return MetaOwner <p>Responsible person information.</p>
+                     * 获取<p>Owner information.</p>
+                     * @return MetaOwner <p>Owner information.</p>
                      * 
                      */
                     MetaOwner GetMetaOwner() const;
 
                     /**
-                     * 设置<p>Responsible person information.</p>
-                     * @param _metaOwner <p>Responsible person information.</p>
+                     * 设置<p>Owner information.</p>
+                     * @param _metaOwner <p>Owner information.</p>
                      * 
                      */
                     void SetMetaOwner(const MetaOwner& _metaOwner);
@@ -220,15 +220,15 @@ namespace TencentCloud
                     bool MetaOwnerHasBeenSet() const;
 
                     /**
-                     * 获取<p>Audit information</p>
-                     * @return Audit <p>Audit information</p>
+                     * 获取<p>Audit information.</p>
+                     * @return Audit <p>Audit information.</p>
                      * 
                      */
                     Audit GetAudit() const;
 
                     /**
-                     * 设置<p>Audit information</p>
-                     * @param _audit <p>Audit information</p>
+                     * 设置<p>Audit information.</p>
+                     * @param _audit <p>Audit information.</p>
                      * 
                      */
                     void SetAudit(const Audit& _audit);
@@ -241,15 +241,15 @@ namespace TencentCloud
                     bool AuditHasBeenSet() const;
 
                     /**
-                     * 获取<p>Globally unique ID of the asset</p>
-                     * @return AssetGuid <p>Globally unique ID of the asset</p>
+                     * 获取<p>Globally unique asset ID.</p>
+                     * @return AssetGuid <p>Globally unique asset ID.</p>
                      * 
                      */
                     std::string GetAssetGuid() const;
 
                     /**
-                     * 设置<p>Globally unique ID of the asset</p>
-                     * @param _assetGuid <p>Globally unique ID of the asset</p>
+                     * 设置<p>Globally unique asset ID.</p>
+                     * @param _assetGuid <p>Globally unique asset ID.</p>
                      * 
                      */
                     void SetAssetGuid(const std::string& _assetGuid);
@@ -262,15 +262,15 @@ namespace TencentCloud
                     bool AssetGuidHasBeenSet() const;
 
                     /**
-                     * 获取<p>Current workspace permission level. The value corresponds to PermissionLevel: 0 - no permission, 1 - read-only, 2 - read-write</p>
-                     * @return CurrentWorkspacePermissionLevel <p>Current workspace permission level. The value corresponds to PermissionLevel: 0 - no permission, 1 - read-only, 2 - read-write</p>
+                     * 获取<p>Current workspace permission level. The value corresponds to PermissionLevel: 0: no permission, 1: read-only, 2: read/write.</p>
+                     * @return CurrentWorkspacePermissionLevel <p>Current workspace permission level. The value corresponds to PermissionLevel: 0: no permission, 1: read-only, 2: read/write.</p>
                      * 
                      */
                     int64_t GetCurrentWorkspacePermissionLevel() const;
 
                     /**
-                     * 设置<p>Current workspace permission level. The value corresponds to PermissionLevel: 0 - no permission, 1 - read-only, 2 - read-write</p>
-                     * @param _currentWorkspacePermissionLevel <p>Current workspace permission level. The value corresponds to PermissionLevel: 0 - no permission, 1 - read-only, 2 - read-write</p>
+                     * 设置<p>Current workspace permission level. The value corresponds to PermissionLevel: 0: no permission, 1: read-only, 2: read/write.</p>
+                     * @param _currentWorkspacePermissionLevel <p>Current workspace permission level. The value corresponds to PermissionLevel: 0: no permission, 1: read-only, 2: read/write.</p>
                      * 
                      */
                     void SetCurrentWorkspacePermissionLevel(const int64_t& _currentWorkspacePermissionLevel);
@@ -283,15 +283,15 @@ namespace TencentCloud
                     bool CurrentWorkspacePermissionLevelHasBeenSet() const;
 
                     /**
-                     * 获取<p>tccatalog.identifier in tccatalog properties</p>
-                     * @return Identifier <p>tccatalog.identifier in tccatalog properties</p>
+                     * 获取<p>tccatalog.identifier in tccatalog attributes.</p>
+                     * @return Identifier <p>tccatalog.identifier in tccatalog attributes.</p>
                      * 
                      */
                     std::string GetIdentifier() const;
 
                     /**
-                     * 设置<p>tccatalog.identifier in tccatalog properties</p>
-                     * @param _identifier <p>tccatalog.identifier in tccatalog properties</p>
+                     * 设置<p>tccatalog.identifier in tccatalog attributes.</p>
+                     * @param _identifier <p>tccatalog.identifier in tccatalog attributes.</p>
                      * 
                      */
                     void SetIdentifier(const std::string& _identifier);
@@ -304,15 +304,15 @@ namespace TencentCloud
                     bool IdentifierHasBeenSet() const;
 
                     /**
-                     * 获取<p>Permission information of the current user for this entity.</p>
-                     * @return PermissionDetail <p>Permission information of the current user for this entity.</p>
+                     * 获取<p>Permission information of the current user on this entity.</p>
+                     * @return PermissionDetail <p>Permission information of the current user on this entity.</p>
                      * 
                      */
                     PermissionDetail GetPermissionDetail() const;
 
                     /**
-                     * 设置<p>Permission information of the current user for this entity.</p>
-                     * @param _permissionDetail <p>Permission information of the current user for this entity.</p>
+                     * 设置<p>Permission information of the current user on this entity.</p>
+                     * @param _permissionDetail <p>Permission information of the current user on this entity.</p>
                      * 
                      */
                     void SetPermissionDetail(const PermissionDetail& _permissionDetail);
@@ -325,15 +325,15 @@ namespace TencentCloud
                     bool PermissionDetailHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether it is an external data Catalog (a Catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, DLC). true: external Catalog, false: built-in Catalog (TABLE/MODEL/VOLUME)</p>
-                     * @return IsExternal <p>Whether it is an external data Catalog (a Catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, DLC). true: external Catalog, false: built-in Catalog (TABLE/MODEL/VOLUME)</p>
+                     * 获取<p>Indicates whether it is an external data catalog (a catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, or DLC). true: external catalog; false: built-in catalog (TABLE/MODEL/VOLUME).</p>
+                     * @return IsExternal <p>Indicates whether it is an external data catalog (a catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, or DLC). true: external catalog; false: built-in catalog (TABLE/MODEL/VOLUME).</p>
                      * 
                      */
                     bool GetIsExternal() const;
 
                     /**
-                     * 设置<p>Whether it is an external data Catalog (a Catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, DLC). true: external Catalog, false: built-in Catalog (TABLE/MODEL/VOLUME)</p>
-                     * @param _isExternal <p>Whether it is an external data Catalog (a Catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, DLC). true: external Catalog, false: built-in Catalog (TABLE/MODEL/VOLUME)</p>
+                     * 设置<p>Indicates whether it is an external data catalog (a catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, or DLC). true: external catalog; false: built-in catalog (TABLE/MODEL/VOLUME).</p>
+                     * @param _isExternal <p>Indicates whether it is an external data catalog (a catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, or DLC). true: external catalog; false: built-in catalog (TABLE/MODEL/VOLUME).</p>
                      * 
                      */
                     void SetIsExternal(const bool& _isExternal);
@@ -346,15 +346,15 @@ namespace TencentCloud
                     bool IsExternalHasBeenSet() const;
 
                     /**
-                     * 获取<p>Tag information list. Note: It is returned only when FetchTags=true in the request. By default, it is not returned.</p>
-                     * @return Tags <p>Tag information list. Note: It is returned only when FetchTags=true in the request. By default, it is not returned.</p>
+                     * 获取<p>List of tag information. Note: This is returned only when FetchTags=true in the request. By default, it is not returned.</p>
+                     * @return Tags <p>List of tag information. Note: This is returned only when FetchTags=true in the request. By default, it is not returned.</p>
                      * 
                      */
                     std::vector<CommonTagInfo> GetTags() const;
 
                     /**
-                     * 设置<p>Tag information list. Note: It is returned only when FetchTags=true in the request. By default, it is not returned.</p>
-                     * @param _tags <p>Tag information list. Note: It is returned only when FetchTags=true in the request. By default, it is not returned.</p>
+                     * 设置<p>List of tag information. Note: This is returned only when FetchTags=true in the request. By default, it is not returned.</p>
+                     * @param _tags <p>List of tag information. Note: This is returned only when FetchTags=true in the request. By default, it is not returned.</p>
                      * 
                      */
                     void SetTags(const std::vector<CommonTagInfo>& _tags);
@@ -367,15 +367,15 @@ namespace TencentCloud
                     bool TagsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Data catalog source</p>
-                     * @return CatalogSource <p>Data catalog source</p>
+                     * 获取<p>Data catalog source.</p>
+                     * @return CatalogSource <p>Data catalog source.</p>
                      * 
                      */
                     std::string GetCatalogSource() const;
 
                     /**
-                     * 设置<p>Data catalog source</p>
-                     * @param _catalogSource <p>Data catalog source</p>
+                     * 设置<p>Data catalog source.</p>
+                     * @param _catalogSource <p>Data catalog source.</p>
                      * 
                      */
                     void SetCatalogSource(const std::string& _catalogSource);
@@ -388,15 +388,15 @@ namespace TencentCloud
                     bool CatalogSourceHasBeenSet() const;
 
                     /**
-                     * 获取<p>The data catalog name or database name on the connection side (only available for three-segment data sources in the analytics edition; empty string for two-segment data sources). For MySQL-kernel three-segment data sources such as Doris/StarRocks/TChouse-D: external catalog name; for PG-kernel three-segment data sources such as PostgreSQL/Tencent PG/GaussDB/Hologres: databaseName; for two-segment data sources such as MySQL: empty string. Note: This field is only valid for the analytics edition (CatalogSource=CONNECTION) and is not filled for the pro edition (METALAKE).</p>
-                     * @return ConnectionCatalogName <p>The data catalog name or database name on the connection side (only available for three-segment data sources in the analytics edition; empty string for two-segment data sources). For MySQL-kernel three-segment data sources such as Doris/StarRocks/TChouse-D: external catalog name; for PG-kernel three-segment data sources such as PostgreSQL/Tencent PG/GaussDB/Hologres: databaseName; for two-segment data sources such as MySQL: empty string. Note: This field is only valid for the analytics edition (CatalogSource=CONNECTION) and is not filled for the pro edition (METALAKE).</p>
+                     * 获取<p>Catalog name or database name on the connection side (only available for three-part data sources in the analysis edition; empty string for two-part data sources). For MySQL-kernel three-part data sources such as Doris, StarRocks, and TChouse-D: external catalog name. For PG-kernel three-part data sources such as PostgreSQL, Tencent PG, GaussDB, and Hologres: databaseName. For two-part data sources such as MySQL: empty string. Note: This field is valid only in the analysis edition (CatalogSource=CONNECTION) and is not populated in the professional edition (METALAKE).</p>
+                     * @return ConnectionCatalogName <p>Catalog name or database name on the connection side (only available for three-part data sources in the analysis edition; empty string for two-part data sources). For MySQL-kernel three-part data sources such as Doris, StarRocks, and TChouse-D: external catalog name. For PG-kernel three-part data sources such as PostgreSQL, Tencent PG, GaussDB, and Hologres: databaseName. For two-part data sources such as MySQL: empty string. Note: This field is valid only in the analysis edition (CatalogSource=CONNECTION) and is not populated in the professional edition (METALAKE).</p>
                      * 
                      */
                     std::string GetConnectionCatalogName() const;
 
                     /**
-                     * 设置<p>The data catalog name or database name on the connection side (only available for three-segment data sources in the analytics edition; empty string for two-segment data sources). For MySQL-kernel three-segment data sources such as Doris/StarRocks/TChouse-D: external catalog name; for PG-kernel three-segment data sources such as PostgreSQL/Tencent PG/GaussDB/Hologres: databaseName; for two-segment data sources such as MySQL: empty string. Note: This field is only valid for the analytics edition (CatalogSource=CONNECTION) and is not filled for the pro edition (METALAKE).</p>
-                     * @param _connectionCatalogName <p>The data catalog name or database name on the connection side (only available for three-segment data sources in the analytics edition; empty string for two-segment data sources). For MySQL-kernel three-segment data sources such as Doris/StarRocks/TChouse-D: external catalog name; for PG-kernel three-segment data sources such as PostgreSQL/Tencent PG/GaussDB/Hologres: databaseName; for two-segment data sources such as MySQL: empty string. Note: This field is only valid for the analytics edition (CatalogSource=CONNECTION) and is not filled for the pro edition (METALAKE).</p>
+                     * 设置<p>Catalog name or database name on the connection side (only available for three-part data sources in the analysis edition; empty string for two-part data sources). For MySQL-kernel three-part data sources such as Doris, StarRocks, and TChouse-D: external catalog name. For PG-kernel three-part data sources such as PostgreSQL, Tencent PG, GaussDB, and Hologres: databaseName. For two-part data sources such as MySQL: empty string. Note: This field is valid only in the analysis edition (CatalogSource=CONNECTION) and is not populated in the professional edition (METALAKE).</p>
+                     * @param _connectionCatalogName <p>Catalog name or database name on the connection side (only available for three-part data sources in the analysis edition; empty string for two-part data sources). For MySQL-kernel three-part data sources such as Doris, StarRocks, and TChouse-D: external catalog name. For PG-kernel three-part data sources such as PostgreSQL, Tencent PG, GaussDB, and Hologres: databaseName. For two-part data sources such as MySQL: empty string. Note: This field is valid only in the analysis edition (CatalogSource=CONNECTION) and is not populated in the professional edition (METALAKE).</p>
                      * 
                      */
                     void SetConnectionCatalogName(const std::string& _connectionCatalogName);
@@ -423,91 +423,91 @@ namespace TencentCloud
                     bool m_nameHasBeenSet;
 
                     /**
-                     * <p>Data catalog type</p>
+                     * <p>Data catalog type.</p>
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * <p>Data catalog description</p>
+                     * <p>Data catalog description.</p>
                      */
                     std::string m_comment;
                     bool m_commentHasBeenSet;
 
                     /**
-                     * <p>Status info: being registered 0, trial 1, connected successfully 2, connection failure 3, deleting 4, deleted 5</p>
+                     * <p>Status information: Registering: 0, pending test: 1, connected: 2, connection failed: 3, deleting: 4, deleted: 5.</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * <p>Data catalog properties</p>
+                     * <p>Data catalog attributes.</p>
                      */
                     std::vector<KVPair> m_properties;
                     bool m_propertiesHasBeenSet;
 
                     /**
-                     * <p>Operator</p>
+                     * <p>Operator.</p>
                      */
                     std::string m_operator;
                     bool m_operatorHasBeenSet;
 
                     /**
-                     * <p>Responsible person information.</p>
+                     * <p>Owner information.</p>
                      */
                     MetaOwner m_metaOwner;
                     bool m_metaOwnerHasBeenSet;
 
                     /**
-                     * <p>Audit information</p>
+                     * <p>Audit information.</p>
                      */
                     Audit m_audit;
                     bool m_auditHasBeenSet;
 
                     /**
-                     * <p>Globally unique ID of the asset</p>
+                     * <p>Globally unique asset ID.</p>
                      */
                     std::string m_assetGuid;
                     bool m_assetGuidHasBeenSet;
 
                     /**
-                     * <p>Current workspace permission level. The value corresponds to PermissionLevel: 0 - no permission, 1 - read-only, 2 - read-write</p>
+                     * <p>Current workspace permission level. The value corresponds to PermissionLevel: 0: no permission, 1: read-only, 2: read/write.</p>
                      */
                     int64_t m_currentWorkspacePermissionLevel;
                     bool m_currentWorkspacePermissionLevelHasBeenSet;
 
                     /**
-                     * <p>tccatalog.identifier in tccatalog properties</p>
+                     * <p>tccatalog.identifier in tccatalog attributes.</p>
                      */
                     std::string m_identifier;
                     bool m_identifierHasBeenSet;
 
                     /**
-                     * <p>Permission information of the current user for this entity.</p>
+                     * <p>Permission information of the current user on this entity.</p>
                      */
                     PermissionDetail m_permissionDetail;
                     bool m_permissionDetailHasBeenSet;
 
                     /**
-                     * <p>Whether it is an external data Catalog (a Catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, DLC). true: external Catalog, false: built-in Catalog (TABLE/MODEL/VOLUME)</p>
+                     * <p>Indicates whether it is an external data catalog (a catalog created based on a data source connection, such as MYSQL, EMR_HIVE, TCHOUSE_D, POSTGRESQL, or DLC). true: external catalog; false: built-in catalog (TABLE/MODEL/VOLUME).</p>
                      */
                     bool m_isExternal;
                     bool m_isExternalHasBeenSet;
 
                     /**
-                     * <p>Tag information list. Note: It is returned only when FetchTags=true in the request. By default, it is not returned.</p>
+                     * <p>List of tag information. Note: This is returned only when FetchTags=true in the request. By default, it is not returned.</p>
                      */
                     std::vector<CommonTagInfo> m_tags;
                     bool m_tagsHasBeenSet;
 
                     /**
-                     * <p>Data catalog source</p>
+                     * <p>Data catalog source.</p>
                      */
                     std::string m_catalogSource;
                     bool m_catalogSourceHasBeenSet;
 
                     /**
-                     * <p>The data catalog name or database name on the connection side (only available for three-segment data sources in the analytics edition; empty string for two-segment data sources). For MySQL-kernel three-segment data sources such as Doris/StarRocks/TChouse-D: external catalog name; for PG-kernel three-segment data sources such as PostgreSQL/Tencent PG/GaussDB/Hologres: databaseName; for two-segment data sources such as MySQL: empty string. Note: This field is only valid for the analytics edition (CatalogSource=CONNECTION) and is not filled for the pro edition (METALAKE).</p>
+                     * <p>Catalog name or database name on the connection side (only available for three-part data sources in the analysis edition; empty string for two-part data sources). For MySQL-kernel three-part data sources such as Doris, StarRocks, and TChouse-D: external catalog name. For PG-kernel three-part data sources such as PostgreSQL, Tencent PG, GaussDB, and Hologres: databaseName. For two-part data sources such as MySQL: empty string. Note: This field is valid only in the analysis edition (CatalogSource=CONNECTION) and is not populated in the professional edition (METALAKE).</p>
                      */
                     std::string m_connectionCatalogName;
                     bool m_connectionCatalogNameHasBeenSet;

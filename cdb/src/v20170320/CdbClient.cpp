@@ -6240,6 +6240,56 @@ CdbClient::ModifyDBInstanceProjectOutcomeCallable CdbClient::ModifyDBInstancePro
     return prom->get_future();
 }
 
+CdbClient::ModifyDBInstanceReadOnlyStatusOutcome CdbClient::ModifyDBInstanceReadOnlyStatus(const ModifyDBInstanceReadOnlyStatusRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyDBInstanceReadOnlyStatus");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyDBInstanceReadOnlyStatusResponse rsp = ModifyDBInstanceReadOnlyStatusResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyDBInstanceReadOnlyStatusOutcome(rsp);
+        else
+            return ModifyDBInstanceReadOnlyStatusOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyDBInstanceReadOnlyStatusOutcome(outcome.GetError());
+    }
+}
+
+void CdbClient::ModifyDBInstanceReadOnlyStatusAsync(const ModifyDBInstanceReadOnlyStatusRequest& request, const ModifyDBInstanceReadOnlyStatusAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyDBInstanceReadOnlyStatusRequest&;
+    using Resp = ModifyDBInstanceReadOnlyStatusResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyDBInstanceReadOnlyStatus", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CdbClient::ModifyDBInstanceReadOnlyStatusOutcomeCallable CdbClient::ModifyDBInstanceReadOnlyStatusCallable(const ModifyDBInstanceReadOnlyStatusRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyDBInstanceReadOnlyStatusOutcome>>();
+    ModifyDBInstanceReadOnlyStatusAsync(
+    request,
+    [prom](
+        const CdbClient*,
+        const ModifyDBInstanceReadOnlyStatusRequest&,
+        ModifyDBInstanceReadOnlyStatusOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CdbClient::ModifyDBInstanceSecurityGroupsOutcome CdbClient::ModifyDBInstanceSecurityGroups(const ModifyDBInstanceSecurityGroupsRequest &request)
 {
     auto outcome = MakeRequest(request, "ModifyDBInstanceSecurityGroups");

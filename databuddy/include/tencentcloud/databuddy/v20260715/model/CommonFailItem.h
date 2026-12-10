@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>uin or groupId</p>
-                     * @return Item <p>uin or groupId</p>
+                     * 获取<p>uin or group ID.</p>
+                     * @return Item <p>uin or group ID.</p>
                      * 
                      */
                     std::string GetItem() const;
 
                     /**
-                     * 设置<p>uin or groupId</p>
-                     * @param _item <p>uin or groupId</p>
+                     * 设置<p>uin or group ID.</p>
+                     * @param _item <p>uin or group ID.</p>
                      * 
                      */
                     void SetItem(const std::string& _item);
@@ -91,7 +91,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>uin or groupId</p>
+                     * <p>uin or group ID.</p>
                      */
                     std::string m_item;
                     bool m_itemHasBeenSet;

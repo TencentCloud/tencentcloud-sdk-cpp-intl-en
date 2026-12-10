@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Terminate the computational resource and return the result.
+                * Result of stopping the compute resource
                 */
                 class StopComputeRsp : public AbstractModel
                 {

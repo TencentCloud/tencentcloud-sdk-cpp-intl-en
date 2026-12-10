@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Outcome of a single operation. Shared by RunWorkflow / RerunWorkflowRun / KillWorkflowRun: RunWorkflow — WorkflowId / WorkflowName have values, WorkflowRunId is empty. RerunWorkflowRun — WorkflowId / WorkflowName / WorkflowRunId all have values. KillWorkflowRun — WorkflowId / WorkflowName / WorkflowRunId all have values.
+                * Execution result of a single operation item. It is shared by RunWorkflow / RerunWorkflowRun / KillWorkflowRun: RunWorkflow — WorkflowId / WorkflowName have values, and WorkflowRunId is empty. RerunWorkflowRun — WorkflowId / WorkflowName / WorkflowRunId all have values. KillWorkflowRun — WorkflowId / WorkflowName / WorkflowRunId all have values.
                 */
                 class RunActionBrief : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Workflow ID
-                     * @return WorkflowId Workflow ID
+                     * 获取Workflow ID.
+                     * @return WorkflowId Workflow ID.
                      * 
                      */
                     std::string GetWorkflowId() const;
 
                     /**
-                     * 设置Workflow ID
-                     * @param _workflowId Workflow ID
+                     * 设置Workflow ID.
+                     * @param _workflowId Workflow ID.
                      * 
                      */
                     void SetWorkflowId(const std::string& _workflowId);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool WorkflowNameHasBeenSet() const;
 
                     /**
-                     * 获取Operation action ID, used to trace the specific executed action.
-                     * @return RunActionId Operation action ID, used to trace the specific executed action.
+                     * 获取Operation action ID, used to track the specific execution action.
+                     * @return RunActionId Operation action ID, used to track the specific execution action.
                      * 
                      */
                     std::string GetRunActionId() const;
 
                     /**
-                     * 设置Operation action ID, used to trace the specific executed action.
-                     * @param _runActionId Operation action ID, used to trace the specific executed action.
+                     * 设置Operation action ID, used to track the specific execution action.
+                     * @param _runActionId Operation action ID, used to track the specific execution action.
                      * 
                      */
                     void SetRunActionId(const std::string& _runActionId);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool RunActionIdHasBeenSet() const;
 
                     /**
-                     * 获取Failure error message. When the operation fails, a specific error description is returned.
-                     * @return ErrorMessage Failure error message. When the operation fails, a specific error description is returned.
+                     * 获取Error message returned when the operation fails.
+                     * @return ErrorMessage Error message returned when the operation fails.
                      * 
                      */
                     std::string GetErrorMessage() const;
 
                     /**
-                     * 设置Failure error message. When the operation fails, a specific error description is returned.
-                     * @param _errorMessage Failure error message. When the operation fails, a specific error description is returned.
+                     * 设置Error message returned when the operation fails.
+                     * @param _errorMessage Error message returned when the operation fails.
                      * 
                      */
                     void SetErrorMessage(const std::string& _errorMessage);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool ErrorMessageHasBeenSet() const;
 
                     /**
-                     * 获取Operation status. `true` indicates success, and `false` indicates failure.
-                     * @return OpStatus Operation status. `true` indicates success, and `false` indicates failure.
+                     * 获取Operation status. true indicates success, and false indicates failure.
+                     * @return OpStatus Operation status. true indicates success, and false indicates failure.
                      * 
                      */
                     bool GetOpStatus() const;
 
                     /**
-                     * 设置Operation status. `true` indicates success, and `false` indicates failure.
-                     * @param _opStatus Operation status. `true` indicates success, and `false` indicates failure.
+                     * 设置Operation status. true indicates success, and false indicates failure.
+                     * @param _opStatus Operation status. true indicates success, and false indicates failure.
                      * 
                      */
                     void SetOpStatus(const bool& _opStatus);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool OpStatusHasBeenSet() const;
 
                     /**
-                     * 获取Workflow running ID. In rerun/termination scenarios, the operated running ID is returned. It is empty in the run workflow scenario.
-                     * @return WorkflowRunId Workflow running ID. In rerun/termination scenarios, the operated running ID is returned. It is empty in the run workflow scenario.
+                     * 获取Workflow run ID. In rerun/termination scenarios, returns the ID of the operated run. In the run workflow scenario, it is empty.
+                     * @return WorkflowRunId Workflow run ID. In rerun/termination scenarios, returns the ID of the operated run. In the run workflow scenario, it is empty.
                      * 
                      */
                     std::string GetWorkflowRunId() const;
 
                     /**
-                     * 设置Workflow running ID. In rerun/termination scenarios, the operated running ID is returned. It is empty in the run workflow scenario.
-                     * @param _workflowRunId Workflow running ID. In rerun/termination scenarios, the operated running ID is returned. It is empty in the run workflow scenario.
+                     * 设置Workflow run ID. In rerun/termination scenarios, returns the ID of the operated run. In the run workflow scenario, it is empty.
+                     * @param _workflowRunId Workflow run ID. In rerun/termination scenarios, returns the ID of the operated run. In the run workflow scenario, it is empty.
                      * 
                      */
                     void SetWorkflowRunId(const std::string& _workflowRunId);
@@ -175,7 +175,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Workflow ID
+                     * Workflow ID.
                      */
                     std::string m_workflowId;
                     bool m_workflowIdHasBeenSet;
@@ -187,25 +187,25 @@ namespace TencentCloud
                     bool m_workflowNameHasBeenSet;
 
                     /**
-                     * Operation action ID, used to trace the specific executed action.
+                     * Operation action ID, used to track the specific execution action.
                      */
                     std::string m_runActionId;
                     bool m_runActionIdHasBeenSet;
 
                     /**
-                     * Failure error message. When the operation fails, a specific error description is returned.
+                     * Error message returned when the operation fails.
                      */
                     std::string m_errorMessage;
                     bool m_errorMessageHasBeenSet;
 
                     /**
-                     * Operation status. `true` indicates success, and `false` indicates failure.
+                     * Operation status. true indicates success, and false indicates failure.
                      */
                     bool m_opStatus;
                     bool m_opStatusHasBeenSet;
 
                     /**
-                     * Workflow running ID. In rerun/termination scenarios, the operated running ID is returned. It is empty in the run workflow scenario.
+                     * Workflow run ID. In rerun/termination scenarios, returns the ID of the operated run. In the run workflow scenario, it is empty.
                      */
                     std::string m_workflowRunId;
                     bool m_workflowRunIdHasBeenSet;

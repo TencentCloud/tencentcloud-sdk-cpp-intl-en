@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Workflow advanced setting.
+                * Workflow advanced settings.
                 */
                 class WorkflowAdvanceConfig : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Queue mode. ON (default) and OFF.
-                     * @return QueuingMode Queue mode. ON (default) and OFF.
+                     * 获取Queueing mode. ON (default) or OFF.
+                     * @return QueuingMode Queueing mode. ON (default) or OFF.
                      * 
                      */
                     std::string GetQueuingMode() const;
 
                     /**
-                     * 设置Queue mode. ON (default) and OFF.
-                     * @param _queuingMode Queue mode. ON (default) and OFF.
+                     * 设置Queueing mode. ON (default) or OFF.
+                     * @param _queuingMode Queueing mode. ON (default) or OFF.
                      * 
                      */
                     void SetQueuingMode(const std::string& _queuingMode);
@@ -71,11 +71,11 @@ namespace TencentCloud
                      * 获取	
 The default value is 1.
 
-When QueuingMode is ON, the MaxConcurrentNum setting takes effect. Input only integers larger than 0. Invalid input is automatically converted to 1.
+MaxConcurrentNum takes effect only when QueuingMode is ON. Only an integer greater than 0 can be entered. An invalid value is automatically converted to 1.
                      * @return MaxConcurrentNum 	
 The default value is 1.
 
-When QueuingMode is ON, the MaxConcurrentNum setting takes effect. Input only integers larger than 0. Invalid input is automatically converted to 1.
+MaxConcurrentNum takes effect only when QueuingMode is ON. Only an integer greater than 0 can be entered. An invalid value is automatically converted to 1.
                      * 
                      */
                     int64_t GetMaxConcurrentNum() const;
@@ -84,11 +84,11 @@ When QueuingMode is ON, the MaxConcurrentNum setting takes effect. Input only in
                      * 设置	
 The default value is 1.
 
-When QueuingMode is ON, the MaxConcurrentNum setting takes effect. Input only integers larger than 0. Invalid input is automatically converted to 1.
+MaxConcurrentNum takes effect only when QueuingMode is ON. Only an integer greater than 0 can be entered. An invalid value is automatically converted to 1.
                      * @param _maxConcurrentNum 	
 The default value is 1.
 
-When QueuingMode is ON, the MaxConcurrentNum setting takes effect. Input only integers larger than 0. Invalid input is automatically converted to 1.
+MaxConcurrentNum takes effect only when QueuingMode is ON. Only an integer greater than 0 can be entered. An invalid value is automatically converted to 1.
                      * 
                      */
                     void SetMaxConcurrentNum(const int64_t& _maxConcurrentNum);
@@ -103,7 +103,7 @@ When QueuingMode is ON, the MaxConcurrentNum setting takes effect. Input only in
                 private:
 
                     /**
-                     * Queue mode. ON (default) and OFF.
+                     * Queueing mode. ON (default) or OFF.
                      */
                     std::string m_queuingMode;
                     bool m_queuingModeHasBeenSet;
@@ -112,7 +112,7 @@ When QueuingMode is ON, the MaxConcurrentNum setting takes effect. Input only in
                      * 	
 The default value is 1.
 
-When QueuingMode is ON, the MaxConcurrentNum setting takes effect. Input only integers larger than 0. Invalid input is automatically converted to 1.
+MaxConcurrentNum takes effect only when QueuingMode is ON. Only an integer greater than 0 can be entered. An invalid value is automatically converted to 1.
                      */
                     int64_t m_maxConcurrentNum;
                     bool m_maxConcurrentNumHasBeenSet;

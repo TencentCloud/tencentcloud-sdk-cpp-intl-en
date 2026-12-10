@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Workflow run list response content</p>
-                     * @return Data <p>Workflow run list response content</p>
+                     * 获取<p>Response content of the workflow run list.</p>
+                     * @return Data <p>Response content of the workflow run list.</p>
                      * 
                      */
                     ListWorkflowRunsRsp GetData() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Workflow run list response content</p>
+                     * <p>Response content of the workflow run list.</p>
                      */
                     ListWorkflowRunsRsp m_data;
                     bool m_dataHasBeenSet;

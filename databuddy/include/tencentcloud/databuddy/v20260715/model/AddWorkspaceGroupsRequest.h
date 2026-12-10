@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取User group ID, which can be obtained through the ListWorkspaceGroups API.
-                     * @return GroupIds User group ID, which can be obtained through the ListWorkspaceGroups API.
+                     * 获取<p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
+                     * @return GroupIds <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
                      * 
                      */
                     std::vector<std::string> GetGroupIds() const;
 
                     /**
-                     * 设置User group ID, which can be obtained through the ListWorkspaceGroups API.
-                     * @param _groupIds User group ID, which can be obtained through the ListWorkspaceGroups API.
+                     * 设置<p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
+                     * @param _groupIds <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
                      * 
                      */
                     void SetGroupIds(const std::vector<std::string>& _groupIds);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool GroupIdsHasBeenSet() const;
 
                     /**
-                     * 获取Workspace ID
-                     * @return WorkspaceId Workspace ID
+                     * 获取<p>Workspace ID</p>
+                     * @return WorkspaceId <p>Workspace ID</p>
                      * 
                      */
                     std::string GetWorkspaceId() const;
 
                     /**
-                     * 设置Workspace ID
-                     * @param _workspaceId Workspace ID
+                     * 设置<p>Workspace ID</p>
+                     * @param _workspaceId <p>Workspace ID</p>
                      * 
                      */
                     void SetWorkspaceId(const std::string& _workspaceId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool WorkspaceIdHasBeenSet() const;
 
                     /**
-                     * 获取Role ID, which can be obtained through the ListWorkspaceRoles API.
-                     * @return RoleIds Role ID, which can be obtained through the ListWorkspaceRoles API.
+                     * 获取<p>Role ID, which can be obtained through the ListWorkspaceRoles API.</p>
+                     * @return RoleIds <p>Role ID, which can be obtained through the ListWorkspaceRoles API.</p>
                      * 
                      */
                     std::vector<std::string> GetRoleIds() const;
 
                     /**
-                     * 设置Role ID, which can be obtained through the ListWorkspaceRoles API.
-                     * @param _roleIds Role ID, which can be obtained through the ListWorkspaceRoles API.
+                     * 设置<p>Role ID, which can be obtained through the ListWorkspaceRoles API.</p>
+                     * @param _roleIds <p>Role ID, which can be obtained through the ListWorkspaceRoles API.</p>
                      * 
                      */
                     void SetRoleIds(const std::vector<std::string>& _roleIds);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * User group ID, which can be obtained through the ListWorkspaceGroups API.
+                     * <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
                      */
                     std::vector<std::string> m_groupIds;
                     bool m_groupIdsHasBeenSet;
 
                     /**
-                     * Workspace ID
+                     * <p>Workspace ID</p>
                      */
                     std::string m_workspaceId;
                     bool m_workspaceIdHasBeenSet;
 
                     /**
-                     * Role ID, which can be obtained through the ListWorkspaceRoles API.
+                     * <p>Role ID, which can be obtained through the ListWorkspaceRoles API.</p>
                      */
                     std::vector<std::string> m_roleIds;
                     bool m_roleIdsHasBeenSet;

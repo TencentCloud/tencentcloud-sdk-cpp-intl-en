@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Deleted file ID.</p>
-                     * @return FileId <p>Deleted file ID.</p>
+                     * 获取<p>ID of the deleted file</p>
+                     * @return FileId <p>ID of the deleted file</p>
                      * 
                      */
                     std::string GetFileId() const;
 
                     /**
-                     * 设置<p>Deleted file ID.</p>
-                     * @param _fileId <p>Deleted file ID.</p>
+                     * 设置<p>ID of the deleted file</p>
+                     * @param _fileId <p>ID of the deleted file</p>
                      * 
                      */
                     void SetFileId(const std::string& _fileId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool FileIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether deletion is successful</p>
-                     * @return Status <p>Whether deletion is successful</p>
+                     * 获取<p>Whether the deletion is successful</p>
+                     * @return Status <p>Whether the deletion is successful</p>
                      * 
                      */
                     bool GetStatus() const;
 
                     /**
-                     * 设置<p>Whether deletion is successful</p>
-                     * @param _status <p>Whether deletion is successful</p>
+                     * 设置<p>Whether the deletion is successful</p>
+                     * @param _status <p>Whether the deletion is successful</p>
                      * 
                      */
                     void SetStatus(const bool& _status);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Deleted file ID.</p>
+                     * <p>ID of the deleted file</p>
                      */
                     std::string m_fileId;
                     bool m_fileIdHasBeenSet;
 
                     /**
-                     * <p>Whether deletion is successful</p>
+                     * <p>Whether the deletion is successful</p>
                      */
                     bool m_status;
                     bool m_statusHasBeenSet;

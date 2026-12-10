@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool WorkspaceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>ID of the workflow to be updated. You can obtain it through ListWorkflows. Required</p>
-                     * @return WorkflowId <p>ID of the workflow to be updated. You can obtain it through ListWorkflows. Required</p>
+                     * 获取<p>ID of the workflow to update, which can be obtained through ListWorkflows. Required.</p>
+                     * @return WorkflowId <p>ID of the workflow to update, which can be obtained through ListWorkflows. Required.</p>
                      * 
                      */
                     std::string GetWorkflowId() const;
 
                     /**
-                     * 设置<p>ID of the workflow to be updated. You can obtain it through ListWorkflows. Required</p>
-                     * @param _workflowId <p>ID of the workflow to be updated. You can obtain it through ListWorkflows. Required</p>
+                     * 设置<p>ID of the workflow to update, which can be obtained through ListWorkflows. Required.</p>
+                     * @param _workflowId <p>ID of the workflow to update, which can be obtained through ListWorkflows. Required.</p>
                      * 
                      */
                     void SetWorkflowId(const std::string& _workflowId);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool WorkflowIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of field names to be cleared, used to reset the specified fields to empty</p>
-                     * @return FieldToRemoveList <p>List of field names to be cleared, used to reset the specified fields to empty</p>
+                     * 获取<p>List of field names to clear, used to reset the specified fields to empty.</p>
+                     * @return FieldToRemoveList <p>List of field names to clear, used to reset the specified fields to empty.</p>
                      * 
                      */
                     std::vector<std::string> GetFieldToRemoveList() const;
 
                     /**
-                     * 设置<p>List of field names to be cleared, used to reset the specified fields to empty</p>
-                     * @param _fieldToRemoveList <p>List of field names to be cleared, used to reset the specified fields to empty</p>
+                     * 设置<p>List of field names to clear, used to reset the specified fields to empty.</p>
+                     * @param _fieldToRemoveList <p>List of field names to clear, used to reset the specified fields to empty.</p>
                      * 
                      */
                     void SetFieldToRemoveList(const std::vector<std::string>& _fieldToRemoveList);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool FieldToRemoveListHasBeenSet() const;
 
                     /**
-                     * 获取<p>After the update, only import the parts of the workflow configuration that need to be changed</p>
-                     * @return NewSetting <p>After the update, only import the parts of the workflow configuration that need to be changed</p>
+                     * 获取<p>Updated workflow configuration. Only the parts that need to be changed are required.</p>
+                     * @return NewSetting <p>Updated workflow configuration. Only the parts that need to be changed are required.</p>
                      * 
                      */
                     Workflow GetNewSetting() const;
 
                     /**
-                     * 设置<p>After the update, only import the parts of the workflow configuration that need to be changed</p>
-                     * @param _newSetting <p>After the update, only import the parts of the workflow configuration that need to be changed</p>
+                     * 设置<p>Updated workflow configuration. Only the parts that need to be changed are required.</p>
+                     * @param _newSetting <p>Updated workflow configuration. Only the parts that need to be changed are required.</p>
                      * 
                      */
                     void SetNewSetting(const Workflow& _newSetting);
@@ -136,19 +136,19 @@ namespace TencentCloud
                     bool m_workspaceIdHasBeenSet;
 
                     /**
-                     * <p>ID of the workflow to be updated. You can obtain it through ListWorkflows. Required</p>
+                     * <p>ID of the workflow to update, which can be obtained through ListWorkflows. Required.</p>
                      */
                     std::string m_workflowId;
                     bool m_workflowIdHasBeenSet;
 
                     /**
-                     * <p>List of field names to be cleared, used to reset the specified fields to empty</p>
+                     * <p>List of field names to clear, used to reset the specified fields to empty.</p>
                      */
                     std::vector<std::string> m_fieldToRemoveList;
                     bool m_fieldToRemoveListHasBeenSet;
 
                     /**
-                     * <p>After the update, only import the parts of the workflow configuration that need to be changed</p>
+                     * <p>Updated workflow configuration. Only the parts that need to be changed are required.</p>
                      */
                     Workflow m_newSetting;
                     bool m_newSettingHasBeenSet;

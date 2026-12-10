@@ -1,0 +1,215 @@
+/*
+ * Copyright (c) 2017-2025 Tencent. All Rights Reserved.
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *    http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+#ifndef TENCENTCLOUD_MAKERS_V20261113_MODEL_DESCRIBEBLOBSTATSREQUEST_H_
+#define TENCENTCLOUD_MAKERS_V20261113_MODEL_DESCRIBEBLOBSTATSREQUEST_H_
+
+#include <string>
+#include <vector>
+#include <map>
+#include <tencentcloud/core/AbstractModel.h>
+
+
+namespace TencentCloud
+{
+    namespace Makers
+    {
+        namespace V20261113
+        {
+            namespace Model
+            {
+                /**
+                * DescribeBlobStats request structure.
+                */
+                class DescribeBlobStatsRequest : public AbstractModel
+                {
+                public:
+                    DescribeBlobStatsRequest();
+                    ~DescribeBlobStatsRequest() = default;
+                    std::string ToJsonString() const;
+
+
+                    /**
+                     * 获取<p>Makers site ID</p>
+                     * @return ZoneId <p>Makers site ID</p>
+                     * 
+                     */
+                    std::string GetZoneId() const;
+
+                    /**
+                     * 设置<p>Makers site ID</p>
+                     * @param _zoneId <p>Makers site ID</p>
+                     * 
+                     */
+                    void SetZoneId(const std::string& _zoneId);
+
+                    /**
+                     * 判断参数 ZoneId 是否已赋值
+                     * @return ZoneId 是否已赋值
+                     * 
+                     */
+                    bool ZoneIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Aggregation granularity: 5min, 1hour, or 1day</p>
+                     * @return Granularity <p>Aggregation granularity: 5min, 1hour, or 1day</p>
+                     * 
+                     */
+                    std::string GetGranularity() const;
+
+                    /**
+                     * 设置<p>Aggregation granularity: 5min, 1hour, or 1day</p>
+                     * @param _granularity <p>Aggregation granularity: 5min, 1hour, or 1day</p>
+                     * 
+                     */
+                    void SetGranularity(const std::string& _granularity);
+
+                    /**
+                     * 判断参数 Granularity 是否已赋值
+                     * @return Granularity 是否已赋值
+                     * 
+                     */
+                    bool GranularityHasBeenSet() const;
+
+                    /**
+                     * 获取<p>UTC start time in the format of YYYY-MM-DD HH:mm:ss</p>
+                     * @return StartTime <p>UTC start time in the format of YYYY-MM-DD HH:mm:ss</p>
+                     * 
+                     */
+                    std::string GetStartTime() const;
+
+                    /**
+                     * 设置<p>UTC start time in the format of YYYY-MM-DD HH:mm:ss</p>
+                     * @param _startTime <p>UTC start time in the format of YYYY-MM-DD HH:mm:ss</p>
+                     * 
+                     */
+                    void SetStartTime(const std::string& _startTime);
+
+                    /**
+                     * 判断参数 StartTime 是否已赋值
+                     * @return StartTime 是否已赋值
+                     * 
+                     */
+                    bool StartTimeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>UTC end time in the format of YYYY-MM-DD HH:mm:ss</p>
+                     * @return EndTime <p>UTC end time in the format of YYYY-MM-DD HH:mm:ss</p>
+                     * 
+                     */
+                    std::string GetEndTime() const;
+
+                    /**
+                     * 设置<p>UTC end time in the format of YYYY-MM-DD HH:mm:ss</p>
+                     * @param _endTime <p>UTC end time in the format of YYYY-MM-DD HH:mm:ss</p>
+                     * 
+                     */
+                    void SetEndTime(const std::string& _endTime);
+
+                    /**
+                     * 判断参数 EndTime 是否已赋值
+                     * @return EndTime 是否已赋值
+                     * 
+                     */
+                    bool EndTimeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Project ID. If not specified, data is aggregated by site.</p>
+                     * @return ProjectId <p>Project ID. If not specified, data is aggregated by site.</p>
+                     * 
+                     */
+                    std::string GetProjectId() const;
+
+                    /**
+                     * 设置<p>Project ID. If not specified, data is aggregated by site.</p>
+                     * @param _projectId <p>Project ID. If not specified, data is aggregated by site.</p>
+                     * 
+                     */
+                    void SetProjectId(const std::string& _projectId);
+
+                    /**
+                     * 判断参数 ProjectId 是否已赋值
+                     * @return ProjectId 是否已赋值
+                     * 
+                     */
+                    bool ProjectIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Timezone offset in minutes. Positive values indicate east of UTC. For example, the offset for UTC+8 is 480.</p>
+                     * @return TimezoneOffset <p>Timezone offset in minutes. Positive values indicate east of UTC. For example, the offset for UTC+8 is 480.</p>
+                     * 
+                     */
+                    int64_t GetTimezoneOffset() const;
+
+                    /**
+                     * 设置<p>Timezone offset in minutes. Positive values indicate east of UTC. For example, the offset for UTC+8 is 480.</p>
+                     * @param _timezoneOffset <p>Timezone offset in minutes. Positive values indicate east of UTC. For example, the offset for UTC+8 is 480.</p>
+                     * 
+                     */
+                    void SetTimezoneOffset(const int64_t& _timezoneOffset);
+
+                    /**
+                     * 判断参数 TimezoneOffset 是否已赋值
+                     * @return TimezoneOffset 是否已赋值
+                     * 
+                     */
+                    bool TimezoneOffsetHasBeenSet() const;
+
+                private:
+
+                    /**
+                     * <p>Makers site ID</p>
+                     */
+                    std::string m_zoneId;
+                    bool m_zoneIdHasBeenSet;
+
+                    /**
+                     * <p>Aggregation granularity: 5min, 1hour, or 1day</p>
+                     */
+                    std::string m_granularity;
+                    bool m_granularityHasBeenSet;
+
+                    /**
+                     * <p>UTC start time in the format of YYYY-MM-DD HH:mm:ss</p>
+                     */
+                    std::string m_startTime;
+                    bool m_startTimeHasBeenSet;
+
+                    /**
+                     * <p>UTC end time in the format of YYYY-MM-DD HH:mm:ss</p>
+                     */
+                    std::string m_endTime;
+                    bool m_endTimeHasBeenSet;
+
+                    /**
+                     * <p>Project ID. If not specified, data is aggregated by site.</p>
+                     */
+                    std::string m_projectId;
+                    bool m_projectIdHasBeenSet;
+
+                    /**
+                     * <p>Timezone offset in minutes. Positive values indicate east of UTC. For example, the offset for UTC+8 is 480.</p>
+                     */
+                    int64_t m_timezoneOffset;
+                    bool m_timezoneOffsetHasBeenSet;
+
+                };
+            }
+        }
+    }
+}
+
+#endif // !TENCENTCLOUD_MAKERS_V20261113_MODEL_DESCRIBEBLOBSTATSREQUEST_H_

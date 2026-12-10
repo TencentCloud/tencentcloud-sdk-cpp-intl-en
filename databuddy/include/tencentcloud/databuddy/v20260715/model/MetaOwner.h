@@ -130,6 +130,48 @@ namespace TencentCloud
                      */
                     bool OwnerNameHasBeenSet() const;
 
+                    /**
+                     * 获取Data catalog source. Valid values refer to CatalogSourceEnum: METALAKE / CONNECTION / SETATS. When ListMetaOwners queries by the new parameter Catalogs, this field is populated based on the input parameter. When it queries by the old parameter FullNames, it is populated based on the top-level request parameter CatalogSource (default: METALAKE).
+                     * @return CatalogSource Data catalog source. Valid values refer to CatalogSourceEnum: METALAKE / CONNECTION / SETATS. When ListMetaOwners queries by the new parameter Catalogs, this field is populated based on the input parameter. When it queries by the old parameter FullNames, it is populated based on the top-level request parameter CatalogSource (default: METALAKE).
+                     * 
+                     */
+                    std::string GetCatalogSource() const;
+
+                    /**
+                     * 设置Data catalog source. Valid values refer to CatalogSourceEnum: METALAKE / CONNECTION / SETATS. When ListMetaOwners queries by the new parameter Catalogs, this field is populated based on the input parameter. When it queries by the old parameter FullNames, it is populated based on the top-level request parameter CatalogSource (default: METALAKE).
+                     * @param _catalogSource Data catalog source. Valid values refer to CatalogSourceEnum: METALAKE / CONNECTION / SETATS. When ListMetaOwners queries by the new parameter Catalogs, this field is populated based on the input parameter. When it queries by the old parameter FullNames, it is populated based on the top-level request parameter CatalogSource (default: METALAKE).
+                     * 
+                     */
+                    void SetCatalogSource(const std::string& _catalogSource);
+
+                    /**
+                     * 判断参数 CatalogSource 是否已赋值
+                     * @return CatalogSource 是否已赋值
+                     * 
+                     */
+                    bool CatalogSourceHasBeenSet() const;
+
+                    /**
+                     * 获取Data source connection ID, corresponding to the input parameter Catalogs[].ConnectionId. It is returned when CatalogSource=CONNECTION to distinguish the ownership of catalogs with the same name. It is empty for METALAKE / SETATS sources.
+                     * @return ConnectionId Data source connection ID, corresponding to the input parameter Catalogs[].ConnectionId. It is returned when CatalogSource=CONNECTION to distinguish the ownership of catalogs with the same name. It is empty for METALAKE / SETATS sources.
+                     * 
+                     */
+                    std::string GetConnectionId() const;
+
+                    /**
+                     * 设置Data source connection ID, corresponding to the input parameter Catalogs[].ConnectionId. It is returned when CatalogSource=CONNECTION to distinguish the ownership of catalogs with the same name. It is empty for METALAKE / SETATS sources.
+                     * @param _connectionId Data source connection ID, corresponding to the input parameter Catalogs[].ConnectionId. It is returned when CatalogSource=CONNECTION to distinguish the ownership of catalogs with the same name. It is empty for METALAKE / SETATS sources.
+                     * 
+                     */
+                    void SetConnectionId(const std::string& _connectionId);
+
+                    /**
+                     * 判断参数 ConnectionId 是否已赋值
+                     * @return ConnectionId 是否已赋值
+                     * 
+                     */
+                    bool ConnectionIdHasBeenSet() const;
+
                 private:
 
                     /**
@@ -155,6 +197,18 @@ namespace TencentCloud
                      */
                     std::string m_ownerName;
                     bool m_ownerNameHasBeenSet;
+
+                    /**
+                     * Data catalog source. Valid values refer to CatalogSourceEnum: METALAKE / CONNECTION / SETATS. When ListMetaOwners queries by the new parameter Catalogs, this field is populated based on the input parameter. When it queries by the old parameter FullNames, it is populated based on the top-level request parameter CatalogSource (default: METALAKE).
+                     */
+                    std::string m_catalogSource;
+                    bool m_catalogSourceHasBeenSet;
+
+                    /**
+                     * Data source connection ID, corresponding to the input parameter Catalogs[].ConnectionId. It is returned when CatalogSource=CONNECTION to distinguish the ownership of catalogs with the same name. It is empty for METALAKE / SETATS sources.
+                     */
+                    std::string m_connectionId;
+                    bool m_connectionIdHasBeenSet;
 
                 };
             }

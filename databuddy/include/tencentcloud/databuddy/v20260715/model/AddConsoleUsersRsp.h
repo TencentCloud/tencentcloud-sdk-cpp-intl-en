@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * for adding a console user
+                * Response to adding a console user
                 */
                 class AddConsoleUsersRsp : public AbstractModel
                 {

@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * for creating a console user group
+                * Response to creating a console user group.
                 */
                 class CreateConsoleGroupRsp : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取ID of the successfully created user group
-                     * @return GroupId ID of the successfully created user group
+                     * 获取ID of the created user group.
+                     * @return GroupId ID of the created user group.
                      * 
                      */
                     std::string GetGroupId() const;
 
                     /**
-                     * 设置ID of the successfully created user group
-                     * @param _groupId ID of the successfully created user group
+                     * 设置ID of the created user group.
+                     * @param _groupId ID of the created user group.
                      * 
                      */
                     void SetGroupId(const std::string& _groupId);
@@ -70,7 +70,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * ID of the successfully created user group
+                     * ID of the created user group.
                      */
                     std::string m_groupId;
                     bool m_groupIdHasBeenSet;

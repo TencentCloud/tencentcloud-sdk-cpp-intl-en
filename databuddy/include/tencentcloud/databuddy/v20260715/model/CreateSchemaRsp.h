@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * to schema creation
+                * Response to schema creation
                 */
                 class CreateSchemaRsp : public AbstractModel
                 {

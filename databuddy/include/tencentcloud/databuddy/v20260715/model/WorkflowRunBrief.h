@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Operating status of the workflow list item
+                * Running status of the workflow list item.
                 */
                 class WorkflowRunBrief : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Workflow running ID
-                     * @return WorkflowRunId Workflow running ID
+                     * 获取Workflow run ID.
+                     * @return WorkflowRunId Workflow run ID.
                      * 
                      */
                     std::string GetWorkflowRunId() const;
 
                     /**
-                     * 设置Workflow running ID
-                     * @param _workflowRunId Workflow running ID
+                     * 设置Workflow run ID.
+                     * @param _workflowRunId Workflow run ID.
                      * 
                      */
                     void SetWorkflowRunId(const std::string& _workflowRunId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool WorkflowRunIdHasBeenSet() const;
 
                     /**
-                     * 获取Start time in milliseconds.
-                     * @return RunStartTime Start time in milliseconds.
+                     * 获取Run start time, in milliseconds timestamp.
+                     * @return RunStartTime Run start time, in milliseconds timestamp.
                      * 
                      */
                     std::string GetRunStartTime() const;
 
                     /**
-                     * 设置Start time in milliseconds.
-                     * @param _runStartTime Start time in milliseconds.
+                     * 设置Run start time, in milliseconds timestamp.
+                     * @param _runStartTime Run start time, in milliseconds timestamp.
                      * 
                      */
                     void SetRunStartTime(const std::string& _runStartTime);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool RunStartTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("SUCCESS"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
-                     * @return RunState <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("SUCCESS"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+                     * 获取<p>Running status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Waiting&quot;), PENDING (&quot;Preparing&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), CANCELLED (&quot;Manually canceled&quot;), and so on.</p>
+                     * @return RunState <p>Running status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Waiting&quot;), PENDING (&quot;Preparing&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), CANCELLED (&quot;Manually canceled&quot;), and so on.</p>
                      * 
                      */
                     std::string GetRunState() const;
 
                     /**
-                     * 设置<p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("SUCCESS"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
-                     * @param _runState <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("SUCCESS"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+                     * 设置<p>Running status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Waiting&quot;), PENDING (&quot;Preparing&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), CANCELLED (&quot;Manually canceled&quot;), and so on.</p>
+                     * @param _runState <p>Running status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Waiting&quot;), PENDING (&quot;Preparing&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), CANCELLED (&quot;Manually canceled&quot;), and so on.</p>
                      * 
                      */
                     void SetRunState(const std::string& _runState);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool RunStateHasBeenSet() const;
 
                     /**
-                     * 获取Runtime error code
-                     * @return ErrorCodeString Runtime error code
+                     * 获取Run error code.
+                     * @return ErrorCodeString Run error code.
                      * 
                      */
                     std::string GetErrorCodeString() const;
 
                     /**
-                     * 设置Runtime error code
-                     * @param _errorCodeString Runtime error code
+                     * 设置Run error code.
+                     * @param _errorCodeString Run error code.
                      * 
                      */
                     void SetErrorCodeString(const std::string& _errorCodeString);
@@ -133,25 +133,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Workflow running ID
+                     * Workflow run ID.
                      */
                     std::string m_workflowRunId;
                     bool m_workflowRunIdHasBeenSet;
 
                     /**
-                     * Start time in milliseconds.
+                     * Run start time, in milliseconds timestamp.
                      */
                     std::string m_runStartTime;
                     bool m_runStartTimeHasBeenSet;
 
                     /**
-                     * <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("SUCCESS"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+                     * <p>Running status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Waiting&quot;), PENDING (&quot;Preparing&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), CANCELLED (&quot;Manually canceled&quot;), and so on.</p>
                      */
                     std::string m_runState;
                     bool m_runStateHasBeenSet;
 
                     /**
-                     * Runtime error code
+                     * Run error code.
                      */
                     std::string m_errorCodeString;
                     bool m_errorCodeStringHasBeenSet;

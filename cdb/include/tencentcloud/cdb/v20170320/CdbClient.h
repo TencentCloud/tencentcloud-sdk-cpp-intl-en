@@ -271,6 +271,8 @@
 #include <tencentcloud/cdb/v20170320/model/ModifyDBInstanceNameResponse.h>
 #include <tencentcloud/cdb/v20170320/model/ModifyDBInstanceProjectRequest.h>
 #include <tencentcloud/cdb/v20170320/model/ModifyDBInstanceProjectResponse.h>
+#include <tencentcloud/cdb/v20170320/model/ModifyDBInstanceReadOnlyStatusRequest.h>
+#include <tencentcloud/cdb/v20170320/model/ModifyDBInstanceReadOnlyStatusResponse.h>
 #include <tencentcloud/cdb/v20170320/model/ModifyDBInstanceSecurityGroupsRequest.h>
 #include <tencentcloud/cdb/v20170320/model/ModifyDBInstanceSecurityGroupsResponse.h>
 #include <tencentcloud/cdb/v20170320/model/ModifyDBInstanceVipVportRequest.h>
@@ -739,6 +741,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyDBInstanceProjectResponse> ModifyDBInstanceProjectOutcome;
                 typedef std::future<ModifyDBInstanceProjectOutcome> ModifyDBInstanceProjectOutcomeCallable;
                 typedef std::function<void(const CdbClient*, const Model::ModifyDBInstanceProjectRequest&, ModifyDBInstanceProjectOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyDBInstanceProjectAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyDBInstanceReadOnlyStatusResponse> ModifyDBInstanceReadOnlyStatusOutcome;
+                typedef std::future<ModifyDBInstanceReadOnlyStatusOutcome> ModifyDBInstanceReadOnlyStatusOutcomeCallable;
+                typedef std::function<void(const CdbClient*, const Model::ModifyDBInstanceReadOnlyStatusRequest&, ModifyDBInstanceReadOnlyStatusOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyDBInstanceReadOnlyStatusAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyDBInstanceSecurityGroupsResponse> ModifyDBInstanceSecurityGroupsOutcome;
                 typedef std::future<ModifyDBInstanceSecurityGroupsOutcome> ModifyDBInstanceSecurityGroupsOutcomeCallable;
                 typedef std::function<void(const CdbClient*, const Model::ModifyDBInstanceSecurityGroupsRequest&, ModifyDBInstanceSecurityGroupsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyDBInstanceSecurityGroupsAsyncHandler;
@@ -2011,6 +2016,15 @@ Note that when modifying account permissions, you need to pass in the full permi
                 ModifyDBInstanceProjectOutcome ModifyDBInstanceProject(const Model::ModifyDBInstanceProjectRequest &request);
                 void ModifyDBInstanceProjectAsync(const Model::ModifyDBInstanceProjectRequest& request, const ModifyDBInstanceProjectAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyDBInstanceProjectOutcomeCallable ModifyDBInstanceProjectCallable(const Model::ModifyDBInstanceProjectRequest& request);
+
+                /**
+                 *This API is used to set a MySQL cloud database instance to read-only.
+                 * @param req ModifyDBInstanceReadOnlyStatusRequest
+                 * @return ModifyDBInstanceReadOnlyStatusOutcome
+                 */
+                ModifyDBInstanceReadOnlyStatusOutcome ModifyDBInstanceReadOnlyStatus(const Model::ModifyDBInstanceReadOnlyStatusRequest &request);
+                void ModifyDBInstanceReadOnlyStatusAsync(const Model::ModifyDBInstanceReadOnlyStatusRequest& request, const ModifyDBInstanceReadOnlyStatusAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyDBInstanceReadOnlyStatusOutcomeCallable ModifyDBInstanceReadOnlyStatusCallable(const Model::ModifyDBInstanceReadOnlyStatusRequest& request);
 
                 /**
                  *This API (ModifyDBInstanceSecurityGroups) is used to modify the security groups bound to a TencentDB instance.

@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Upstream task ID</p>
-                     * @return UpstreamTaskId <p>Upstream task ID</p>
+                     * 获取<p>Upstream task ID.</p>
+                     * @return UpstreamTaskId <p>Upstream task ID.</p>
                      * 
                      */
                     std::string GetUpstreamTaskId() const;
 
                     /**
-                     * 设置<p>Upstream task ID</p>
-                     * @param _upstreamTaskId <p>Upstream task ID</p>
+                     * 设置<p>Upstream task ID.</p>
+                     * @param _upstreamTaskId <p>Upstream task ID.</p>
                      * 
                      */
                     void SetUpstreamTaskId(const std::string& _upstreamTaskId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool UpstreamTaskIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Upstream task name</p>
-                     * @return UpstreamTaskName <p>Upstream task name</p>
+                     * 获取<p>Upstream task name.</p>
+                     * @return UpstreamTaskName <p>Upstream task name.</p>
                      * 
                      */
                     std::string GetUpstreamTaskName() const;
 
                     /**
-                     * 设置<p>Upstream task name</p>
-                     * @param _upstreamTaskName <p>Upstream task name</p>
+                     * 设置<p>Upstream task name.</p>
+                     * @param _upstreamTaskName <p>Upstream task name.</p>
                      * 
                      */
                     void SetUpstreamTaskName(const std::string& _upstreamTaskName);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool UpstreamTaskNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Task run conditions<br>Supported status values: - SUCCESS: successful - FAILED: failed - UPSTREAM_FAILED: upstream failed - EXCLUDED: excluded from running</p>
-                     * @return AllowedStates <p>Task run conditions<br>Supported status values: - SUCCESS: successful - FAILED: failed - UPSTREAM_FAILED: upstream failed - EXCLUDED: excluded from running</p>
+                     * 获取<p>Conditions under which the task can run.<br>Supported status values: - SUCCESS: Success - FAILED: Failure - UPSTREAM_FAILED: Upstream failure - EXCLUDED: Excluded from running</p>
+                     * @return AllowedStates <p>Conditions under which the task can run.<br>Supported status values: - SUCCESS: Success - FAILED: Failure - UPSTREAM_FAILED: Upstream failure - EXCLUDED: Excluded from running</p>
                      * 
                      */
                     std::vector<std::string> GetAllowedStates() const;
 
                     /**
-                     * 设置<p>Task run conditions<br>Supported status values: - SUCCESS: successful - FAILED: failed - UPSTREAM_FAILED: upstream failed - EXCLUDED: excluded from running</p>
-                     * @param _allowedStates <p>Task run conditions<br>Supported status values: - SUCCESS: successful - FAILED: failed - UPSTREAM_FAILED: upstream failed - EXCLUDED: excluded from running</p>
+                     * 设置<p>Conditions under which the task can run.<br>Supported status values: - SUCCESS: Success - FAILED: Failure - UPSTREAM_FAILED: Upstream failure - EXCLUDED: Excluded from running</p>
+                     * @param _allowedStates <p>Conditions under which the task can run.<br>Supported status values: - SUCCESS: Success - FAILED: Failure - UPSTREAM_FAILED: Upstream failure - EXCLUDED: Excluded from running</p>
                      * 
                      */
                     void SetAllowedStates(const std::vector<std::string>& _allowedStates);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Upstream task ID</p>
+                     * <p>Upstream task ID.</p>
                      */
                     std::string m_upstreamTaskId;
                     bool m_upstreamTaskIdHasBeenSet;
 
                     /**
-                     * <p>Upstream task name</p>
+                     * <p>Upstream task name.</p>
                      */
                     std::string m_upstreamTaskName;
                     bool m_upstreamTaskNameHasBeenSet;
 
                     /**
-                     * <p>Task run conditions<br>Supported status values: - SUCCESS: successful - FAILED: failed - UPSTREAM_FAILED: upstream failed - EXCLUDED: excluded from running</p>
+                     * <p>Conditions under which the task can run.<br>Supported status values: - SUCCESS: Success - FAILED: Failure - UPSTREAM_FAILED: Upstream failure - EXCLUDED: Excluded from running</p>
                      */
                     std::vector<std::string> m_allowedStates;
                     bool m_allowedStatesHasBeenSet;

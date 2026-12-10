@@ -40,7 +40,7 @@ namespace TencentCloud
             {
                 class WorkflowTaskNodeBrief;
                 /**
-                * Brief information of workflow task nodes in a workflow list item
+                * Brief information about the workflow task node in a workflow list item.
                 */
                 class WorkflowTaskNodeBrief : public AbstractModel
                 {
@@ -73,15 +73,15 @@ namespace TencentCloud
                     bool WorkflowIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Task ID.</p>
-                     * @return TaskId <p>Task ID.</p>
+                     * 获取<p>Task ID</p>
+                     * @return TaskId <p>Task ID</p>
                      * 
                      */
                     std::string GetTaskId() const;
 
                     /**
-                     * 设置<p>Task ID.</p>
-                     * @param _taskId <p>Task ID.</p>
+                     * 设置<p>Task ID</p>
+                     * @param _taskId <p>Task ID</p>
                      * 
                      */
                     void SetTaskId(const std::string& _taskId);
@@ -115,15 +115,15 @@ namespace TencentCloud
                     bool TaskNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Task Type Name. For details, see the TaskTypeName field description in the data structure TaskType.</p>
-                     * @return TaskTypeName <p>Task Type Name. For details, see the TaskTypeName field description in the data structure TaskType.</p>
+                     * 获取<p>Task type name. For details, see the description of the TaskTypeName field in the TaskType data structure.</p>
+                     * @return TaskTypeName <p>Task type name. For details, see the description of the TaskTypeName field in the TaskType data structure.</p>
                      * 
                      */
                     std::string GetTaskTypeName() const;
 
                     /**
-                     * 设置<p>Task Type Name. For details, see the TaskTypeName field description in the data structure TaskType.</p>
-                     * @param _taskTypeName <p>Task Type Name. For details, see the TaskTypeName field description in the data structure TaskType.</p>
+                     * 设置<p>Task type name. For details, see the description of the TaskTypeName field in the TaskType data structure.</p>
+                     * @param _taskTypeName <p>Task type name. For details, see the description of the TaskTypeName field in the TaskType data structure.</p>
                      * 
                      */
                     void SetTaskTypeName(const std::string& _taskTypeName);
@@ -136,15 +136,15 @@ namespace TencentCloud
                     bool TaskTypeNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Task dependency list.</p>
-                     * @return DependOnList <p>Task dependency list.</p>
+                     * 获取<p>List of task dependencies.</p>
+                     * @return DependOnList <p>List of task dependencies.</p>
                      * 
                      */
                     std::vector<DependOnBrief> GetDependOnList() const;
 
                     /**
-                     * 设置<p>Task dependency list.</p>
-                     * @param _dependOnList <p>Task dependency list.</p>
+                     * 设置<p>List of task dependencies.</p>
+                     * @param _dependOnList <p>List of task dependencies.</p>
                      * 
                      */
                     void SetDependOnList(const std::vector<DependOnBrief>& _dependOnList);
@@ -199,15 +199,15 @@ namespace TencentCloud
                     bool ResourceGroupNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Task X coordinate</p>
-                     * @return LeftCoordinate <p>Task X coordinate</p>
+                     * 获取<p>X coordinate of the task.</p>
+                     * @return LeftCoordinate <p>X coordinate of the task.</p>
                      * 
                      */
                     double GetLeftCoordinate() const;
 
                     /**
-                     * 设置<p>Task X coordinate</p>
-                     * @param _leftCoordinate <p>Task X coordinate</p>
+                     * 设置<p>X coordinate of the task.</p>
+                     * @param _leftCoordinate <p>X coordinate of the task.</p>
                      * 
                      */
                     void SetLeftCoordinate(const double& _leftCoordinate);
@@ -220,15 +220,15 @@ namespace TencentCloud
                     bool LeftCoordinateHasBeenSet() const;
 
                     /**
-                     * 获取<p>Task Y-axis coordinate</p>
-                     * @return TopCoordinate <p>Task Y-axis coordinate</p>
+                     * 获取<p>Y coordinate of the task.</p>
+                     * @return TopCoordinate <p>Y coordinate of the task.</p>
                      * 
                      */
                     double GetTopCoordinate() const;
 
                     /**
-                     * 设置<p>Task Y-axis coordinate</p>
-                     * @param _topCoordinate <p>Task Y-axis coordinate</p>
+                     * 设置<p>Y coordinate of the task.</p>
+                     * @param _topCoordinate <p>Y coordinate of the task.</p>
                      * 
                      */
                     void SetTopCoordinate(const double& _topCoordinate);
@@ -241,15 +241,15 @@ namespace TencentCloud
                     bool TopCoordinateHasBeenSet() const;
 
                     /**
-                     * 获取<p>Task retry policy</p>
-                     * @return TaskRetryStrategy <p>Task retry policy</p>
+                     * 获取<p>Task retry policy.</p>
+                     * @return TaskRetryStrategy <p>Task retry policy.</p>
                      * 
                      */
                     TaskRetryStrategy GetTaskRetryStrategy() const;
 
                     /**
-                     * 设置<p>Task retry policy</p>
-                     * @param _taskRetryStrategy <p>Task retry policy</p>
+                     * 设置<p>Task retry policy.</p>
+                     * @param _taskRetryStrategy <p>Task retry policy.</p>
                      * 
                      */
                     void SetTaskRetryStrategy(const TaskRetryStrategy& _taskRetryStrategy);
@@ -262,15 +262,15 @@ namespace TencentCloud
                     bool TaskRetryStrategyHasBeenSet() const;
 
                     /**
-                     * 获取<p>Task dependency run conditions</p><p>ALL_SUCCESS: All successful: All upstream dependency tasks have been executed and succeeded<br>ONE_SUCCESS: At least one successful: At least one upstream dependency task succeeded<br>NONE_FAILED: No failure currently: No dependency task failed, and at least one dependency task is running<br>ALL_DONE: All completed: All upstream dependency tasks have been executed and completed (regardless of success or failure)<br>ONE_FAILED: At least one failed: At least one upstream dependency task failed<br>ALL_FAILED: All failed: All upstream dependency tasks failed<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: All upstream completed and at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>ALL_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ONE_DONE: At least one completed: Once at least one upstream task is completed, a dependency check is performed, and the dependency check passes; otherwise, it keeps waiting for upstream<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: All upstream completed, none failed, at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If no upstream task failed and at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>NONE_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ALL_DONE_AT_LEAST_ONE_FAILED: All upstream completed and at least one failed: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one failed, the dependency check passes; otherwise, the run is skipped<br>ADVANCED: Configured when the run condition is in advanced mode</p>
-                     * @return DependOnRunCondition <p>Task dependency run conditions</p><p>ALL_SUCCESS: All successful: All upstream dependency tasks have been executed and succeeded<br>ONE_SUCCESS: At least one successful: At least one upstream dependency task succeeded<br>NONE_FAILED: No failure currently: No dependency task failed, and at least one dependency task is running<br>ALL_DONE: All completed: All upstream dependency tasks have been executed and completed (regardless of success or failure)<br>ONE_FAILED: At least one failed: At least one upstream dependency task failed<br>ALL_FAILED: All failed: All upstream dependency tasks failed<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: All upstream completed and at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>ALL_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ONE_DONE: At least one completed: Once at least one upstream task is completed, a dependency check is performed, and the dependency check passes; otherwise, it keeps waiting for upstream<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: All upstream completed, none failed, at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If no upstream task failed and at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>NONE_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ALL_DONE_AT_LEAST_ONE_FAILED: All upstream completed and at least one failed: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one failed, the dependency check passes; otherwise, the run is skipped<br>ADVANCED: Configured when the run condition is in advanced mode</p>
+                     * 获取<p>Task dependency run conditions.</p><p>ALL_SUCCESS: All upstream dependent tasks have been executed and succeeded.<br>ONE_SUCCESS: At least one upstream dependent task has succeeded.<br>NONE_FAILED: No dependent task has failed, and at least one dependent task is running.<br>ALL_DONE: All upstream dependent tasks have been executed and completed (regardless of success or failure).<br>ONE_FAILED: At least one upstream dependent task has failed.<br>ALL_FAILED: All upstream dependent tasks have failed.<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ONE_DONE: When at least one upstream task is completed, dependency check is performed and succeeds; Otherwise, the task continues to wait for upstream tasks.<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If no upstream task has failed and at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>NONE_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_DONE_AT_LEAST_ONE_FAILED: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has failed, the dependency check succeeds; Otherwise, the task is skipped.<br>ADVANCED: Configured when the run condition is in advanced mode.</p>
+                     * @return DependOnRunCondition <p>Task dependency run conditions.</p><p>ALL_SUCCESS: All upstream dependent tasks have been executed and succeeded.<br>ONE_SUCCESS: At least one upstream dependent task has succeeded.<br>NONE_FAILED: No dependent task has failed, and at least one dependent task is running.<br>ALL_DONE: All upstream dependent tasks have been executed and completed (regardless of success or failure).<br>ONE_FAILED: At least one upstream dependent task has failed.<br>ALL_FAILED: All upstream dependent tasks have failed.<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ONE_DONE: When at least one upstream task is completed, dependency check is performed and succeeds; Otherwise, the task continues to wait for upstream tasks.<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If no upstream task has failed and at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>NONE_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_DONE_AT_LEAST_ONE_FAILED: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has failed, the dependency check succeeds; Otherwise, the task is skipped.<br>ADVANCED: Configured when the run condition is in advanced mode.</p>
                      * 
                      */
                     std::string GetDependOnRunCondition() const;
 
                     /**
-                     * 设置<p>Task dependency run conditions</p><p>ALL_SUCCESS: All successful: All upstream dependency tasks have been executed and succeeded<br>ONE_SUCCESS: At least one successful: At least one upstream dependency task succeeded<br>NONE_FAILED: No failure currently: No dependency task failed, and at least one dependency task is running<br>ALL_DONE: All completed: All upstream dependency tasks have been executed and completed (regardless of success or failure)<br>ONE_FAILED: At least one failed: At least one upstream dependency task failed<br>ALL_FAILED: All failed: All upstream dependency tasks failed<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: All upstream completed and at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>ALL_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ONE_DONE: At least one completed: Once at least one upstream task is completed, a dependency check is performed, and the dependency check passes; otherwise, it keeps waiting for upstream<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: All upstream completed, none failed, at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If no upstream task failed and at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>NONE_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ALL_DONE_AT_LEAST_ONE_FAILED: All upstream completed and at least one failed: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one failed, the dependency check passes; otherwise, the run is skipped<br>ADVANCED: Configured when the run condition is in advanced mode</p>
-                     * @param _dependOnRunCondition <p>Task dependency run conditions</p><p>ALL_SUCCESS: All successful: All upstream dependency tasks have been executed and succeeded<br>ONE_SUCCESS: At least one successful: At least one upstream dependency task succeeded<br>NONE_FAILED: No failure currently: No dependency task failed, and at least one dependency task is running<br>ALL_DONE: All completed: All upstream dependency tasks have been executed and completed (regardless of success or failure)<br>ONE_FAILED: At least one failed: At least one upstream dependency task failed<br>ALL_FAILED: All failed: All upstream dependency tasks failed<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: All upstream completed and at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>ALL_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ONE_DONE: At least one completed: Once at least one upstream task is completed, a dependency check is performed, and the dependency check passes; otherwise, it keeps waiting for upstream<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: All upstream completed, none failed, at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If no upstream task failed and at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>NONE_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ALL_DONE_AT_LEAST_ONE_FAILED: All upstream completed and at least one failed: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one failed, the dependency check passes; otherwise, the run is skipped<br>ADVANCED: Configured when the run condition is in advanced mode</p>
+                     * 设置<p>Task dependency run conditions.</p><p>ALL_SUCCESS: All upstream dependent tasks have been executed and succeeded.<br>ONE_SUCCESS: At least one upstream dependent task has succeeded.<br>NONE_FAILED: No dependent task has failed, and at least one dependent task is running.<br>ALL_DONE: All upstream dependent tasks have been executed and completed (regardless of success or failure).<br>ONE_FAILED: At least one upstream dependent task has failed.<br>ALL_FAILED: All upstream dependent tasks have failed.<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ONE_DONE: When at least one upstream task is completed, dependency check is performed and succeeds; Otherwise, the task continues to wait for upstream tasks.<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If no upstream task has failed and at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>NONE_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_DONE_AT_LEAST_ONE_FAILED: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has failed, the dependency check succeeds; Otherwise, the task is skipped.<br>ADVANCED: Configured when the run condition is in advanced mode.</p>
+                     * @param _dependOnRunCondition <p>Task dependency run conditions.</p><p>ALL_SUCCESS: All upstream dependent tasks have been executed and succeeded.<br>ONE_SUCCESS: At least one upstream dependent task has succeeded.<br>NONE_FAILED: No dependent task has failed, and at least one dependent task is running.<br>ALL_DONE: All upstream dependent tasks have been executed and completed (regardless of success or failure).<br>ONE_FAILED: At least one upstream dependent task has failed.<br>ALL_FAILED: All upstream dependent tasks have failed.<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ONE_DONE: When at least one upstream task is completed, dependency check is performed and succeeds; Otherwise, the task continues to wait for upstream tasks.<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If no upstream task has failed and at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>NONE_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_DONE_AT_LEAST_ONE_FAILED: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has failed, the dependency check succeeds; Otherwise, the task is skipped.<br>ADVANCED: Configured when the run condition is in advanced mode.</p>
                      * 
                      */
                     void SetDependOnRunCondition(const std::string& _dependOnRunCondition);
@@ -283,15 +283,15 @@ namespace TencentCloud
                     bool DependOnRunConditionHasBeenSet() const;
 
                     /**
-                     * 获取<p>Advanced dependency configuration</p>
-                     * @return AdvancedDependencyConfig <p>Advanced dependency configuration</p>
+                     * 获取<p>Advanced dependency configuration.</p>
+                     * @return AdvancedDependencyConfig <p>Advanced dependency configuration.</p>
                      * 
                      */
                     AdvancedDependencyConfig GetAdvancedDependencyConfig() const;
 
                     /**
-                     * 设置<p>Advanced dependency configuration</p>
-                     * @param _advancedDependencyConfig <p>Advanced dependency configuration</p>
+                     * 设置<p>Advanced dependency configuration.</p>
+                     * @param _advancedDependencyConfig <p>Advanced dependency configuration.</p>
                      * 
                      */
                     void SetAdvancedDependencyConfig(const AdvancedDependencyConfig& _advancedDependencyConfig);
@@ -304,15 +304,15 @@ namespace TencentCloud
                     bool AdvancedDependencyConfigHasBeenSet() const;
 
                     /**
-                     * 获取<p>Built-in workflow task node</p>
-                     * @return InnerTask <p>Built-in workflow task node</p>
+                     * 获取<p>Embedded workflow task node.</p>
+                     * @return InnerTask <p>Embedded workflow task node.</p>
                      * 
                      */
                     std::shared_ptr<WorkflowTaskNodeBrief> GetInnerTask() const;
 
                     /**
-                     * 设置<p>Built-in workflow task node</p>
-                     * @param _innerTask <p>Built-in workflow task node</p>
+                     * 设置<p>Embedded workflow task node.</p>
+                     * @param _innerTask <p>Embedded workflow task node.</p>
                      * 
                      */
                     void SetInnerTask(const std::shared_ptr<WorkflowTaskNodeBrief>& _innerTask);
@@ -333,7 +333,7 @@ namespace TencentCloud
                     bool m_workflowIdHasBeenSet;
 
                     /**
-                     * <p>Task ID.</p>
+                     * <p>Task ID</p>
                      */
                     std::string m_taskId;
                     bool m_taskIdHasBeenSet;
@@ -345,13 +345,13 @@ namespace TencentCloud
                     bool m_taskNameHasBeenSet;
 
                     /**
-                     * <p>Task Type Name. For details, see the TaskTypeName field description in the data structure TaskType.</p>
+                     * <p>Task type name. For details, see the description of the TaskTypeName field in the TaskType data structure.</p>
                      */
                     std::string m_taskTypeName;
                     bool m_taskTypeNameHasBeenSet;
 
                     /**
-                     * <p>Task dependency list.</p>
+                     * <p>List of task dependencies.</p>
                      */
                     std::vector<DependOnBrief> m_dependOnList;
                     bool m_dependOnListHasBeenSet;
@@ -369,37 +369,37 @@ namespace TencentCloud
                     bool m_resourceGroupNameHasBeenSet;
 
                     /**
-                     * <p>Task X coordinate</p>
+                     * <p>X coordinate of the task.</p>
                      */
                     double m_leftCoordinate;
                     bool m_leftCoordinateHasBeenSet;
 
                     /**
-                     * <p>Task Y-axis coordinate</p>
+                     * <p>Y coordinate of the task.</p>
                      */
                     double m_topCoordinate;
                     bool m_topCoordinateHasBeenSet;
 
                     /**
-                     * <p>Task retry policy</p>
+                     * <p>Task retry policy.</p>
                      */
                     TaskRetryStrategy m_taskRetryStrategy;
                     bool m_taskRetryStrategyHasBeenSet;
 
                     /**
-                     * <p>Task dependency run conditions</p><p>ALL_SUCCESS: All successful: All upstream dependency tasks have been executed and succeeded<br>ONE_SUCCESS: At least one successful: At least one upstream dependency task succeeded<br>NONE_FAILED: No failure currently: No dependency task failed, and at least one dependency task is running<br>ALL_DONE: All completed: All upstream dependency tasks have been executed and completed (regardless of success or failure)<br>ONE_FAILED: At least one failed: At least one upstream dependency task failed<br>ALL_FAILED: All failed: All upstream dependency tasks failed<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: All upstream completed and at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>ALL_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ONE_DONE: At least one completed: Once at least one upstream task is completed, a dependency check is performed, and the dependency check passes; otherwise, it keeps waiting for upstream<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: All upstream completed, none failed, at least one successful: When all upstream dependency tasks reach a final state, a dependency check is performed. If no upstream task failed and at least one succeeded, the dependency check passes; otherwise, the run is skipped<br>NONE_SKIPPED: All upstream completed, no skipped run: When all upstream dependency tasks reach a final state, a dependency check is performed. If all upstream states are successful, failed, or upstream failed state, the dependency check passes; otherwise, the run is skipped<br>ALL_DONE_AT_LEAST_ONE_FAILED: All upstream completed and at least one failed: When all upstream dependency tasks reach a final state, a dependency check is performed. If at least one failed, the dependency check passes; otherwise, the run is skipped<br>ADVANCED: Configured when the run condition is in advanced mode</p>
+                     * <p>Task dependency run conditions.</p><p>ALL_SUCCESS: All upstream dependent tasks have been executed and succeeded.<br>ONE_SUCCESS: At least one upstream dependent task has succeeded.<br>NONE_FAILED: No dependent task has failed, and at least one dependent task is running.<br>ALL_DONE: All upstream dependent tasks have been executed and completed (regardless of success or failure).<br>ONE_FAILED: At least one upstream dependent task has failed.<br>ALL_FAILED: All upstream dependent tasks have failed.<br>ALL_DONE_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ONE_DONE: When at least one upstream task is completed, dependency check is performed and succeeds; Otherwise, the task continues to wait for upstream tasks.<br>ALL_DONE_NONE_FAILED_AT_LEAST_ONE_SUCCESS: When all upstream dependent tasks reach a final state, dependency check is performed. If no upstream task has failed and at least one task has succeeded, the dependency check succeeds; Otherwise, the task is skipped.<br>NONE_SKIPPED: When all upstream dependent tasks reach a final state, dependency check is performed. If all upstream states are success, failure, or upstream failure, the dependency check succeeds; Otherwise, the task is skipped.<br>ALL_DONE_AT_LEAST_ONE_FAILED: When all upstream dependent tasks reach a final state, dependency check is performed. If at least one task has failed, the dependency check succeeds; Otherwise, the task is skipped.<br>ADVANCED: Configured when the run condition is in advanced mode.</p>
                      */
                     std::string m_dependOnRunCondition;
                     bool m_dependOnRunConditionHasBeenSet;
 
                     /**
-                     * <p>Advanced dependency configuration</p>
+                     * <p>Advanced dependency configuration.</p>
                      */
                     AdvancedDependencyConfig m_advancedDependencyConfig;
                     bool m_advancedDependencyConfigHasBeenSet;
 
                     /**
-                     * <p>Built-in workflow task node</p>
+                     * <p>Embedded workflow task node.</p>
                      */
                     std::shared_ptr<WorkflowTaskNodeBrief> m_innerTask;
                     bool m_innerTaskHasBeenSet;

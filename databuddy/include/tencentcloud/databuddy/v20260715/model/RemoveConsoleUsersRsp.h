@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * to batch removal of console users
+                * Response to batch removal of console users
                 */
                 class RemoveConsoleUsersRsp : public AbstractModel
                 {
@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>The request has been processed; true even if partially failed. For individual results, refer to SuccessUins/FailItems.</p>
-                     * @return Status <p>The request has been processed; true even if partially failed. For individual results, refer to SuccessUins/FailItems.</p>
+                     * 获取<p>Indicates whether the request has been processed. It is true even if some operations fail. For individual results, refer to SuccessUins/FailItems.</p>
+                     * @return Status <p>Indicates whether the request has been processed. It is true even if some operations fail. For individual results, refer to SuccessUins/FailItems.</p>
                      * 
                      */
                     bool GetStatus() const;
 
                     /**
-                     * 设置<p>The request has been processed; true even if partially failed. For individual results, refer to SuccessUins/FailItems.</p>
-                     * @param _status <p>The request has been processed; true even if partially failed. For individual results, refer to SuccessUins/FailItems.</p>
+                     * 设置<p>Indicates whether the request has been processed. It is true even if some operations fail. For individual results, refer to SuccessUins/FailItems.</p>
+                     * @param _status <p>Indicates whether the request has been processed. It is true even if some operations fail. For individual results, refer to SuccessUins/FailItems.</p>
                      * 
                      */
                     void SetStatus(const bool& _status);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of successfully deleted User UINs</p>
-                     * @return SuccessUins <p>List of successfully deleted User UINs</p>
+                     * 获取<p>List of UINs of users that are successfully deleted.</p>
+                     * @return SuccessUins <p>List of UINs of users that are successfully deleted.</p>
                      * 
                      */
                     std::vector<std::string> GetSuccessUins() const;
 
                     /**
-                     * 设置<p>List of successfully deleted User UINs</p>
-                     * @param _successUins <p>List of successfully deleted User UINs</p>
+                     * 设置<p>List of UINs of users that are successfully deleted.</p>
+                     * @param _successUins <p>List of UINs of users that are successfully deleted.</p>
                      * 
                      */
                     void SetSuccessUins(const std::vector<std::string>& _successUins);
@@ -113,13 +113,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>The request has been processed; true even if partially failed. For individual results, refer to SuccessUins/FailItems.</p>
+                     * <p>Indicates whether the request has been processed. It is true even if some operations fail. For individual results, refer to SuccessUins/FailItems.</p>
                      */
                     bool m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * <p>List of successfully deleted User UINs</p>
+                     * <p>List of UINs of users that are successfully deleted.</p>
                      */
                     std::vector<std::string> m_successUins;
                     bool m_successUinsHasBeenSet;

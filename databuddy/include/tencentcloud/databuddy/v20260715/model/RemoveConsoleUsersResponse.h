@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Batch remove console user result</p>
-                     * @return Data <p>Batch remove console user result</p>
+                     * 获取<p>Result of batch removing console users</p>
+                     * @return Data <p>Result of batch removing console users</p>
                      * 
                      */
                     RemoveConsoleUsersRsp GetData() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Batch remove console user result</p>
+                     * <p>Result of batch removing console users</p>
                      */
                     RemoveConsoleUsersRsp m_data;
                     bool m_dataHasBeenSet;

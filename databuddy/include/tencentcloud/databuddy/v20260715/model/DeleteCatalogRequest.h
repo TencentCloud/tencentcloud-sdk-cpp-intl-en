@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Data catalog name
-                     * @return CatalogName Data catalog name
+                     * 获取Data catalog name.
+                     * @return CatalogName Data catalog name.
                      * 
                      */
                     std::string GetCatalogName() const;
 
                     /**
-                     * 设置Data catalog name
-                     * @param _catalogName Data catalog name
+                     * 设置Data catalog name.
+                     * @param _catalogName Data catalog name.
                      * 
                      */
                     void SetCatalogName(const std::string& _catalogName);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool CatalogNameHasBeenSet() const;
 
                     /**
-                     * 获取Unique id of the workspace where the call is made
-                     * @return WorkspaceId Unique id of the workspace where the call is made
+                     * 获取Unique id of the workspace where the call is made.
+                     * @return WorkspaceId Unique id of the workspace where the call is made.
                      * 
                      */
                     std::string GetWorkspaceId() const;
 
                     /**
-                     * 设置Unique id of the workspace where the call is made
-                     * @param _workspaceId Unique id of the workspace where the call is made
+                     * 设置Unique id of the workspace where the call is made.
+                     * @param _workspaceId Unique id of the workspace where the call is made.
                      * 
                      */
                     void SetWorkspaceId(const std::string& _workspaceId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool WorkspaceIdHasBeenSet() const;
 
                     /**
-                     * 获取Data source connection ID. Optional (additional field in Fusion Edition). If not empty, the analytics path is used. If empty or default, the Pro Edition TcLake path is used.
-                     * @return ConnectionId Data source connection ID. Optional (additional field in Fusion Edition). If not empty, the analytics path is used. If empty or default, the Pro Edition TcLake path is used.
+                     * 获取Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used; if empty or default, the professional edition TcLake path is used.
+                     * @return ConnectionId Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used; if empty or default, the professional edition TcLake path is used.
                      * 
                      */
                     std::string GetConnectionId() const;
 
                     /**
-                     * 设置Data source connection ID. Optional (additional field in Fusion Edition). If not empty, the analytics path is used. If empty or default, the Pro Edition TcLake path is used.
-                     * @param _connectionId Data source connection ID. Optional (additional field in Fusion Edition). If not empty, the analytics path is used. If empty or default, the Pro Edition TcLake path is used.
+                     * 设置Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used; if empty or default, the professional edition TcLake path is used.
+                     * @param _connectionId Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used; if empty or default, the professional edition TcLake path is used.
                      * 
                      */
                     void SetConnectionId(const std::string& _connectionId);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool ConnectionIdHasBeenSet() const;
 
                     /**
-                     * 获取Data catalog source. Selectable (additional field for Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
-                     * @return CatalogSource Data catalog source. Selectable (additional field for Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
+                     * 获取Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analysis edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId is ignored.
+                     * @return CatalogSource Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analysis edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId is ignored.
                      * 
                      */
                     std::string GetCatalogSource() const;
 
                     /**
-                     * 设置Data catalog source. Selectable (additional field for Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
-                     * @param _catalogSource Data catalog source. Selectable (additional field for Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
+                     * 设置Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analysis edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId is ignored.
+                     * @param _catalogSource Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analysis edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId is ignored.
                      * 
                      */
                     void SetCatalogSource(const std::string& _catalogSource);
@@ -129,25 +129,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Data catalog name
+                     * Data catalog name.
                      */
                     std::string m_catalogName;
                     bool m_catalogNameHasBeenSet;
 
                     /**
-                     * Unique id of the workspace where the call is made
+                     * Unique id of the workspace where the call is made.
                      */
                     std::string m_workspaceId;
                     bool m_workspaceIdHasBeenSet;
 
                     /**
-                     * Data source connection ID. Optional (additional field in Fusion Edition). If not empty, the analytics path is used. If empty or default, the Pro Edition TcLake path is used.
+                     * Data source connection ID. Optional (new field in the integrated edition). If not empty, the analysis edition path is used; if empty or default, the professional edition TcLake path is used.
                      */
                     std::string m_connectionId;
                     bool m_connectionIdHasBeenSet;
 
                     /**
-                     * Data catalog source. Selectable (additional field for Setats fusion). Values: METALAKE (pro edition tclake) / CONNECTION (analytical edition Linked Catalog) / SETATS (Setats metadata). Routing priority: explicit non-empty CatalogSource > non-empty ConnectionId (deemed as CONNECTION) > default METALAKE. ConnectionId will be ignored when CatalogSource is non-empty.
+                     * Data catalog source. Optional (new field in the Setats integrated edition). Valid values: METALAKE (professional edition tclake) / CONNECTION (analysis edition Linked Catalog) / SETATS (Setats metadata). Routing priority: Explicit non-empty CatalogSource > non-empty ConnectionId (treated as CONNECTION) > default METALAKE. If CatalogSource is not empty, ConnectionId is ignored.
                      */
                     std::string m_catalogSource;
                     bool m_catalogSourceHasBeenSet;

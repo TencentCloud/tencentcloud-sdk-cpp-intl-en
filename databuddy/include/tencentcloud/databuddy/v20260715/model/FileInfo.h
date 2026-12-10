@@ -38,7 +38,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * File detail
+                * File details
                 */
                 class FileInfo : public AbstractModel
                 {
@@ -50,15 +50,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Root account AppId</p>
-                     * @return AppId <p>Root account AppId</p>
+                     * 获取<p>Main account AppId</p>
+                     * @return AppId <p>Main account AppId</p>
                      * 
                      */
                     std::string GetAppId() const;
 
                     /**
-                     * 设置<p>Root account AppId</p>
-                     * @param _appId <p>Root account AppId</p>
+                     * 设置<p>Main account AppId</p>
+                     * @param _appId <p>Main account AppId</p>
                      * 
                      */
                     void SetAppId(const std::string& _appId);
@@ -113,15 +113,15 @@ namespace TencentCloud
                     bool FileIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>File name, including suffix</p>
-                     * @return FileName <p>File name, including suffix</p>
+                     * 获取<p>File name, including the extension</p>
+                     * @return FileName <p>File name, including the extension</p>
                      * 
                      */
                     std::string GetFileName() const;
 
                     /**
-                     * 设置<p>File name, including suffix</p>
-                     * @param _fileName <p>File name, including suffix</p>
+                     * 设置<p>File name, including the extension</p>
+                     * @param _fileName <p>File name, including the extension</p>
                      * 
                      */
                     void SetFileName(const std::string& _fileName);
@@ -134,15 +134,15 @@ namespace TencentCloud
                     bool FileNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
-                     * @return FileType <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+                     * 获取<p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
+                     * @return FileType <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
                      * 
                      */
                     std::string GetFileType() const;
 
                     /**
-                     * 设置<p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
-                     * @param _fileType <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+                     * 设置<p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
+                     * @param _fileType <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
                      * 
                      */
                     void SetFileType(const std::string& _fileType);
@@ -155,15 +155,15 @@ namespace TencentCloud
                     bool FileTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Full path of the file in the workspace, starting with /, for example /etl/daily/demo.ipynb</p>
-                     * @return Path <p>Full path of the file in the workspace, starting with /, for example /etl/daily/demo.ipynb</p>
+                     * 获取<p>Full path of the file in the workspace, starting with /, for example, /etl/daily/demo.ipynb</p>
+                     * @return Path <p>Full path of the file in the workspace, starting with /, for example, /etl/daily/demo.ipynb</p>
                      * 
                      */
                     std::string GetPath() const;
 
                     /**
-                     * 设置<p>Full path of the file in the workspace, starting with /, for example /etl/daily/demo.ipynb</p>
-                     * @param _path <p>Full path of the file in the workspace, starting with /, for example /etl/daily/demo.ipynb</p>
+                     * 设置<p>Full path of the file in the workspace, starting with /, for example, /etl/daily/demo.ipynb</p>
+                     * @param _path <p>Full path of the file in the workspace, starting with /, for example, /etl/daily/demo.ipynb</p>
                      * 
                      */
                     void SetPath(const std::string& _path);
@@ -176,15 +176,15 @@ namespace TencentCloud
                     bool PathHasBeenSet() const;
 
                     /**
-                     * 获取<p>File operation configuration.</p>
-                     * @return FileConfig <p>File operation configuration.</p>
+                     * 获取<p>File running configuration</p>
+                     * @return FileConfig <p>File running configuration</p>
                      * 
                      */
                     FileConfig GetFileConfig() const;
 
                     /**
-                     * 设置<p>File operation configuration.</p>
-                     * @param _fileConfig <p>File operation configuration.</p>
+                     * 设置<p>File running configuration</p>
+                     * @param _fileConfig <p>File running configuration</p>
                      * 
                      */
                     void SetFileConfig(const FileConfig& _fileConfig);
@@ -218,15 +218,15 @@ namespace TencentCloud
                     bool BundleIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Bound BundleInfo, JSON string</p>
-                     * @return BundleInfo <p>Bound BundleInfo, JSON string</p>
+                     * 获取<p>Bound BundleInfo, a JSON string</p>
+                     * @return BundleInfo <p>Bound BundleInfo, a JSON string</p>
                      * 
                      */
                     std::string GetBundleInfo() const;
 
                     /**
-                     * 设置<p>Bound BundleInfo, JSON string</p>
-                     * @param _bundleInfo <p>Bound BundleInfo, JSON string</p>
+                     * 设置<p>Bound BundleInfo, a JSON string</p>
+                     * @param _bundleInfo <p>Bound BundleInfo, a JSON string</p>
                      * 
                      */
                     void SetBundleInfo(const std::string& _bundleInfo);
@@ -260,15 +260,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>File owner userName</p>
-                     * @return OwnerUserName <p>File owner userName</p>
+                     * 获取<p>Username of the file owner</p>
+                     * @return OwnerUserName <p>Username of the file owner</p>
                      * 
                      */
                     std::string GetOwnerUserName() const;
 
                     /**
-                     * 设置<p>File owner userName</p>
-                     * @param _ownerUserName <p>File owner userName</p>
+                     * 设置<p>Username of the file owner</p>
+                     * @param _ownerUserName <p>Username of the file owner</p>
                      * 
                      */
                     void SetOwnerUserName(const std::string& _ownerUserName);
@@ -281,15 +281,15 @@ namespace TencentCloud
                     bool OwnerUserNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Creator sub-account Uin.</p>
-                     * @return CreateUserUin <p>Creator sub-account Uin.</p>
+                     * 获取<p>Creator sub-account Uin</p>
+                     * @return CreateUserUin <p>Creator sub-account Uin</p>
                      * 
                      */
                     std::string GetCreateUserUin() const;
 
                     /**
-                     * 设置<p>Creator sub-account Uin.</p>
-                     * @param _createUserUin <p>Creator sub-account Uin.</p>
+                     * 设置<p>Creator sub-account Uin</p>
+                     * @param _createUserUin <p>Creator sub-account Uin</p>
                      * 
                      */
                     void SetCreateUserUin(const std::string& _createUserUin);
@@ -302,15 +302,15 @@ namespace TencentCloud
                     bool CreateUserUinHasBeenSet() const;
 
                     /**
-                     * 获取<p>Last updated by sub-account Uin</p>
-                     * @return UpdateUserUin <p>Last updated by sub-account Uin</p>
+                     * 获取<p>Uin of the sub-account that last updated the file</p>
+                     * @return UpdateUserUin <p>Uin of the sub-account that last updated the file</p>
                      * 
                      */
                     std::string GetUpdateUserUin() const;
 
                     /**
-                     * 设置<p>Last updated by sub-account Uin</p>
-                     * @param _updateUserUin <p>Last updated by sub-account Uin</p>
+                     * 设置<p>Uin of the sub-account that last updated the file</p>
+                     * @param _updateUserUin <p>Uin of the sub-account that last updated the file</p>
                      * 
                      */
                     void SetUpdateUserUin(const std::string& _updateUserUin);
@@ -323,15 +323,15 @@ namespace TencentCloud
                     bool UpdateUserUinHasBeenSet() const;
 
                     /**
-                     * 获取<p>Creation time, millisecond-level timestamp</p>
-                     * @return CreateTime <p>Creation time, millisecond-level timestamp</p>
+                     * 获取<p>Creation time, a millisecond timestamp</p>
+                     * @return CreateTime <p>Creation time, a millisecond timestamp</p>
                      * 
                      */
                     std::string GetCreateTime() const;
 
                     /**
-                     * 设置<p>Creation time, millisecond-level timestamp</p>
-                     * @param _createTime <p>Creation time, millisecond-level timestamp</p>
+                     * 设置<p>Creation time, a millisecond timestamp</p>
+                     * @param _createTime <p>Creation time, a millisecond timestamp</p>
                      * 
                      */
                     void SetCreateTime(const std::string& _createTime);
@@ -344,15 +344,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Latest update time, millisecond-level timestamp</p>
-                     * @return UpdateTime <p>Latest update time, millisecond-level timestamp</p>
+                     * 获取<p>Last update time, a millisecond timestamp</p>
+                     * @return UpdateTime <p>Last update time, a millisecond timestamp</p>
                      * 
                      */
                     std::string GetUpdateTime() const;
 
                     /**
-                     * 设置<p>Latest update time, millisecond-level timestamp</p>
-                     * @param _updateTime <p>Latest update time, millisecond-level timestamp</p>
+                     * 设置<p>Last update time, a millisecond timestamp</p>
+                     * @param _updateTime <p>Last update time, a millisecond timestamp</p>
                      * 
                      */
                     void SetUpdateTime(const std::string& _updateTime);
@@ -365,15 +365,15 @@ namespace TencentCloud
                     bool UpdateTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>File storage information. Content is returned only when the request IncludeContent=true</p>
-                     * @return Storage <p>File storage information. Content is returned only when the request IncludeContent=true</p>
+                     * 获取<p>File storage information. Returned only when IncludeContent=true is set in the request.</p>
+                     * @return Storage <p>File storage information. Returned only when IncludeContent=true is set in the request.</p>
                      * 
                      */
                     FileStorage GetStorage() const;
 
                     /**
-                     * 设置<p>File storage information. Content is returned only when the request IncludeContent=true</p>
-                     * @param _storage <p>File storage information. Content is returned only when the request IncludeContent=true</p>
+                     * 设置<p>File storage information. Returned only when IncludeContent=true is set in the request.</p>
+                     * @param _storage <p>File storage information. Returned only when IncludeContent=true is set in the request.</p>
                      * 
                      */
                     void SetStorage(const FileStorage& _storage);
@@ -386,15 +386,15 @@ namespace TencentCloud
                     bool StorageHasBeenSet() const;
 
                     /**
-                     * 获取<p>Permission point list of the current caller for the file</p>
-                     * @return Permissions <p>Permission point list of the current caller for the file</p>
+                     * 获取<p>List of permission points that the current caller has on the file</p>
+                     * @return Permissions <p>List of permission points that the current caller has on the file</p>
                      * 
                      */
                     std::string GetPermissions() const;
 
                     /**
-                     * 设置<p>Permission point list of the current caller for the file</p>
-                     * @param _permissions <p>Permission point list of the current caller for the file</p>
+                     * 设置<p>List of permission points that the current caller has on the file</p>
+                     * @param _permissions <p>List of permission points that the current caller has on the file</p>
                      * 
                      */
                     void SetPermissions(const std::string& _permissions);
@@ -407,15 +407,15 @@ namespace TencentCloud
                     bool PermissionsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether it is released</p>
-                     * @return ReleaseStatus <p>Whether it is released</p>
+                     * 获取<p>Whether it is published</p>
+                     * @return ReleaseStatus <p>Whether it is published</p>
                      * 
                      */
                     bool GetReleaseStatus() const;
 
                     /**
-                     * 设置<p>Whether it is released</p>
-                     * @param _releaseStatus <p>Whether it is released</p>
+                     * 设置<p>Whether it is published</p>
+                     * @param _releaseStatus <p>Whether it is published</p>
                      * 
                      */
                     void SetReleaseStatus(const bool& _releaseStatus);
@@ -449,15 +449,15 @@ namespace TencentCloud
                     bool ResourceModeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Pass through Workspace job information during async file preview job creation; leave this field unset for ordinary sync creation or other APIs that reuse this return structure</p>
-                     * @return AsyncOperation <p>Pass through Workspace job information during async file preview job creation; leave this field unset for ordinary sync creation or other APIs that reuse this return structure</p>
+                     * 获取<p>Passes through the Workspace job information when a ZIP file is created asynchronously. This field is not set for normal synchronous creation or other APIs that reuse this response structure.</p>
+                     * @return AsyncOperation <p>Passes through the Workspace job information when a ZIP file is created asynchronously. This field is not set for normal synchronous creation or other APIs that reuse this response structure.</p>
                      * 
                      */
                     AsyncOperation GetAsyncOperation() const;
 
                     /**
-                     * 设置<p>Pass through Workspace job information during async file preview job creation; leave this field unset for ordinary sync creation or other APIs that reuse this return structure</p>
-                     * @param _asyncOperation <p>Pass through Workspace job information during async file preview job creation; leave this field unset for ordinary sync creation or other APIs that reuse this return structure</p>
+                     * 设置<p>Passes through the Workspace job information when a ZIP file is created asynchronously. This field is not set for normal synchronous creation or other APIs that reuse this response structure.</p>
+                     * @param _asyncOperation <p>Passes through the Workspace job information when a ZIP file is created asynchronously. This field is not set for normal synchronous creation or other APIs that reuse this response structure.</p>
                      * 
                      */
                     void SetAsyncOperation(const AsyncOperation& _asyncOperation);
@@ -470,15 +470,15 @@ namespace TencentCloud
                     bool AsyncOperationHasBeenSet() const;
 
                     /**
-                     * 获取<p>Script version ID.</p>
-                     * @return VersionId <p>Script version ID.</p>
+                     * 获取<p>Script version ID</p>
+                     * @return VersionId <p>Script version ID</p>
                      * 
                      */
                     std::string GetVersionId() const;
 
                     /**
-                     * 设置<p>Script version ID.</p>
-                     * @param _versionId <p>Script version ID.</p>
+                     * 设置<p>Script version ID</p>
+                     * @param _versionId <p>Script version ID</p>
                      * 
                      */
                     void SetVersionId(const std::string& _versionId);
@@ -493,7 +493,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Root account AppId</p>
+                     * <p>Main account AppId</p>
                      */
                     std::string m_appId;
                     bool m_appIdHasBeenSet;
@@ -511,25 +511,25 @@ namespace TencentCloud
                     bool m_fileIdHasBeenSet;
 
                     /**
-                     * <p>File name, including suffix</p>
+                     * <p>File name, including the extension</p>
                      */
                     std::string m_fileName;
                     bool m_fileNameHasBeenSet;
 
                     /**
-                     * <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+                     * <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
                      */
                     std::string m_fileType;
                     bool m_fileTypeHasBeenSet;
 
                     /**
-                     * <p>Full path of the file in the workspace, starting with /, for example /etl/daily/demo.ipynb</p>
+                     * <p>Full path of the file in the workspace, starting with /, for example, /etl/daily/demo.ipynb</p>
                      */
                     std::string m_path;
                     bool m_pathHasBeenSet;
 
                     /**
-                     * <p>File operation configuration.</p>
+                     * <p>File running configuration</p>
                      */
                     FileConfig m_fileConfig;
                     bool m_fileConfigHasBeenSet;
@@ -541,7 +541,7 @@ namespace TencentCloud
                     bool m_bundleIdHasBeenSet;
 
                     /**
-                     * <p>Bound BundleInfo, JSON string</p>
+                     * <p>Bound BundleInfo, a JSON string</p>
                      */
                     std::string m_bundleInfo;
                     bool m_bundleInfoHasBeenSet;
@@ -553,49 +553,49 @@ namespace TencentCloud
                     bool m_statusHasBeenSet;
 
                     /**
-                     * <p>File owner userName</p>
+                     * <p>Username of the file owner</p>
                      */
                     std::string m_ownerUserName;
                     bool m_ownerUserNameHasBeenSet;
 
                     /**
-                     * <p>Creator sub-account Uin.</p>
+                     * <p>Creator sub-account Uin</p>
                      */
                     std::string m_createUserUin;
                     bool m_createUserUinHasBeenSet;
 
                     /**
-                     * <p>Last updated by sub-account Uin</p>
+                     * <p>Uin of the sub-account that last updated the file</p>
                      */
                     std::string m_updateUserUin;
                     bool m_updateUserUinHasBeenSet;
 
                     /**
-                     * <p>Creation time, millisecond-level timestamp</p>
+                     * <p>Creation time, a millisecond timestamp</p>
                      */
                     std::string m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * <p>Latest update time, millisecond-level timestamp</p>
+                     * <p>Last update time, a millisecond timestamp</p>
                      */
                     std::string m_updateTime;
                     bool m_updateTimeHasBeenSet;
 
                     /**
-                     * <p>File storage information. Content is returned only when the request IncludeContent=true</p>
+                     * <p>File storage information. Returned only when IncludeContent=true is set in the request.</p>
                      */
                     FileStorage m_storage;
                     bool m_storageHasBeenSet;
 
                     /**
-                     * <p>Permission point list of the current caller for the file</p>
+                     * <p>List of permission points that the current caller has on the file</p>
                      */
                     std::string m_permissions;
                     bool m_permissionsHasBeenSet;
 
                     /**
-                     * <p>Whether it is released</p>
+                     * <p>Whether it is published</p>
                      */
                     bool m_releaseStatus;
                     bool m_releaseStatusHasBeenSet;
@@ -607,13 +607,13 @@ namespace TencentCloud
                     bool m_resourceModeHasBeenSet;
 
                     /**
-                     * <p>Pass through Workspace job information during async file preview job creation; leave this field unset for ordinary sync creation or other APIs that reuse this return structure</p>
+                     * <p>Passes through the Workspace job information when a ZIP file is created asynchronously. This field is not set for normal synchronous creation or other APIs that reuse this response structure.</p>
                      */
                     AsyncOperation m_asyncOperation;
                     bool m_asyncOperationHasBeenSet;
 
                     /**
-                     * <p>Script version ID.</p>
+                     * <p>Script version ID</p>
                      */
                     std::string m_versionId;
                     bool m_versionIdHasBeenSet;

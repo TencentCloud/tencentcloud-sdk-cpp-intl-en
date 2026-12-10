@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Workspace unique id</p>
-                     * @return WorkspaceId <p>Workspace unique id</p>
+                     * 获取<p>Unique workspace id.</p>
+                     * @return WorkspaceId <p>Unique workspace id.</p>
                      * 
                      */
                     std::string GetWorkspaceId() const;
 
                     /**
-                     * 设置<p>Workspace unique id</p>
-                     * @param _workspaceId <p>Workspace unique id</p>
+                     * 设置<p>Unique workspace id.</p>
+                     * @param _workspaceId <p>Unique workspace id.</p>
                      * 
                      */
                     void SetWorkspaceId(const std::string& _workspaceId);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool WorkspaceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Maximum number of result entries</p>
-                     * @return MaxResults <p>Maximum number of result entries</p>
+                     * 获取<p>Maximum number of results.</p>
+                     * @return MaxResults <p>Maximum number of results.</p>
                      * 
                      */
                     int64_t GetMaxResults() const;
 
                     /**
-                     * 设置<p>Maximum number of result entries</p>
-                     * @param _maxResults <p>Maximum number of result entries</p>
+                     * 设置<p>Maximum number of results.</p>
+                     * @param _maxResults <p>Maximum number of results.</p>
                      * 
                      */
                     void SetMaxResults(const int64_t& _maxResults);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool MaxResultsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Pagination token</p>
-                     * @return PageToken <p>Pagination token</p>
+                     * 获取<p>Pagination token.</p>
+                     * @return PageToken <p>Pagination token.</p>
                      * 
                      */
                     std::string GetPageToken() const;
 
                     /**
-                     * 设置<p>Pagination token</p>
-                     * @param _pageToken <p>Pagination token</p>
+                     * 设置<p>Pagination token.</p>
+                     * @param _pageToken <p>Pagination token.</p>
                      * 
                      */
                     void SetPageToken(const std::string& _pageToken);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool PageTokenHasBeenSet() const;
 
                     /**
-                     * 获取<p>catalog type. Valid values: TABLE, MODEL, VOLUME</p>
-                     * @return Types <p>catalog type. Valid values: TABLE, MODEL, VOLUME</p>
+                     * 获取<p>catalog type. Valid values: TABLE, MODEL, and VOLUME.</p>
+                     * @return Types <p>catalog type. Valid values: TABLE, MODEL, and VOLUME.</p>
                      * 
                      */
                     std::vector<std::string> GetTypes() const;
 
                     /**
-                     * 设置<p>catalog type. Valid values: TABLE, MODEL, VOLUME</p>
-                     * @param _types <p>catalog type. Valid values: TABLE, MODEL, VOLUME</p>
+                     * 设置<p>catalog type. Valid values: TABLE, MODEL, and VOLUME.</p>
+                     * @param _types <p>catalog type. Valid values: TABLE, MODEL, and VOLUME.</p>
                      * 
                      */
                     void SetTypes(const std::vector<std::string>& _types);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool TypesHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether to return only those in the current workspace that are authorized. If false, it additionally returns the catalogs that the current user has permission to manage.</p>
-                     * @return CurrentWorkspaceOnly <p>Whether to return only those in the current workspace that are authorized. If false, it additionally returns the catalogs that the current user has permission to manage.</p>
+                     * 获取<p>Indicates whether to return only the catalogs that the current workspace has permission to access. If false, catalogs that the current user has permission to manage are also returned.</p>
+                     * @return CurrentWorkspaceOnly <p>Indicates whether to return only the catalogs that the current workspace has permission to access. If false, catalogs that the current user has permission to manage are also returned.</p>
                      * 
                      */
                     bool GetCurrentWorkspaceOnly() const;
 
                     /**
-                     * 设置<p>Whether to return only those in the current workspace that are authorized. If false, it additionally returns the catalogs that the current user has permission to manage.</p>
-                     * @param _currentWorkspaceOnly <p>Whether to return only those in the current workspace that are authorized. If false, it additionally returns the catalogs that the current user has permission to manage.</p>
+                     * 设置<p>Indicates whether to return only the catalogs that the current workspace has permission to access. If false, catalogs that the current user has permission to manage are also returned.</p>
+                     * @param _currentWorkspaceOnly <p>Indicates whether to return only the catalogs that the current workspace has permission to access. If false, catalogs that the current user has permission to manage are also returned.</p>
                      * 
                      */
                     void SetCurrentWorkspaceOnly(const bool& _currentWorkspaceOnly);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool CurrentWorkspaceOnlyHasBeenSet() const;
 
                     /**
-                     * 获取<p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
-                     * @return FetchOption <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
+                     * 获取<p>Data retrieval option. Optional. Controls whether to return permission information and filter by permission.</p>
+                     * @return FetchOption <p>Data retrieval option. Optional. Controls whether to return permission information and filter by permission.</p>
                      * 
                      */
                     FetchOption GetFetchOption() const;
 
                     /**
-                     * 设置<p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
-                     * @param _fetchOption <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
+                     * 设置<p>Data retrieval option. Optional. Controls whether to return permission information and filter by permission.</p>
+                     * @param _fetchOption <p>Data retrieval option. Optional. Controls whether to return permission information and filter by permission.</p>
                      * 
                      */
                     void SetFetchOption(const FetchOption& _fetchOption);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool FetchOptionHasBeenSet() const;
 
                     /**
-                     * 获取Data catalog source filter criteria (additional field in Fusion Edition). For values, see CatalogSourceEnum. Empty array or not passed: only tclake is queried. ["METALAKE"]: only tclake is queried. ["CONNECTION"]: only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: merged and returned.
-                     * @return CatalogSources Data catalog source filter criteria (additional field in Fusion Edition). For values, see CatalogSourceEnum. Empty array or not passed: only tclake is queried. ["METALAKE"]: only tclake is queried. ["CONNECTION"]: only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: merged and returned.
+                     * 获取Data catalog source filter (new field in the integrated edition). For valid values, see CatalogSourceEnum. Empty array or not specified: Only tclake is queried. ["METALAKE"]: Only tclake is queried. ["CONNECTION"]: Only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: Results are merged and returned.
+                     * @return CatalogSources Data catalog source filter (new field in the integrated edition). For valid values, see CatalogSourceEnum. Empty array or not specified: Only tclake is queried. ["METALAKE"]: Only tclake is queried. ["CONNECTION"]: Only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: Results are merged and returned.
                      * 
                      */
                     std::vector<std::string> GetCatalogSources() const;
 
                     /**
-                     * 设置Data catalog source filter criteria (additional field in Fusion Edition). For values, see CatalogSourceEnum. Empty array or not passed: only tclake is queried. ["METALAKE"]: only tclake is queried. ["CONNECTION"]: only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: merged and returned.
-                     * @param _catalogSources Data catalog source filter criteria (additional field in Fusion Edition). For values, see CatalogSourceEnum. Empty array or not passed: only tclake is queried. ["METALAKE"]: only tclake is queried. ["CONNECTION"]: only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: merged and returned.
+                     * 设置Data catalog source filter (new field in the integrated edition). For valid values, see CatalogSourceEnum. Empty array or not specified: Only tclake is queried. ["METALAKE"]: Only tclake is queried. ["CONNECTION"]: Only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: Results are merged and returned.
+                     * @param _catalogSources Data catalog source filter (new field in the integrated edition). For valid values, see CatalogSourceEnum. Empty array or not specified: Only tclake is queried. ["METALAKE"]: Only tclake is queried. ["CONNECTION"]: Only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: Results are merged and returned.
                      * 
                      */
                     void SetCatalogSources(const std::vector<std::string>& _catalogSources);
@@ -190,49 +190,76 @@ namespace TencentCloud
                      */
                     bool CatalogSourcesHasBeenSet() const;
 
+                    /**
+                     * 获取Data source connection ID. Optional. If specified, only catalogs/databases under this data source are returned. If not specified, no filtering is performed and all data is returned.
+                     * @return ConnectionId Data source connection ID. Optional. If specified, only catalogs/databases under this data source are returned. If not specified, no filtering is performed and all data is returned.
+                     * 
+                     */
+                    std::string GetConnectionId() const;
+
+                    /**
+                     * 设置Data source connection ID. Optional. If specified, only catalogs/databases under this data source are returned. If not specified, no filtering is performed and all data is returned.
+                     * @param _connectionId Data source connection ID. Optional. If specified, only catalogs/databases under this data source are returned. If not specified, no filtering is performed and all data is returned.
+                     * 
+                     */
+                    void SetConnectionId(const std::string& _connectionId);
+
+                    /**
+                     * 判断参数 ConnectionId 是否已赋值
+                     * @return ConnectionId 是否已赋值
+                     * 
+                     */
+                    bool ConnectionIdHasBeenSet() const;
+
                 private:
 
                     /**
-                     * <p>Workspace unique id</p>
+                     * <p>Unique workspace id.</p>
                      */
                     std::string m_workspaceId;
                     bool m_workspaceIdHasBeenSet;
 
                     /**
-                     * <p>Maximum number of result entries</p>
+                     * <p>Maximum number of results.</p>
                      */
                     int64_t m_maxResults;
                     bool m_maxResultsHasBeenSet;
 
                     /**
-                     * <p>Pagination token</p>
+                     * <p>Pagination token.</p>
                      */
                     std::string m_pageToken;
                     bool m_pageTokenHasBeenSet;
 
                     /**
-                     * <p>catalog type. Valid values: TABLE, MODEL, VOLUME</p>
+                     * <p>catalog type. Valid values: TABLE, MODEL, and VOLUME.</p>
                      */
                     std::vector<std::string> m_types;
                     bool m_typesHasBeenSet;
 
                     /**
-                     * <p>Whether to return only those in the current workspace that are authorized. If false, it additionally returns the catalogs that the current user has permission to manage.</p>
+                     * <p>Indicates whether to return only the catalogs that the current workspace has permission to access. If false, catalogs that the current user has permission to manage are also returned.</p>
                      */
                     bool m_currentWorkspaceOnly;
                     bool m_currentWorkspaceOnlyHasBeenSet;
 
                     /**
-                     * <p>Data access option. Selectable. Controls whether to return permission information and filter by permission.</p>
+                     * <p>Data retrieval option. Optional. Controls whether to return permission information and filter by permission.</p>
                      */
                     FetchOption m_fetchOption;
                     bool m_fetchOptionHasBeenSet;
 
                     /**
-                     * Data catalog source filter criteria (additional field in Fusion Edition). For values, see CatalogSourceEnum. Empty array or not passed: only tclake is queried. ["METALAKE"]: only tclake is queried. ["CONNECTION"]: only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: merged and returned.
+                     * Data catalog source filter (new field in the integrated edition). For valid values, see CatalogSourceEnum. Empty array or not specified: Only tclake is queried. ["METALAKE"]: Only tclake is queried. ["CONNECTION"]: Only the analytics edition ana_catalog is queried. ["METALAKE","CONNECTION"]: Results are merged and returned.
                      */
                     std::vector<std::string> m_catalogSources;
                     bool m_catalogSourcesHasBeenSet;
+
+                    /**
+                     * Data source connection ID. Optional. If specified, only catalogs/databases under this data source are returned. If not specified, no filtering is performed and all data is returned.
+                     */
+                    std::string m_connectionId;
+                    bool m_connectionIdHasBeenSet;
 
                 };
             }

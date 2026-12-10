@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool WorkspaceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
-                     * @return PageNumber <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
+                     * 获取<p>Page number, starting from 1. Optional. Default value: 1.</p>
+                     * @return PageNumber <p>Page number, starting from 1. Optional. Default value: 1.</p>
                      * 
                      */
                     int64_t GetPageNumber() const;
 
                     /**
-                     * 设置<p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
-                     * @param _pageNumber <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
+                     * 设置<p>Page number, starting from 1. Optional. Default value: 1.</p>
+                     * @param _pageNumber <p>Page number, starting from 1. Optional. Default value: 1.</p>
                      * 
                      */
                     void SetPageNumber(const int64_t& _pageNumber);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool PageNumberHasBeenSet() const;
 
                     /**
-                     * 获取<p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
-                     * @return PageSize <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
+                     * 获取<p>Number of items per page. Optional. Default value: 10. Value range: [10, 200].</p>
+                     * @return PageSize <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200].</p>
                      * 
                      */
                     int64_t GetPageSize() const;
 
                     /**
-                     * 设置<p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
-                     * @param _pageSize <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
+                     * 设置<p>Number of items per page. Optional. Default value: 10. Value range: [10, 200].</p>
+                     * @param _pageSize <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200].</p>
                      * 
                      */
                     void SetPageSize(const int64_t& _pageSize);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool PageSizeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow ID, exact match. Optional, single value</p>
-                     * @return WorkflowId <p>Workflow ID, exact match. Optional, single value</p>
+                     * 获取<p>Workflow ID for exact match. Optional. Single value.</p><p>Value reference: <code>Data</code> returned by <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a></p>
+                     * @return WorkflowId <p>Workflow ID for exact match. Optional. Single value.</p><p>Value reference: <code>Data</code> returned by <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a></p>
                      * 
                      */
                     std::string GetWorkflowId() const;
 
                     /**
-                     * 设置<p>Workflow ID, exact match. Optional, single value</p>
-                     * @param _workflowId <p>Workflow ID, exact match. Optional, single value</p>
+                     * 设置<p>Workflow ID for exact match. Optional. Single value.</p><p>Value reference: <code>Data</code> returned by <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a></p>
+                     * @param _workflowId <p>Workflow ID for exact match. Optional. Single value.</p><p>Value reference: <code>Data</code> returned by <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a></p>
                      * 
                      */
                     void SetWorkflowId(const std::string& _workflowId);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool WorkflowIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
-                     * @return WorkflowNameKeyword <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
+                     * 获取<p>Workflow name keyword for fuzzy match on WorkflowName. Optional. Single value.</p>
+                     * @return WorkflowNameKeyword <p>Workflow name keyword for fuzzy match on WorkflowName. Optional. Single value.</p>
                      * 
                      */
                     std::string GetWorkflowNameKeyword() const;
 
                     /**
-                     * 设置<p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
-                     * @param _workflowNameKeyword <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
+                     * 设置<p>Workflow name keyword for fuzzy match on WorkflowName. Optional. Single value.</p>
+                     * @param _workflowNameKeyword <p>Workflow name keyword for fuzzy match on WorkflowName. Optional. Single value.</p>
                      * 
                      */
                     void SetWorkflowNameKeyword(const std::string& _workflowNameKeyword);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool WorkflowNameKeywordHasBeenSet() const;
 
                     /**
-                     * 获取<p>Lower bound for the running creation time, range match (CreateTime &gt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
-                     * @return CreateStartTime <p>Lower bound for the running creation time, range match (CreateTime &gt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
+                     * 获取<p>Lower bound of the run creation time for range match (CreateTime &gt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
+                     * @return CreateStartTime <p>Lower bound of the run creation time for range match (CreateTime &gt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
                      * 
                      */
                     std::string GetCreateStartTime() const;
 
                     /**
-                     * 设置<p>Lower bound for the running creation time, range match (CreateTime &gt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
-                     * @param _createStartTime <p>Lower bound for the running creation time, range match (CreateTime &gt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
+                     * 设置<p>Lower bound of the run creation time for range match (CreateTime &gt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
+                     * @param _createStartTime <p>Lower bound of the run creation time for range match (CreateTime &gt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
                      * 
                      */
                     void SetCreateStartTime(const std::string& _createStartTime);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool CreateStartTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Upper bound for the running creation time, range match (CreateTime &lt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
-                     * @return CreateEndTime <p>Upper bound for the running creation time, range match (CreateTime &lt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
+                     * 获取<p>Upper bound of the run creation time for range match (CreateTime &lt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
+                     * @return CreateEndTime <p>Upper bound of the run creation time for range match (CreateTime &lt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
                      * 
                      */
                     std::string GetCreateEndTime() const;
 
                     /**
-                     * 设置<p>Upper bound for the running creation time, range match (CreateTime &lt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
-                     * @param _createEndTime <p>Upper bound for the running creation time, range match (CreateTime &lt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
+                     * 设置<p>Upper bound of the run creation time for range match (CreateTime &lt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
+                     * @param _createEndTime <p>Upper bound of the run creation time for range match (CreateTime &lt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
                      * 
                      */
                     void SetCreateEndTime(const std::string& _createEndTime);
@@ -191,15 +191,15 @@ namespace TencentCloud
                     bool CreateEndTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>RUNNING state. Exact matching. Optional. Multiple selection (multiple values are in OR relationship with each other). RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
-                     * @return RunStates <p>RUNNING state. Exact matching. Optional. Multiple selection (multiple values are in OR relationship with each other). RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+                     * 获取<p>Run status for exact match. Optional. Multiple values (OR relationship between values). Run status. CREATE("Initializing"), QUEUED("Waiting"), PENDING("Preparing"), RUNNING("Running"), SKIPPED("Skipped"), SUCCESS("Succeeded"), FAILED("Failed"), TERMINATING("Terminating"), TERMINATED("Terminated"), CANCELLED("Manually canceled"), etc.</p>
+                     * @return RunStates <p>Run status for exact match. Optional. Multiple values (OR relationship between values). Run status. CREATE("Initializing"), QUEUED("Waiting"), PENDING("Preparing"), RUNNING("Running"), SKIPPED("Skipped"), SUCCESS("Succeeded"), FAILED("Failed"), TERMINATING("Terminating"), TERMINATED("Terminated"), CANCELLED("Manually canceled"), etc.</p>
                      * 
                      */
                     std::vector<std::string> GetRunStates() const;
 
                     /**
-                     * 设置<p>RUNNING state. Exact matching. Optional. Multiple selection (multiple values are in OR relationship with each other). RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
-                     * @param _runStates <p>RUNNING state. Exact matching. Optional. Multiple selection (multiple values are in OR relationship with each other). RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+                     * 设置<p>Run status for exact match. Optional. Multiple values (OR relationship between values). Run status. CREATE("Initializing"), QUEUED("Waiting"), PENDING("Preparing"), RUNNING("Running"), SKIPPED("Skipped"), SUCCESS("Succeeded"), FAILED("Failed"), TERMINATING("Terminating"), TERMINATED("Terminated"), CANCELLED("Manually canceled"), etc.</p>
+                     * @param _runStates <p>Run status for exact match. Optional. Multiple values (OR relationship between values). Run status. CREATE("Initializing"), QUEUED("Waiting"), PENDING("Preparing"), RUNNING("Running"), SKIPPED("Skipped"), SUCCESS("Succeeded"), FAILED("Failed"), TERMINATING("Terminating"), TERMINATED("Terminated"), CANCELLED("Manually canceled"), etc.</p>
                      * 
                      */
                     void SetRunStates(const std::vector<std::string>& _runStates);
@@ -212,15 +212,15 @@ namespace TencentCloud
                     bool RunStatesHasBeenSet() const;
 
                     /**
-                     * 获取<p>Error code, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
-                     * @return ErrorCodeStrings <p>Error code, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+                     * 获取<p>Error code for exact match. Optional. Multiple values (OR relationship between values).</p>
+                     * @return ErrorCodeStrings <p>Error code for exact match. Optional. Multiple values (OR relationship between values).</p>
                      * 
                      */
                     std::vector<std::string> GetErrorCodeStrings() const;
 
                     /**
-                     * 设置<p>Error code, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
-                     * @param _errorCodeStrings <p>Error code, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+                     * 设置<p>Error code for exact match. Optional. Multiple values (OR relationship between values).</p>
+                     * @param _errorCodeStrings <p>Error code for exact match. Optional. Multiple values (OR relationship between values).</p>
                      * 
                      */
                     void SetErrorCodeStrings(const std::vector<std::string>& _errorCodeStrings);
@@ -233,15 +233,15 @@ namespace TencentCloud
                     bool ErrorCodeStringsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Operator UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
-                     * @return RunUserUins <p>Operator UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+                     * 获取<p>UIN of the run creator for exact match. Optional. Multiple values (OR relationship between values).</p>
+                     * @return RunUserUins <p>UIN of the run creator for exact match. Optional. Multiple values (OR relationship between values).</p>
                      * 
                      */
                     std::vector<std::string> GetRunUserUins() const;
 
                     /**
-                     * 设置<p>Operator UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
-                     * @param _runUserUins <p>Operator UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+                     * 设置<p>UIN of the run creator for exact match. Optional. Multiple values (OR relationship between values).</p>
+                     * @param _runUserUins <p>UIN of the run creator for exact match. Optional. Multiple values (OR relationship between values).</p>
                      * 
                      */
                     void SetRunUserUins(const std::vector<std::string>& _runUserUins);
@@ -254,15 +254,15 @@ namespace TencentCloud
                     bool RunUserUinsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Tag name ID, exact match, obtainable through tag-related APIs. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
-                     * @return LabelKeyIds <p>Tag name ID, exact match, obtainable through tag-related APIs. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
+                     * 获取<p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
+                     * @return LabelKeyIds <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
                      * 
                      */
                     std::vector<std::string> GetLabelKeyIds() const;
 
                     /**
-                     * 设置<p>Tag name ID, exact match, obtainable through tag-related APIs. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
-                     * @param _labelKeyIds <p>Tag name ID, exact match, obtainable through tag-related APIs. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
+                     * 设置<p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
+                     * @param _labelKeyIds <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
                      * 
                      */
                     void SetLabelKeyIds(const std::vector<std::string>& _labelKeyIds);
@@ -275,15 +275,15 @@ namespace TencentCloud
                     bool LabelKeyIdsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Tag value ID. Exact match. It can be obtained through the tag-related API. Optional. Multiple selection (multiple values are in OR relationship with each other)</p>
-                     * @return LabelValueIds <p>Tag value ID. Exact match. It can be obtained through the tag-related API. Optional. Multiple selection (multiple values are in OR relationship with each other)</p>
+                     * 获取<p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
+                     * @return LabelValueIds <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
                      * 
                      */
                     std::vector<std::string> GetLabelValueIds() const;
 
                     /**
-                     * 设置<p>Tag value ID. Exact match. It can be obtained through the tag-related API. Optional. Multiple selection (multiple values are in OR relationship with each other)</p>
-                     * @param _labelValueIds <p>Tag value ID. Exact match. It can be obtained through the tag-related API. Optional. Multiple selection (multiple values are in OR relationship with each other)</p>
+                     * 设置<p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
+                     * @param _labelValueIds <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
                      * 
                      */
                     void SetLabelValueIds(const std::vector<std::string>& _labelValueIds);
@@ -296,15 +296,15 @@ namespace TencentCloud
                     bool LabelValueIdsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Sorting conditions. The priority of multiple conditions is indicated by the array order. Optional. Default: CreateTime Desc.<br>Sortable field allowlist: CreateTime, EndTime, RunCostTime</p>
-                     * @return OrderBys <p>Sorting conditions. The priority of multiple conditions is indicated by the array order. Optional. Default: CreateTime Desc.<br>Sortable field allowlist: CreateTime, EndTime, RunCostTime</p>
+                     * 获取<p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Default: CreateTime Desc.<br>Allowlist of sortable fields: CreateTime, EndTime, RunCostTime.</p>
+                     * @return OrderBys <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Default: CreateTime Desc.<br>Allowlist of sortable fields: CreateTime, EndTime, RunCostTime.</p>
                      * 
                      */
                     std::vector<OrderBy> GetOrderBys() const;
 
                     /**
-                     * 设置<p>Sorting conditions. The priority of multiple conditions is indicated by the array order. Optional. Default: CreateTime Desc.<br>Sortable field allowlist: CreateTime, EndTime, RunCostTime</p>
-                     * @param _orderBys <p>Sorting conditions. The priority of multiple conditions is indicated by the array order. Optional. Default: CreateTime Desc.<br>Sortable field allowlist: CreateTime, EndTime, RunCostTime</p>
+                     * 设置<p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Default: CreateTime Desc.<br>Allowlist of sortable fields: CreateTime, EndTime, RunCostTime.</p>
+                     * @param _orderBys <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Default: CreateTime Desc.<br>Allowlist of sortable fields: CreateTime, EndTime, RunCostTime.</p>
                      * 
                      */
                     void SetOrderBys(const std::vector<OrderBy>& _orderBys);
@@ -325,73 +325,73 @@ namespace TencentCloud
                     bool m_workspaceIdHasBeenSet;
 
                     /**
-                     * <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
+                     * <p>Page number, starting from 1. Optional. Default value: 1.</p>
                      */
                     int64_t m_pageNumber;
                     bool m_pageNumberHasBeenSet;
 
                     /**
-                     * <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
+                     * <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200].</p>
                      */
                     int64_t m_pageSize;
                     bool m_pageSizeHasBeenSet;
 
                     /**
-                     * <p>Workflow ID, exact match. Optional, single value</p>
+                     * <p>Workflow ID for exact match. Optional. Single value.</p><p>Value reference: <code>Data</code> returned by <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a></p>
                      */
                     std::string m_workflowId;
                     bool m_workflowIdHasBeenSet;
 
                     /**
-                     * <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
+                     * <p>Workflow name keyword for fuzzy match on WorkflowName. Optional. Single value.</p>
                      */
                     std::string m_workflowNameKeyword;
                     bool m_workflowNameKeywordHasBeenSet;
 
                     /**
-                     * <p>Lower bound for the running creation time, range match (CreateTime &gt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
+                     * <p>Lower bound of the run creation time for range match (CreateTime &gt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
                      */
                     std::string m_createStartTime;
                     bool m_createStartTimeHasBeenSet;
 
                     /**
-                     * <p>Upper bound for the running creation time, range match (CreateTime &lt;= this value), unit: timestamp in milliseconds.<br>Optional, single value, corresponding to the output parameter WorkflowRun.CreateTime</p>
+                     * <p>Upper bound of the run creation time for range match (CreateTime &lt;= this value), in milliseconds timestamp.<br>Optional. Single value. Corresponds to the output parameter WorkflowRun.CreateTime.</p>
                      */
                     std::string m_createEndTime;
                     bool m_createEndTimeHasBeenSet;
 
                     /**
-                     * <p>RUNNING state. Exact matching. Optional. Multiple selection (multiple values are in OR relationship with each other). RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+                     * <p>Run status for exact match. Optional. Multiple values (OR relationship between values). Run status. CREATE("Initializing"), QUEUED("Waiting"), PENDING("Preparing"), RUNNING("Running"), SKIPPED("Skipped"), SUCCESS("Succeeded"), FAILED("Failed"), TERMINATING("Terminating"), TERMINATED("Terminated"), CANCELLED("Manually canceled"), etc.</p>
                      */
                     std::vector<std::string> m_runStates;
                     bool m_runStatesHasBeenSet;
 
                     /**
-                     * <p>Error code, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+                     * <p>Error code for exact match. Optional. Multiple values (OR relationship between values).</p>
                      */
                     std::vector<std::string> m_errorCodeStrings;
                     bool m_errorCodeStringsHasBeenSet;
 
                     /**
-                     * <p>Operator UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+                     * <p>UIN of the run creator for exact match. Optional. Multiple values (OR relationship between values).</p>
                      */
                     std::vector<std::string> m_runUserUins;
                     bool m_runUserUinsHasBeenSet;
 
                     /**
-                     * <p>Tag name ID, exact match, obtainable through tag-related APIs. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
+                     * <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
                      */
                     std::vector<std::string> m_labelKeyIds;
                     bool m_labelKeyIdsHasBeenSet;
 
                     /**
-                     * <p>Tag value ID. Exact match. It can be obtained through the tag-related API. Optional. Multiple selection (multiple values are in OR relationship with each other)</p>
+                     * <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values (OR relationship between values).</p>
                      */
                     std::vector<std::string> m_labelValueIds;
                     bool m_labelValueIdsHasBeenSet;
 
                     /**
-                     * <p>Sorting conditions. The priority of multiple conditions is indicated by the array order. Optional. Default: CreateTime Desc.<br>Sortable field allowlist: CreateTime, EndTime, RunCostTime</p>
+                     * <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Default: CreateTime Desc.<br>Allowlist of sortable fields: CreateTime, EndTime, RunCostTime.</p>
                      */
                     std::vector<OrderBy> m_orderBys;
                     bool m_orderBysHasBeenSet;

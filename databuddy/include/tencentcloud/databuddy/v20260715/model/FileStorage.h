@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Storage type
-                     * @return StorageType Storage type
+                     * 获取Storage type.
+                     * @return StorageType Storage type.
                      * 
                      */
                     int64_t GetStorageType() const;
 
                     /**
-                     * 设置Storage type
-                     * @param _storageType Storage type
+                     * 设置Storage type.
+                     * @param _storageType Storage type.
                      * 
                      */
                     void SetStorageType(const int64_t& _storageType);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool StorageTypeHasBeenSet() const;
 
                     /**
-                     * 获取Storage path
-                     * @return StoragePath Storage path
+                     * 获取Storage path.
+                     * @return StoragePath Storage path.
                      * 
                      */
                     std::string GetStoragePath() const;
 
                     /**
-                     * 设置Storage path
-                     * @param _storagePath Storage path
+                     * 设置Storage path.
+                     * @param _storagePath Storage path.
                      * 
                      */
                     void SetStoragePath(const std::string& _storagePath);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool StoragePathHasBeenSet() const;
 
                     /**
-                     * 获取File content
-                     * @return Content File content
+                     * 获取File content.
+                     * @return Content File content.
                      * 
                      */
                     std::string GetContent() const;
 
                     /**
-                     * 设置File content
-                     * @param _content File content
+                     * 设置File content.
+                     * @param _content File content.
                      * 
                      */
                     void SetContent(const std::string& _content);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Storage type
+                     * Storage type.
                      */
                     int64_t m_storageType;
                     bool m_storageTypeHasBeenSet;
 
                     /**
-                     * Storage path
+                     * Storage path.
                      */
                     std::string m_storagePath;
                     bool m_storagePathHasBeenSet;
 
                     /**
-                     * File content
+                     * File content.
                      */
                     std::string m_content;
                     bool m_contentHasBeenSet;

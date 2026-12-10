@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * to the query for the workspace list
+                * Response to querying the workspace list
                 */
                 class ListWorkspacesRsp : public AbstractModel
                 {
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool ItemsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Current page</p>
-                     * @return PageNumber <p>Current page</p>
+                     * 获取<p>Current page number.</p>
+                     * @return PageNumber <p>Current page number.</p>
                      * 
                      */
                     int64_t GetPageNumber() const;
 
                     /**
-                     * 设置<p>Current page</p>
-                     * @param _pageNumber <p>Current page</p>
+                     * 设置<p>Current page number.</p>
+                     * @param _pageNumber <p>Current page number.</p>
                      * 
                      */
                     void SetPageNumber(const int64_t& _pageNumber);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool PageNumberHasBeenSet() const;
 
                     /**
-                     * 获取<p>Page Size</p>
-                     * @return PageSize <p>Page Size</p>
+                     * 获取<p>Page size.</p>
+                     * @return PageSize <p>Page size.</p>
                      * 
                      */
                     int64_t GetPageSize() const;
 
                     /**
-                     * 设置<p>Page Size</p>
-                     * @param _pageSize <p>Page Size</p>
+                     * 设置<p>Page size.</p>
+                     * @param _pageSize <p>Page size.</p>
                      * 
                      */
                     void SetPageSize(const int64_t& _pageSize);
@@ -111,15 +111,15 @@ namespace TencentCloud
                     bool PageSizeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Total number of records</p>
-                     * @return TotalCount <p>Total number of records</p>
+                     * 获取<p>Total number of records.</p>
+                     * @return TotalCount <p>Total number of records.</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
 
                     /**
-                     * 设置<p>Total number of records</p>
-                     * @param _totalCount <p>Total number of records</p>
+                     * 设置<p>Total number of records.</p>
+                     * @param _totalCount <p>Total number of records.</p>
                      * 
                      */
                     void SetTotalCount(const int64_t& _totalCount);
@@ -132,15 +132,15 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>Total number of pages</p>
-                     * @return TotalPageNumber <p>Total number of pages</p>
+                     * 获取<p>Total number of pages.</p>
+                     * @return TotalPageNumber <p>Total number of pages.</p>
                      * 
                      */
                     int64_t GetTotalPageNumber() const;
 
                     /**
-                     * 设置<p>Total number of pages</p>
-                     * @param _totalPageNumber <p>Total number of pages</p>
+                     * 设置<p>Total number of pages.</p>
+                     * @param _totalPageNumber <p>Total number of pages.</p>
                      * 
                      */
                     void SetTotalPageNumber(const int64_t& _totalPageNumber);
@@ -153,15 +153,15 @@ namespace TencentCloud
                     bool TotalPageNumberHasBeenSet() const;
 
                     /**
-                     * 获取<p>Console administrator or not</p>
-                     * @return IsConsoleAdmin <p>Console administrator or not</p>
+                     * 获取<p>Indicates whether the user is a console administrator.</p>
+                     * @return IsConsoleAdmin <p>Indicates whether the user is a console administrator.</p>
                      * 
                      */
                     bool GetIsConsoleAdmin() const;
 
                     /**
-                     * 设置<p>Console administrator or not</p>
-                     * @param _isConsoleAdmin <p>Console administrator or not</p>
+                     * 设置<p>Indicates whether the user is a console administrator.</p>
+                     * @param _isConsoleAdmin <p>Indicates whether the user is a console administrator.</p>
                      * 
                      */
                     void SetIsConsoleAdmin(const bool& _isConsoleAdmin);
@@ -182,31 +182,31 @@ namespace TencentCloud
                     bool m_itemsHasBeenSet;
 
                     /**
-                     * <p>Current page</p>
+                     * <p>Current page number.</p>
                      */
                     int64_t m_pageNumber;
                     bool m_pageNumberHasBeenSet;
 
                     /**
-                     * <p>Page Size</p>
+                     * <p>Page size.</p>
                      */
                     int64_t m_pageSize;
                     bool m_pageSizeHasBeenSet;
 
                     /**
-                     * <p>Total number of records</p>
+                     * <p>Total number of records.</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * <p>Total number of pages</p>
+                     * <p>Total number of pages.</p>
                      */
                     int64_t m_totalPageNumber;
                     bool m_totalPageNumberHasBeenSet;
 
                     /**
-                     * <p>Console administrator or not</p>
+                     * <p>Indicates whether the user is a console administrator.</p>
                      */
                     bool m_isConsoleAdmin;
                     bool m_isConsoleAdminHasBeenSet;

@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>User group name</p>
-                     * @return GroupName <p>User group name</p>
+                     * 获取<p>User group name.</p>
+                     * @return GroupName <p>User group name.</p>
                      * 
                      */
                     std::string GetGroupName() const;
 
                     /**
-                     * 设置<p>User group name</p>
-                     * @param _groupName <p>User group name</p>
+                     * 设置<p>User group name.</p>
+                     * @param _groupName <p>User group name.</p>
                      * 
                      */
                     void SetGroupName(const std::string& _groupName);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool GroupNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>User group alias</p>
-                     * @return GroupNickname <p>User group alias</p>
+                     * 获取<p>User group alias.</p>
+                     * @return GroupNickname <p>User group alias.</p>
                      * 
                      */
                     std::string GetGroupNickname() const;
 
                     /**
-                     * 设置<p>User group alias</p>
-                     * @param _groupNickname <p>User group alias</p>
+                     * 设置<p>User group alias.</p>
+                     * @param _groupNickname <p>User group alias.</p>
                      * 
                      */
                     void SetGroupNickname(const std::string& _groupNickname);
@@ -108,13 +108,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>User group name</p>
+                     * <p>User group name.</p>
                      */
                     std::string m_groupName;
                     bool m_groupNameHasBeenSet;
 
                     /**
-                     * <p>User group alias</p>
+                     * <p>User group alias.</p>
                      */
                     std::string m_groupNickname;
                     bool m_groupNicknameHasBeenSet;

@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Logical operation symbols OR / AND
-                     * @return Operator Logical operation symbols OR / AND
+                     * 获取Logical operator OR/AND
+                     * @return Operator Logical operator OR/AND
                      * 
                      */
                     std::string GetOperator() const;
 
                     /**
-                     * 设置Logical operation symbols OR / AND
-                     * @param _operator Logical operation symbols OR / AND
+                     * 设置Logical operator OR/AND
+                     * @param _operator Logical operator OR/AND
                      * 
                      */
                     void SetOperator(const std::string& _operator);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool OperatorHasBeenSet() const;
 
                     /**
-                     * 获取List of conditional rules for task running
-                     * @return Conditions List of conditional rules for task running
+                     * 获取List of task execution condition rules
+                     * @return Conditions List of task execution condition rules
                      * 
                      */
                     std::vector<TaskRunConditionRule> GetConditions() const;
 
                     /**
-                     * 设置List of conditional rules for task running
-                     * @param _conditions List of conditional rules for task running
+                     * 设置List of task execution condition rules
+                     * @param _conditions List of task execution condition rules
                      * 
                      */
                     void SetConditions(const std::vector<TaskRunConditionRule>& _conditions);
@@ -92,13 +92,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Logical operation symbols OR / AND
+                     * Logical operator OR/AND
                      */
                     std::string m_operator;
                     bool m_operatorHasBeenSet;
 
                     /**
-                     * List of conditional rules for task running
+                     * List of task execution condition rules
                      */
                     std::vector<TaskRunConditionRule> m_conditions;
                     bool m_conditionsHasBeenSet;

@@ -66,15 +66,15 @@ namespace TencentCloud
                     bool WorkspaceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>File name with suffix, up to 255 bytes. It cannot begin or end with . or .., and cannot contain spaces or control characters.</p>
-                     * @return FileName <p>File name with suffix, up to 255 bytes. It cannot begin or end with . or .., and cannot contain spaces or control characters.</p>
+                     * 获取<p>File name with extension, up to 255 bytes. It cannot start or end with . or .., and cannot contain spaces or control characters</p>
+                     * @return FileName <p>File name with extension, up to 255 bytes. It cannot start or end with . or .., and cannot contain spaces or control characters</p>
                      * 
                      */
                     std::string GetFileName() const;
 
                     /**
-                     * 设置<p>File name with suffix, up to 255 bytes. It cannot begin or end with . or .., and cannot contain spaces or control characters.</p>
-                     * @param _fileName <p>File name with suffix, up to 255 bytes. It cannot begin or end with . or .., and cannot contain spaces or control characters.</p>
+                     * 设置<p>File name with extension, up to 255 bytes. It cannot start or end with . or .., and cannot contain spaces or control characters</p>
+                     * @param _fileName <p>File name with extension, up to 255 bytes. It cannot start or end with . or .., and cannot contain spaces or control characters</p>
                      * 
                      */
                     void SetFileName(const std::string& _fileName);
@@ -87,15 +87,15 @@ namespace TencentCloud
                     bool FileNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Parent folder path, starting with / and not ending with /. Pass / for the root directory. Source: Path returned by the ListFiles API</p>
-                     * @return ParentFolderPath <p>Parent folder path, starting with / and not ending with /. Pass / for the root directory. Source: Path returned by the ListFiles API</p>
+                     * 获取<p>Parent folder path. It starts with / and does not end with /. For the root directory, pass /. Source: Path returned by the ListFiles API</p>
+                     * @return ParentFolderPath <p>Parent folder path. It starts with / and does not end with /. For the root directory, pass /. Source: Path returned by the ListFiles API</p>
                      * 
                      */
                     std::string GetParentFolderPath() const;
 
                     /**
-                     * 设置<p>Parent folder path, starting with / and not ending with /. Pass / for the root directory. Source: Path returned by the ListFiles API</p>
-                     * @param _parentFolderPath <p>Parent folder path, starting with / and not ending with /. Pass / for the root directory. Source: Path returned by the ListFiles API</p>
+                     * 设置<p>Parent folder path. It starts with / and does not end with /. For the root directory, pass /. Source: Path returned by the ListFiles API</p>
+                     * @param _parentFolderPath <p>Parent folder path. It starts with / and does not end with /. For the root directory, pass /. Source: Path returned by the ListFiles API</p>
                      * 
                      */
                     void SetParentFolderPath(const std::string& _parentFolderPath);
@@ -108,15 +108,15 @@ namespace TencentCloud
                     bool ParentFolderPathHasBeenSet() const;
 
                     /**
-                     * 获取<p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
-                     * @return FileType <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+                     * 获取<p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
+                     * @return FileType <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
                      * 
                      */
                     std::string GetFileType() const;
 
                     /**
-                     * 设置<p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
-                     * @param _fileType <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+                     * 设置<p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
+                     * @param _fileType <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
                      * 
                      */
                     void SetFileType(const std::string& _fileType);
@@ -129,15 +129,15 @@ namespace TencentCloud
                     bool FileTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>File operation configuration.</p>
-                     * @return FileConfig <p>File operation configuration.</p>
+                     * 获取<p>File running configuration</p>
+                     * @return FileConfig <p>File running configuration</p>
                      * 
                      */
                     FileConfig GetFileConfig() const;
 
                     /**
-                     * 设置<p>File operation configuration.</p>
-                     * @param _fileConfig <p>File operation configuration.</p>
+                     * 设置<p>File running configuration</p>
+                     * @param _fileConfig <p>File running configuration</p>
                      * 
                      */
                     void SetFileConfig(const FileConfig& _fileConfig);
@@ -171,15 +171,15 @@ namespace TencentCloud
                     bool BundleIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Bound BundleInfo, JSON string</p>
-                     * @return BundleInfo <p>Bound BundleInfo, JSON string</p>
+                     * 获取<p>Bound BundleInfo, a JSON string</p>
+                     * @return BundleInfo <p>Bound BundleInfo, a JSON string</p>
                      * 
                      */
                     std::string GetBundleInfo() const;
 
                     /**
-                     * 设置<p>Bound BundleInfo, JSON string</p>
-                     * @param _bundleInfo <p>Bound BundleInfo, JSON string</p>
+                     * 设置<p>Bound BundleInfo, a JSON string</p>
+                     * @param _bundleInfo <p>Bound BundleInfo, a JSON string</p>
                      * 
                      */
                     void SetBundleInfo(const std::string& _bundleInfo);
@@ -192,15 +192,15 @@ namespace TencentCloud
                     bool BundleInfoHasBeenSet() const;
 
                     /**
-                     * 获取<p>Initial file content. If not passed, default content will be generated based on FileType.</p>
-                     * @return Storage <p>Initial file content. If not passed, default content will be generated based on FileType.</p>
+                     * 获取<p>Initial file content. If not specified, default content is generated based on FileType</p>
+                     * @return Storage <p>Initial file content. If not specified, default content is generated based on FileType</p>
                      * 
                      */
                     FileStorage GetStorage() const;
 
                     /**
-                     * 设置<p>Initial file content. If not passed, default content will be generated based on FileType.</p>
-                     * @param _storage <p>Initial file content. If not passed, default content will be generated based on FileType.</p>
+                     * 设置<p>Initial file content. If not specified, default content is generated based on FileType</p>
+                     * @param _storage <p>Initial file content. If not specified, default content is generated based on FileType</p>
                      * 
                      */
                     void SetStorage(const FileStorage& _storage);
@@ -213,15 +213,15 @@ namespace TencentCloud
                     bool StorageHasBeenSet() const;
 
                     /**
-                     * 获取Whether to asynchronously decompress and create ZIP files in Storage. false by default. When true, the async job is fully managed by Workspace throughout its lifecycle, and the response only returns job information through AsyncOperation (FileId is empty). Job progress querying is implemented by the basic platform WS interface and is not defined in this agreement.
-                     * @return ExtractArchive Whether to asynchronously decompress and create ZIP files in Storage. false by default. When true, the async job is fully managed by Workspace throughout its lifecycle, and the response only returns job information through AsyncOperation (FileId is empty). Job progress querying is implemented by the basic platform WS interface and is not defined in this agreement.
+                     * 获取Whether to asynchronously decompress and create ZIP files in Storage. Default value: false. If true, the Workspace is responsible for the full lifecycle of the asynchronous job, and the response only returns job information through AsyncOperation (FileId is empty). Job progress query is implemented by the basic platform WS API and is not defined in this protocol.
+                     * @return ExtractArchive Whether to asynchronously decompress and create ZIP files in Storage. Default value: false. If true, the Workspace is responsible for the full lifecycle of the asynchronous job, and the response only returns job information through AsyncOperation (FileId is empty). Job progress query is implemented by the basic platform WS API and is not defined in this protocol.
                      * 
                      */
                     bool GetExtractArchive() const;
 
                     /**
-                     * 设置Whether to asynchronously decompress and create ZIP files in Storage. false by default. When true, the async job is fully managed by Workspace throughout its lifecycle, and the response only returns job information through AsyncOperation (FileId is empty). Job progress querying is implemented by the basic platform WS interface and is not defined in this agreement.
-                     * @param _extractArchive Whether to asynchronously decompress and create ZIP files in Storage. false by default. When true, the async job is fully managed by Workspace throughout its lifecycle, and the response only returns job information through AsyncOperation (FileId is empty). Job progress querying is implemented by the basic platform WS interface and is not defined in this agreement.
+                     * 设置Whether to asynchronously decompress and create ZIP files in Storage. Default value: false. If true, the Workspace is responsible for the full lifecycle of the asynchronous job, and the response only returns job information through AsyncOperation (FileId is empty). Job progress query is implemented by the basic platform WS API and is not defined in this protocol.
+                     * @param _extractArchive Whether to asynchronously decompress and create ZIP files in Storage. Default value: false. If true, the Workspace is responsible for the full lifecycle of the asynchronous job, and the response only returns job information through AsyncOperation (FileId is empty). Job progress query is implemented by the basic platform WS API and is not defined in this protocol.
                      * 
                      */
                     void SetExtractArchive(const bool& _extractArchive);
@@ -242,25 +242,25 @@ namespace TencentCloud
                     bool m_workspaceIdHasBeenSet;
 
                     /**
-                     * <p>File name with suffix, up to 255 bytes. It cannot begin or end with . or .., and cannot contain spaces or control characters.</p>
+                     * <p>File name with extension, up to 255 bytes. It cannot start or end with . or .., and cannot contain spaces or control characters</p>
                      */
                     std::string m_fileName;
                     bool m_fileNameHasBeenSet;
 
                     /**
-                     * <p>Parent folder path, starting with / and not ending with /. Pass / for the root directory. Source: Path returned by the ListFiles API</p>
+                     * <p>Parent folder path. It starts with / and does not end with /. For the root directory, pass /. Source: Path returned by the ListFiles API</p>
                      */
                     std::string m_parentFolderPath;
                     bool m_parentFolderPathHasBeenSet;
 
                     /**
-                     * <p>File type. Parameter Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+                     * <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), and SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto</p>
                      */
                     std::string m_fileType;
                     bool m_fileTypeHasBeenSet;
 
                     /**
-                     * <p>File operation configuration.</p>
+                     * <p>File running configuration</p>
                      */
                     FileConfig m_fileConfig;
                     bool m_fileConfigHasBeenSet;
@@ -272,19 +272,19 @@ namespace TencentCloud
                     bool m_bundleIdHasBeenSet;
 
                     /**
-                     * <p>Bound BundleInfo, JSON string</p>
+                     * <p>Bound BundleInfo, a JSON string</p>
                      */
                     std::string m_bundleInfo;
                     bool m_bundleInfoHasBeenSet;
 
                     /**
-                     * <p>Initial file content. If not passed, default content will be generated based on FileType.</p>
+                     * <p>Initial file content. If not specified, default content is generated based on FileType</p>
                      */
                     FileStorage m_storage;
                     bool m_storageHasBeenSet;
 
                     /**
-                     * Whether to asynchronously decompress and create ZIP files in Storage. false by default. When true, the async job is fully managed by Workspace throughout its lifecycle, and the response only returns job information through AsyncOperation (FileId is empty). Job progress querying is implemented by the basic platform WS interface and is not defined in this agreement.
+                     * Whether to asynchronously decompress and create ZIP files in Storage. Default value: false. If true, the Workspace is responsible for the full lifecycle of the asynchronous job, and the response only returns job information through AsyncOperation (FileId is empty). Job progress query is implemented by the basic platform WS API and is not defined in this protocol.
                      */
                     bool m_extractArchive;
                     bool m_extractArchiveHasBeenSet;

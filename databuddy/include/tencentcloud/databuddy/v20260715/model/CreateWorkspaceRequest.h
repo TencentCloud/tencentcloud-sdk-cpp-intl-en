@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool WorkspaceNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workspace region (for example, ap-guangzhou), max_len=64</p>
-                     * @return WorkspaceRegion <p>Workspace region (for example, ap-guangzhou), max_len=64</p>
+                     * 获取<p>Workspace region (for example, ap-guangzhou). max_len=64</p>
+                     * @return WorkspaceRegion <p>Workspace region (for example, ap-guangzhou). max_len=64</p>
                      * 
                      */
                     std::string GetWorkspaceRegion() const;
 
                     /**
-                     * 设置<p>Workspace region (for example, ap-guangzhou), max_len=64</p>
-                     * @param _workspaceRegion <p>Workspace region (for example, ap-guangzhou), max_len=64</p>
+                     * 设置<p>Workspace region (for example, ap-guangzhou). max_len=64</p>
+                     * @param _workspaceRegion <p>Workspace region (for example, ap-guangzhou). max_len=64</p>
                      * 
                      */
                     void SetWorkspaceRegion(const std::string& _workspaceRegion);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool WorkspaceRegionHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workspace description, max_len=300</p>
-                     * @return Description <p>Workspace description, max_len=300</p>
+                     * 获取<p>Workspace description. max_len=300</p>
+                     * @return Description <p>Workspace description. max_len=300</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置<p>Workspace description, max_len=300</p>
-                     * @param _description <p>Workspace description, max_len=300</p>
+                     * 设置<p>Workspace description. max_len=300</p>
+                     * @param _description <p>Workspace description. max_len=300</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -114,13 +114,13 @@ namespace TencentCloud
                     bool m_workspaceNameHasBeenSet;
 
                     /**
-                     * <p>Workspace region (for example, ap-guangzhou), max_len=64</p>
+                     * <p>Workspace region (for example, ap-guangzhou). max_len=64</p>
                      */
                     std::string m_workspaceRegion;
                     bool m_workspaceRegionHasBeenSet;
 
                     /**
-                     * <p>Workspace description, max_len=300</p>
+                     * <p>Workspace description. max_len=300</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;

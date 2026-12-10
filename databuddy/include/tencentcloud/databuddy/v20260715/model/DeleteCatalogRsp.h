@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Response to the data catalog description deletion
+                * Response to deleting data catalog description
                 */
                 class DeleteCatalogRsp : public AbstractModel
                 {

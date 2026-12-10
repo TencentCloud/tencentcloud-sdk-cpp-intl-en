@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Brief information of task dependency
+                * Brief information of task dependencies.
                 */
                 class DependOnBrief : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Task ID, which can be obtained through the ListWorkflowTasks API.
-                     * @return TaskId Task ID, which can be obtained through the ListWorkflowTasks API.
+                     * 获取Task ID, which can be obtained through ListWorkflowTasks.
+                     * @return TaskId Task ID, which can be obtained through ListWorkflowTasks.
                      * 
                      */
                     std::string GetTaskId() const;
 
                     /**
-                     * 设置Task ID, which can be obtained through the ListWorkflowTasks API.
-                     * @param _taskId Task ID, which can be obtained through the ListWorkflowTasks API.
+                     * 设置Task ID, which can be obtained through ListWorkflowTasks.
+                     * @param _taskId Task ID, which can be obtained through ListWorkflowTasks.
                      * 
                      */
                     void SetTaskId(const std::string& _taskId);
@@ -91,7 +91,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Task ID, which can be obtained through the ListWorkflowTasks API.
+                     * Task ID, which can be obtained through ListWorkflowTasks.
                      */
                     std::string m_taskId;
                     bool m_taskIdHasBeenSet;

@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Response to the data catalog creation
+                * Response to creating a data directory.
                 */
                 class CreateCatalogRsp : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取id of the data directory created
-                     * @return CatalogId id of the data directory created
+                     * 获取id of the newly created data directory.
+                     * @return CatalogId id of the newly created data directory.
                      * 
                      */
                     std::string GetCatalogId() const;
 
                     /**
-                     * 设置id of the data directory created
-                     * @param _catalogId id of the data directory created
+                     * 设置id of the newly created data directory.
+                     * @param _catalogId id of the newly created data directory.
                      * 
                      */
                     void SetCatalogId(const std::string& _catalogId);
@@ -67,13 +67,40 @@ namespace TencentCloud
                      */
                     bool CatalogIdHasBeenSet() const;
 
+                    /**
+                     * 获取Indicates whether the collection task is configured properly. The value is `true` only when the task is confirmed to be persisted; it is `false` when the task is not enabled, fails to be created, or cannot be confirmed. This field does not include the first execution result, and the directory creation result is not affected by this field.
+                     * @return MetaCollectTaskConfigured Indicates whether the collection task is configured properly. The value is `true` only when the task is confirmed to be persisted; it is `false` when the task is not enabled, fails to be created, or cannot be confirmed. This field does not include the first execution result, and the directory creation result is not affected by this field.
+                     * 
+                     */
+                    bool GetMetaCollectTaskConfigured() const;
+
+                    /**
+                     * 设置Indicates whether the collection task is configured properly. The value is `true` only when the task is confirmed to be persisted; it is `false` when the task is not enabled, fails to be created, or cannot be confirmed. This field does not include the first execution result, and the directory creation result is not affected by this field.
+                     * @param _metaCollectTaskConfigured Indicates whether the collection task is configured properly. The value is `true` only when the task is confirmed to be persisted; it is `false` when the task is not enabled, fails to be created, or cannot be confirmed. This field does not include the first execution result, and the directory creation result is not affected by this field.
+                     * 
+                     */
+                    void SetMetaCollectTaskConfigured(const bool& _metaCollectTaskConfigured);
+
+                    /**
+                     * 判断参数 MetaCollectTaskConfigured 是否已赋值
+                     * @return MetaCollectTaskConfigured 是否已赋值
+                     * 
+                     */
+                    bool MetaCollectTaskConfiguredHasBeenSet() const;
+
                 private:
 
                     /**
-                     * id of the data directory created
+                     * id of the newly created data directory.
                      */
                     std::string m_catalogId;
                     bool m_catalogIdHasBeenSet;
+
+                    /**
+                     * Indicates whether the collection task is configured properly. The value is `true` only when the task is confirmed to be persisted; it is `false` when the task is not enabled, fails to be created, or cannot be confirmed. This field does not include the first execution result, and the directory creation result is not affected by this field.
+                     */
+                    bool m_metaCollectTaskConfigured;
+                    bool m_metaCollectTaskConfiguredHasBeenSet;
 
                 };
             }

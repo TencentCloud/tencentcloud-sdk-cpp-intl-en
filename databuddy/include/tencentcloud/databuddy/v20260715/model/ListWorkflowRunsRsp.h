@@ -70,15 +70,15 @@ namespace TencentCloud
                     bool PageNumberHasBeenSet() const;
 
                     /**
-                     * 获取Page Size
-                     * @return PageSize Page Size
+                     * 获取Page size
+                     * @return PageSize Page size
                      * 
                      */
                     int64_t GetPageSize() const;
 
                     /**
-                     * 设置Page Size
-                     * @param _pageSize Page Size
+                     * 设置Page size
+                     * @param _pageSize Page size
                      * 
                      */
                     void SetPageSize(const int64_t& _pageSize);
@@ -133,15 +133,15 @@ namespace TencentCloud
                     bool TotalPageNumberHasBeenSet() const;
 
                     /**
-                     * 获取Workflow run list
-                     * @return Items Workflow run list
+                     * 获取Workflow run list.
+                     * @return Items Workflow run list.
                      * 
                      */
                     std::vector<WorkflowRun> GetItems() const;
 
                     /**
-                     * 设置Workflow run list
-                     * @param _items Workflow run list
+                     * 设置Workflow run list.
+                     * @param _items Workflow run list.
                      * 
                      */
                     void SetItems(const std::vector<WorkflowRun>& _items);
@@ -154,19 +154,19 @@ namespace TencentCloud
                     bool ItemsHasBeenSet() const;
 
                     /**
-                     * 获取Statistics of workflow execution status.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
-                     * @return BizStateEnumInfos Statistics of workflow execution status.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
+                     * 获取Workflow run status statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
+                     * @return BizStateEnumInfos Workflow run status statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
                      * 
                      */
                     std::vector<ScheduleBizEnumBrief> GetBizStateEnumInfos() const;
 
                     /**
-                     * 设置Statistics of workflow execution status.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
-                     * @param _bizStateEnumInfos Statistics of workflow execution status.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
+                     * 设置Workflow run status statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
+                     * @param _bizStateEnumInfos Workflow run status statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
                      * 
                      */
                     void SetBizStateEnumInfos(const std::vector<ScheduleBizEnumBrief>& _bizStateEnumInfos);
@@ -179,19 +179,19 @@ Statistical caliber is the full data under current filter conditions, unaffected
                     bool BizStateEnumInfosHasBeenSet() const;
 
                     /**
-                     * 获取Statistics of workflow execution error codes.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
-                     * @return BizErrorCodeEnumInfos Statistics of workflow execution error codes.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
+                     * 获取Workflow run error code statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
+                     * @return BizErrorCodeEnumInfos Workflow run error code statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
                      * 
                      */
                     std::vector<ScheduleBizEnumBrief> GetBizErrorCodeEnumInfos() const;
 
                     /**
-                     * 设置Statistics of workflow execution error codes.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
-                     * @param _bizErrorCodeEnumInfos Statistics of workflow execution error codes.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
+                     * 设置Workflow run error code statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
+                     * @param _bizErrorCodeEnumInfos Workflow run error code statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
                      * 
                      */
                     void SetBizErrorCodeEnumInfos(const std::vector<ScheduleBizEnumBrief>& _bizErrorCodeEnumInfos);
@@ -212,7 +212,7 @@ Statistical caliber is the full data under current filter conditions, unaffected
                     bool m_pageNumberHasBeenSet;
 
                     /**
-                     * Page Size
+                     * Page size
                      */
                     int64_t m_pageSize;
                     bool m_pageSizeHasBeenSet;
@@ -230,21 +230,21 @@ Statistical caliber is the full data under current filter conditions, unaffected
                     bool m_totalPageNumberHasBeenSet;
 
                     /**
-                     * Workflow run list
+                     * Workflow run list.
                      */
                     std::vector<WorkflowRun> m_items;
                     bool m_itemsHasBeenSet;
 
                     /**
-                     * Statistics of workflow execution status.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
+                     * Workflow run status statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
                      */
                     std::vector<ScheduleBizEnumBrief> m_bizStateEnumInfos;
                     bool m_bizStateEnumInfosHasBeenSet;
 
                     /**
-                     * Statistics of workflow execution error codes.
-Statistical caliber is the full data under current filter conditions, unaffected by PageNumber/PageSize.
+                     * Workflow run error code statistics.
+The statistics are based on all data under the current filter conditions, regardless of PageNumber/PageSize.
                      */
                     std::vector<ScheduleBizEnumBrief> m_bizErrorCodeEnumInfos;
                     bool m_bizErrorCodeEnumInfosHasBeenSet;

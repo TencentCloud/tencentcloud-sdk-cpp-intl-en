@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool WorkspaceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow ID. You can obtain it through ListWorkflows. Required</p>
-                     * @return WorkflowId <p>Workflow ID. You can obtain it through ListWorkflows. Required</p>
+                     * 获取<p>Workflow ID, which can be obtained through ListWorkflows. Required.</p>
+                     * @return WorkflowId <p>Workflow ID, which can be obtained through ListWorkflows. Required.</p>
                      * 
                      */
                     std::string GetWorkflowId() const;
 
                     /**
-                     * 设置<p>Workflow ID. You can obtain it through ListWorkflows. Required</p>
-                     * @param _workflowId <p>Workflow ID. You can obtain it through ListWorkflows. Required</p>
+                     * 设置<p>Workflow ID, which can be obtained through ListWorkflows. Required.</p>
+                     * @param _workflowId <p>Workflow ID, which can be obtained through ListWorkflows. Required.</p>
                      * 
                      */
                     void SetWorkflowId(const std::string& _workflowId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool WorkflowIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of workflow running IDs pending termination. You can obtain it through ListWorkflowRuns</p>
-                     * @return WorkflowRunIds <p>List of workflow running IDs pending termination. You can obtain it through ListWorkflowRuns</p>
+                     * 获取<p>List of workflow run IDs to terminate, which can be obtained through ListWorkflowRuns.</p>
+                     * @return WorkflowRunIds <p>List of workflow run IDs to terminate, which can be obtained through ListWorkflowRuns.</p>
                      * 
                      */
                     std::vector<std::string> GetWorkflowRunIds() const;
 
                     /**
-                     * 设置<p>List of workflow running IDs pending termination. You can obtain it through ListWorkflowRuns</p>
-                     * @param _workflowRunIds <p>List of workflow running IDs pending termination. You can obtain it through ListWorkflowRuns</p>
+                     * 设置<p>List of workflow run IDs to terminate, which can be obtained through ListWorkflowRuns.</p>
+                     * @param _workflowRunIds <p>List of workflow run IDs to terminate, which can be obtained through ListWorkflowRuns.</p>
                      * 
                      */
                     void SetWorkflowRunIds(const std::vector<std::string>& _workflowRunIds);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool WorkflowRunIdsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether to terminate all running instances in the workflow that have not entered the final state. Optional. false by default.</p>
-                     * @return KillAllRuns <p>Whether to terminate all running instances in the workflow that have not entered the final state. Optional. false by default.</p>
+                     * 获取<p>Indicates whether to terminate all runs of the workflow that have not entered a final state. Optional. Default value: false.</p>
+                     * @return KillAllRuns <p>Indicates whether to terminate all runs of the workflow that have not entered a final state. Optional. Default value: false.</p>
                      * 
                      */
                     bool GetKillAllRuns() const;
 
                     /**
-                     * 设置<p>Whether to terminate all running instances in the workflow that have not entered the final state. Optional. false by default.</p>
-                     * @param _killAllRuns <p>Whether to terminate all running instances in the workflow that have not entered the final state. Optional. false by default.</p>
+                     * 设置<p>Indicates whether to terminate all runs of the workflow that have not entered a final state. Optional. Default value: false.</p>
+                     * @param _killAllRuns <p>Indicates whether to terminate all runs of the workflow that have not entered a final state. Optional. Default value: false.</p>
                      * 
                      */
                     void SetKillAllRuns(const bool& _killAllRuns);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool KillAllRunsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether to terminate only the running that is in the Waiting (Pending) state. Optional. false by default</p>
-                     * @return OnlyKillPendingRuns <p>Whether to terminate only the running that is in the Waiting (Pending) state. Optional. false by default</p>
+                     * 获取<p>Indicates whether to terminate only runs in the Pending state. Optional. Default value: false.</p>
+                     * @return OnlyKillPendingRuns <p>Indicates whether to terminate only runs in the Pending state. Optional. Default value: false.</p>
                      * 
                      */
                     bool GetOnlyKillPendingRuns() const;
 
                     /**
-                     * 设置<p>Whether to terminate only the running that is in the Waiting (Pending) state. Optional. false by default</p>
-                     * @param _onlyKillPendingRuns <p>Whether to terminate only the running that is in the Waiting (Pending) state. Optional. false by default</p>
+                     * 设置<p>Indicates whether to terminate only runs in the Pending state. Optional. Default value: false.</p>
+                     * @param _onlyKillPendingRuns <p>Indicates whether to terminate only runs in the Pending state. Optional. Default value: false.</p>
                      * 
                      */
                     void SetOnlyKillPendingRuns(const bool& _onlyKillPendingRuns);
@@ -156,25 +156,25 @@ namespace TencentCloud
                     bool m_workspaceIdHasBeenSet;
 
                     /**
-                     * <p>Workflow ID. You can obtain it through ListWorkflows. Required</p>
+                     * <p>Workflow ID, which can be obtained through ListWorkflows. Required.</p>
                      */
                     std::string m_workflowId;
                     bool m_workflowIdHasBeenSet;
 
                     /**
-                     * <p>List of workflow running IDs pending termination. You can obtain it through ListWorkflowRuns</p>
+                     * <p>List of workflow run IDs to terminate, which can be obtained through ListWorkflowRuns.</p>
                      */
                     std::vector<std::string> m_workflowRunIds;
                     bool m_workflowRunIdsHasBeenSet;
 
                     /**
-                     * <p>Whether to terminate all running instances in the workflow that have not entered the final state. Optional. false by default.</p>
+                     * <p>Indicates whether to terminate all runs of the workflow that have not entered a final state. Optional. Default value: false.</p>
                      */
                     bool m_killAllRuns;
                     bool m_killAllRunsHasBeenSet;
 
                     /**
-                     * <p>Whether to terminate only the running that is in the Waiting (Pending) state. Optional. false by default</p>
+                     * <p>Indicates whether to terminate only runs in the Pending state. Optional. Default value: false.</p>
                      */
                     bool m_onlyKillPendingRuns;
                     bool m_onlyKillPendingRunsHasBeenSet;

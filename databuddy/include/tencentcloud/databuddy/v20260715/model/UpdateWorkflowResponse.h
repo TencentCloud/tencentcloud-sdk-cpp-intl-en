@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Update workflow response content</p>
-                     * @return Data <p>Update workflow response content</p>
+                     * 获取<p>Response content of updating a workflow</p>
+                     * @return Data <p>Response content of updating a workflow</p>
                      * 
                      */
                     UpdateWorkflowRsp GetData() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Update workflow response content</p>
+                     * <p>Response content of updating a workflow</p>
                      */
                     UpdateWorkflowRsp m_data;
                     bool m_dataHasBeenSet;

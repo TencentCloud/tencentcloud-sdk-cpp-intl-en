@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool WorkspaceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
-                     * @return PageNumber <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
+                     * 获取<p>Page number, starting from 1. Optional. Default value: 1</p>
+                     * @return PageNumber <p>Page number, starting from 1. Optional. Default value: 1</p>
                      * 
                      */
                     int64_t GetPageNumber() const;
 
                     /**
-                     * 设置<p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
-                     * @param _pageNumber <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
+                     * 设置<p>Page number, starting from 1. Optional. Default value: 1</p>
+                     * @param _pageNumber <p>Page number, starting from 1. Optional. Default value: 1</p>
                      * 
                      */
                     void SetPageNumber(const int64_t& _pageNumber);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool PageNumberHasBeenSet() const;
 
                     /**
-                     * 获取<p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
-                     * @return PageSize <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
+                     * 获取<p>Number of items per page. Optional. Default value: 10. Value range: [10, 200]</p>
+                     * @return PageSize <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200]</p>
                      * 
                      */
                     int64_t GetPageSize() const;
 
                     /**
-                     * 设置<p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
-                     * @param _pageSize <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
+                     * 设置<p>Number of items per page. Optional. Default value: 10. Value range: [10, 200]</p>
+                     * @param _pageSize <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200]</p>
                      * 
                      */
                     void SetPageSize(const int64_t& _pageSize);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool PageSizeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
-                     * @return WorkflowNameKeyword <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
+                     * 获取<p>Keyword for workflow name, used for fuzzy match on WorkflowName. Optional. Single value</p>
+                     * @return WorkflowNameKeyword <p>Keyword for workflow name, used for fuzzy match on WorkflowName. Optional. Single value</p>
                      * 
                      */
                     std::string GetWorkflowNameKeyword() const;
 
                     /**
-                     * 设置<p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
-                     * @param _workflowNameKeyword <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
+                     * 设置<p>Keyword for workflow name, used for fuzzy match on WorkflowName. Optional. Single value</p>
+                     * @param _workflowNameKeyword <p>Keyword for workflow name, used for fuzzy match on WorkflowName. Optional. Single value</p>
                      * 
                      */
                     void SetWorkflowNameKeyword(const std::string& _workflowNameKeyword);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool WorkflowNameKeywordHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow name, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
-                     * @return WorkflowNames <p>Workflow name, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+                     * 获取<p>Workflow name for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+                     * @return WorkflowNames <p>Workflow name for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
                      * 
                      */
                     std::vector<std::string> GetWorkflowNames() const;
 
                     /**
-                     * 设置<p>Workflow name, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
-                     * @param _workflowNames <p>Workflow name, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+                     * 设置<p>Workflow name for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+                     * @param _workflowNames <p>Workflow name for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
                      * 
                      */
                     void SetWorkflowNames(const std::vector<std::string>& _workflowNames);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool WorkflowNamesHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow ID. Exact match. Optional. Multiple selection (OR relationship between multiple values)</p>
-                     * @return WorkflowIds <p>Workflow ID. Exact match. Optional. Multiple selection (OR relationship between multiple values)</p>
+                     * 获取<p>Workflow ID for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p><p>For valid values, see <code>Data</code> in the response of <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a>.</p>
+                     * @return WorkflowIds <p>Workflow ID for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p><p>For valid values, see <code>Data</code> in the response of <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a>.</p>
                      * 
                      */
                     std::vector<std::string> GetWorkflowIds() const;
 
                     /**
-                     * 设置<p>Workflow ID. Exact match. Optional. Multiple selection (OR relationship between multiple values)</p>
-                     * @param _workflowIds <p>Workflow ID. Exact match. Optional. Multiple selection (OR relationship between multiple values)</p>
+                     * 设置<p>Workflow ID for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p><p>For valid values, see <code>Data</code> in the response of <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a>.</p>
+                     * @param _workflowIds <p>Workflow ID for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p><p>For valid values, see <code>Data</code> in the response of <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a>.</p>
                      * 
                      */
                     void SetWorkflowIds(const std::vector<std::string>& _workflowIds);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool WorkflowIdsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow runner UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
-                     * @return RunUserUins <p>Workflow runner UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+                     * 获取<p>UIN of the workflow runner for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+                     * @return RunUserUins <p>UIN of the workflow runner for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
                      * 
                      */
                     std::vector<std::string> GetRunUserUins() const;
 
                     /**
-                     * 设置<p>Workflow runner UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
-                     * @param _runUserUins <p>Workflow runner UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+                     * 设置<p>UIN of the workflow runner for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+                     * @param _runUserUins <p>UIN of the workflow runner for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
                      * 
                      */
                     void SetRunUserUins(const std::vector<std::string>& _runUserUins);
@@ -191,15 +191,15 @@ namespace TencentCloud
                     bool RunUserUinsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Tag name ID. Exact match. You can obtain it via tag-related APIs. Optional. Multiple selection (multiple values are in an OR relationship with each other)</p>
-                     * @return LabelKeyIds <p>Tag name ID. Exact match. You can obtain it via tag-related APIs. Optional. Multiple selection (multiple values are in an OR relationship with each other)</p>
+                     * 获取<p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+                     * @return LabelKeyIds <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
                      * 
                      */
                     std::vector<std::string> GetLabelKeyIds() const;
 
                     /**
-                     * 设置<p>Tag name ID. Exact match. You can obtain it via tag-related APIs. Optional. Multiple selection (multiple values are in an OR relationship with each other)</p>
-                     * @param _labelKeyIds <p>Tag name ID. Exact match. You can obtain it via tag-related APIs. Optional. Multiple selection (multiple values are in an OR relationship with each other)</p>
+                     * 设置<p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+                     * @param _labelKeyIds <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
                      * 
                      */
                     void SetLabelKeyIds(const std::vector<std::string>& _labelKeyIds);
@@ -212,15 +212,15 @@ namespace TencentCloud
                     bool LabelKeyIdsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Tag value ID, exact match, obtainable through the tag-related API. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
-                     * @return LabelValueIds <p>Tag value ID, exact match, obtainable through the tag-related API. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
+                     * 获取<p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+                     * @return LabelValueIds <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
                      * 
                      */
                     std::vector<std::string> GetLabelValueIds() const;
 
                     /**
-                     * 设置<p>Tag value ID, exact match, obtainable through the tag-related API. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
-                     * @param _labelValueIds <p>Tag value ID, exact match, obtainable through the tag-related API. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
+                     * 设置<p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
+                     * @param _labelValueIds <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
                      * 
                      */
                     void SetLabelValueIds(const std::vector<std::string>& _labelValueIds);
@@ -233,15 +233,15 @@ namespace TencentCloud
                     bool LabelValueIdsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Quick filter type. Optional, single value</p><p>Align with the legacy Cloud API (wedata/2025-10-10) document example values:</p><ul><li>MY_FAVORITE: collected by me</li><li>MY_OWNER: I am responsible</li><li>MY_AUTHORITY: I have permission</li><li>WorkflowId: support filtering by multiple workflow IDs</li></ul><p>Backend implementation status quo: currently only MY_FAVORITE takes effect (set favoriteUserUin to filter the current user's favorites). MY_OWNER / MY_AUTHORITY are not yet implemented at the Service layer, and the input will be ignored (returned as full results).</p>
-                     * @return QuickSelectionType <p>Quick filter type. Optional, single value</p><p>Align with the legacy Cloud API (wedata/2025-10-10) document example values:</p><ul><li>MY_FAVORITE: collected by me</li><li>MY_OWNER: I am responsible</li><li>MY_AUTHORITY: I have permission</li><li>WorkflowId: support filtering by multiple workflow IDs</li></ul><p>Backend implementation status quo: currently only MY_FAVORITE takes effect (set favoriteUserUin to filter the current user's favorites). MY_OWNER / MY_AUTHORITY are not yet implemented at the Service layer, and the input will be ignored (returned as full results).</p>
+                     * 获取<p>Quick filter type. Optional. Single value. Currently, only MY_FAVORITE (my favorites) is supported.</p>
+                     * @return QuickSelectionType <p>Quick filter type. Optional. Single value. Currently, only MY_FAVORITE (my favorites) is supported.</p>
                      * 
                      */
                     std::string GetQuickSelectionType() const;
 
                     /**
-                     * 设置<p>Quick filter type. Optional, single value</p><p>Align with the legacy Cloud API (wedata/2025-10-10) document example values:</p><ul><li>MY_FAVORITE: collected by me</li><li>MY_OWNER: I am responsible</li><li>MY_AUTHORITY: I have permission</li><li>WorkflowId: support filtering by multiple workflow IDs</li></ul><p>Backend implementation status quo: currently only MY_FAVORITE takes effect (set favoriteUserUin to filter the current user's favorites). MY_OWNER / MY_AUTHORITY are not yet implemented at the Service layer, and the input will be ignored (returned as full results).</p>
-                     * @param _quickSelectionType <p>Quick filter type. Optional, single value</p><p>Align with the legacy Cloud API (wedata/2025-10-10) document example values:</p><ul><li>MY_FAVORITE: collected by me</li><li>MY_OWNER: I am responsible</li><li>MY_AUTHORITY: I have permission</li><li>WorkflowId: support filtering by multiple workflow IDs</li></ul><p>Backend implementation status quo: currently only MY_FAVORITE takes effect (set favoriteUserUin to filter the current user's favorites). MY_OWNER / MY_AUTHORITY are not yet implemented at the Service layer, and the input will be ignored (returned as full results).</p>
+                     * 设置<p>Quick filter type. Optional. Single value. Currently, only MY_FAVORITE (my favorites) is supported.</p>
+                     * @param _quickSelectionType <p>Quick filter type. Optional. Single value. Currently, only MY_FAVORITE (my favorites) is supported.</p>
                      * 
                      */
                     void SetQuickSelectionType(const std::string& _quickSelectionType);
@@ -254,15 +254,15 @@ namespace TencentCloud
                     bool QuickSelectionTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Sorting criteria. The priority of multiple criteria is indicated by their sequence in the array. Optional.<br>Sortable field allowlist: CreateTime</p>
-                     * @return OrderBys <p>Sorting criteria. The priority of multiple criteria is indicated by their sequence in the array. Optional.<br>Sortable field allowlist: CreateTime</p>
+                     * 获取<p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Allowlist of sortable fields: CreateTime</p>
+                     * @return OrderBys <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Allowlist of sortable fields: CreateTime</p>
                      * 
                      */
                     std::vector<OrderBy> GetOrderBys() const;
 
                     /**
-                     * 设置<p>Sorting criteria. The priority of multiple criteria is indicated by their sequence in the array. Optional.<br>Sortable field allowlist: CreateTime</p>
-                     * @param _orderBys <p>Sorting criteria. The priority of multiple criteria is indicated by their sequence in the array. Optional.<br>Sortable field allowlist: CreateTime</p>
+                     * 设置<p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Allowlist of sortable fields: CreateTime</p>
+                     * @param _orderBys <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Allowlist of sortable fields: CreateTime</p>
                      * 
                      */
                     void SetOrderBys(const std::vector<OrderBy>& _orderBys);
@@ -283,61 +283,61 @@ namespace TencentCloud
                     bool m_workspaceIdHasBeenSet;
 
                     /**
-                     * <p>Page number. Value range: starts from 1. Optional. Default value: 1.</p>
+                     * <p>Page number, starting from 1. Optional. Default value: 1</p>
                      */
                     int64_t m_pageNumber;
                     bool m_pageNumberHasBeenSet;
 
                     /**
-                     * <p>Size per page. Optional. Default: 10. Value range: [10, 200]</p>
+                     * <p>Number of items per page. Optional. Default value: 10. Value range: [10, 200]</p>
                      */
                     int64_t m_pageSize;
                     bool m_pageSizeHasBeenSet;
 
                     /**
-                     * <p>Workflow name keyword for fuzzy matching of WorkflowName. Optional, single value</p>
+                     * <p>Keyword for workflow name, used for fuzzy match on WorkflowName. Optional. Single value</p>
                      */
                     std::string m_workflowNameKeyword;
                     bool m_workflowNameKeywordHasBeenSet;
 
                     /**
-                     * <p>Workflow name, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+                     * <p>Workflow name for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
                      */
                     std::vector<std::string> m_workflowNames;
                     bool m_workflowNamesHasBeenSet;
 
                     /**
-                     * <p>Workflow ID. Exact match. Optional. Multiple selection (OR relationship between multiple values)</p>
+                     * <p>Workflow ID for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p><p>For valid values, see <code>Data</code> in the response of <a href="https://www.tencentcloud.com/document/api/1835/138002?from_cn_redirect=1">ListWorkflows</a>.</p>
                      */
                     std::vector<std::string> m_workflowIds;
                     bool m_workflowIdsHasBeenSet;
 
                     /**
-                     * <p>Workflow runner UIN, exact match. Optional, multiple selection (OR relationship between multiple values)</p>
+                     * <p>UIN of the workflow runner for exact match. Optional. Multiple values are supported, and the relationship between them is OR.</p>
                      */
                     std::vector<std::string> m_runUserUins;
                     bool m_runUserUinsHasBeenSet;
 
                     /**
-                     * <p>Tag name ID. Exact match. You can obtain it via tag-related APIs. Optional. Multiple selection (multiple values are in an OR relationship with each other)</p>
+                     * <p>Tag name ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
                      */
                     std::vector<std::string> m_labelKeyIds;
                     bool m_labelKeyIdsHasBeenSet;
 
                     /**
-                     * <p>Tag value ID, exact match, obtainable through the tag-related API. Optional, multiple selection (multiple values are in an OR relationship with each other)</p>
+                     * <p>Tag value ID for exact match, which can be obtained through tag-related APIs. Optional. Multiple values are supported, and the relationship between them is OR.</p>
                      */
                     std::vector<std::string> m_labelValueIds;
                     bool m_labelValueIdsHasBeenSet;
 
                     /**
-                     * <p>Quick filter type. Optional, single value</p><p>Align with the legacy Cloud API (wedata/2025-10-10) document example values:</p><ul><li>MY_FAVORITE: collected by me</li><li>MY_OWNER: I am responsible</li><li>MY_AUTHORITY: I have permission</li><li>WorkflowId: support filtering by multiple workflow IDs</li></ul><p>Backend implementation status quo: currently only MY_FAVORITE takes effect (set favoriteUserUin to filter the current user's favorites). MY_OWNER / MY_AUTHORITY are not yet implemented at the Service layer, and the input will be ignored (returned as full results).</p>
+                     * <p>Quick filter type. Optional. Single value. Currently, only MY_FAVORITE (my favorites) is supported.</p>
                      */
                     std::string m_quickSelectionType;
                     bool m_quickSelectionTypeHasBeenSet;
 
                     /**
-                     * <p>Sorting criteria. The priority of multiple criteria is indicated by their sequence in the array. Optional.<br>Sortable field allowlist: CreateTime</p>
+                     * <p>Sort conditions. The priority of multiple conditions follows the array order. Optional. Allowlist of sortable fields: CreateTime</p>
                      */
                     std::vector<OrderBy> m_orderBys;
                     bool m_orderBysHasBeenSet;

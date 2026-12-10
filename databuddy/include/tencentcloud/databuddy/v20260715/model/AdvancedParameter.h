@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Advanced running parameters (parameters filled in by the user during advanced workflow running)
+                * Advanced run parameters (parameters entered by users during advanced workflow runtime).
                 */
                 class AdvancedParameter : public AbstractModel
                 {

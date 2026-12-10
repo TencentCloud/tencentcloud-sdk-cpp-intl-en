@@ -76,15 +76,15 @@ namespace TencentCloud
                     bool WorkspaceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow basic info</p>
-                     * @return BaseInfo <p>Workflow basic info</p>
+                     * 获取<p>Basic workflow information</p>
+                     * @return BaseInfo <p>Basic workflow information</p>
                      * 
                      */
                     WorkflowBaseInfo GetBaseInfo() const;
 
                     /**
-                     * 设置<p>Workflow basic info</p>
-                     * @param _baseInfo <p>Workflow basic info</p>
+                     * 设置<p>Basic workflow information</p>
+                     * @param _baseInfo <p>Basic workflow information</p>
                      * 
                      */
                     void SetBaseInfo(const WorkflowBaseInfo& _baseInfo);
@@ -97,15 +97,15 @@ namespace TencentCloud
                     bool BaseInfoHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow scheduling configuration.</p>
-                     * @return Trigger <p>Workflow scheduling configuration.</p>
+                     * 获取<p>Workflow scheduling configuration</p>
+                     * @return Trigger <p>Workflow scheduling configuration</p>
                      * 
                      */
                     std::vector<WorkflowTriggerConfiguration> GetTrigger() const;
 
                     /**
-                     * 设置<p>Workflow scheduling configuration.</p>
-                     * @param _trigger <p>Workflow scheduling configuration.</p>
+                     * 设置<p>Workflow scheduling configuration</p>
+                     * @param _trigger <p>Workflow scheduling configuration</p>
                      * 
                      */
                     void SetTrigger(const std::vector<WorkflowTriggerConfiguration>& _trigger);
@@ -118,15 +118,15 @@ namespace TencentCloud
                     bool TriggerHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow parameter list. The parameter name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;. It can contain up to 128 characters.</p>
-                     * @return ParamList <p>Workflow parameter list. The parameter name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;. It can contain up to 128 characters.</p>
+                     * 获取<p>Workflow parameter list. Parameter names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;. The maximum length is 128 characters.</p>
+                     * @return ParamList <p>Workflow parameter list. Parameter names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;. The maximum length is 128 characters.</p>
                      * 
                      */
                     std::vector<ParamInfo> GetParamList() const;
 
                     /**
-                     * 设置<p>Workflow parameter list. The parameter name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;. It can contain up to 128 characters.</p>
-                     * @param _paramList <p>Workflow parameter list. The parameter name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;. It can contain up to 128 characters.</p>
+                     * 设置<p>Workflow parameter list. Parameter names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;. The maximum length is 128 characters.</p>
+                     * @param _paramList <p>Workflow parameter list. Parameter names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;. The maximum length is 128 characters.</p>
                      * 
                      */
                     void SetParamList(const std::vector<ParamInfo>& _paramList);
@@ -139,15 +139,15 @@ namespace TencentCloud
                     bool ParamListHasBeenSet() const;
 
                     /**
-                     * 获取<p>Tag tag name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;', up to 128 characters</p>
-                     * @return LabelList <p>Tag tag name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;', up to 128 characters</p>
+                     * 获取<p>Tag. Tag names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;'. The maximum length is 128 characters.</p>
+                     * @return LabelList <p>Tag. Tag names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;'. The maximum length is 128 characters.</p>
                      * 
                      */
                     std::vector<LabelBrief> GetLabelList() const;
 
                     /**
-                     * 设置<p>Tag tag name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;', up to 128 characters</p>
-                     * @param _labelList <p>Tag tag name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;', up to 128 characters</p>
+                     * 设置<p>Tag. Tag names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;'. The maximum length is 128 characters.</p>
+                     * @param _labelList <p>Tag. Tag names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;'. The maximum length is 128 characters.</p>
                      * 
                      */
                     void SetLabelList(const std::vector<LabelBrief>& _labelList);
@@ -160,15 +160,15 @@ namespace TencentCloud
                     bool LabelListHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow alert configuration.</p>
-                     * @return Alarm <p>Workflow alert configuration.</p>
+                     * 获取<p>Workflow alarm configuration</p>
+                     * @return Alarm <p>Workflow alarm configuration</p>
                      * 
                      */
                     AlarmBrief GetAlarm() const;
 
                     /**
-                     * 设置<p>Workflow alert configuration.</p>
-                     * @param _alarm <p>Workflow alert configuration.</p>
+                     * 设置<p>Workflow alarm configuration</p>
+                     * @param _alarm <p>Workflow alarm configuration</p>
                      * 
                      */
                     void SetAlarm(const AlarmBrief& _alarm);
@@ -181,15 +181,15 @@ namespace TencentCloud
                     bool AlarmHasBeenSet() const;
 
                     /**
-                     * 获取<p>Monitoring metrics configuration</p>
-                     * @return MonitorMetric <p>Monitoring metrics configuration</p>
+                     * 获取<p>Monitoring metric configuration</p>
+                     * @return MonitorMetric <p>Monitoring metric configuration</p>
                      * 
                      */
                     MonitorMetricBrief GetMonitorMetric() const;
 
                     /**
-                     * 设置<p>Monitoring metrics configuration</p>
-                     * @param _monitorMetric <p>Monitoring metrics configuration</p>
+                     * 设置<p>Monitoring metric configuration</p>
+                     * @param _monitorMetric <p>Monitoring metric configuration</p>
                      * 
                      */
                     void SetMonitorMetric(const MonitorMetricBrief& _monitorMetric);
@@ -202,15 +202,15 @@ namespace TencentCloud
                     bool MonitorMetricHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow advanced setting.</p>
-                     * @return AdvanceConfig <p>Workflow advanced setting.</p>
+                     * 获取<p>Advanced workflow settings</p>
+                     * @return AdvanceConfig <p>Advanced workflow settings</p>
                      * 
                      */
                     WorkflowAdvanceConfig GetAdvanceConfig() const;
 
                     /**
-                     * 设置<p>Workflow advanced setting.</p>
-                     * @param _advanceConfig <p>Workflow advanced setting.</p>
+                     * 设置<p>Advanced workflow settings</p>
+                     * @param _advanceConfig <p>Advanced workflow settings</p>
                      * 
                      */
                     void SetAdvanceConfig(const WorkflowAdvanceConfig& _advanceConfig);
@@ -244,15 +244,15 @@ namespace TencentCloud
                     bool TaskListHasBeenSet() const;
 
                     /**
-                     * 获取<p>BundleId, obtainable through the Bundle API</p>
-                     * @return BundleId <p>BundleId, obtainable through the Bundle API</p>
+                     * 获取<p>BundleId, which can be obtained through Bundle-related APIs.</p>
+                     * @return BundleId <p>BundleId, which can be obtained through Bundle-related APIs.</p>
                      * 
                      */
                     std::string GetBundleId() const;
 
                     /**
-                     * 设置<p>BundleId, obtainable through the Bundle API</p>
-                     * @param _bundleId <p>BundleId, obtainable through the Bundle API</p>
+                     * 设置<p>BundleId, which can be obtained through Bundle-related APIs.</p>
+                     * @param _bundleId <p>BundleId, which can be obtained through Bundle-related APIs.</p>
                      * 
                      */
                     void SetBundleId(const std::string& _bundleId);
@@ -286,15 +286,15 @@ namespace TencentCloud
                     bool BundleInfoHasBeenSet() const;
 
                     /**
-                     * 获取<p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API</p>
-                     * @return GitConfigId <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API</p>
+                     * 获取<p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API.</p>    -
+                     * @return GitConfigId <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API.</p>    -
                      * 
                      */
                     std::string GetGitConfigId() const;
 
                     /**
-                     * 设置<p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API</p>
-                     * @param _gitConfigId <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API</p>
+                     * 设置<p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API.</p>    -
+                     * @param _gitConfigId <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API.</p>    -
                      * 
                      */
                     void SetGitConfigId(const std::string& _gitConfigId);
@@ -307,15 +307,15 @@ namespace TencentCloud
                     bool GitConfigIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Git branch information.</p>
-                     * @return GitBranch <p>Git branch information.</p>
+                     * 获取<p>Git branch information</p>
+                     * @return GitBranch <p>Git branch information</p>
                      * 
                      */
                     std::string GetGitBranch() const;
 
                     /**
-                     * 设置<p>Git branch information.</p>
-                     * @param _gitBranch <p>Git branch information.</p>
+                     * 设置<p>Git branch information</p>
+                     * @param _gitBranch <p>Git branch information</p>
                      * 
                      */
                     void SetGitBranch(const std::string& _gitBranch);
@@ -336,43 +336,43 @@ namespace TencentCloud
                     bool m_workspaceIdHasBeenSet;
 
                     /**
-                     * <p>Workflow basic info</p>
+                     * <p>Basic workflow information</p>
                      */
                     WorkflowBaseInfo m_baseInfo;
                     bool m_baseInfoHasBeenSet;
 
                     /**
-                     * <p>Workflow scheduling configuration.</p>
+                     * <p>Workflow scheduling configuration</p>
                      */
                     std::vector<WorkflowTriggerConfiguration> m_trigger;
                     bool m_triggerHasBeenSet;
 
                     /**
-                     * <p>Workflow parameter list. The parameter name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;. It can contain up to 128 characters.</p>
+                     * <p>Workflow parameter list. Parameter names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;. The maximum length is 128 characters.</p>
                      */
                     std::vector<ParamInfo> m_paramList;
                     bool m_paramListHasBeenSet;
 
                     /**
-                     * <p>Tag tag name is required and can only contain digits, upper- and lower-case letters, spaces, .$@#!%^&amp;*()-_+=&gt;', up to 128 characters</p>
+                     * <p>Tag. Tag names are required and can only contain digits, uppercase and lowercase letters, spaces, and .$@#!%^&amp;*()-_+=&gt;'. The maximum length is 128 characters.</p>
                      */
                     std::vector<LabelBrief> m_labelList;
                     bool m_labelListHasBeenSet;
 
                     /**
-                     * <p>Workflow alert configuration.</p>
+                     * <p>Workflow alarm configuration</p>
                      */
                     AlarmBrief m_alarm;
                     bool m_alarmHasBeenSet;
 
                     /**
-                     * <p>Monitoring metrics configuration</p>
+                     * <p>Monitoring metric configuration</p>
                      */
                     MonitorMetricBrief m_monitorMetric;
                     bool m_monitorMetricHasBeenSet;
 
                     /**
-                     * <p>Workflow advanced setting.</p>
+                     * <p>Advanced workflow settings</p>
                      */
                     WorkflowAdvanceConfig m_advanceConfig;
                     bool m_advanceConfigHasBeenSet;
@@ -384,7 +384,7 @@ namespace TencentCloud
                     bool m_taskListHasBeenSet;
 
                     /**
-                     * <p>BundleId, obtainable through the Bundle API</p>
+                     * <p>BundleId, which can be obtained through Bundle-related APIs.</p>
                      */
                     std::string m_bundleId;
                     bool m_bundleIdHasBeenSet;
@@ -396,13 +396,13 @@ namespace TencentCloud
                     bool m_bundleInfoHasBeenSet;
 
                     /**
-                     * <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API</p>
+                     * <p>GIT configuration ID, corresponding to ConfigKey in the GetWorkspaceConfig API.</p>    -
                      */
                     std::string m_gitConfigId;
                     bool m_gitConfigIdHasBeenSet;
 
                     /**
-                     * <p>Git branch information.</p>
+                     * <p>Git branch information</p>
                      */
                     std::string m_gitBranch;
                     bool m_gitBranchHasBeenSet;

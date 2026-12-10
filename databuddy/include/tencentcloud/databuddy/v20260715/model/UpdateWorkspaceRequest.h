@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool WorkspaceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workspace name. max_len=128</p>
-                     * @return WorkspaceName <p>Workspace name. max_len=128</p>
+                     * 获取<p>Workspace name, max_len=128</p>
+                     * @return WorkspaceName <p>Workspace name, max_len=128</p>
                      * 
                      */
                     std::string GetWorkspaceName() const;
 
                     /**
-                     * 设置<p>Workspace name. max_len=128</p>
-                     * @param _workspaceName <p>Workspace name. max_len=128</p>
+                     * 设置<p>Workspace name, max_len=128</p>
+                     * @param _workspaceName <p>Workspace name, max_len=128</p>
                      * 
                      */
                     void SetWorkspaceName(const std::string& _workspaceName);
@@ -114,7 +114,7 @@ namespace TencentCloud
                     bool m_workspaceIdHasBeenSet;
 
                     /**
-                     * <p>Workspace name. max_len=128</p>
+                     * <p>Workspace name, max_len=128</p>
                      */
                     std::string m_workspaceName;
                     bool m_workspaceNameHasBeenSet;

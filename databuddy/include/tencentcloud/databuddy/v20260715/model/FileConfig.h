@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * File operation configuration.
+                * File execution configuration
                 */
                 class FileConfig : public AbstractModel
                 {
@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Advanced running parameter, used for variable replacement, map-json String,String</p>
-                     * @return Params <p>Advanced running parameter, used for variable replacement, map-json String,String</p>
+                     * 获取<p>Advanced execution parameters for variable substitution, in the format of map-json String,String.</p>
+                     * @return Params <p>Advanced execution parameters for variable substitution, in the format of map-json String,String.</p>
                      * 
                      */
                     std::string GetParams() const;
 
                     /**
-                     * 设置<p>Advanced running parameter, used for variable replacement, map-json String,String</p>
-                     * @param _params <p>Advanced running parameter, used for variable replacement, map-json String,String</p>
+                     * 设置<p>Advanced execution parameters for variable substitution, in the format of map-json String,String.</p>
+                     * @param _params <p>Advanced execution parameters for variable substitution, in the format of map-json String,String.</p>
                      * 
                      */
                     void SetParams(const std::string& _params);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool ParamsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Execution resource ID. Source: ResourceId returned by the ListComputeResources API</p>
-                     * @return ResourceId <p>Execution resource ID. Source: ResourceId returned by the ListComputeResources API</p>
+                     * 获取<p>Execution resource ID, which is the ResourceId returned by the ListComputeResources API.</p>
+                     * @return ResourceId <p>Execution resource ID, which is the ResourceId returned by the ListComputeResources API.</p>
                      * 
                      */
                     std::string GetResourceId() const;
 
                     /**
-                     * 设置<p>Execution resource ID. Source: ResourceId returned by the ListComputeResources API</p>
-                     * @param _resourceId <p>Execution resource ID. Source: ResourceId returned by the ListComputeResources API</p>
+                     * 设置<p>Execution resource ID, which is the ResourceId returned by the ListComputeResources API.</p>
+                     * @param _resourceId <p>Execution resource ID, which is the ResourceId returned by the ListComputeResources API.</p>
                      * 
                      */
                     void SetResourceId(const std::string& _resourceId);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool ResourceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Default catalog</p>
-                     * @return DefaultCatalog <p>Default catalog</p>
+                     * 获取<p>Default catalog.</p>
+                     * @return DefaultCatalog <p>Default catalog.</p>
                      * 
                      */
                     std::string GetDefaultCatalog() const;
 
                     /**
-                     * 设置<p>Default catalog</p>
-                     * @param _defaultCatalog <p>Default catalog</p>
+                     * 设置<p>Default catalog.</p>
+                     * @param _defaultCatalog <p>Default catalog.</p>
                      * 
                      */
                     void SetDefaultCatalog(const std::string& _defaultCatalog);
@@ -111,15 +111,15 @@ namespace TencentCloud
                     bool DefaultCatalogHasBeenSet() const;
 
                     /**
-                     * 获取<p>Default schema</p>
-                     * @return DefaultSchema <p>Default schema</p>
+                     * 获取<p>Default schema.</p>
+                     * @return DefaultSchema <p>Default schema.</p>
                      * 
                      */
                     std::string GetDefaultSchema() const;
 
                     /**
-                     * 设置<p>Default schema</p>
-                     * @param _defaultSchema <p>Default schema</p>
+                     * 设置<p>Default schema.</p>
+                     * @param _defaultSchema <p>Default schema.</p>
                      * 
                      */
                     void SetDefaultSchema(const std::string& _defaultSchema);
@@ -132,15 +132,15 @@ namespace TencentCloud
                     bool DefaultSchemaHasBeenSet() const;
 
                     /**
-                     * 获取<p>Advanced configuration, JSON string</p>
-                     * @return AdvanceConfig <p>Advanced configuration, JSON string</p>
+                     * 获取<p>Advanced configuration, in the format of a JSON string.</p>
+                     * @return AdvanceConfig <p>Advanced configuration, in the format of a JSON string.</p>
                      * 
                      */
                     std::string GetAdvanceConfig() const;
 
                     /**
-                     * 设置<p>Advanced configuration, JSON string</p>
-                     * @param _advanceConfig <p>Advanced configuration, JSON string</p>
+                     * 设置<p>Advanced configuration, in the format of a JSON string.</p>
+                     * @param _advanceConfig <p>Advanced configuration, in the format of a JSON string.</p>
                      * 
                      */
                     void SetAdvanceConfig(const std::string& _advanceConfig);
@@ -153,15 +153,15 @@ namespace TencentCloud
                     bool AdvanceConfigHasBeenSet() const;
 
                     /**
-                     * 获取<p>Extended parameter, JSON string</p>
-                     * @return ExtraParams <p>Extended parameter, JSON string</p>
+                     * 获取<p>Extended parameters, in the format of a JSON string.</p>
+                     * @return ExtraParams <p>Extended parameters, in the format of a JSON string.</p>
                      * 
                      */
                     std::string GetExtraParams() const;
 
                     /**
-                     * 设置<p>Extended parameter, JSON string</p>
-                     * @param _extraParams <p>Extended parameter, JSON string</p>
+                     * 设置<p>Extended parameters, in the format of a JSON string.</p>
+                     * @param _extraParams <p>Extended parameters, in the format of a JSON string.</p>
                      * 
                      */
                     void SetExtraParams(const std::string& _extraParams);
@@ -174,15 +174,15 @@ namespace TencentCloud
                     bool ExtraParamsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Notebook interactive control definition, JSON string</p>
-                     * @return Widgets <p>Notebook interactive control definition, JSON string</p>
+                     * 获取<p>Notebook interactive widget definition, in the format of a JSON string.</p>
+                     * @return Widgets <p>Notebook interactive widget definition, in the format of a JSON string.</p>
                      * 
                      */
                     std::string GetWidgets() const;
 
                     /**
-                     * 设置<p>Notebook interactive control definition, JSON string</p>
-                     * @param _widgets <p>Notebook interactive control definition, JSON string</p>
+                     * 设置<p>Notebook interactive widget definition, in the format of a JSON string.</p>
+                     * @param _widgets <p>Notebook interactive widget definition, in the format of a JSON string.</p>
                      * 
                      */
                     void SetWidgets(const std::string& _widgets);
@@ -195,15 +195,15 @@ namespace TencentCloud
                     bool WidgetsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Output configuration of each cell. Returned only in Get output parameters; input parameters are ignored.</p>
-                     * @return OutputConf <p>Output configuration of each cell. Returned only in Get output parameters; input parameters are ignored.</p>
+                     * 获取<p>Output configuration of each cell. This parameter is returned only in the Get response and is ignored in the request.</p>
+                     * @return OutputConf <p>Output configuration of each cell. This parameter is returned only in the Get response and is ignored in the request.</p>
                      * 
                      */
                     std::vector<FileOutputConf> GetOutputConf() const;
 
                     /**
-                     * 设置<p>Output configuration of each cell. Returned only in Get output parameters; input parameters are ignored.</p>
-                     * @param _outputConf <p>Output configuration of each cell. Returned only in Get output parameters; input parameters are ignored.</p>
+                     * 设置<p>Output configuration of each cell. This parameter is returned only in the Get response and is ignored in the request.</p>
+                     * @param _outputConf <p>Output configuration of each cell. This parameter is returned only in the Get response and is ignored in the request.</p>
                      * 
                      */
                     void SetOutputConf(const std::vector<FileOutputConf>& _outputConf);
@@ -216,15 +216,15 @@ namespace TencentCloud
                     bool OutputConfHasBeenSet() const;
 
                     /**
-                     * 获取<p>SQL script grammar tag</p>
-                     * @return SqlSyntax <p>SQL script grammar tag</p>
+                     * 获取<p>SQL script syntax marker.</p>
+                     * @return SqlSyntax <p>SQL script syntax marker.</p>
                      * 
                      */
                     std::string GetSqlSyntax() const;
 
                     /**
-                     * 设置<p>SQL script grammar tag</p>
-                     * @param _sqlSyntax <p>SQL script grammar tag</p>
+                     * 设置<p>SQL script syntax marker.</p>
+                     * @param _sqlSyntax <p>SQL script syntax marker.</p>
                      * 
                      */
                     void SetSqlSyntax(const std::string& _sqlSyntax);
@@ -237,15 +237,15 @@ namespace TencentCloud
                     bool SqlSyntaxHasBeenSet() const;
 
                     /**
-                     * 获取<p>Platform cluster id</p>
-                     * @return ClusterId <p>Platform cluster id</p>
+                     * 获取<p>Platform cluster id.</p>
+                     * @return ClusterId <p>Platform cluster id.</p>
                      * 
                      */
                     std::string GetClusterId() const;
 
                     /**
-                     * 设置<p>Platform cluster id</p>
-                     * @param _clusterId <p>Platform cluster id</p>
+                     * 设置<p>Platform cluster id.</p>
+                     * @param _clusterId <p>Platform cluster id.</p>
                      * 
                      */
                     void SetClusterId(const std::string& _clusterId);
@@ -258,15 +258,15 @@ namespace TencentCloud
                     bool ClusterIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>The source type of the default Catalog, used to identify which Catalog system the default Catalog belongs to. Selectable. Maximum length: 32. Values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty or illegal, the backend falls back to METALAKE.</p>
-                     * @return DefaultCatalogSource <p>The source type of the default Catalog, used to identify which Catalog system the default Catalog belongs to. Selectable. Maximum length: 32. Values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty or illegal, the backend falls back to METALAKE.</p>
+                     * 获取<p>Source type of the default Catalog, used to distinguish which Catalog system the default Catalog belongs to. This parameter is optional. Maximum length: 32. Valid values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty/invalid, the backend will fall back to METALAKE.</p>
+                     * @return DefaultCatalogSource <p>Source type of the default Catalog, used to distinguish which Catalog system the default Catalog belongs to. This parameter is optional. Maximum length: 32. Valid values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty/invalid, the backend will fall back to METALAKE.</p>
                      * 
                      */
                     std::string GetDefaultCatalogSource() const;
 
                     /**
-                     * 设置<p>The source type of the default Catalog, used to identify which Catalog system the default Catalog belongs to. Selectable. Maximum length: 32. Values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty or illegal, the backend falls back to METALAKE.</p>
-                     * @param _defaultCatalogSource <p>The source type of the default Catalog, used to identify which Catalog system the default Catalog belongs to. Selectable. Maximum length: 32. Values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty or illegal, the backend falls back to METALAKE.</p>
+                     * 设置<p>Source type of the default Catalog, used to distinguish which Catalog system the default Catalog belongs to. This parameter is optional. Maximum length: 32. Valid values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty/invalid, the backend will fall back to METALAKE.</p>
+                     * @param _defaultCatalogSource <p>Source type of the default Catalog, used to distinguish which Catalog system the default Catalog belongs to. This parameter is optional. Maximum length: 32. Valid values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty/invalid, the backend will fall back to METALAKE.</p>
                      * 
                      */
                     void SetDefaultCatalogSource(const std::string& _defaultCatalogSource);
@@ -281,67 +281,67 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Advanced running parameter, used for variable replacement, map-json String,String</p>
+                     * <p>Advanced execution parameters for variable substitution, in the format of map-json String,String.</p>
                      */
                     std::string m_params;
                     bool m_paramsHasBeenSet;
 
                     /**
-                     * <p>Execution resource ID. Source: ResourceId returned by the ListComputeResources API</p>
+                     * <p>Execution resource ID, which is the ResourceId returned by the ListComputeResources API.</p>
                      */
                     std::string m_resourceId;
                     bool m_resourceIdHasBeenSet;
 
                     /**
-                     * <p>Default catalog</p>
+                     * <p>Default catalog.</p>
                      */
                     std::string m_defaultCatalog;
                     bool m_defaultCatalogHasBeenSet;
 
                     /**
-                     * <p>Default schema</p>
+                     * <p>Default schema.</p>
                      */
                     std::string m_defaultSchema;
                     bool m_defaultSchemaHasBeenSet;
 
                     /**
-                     * <p>Advanced configuration, JSON string</p>
+                     * <p>Advanced configuration, in the format of a JSON string.</p>
                      */
                     std::string m_advanceConfig;
                     bool m_advanceConfigHasBeenSet;
 
                     /**
-                     * <p>Extended parameter, JSON string</p>
+                     * <p>Extended parameters, in the format of a JSON string.</p>
                      */
                     std::string m_extraParams;
                     bool m_extraParamsHasBeenSet;
 
                     /**
-                     * <p>Notebook interactive control definition, JSON string</p>
+                     * <p>Notebook interactive widget definition, in the format of a JSON string.</p>
                      */
                     std::string m_widgets;
                     bool m_widgetsHasBeenSet;
 
                     /**
-                     * <p>Output configuration of each cell. Returned only in Get output parameters; input parameters are ignored.</p>
+                     * <p>Output configuration of each cell. This parameter is returned only in the Get response and is ignored in the request.</p>
                      */
                     std::vector<FileOutputConf> m_outputConf;
                     bool m_outputConfHasBeenSet;
 
                     /**
-                     * <p>SQL script grammar tag</p>
+                     * <p>SQL script syntax marker.</p>
                      */
                     std::string m_sqlSyntax;
                     bool m_sqlSyntaxHasBeenSet;
 
                     /**
-                     * <p>Platform cluster id</p>
+                     * <p>Platform cluster id.</p>
                      */
                     std::string m_clusterId;
                     bool m_clusterIdHasBeenSet;
 
                     /**
-                     * <p>The source type of the default Catalog, used to identify which Catalog system the default Catalog belongs to. Selectable. Maximum length: 32. Values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty or illegal, the backend falls back to METALAKE.</p>
+                     * <p>Source type of the default Catalog, used to distinguish which Catalog system the default Catalog belongs to. This parameter is optional. Maximum length: 32. Valid values: METALAKE - TC Catalog (metadata lake Catalog); SETATS - Setats Catalog. If the value is empty/invalid, the backend will fall back to METALAKE.</p>
                      */
                     std::string m_defaultCatalogSource;
                     bool m_defaultCatalogSourceHasBeenSet;

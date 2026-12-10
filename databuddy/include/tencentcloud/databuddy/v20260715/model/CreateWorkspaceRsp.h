@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * of workspace creation
+                * CreateWorkspace response.
                 */
                 class CreateWorkspaceRsp : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Workspace ID after successful creation
-                     * @return WorkspaceId Workspace ID after successful creation
+                     * 获取ID of the created workspace.
+                     * @return WorkspaceId ID of the created workspace.
                      * 
                      */
                     std::string GetWorkspaceId() const;
 
                     /**
-                     * 设置Workspace ID after successful creation
-                     * @param _workspaceId Workspace ID after successful creation
+                     * 设置ID of the created workspace.
+                     * @param _workspaceId ID of the created workspace.
                      * 
                      */
                     void SetWorkspaceId(const std::string& _workspaceId);
@@ -70,7 +70,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Workspace ID after successful creation
+                     * ID of the created workspace.
                      */
                     std::string m_workspaceId;
                     bool m_workspaceIdHasBeenSet;

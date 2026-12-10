@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Basic display information of the user
+                * Basic display information of the user.
                 */
                 class StandardUserInfo : public AbstractModel
                 {
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool UserNameHasBeenSet() const;
 
                     /**
-                     * 获取Nickname
-                     * @return Nickname Nickname
+                     * 获取Nickname.
+                     * @return Nickname Nickname.
                      * 
                      */
                     std::string GetNickname() const;
 
                     /**
-                     * 设置Nickname
-                     * @param _nickname Nickname
+                     * 设置Nickname.
+                     * @param _nickname Nickname.
                      * 
                      */
                     void SetNickname(const std::string& _nickname);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool NicknameHasBeenSet() const;
 
                     /**
-                     * 获取0: general user; 1: Entra ID user.
-                     * @return UserTag 0: general user; 1: Entra ID user.
+                     * 获取0: Regular user; 1: Entra ID user.
+                     * @return UserTag 0: Regular user; 1: Entra ID user.
                      * 
                      */
                     std::string GetUserTag() const;
 
                     /**
-                     * 设置0: general user; 1: Entra ID user.
-                     * @param _userTag 0: general user; 1: Entra ID user.
+                     * 设置0: Regular user; 1: Entra ID user.
+                     * @param _userTag 0: Regular user; 1: Entra ID user.
                      * 
                      */
                     void SetUserTag(const std::string& _userTag);
@@ -145,13 +145,13 @@ namespace TencentCloud
                     bool m_userNameHasBeenSet;
 
                     /**
-                     * Nickname
+                     * Nickname.
                      */
                     std::string m_nickname;
                     bool m_nicknameHasBeenSet;
 
                     /**
-                     * 0: general user; 1: Entra ID user.
+                     * 0: Regular user; 1: Entra ID user.
                      */
                     std::string m_userTag;
                     bool m_userTagHasBeenSet;

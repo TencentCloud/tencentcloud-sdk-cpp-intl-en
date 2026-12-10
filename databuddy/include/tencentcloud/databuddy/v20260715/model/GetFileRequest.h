@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool WorkspaceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Choose either this or FilePath</p>
-                     * @return FileId <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Choose either this or FilePath</p>
+                     * 获取<p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Either this parameter or FilePath must be specified.</p>
+                     * @return FileId <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Either this parameter or FilePath must be specified.</p>
                      * 
                      */
                     std::string GetFileId() const;
 
                     /**
-                     * 设置<p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Choose either this or FilePath</p>
-                     * @param _fileId <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Choose either this or FilePath</p>
+                     * 设置<p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Either this parameter or FilePath must be specified.</p>
+                     * @param _fileId <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Either this parameter or FilePath must be specified.</p>
                      * 
                      */
                     void SetFileId(const std::string& _fileId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool FileIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>File type. Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
-                     * @return FileType <p>File type. Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+                     * 获取<p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto.</p>
+                     * @return FileType <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto.</p>
                      * 
                      */
                     std::string GetFileType() const;
 
                     /**
-                     * 设置<p>File type. Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
-                     * @param _fileType <p>File type. Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+                     * 设置<p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto.</p>
+                     * @param _fileType <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto.</p>
                      * 
                      */
                     void SetFileType(const std::string& _fileType);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool FileTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether to return file content. If true, Storage.Content returns base64 content. false by default</p>
-                     * @return IncludeContent <p>Whether to return file content. If true, Storage.Content returns base64 content. false by default</p>
+                     * 获取<p>Indicates whether to return file content. If true, Storage.Content returns base64-encoded content. Default value: false.</p>
+                     * @return IncludeContent <p>Indicates whether to return file content. If true, Storage.Content returns base64-encoded content. Default value: false.</p>
                      * 
                      */
                     bool GetIncludeContent() const;
 
                     /**
-                     * 设置<p>Whether to return file content. If true, Storage.Content returns base64 content. false by default</p>
-                     * @param _includeContent <p>Whether to return file content. If true, Storage.Content returns base64 content. false by default</p>
+                     * 设置<p>Indicates whether to return file content. If true, Storage.Content returns base64-encoded content. Default value: false.</p>
+                     * @param _includeContent <p>Indicates whether to return file content. If true, Storage.Content returns base64-encoded content. Default value: false.</p>
                      * 
                      */
                     void SetIncludeContent(const bool& _includeContent);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool VersionIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Full path of the file, beginning with /, for example /etl/daily/demo.ipynb. Either this or FileId</p>
-                     * @return FilePath <p>Full path of the file, beginning with /, for example /etl/daily/demo.ipynb. Either this or FileId</p>
+                     * 获取<p>Full file path, starting with /, for example, /etl/daily/demo.ipynb. Either this parameter or FileId must be specified.</p>
+                     * @return FilePath <p>Full file path, starting with /, for example, /etl/daily/demo.ipynb. Either this parameter or FileId must be specified.</p>
                      * 
                      */
                     std::string GetFilePath() const;
 
                     /**
-                     * 设置<p>Full path of the file, beginning with /, for example /etl/daily/demo.ipynb. Either this or FileId</p>
-                     * @param _filePath <p>Full path of the file, beginning with /, for example /etl/daily/demo.ipynb. Either this or FileId</p>
+                     * 设置<p>Full file path, starting with /, for example, /etl/daily/demo.ipynb. Either this parameter or FileId must be specified.</p>
+                     * @param _filePath <p>Full file path, starting with /, for example, /etl/daily/demo.ipynb. Either this parameter or FileId must be specified.</p>
                      * 
                      */
                     void SetFilePath(const std::string& _filePath);
@@ -177,19 +177,19 @@ namespace TencentCloud
                     bool m_workspaceIdHasBeenSet;
 
                     /**
-                     * <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Choose either this or FilePath</p>
+                     * <p>File ID. Source: FileId returned by the CreateFile / ListFiles API. Either this parameter or FilePath must be specified.</p>
                      */
                     std::string m_fileId;
                     bool m_fileIdHasBeenSet;
 
                     /**
-                     * <p>File type. Value: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to common/domain/entity.proto EntityType</p>
+                     * <p>File type. Valid values: FILE (regular file/script), NOTEBOOK_FILE (Notebook), SQL_FILE (SQL file). Corresponds to EntityType in common/domain/entity.proto.</p>
                      */
                     std::string m_fileType;
                     bool m_fileTypeHasBeenSet;
 
                     /**
-                     * <p>Whether to return file content. If true, Storage.Content returns base64 content. false by default</p>
+                     * <p>Indicates whether to return file content. If true, Storage.Content returns base64-encoded content. Default value: false.</p>
                      */
                     bool m_includeContent;
                     bool m_includeContentHasBeenSet;
@@ -201,7 +201,7 @@ namespace TencentCloud
                     bool m_versionIdHasBeenSet;
 
                     /**
-                     * <p>Full path of the file, beginning with /, for example /etl/daily/demo.ipynb. Either this or FileId</p>
+                     * <p>Full file path, starting with /, for example, /etl/daily/demo.ipynb. Either this parameter or FileId must be specified.</p>
                      */
                     std::string m_filePath;
                     bool m_filePathHasBeenSet;

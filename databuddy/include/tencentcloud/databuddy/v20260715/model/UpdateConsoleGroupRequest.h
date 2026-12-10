@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>User group ID, which can be obtained through the ListConsoleGroups API</p>
-                     * @return GroupId <p>User group ID, which can be obtained through the ListConsoleGroups API</p>
+                     * 获取<p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
+                     * @return GroupId <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
                      * 
                      */
                     std::string GetGroupId() const;
 
                     /**
-                     * 设置<p>User group ID, which can be obtained through the ListConsoleGroups API</p>
-                     * @param _groupId <p>User group ID, which can be obtained through the ListConsoleGroups API</p>
+                     * 设置<p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
+                     * @param _groupId <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
                      * 
                      */
                     void SetGroupId(const std::string& _groupId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool GroupIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Modification Flag: USER_GROUP_OPER_TYPE_ADD_USER(1)=add member, USER_GROUP_OPER_TYPE_DELETE_USER(2)=delete member, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=basic information (alias and description)</p>
-                     * @return OperType <p>Modification Flag: USER_GROUP_OPER_TYPE_ADD_USER(1)=add member, USER_GROUP_OPER_TYPE_DELETE_USER(2)=delete member, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=basic information (alias and description)</p>
+                     * 获取<p>Modification type: USER_GROUP_OPER_TYPE_ADD_USER(1)=Add members, USER_GROUP_OPER_TYPE_DELETE_USER(2)=Delete members, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=Basic information (alias and description).</p>
+                     * @return OperType <p>Modification type: USER_GROUP_OPER_TYPE_ADD_USER(1)=Add members, USER_GROUP_OPER_TYPE_DELETE_USER(2)=Delete members, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=Basic information (alias and description).</p>
                      * 
                      */
                     int64_t GetOperType() const;
 
                     /**
-                     * 设置<p>Modification Flag: USER_GROUP_OPER_TYPE_ADD_USER(1)=add member, USER_GROUP_OPER_TYPE_DELETE_USER(2)=delete member, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=basic information (alias and description)</p>
-                     * @param _operType <p>Modification Flag: USER_GROUP_OPER_TYPE_ADD_USER(1)=add member, USER_GROUP_OPER_TYPE_DELETE_USER(2)=delete member, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=basic information (alias and description)</p>
+                     * 设置<p>Modification type: USER_GROUP_OPER_TYPE_ADD_USER(1)=Add members, USER_GROUP_OPER_TYPE_DELETE_USER(2)=Delete members, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=Basic information (alias and description).</p>
+                     * @param _operType <p>Modification type: USER_GROUP_OPER_TYPE_ADD_USER(1)=Add members, USER_GROUP_OPER_TYPE_DELETE_USER(2)=Delete members, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=Basic information (alias and description).</p>
                      * 
                      */
                     void SetOperType(const int64_t& _operType);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool OperTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>User group name</p>
-                     * @return GroupName <p>User group name</p>
+                     * 获取<p>User group name.</p>
+                     * @return GroupName <p>User group name.</p>
                      * 
                      */
                     std::string GetGroupName() const;
 
                     /**
-                     * 设置<p>User group name</p>
-                     * @param _groupName <p>User group name</p>
+                     * 设置<p>User group name.</p>
+                     * @param _groupName <p>User group name.</p>
                      * 
                      */
                     void SetGroupName(const std::string& _groupName);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取<p>Member UIN list (used when OperType is add/delete member), up to 100 at a time</p>
-                     * @return UserUins <p>Member UIN list (used when OperType is add/delete member), up to 100 at a time</p>
+                     * 获取<p>List of member UINs (used when OperType is Add members or Delete members). A maximum of 100 UINs can be specified at a time.</p>
+                     * @return UserUins <p>List of member UINs (used when OperType is Add members or Delete members). A maximum of 100 UINs can be specified at a time.</p>
                      * 
                      */
                     std::vector<std::string> GetUserUins() const;
 
                     /**
-                     * 设置<p>Member UIN list (used when OperType is add/delete member), up to 100 at a time</p>
-                     * @param _userUins <p>Member UIN list (used when OperType is add/delete member), up to 100 at a time</p>
+                     * 设置<p>List of member UINs (used when OperType is Add members or Delete members). A maximum of 100 UINs can be specified at a time.</p>
+                     * @param _userUins <p>List of member UINs (used when OperType is Add members or Delete members). A maximum of 100 UINs can be specified at a time.</p>
                      * 
                      */
                     void SetUserUins(const std::vector<std::string>& _userUins);
@@ -171,19 +171,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>User group ID, which can be obtained through the ListConsoleGroups API</p>
+                     * <p>User group ID, which can be obtained through the ListConsoleGroups API.</p>
                      */
                     std::string m_groupId;
                     bool m_groupIdHasBeenSet;
 
                     /**
-                     * <p>Modification Flag: USER_GROUP_OPER_TYPE_ADD_USER(1)=add member, USER_GROUP_OPER_TYPE_DELETE_USER(2)=delete member, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=basic information (alias and description)</p>
+                     * <p>Modification type: USER_GROUP_OPER_TYPE_ADD_USER(1)=Add members, USER_GROUP_OPER_TYPE_DELETE_USER(2)=Delete members, USER_GROUP_OPER_TYPE_BASIC_INFO(3)=Basic information (alias and description).</p>
                      */
                     int64_t m_operType;
                     bool m_operTypeHasBeenSet;
 
                     /**
-                     * <p>User group name</p>
+                     * <p>User group name.</p>
                      */
                     std::string m_groupName;
                     bool m_groupNameHasBeenSet;
@@ -201,7 +201,7 @@ namespace TencentCloud
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * <p>Member UIN list (used when OperType is add/delete member), up to 100 at a time</p>
+                     * <p>List of member UINs (used when OperType is Add members or Delete members). A maximum of 100 UINs can be specified at a time.</p>
                      */
                     std::vector<std::string> m_userUins;
                     bool m_userUinsHasBeenSet;

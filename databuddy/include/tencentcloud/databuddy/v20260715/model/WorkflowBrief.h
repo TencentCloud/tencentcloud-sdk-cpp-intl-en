@@ -40,7 +40,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Workflow list item
+                * Workflow list item.
                 */
                 class WorkflowBrief : public AbstractModel
                 {
@@ -52,15 +52,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Workflow name</p>
-                     * @return WorkflowName <p>Workflow name</p>
+                     * 获取<p>Workflow name.</p>
+                     * @return WorkflowName <p>Workflow name.</p>
                      * 
                      */
                     std::string GetWorkflowName() const;
 
                     /**
-                     * 设置<p>Workflow name</p>
-                     * @param _workflowName <p>Workflow name</p>
+                     * 设置<p>Workflow name.</p>
+                     * @param _workflowName <p>Workflow name.</p>
                      * 
                      */
                     void SetWorkflowName(const std::string& _workflowName);
@@ -73,15 +73,15 @@ namespace TencentCloud
                     bool WorkflowNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow ID</p>
-                     * @return WorkflowId <p>Workflow ID</p>
+                     * 获取<p>Workflow ID.</p>
+                     * @return WorkflowId <p>Workflow ID.</p>
                      * 
                      */
                     std::string GetWorkflowId() const;
 
                     /**
-                     * 设置<p>Workflow ID</p>
-                     * @param _workflowId <p>Workflow ID</p>
+                     * 设置<p>Workflow ID.</p>
+                     * @param _workflowId <p>Workflow ID.</p>
                      * 
                      */
                     void SetWorkflowId(const std::string& _workflowId);
@@ -115,15 +115,15 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取<p>Creator UIN</p>
-                     * @return CreateUserUin <p>Creator UIN</p>
+                     * 获取<p>Creator UIN.</p>
+                     * @return CreateUserUin <p>Creator UIN.</p>
                      * 
                      */
                     std::string GetCreateUserUin() const;
 
                     /**
-                     * 设置<p>Creator UIN</p>
-                     * @param _createUserUin <p>Creator UIN</p>
+                     * 设置<p>Creator UIN.</p>
+                     * @param _createUserUin <p>Creator UIN.</p>
                      * 
                      */
                     void SetCreateUserUin(const std::string& _createUserUin);
@@ -136,15 +136,15 @@ namespace TencentCloud
                     bool CreateUserUinHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow owner userName</p>
-                     * @return OwnerUserName <p>Workflow owner userName</p>
+                     * 获取<p>Username of the workflow owner.</p>
+                     * @return OwnerUserName <p>Username of the workflow owner.</p>
                      * 
                      */
                     std::string GetOwnerUserName() const;
 
                     /**
-                     * 设置<p>Workflow owner userName</p>
-                     * @param _ownerUserName <p>Workflow owner userName</p>
+                     * 设置<p>Username of the workflow owner.</p>
+                     * @param _ownerUserName <p>Username of the workflow owner.</p>
                      * 
                      */
                     void SetOwnerUserName(const std::string& _ownerUserName);
@@ -157,15 +157,15 @@ namespace TencentCloud
                     bool OwnerUserNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow owner UIN</p>
-                     * @return OwnerUserUin <p>Workflow owner UIN</p>
+                     * 获取<p>Workflow owner UIN.</p>
+                     * @return OwnerUserUin <p>Workflow owner UIN.</p>
                      * 
                      */
                     std::string GetOwnerUserUin() const;
 
                     /**
-                     * 设置<p>Workflow owner UIN</p>
-                     * @param _ownerUserUin <p>Workflow owner UIN</p>
+                     * 设置<p>Workflow owner UIN.</p>
+                     * @param _ownerUserUin <p>Workflow owner UIN.</p>
                      * 
                      */
                     void SetOwnerUserUin(const std::string& _ownerUserUin);
@@ -178,15 +178,15 @@ namespace TencentCloud
                     bool OwnerUserUinHasBeenSet() const;
 
                     /**
-                     * 获取<p>Display name of the workflow owner</p>
-                     * @return OwnerDisplayName <p>Display name of the workflow owner</p>
+                     * 获取<p>Display name of the workflow owner.</p>
+                     * @return OwnerDisplayName <p>Display name of the workflow owner.</p>
                      * 
                      */
                     std::string GetOwnerDisplayName() const;
 
                     /**
-                     * 设置<p>Display name of the workflow owner</p>
-                     * @param _ownerDisplayName <p>Display name of the workflow owner</p>
+                     * 设置<p>Display name of the workflow owner.</p>
+                     * @param _ownerDisplayName <p>Display name of the workflow owner.</p>
                      * 
                      */
                     void SetOwnerDisplayName(const std::string& _ownerDisplayName);
@@ -199,15 +199,15 @@ namespace TencentCloud
                     bool OwnerDisplayNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Creation time. Unit: millisecond timestamp</p>
-                     * @return CreateTime <p>Creation time. Unit: millisecond timestamp</p>
+                     * 获取<p>Creation time, in milliseconds timestamp.</p>
+                     * @return CreateTime <p>Creation time, in milliseconds timestamp.</p>
                      * 
                      */
                     std::string GetCreateTime() const;
 
                     /**
-                     * 设置<p>Creation time. Unit: millisecond timestamp</p>
-                     * @param _createTime <p>Creation time. Unit: millisecond timestamp</p>
+                     * 设置<p>Creation time, in milliseconds timestamp.</p>
+                     * @param _createTime <p>Creation time, in milliseconds timestamp.</p>
                      * 
                      */
                     void SetCreateTime(const std::string& _createTime);
@@ -220,15 +220,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Last update time. Unit: timestamp in milliseconds</p>
-                     * @return UpdateTime <p>Last update time. Unit: timestamp in milliseconds</p>
+                     * 获取<p>Update time, in milliseconds timestamp.</p>
+                     * @return UpdateTime <p>Update time, in milliseconds timestamp.</p>
                      * 
                      */
                     std::string GetUpdateTime() const;
 
                     /**
-                     * 设置<p>Last update time. Unit: timestamp in milliseconds</p>
-                     * @param _updateTime <p>Last update time. Unit: timestamp in milliseconds</p>
+                     * 设置<p>Update time, in milliseconds timestamp.</p>
+                     * @param _updateTime <p>Update time, in milliseconds timestamp.</p>
                      * 
                      */
                     void SetUpdateTime(const std::string& _updateTime);
@@ -283,15 +283,15 @@ namespace TencentCloud
                     bool TriggerHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow runner UIN</p>
-                     * @return RunUserUin <p>Workflow runner UIN</p>
+                     * 获取<p>Workflow runner UIN.</p>
+                     * @return RunUserUin <p>Workflow runner UIN.</p>
                      * 
                      */
                     std::string GetRunUserUin() const;
 
                     /**
-                     * 设置<p>Workflow runner UIN</p>
-                     * @param _runUserUin <p>Workflow runner UIN</p>
+                     * 设置<p>Workflow runner UIN.</p>
+                     * @param _runUserUin <p>Workflow runner UIN.</p>
                      * 
                      */
                     void SetRunUserUin(const std::string& _runUserUin);
@@ -304,15 +304,15 @@ namespace TencentCloud
                     bool RunUserUinHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow runner userName</p>
-                     * @return RunUserName <p>Workflow runner userName</p>
+                     * 获取<p>Username of the workflow runner.</p>
+                     * @return RunUserName <p>Username of the workflow runner.</p>
                      * 
                      */
                     std::string GetRunUserName() const;
 
                     /**
-                     * 设置<p>Workflow runner userName</p>
-                     * @param _runUserName <p>Workflow runner userName</p>
+                     * 设置<p>Username of the workflow runner.</p>
+                     * @param _runUserName <p>Username of the workflow runner.</p>
                      * 
                      */
                     void SetRunUserName(const std::string& _runUserName);
@@ -325,15 +325,15 @@ namespace TencentCloud
                     bool RunUserNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow task node list</p>
-                     * @return TaskList <p>Workflow task node list</p>
+                     * 获取<p>List of workflow task nodes.</p>
+                     * @return TaskList <p>List of workflow task nodes.</p>
                      * 
                      */
                     std::vector<WorkflowTaskNodeBrief> GetTaskList() const;
 
                     /**
-                     * 设置<p>Workflow task node list</p>
-                     * @param _taskList <p>Workflow task node list</p>
+                     * 设置<p>List of workflow task nodes.</p>
+                     * @param _taskList <p>List of workflow task nodes.</p>
                      * 
                      */
                     void SetTaskList(const std::vector<WorkflowTaskNodeBrief>& _taskList);
@@ -346,15 +346,15 @@ namespace TencentCloud
                     bool TaskListHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow running status list</p>
-                     * @return WorkflowRunList <p>Workflow running status list</p>
+                     * 获取<p>List of workflow runs.</p>
+                     * @return WorkflowRunList <p>List of workflow runs.</p>
                      * 
                      */
                     std::vector<WorkflowRunBrief> GetWorkflowRunList() const;
 
                     /**
-                     * 设置<p>Workflow running status list</p>
-                     * @param _workflowRunList <p>Workflow running status list</p>
+                     * 设置<p>List of workflow runs.</p>
+                     * @param _workflowRunList <p>List of workflow runs.</p>
                      * 
                      */
                     void SetWorkflowRunList(const std::vector<WorkflowRunBrief>& _workflowRunList);
@@ -367,15 +367,15 @@ namespace TencentCloud
                     bool WorkflowRunListHasBeenSet() const;
 
                     /**
-                     * 获取<p>Resource group information list.</p>
-                     * @return ResourceGroupInfoList <p>Resource group information list.</p>
+                     * 获取<p>List of resource group information.</p>
+                     * @return ResourceGroupInfoList <p>List of resource group information.</p>
                      * 
                      */
                     std::vector<ResourceGroupInfo> GetResourceGroupInfoList() const;
 
                     /**
-                     * 设置<p>Resource group information list.</p>
-                     * @param _resourceGroupInfoList <p>Resource group information list.</p>
+                     * 设置<p>List of resource group information.</p>
+                     * @param _resourceGroupInfoList <p>List of resource group information.</p>
                      * 
                      */
                     void SetResourceGroupInfoList(const std::vector<ResourceGroupInfo>& _resourceGroupInfoList);
@@ -388,15 +388,15 @@ namespace TencentCloud
                     bool ResourceGroupInfoListHasBeenSet() const;
 
                     /**
-                     * 获取<p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
-                     * @return Permission <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
+                     * 获取<p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, including all operation permissions.<br>RUN: Run permission, allowing execution of the entity.<br>VIEW: View permission, allowing viewing of the entity content.</p>
+                     * @return Permission <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, including all operation permissions.<br>RUN: Run permission, allowing execution of the entity.<br>VIEW: View permission, allowing viewing of the entity content.</p>
                      * 
                      */
                     std::string GetPermission() const;
 
                     /**
-                     * 设置<p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
-                     * @param _permission <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
+                     * 设置<p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, including all operation permissions.<br>RUN: Run permission, allowing execution of the entity.<br>VIEW: View permission, allowing viewing of the entity content.</p>
+                     * @param _permission <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, including all operation permissions.<br>RUN: Run permission, allowing execution of the entity.<br>VIEW: View permission, allowing viewing of the entity content.</p>
                      * 
                      */
                     void SetPermission(const std::string& _permission);
@@ -409,15 +409,15 @@ namespace TencentCloud
                     bool PermissionHasBeenSet() const;
 
                     /**
-                     * 获取<p>Unique ID of the Bundle bound to the workflow. Empty if not bound</p>
-                     * @return BundleId <p>Unique ID of the Bundle bound to the workflow. Empty if not bound</p>
+                     * 获取<p>Unique identifier of the bundle bound to the workflow. Empty if no bundle is bound.</p>
+                     * @return BundleId <p>Unique identifier of the bundle bound to the workflow. Empty if no bundle is bound.</p>
                      * 
                      */
                     std::string GetBundleId() const;
 
                     /**
-                     * 设置<p>Unique ID of the Bundle bound to the workflow. Empty if not bound</p>
-                     * @param _bundleId <p>Unique ID of the Bundle bound to the workflow. Empty if not bound</p>
+                     * 设置<p>Unique identifier of the bundle bound to the workflow. Empty if no bundle is bound.</p>
+                     * @param _bundleId <p>Unique identifier of the bundle bound to the workflow. Empty if no bundle is bound.</p>
                      * 
                      */
                     void SetBundleId(const std::string& _bundleId);
@@ -430,15 +430,15 @@ namespace TencentCloud
                     bool BundleIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Bundle information</p>
-                     * @return BundleInfo <p>Bundle information</p>
+                     * 获取<p>Bundle information.</p>
+                     * @return BundleInfo <p>Bundle information.</p>
                      * 
                      */
                     std::string GetBundleInfo() const;
 
                     /**
-                     * 设置<p>Bundle information</p>
-                     * @param _bundleInfo <p>Bundle information</p>
+                     * 设置<p>Bundle information.</p>
+                     * @param _bundleInfo <p>Bundle information.</p>
                      * 
                      */
                     void SetBundleInfo(const std::string& _bundleInfo);
@@ -495,13 +495,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Workflow name</p>
+                     * <p>Workflow name.</p>
                      */
                     std::string m_workflowName;
                     bool m_workflowNameHasBeenSet;
 
                     /**
-                     * <p>Workflow ID</p>
+                     * <p>Workflow ID.</p>
                      */
                     std::string m_workflowId;
                     bool m_workflowIdHasBeenSet;
@@ -513,37 +513,37 @@ namespace TencentCloud
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * <p>Creator UIN</p>
+                     * <p>Creator UIN.</p>
                      */
                     std::string m_createUserUin;
                     bool m_createUserUinHasBeenSet;
 
                     /**
-                     * <p>Workflow owner userName</p>
+                     * <p>Username of the workflow owner.</p>
                      */
                     std::string m_ownerUserName;
                     bool m_ownerUserNameHasBeenSet;
 
                     /**
-                     * <p>Workflow owner UIN</p>
+                     * <p>Workflow owner UIN.</p>
                      */
                     std::string m_ownerUserUin;
                     bool m_ownerUserUinHasBeenSet;
 
                     /**
-                     * <p>Display name of the workflow owner</p>
+                     * <p>Display name of the workflow owner.</p>
                      */
                     std::string m_ownerDisplayName;
                     bool m_ownerDisplayNameHasBeenSet;
 
                     /**
-                     * <p>Creation time. Unit: millisecond timestamp</p>
+                     * <p>Creation time, in milliseconds timestamp.</p>
                      */
                     std::string m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * <p>Last update time. Unit: timestamp in milliseconds</p>
+                     * <p>Update time, in milliseconds timestamp.</p>
                      */
                     std::string m_updateTime;
                     bool m_updateTimeHasBeenSet;
@@ -561,49 +561,49 @@ namespace TencentCloud
                     bool m_triggerHasBeenSet;
 
                     /**
-                     * <p>Workflow runner UIN</p>
+                     * <p>Workflow runner UIN.</p>
                      */
                     std::string m_runUserUin;
                     bool m_runUserUinHasBeenSet;
 
                     /**
-                     * <p>Workflow runner userName</p>
+                     * <p>Username of the workflow runner.</p>
                      */
                     std::string m_runUserName;
                     bool m_runUserNameHasBeenSet;
 
                     /**
-                     * <p>Workflow task node list</p>
+                     * <p>List of workflow task nodes.</p>
                      */
                     std::vector<WorkflowTaskNodeBrief> m_taskList;
                     bool m_taskListHasBeenSet;
 
                     /**
-                     * <p>Workflow running status list</p>
+                     * <p>List of workflow runs.</p>
                      */
                     std::vector<WorkflowRunBrief> m_workflowRunList;
                     bool m_workflowRunListHasBeenSet;
 
                     /**
-                     * <p>Resource group information list.</p>
+                     * <p>List of resource group information.</p>
                      */
                     std::vector<ResourceGroupInfo> m_resourceGroupInfoList;
                     bool m_resourceGroupInfoListHasBeenSet;
 
                     /**
-                     * <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
+                     * <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, including all operation permissions.<br>RUN: Run permission, allowing execution of the entity.<br>VIEW: View permission, allowing viewing of the entity content.</p>
                      */
                     std::string m_permission;
                     bool m_permissionHasBeenSet;
 
                     /**
-                     * <p>Unique ID of the Bundle bound to the workflow. Empty if not bound</p>
+                     * <p>Unique identifier of the bundle bound to the workflow. Empty if no bundle is bound.</p>
                      */
                     std::string m_bundleId;
                     bool m_bundleIdHasBeenSet;
 
                     /**
-                     * <p>Bundle information</p>
+                     * <p>Bundle information.</p>
                      */
                     std::string m_bundleInfo;
                     bool m_bundleInfoHasBeenSet;

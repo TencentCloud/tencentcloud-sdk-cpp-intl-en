@@ -27,6 +27,7 @@
 #include <tencentcloud/databuddy/v20260715/model/ResourceGroupInfo.h>
 #include <tencentcloud/databuddy/v20260715/model/LabelBrief.h>
 #include <tencentcloud/databuddy/v20260715/model/AdvancedParameter.h>
+#include <tencentcloud/databuddy/v20260715/model/FileArrivalConfig.h>
 
 
 namespace TencentCloud
@@ -38,7 +39,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Workflow running information
+                * Workflow run information
                 */
                 class WorkflowRun : public AbstractModel
                 {
@@ -50,15 +51,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Root account ID</p>
-                     * @return AppId <p>Root account ID</p>
+                     * 获取<p>Main account ID</p>
+                     * @return AppId <p>Main account ID</p>
                      * 
                      */
                     std::string GetAppId() const;
 
                     /**
-                     * 设置<p>Root account ID</p>
-                     * @param _appId <p>Root account ID</p>
+                     * 设置<p>Main account ID</p>
+                     * @param _appId <p>Main account ID</p>
                      * 
                      */
                     void SetAppId(const std::string& _appId);
@@ -113,15 +114,15 @@ namespace TencentCloud
                     bool WorkflowIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow running ID</p>
-                     * @return WorkflowRunId <p>Workflow running ID</p>
+                     * 获取<p>Workflow run ID</p>
+                     * @return WorkflowRunId <p>Workflow run ID</p>
                      * 
                      */
                     std::string GetWorkflowRunId() const;
 
                     /**
-                     * 设置<p>Workflow running ID</p>
-                     * @param _workflowRunId <p>Workflow running ID</p>
+                     * 设置<p>Workflow run ID</p>
+                     * @param _workflowRunId <p>Workflow run ID</p>
                      * 
                      */
                     void SetWorkflowRunId(const std::string& _workflowRunId);
@@ -155,15 +156,15 @@ namespace TencentCloud
                     bool WorkspaceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Trigger mode: Scheduler, ManualTrigger, Event (for reference, see SchedulerTriggerType)</p>
-                     * @return TriggerType <p>Trigger mode: Scheduler, ManualTrigger, Event (for reference, see SchedulerTriggerType)</p>
+                     * 获取<p>Trigger mode. Valid values: Scheduler, ManualTrigger, and Event (see SchedulerTriggerType).</p>
+                     * @return TriggerType <p>Trigger mode. Valid values: Scheduler, ManualTrigger, and Event (see SchedulerTriggerType).</p>
                      * 
                      */
                     std::string GetTriggerType() const;
 
                     /**
-                     * 设置<p>Trigger mode: Scheduler, ManualTrigger, Event (for reference, see SchedulerTriggerType)</p>
-                     * @param _triggerType <p>Trigger mode: Scheduler, ManualTrigger, Event (for reference, see SchedulerTriggerType)</p>
+                     * 设置<p>Trigger mode. Valid values: Scheduler, ManualTrigger, and Event (see SchedulerTriggerType).</p>
+                     * @param _triggerType <p>Trigger mode. Valid values: Scheduler, ManualTrigger, and Event (see SchedulerTriggerType).</p>
                      * 
                      */
                     void SetTriggerType(const std::string& _triggerType);
@@ -176,15 +177,15 @@ namespace TencentCloud
                     bool TriggerTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Start time in milliseconds.</p>
-                     * @return RunStartTime <p>Start time in milliseconds.</p>
+                     * 获取<p>Run start time, in milliseconds timestamp.</p>
+                     * @return RunStartTime <p>Run start time, in milliseconds timestamp.</p>
                      * 
                      */
                     std::string GetRunStartTime() const;
 
                     /**
-                     * 设置<p>Start time in milliseconds.</p>
-                     * @param _runStartTime <p>Start time in milliseconds.</p>
+                     * 设置<p>Run start time, in milliseconds timestamp.</p>
+                     * @param _runStartTime <p>Run start time, in milliseconds timestamp.</p>
                      * 
                      */
                     void SetRunStartTime(const std::string& _runStartTime);
@@ -197,15 +198,15 @@ namespace TencentCloud
                     bool RunStartTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Start time of the pending state, unit: timestamp in milliseconds</p>
-                     * @return PendingStartTime <p>Start time of the pending state, unit: timestamp in milliseconds</p>
+                     * 获取<p>Start time of the pending state, in milliseconds timestamp.</p>
+                     * @return PendingStartTime <p>Start time of the pending state, in milliseconds timestamp.</p>
                      * 
                      */
                     std::string GetPendingStartTime() const;
 
                     /**
-                     * 设置<p>Start time of the pending state, unit: timestamp in milliseconds</p>
-                     * @param _pendingStartTime <p>Start time of the pending state, unit: timestamp in milliseconds</p>
+                     * 设置<p>Start time of the pending state, in milliseconds timestamp.</p>
+                     * @param _pendingStartTime <p>Start time of the pending state, in milliseconds timestamp.</p>
                      * 
                      */
                     void SetPendingStartTime(const std::string& _pendingStartTime);
@@ -218,15 +219,15 @@ namespace TencentCloud
                     bool PendingStartTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>queue status start time, unit: timestamp in milliseconds</p>
-                     * @return QueueStartTime <p>queue status start time, unit: timestamp in milliseconds</p>
+                     * 获取<p>Start time of the queue state, in milliseconds timestamp.</p>
+                     * @return QueueStartTime <p>Start time of the queue state, in milliseconds timestamp.</p>
                      * 
                      */
                     std::string GetQueueStartTime() const;
 
                     /**
-                     * 设置<p>queue status start time, unit: timestamp in milliseconds</p>
-                     * @param _queueStartTime <p>queue status start time, unit: timestamp in milliseconds</p>
+                     * 设置<p>Start time of the queue state, in milliseconds timestamp.</p>
+                     * @param _queueStartTime <p>Start time of the queue state, in milliseconds timestamp.</p>
                      * 
                      */
                     void SetQueueStartTime(const std::string& _queueStartTime);
@@ -239,15 +240,15 @@ namespace TencentCloud
                     bool QueueStartTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Running end time, unit: timestamp in milliseconds</p>
-                     * @return RunEndTime <p>Running end time, unit: timestamp in milliseconds</p>
+                     * 获取<p>Run end time, in milliseconds timestamp.</p>
+                     * @return RunEndTime <p>Run end time, in milliseconds timestamp.</p>
                      * 
                      */
                     std::string GetRunEndTime() const;
 
                     /**
-                     * 设置<p>Running end time, unit: timestamp in milliseconds</p>
-                     * @param _runEndTime <p>Running end time, unit: timestamp in milliseconds</p>
+                     * 设置<p>Run end time, in milliseconds timestamp.</p>
+                     * @param _runEndTime <p>Run end time, in milliseconds timestamp.</p>
                      * 
                      */
                     void SetRunEndTime(const std::string& _runEndTime);
@@ -260,15 +261,15 @@ namespace TencentCloud
                     bool RunEndTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>End time. It has a value when running enters the end state. Unit: timestamp in milliseconds</p>
-                     * @return EndTime <p>End time. It has a value when running enters the end state. Unit: timestamp in milliseconds</p>
+                     * 获取<p>Time when the run enters the final state, in milliseconds timestamp.</p>
+                     * @return EndTime <p>Time when the run enters the final state, in milliseconds timestamp.</p>
                      * 
                      */
                     std::string GetEndTime() const;
 
                     /**
-                     * 设置<p>End time. It has a value when running enters the end state. Unit: timestamp in milliseconds</p>
-                     * @param _endTime <p>End time. It has a value when running enters the end state. Unit: timestamp in milliseconds</p>
+                     * 设置<p>Time when the run enters the final state, in milliseconds timestamp.</p>
+                     * @param _endTime <p>Time when the run enters the final state, in milliseconds timestamp.</p>
                      * 
                      */
                     void SetEndTime(const std::string& _endTime);
@@ -281,15 +282,15 @@ namespace TencentCloud
                     bool EndTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Running time, unit: seconds</p>
-                     * @return RunCostTime <p>Running time, unit: seconds</p>
+                     * 获取<p>Run duration, in seconds.</p>
+                     * @return RunCostTime <p>Run duration, in seconds.</p>
                      * 
                      */
                     std::string GetRunCostTime() const;
 
                     /**
-                     * 设置<p>Running time, unit: seconds</p>
-                     * @param _runCostTime <p>Running time, unit: seconds</p>
+                     * 设置<p>Run duration, in seconds.</p>
+                     * @param _runCostTime <p>Run duration, in seconds.</p>
                      * 
                      */
                     void SetRunCostTime(const std::string& _runCostTime);
@@ -302,15 +303,15 @@ namespace TencentCloud
                     bool RunCostTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Concurrency queue time, in seconds</p>
-                     * @return QueueCostTime <p>Concurrency queue time, in seconds</p>
+                     * 获取<p>Time spent in concurrent queue, in seconds.</p>
+                     * @return QueueCostTime <p>Time spent in concurrent queue, in seconds.</p>
                      * 
                      */
                     std::string GetQueueCostTime() const;
 
                     /**
-                     * 设置<p>Concurrency queue time, in seconds</p>
-                     * @param _queueCostTime <p>Concurrency queue time, in seconds</p>
+                     * 设置<p>Time spent in concurrent queue, in seconds.</p>
+                     * @param _queueCostTime <p>Time spent in concurrent queue, in seconds.</p>
                      * 
                      */
                     void SetQueueCostTime(const std::string& _queueCostTime);
@@ -323,15 +324,15 @@ namespace TencentCloud
                     bool QueueCostTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Time spent waiting for resources, in seconds</p>
-                     * @return PendingCostTime <p>Time spent waiting for resources, in seconds</p>
+                     * 获取<p>Time spent waiting for resources, in seconds.</p>
+                     * @return PendingCostTime <p>Time spent waiting for resources, in seconds.</p>
                      * 
                      */
                     std::string GetPendingCostTime() const;
 
                     /**
-                     * 设置<p>Time spent waiting for resources, in seconds</p>
-                     * @param _pendingCostTime <p>Time spent waiting for resources, in seconds</p>
+                     * 设置<p>Time spent waiting for resources, in seconds.</p>
+                     * @param _pendingCostTime <p>Time spent waiting for resources, in seconds.</p>
                      * 
                      */
                     void SetPendingCostTime(const std::string& _pendingCostTime);
@@ -344,15 +345,15 @@ namespace TencentCloud
                     bool PendingCostTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
-                     * @return RunState <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+                     * 获取<p>Run status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Queued&quot;), PENDING (&quot;Pending&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), and CANCELLED (&quot;Manually canceled&quot;).</p>
+                     * @return RunState <p>Run status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Queued&quot;), PENDING (&quot;Pending&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), and CANCELLED (&quot;Manually canceled&quot;).</p>
                      * 
                      */
                     std::string GetRunState() const;
 
                     /**
-                     * 设置<p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
-                     * @param _runState <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+                     * 设置<p>Run status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Queued&quot;), PENDING (&quot;Pending&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), and CANCELLED (&quot;Manually canceled&quot;).</p>
+                     * @param _runState <p>Run status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Queued&quot;), PENDING (&quot;Pending&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), and CANCELLED (&quot;Manually canceled&quot;).</p>
                      * 
                      */
                     void SetRunState(const std::string& _runState);
@@ -365,15 +366,15 @@ namespace TencentCloud
                     bool RunStateHasBeenSet() const;
 
                     /**
-                     * 获取<p>Computational resource (resource group ID set of the task)</p>
-                     * @return ResourceGroupIds <p>Computational resource (resource group ID set of the task)</p>
+                     * 获取<p>Compute resources (set of resource group IDs for the task).</p>
+                     * @return ResourceGroupIds <p>Compute resources (set of resource group IDs for the task).</p>
                      * 
                      */
                     std::vector<std::string> GetResourceGroupIds() const;
 
                     /**
-                     * 设置<p>Computational resource (resource group ID set of the task)</p>
-                     * @param _resourceGroupIds <p>Computational resource (resource group ID set of the task)</p>
+                     * 设置<p>Compute resources (set of resource group IDs for the task).</p>
+                     * @param _resourceGroupIds <p>Compute resources (set of resource group IDs for the task).</p>
                      * 
                      */
                     void SetResourceGroupIds(const std::vector<std::string>& _resourceGroupIds);
@@ -386,15 +387,15 @@ namespace TencentCloud
                     bool ResourceGroupIdsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Running user UIN</p>
-                     * @return RunUserUin <p>Running user UIN</p>
+                     * 获取<p>UIN of the user who runs the task.</p>
+                     * @return RunUserUin <p>UIN of the user who runs the task.</p>
                      * 
                      */
                     std::string GetRunUserUin() const;
 
                     /**
-                     * 设置<p>Running user UIN</p>
-                     * @param _runUserUin <p>Running user UIN</p>
+                     * 设置<p>UIN of the user who runs the task.</p>
+                     * @param _runUserUin <p>UIN of the user who runs the task.</p>
                      * 
                      */
                     void SetRunUserUin(const std::string& _runUserUin);
@@ -407,15 +408,15 @@ namespace TencentCloud
                     bool RunUserUinHasBeenSet() const;
 
                     /**
-                     * 获取<p>Username for operation</p>
-                     * @return RunUserName <p>Username for operation</p>
+                     * 获取<p>Name of the user who runs the task.</p>
+                     * @return RunUserName <p>Name of the user who runs the task.</p>
                      * 
                      */
                     std::string GetRunUserName() const;
 
                     /**
-                     * 设置<p>Username for operation</p>
-                     * @param _runUserName <p>Username for operation</p>
+                     * 设置<p>Name of the user who runs the task.</p>
+                     * @param _runUserName <p>Name of the user who runs the task.</p>
                      * 
                      */
                     void SetRunUserName(const std::string& _runUserName);
@@ -428,15 +429,15 @@ namespace TencentCloud
                     bool RunUserNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Error code</p>
-                     * @return ErrorCodeString <p>Error code</p>
+                     * 获取<p>Error code.</p>
+                     * @return ErrorCodeString <p>Error code.</p>
                      * 
                      */
                     std::string GetErrorCodeString() const;
 
                     /**
-                     * 设置<p>Error code</p>
-                     * @param _errorCodeString <p>Error code</p>
+                     * 设置<p>Error code.</p>
+                     * @param _errorCodeString <p>Error code.</p>
                      * 
                      */
                     void SetErrorCodeString(const std::string& _errorCodeString);
@@ -449,15 +450,15 @@ namespace TencentCloud
                     bool ErrorCodeStringHasBeenSet() const;
 
                     /**
-                     * 获取<p>Running parameter</p>
-                     * @return WorkflowParams <p>Running parameter</p>
+                     * 获取<p>Run parameters.</p>
+                     * @return WorkflowParams <p>Run parameters.</p>
                      * 
                      */
                     std::string GetWorkflowParams() const;
 
                     /**
-                     * 设置<p>Running parameter</p>
-                     * @param _workflowParams <p>Running parameter</p>
+                     * 设置<p>Run parameters.</p>
+                     * @param _workflowParams <p>Run parameters.</p>
                      * 
                      */
                     void SetWorkflowParams(const std::string& _workflowParams);
@@ -470,15 +471,15 @@ namespace TencentCloud
                     bool WorkflowParamsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow version ID</p>
-                     * @return WorkflowVersionId <p>Workflow version ID</p>
+                     * 获取<p>Workflow version ID.</p>
+                     * @return WorkflowVersionId <p>Workflow version ID.</p>
                      * 
                      */
                     std::string GetWorkflowVersionId() const;
 
                     /**
-                     * 设置<p>Workflow version ID</p>
-                     * @param _workflowVersionId <p>Workflow version ID</p>
+                     * 设置<p>Workflow version ID.</p>
+                     * @param _workflowVersionId <p>Workflow version ID.</p>
                      * 
                      */
                     void SetWorkflowVersionId(const std::string& _workflowVersionId);
@@ -491,15 +492,15 @@ namespace TencentCloud
                     bool WorkflowVersionIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether rerunning is supported for the current workflow</p>
-                     * @return SupportRerun <p>Whether rerunning is supported for the current workflow</p>
+                     * 获取<p>Indicates whether the current workflow supports rerun.</p>
+                     * @return SupportRerun <p>Indicates whether the current workflow supports rerun.</p>
                      * 
                      */
                     bool GetSupportRerun() const;
 
                     /**
-                     * 设置<p>Whether rerunning is supported for the current workflow</p>
-                     * @param _supportRerun <p>Whether rerunning is supported for the current workflow</p>
+                     * 设置<p>Indicates whether the current workflow supports rerun.</p>
+                     * @param _supportRerun <p>Indicates whether the current workflow supports rerun.</p>
                      * 
                      */
                     void SetSupportRerun(const bool& _supportRerun);
@@ -512,15 +513,15 @@ namespace TencentCloud
                     bool SupportRerunHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workflow run creation time. Unit: millisecond timestamp</p>
-                     * @return CreateTime <p>Workflow run creation time. Unit: millisecond timestamp</p>
+                     * 获取<p>Creation time of the workflow run, in milliseconds timestamp.</p>
+                     * @return CreateTime <p>Creation time of the workflow run, in milliseconds timestamp.</p>
                      * 
                      */
                     std::string GetCreateTime() const;
 
                     /**
-                     * 设置<p>Workflow run creation time. Unit: millisecond timestamp</p>
-                     * @param _createTime <p>Workflow run creation time. Unit: millisecond timestamp</p>
+                     * 设置<p>Creation time of the workflow run, in milliseconds timestamp.</p>
+                     * @param _createTime <p>Creation time of the workflow run, in milliseconds timestamp.</p>
                      * 
                      */
                     void SetCreateTime(const std::string& _createTime);
@@ -554,15 +555,15 @@ namespace TencentCloud
                     bool RerunTimesHasBeenSet() const;
 
                     /**
-                     * 获取<p>Task scope in operation, Task ID list</p>
-                     * @return SelectedTaskIds <p>Task scope in operation, Task ID list</p>
+                     * 获取<p>Task scope of the run, which is a list of task IDs.</p>
+                     * @return SelectedTaskIds <p>Task scope of the run, which is a list of task IDs.</p>
                      * 
                      */
                     std::vector<std::string> GetSelectedTaskIds() const;
 
                     /**
-                     * 设置<p>Task scope in operation, Task ID list</p>
-                     * @param _selectedTaskIds <p>Task scope in operation, Task ID list</p>
+                     * 设置<p>Task scope of the run, which is a list of task IDs.</p>
+                     * @param _selectedTaskIds <p>Task scope of the run, which is a list of task IDs.</p>
                      * 
                      */
                     void SetSelectedTaskIds(const std::vector<std::string>& _selectedTaskIds);
@@ -575,15 +576,15 @@ namespace TencentCloud
                     bool SelectedTaskIdsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Resource group information list.</p>
-                     * @return ResourceGroupInfoList <p>Resource group information list.</p>
+                     * 获取<p>List of resource group information.</p>
+                     * @return ResourceGroupInfoList <p>List of resource group information.</p>
                      * 
                      */
                     std::vector<ResourceGroupInfo> GetResourceGroupInfoList() const;
 
                     /**
-                     * 设置<p>Resource group information list.</p>
-                     * @param _resourceGroupInfoList <p>Resource group information list.</p>
+                     * 设置<p>List of resource group information.</p>
+                     * @param _resourceGroupInfoList <p>List of resource group information.</p>
                      * 
                      */
                     void SetResourceGroupInfoList(const std::vector<ResourceGroupInfo>& _resourceGroupInfoList);
@@ -617,15 +618,15 @@ namespace TencentCloud
                     bool LabelListHasBeenSet() const;
 
                     /**
-                     * 获取<p>Parent workflow running ID [unique to nested workflow triggers]</p>
-                     * @return ParentWorkflowRunId <p>Parent workflow running ID [unique to nested workflow triggers]</p>
+                     * 获取<p>Parent workflow run ID. This parameter is unique to runs triggered by nested workflows.</p>
+                     * @return ParentWorkflowRunId <p>Parent workflow run ID. This parameter is unique to runs triggered by nested workflows.</p>
                      * 
                      */
                     std::string GetParentWorkflowRunId() const;
 
                     /**
-                     * 设置<p>Parent workflow running ID [unique to nested workflow triggers]</p>
-                     * @param _parentWorkflowRunId <p>Parent workflow running ID [unique to nested workflow triggers]</p>
+                     * 设置<p>Parent workflow run ID. This parameter is unique to runs triggered by nested workflows.</p>
+                     * @param _parentWorkflowRunId <p>Parent workflow run ID. This parameter is unique to runs triggered by nested workflows.</p>
                      * 
                      */
                     void SetParentWorkflowRunId(const std::string& _parentWorkflowRunId);
@@ -638,15 +639,15 @@ namespace TencentCloud
                     bool ParentWorkflowRunIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Parent workflow task running ID [unique to nested workflow triggers]</p>
-                     * @return ParentWorkflowTaskRunId <p>Parent workflow task running ID [unique to nested workflow triggers]</p>
+                     * 获取<p>Parent workflow task run ID. This parameter is unique to runs triggered by nested workflows.</p>
+                     * @return ParentWorkflowTaskRunId <p>Parent workflow task run ID. This parameter is unique to runs triggered by nested workflows.</p>
                      * 
                      */
                     std::string GetParentWorkflowTaskRunId() const;
 
                     /**
-                     * 设置<p>Parent workflow task running ID [unique to nested workflow triggers]</p>
-                     * @param _parentWorkflowTaskRunId <p>Parent workflow task running ID [unique to nested workflow triggers]</p>
+                     * 设置<p>Parent workflow task run ID. This parameter is unique to runs triggered by nested workflows.</p>
+                     * @param _parentWorkflowTaskRunId <p>Parent workflow task run ID. This parameter is unique to runs triggered by nested workflows.</p>
                      * 
                      */
                     void SetParentWorkflowTaskRunId(const std::string& _parentWorkflowTaskRunId);
@@ -659,15 +660,15 @@ namespace TencentCloud
                     bool ParentWorkflowTaskRunIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Parent workflow task run name [exclusive to nested workflow triggers]</p>
-                     * @return ParentWorkflowTaskRunName <p>Parent workflow task run name [exclusive to nested workflow triggers]</p>
+                     * 获取<p>Parent workflow task run name. This parameter is unique to runs triggered by nested workflows.</p>
+                     * @return ParentWorkflowTaskRunName <p>Parent workflow task run name. This parameter is unique to runs triggered by nested workflows.</p>
                      * 
                      */
                     std::string GetParentWorkflowTaskRunName() const;
 
                     /**
-                     * 设置<p>Parent workflow task run name [exclusive to nested workflow triggers]</p>
-                     * @param _parentWorkflowTaskRunName <p>Parent workflow task run name [exclusive to nested workflow triggers]</p>
+                     * 设置<p>Parent workflow task run name. This parameter is unique to runs triggered by nested workflows.</p>
+                     * @param _parentWorkflowTaskRunName <p>Parent workflow task run name. This parameter is unique to runs triggered by nested workflows.</p>
                      * 
                      */
                     void SetParentWorkflowTaskRunName(const std::string& _parentWorkflowTaskRunName);
@@ -680,15 +681,15 @@ namespace TencentCloud
                     bool ParentWorkflowTaskRunNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
-                     * @return Permission <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
+                     * 获取<p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, which includes all operation permissions.<br>RUN: Run permission, which allows executing entities.<br>VIEW: View permission, which allows viewing entity content.</p>
+                     * @return Permission <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, which includes all operation permissions.<br>RUN: Run permission, which allows executing entities.<br>VIEW: View permission, which allows viewing entity content.</p>
                      * 
                      */
                     std::string GetPermission() const;
 
                     /**
-                     * 设置<p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
-                     * @param _permission <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
+                     * 设置<p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, which includes all operation permissions.<br>RUN: Run permission, which allows executing entities.<br>VIEW: View permission, which allows viewing entity content.</p>
+                     * @param _permission <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, which includes all operation permissions.<br>RUN: Run permission, which allows executing entities.<br>VIEW: View permission, which allows viewing entity content.</p>
                      * 
                      */
                     void SetPermission(const std::string& _permission);
@@ -701,15 +702,15 @@ namespace TencentCloud
                     bool PermissionHasBeenSet() const;
 
                     /**
-                     * 获取<p>Parameters filled in by the user during advanced execution of the workflow</p>
-                     * @return AdvancedParameters <p>Parameters filled in by the user during advanced execution of the workflow</p>
+                     * 获取<p>Parameters entered by the user during advanced workflow runtime.</p>
+                     * @return AdvancedParameters <p>Parameters entered by the user during advanced workflow runtime.</p>
                      * 
                      */
                     std::vector<AdvancedParameter> GetAdvancedParameters() const;
 
                     /**
-                     * 设置<p>Parameters filled in by the user during advanced execution of the workflow</p>
-                     * @param _advancedParameters <p>Parameters filled in by the user during advanced execution of the workflow</p>
+                     * 设置<p>Parameters entered by the user during advanced workflow runtime.</p>
+                     * @param _advancedParameters <p>Parameters entered by the user during advanced workflow runtime.</p>
                      * 
                      */
                     void SetAdvancedParameters(const std::vector<AdvancedParameter>& _advancedParameters);
@@ -722,15 +723,15 @@ namespace TencentCloud
                     bool AdvancedParametersHasBeenSet() const;
 
                     /**
-                     * 获取<p>Scheduled dispatch time</p><p>Parameter format: timestamp in milliseconds (UTC)</p>
-                     * @return ScheduledTime <p>Scheduled dispatch time</p><p>Parameter format: timestamp in milliseconds (UTC)</p>
+                     * 获取<p>Scheduled time.</p><p>Parameter format: Millisecond timestamp (UTC).</p>
+                     * @return ScheduledTime <p>Scheduled time.</p><p>Parameter format: Millisecond timestamp (UTC).</p>
                      * 
                      */
                     std::string GetScheduledTime() const;
 
                     /**
-                     * 设置<p>Scheduled dispatch time</p><p>Parameter format: timestamp in milliseconds (UTC)</p>
-                     * @param _scheduledTime <p>Scheduled dispatch time</p><p>Parameter format: timestamp in milliseconds (UTC)</p>
+                     * 设置<p>Scheduled time.</p><p>Parameter format: Millisecond timestamp (UTC).</p>
+                     * @param _scheduledTime <p>Scheduled time.</p><p>Parameter format: Millisecond timestamp (UTC).</p>
                      * 
                      */
                     void SetScheduledTime(const std::string& _scheduledTime);
@@ -742,10 +743,31 @@ namespace TencentCloud
                      */
                     bool ScheduledTimeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Configuration of the file arrival method for workflow scheduling.</p>
+                     * @return FileArrivalConfig <p>Configuration of the file arrival method for workflow scheduling.</p>
+                     * 
+                     */
+                    FileArrivalConfig GetFileArrivalConfig() const;
+
+                    /**
+                     * 设置<p>Configuration of the file arrival method for workflow scheduling.</p>
+                     * @param _fileArrivalConfig <p>Configuration of the file arrival method for workflow scheduling.</p>
+                     * 
+                     */
+                    void SetFileArrivalConfig(const FileArrivalConfig& _fileArrivalConfig);
+
+                    /**
+                     * 判断参数 FileArrivalConfig 是否已赋值
+                     * @return FileArrivalConfig 是否已赋值
+                     * 
+                     */
+                    bool FileArrivalConfigHasBeenSet() const;
+
                 private:
 
                     /**
-                     * <p>Root account ID</p>
+                     * <p>Main account ID</p>
                      */
                     std::string m_appId;
                     bool m_appIdHasBeenSet;
@@ -763,7 +785,7 @@ namespace TencentCloud
                     bool m_workflowIdHasBeenSet;
 
                     /**
-                     * <p>Workflow running ID</p>
+                     * <p>Workflow run ID</p>
                      */
                     std::string m_workflowRunId;
                     bool m_workflowRunIdHasBeenSet;
@@ -775,109 +797,109 @@ namespace TencentCloud
                     bool m_workspaceIdHasBeenSet;
 
                     /**
-                     * <p>Trigger mode: Scheduler, ManualTrigger, Event (for reference, see SchedulerTriggerType)</p>
+                     * <p>Trigger mode. Valid values: Scheduler, ManualTrigger, and Event (see SchedulerTriggerType).</p>
                      */
                     std::string m_triggerType;
                     bool m_triggerTypeHasBeenSet;
 
                     /**
-                     * <p>Start time in milliseconds.</p>
+                     * <p>Run start time, in milliseconds timestamp.</p>
                      */
                     std::string m_runStartTime;
                     bool m_runStartTimeHasBeenSet;
 
                     /**
-                     * <p>Start time of the pending state, unit: timestamp in milliseconds</p>
+                     * <p>Start time of the pending state, in milliseconds timestamp.</p>
                      */
                     std::string m_pendingStartTime;
                     bool m_pendingStartTimeHasBeenSet;
 
                     /**
-                     * <p>queue status start time, unit: timestamp in milliseconds</p>
+                     * <p>Start time of the queue state, in milliseconds timestamp.</p>
                      */
                     std::string m_queueStartTime;
                     bool m_queueStartTimeHasBeenSet;
 
                     /**
-                     * <p>Running end time, unit: timestamp in milliseconds</p>
+                     * <p>Run end time, in milliseconds timestamp.</p>
                      */
                     std::string m_runEndTime;
                     bool m_runEndTimeHasBeenSet;
 
                     /**
-                     * <p>End time. It has a value when running enters the end state. Unit: timestamp in milliseconds</p>
+                     * <p>Time when the run enters the final state, in milliseconds timestamp.</p>
                      */
                     std::string m_endTime;
                     bool m_endTimeHasBeenSet;
 
                     /**
-                     * <p>Running time, unit: seconds</p>
+                     * <p>Run duration, in seconds.</p>
                      */
                     std::string m_runCostTime;
                     bool m_runCostTimeHasBeenSet;
 
                     /**
-                     * <p>Concurrency queue time, in seconds</p>
+                     * <p>Time spent in concurrent queue, in seconds.</p>
                      */
                     std::string m_queueCostTime;
                     bool m_queueCostTimeHasBeenSet;
 
                     /**
-                     * <p>Time spent waiting for resources, in seconds</p>
+                     * <p>Time spent waiting for resources, in seconds.</p>
                      */
                     std::string m_pendingCostTime;
                     bool m_pendingCostTimeHasBeenSet;
 
                     /**
-                     * <p>RUNNING state. CREATE("initialization"), QUEUED("Waiting"), PENDING("preparing"), RUNNING("RUNNING"), SKIPPED("skip RUNNING"), SUCCESS("successful"), FAILED("failure"), TERMINATING("TERMINATING"), TERMINATED("termination"), CANCELLED("manual termination"), etc.</p>
+                     * <p>Run status. Valid values: CREATE (&quot;Initializing&quot;), QUEUED (&quot;Queued&quot;), PENDING (&quot;Pending&quot;), RUNNING (&quot;Running&quot;), SKIPPED (&quot;Skipped&quot;), SUCCESS (&quot;Succeeded&quot;), FAILED (&quot;Failed&quot;), TERMINATING (&quot;Terminating&quot;), TERMINATED (&quot;Terminated&quot;), and CANCELLED (&quot;Manually canceled&quot;).</p>
                      */
                     std::string m_runState;
                     bool m_runStateHasBeenSet;
 
                     /**
-                     * <p>Computational resource (resource group ID set of the task)</p>
+                     * <p>Compute resources (set of resource group IDs for the task).</p>
                      */
                     std::vector<std::string> m_resourceGroupIds;
                     bool m_resourceGroupIdsHasBeenSet;
 
                     /**
-                     * <p>Running user UIN</p>
+                     * <p>UIN of the user who runs the task.</p>
                      */
                     std::string m_runUserUin;
                     bool m_runUserUinHasBeenSet;
 
                     /**
-                     * <p>Username for operation</p>
+                     * <p>Name of the user who runs the task.</p>
                      */
                     std::string m_runUserName;
                     bool m_runUserNameHasBeenSet;
 
                     /**
-                     * <p>Error code</p>
+                     * <p>Error code.</p>
                      */
                     std::string m_errorCodeString;
                     bool m_errorCodeStringHasBeenSet;
 
                     /**
-                     * <p>Running parameter</p>
+                     * <p>Run parameters.</p>
                      */
                     std::string m_workflowParams;
                     bool m_workflowParamsHasBeenSet;
 
                     /**
-                     * <p>Workflow version ID</p>
+                     * <p>Workflow version ID.</p>
                      */
                     std::string m_workflowVersionId;
                     bool m_workflowVersionIdHasBeenSet;
 
                     /**
-                     * <p>Whether rerunning is supported for the current workflow</p>
+                     * <p>Indicates whether the current workflow supports rerun.</p>
                      */
                     bool m_supportRerun;
                     bool m_supportRerunHasBeenSet;
 
                     /**
-                     * <p>Workflow run creation time. Unit: millisecond timestamp</p>
+                     * <p>Creation time of the workflow run, in milliseconds timestamp.</p>
                      */
                     std::string m_createTime;
                     bool m_createTimeHasBeenSet;
@@ -889,13 +911,13 @@ namespace TencentCloud
                     bool m_rerunTimesHasBeenSet;
 
                     /**
-                     * <p>Task scope in operation, Task ID list</p>
+                     * <p>Task scope of the run, which is a list of task IDs.</p>
                      */
                     std::vector<std::string> m_selectedTaskIds;
                     bool m_selectedTaskIdsHasBeenSet;
 
                     /**
-                     * <p>Resource group information list.</p>
+                     * <p>List of resource group information.</p>
                      */
                     std::vector<ResourceGroupInfo> m_resourceGroupInfoList;
                     bool m_resourceGroupInfoListHasBeenSet;
@@ -907,40 +929,46 @@ namespace TencentCloud
                     bool m_labelListHasBeenSet;
 
                     /**
-                     * <p>Parent workflow running ID [unique to nested workflow triggers]</p>
+                     * <p>Parent workflow run ID. This parameter is unique to runs triggered by nested workflows.</p>
                      */
                     std::string m_parentWorkflowRunId;
                     bool m_parentWorkflowRunIdHasBeenSet;
 
                     /**
-                     * <p>Parent workflow task running ID [unique to nested workflow triggers]</p>
+                     * <p>Parent workflow task run ID. This parameter is unique to runs triggered by nested workflows.</p>
                      */
                     std::string m_parentWorkflowTaskRunId;
                     bool m_parentWorkflowTaskRunIdHasBeenSet;
 
                     /**
-                     * <p>Parent workflow task run name [exclusive to nested workflow triggers]</p>
+                     * <p>Parent workflow task run name. This parameter is unique to runs triggered by nested workflows.</p>
                      */
                     std::string m_parentWorkflowTaskRunName;
                     bool m_parentWorkflowTaskRunNameHasBeenSet;
 
                     /**
-                     * <p>Authorization permission type<br>PERMISSION_TYPE_UNSPECIFIED: unspecified permission<br>MANAGE: management permission, including all operation permissions<br>RUN: execution permission, executable entity<br>VIEW: view permission, viewable entity content</p>
+                     * <p>Authorization permission type.<br>PERMISSION_TYPE_UNSPECIFIED: Unspecified permission.<br>MANAGE: Management permission, which includes all operation permissions.<br>RUN: Run permission, which allows executing entities.<br>VIEW: View permission, which allows viewing entity content.</p>
                      */
                     std::string m_permission;
                     bool m_permissionHasBeenSet;
 
                     /**
-                     * <p>Parameters filled in by the user during advanced execution of the workflow</p>
+                     * <p>Parameters entered by the user during advanced workflow runtime.</p>
                      */
                     std::vector<AdvancedParameter> m_advancedParameters;
                     bool m_advancedParametersHasBeenSet;
 
                     /**
-                     * <p>Scheduled dispatch time</p><p>Parameter format: timestamp in milliseconds (UTC)</p>
+                     * <p>Scheduled time.</p><p>Parameter format: Millisecond timestamp (UTC).</p>
                      */
                     std::string m_scheduledTime;
                     bool m_scheduledTimeHasBeenSet;
+
+                    /**
+                     * <p>Configuration of the file arrival method for workflow scheduling.</p>
+                     */
+                    FileArrivalConfig m_fileArrivalConfig;
+                    bool m_fileArrivalConfigHasBeenSet;
 
                 };
             }

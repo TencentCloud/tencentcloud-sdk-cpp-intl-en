@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Model invocation details
+                * Model call details
                 */
                 class ModelUsageDetail : public AbstractModel
                 {
@@ -48,15 +48,57 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Invocation type, originating from billing scene_billing (corresponding to filter.call_type)</p>
-                     * @return CallType <p>Invocation type, originating from billing scene_billing (corresponding to filter.call_type)</p>
+                     * 获取<p>API Key alias or masked value; returning the plaintext key is prohibited</p>
+                     * @return ApiKeyDisplay <p>API Key alias or masked value; returning the plaintext key is prohibited</p>
+                     * 
+                     */
+                    std::string GetApiKeyDisplay() const;
+
+                    /**
+                     * 设置<p>API Key alias or masked value; returning the plaintext key is prohibited</p>
+                     * @param _apiKeyDisplay <p>API Key alias or masked value; returning the plaintext key is prohibited</p>
+                     * 
+                     */
+                    void SetApiKeyDisplay(const std::string& _apiKeyDisplay);
+
+                    /**
+                     * 判断参数 ApiKeyDisplay 是否已赋值
+                     * @return ApiKeyDisplay 是否已赋值
+                     * 
+                     */
+                    bool ApiKeyDisplayHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Billing mode; Can be unspecified for non-model APIs or historical data; Postpaid billing does not generate PU</p>
+                     * @return BillingType <p>Billing mode; Can be unspecified for non-model APIs or historical data; Postpaid billing does not generate PU</p>
+                     * 
+                     */
+                    int64_t GetBillingType() const;
+
+                    /**
+                     * 设置<p>Billing mode; Can be unspecified for non-model APIs or historical data; Postpaid billing does not generate PU</p>
+                     * @param _billingType <p>Billing mode; Can be unspecified for non-model APIs or historical data; Postpaid billing does not generate PU</p>
+                     * 
+                     */
+                    void SetBillingType(const int64_t& _billingType);
+
+                    /**
+                     * 判断参数 BillingType 是否已赋值
+                     * @return BillingType 是否已赋值
+                     * 
+                     */
+                    bool BillingTypeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Call type, sourced from billing scene_billing (corresponding to filter.call_type)</p>
+                     * @return CallType <p>Call type, sourced from billing scene_billing (corresponding to filter.call_type)</p>
                      * 
                      */
                     std::string GetCallType() const;
 
                     /**
-                     * 设置<p>Invocation type, originating from billing scene_billing (corresponding to filter.call_type)</p>
-                     * @param _callType <p>Invocation type, originating from billing scene_billing (corresponding to filter.call_type)</p>
+                     * 设置<p>Call type, sourced from billing scene_billing (corresponding to filter.call_type)</p>
+                     * @param _callType <p>Call type, sourced from billing scene_billing (corresponding to filter.call_type)</p>
                      * 
                      */
                     void SetCallType(const std::string& _callType);
@@ -69,15 +111,36 @@ namespace TencentCloud
                     bool CallTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether it is the default knowledge base. It is only meaningful for the business where ResourceType=5 (knowledge base capacity)</p>
-                     * @return IsDefaultKB <p>Whether it is the default knowledge base. It is only meaningful for the business where ResourceType=5 (knowledge base capacity)</p>
+                     * 获取<p>PU consumed by this call</p>
+                     * @return ConsumptionPU <p>PU consumed by this call</p>
+                     * 
+                     */
+                    double GetConsumptionPU() const;
+
+                    /**
+                     * 设置<p>PU consumed by this call</p>
+                     * @param _consumptionPU <p>PU consumed by this call</p>
+                     * 
+                     */
+                    void SetConsumptionPU(const double& _consumptionPU);
+
+                    /**
+                     * 判断参数 ConsumptionPU 是否已赋值
+                     * @return ConsumptionPU 是否已赋值
+                     * 
+                     */
+                    bool ConsumptionPUHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Whether it is the default knowledge base. This is meaningful only when ResourceType=5 (knowledge base capacity)</p>
+                     * @return IsDefaultKB <p>Whether it is the default knowledge base. This is meaningful only when ResourceType=5 (knowledge base capacity)</p>
                      * 
                      */
                     bool GetIsDefaultKB() const;
 
                     /**
-                     * 设置<p>Whether it is the default knowledge base. It is only meaningful for the business where ResourceType=5 (knowledge base capacity)</p>
-                     * @param _isDefaultKB <p>Whether it is the default knowledge base. It is only meaningful for the business where ResourceType=5 (knowledge base capacity)</p>
+                     * 设置<p>Whether it is the default knowledge base. This is meaningful only when ResourceType=5 (knowledge base capacity)</p>
+                     * @param _isDefaultKB <p>Whether it is the default knowledge base. This is meaningful only when ResourceType=5 (knowledge base capacity)</p>
                      * 
                      */
                     void SetIsDefaultKB(const bool& _isDefaultKB);
@@ -111,15 +174,15 @@ namespace TencentCloud
                     bool ModelNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of consumption measurements for a single call in the MODEL field (authoritative field): lists each measurement type by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_* /cache_*), and being empty indicates total_tokens; unit=PAGE_COUNT refers to the number of pages consumed by the model</p>
-                     * @return ResourceConsumptionList <p>List of consumption measurements for a single call in the MODEL field (authoritative field): lists each measurement type by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_* /cache_*), and being empty indicates total_tokens; unit=PAGE_COUNT refers to the number of pages consumed by the model</p>
+                     * 获取<p>Consumption metering list for a single call in the MODEL domain (authoritative field): Lists each metering category by unit + label. When unit=TOKEN, label distinguishes token subcategories (input, output, avg, cache), and an empty label indicates total_tokens; unit=PAGE_COUNT indicates the number of pages consumed by the model</p>
+                     * @return ResourceConsumptionList <p>Consumption metering list for a single call in the MODEL domain (authoritative field): Lists each metering category by unit + label. When unit=TOKEN, label distinguishes token subcategories (input, output, avg, cache), and an empty label indicates total_tokens; unit=PAGE_COUNT indicates the number of pages consumed by the model</p>
                      * 
                      */
                     std::vector<ResourceConsumption> GetResourceConsumptionList() const;
 
                     /**
-                     * 设置<p>List of consumption measurements for a single call in the MODEL field (authoritative field): lists each measurement type by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_* /cache_*), and being empty indicates total_tokens; unit=PAGE_COUNT refers to the number of pages consumed by the model</p>
-                     * @param _resourceConsumptionList <p>List of consumption measurements for a single call in the MODEL field (authoritative field): lists each measurement type by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_* /cache_*), and being empty indicates total_tokens; unit=PAGE_COUNT refers to the number of pages consumed by the model</p>
+                     * 设置<p>Consumption metering list for a single call in the MODEL domain (authoritative field): Lists each metering category by unit + label. When unit=TOKEN, label distinguishes token subcategories (input, output, avg, cache), and an empty label indicates total_tokens; unit=PAGE_COUNT indicates the number of pages consumed by the model</p>
+                     * @param _resourceConsumptionList <p>Consumption metering list for a single call in the MODEL domain (authoritative field): Lists each metering category by unit + label. When unit=TOKEN, label distinguishes token subcategories (input, output, avg, cache), and an empty label indicates total_tokens; unit=PAGE_COUNT indicates the number of pages consumed by the model</p>
                      * 
                      */
                     void SetResourceConsumptionList(const std::vector<ResourceConsumption>& _resourceConsumptionList);
@@ -131,37 +194,34 @@ namespace TencentCloud
                      */
                     bool ResourceConsumptionListHasBeenSet() const;
 
-                    /**
-                     * 获取<p>PU consumption of this call</p>
-                     * @return ConsumptionPU <p>PU consumption of this call</p>
-                     * 
-                     */
-                    double GetConsumptionPU() const;
-
-                    /**
-                     * 设置<p>PU consumption of this call</p>
-                     * @param _consumptionPU <p>PU consumption of this call</p>
-                     * 
-                     */
-                    void SetConsumptionPU(const double& _consumptionPU);
-
-                    /**
-                     * 判断参数 ConsumptionPU 是否已赋值
-                     * @return ConsumptionPU 是否已赋值
-                     * 
-                     */
-                    bool ConsumptionPUHasBeenSet() const;
-
                 private:
 
                     /**
-                     * <p>Invocation type, originating from billing scene_billing (corresponding to filter.call_type)</p>
+                     * <p>API Key alias or masked value; returning the plaintext key is prohibited</p>
+                     */
+                    std::string m_apiKeyDisplay;
+                    bool m_apiKeyDisplayHasBeenSet;
+
+                    /**
+                     * <p>Billing mode; Can be unspecified for non-model APIs or historical data; Postpaid billing does not generate PU</p>
+                     */
+                    int64_t m_billingType;
+                    bool m_billingTypeHasBeenSet;
+
+                    /**
+                     * <p>Call type, sourced from billing scene_billing (corresponding to filter.call_type)</p>
                      */
                     std::string m_callType;
                     bool m_callTypeHasBeenSet;
 
                     /**
-                     * <p>Whether it is the default knowledge base. It is only meaningful for the business where ResourceType=5 (knowledge base capacity)</p>
+                     * <p>PU consumed by this call</p>
+                     */
+                    double m_consumptionPU;
+                    bool m_consumptionPUHasBeenSet;
+
+                    /**
+                     * <p>Whether it is the default knowledge base. This is meaningful only when ResourceType=5 (knowledge base capacity)</p>
                      */
                     bool m_isDefaultKB;
                     bool m_isDefaultKBHasBeenSet;
@@ -173,16 +233,10 @@ namespace TencentCloud
                     bool m_modelNameHasBeenSet;
 
                     /**
-                     * <p>List of consumption measurements for a single call in the MODEL field (authoritative field): lists each measurement type by unit + label. When unit=TOKEN, label is case-sensitive for Token subcategories (input/output/avg_* /cache_*), and being empty indicates total_tokens; unit=PAGE_COUNT refers to the number of pages consumed by the model</p>
+                     * <p>Consumption metering list for a single call in the MODEL domain (authoritative field): Lists each metering category by unit + label. When unit=TOKEN, label distinguishes token subcategories (input, output, avg, cache), and an empty label indicates total_tokens; unit=PAGE_COUNT indicates the number of pages consumed by the model</p>
                      */
                     std::vector<ResourceConsumption> m_resourceConsumptionList;
                     bool m_resourceConsumptionListHasBeenSet;
-
-                    /**
-                     * <p>PU consumption of this call</p>
-                     */
-                    double m_consumptionPU;
-                    bool m_consumptionPUHasBeenSet;
 
                 };
             }

@@ -21,6 +21,7 @@
 #include <vector>
 #include <map>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/databuddy/v20260715/model/CatalogAutoCollectConfig.h>
 
 
 namespace TencentCloud
@@ -64,15 +65,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取catalog type. Available values: TABLE, MODEL, VOLUME
-                     * @return Type catalog type. Available values: TABLE, MODEL, VOLUME
+                     * 获取catalog type. Valid values: TABLE, MODEL, and VOLUME.
+                     * @return Type catalog type. Valid values: TABLE, MODEL, and VOLUME.
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置catalog type. Available values: TABLE, MODEL, VOLUME
-                     * @param _type catalog type. Available values: TABLE, MODEL, VOLUME
+                     * 设置catalog type. Valid values: TABLE, MODEL, and VOLUME.
+                     * @param _type catalog type. Valid values: TABLE, MODEL, and VOLUME.
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -85,15 +86,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取Workspace unique id
-                     * @return WorkspaceId Workspace unique id
+                     * 获取Unique workspace id.
+                     * @return WorkspaceId Unique workspace id.
                      * 
                      */
                     std::string GetWorkspaceId() const;
 
                     /**
-                     * 设置Workspace unique id
-                     * @param _workspaceId Workspace unique id
+                     * 设置Unique workspace id.
+                     * @param _workspaceId Unique workspace id.
                      * 
                      */
                     void SetWorkspaceId(const std::string& _workspaceId);
@@ -106,15 +107,15 @@ namespace TencentCloud
                     bool WorkspaceIdHasBeenSet() const;
 
                     /**
-                     * 获取Description
-                     * @return Comment Description
+                     * 获取Description.
+                     * @return Comment Description.
                      * 
                      */
                     std::string GetComment() const;
 
                     /**
-                     * 设置Description
-                     * @param _comment Description
+                     * 设置Description.
+                     * @param _comment Description.
                      * 
                      */
                     void SetComment(const std::string& _comment);
@@ -127,15 +128,15 @@ namespace TencentCloud
                     bool CommentHasBeenSet() const;
 
                     /**
-                     * 获取ID of the connection
-                     * @return ConnectionId ID of the connection
+                     * 获取connection ID.
+                     * @return ConnectionId connection ID.
                      * 
                      */
                     std::string GetConnectionId() const;
 
                     /**
-                     * 设置ID of the connection
-                     * @param _connectionId ID of the connection
+                     * 设置connection ID.
+                     * @param _connectionId connection ID.
                      * 
                      */
                     void SetConnectionId(const std::string& _connectionId);
@@ -148,15 +149,15 @@ namespace TencentCloud
                     bool ConnectionIdHasBeenSet() const;
 
                     /**
-                     * 获取Data catalog source. Option (additional field in the fusion edition). For values, see CatalogSourceEnum: METALAKE (pro edition) / CONNECTION (analytics edition). If not specified, it is handled as METALAKE by default.
-                     * @return CatalogSource Data catalog source. Option (additional field in the fusion edition). For values, see CatalogSourceEnum: METALAKE (pro edition) / CONNECTION (analytics edition). If not specified, it is handled as METALAKE by default.
+                     * 获取Data catalog source. This parameter is optional (a new field in the integrated version). Valid values refer to CatalogSourceEnum: METALAKE (professional edition)/CONNECTION (analysis edition). If this parameter is not specified, METALAKE is used by default.
+                     * @return CatalogSource Data catalog source. This parameter is optional (a new field in the integrated version). Valid values refer to CatalogSourceEnum: METALAKE (professional edition)/CONNECTION (analysis edition). If this parameter is not specified, METALAKE is used by default.
                      * 
                      */
                     std::string GetCatalogSource() const;
 
                     /**
-                     * 设置Data catalog source. Option (additional field in the fusion edition). For values, see CatalogSourceEnum: METALAKE (pro edition) / CONNECTION (analytics edition). If not specified, it is handled as METALAKE by default.
-                     * @param _catalogSource Data catalog source. Option (additional field in the fusion edition). For values, see CatalogSourceEnum: METALAKE (pro edition) / CONNECTION (analytics edition). If not specified, it is handled as METALAKE by default.
+                     * 设置Data catalog source. This parameter is optional (a new field in the integrated version). Valid values refer to CatalogSourceEnum: METALAKE (professional edition)/CONNECTION (analysis edition). If this parameter is not specified, METALAKE is used by default.
+                     * @param _catalogSource Data catalog source. This parameter is optional (a new field in the integrated version). Valid values refer to CatalogSourceEnum: METALAKE (professional edition)/CONNECTION (analysis edition). If this parameter is not specified, METALAKE is used by default.
                      * 
                      */
                     void SetCatalogSource(const std::string& _catalogSource);
@@ -169,15 +170,15 @@ namespace TencentCloud
                     bool CatalogSourceHasBeenSet() const;
 
                     /**
-                     * 获取Catalog name or database name on the connection side. Required for three-segment data sources, not required for two-segment data sources such as MySQL. For three-segment data sources with MySQL kernels such as Doris, StarRocks, and TChouse-D, fill in the external catalog name. For three-segment data sources with PG kernels such as PostgreSQL, Tencent PG, GaussDB, and Hologres, fill in the databaseName. Not required for two-segment data sources such as MySQL.
-                     * @return ConnectionCatalogName Catalog name or database name on the connection side. Required for three-segment data sources, not required for two-segment data sources such as MySQL. For three-segment data sources with MySQL kernels such as Doris, StarRocks, and TChouse-D, fill in the external catalog name. For three-segment data sources with PG kernels such as PostgreSQL, Tencent PG, GaussDB, and Hologres, fill in the databaseName. Not required for two-segment data sources such as MySQL.
+                     * 获取Name of the data catalog or database on the connection side. This parameter is required for three-part data sources and optional for two-part data sources (such as MySQL). For three-part data sources with MySQL kernel (such as Doris/StarRocks/TChouse-D), enter the external catalog name. For three-part data sources with PG kernel (such as PostgreSQL/Tencent PG/GaussDB/Hologres), enter the databaseName. For two-part data sources such as MySQL, leave this parameter empty.
+                     * @return ConnectionCatalogName Name of the data catalog or database on the connection side. This parameter is required for three-part data sources and optional for two-part data sources (such as MySQL). For three-part data sources with MySQL kernel (such as Doris/StarRocks/TChouse-D), enter the external catalog name. For three-part data sources with PG kernel (such as PostgreSQL/Tencent PG/GaussDB/Hologres), enter the databaseName. For two-part data sources such as MySQL, leave this parameter empty.
                      * 
                      */
                     std::string GetConnectionCatalogName() const;
 
                     /**
-                     * 设置Catalog name or database name on the connection side. Required for three-segment data sources, not required for two-segment data sources such as MySQL. For three-segment data sources with MySQL kernels such as Doris, StarRocks, and TChouse-D, fill in the external catalog name. For three-segment data sources with PG kernels such as PostgreSQL, Tencent PG, GaussDB, and Hologres, fill in the databaseName. Not required for two-segment data sources such as MySQL.
-                     * @param _connectionCatalogName Catalog name or database name on the connection side. Required for three-segment data sources, not required for two-segment data sources such as MySQL. For three-segment data sources with MySQL kernels such as Doris, StarRocks, and TChouse-D, fill in the external catalog name. For three-segment data sources with PG kernels such as PostgreSQL, Tencent PG, GaussDB, and Hologres, fill in the databaseName. Not required for two-segment data sources such as MySQL.
+                     * 设置Name of the data catalog or database on the connection side. This parameter is required for three-part data sources and optional for two-part data sources (such as MySQL). For three-part data sources with MySQL kernel (such as Doris/StarRocks/TChouse-D), enter the external catalog name. For three-part data sources with PG kernel (such as PostgreSQL/Tencent PG/GaussDB/Hologres), enter the databaseName. For two-part data sources such as MySQL, leave this parameter empty.
+                     * @param _connectionCatalogName Name of the data catalog or database on the connection side. This parameter is required for three-part data sources and optional for two-part data sources (such as MySQL). For three-part data sources with MySQL kernel (such as Doris/StarRocks/TChouse-D), enter the external catalog name. For three-part data sources with PG kernel (such as PostgreSQL/Tencent PG/GaussDB/Hologres), enter the databaseName. For two-part data sources such as MySQL, leave this parameter empty.
                      * 
                      */
                     void SetConnectionCatalogName(const std::string& _connectionCatalogName);
@@ -189,6 +190,27 @@ namespace TencentCloud
                      */
                     bool ConnectionCatalogNameHasBeenSet() const;
 
+                    /**
+                     * 获取Automatic metadata collection configuration. This parameter is optional. It applies only to the original API for creating a CONNECTION direct-connect catalog and does not participate in the catalog creation logic. The behavior is determined by the presence of the outer message: If not specified, the previous behavior is retained, and only the catalog is created without creating a collection task. If specified and the configuration is valid, a collection task is created after the catalog is created successfully, and the task runs once immediately. Explicitly passing {} is an invalid configuration, but it does not block catalog creation or roll back the catalog. The catalog is retained and no collection task is created. Automatic collection results do not extend CreateCatalogRsp; the response still returns only CatalogId.
+                     * @return AutoCollectConfig Automatic metadata collection configuration. This parameter is optional. It applies only to the original API for creating a CONNECTION direct-connect catalog and does not participate in the catalog creation logic. The behavior is determined by the presence of the outer message: If not specified, the previous behavior is retained, and only the catalog is created without creating a collection task. If specified and the configuration is valid, a collection task is created after the catalog is created successfully, and the task runs once immediately. Explicitly passing {} is an invalid configuration, but it does not block catalog creation or roll back the catalog. The catalog is retained and no collection task is created. Automatic collection results do not extend CreateCatalogRsp; the response still returns only CatalogId.
+                     * 
+                     */
+                    CatalogAutoCollectConfig GetAutoCollectConfig() const;
+
+                    /**
+                     * 设置Automatic metadata collection configuration. This parameter is optional. It applies only to the original API for creating a CONNECTION direct-connect catalog and does not participate in the catalog creation logic. The behavior is determined by the presence of the outer message: If not specified, the previous behavior is retained, and only the catalog is created without creating a collection task. If specified and the configuration is valid, a collection task is created after the catalog is created successfully, and the task runs once immediately. Explicitly passing {} is an invalid configuration, but it does not block catalog creation or roll back the catalog. The catalog is retained and no collection task is created. Automatic collection results do not extend CreateCatalogRsp; the response still returns only CatalogId.
+                     * @param _autoCollectConfig Automatic metadata collection configuration. This parameter is optional. It applies only to the original API for creating a CONNECTION direct-connect catalog and does not participate in the catalog creation logic. The behavior is determined by the presence of the outer message: If not specified, the previous behavior is retained, and only the catalog is created without creating a collection task. If specified and the configuration is valid, a collection task is created after the catalog is created successfully, and the task runs once immediately. Explicitly passing {} is an invalid configuration, but it does not block catalog creation or roll back the catalog. The catalog is retained and no collection task is created. Automatic collection results do not extend CreateCatalogRsp; the response still returns only CatalogId.
+                     * 
+                     */
+                    void SetAutoCollectConfig(const CatalogAutoCollectConfig& _autoCollectConfig);
+
+                    /**
+                     * 判断参数 AutoCollectConfig 是否已赋值
+                     * @return AutoCollectConfig 是否已赋值
+                     * 
+                     */
+                    bool AutoCollectConfigHasBeenSet() const;
+
                 private:
 
                     /**
@@ -198,40 +220,46 @@ namespace TencentCloud
                     bool m_nameHasBeenSet;
 
                     /**
-                     * catalog type. Available values: TABLE, MODEL, VOLUME
+                     * catalog type. Valid values: TABLE, MODEL, and VOLUME.
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * Workspace unique id
+                     * Unique workspace id.
                      */
                     std::string m_workspaceId;
                     bool m_workspaceIdHasBeenSet;
 
                     /**
-                     * Description
+                     * Description.
                      */
                     std::string m_comment;
                     bool m_commentHasBeenSet;
 
                     /**
-                     * ID of the connection
+                     * connection ID.
                      */
                     std::string m_connectionId;
                     bool m_connectionIdHasBeenSet;
 
                     /**
-                     * Data catalog source. Option (additional field in the fusion edition). For values, see CatalogSourceEnum: METALAKE (pro edition) / CONNECTION (analytics edition). If not specified, it is handled as METALAKE by default.
+                     * Data catalog source. This parameter is optional (a new field in the integrated version). Valid values refer to CatalogSourceEnum: METALAKE (professional edition)/CONNECTION (analysis edition). If this parameter is not specified, METALAKE is used by default.
                      */
                     std::string m_catalogSource;
                     bool m_catalogSourceHasBeenSet;
 
                     /**
-                     * Catalog name or database name on the connection side. Required for three-segment data sources, not required for two-segment data sources such as MySQL. For three-segment data sources with MySQL kernels such as Doris, StarRocks, and TChouse-D, fill in the external catalog name. For three-segment data sources with PG kernels such as PostgreSQL, Tencent PG, GaussDB, and Hologres, fill in the databaseName. Not required for two-segment data sources such as MySQL.
+                     * Name of the data catalog or database on the connection side. This parameter is required for three-part data sources and optional for two-part data sources (such as MySQL). For three-part data sources with MySQL kernel (such as Doris/StarRocks/TChouse-D), enter the external catalog name. For three-part data sources with PG kernel (such as PostgreSQL/Tencent PG/GaussDB/Hologres), enter the databaseName. For two-part data sources such as MySQL, leave this parameter empty.
                      */
                     std::string m_connectionCatalogName;
                     bool m_connectionCatalogNameHasBeenSet;
+
+                    /**
+                     * Automatic metadata collection configuration. This parameter is optional. It applies only to the original API for creating a CONNECTION direct-connect catalog and does not participate in the catalog creation logic. The behavior is determined by the presence of the outer message: If not specified, the previous behavior is retained, and only the catalog is created without creating a collection task. If specified and the configuration is valid, a collection task is created after the catalog is created successfully, and the task runs once immediately. Explicitly passing {} is an invalid configuration, but it does not block catalog creation or roll back the catalog. The catalog is retained and no collection task is created. Automatic collection results do not extend CreateCatalogRsp; the response still returns only CatalogId.
+                     */
+                    CatalogAutoCollectConfig m_autoCollectConfig;
+                    bool m_autoCollectConfigHasBeenSet;
 
                 };
             }

@@ -24,6 +24,7 @@ set(cdb_public_header_model
   include/tencentcloud/cdb/v20170320/model/CdbZoneSellConf.h
   include/tencentcloud/cdb/v20170320/model/CreateDBImportJobRequest.h
   include/tencentcloud/cdb/v20170320/model/DescribeDatabasesRequest.h
+  include/tencentcloud/cdb/v20170320/model/ModifyDBInstanceReadOnlyStatusResponse.h
   include/tencentcloud/cdb/v20170320/model/CreateCdbProxyRequest.h
   include/tencentcloud/cdb/v20170320/model/CreateCdbProxyResponse.h
   include/tencentcloud/cdb/v20170320/model/InstanceRollbackRangeTime.h
@@ -186,7 +187,7 @@ set(cdb_public_header_model
   include/tencentcloud/cdb/v20170320/model/CreateCloneInstanceResponse.h
   include/tencentcloud/cdb/v20170320/model/DescribeCdbZoneConfigRequest.h
   include/tencentcloud/cdb/v20170320/model/ResetPasswordRequest.h
-  include/tencentcloud/cdb/v20170320/model/DeviceCpuInfo.h
+  include/tencentcloud/cdb/v20170320/model/OpenDBInstanceGTIDRequest.h
   include/tencentcloud/cdb/v20170320/model/DescribeAsyncRequestInfoRequest.h
   include/tencentcloud/cdb/v20170320/model/BalanceRoGroupLoadRequest.h
   include/tencentcloud/cdb/v20170320/model/DescribeBackupOverviewResponse.h
@@ -391,7 +392,7 @@ set(cdb_public_header_model
   include/tencentcloud/cdb/v20170320/model/DescribeRollbackTaskDetailResponse.h
   include/tencentcloud/cdb/v20170320/model/CreateDBInstanceHourRequest.h
   include/tencentcloud/cdb/v20170320/model/DescribeAuditRuleTemplatesResponse.h
-  include/tencentcloud/cdb/v20170320/model/RollbackInstancesInfo.h
+  include/tencentcloud/cdb/v20170320/model/ModifyDBInstanceReadOnlyStatusRequest.h
   include/tencentcloud/cdb/v20170320/model/CreateCloneInstanceRequest.h
   include/tencentcloud/cdb/v20170320/model/ClusterInfo.h
   include/tencentcloud/cdb/v20170320/model/CloseCDBProxyRequest.h
@@ -426,7 +427,7 @@ set(cdb_public_header_model
   include/tencentcloud/cdb/v20170320/model/DescribeUploadedFilesResponse.h
   include/tencentcloud/cdb/v20170320/model/DescribeDBPriceRequest.h
   include/tencentcloud/cdb/v20170320/model/CreateBackupResponse.h
-  include/tencentcloud/cdb/v20170320/model/OpenDBInstanceGTIDRequest.h
+  include/tencentcloud/cdb/v20170320/model/DeviceCpuInfo.h
   include/tencentcloud/cdb/v20170320/model/OpenDBInstanceEncryptionResponse.h
   include/tencentcloud/cdb/v20170320/model/CdbZoneDataResult.h
   include/tencentcloud/cdb/v20170320/model/SqlFileInfo.h
@@ -453,6 +454,7 @@ set(cdb_public_header_model
   include/tencentcloud/cdb/v20170320/model/ReleaseIsolatedDBInstancesResponse.h
   include/tencentcloud/cdb/v20170320/model/DeleteAuditLogFileRequest.h
   include/tencentcloud/cdb/v20170320/model/Parameter.h
+  include/tencentcloud/cdb/v20170320/model/RollbackInstancesInfo.h
   include/tencentcloud/cdb/v20170320/model/DeleteTimeWindowRequest.h
   include/tencentcloud/cdb/v20170320/model/SwitchCDBProxyResponse.h
   include/tencentcloud/cdb/v20170320/model/RestartDBInstancesRequest.h
@@ -473,6 +475,7 @@ set(cdb_src
   src/v20170320/model/CdbZoneSellConf.cpp
   src/v20170320/model/CreateDBImportJobRequest.cpp
   src/v20170320/model/DescribeDatabasesRequest.cpp
+  src/v20170320/model/ModifyDBInstanceReadOnlyStatusResponse.cpp
   src/v20170320/model/CreateCdbProxyRequest.cpp
   src/v20170320/model/CreateCdbProxyResponse.cpp
   src/v20170320/model/InstanceRollbackRangeTime.cpp
@@ -635,7 +638,7 @@ set(cdb_src
   src/v20170320/model/CreateCloneInstanceResponse.cpp
   src/v20170320/model/DescribeCdbZoneConfigRequest.cpp
   src/v20170320/model/ResetPasswordRequest.cpp
-  src/v20170320/model/DeviceCpuInfo.cpp
+  src/v20170320/model/OpenDBInstanceGTIDRequest.cpp
   src/v20170320/model/DescribeAsyncRequestInfoRequest.cpp
   src/v20170320/model/BalanceRoGroupLoadRequest.cpp
   src/v20170320/model/DescribeBackupOverviewResponse.cpp
@@ -840,7 +843,7 @@ set(cdb_src
   src/v20170320/model/DescribeRollbackTaskDetailResponse.cpp
   src/v20170320/model/CreateDBInstanceHourRequest.cpp
   src/v20170320/model/DescribeAuditRuleTemplatesResponse.cpp
-  src/v20170320/model/RollbackInstancesInfo.cpp
+  src/v20170320/model/ModifyDBInstanceReadOnlyStatusRequest.cpp
   src/v20170320/model/CreateCloneInstanceRequest.cpp
   src/v20170320/model/ClusterInfo.cpp
   src/v20170320/model/CloseCDBProxyRequest.cpp
@@ -875,7 +878,7 @@ set(cdb_src
   src/v20170320/model/DescribeUploadedFilesResponse.cpp
   src/v20170320/model/DescribeDBPriceRequest.cpp
   src/v20170320/model/CreateBackupResponse.cpp
-  src/v20170320/model/OpenDBInstanceGTIDRequest.cpp
+  src/v20170320/model/DeviceCpuInfo.cpp
   src/v20170320/model/OpenDBInstanceEncryptionResponse.cpp
   src/v20170320/model/CdbZoneDataResult.cpp
   src/v20170320/model/SqlFileInfo.cpp
@@ -902,6 +905,7 @@ set(cdb_src
   src/v20170320/model/ReleaseIsolatedDBInstancesResponse.cpp
   src/v20170320/model/DeleteAuditLogFileRequest.cpp
   src/v20170320/model/Parameter.cpp
+  src/v20170320/model/RollbackInstancesInfo.cpp
   src/v20170320/model/DeleteTimeWindowRequest.cpp
   src/v20170320/model/SwitchCDBProxyResponse.cpp
   src/v20170320/model/RestartDBInstancesRequest.cpp

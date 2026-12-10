@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Returned results</p>
-                     * @return Data <p>Returned results</p>
+                     * 获取<p>Response result</p>
+                     * @return Data <p>Response result</p>
                      * 
                      */
                     UpdateConsoleUsersRsp GetData() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Returned results</p>
+                     * <p>Response result</p>
                      */
                     UpdateConsoleUsersRsp m_data;
                     bool m_dataHasBeenSet;

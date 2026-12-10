@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool PageNumberHasBeenSet() const;
 
                     /**
-                     * 获取Page Size
-                     * @return PageSize Page Size
+                     * 获取Page size
+                     * @return PageSize Page size
                      * 
                      */
                     int64_t GetPageSize() const;
 
                     /**
-                     * 设置Page Size
-                     * @param _pageSize Page Size
+                     * 设置Page size
+                     * @param _pageSize Page size
                      * 
                      */
                     void SetPageSize(const int64_t& _pageSize);
@@ -161,7 +161,7 @@ namespace TencentCloud
                     bool m_pageNumberHasBeenSet;
 
                     /**
-                     * Page Size
+                     * Page size
                      */
                     int64_t m_pageSize;
                     bool m_pageSizeHasBeenSet;

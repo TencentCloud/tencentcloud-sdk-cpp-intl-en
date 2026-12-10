@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Response content for terminating the workflow operation</p>
-                     * @return Data <p>Response content for terminating the workflow operation</p>
+                     * 获取<p>Response content of terminating a workflow run.</p>
+                     * @return Data <p>Response content of terminating a workflow run.</p>
                      * 
                      */
                     AsyncActionRsp GetData() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Response content for terminating the workflow operation</p>
+                     * <p>Response content of terminating a workflow run.</p>
                      */
                     AsyncActionRsp m_data;
                     bool m_dataHasBeenSet;

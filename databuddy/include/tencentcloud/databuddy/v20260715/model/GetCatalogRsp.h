@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Response to the data catalog detail query
+                * Response to obtaining data directory details.
                 */
                 class GetCatalogRsp : public AbstractModel
                 {
@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取catalog description
-                     * @return Catalog catalog description
+                     * 获取catalog details
+                     * @return Catalog catalog details
                      * 
                      */
                     Catalog GetCatalog() const;
 
                     /**
-                     * 设置catalog description
-                     * @param _catalog catalog description
+                     * 设置catalog details
+                     * @param _catalog catalog details
                      * 
                      */
                     void SetCatalog(const Catalog& _catalog);
@@ -71,7 +71,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * catalog description
+                     * catalog details
                      */
                     Catalog m_catalog;
                     bool m_catalogHasBeenSet;

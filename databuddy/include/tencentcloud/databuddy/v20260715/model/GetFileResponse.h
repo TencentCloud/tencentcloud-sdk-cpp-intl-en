@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Returned results</p>
-                     * @return Data <p>Returned results</p>
+                     * 获取<p>Result</p>
+                     * @return Data <p>Result</p>
                      * 
                      */
                     FileInfo GetData() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Returned results</p>
+                     * <p>Result</p>
                      */
                     FileInfo m_data;
                     bool m_dataHasBeenSet;

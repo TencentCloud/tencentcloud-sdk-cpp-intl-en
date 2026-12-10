@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Enumeration item statistics (such as quantity distribution of running states and error codes)
+                * Enumeration item statistics (such as the quantity distribution of running statuses and error codes)
                 */
                 class ScheduleBizEnumBrief : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Enumerate tag keys
-                     * @return LabelKey Enumerate tag keys
+                     * 获取Enumeration tag key
+                     * @return LabelKey Enumeration tag key
                      * 
                      */
                     std::string GetLabelKey() const;
 
                     /**
-                     * 设置Enumerate tag keys
-                     * @param _labelKey Enumerate tag keys
+                     * 设置Enumeration tag key
+                     * @param _labelKey Enumeration tag key
                      * 
                      */
                     void SetLabelKey(const std::string& _labelKey);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool LabelKeyHasBeenSet() const;
 
                     /**
-                     * 获取Enumerate tag values.
-                     * @return LabelValue Enumerate tag values.
+                     * 获取Enumeration tag value
+                     * @return LabelValue Enumeration tag value
                      * 
                      */
                     std::string GetLabelValue() const;
 
                     /**
-                     * 设置Enumerate tag values.
-                     * @param _labelValue Enumerate tag values.
+                     * 设置Enumeration tag value
+                     * @param _labelValue Enumeration tag value
                      * 
                      */
                     void SetLabelValue(const std::string& _labelValue);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool LabelValueHasBeenSet() const;
 
                     /**
-                     * 获取Statistical quantity of enumeration items
-                     * @return Count Statistical quantity of enumeration items
+                     * 获取Number of enumeration item statistics
+                     * @return Count Number of enumeration item statistics
                      * 
                      */
                     int64_t GetCount() const;
 
                     /**
-                     * 设置Statistical quantity of enumeration items
-                     * @param _count Statistical quantity of enumeration items
+                     * 设置Number of enumeration item statistics
+                     * @param _count Number of enumeration item statistics
                      * 
                      */
                     void SetCount(const int64_t& _count);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Enumerate tag keys
+                     * Enumeration tag key
                      */
                     std::string m_labelKey;
                     bool m_labelKeyHasBeenSet;
 
                     /**
-                     * Enumerate tag values.
+                     * Enumeration tag value
                      */
                     std::string m_labelValue;
                     bool m_labelValueHasBeenSet;
 
                     /**
-                     * Statistical quantity of enumeration items
+                     * Number of enumeration item statistics
                      */
                     int64_t m_count;
                     bool m_countHasBeenSet;

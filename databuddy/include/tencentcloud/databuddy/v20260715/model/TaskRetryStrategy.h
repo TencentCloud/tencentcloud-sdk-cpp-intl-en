@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Maximum retry count. Default value: 3.
-                     * @return MaxRetryTimes Maximum retry count. Default value: 3.
+                     * 获取Maximum number of retries. Default value: 3.
+                     * @return MaxRetryTimes Maximum number of retries. Default value: 3.
                      * 
                      */
                     int64_t GetMaxRetryTimes() const;
 
                     /**
-                     * 设置Maximum retry count. Default value: 3.
-                     * @param _maxRetryTimes Maximum retry count. Default value: 3.
+                     * 设置Maximum number of retries. Default value: 3.
+                     * @param _maxRetryTimes Maximum number of retries. Default value: 3.
                      * 
                      */
                     void SetMaxRetryTimes(const int64_t& _maxRetryTimes);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool MaxRetryTimesHasBeenSet() const;
 
                     /**
-                     * 获取Waiting time between retries. Default value: 5
-                     * @return RetryBetweenWaitTime Waiting time between retries. Default value: 5
+                     * 获取Waiting time between retries. Default value: 5.
+                     * @return RetryBetweenWaitTime Waiting time between retries. Default value: 5.
                      * 
                      */
                     int64_t GetRetryBetweenWaitTime() const;
 
                     /**
-                     * 设置Waiting time between retries. Default value: 5
-                     * @param _retryBetweenWaitTime Waiting time between retries. Default value: 5
+                     * 设置Waiting time between retries. Default value: 5.
+                     * @param _retryBetweenWaitTime Waiting time between retries. Default value: 5.
                      * 
                      */
                     void SetRetryBetweenWaitTime(const int64_t& _retryBetweenWaitTime);
@@ -89,19 +89,19 @@ namespace TencentCloud
                     bool RetryBetweenWaitTimeHasBeenSet() const;
 
                     /**
-                     * 获取Time unit to wait between retries
-ms: MILLISECOND second: SECOND minute (default): MINUTE hour: HOUR
-                     * @return RetryBetweenWaitTimeUnit Time unit to wait between retries
-ms: MILLISECOND second: SECOND minute (default): MINUTE hour: HOUR
+                     * 获取Unit of the waiting time between retries
+Milliseconds: MILLISECOND. Seconds: SECOND. Minutes (default): MINUTE. Hours: HOUR.
+                     * @return RetryBetweenWaitTimeUnit Unit of the waiting time between retries
+Milliseconds: MILLISECOND. Seconds: SECOND. Minutes (default): MINUTE. Hours: HOUR.
                      * 
                      */
                     std::string GetRetryBetweenWaitTimeUnit() const;
 
                     /**
-                     * 设置Time unit to wait between retries
-ms: MILLISECOND second: SECOND minute (default): MINUTE hour: HOUR
-                     * @param _retryBetweenWaitTimeUnit Time unit to wait between retries
-ms: MILLISECOND second: SECOND minute (default): MINUTE hour: HOUR
+                     * 设置Unit of the waiting time between retries
+Milliseconds: MILLISECOND. Seconds: SECOND. Minutes (default): MINUTE. Hours: HOUR.
+                     * @param _retryBetweenWaitTimeUnit Unit of the waiting time between retries
+Milliseconds: MILLISECOND. Seconds: SECOND. Minutes (default): MINUTE. Hours: HOUR.
                      * 
                      */
                     void SetRetryBetweenWaitTimeUnit(const std::string& _retryBetweenWaitTimeUnit);
@@ -114,15 +114,15 @@ ms: MILLISECOND second: SECOND minute (default): MINUTE hour: HOUR
                     bool RetryBetweenWaitTimeUnitHasBeenSet() const;
 
                     /**
-                     * 获取Retry switch when task running fails. true by default.
-                     * @return TaskRunFailureRetrySwitch Retry switch when task running fails. true by default.
+                     * 获取Retry switch when a task fails. Default value: true.
+                     * @return TaskRunFailureRetrySwitch Retry switch when a task fails. Default value: true.
                      * 
                      */
                     bool GetTaskRunFailureRetrySwitch() const;
 
                     /**
-                     * 设置Retry switch when task running fails. true by default.
-                     * @param _taskRunFailureRetrySwitch Retry switch when task running fails. true by default.
+                     * 设置Retry switch when a task fails. Default value: true.
+                     * @param _taskRunFailureRetrySwitch Retry switch when a task fails. Default value: true.
                      * 
                      */
                     void SetTaskRunFailureRetrySwitch(const bool& _taskRunFailureRetrySwitch);
@@ -135,15 +135,15 @@ ms: MILLISECOND second: SECOND minute (default): MINUTE hour: HOUR
                     bool TaskRunFailureRetrySwitchHasBeenSet() const;
 
                     /**
-                     * 获取Retry switch for task timeout, false by default
-                     * @return TaskRunTimeoutRetrySwitch Retry switch for task timeout, false by default
+                     * 获取Retry switch when a task times out. Default value: false.
+                     * @return TaskRunTimeoutRetrySwitch Retry switch when a task times out. Default value: false.
                      * 
                      */
                     bool GetTaskRunTimeoutRetrySwitch() const;
 
                     /**
-                     * 设置Retry switch for task timeout, false by default
-                     * @param _taskRunTimeoutRetrySwitch Retry switch for task timeout, false by default
+                     * 设置Retry switch when a task times out. Default value: false.
+                     * @param _taskRunTimeoutRetrySwitch Retry switch when a task times out. Default value: false.
                      * 
                      */
                     void SetTaskRunTimeoutRetrySwitch(const bool& _taskRunTimeoutRetrySwitch);
@@ -158,32 +158,32 @@ ms: MILLISECOND second: SECOND minute (default): MINUTE hour: HOUR
                 private:
 
                     /**
-                     * Maximum retry count. Default value: 3.
+                     * Maximum number of retries. Default value: 3.
                      */
                     int64_t m_maxRetryTimes;
                     bool m_maxRetryTimesHasBeenSet;
 
                     /**
-                     * Waiting time between retries. Default value: 5
+                     * Waiting time between retries. Default value: 5.
                      */
                     int64_t m_retryBetweenWaitTime;
                     bool m_retryBetweenWaitTimeHasBeenSet;
 
                     /**
-                     * Time unit to wait between retries
-ms: MILLISECOND second: SECOND minute (default): MINUTE hour: HOUR
+                     * Unit of the waiting time between retries
+Milliseconds: MILLISECOND. Seconds: SECOND. Minutes (default): MINUTE. Hours: HOUR.
                      */
                     std::string m_retryBetweenWaitTimeUnit;
                     bool m_retryBetweenWaitTimeUnitHasBeenSet;
 
                     /**
-                     * Retry switch when task running fails. true by default.
+                     * Retry switch when a task fails. Default value: true.
                      */
                     bool m_taskRunFailureRetrySwitch;
                     bool m_taskRunFailureRetrySwitchHasBeenSet;
 
                     /**
-                     * Retry switch for task timeout, false by default
+                     * Retry switch when a task times out. Default value: false.
                      */
                     bool m_taskRunTimeoutRetrySwitch;
                     bool m_taskRunTimeoutRetrySwitchHasBeenSet;

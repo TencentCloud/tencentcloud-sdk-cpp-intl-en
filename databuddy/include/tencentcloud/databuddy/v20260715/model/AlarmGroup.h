@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Notification channel ID, which can be obtained through the notification channel APIs of the basic platform</p>
-                     * @return ChannelId <p>Notification channel ID, which can be obtained through the notification channel APIs of the basic platform</p>
+                     * 获取<p>Notification channel ID, which can be obtained through the notification channel-related APIs of the basic platform.</p>
+                     * @return ChannelId <p>Notification channel ID, which can be obtained through the notification channel-related APIs of the basic platform.</p>
                      * 
                      */
                     std::string GetChannelId() const;
 
                     /**
-                     * 设置<p>Notification channel ID, which can be obtained through the notification channel APIs of the basic platform</p>
-                     * @param _channelId <p>Notification channel ID, which can be obtained through the notification channel APIs of the basic platform</p>
+                     * 设置<p>Notification channel ID, which can be obtained through the notification channel-related APIs of the basic platform.</p>
+                     * @param _channelId <p>Notification channel ID, which can be obtained through the notification channel-related APIs of the basic platform.</p>
                      * 
                      */
                     void SetChannelId(const std::string& _channelId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool ChannelIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Notification channel name, which can be a user group name or email address</p>
-                     * @return ChannelName <p>Notification channel name, which can be a user group name or email address</p>
+                     * 获取<p>Notification channel name, which can be a user group name or an email address.</p>
+                     * @return ChannelName <p>Notification channel name, which can be a user group name or an email address.</p>
                      * 
                      */
                     std::string GetChannelName() const;
 
                     /**
-                     * 设置<p>Notification channel name, which can be a user group name or email address</p>
-                     * @param _channelName <p>Notification channel name, which can be a user group name or email address</p>
+                     * 设置<p>Notification channel name, which can be a user group name or an email address.</p>
+                     * @param _channelName <p>Notification channel name, which can be a user group name or an email address.</p>
                      * 
                      */
                     void SetChannelName(const std::string& _channelName);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ChannelNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether to enable the email channel. Default value: false</p>
-                     * @return IsEmailChannel <p>Whether to enable the email channel. Default value: false</p>
+                     * 获取<p>Whether to enable the email channel. Default value: false.</p>
+                     * @return IsEmailChannel <p>Whether to enable the email channel. Default value: false.</p>
                      * 
                      */
                     bool GetIsEmailChannel() const;
 
                     /**
-                     * 设置<p>Whether to enable the email channel. Default value: false</p>
-                     * @param _isEmailChannel <p>Whether to enable the email channel. Default value: false</p>
+                     * 设置<p>Whether to enable the email channel. Default value: false.</p>
+                     * @param _isEmailChannel <p>Whether to enable the email channel. Default value: false.</p>
                      * 
                      */
                     void SetIsEmailChannel(const bool& _isEmailChannel);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool IsEmailChannelHasBeenSet() const;
 
                     /**
-                     * 获取<p>Alarm condition list. Value: <br>START: Start up<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring metric alarm</p>
-                     * @return AlarmConditions <p>Alarm condition list. Value: <br>START: Start up<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring metric alarm</p>
+                     * 获取<p>List of alarm conditions. Valid values: <br>START: Start<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring indicator alarm</p>
+                     * @return AlarmConditions <p>List of alarm conditions. Valid values: <br>START: Start<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring indicator alarm</p>
                      * 
                      */
                     std::vector<std::string> GetAlarmConditions() const;
 
                     /**
-                     * 设置<p>Alarm condition list. Value: <br>START: Start up<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring metric alarm</p>
-                     * @param _alarmConditions <p>Alarm condition list. Value: <br>START: Start up<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring metric alarm</p>
+                     * 设置<p>List of alarm conditions. Valid values: <br>START: Start<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring indicator alarm</p>
+                     * @param _alarmConditions <p>List of alarm conditions. Valid values: <br>START: Start<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring indicator alarm</p>
                      * 
                      */
                     void SetAlarmConditions(const std::vector<std::string>& _alarmConditions);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool AlarmConditionsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Notification channel type. Value: 0 unspecified, 1 Email, 2 Webhook, 3 Teams, 4 Slack</p>
-                     * @return ChannelType <p>Notification channel type. Value: 0 unspecified, 1 Email, 2 Webhook, 3 Teams, 4 Slack</p>
+                     * 获取<p>Notification channel type. Valid values: 0: Unspecified, 1: Email, 2: Webhook, 3: Teams, 4: Slack.</p>
+                     * @return ChannelType <p>Notification channel type. Valid values: 0: Unspecified, 1: Email, 2: Webhook, 3: Teams, 4: Slack.</p>
                      * 
                      */
                     int64_t GetChannelType() const;
 
                     /**
-                     * 设置<p>Notification channel type. Value: 0 unspecified, 1 Email, 2 Webhook, 3 Teams, 4 Slack</p>
-                     * @param _channelType <p>Notification channel type. Value: 0 unspecified, 1 Email, 2 Webhook, 3 Teams, 4 Slack</p>
+                     * 设置<p>Notification channel type. Valid values: 0: Unspecified, 1: Email, 2: Webhook, 3: Teams, 4: Slack.</p>
+                     * @param _channelType <p>Notification channel type. Valid values: 0: Unspecified, 1: Email, 2: Webhook, 3: Teams, 4: Slack.</p>
                      * 
                      */
                     void SetChannelType(const int64_t& _channelType);
@@ -154,31 +154,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Notification channel ID, which can be obtained through the notification channel APIs of the basic platform</p>
+                     * <p>Notification channel ID, which can be obtained through the notification channel-related APIs of the basic platform.</p>
                      */
                     std::string m_channelId;
                     bool m_channelIdHasBeenSet;
 
                     /**
-                     * <p>Notification channel name, which can be a user group name or email address</p>
+                     * <p>Notification channel name, which can be a user group name or an email address.</p>
                      */
                     std::string m_channelName;
                     bool m_channelNameHasBeenSet;
 
                     /**
-                     * <p>Whether to enable the email channel. Default value: false</p>
+                     * <p>Whether to enable the email channel. Default value: false.</p>
                      */
                     bool m_isEmailChannel;
                     bool m_isEmailChannelHasBeenSet;
 
                     /**
-                     * <p>Alarm condition list. Value: <br>START: Start up<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring metric alarm</p>
+                     * <p>List of alarm conditions. Valid values: <br>START: Start<br>SUCCESS: Success<br>FAILURE: Failure<br>MONITOR_INDICATOR_ALARM: Monitoring indicator alarm</p>
                      */
                     std::vector<std::string> m_alarmConditions;
                     bool m_alarmConditionsHasBeenSet;
 
                     /**
-                     * <p>Notification channel type. Value: 0 unspecified, 1 Email, 2 Webhook, 3 Teams, 4 Slack</p>
+                     * <p>Notification channel type. Valid values: 0: Unspecified, 1: Email, 2: Webhook, 3: Teams, 4: Slack.</p>
                      */
                     int64_t m_channelType;
                     bool m_channelTypeHasBeenSet;

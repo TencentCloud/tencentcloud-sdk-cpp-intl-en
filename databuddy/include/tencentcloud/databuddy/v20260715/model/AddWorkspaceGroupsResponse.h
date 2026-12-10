@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Addition results
-                     * @return Data Addition results
+                     * 获取<p>Addition result</p>
+                     * @return Data <p>Addition result</p>
                      * 
                      */
                     PlatformStatusRsp GetData() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Addition results
+                     * <p>Addition result</p>
                      */
                     PlatformStatusRsp m_data;
                     bool m_dataHasBeenSet;

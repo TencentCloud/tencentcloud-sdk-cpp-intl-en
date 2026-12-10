@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Single monitoring metric
+                * Single monitoring metric.
                 */
                 class MonitorMetricItem : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Monitoring Metric Types. There are three types: 1. RUN_DURATION (running time) 2. WAIT_DURATION (waiting duration) 3. COMPLETION_TIME (completion time)
-                     * @return MetricType Monitoring Metric Types. There are three types: 1. RUN_DURATION (running time) 2. WAIT_DURATION (waiting duration) 3. COMPLETION_TIME (completion time)
+                     * 获取Monitoring metric type. There are three types: 1. RUN_DURATION (run duration) 2. WAIT_DURATION (wait duration) 3. COMPLETION_TIME (completion time)
+                     * @return MetricType Monitoring metric type. There are three types: 1. RUN_DURATION (run duration) 2. WAIT_DURATION (wait duration) 3. COMPLETION_TIME (completion time)
                      * 
                      */
                     std::string GetMetricType() const;
 
                     /**
-                     * 设置Monitoring Metric Types. There are three types: 1. RUN_DURATION (running time) 2. WAIT_DURATION (waiting duration) 3. COMPLETION_TIME (completion time)
-                     * @param _metricType Monitoring Metric Types. There are three types: 1. RUN_DURATION (running time) 2. WAIT_DURATION (waiting duration) 3. COMPLETION_TIME (completion time)
+                     * 设置Monitoring metric type. There are three types: 1. RUN_DURATION (run duration) 2. WAIT_DURATION (wait duration) 3. COMPLETION_TIME (completion time)
+                     * @param _metricType Monitoring metric type. There are three types: 1. RUN_DURATION (run duration) 2. WAIT_DURATION (wait duration) 3. COMPLETION_TIME (completion time)
                      * 
                      */
                     void SetMetricType(const std::string& _metricType);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool MetricTypeHasBeenSet() const;
 
                     /**
-                     * 获取Alarm threshold in milliseconds. For COMPLETION_TIME: calculated from 00:00 of the current day.
-                     * @return WarningThreshold Alarm threshold in milliseconds. For COMPLETION_TIME: calculated from 00:00 of the current day.
+                     * 获取Warning threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
+                     * @return WarningThreshold Warning threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
                      * 
                      */
                     std::string GetWarningThreshold() const;
 
                     /**
-                     * 设置Alarm threshold in milliseconds. For COMPLETION_TIME: calculated from 00:00 of the current day.
-                     * @param _warningThreshold Alarm threshold in milliseconds. For COMPLETION_TIME: calculated from 00:00 of the current day.
+                     * 设置Warning threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
+                     * @param _warningThreshold Warning threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
                      * 
                      */
                     void SetWarningThreshold(const std::string& _warningThreshold);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool WarningThresholdHasBeenSet() const;
 
                     /**
-                     * 获取Timeout threshold in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
-                     * @return TimeoutThreshold Timeout threshold in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
+                     * 获取Timeout threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
+                     * @return TimeoutThreshold Timeout threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
                      * 
                      */
                     std::string GetTimeoutThreshold() const;
 
                     /**
-                     * 设置Timeout threshold in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
-                     * @param _timeoutThreshold Timeout threshold in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
+                     * 设置Timeout threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
+                     * @param _timeoutThreshold Timeout threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
                      * 
                      */
                     void SetTimeoutThreshold(const std::string& _timeoutThreshold);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Monitoring Metric Types. There are three types: 1. RUN_DURATION (running time) 2. WAIT_DURATION (waiting duration) 3. COMPLETION_TIME (completion time)
+                     * Monitoring metric type. There are three types: 1. RUN_DURATION (run duration) 2. WAIT_DURATION (wait duration) 3. COMPLETION_TIME (completion time)
                      */
                     std::string m_metricType;
                     bool m_metricTypeHasBeenSet;
 
                     /**
-                     * Alarm threshold in milliseconds. For COMPLETION_TIME: calculated from 00:00 of the current day.
+                     * Warning threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
                      */
                     std::string m_warningThreshold;
                     bool m_warningThresholdHasBeenSet;
 
                     /**
-                     * Timeout threshold in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
+                     * Timeout threshold, in milliseconds. For COMPLETION_TIME, it is calculated from 00:00 of the current day.
                      */
                     std::string m_timeoutThreshold;
                     bool m_timeoutThresholdHasBeenSet;

@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Start up the computational resource and return the result.
-                     * @return Data Start up the computational resource and return the result.
+                     * 获取Result of starting compute resources.
+                     * @return Data Result of starting compute resources.
                      * 
                      */
                     StartComputeRsp GetData() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Start up the computational resource and return the result.
+                     * Result of starting compute resources.
                      */
                     StartComputeRsp m_data;
                     bool m_dataHasBeenSet;

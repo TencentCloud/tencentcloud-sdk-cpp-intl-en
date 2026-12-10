@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Create workflow response content</p>
-                     * @return Data <p>Create workflow response content</p>
+                     * 获取<p>Response content of workflow creation</p>
+                     * @return Data <p>Response content of workflow creation</p>
                      * 
                      */
                     CreateWorkflowRsp GetData() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Create workflow response content</p>
+                     * <p>Response content of workflow creation</p>
                      */
                     CreateWorkflowRsp m_data;
                     bool m_dataHasBeenSet;

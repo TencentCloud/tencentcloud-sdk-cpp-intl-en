@@ -132,15 +132,15 @@ namespace TencentCloud
                     bool WorkspaceRegionHasBeenSet() const;
 
                     /**
-                     * 获取Workspace status: 0=unspecified, 1=creating, 2=creation failed, 3=operating normally, 4=deleted.
-                     * @return Status Workspace status: 0=unspecified, 1=creating, 2=creation failed, 3=operating normally, 4=deleted.
+                     * 获取Workspace status. Valid values: 0=unspecified, 1=creating, 2=failed to create, 3=running, and 4=deleted
+                     * @return Status Workspace status. Valid values: 0=unspecified, 1=creating, 2=failed to create, 3=running, and 4=deleted
                      * 
                      */
                     int64_t GetStatus() const;
 
                     /**
-                     * 设置Workspace status: 0=unspecified, 1=creating, 2=creation failed, 3=operating normally, 4=deleted.
-                     * @param _status Workspace status: 0=unspecified, 1=creating, 2=creation failed, 3=operating normally, 4=deleted.
+                     * 设置Workspace status. Valid values: 0=unspecified, 1=creating, 2=failed to create, 3=running, and 4=deleted
+                     * @param _status Workspace status. Valid values: 0=unspecified, 1=creating, 2=failed to create, 3=running, and 4=deleted
                      * 
                      */
                     void SetStatus(const int64_t& _status);
@@ -153,15 +153,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取Failure reason (valid when Status=2, indicating creation failure)
-                     * @return ErrorReason Failure reason (valid when Status=2, indicating creation failure)
+                     * 获取Failure reason (This parameter has a value only when Status=2, indicating a creation failure.)
+                     * @return ErrorReason Failure reason (This parameter has a value only when Status=2, indicating a creation failure.)
                      * 
                      */
                     std::string GetErrorReason() const;
 
                     /**
-                     * 设置Failure reason (valid when Status=2, indicating creation failure)
-                     * @param _errorReason Failure reason (valid when Status=2, indicating creation failure)
+                     * 设置Failure reason (This parameter has a value only when Status=2, indicating a creation failure.)
+                     * @param _errorReason Failure reason (This parameter has a value only when Status=2, indicating a creation failure.)
                      * 
                      */
                     void SetErrorReason(const std::string& _errorReason);
@@ -195,15 +195,15 @@ namespace TencentCloud
                     bool CreatorHasBeenSet() const;
 
                     /**
-                     * 获取Creation time. Millisecond timestamp
-                     * @return CreateTime Creation time. Millisecond timestamp
+                     * 获取Creation time, a timestamp in milliseconds
+                     * @return CreateTime Creation time, a timestamp in milliseconds
                      * 
                      */
                     std::string GetCreateTime() const;
 
                     /**
-                     * 设置Creation time. Millisecond timestamp
-                     * @param _createTime Creation time. Millisecond timestamp
+                     * 设置Creation time, a timestamp in milliseconds
+                     * @param _createTime Creation time, a timestamp in milliseconds
                      * 
                      */
                     void SetCreateTime(const std::string& _createTime);
@@ -216,15 +216,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取Last update time. Timestamp in milliseconds
-                     * @return UpdateTime Last update time. Timestamp in milliseconds
+                     * 获取Update time, a timestamp in milliseconds
+                     * @return UpdateTime Update time, a timestamp in milliseconds
                      * 
                      */
                     std::string GetUpdateTime() const;
 
                     /**
-                     * 设置Last update time. Timestamp in milliseconds
-                     * @param _updateTime Last update time. Timestamp in milliseconds
+                     * 设置Update time, a timestamp in milliseconds
+                     * @param _updateTime Update time, a timestamp in milliseconds
                      * 
                      */
                     void SetUpdateTime(const std::string& _updateTime);
@@ -237,15 +237,15 @@ namespace TencentCloud
                     bool UpdateTimeHasBeenSet() const;
 
                     /**
-                     * 获取Whether the current user has access permission for the workspace
-                     * @return HasAccess Whether the current user has access permission for the workspace
+                     * 获取Indicates whether the current user has access to the workspace.
+                     * @return HasAccess Indicates whether the current user has access to the workspace.
                      * 
                      */
                     bool GetHasAccess() const;
 
                     /**
-                     * 设置Whether the current user has access permission for the workspace
-                     * @param _hasAccess Whether the current user has access permission for the workspace
+                     * 设置Indicates whether the current user has access to the workspace.
+                     * @param _hasAccess Indicates whether the current user has access to the workspace.
                      * 
                      */
                     void SetHasAccess(const bool& _hasAccess);
@@ -284,13 +284,13 @@ namespace TencentCloud
                     bool m_workspaceRegionHasBeenSet;
 
                     /**
-                     * Workspace status: 0=unspecified, 1=creating, 2=creation failed, 3=operating normally, 4=deleted.
+                     * Workspace status. Valid values: 0=unspecified, 1=creating, 2=failed to create, 3=running, and 4=deleted
                      */
                     int64_t m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * Failure reason (valid when Status=2, indicating creation failure)
+                     * Failure reason (This parameter has a value only when Status=2, indicating a creation failure.)
                      */
                     std::string m_errorReason;
                     bool m_errorReasonHasBeenSet;
@@ -302,19 +302,19 @@ namespace TencentCloud
                     bool m_creatorHasBeenSet;
 
                     /**
-                     * Creation time. Millisecond timestamp
+                     * Creation time, a timestamp in milliseconds
                      */
                     std::string m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * Last update time. Timestamp in milliseconds
+                     * Update time, a timestamp in milliseconds
                      */
                     std::string m_updateTime;
                     bool m_updateTimeHasBeenSet;
 
                     /**
-                     * Whether the current user has access permission for the workspace
+                     * Indicates whether the current user has access to the workspace.
                      */
                     bool m_hasAccess;
                     bool m_hasAccessHasBeenSet;

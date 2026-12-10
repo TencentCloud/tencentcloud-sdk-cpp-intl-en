@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Response for creating a catalog
-                     * @return Data Response for creating a catalog
+                     * 获取Response to catalog creation.
+                     * @return Data Response to catalog creation.
                      * 
                      */
                     CreateCatalogRsp GetData() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Response for creating a catalog
+                     * Response to catalog creation.
                      */
                     CreateCatalogRsp m_data;
                     bool m_dataHasBeenSet;

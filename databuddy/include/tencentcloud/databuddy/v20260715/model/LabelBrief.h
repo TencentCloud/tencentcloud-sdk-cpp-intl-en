@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Tag information
+                * Tag information.
                 */
                 class LabelBrief : public AbstractModel
                 {
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool LabelValueHasBeenSet() const;
 
                     /**
-                     * 获取Tag name ID, obtainable through tag-related APIs
-                     * @return LabelKeyId Tag name ID, obtainable through tag-related APIs
+                     * 获取Tag name ID, which can be obtained through tag-related APIs.
+                     * @return LabelKeyId Tag name ID, which can be obtained through tag-related APIs.
                      * 
                      */
                     std::string GetLabelKeyId() const;
 
                     /**
-                     * 设置Tag name ID, obtainable through tag-related APIs
-                     * @param _labelKeyId Tag name ID, obtainable through tag-related APIs
+                     * 设置Tag name ID, which can be obtained through tag-related APIs.
+                     * @param _labelKeyId Tag name ID, which can be obtained through tag-related APIs.
                      * 
                      */
                     void SetLabelKeyId(const std::string& _labelKeyId);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool LabelKeyIdHasBeenSet() const;
 
                     /**
-                     * 获取Tag value ID, which can be obtained through tag relevant APIs.
-                     * @return LabelValueId Tag value ID, which can be obtained through tag relevant APIs.
+                     * 获取Tag value ID, which can be obtained through tag-related APIs.
+                     * @return LabelValueId Tag value ID, which can be obtained through tag-related APIs.
                      * 
                      */
                     std::string GetLabelValueId() const;
 
                     /**
-                     * 设置Tag value ID, which can be obtained through tag relevant APIs.
-                     * @param _labelValueId Tag value ID, which can be obtained through tag relevant APIs.
+                     * 设置Tag value ID, which can be obtained through tag-related APIs.
+                     * @param _labelValueId Tag value ID, which can be obtained through tag-related APIs.
                      * 
                      */
                     void SetLabelValueId(const std::string& _labelValueId);
@@ -145,13 +145,13 @@ namespace TencentCloud
                     bool m_labelValueHasBeenSet;
 
                     /**
-                     * Tag name ID, obtainable through tag-related APIs
+                     * Tag name ID, which can be obtained through tag-related APIs.
                      */
                     std::string m_labelKeyId;
                     bool m_labelKeyIdHasBeenSet;
 
                     /**
-                     * Tag value ID, which can be obtained through tag relevant APIs.
+                     * Tag value ID, which can be obtained through tag-related APIs.
                      */
                     std::string m_labelValueId;
                     bool m_labelValueIdHasBeenSet;
