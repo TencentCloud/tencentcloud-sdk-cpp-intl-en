@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取This parameter has the same meaning of the `Offset` in an SQL query, indicating that this acquisition starts from the "No. Offset value" element of the array arranged in a certain order. The default value is 0
-                     * @return Offset This parameter has the same meaning of the `Offset` in an SQL query, indicating that this acquisition starts from the "No. Offset value" element of the array arranged in a certain order. The default value is 0
+                     * 获取<p>Same meaning as Offset in SQL queries. Indicates that this retrieval starts from the Offset-th element of the array arranged in a certain order. The default value is 0.</p>
+                     * @return Offset <p>Same meaning as Offset in SQL queries. Indicates that this retrieval starts from the Offset-th element of the array arranged in a certain order. The default value is 0.</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置This parameter has the same meaning of the `Offset` in an SQL query, indicating that this acquisition starts from the "No. Offset value" element of the array arranged in a certain order. The default value is 0
-                     * @param _offset This parameter has the same meaning of the `Offset` in an SQL query, indicating that this acquisition starts from the "No. Offset value" element of the array arranged in a certain order. The default value is 0
+                     * 设置<p>Same meaning as Offset in SQL queries. Indicates that this retrieval starts from the Offset-th element of the array arranged in a certain order. The default value is 0.</p>
+                     * @param _offset <p>Same meaning as Offset in SQL queries. Indicates that this retrieval starts from the Offset-th element of the array arranged in a certain order. The default value is 0.</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取This parameter has the same meaning of the `Limit` in an SQL query, indicating that up to `Limit` value elements can be obtained in this request. The default value is 10 and the maximum value is 200
-                     * @return Limit This parameter has the same meaning of the `Limit` in an SQL query, indicating that up to `Limit` value elements can be obtained in this request. The default value is 10 and the maximum value is 200
+                     * 获取<p>Same meaning as Limit in SQL queries. Indicates that a maximum of Limit elements are obtained this time. The default value is 10, and the maximum value is 200.</p>
+                     * @return Limit <p>Same meaning as Limit in SQL queries. Indicates that a maximum of Limit elements are obtained this time. The default value is 10, and the maximum value is 200.</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置This parameter has the same meaning of the `Limit` in an SQL query, indicating that up to `Limit` value elements can be obtained in this request. The default value is 10 and the maximum value is 200
-                     * @param _limit This parameter has the same meaning of the `Limit` in an SQL query, indicating that up to `Limit` value elements can be obtained in this request. The default value is 10 and the maximum value is 200
+                     * 设置<p>Same meaning as Limit in SQL queries. Indicates that a maximum of Limit elements are obtained this time. The default value is 10, and the maximum value is 200.</p>
+                     * @param _limit <p>Same meaning as Limit in SQL queries. Indicates that a maximum of Limit elements are obtained this time. The default value is 10, and the maximum value is 200.</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取Filter by creator role. 0 (default value): the CMK is created by the user; 1: the CMK is created automatically by an authorized Tencent Cloud service
-                     * @return Role Filter by creator role. 0 (default value): the CMK is created by the user; 1: the CMK is created automatically by an authorized Tencent Cloud service
+                     * 获取<p>Filter by creator role. The default value 0 indicates CMKs created by the user, and 1 indicates CMKs automatically created by other authorized cloud products.</p>
+                     * @return Role <p>Filter by creator role. The default value 0 indicates CMKs created by the user, and 1 indicates CMKs automatically created by other authorized cloud products.</p>
                      * 
                      */
                     uint64_t GetRole() const;
 
                     /**
-                     * 设置Filter by creator role. 0 (default value): the CMK is created by the user; 1: the CMK is created automatically by an authorized Tencent Cloud service
-                     * @param _role Filter by creator role. 0 (default value): the CMK is created by the user; 1: the CMK is created automatically by an authorized Tencent Cloud service
+                     * 设置<p>Filter by creator role. The default value 0 indicates CMKs created by the user, and 1 indicates CMKs automatically created by other authorized cloud products.</p>
+                     * @param _role <p>Filter by creator role. The default value 0 indicates CMKs created by the user, and 1 indicates CMKs automatically created by other authorized cloud products.</p>
                      * 
                      */
                     void SetRole(const uint64_t& _role);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool RoleHasBeenSet() const;
 
                     /**
-                     * 获取ID of the HSM cluster. This field is only valid for Exclusive and Managed KMS instances.
-                     * @return HsmClusterId ID of the HSM cluster. This field is only valid for Exclusive and Managed KMS instances.
+                     * 获取<p>HSM cluster ID corresponding to KMS Advanced Edition (valid only for KMS Exclusive/Managed service instances). You can obtain it by calling the API to query the HSM cluster list or view it on the cluster page in the console.</p>
+                     * @return HsmClusterId <p>HSM cluster ID corresponding to KMS Advanced Edition (valid only for KMS Exclusive/Managed service instances). You can obtain it by calling the API to query the HSM cluster list or view it on the cluster page in the console.</p>
                      * 
                      */
                     std::string GetHsmClusterId() const;
 
                     /**
-                     * 设置ID of the HSM cluster. This field is only valid for Exclusive and Managed KMS instances.
-                     * @param _hsmClusterId ID of the HSM cluster. This field is only valid for Exclusive and Managed KMS instances.
+                     * 设置<p>HSM cluster ID corresponding to KMS Advanced Edition (valid only for KMS Exclusive/Managed service instances). You can obtain it by calling the API to query the HSM cluster list or view it on the cluster page in the console.</p>
+                     * @param _hsmClusterId <p>HSM cluster ID corresponding to KMS Advanced Edition (valid only for KMS Exclusive/Managed service instances). You can obtain it by calling the API to query the HSM cluster list or view it on the cluster page in the console.</p>
                      * 
                      */
                     void SetHsmClusterId(const std::string& _hsmClusterId);
@@ -129,25 +129,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * This parameter has the same meaning of the `Offset` in an SQL query, indicating that this acquisition starts from the "No. Offset value" element of the array arranged in a certain order. The default value is 0
+                     * <p>Same meaning as Offset in SQL queries. Indicates that this retrieval starts from the Offset-th element of the array arranged in a certain order. The default value is 0.</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * This parameter has the same meaning of the `Limit` in an SQL query, indicating that up to `Limit` value elements can be obtained in this request. The default value is 10 and the maximum value is 200
+                     * <p>Same meaning as Limit in SQL queries. Indicates that a maximum of Limit elements are obtained this time. The default value is 10, and the maximum value is 200.</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * Filter by creator role. 0 (default value): the CMK is created by the user; 1: the CMK is created automatically by an authorized Tencent Cloud service
+                     * <p>Filter by creator role. The default value 0 indicates CMKs created by the user, and 1 indicates CMKs automatically created by other authorized cloud products.</p>
                      */
                     uint64_t m_role;
                     bool m_roleHasBeenSet;
 
                     /**
-                     * ID of the HSM cluster. This field is only valid for Exclusive and Managed KMS instances.
+                     * <p>HSM cluster ID corresponding to KMS Advanced Edition (valid only for KMS Exclusive/Managed service instances). You can obtain it by calling the API to query the HSM cluster list or view it on the cluster page in the console.</p>
                      */
                     std::string m_hsmClusterId;
                     bool m_hsmClusterIdHasBeenSet;

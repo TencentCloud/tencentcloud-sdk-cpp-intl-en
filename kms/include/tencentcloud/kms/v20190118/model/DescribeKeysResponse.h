@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取The attribute information list returned.
-                     * @return KeyMetadatas The attribute information list returned.
+                     * 获取<p>List of returned attribute information</p>
+                     * @return KeyMetadatas <p>List of returned attribute information</p>
                      * 
                      */
                     std::vector<KeyMetadata> GetKeyMetadatas() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * The attribute information list returned.
+                     * <p>List of returned attribute information</p>
                      */
                     std::vector<KeyMetadata> m_keyMetadatas;
                     bool m_keyMetadatasHasBeenSet;

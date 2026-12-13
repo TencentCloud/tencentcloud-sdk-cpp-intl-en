@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Globally unique CMK ID
-                     * @return KeyId Globally unique CMK ID
+                     * 获取<p>Globally unique identifier of the CMK</p>
+                     * @return KeyId <p>Globally unique identifier of the CMK</p>
                      * 
                      */
                     std::string GetKeyId() const;
@@ -58,10 +58,8 @@ namespace TencentCloud
                     bool KeyIdHasBeenSet() const;
 
                     /**
-                     * 获取If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key.
-                     * @return Plaintext If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key.
+                     * 获取<p>If EncryptionPublicKey is not provided when calling this API, the value of this field is the Base64-encoded plaintext of the generated data key DataKey. You need to perform Base64 decoding to obtain the plaintext of DataKey.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext of DataKey.</p>
+                     * @return Plaintext <p>If EncryptionPublicKey is not provided when calling this API, the value of this field is the Base64-encoded plaintext of the generated data key DataKey. You need to perform Base64 decoding to obtain the plaintext of DataKey.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext of DataKey.</p>
                      * 
                      */
                     std::string GetPlaintext() const;
@@ -74,8 +72,8 @@ If `EncryptionPublicKey` is specified, this field will return the Base64-encoded
                     bool PlaintextHasBeenSet() const;
 
                     /**
-                     * 获取Ciphertext of the data key, which should be kept by yourself. KMS does not host user data keys. You can call the `Decrypt` API to get the plaintext of the data key from `CiphertextBlob`.
-                     * @return CiphertextBlob Ciphertext of the data key, which should be kept by yourself. KMS does not host user data keys. You can call the `Decrypt` API to get the plaintext of the data key from `CiphertextBlob`.
+                     * 获取<p>Ciphertext of the encrypted data key DataKey. You need to store the ciphertext yourself, as KMS does not host user data keys. You can obtain the plaintext of DataKey from CiphertextBlob by calling the Decrypt API.</p>
+                     * @return CiphertextBlob <p>Ciphertext of the encrypted data key DataKey. You need to store the ciphertext yourself, as KMS does not host user data keys. You can obtain the plaintext of DataKey from CiphertextBlob by calling the Decrypt API.</p>
                      * 
                      */
                     std::string GetCiphertextBlob() const;
@@ -88,8 +86,8 @@ If `EncryptionPublicKey` is specified, this field will return the Base64-encoded
                     bool CiphertextBlobHasBeenSet() const;
 
                     /**
-                     * 获取Globally unique id of the data key, returned when KMS hosting is enabled.
-                     * @return DataKeyId Globally unique id of the data key, returned when KMS hosting is enabled.
+                     * 获取<p>Globally unique identifier of DataKey, returned when KMS hosts the data key.</p>
+                     * @return DataKeyId <p>Globally unique identifier of DataKey, returned when KMS hosts the data key.</p>
                      * 
                      */
                     std::string GetDataKeyId() const;
@@ -102,8 +100,8 @@ If `EncryptionPublicKey` is specified, this field will return the Base64-encoded
                     bool DataKeyIdHasBeenSet() const;
 
                     /**
-                     * 获取Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error.
-                     * @return TagCode Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error.
+                     * 获取<p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
+                     * @return TagCode <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
                      * 
                      */
                     uint64_t GetTagCode() const;
@@ -116,8 +114,8 @@ If `EncryptionPublicKey` is specified, this field will return the Base64-encoded
                     bool TagCodeHasBeenSet() const;
 
                     /**
-                     * 获取Response of the Tag operation.
-                     * @return TagMsg Response of the Tag operation.
+                     * 获取<p>Return message of the tag operation</p>
+                     * @return TagMsg <p>Return message of the tag operation</p>
                      * 
                      */
                     std::string GetTagMsg() const;
@@ -132,38 +130,37 @@ If `EncryptionPublicKey` is specified, this field will return the Base64-encoded
                 private:
 
                     /**
-                     * Globally unique CMK ID
+                     * <p>Globally unique identifier of the CMK</p>
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;
 
                     /**
-                     * If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key.
+                     * <p>If EncryptionPublicKey is not provided when calling this API, the value of this field is the Base64-encoded plaintext of the generated data key DataKey. You need to perform Base64 decoding to obtain the plaintext of DataKey.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext of DataKey.</p>
                      */
                     std::string m_plaintext;
                     bool m_plaintextHasBeenSet;
 
                     /**
-                     * Ciphertext of the data key, which should be kept by yourself. KMS does not host user data keys. You can call the `Decrypt` API to get the plaintext of the data key from `CiphertextBlob`.
+                     * <p>Ciphertext of the encrypted data key DataKey. You need to store the ciphertext yourself, as KMS does not host user data keys. You can obtain the plaintext of DataKey from CiphertextBlob by calling the Decrypt API.</p>
                      */
                     std::string m_ciphertextBlob;
                     bool m_ciphertextBlobHasBeenSet;
 
                     /**
-                     * Globally unique id of the data key, returned when KMS hosting is enabled.
+                     * <p>Globally unique identifier of DataKey, returned when KMS hosts the data key.</p>
                      */
                     std::string m_dataKeyId;
                     bool m_dataKeyIdHasBeenSet;
 
                     /**
-                     * Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error.
+                     * <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
                      */
                     uint64_t m_tagCode;
                     bool m_tagCodeHasBeenSet;
 
                     /**
-                     * Response of the Tag operation.
+                     * <p>Return message of the tag operation</p>
                      */
                     std::string m_tagMsg;
                     bool m_tagMsgHasBeenSet;

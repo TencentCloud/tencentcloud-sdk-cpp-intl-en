@@ -220,6 +220,31 @@ namespace TencentCloud
                      */
                     bool DrmInfoHasBeenSet() const;
 
+                    /**
+                     * 获取<p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+                     * @return OutputObjectPath <p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+                     * 
+                     */
+                    std::string GetOutputObjectPath() const;
+
+                    /**
+                     * 设置<p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+                     * @param _outputObjectPath <p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+                     * 
+                     */
+                    void SetOutputObjectPath(const std::string& _outputObjectPath);
+
+                    /**
+                     * 判断参数 OutputObjectPath 是否已赋值
+                     * @return OutputObjectPath 是否已赋值
+                     * 
+                     */
+                    bool OutputObjectPathHasBeenSet() const;
+
                 private:
 
                     /**
@@ -269,6 +294,13 @@ namespace TencentCloud
                      */
                     ThirdPartyDrmInfo m_drmInfo;
                     bool m_drmInfoHasBeenSet;
+
+                    /**
+                     * <p>The save path of the output file.</p>
+<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+                     */
+                    std::string m_outputObjectPath;
+                    bool m_outputObjectPathHasBeenSet;
 
                 };
             }

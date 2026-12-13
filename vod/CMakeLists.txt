@@ -98,6 +98,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/CreateImageProcessingTemplateRequest.h
   include/tencentcloud/vod/v20180717/model/ModifyDefaultStorageRegionRequest.h
   include/tencentcloud/vod/v20180717/model/DeleteLLMComprehendTemplateRequest.h
+  include/tencentcloud/vod/v20180717/model/AigcImageTaskUsage.h
   include/tencentcloud/vod/v20180717/model/CloneCDNDomainRequest.h
   include/tencentcloud/vod/v20180717/model/AigcHunyuan3DOutputConfig.h
   include/tencentcloud/vod/v20180717/model/QualityInspectTaskOutput.h
@@ -1168,7 +1169,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/DeleteAnimatedGraphicsTemplateRequest.h
   include/tencentcloud/vod/v20180717/model/DeleteSnapshotByTimeOffsetTemplateRequest.h
   include/tencentcloud/vod/v20180717/model/DescribeAnimatedGraphicsTemplatesResponse.h
-  include/tencentcloud/vod/v20180717/model/ExtractCopyRightWatermarkTask.h
+  include/tencentcloud/vod/v20180717/model/AigcImageTaskSvgUsage.h
   include/tencentcloud/vod/v20180717/model/MediaAiAnalysisFrameTagItem.h
   include/tencentcloud/vod/v20180717/model/DeleteKnowledgeBaseRequest.h
   include/tencentcloud/vod/v20180717/model/QualityInspectItem.h
@@ -1220,6 +1221,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/EditMediaTaskOutput.h
   include/tencentcloud/vod/v20180717/model/HighlightSegmentItem.h
   include/tencentcloud/vod/v20180717/model/CreateReviewTemplateResponse.h
+  include/tencentcloud/vod/v20180717/model/ExtractCopyRightWatermarkTask.h
   include/tencentcloud/vod/v20180717/model/CreateSceneAigcVideoTaskRequest.h
   include/tencentcloud/vod/v20180717/model/DeleteWatermarkTemplateResponse.h
   include/tencentcloud/vod/v20180717/model/DeleteQualityInspectTemplateRequest.h
@@ -1319,6 +1321,7 @@ set(vod_src
   src/v20180717/model/CreateImageProcessingTemplateRequest.cpp
   src/v20180717/model/ModifyDefaultStorageRegionRequest.cpp
   src/v20180717/model/DeleteLLMComprehendTemplateRequest.cpp
+  src/v20180717/model/AigcImageTaskUsage.cpp
   src/v20180717/model/CloneCDNDomainRequest.cpp
   src/v20180717/model/AigcHunyuan3DOutputConfig.cpp
   src/v20180717/model/QualityInspectTaskOutput.cpp
@@ -2389,7 +2392,7 @@ set(vod_src
   src/v20180717/model/DeleteAnimatedGraphicsTemplateRequest.cpp
   src/v20180717/model/DeleteSnapshotByTimeOffsetTemplateRequest.cpp
   src/v20180717/model/DescribeAnimatedGraphicsTemplatesResponse.cpp
-  src/v20180717/model/ExtractCopyRightWatermarkTask.cpp
+  src/v20180717/model/AigcImageTaskSvgUsage.cpp
   src/v20180717/model/MediaAiAnalysisFrameTagItem.cpp
   src/v20180717/model/DeleteKnowledgeBaseRequest.cpp
   src/v20180717/model/QualityInspectItem.cpp
@@ -2441,6 +2444,7 @@ set(vod_src
   src/v20180717/model/EditMediaTaskOutput.cpp
   src/v20180717/model/HighlightSegmentItem.cpp
   src/v20180717/model/CreateReviewTemplateResponse.cpp
+  src/v20180717/model/ExtractCopyRightWatermarkTask.cpp
   src/v20180717/model/CreateSceneAigcVideoTaskRequest.cpp
   src/v20180717/model/DeleteWatermarkTemplateResponse.cpp
   src/v20180717/model/DeleteQualityInspectTemplateRequest.cpp

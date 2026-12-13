@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Response data key attribute information list.
-                     * @return DataKeyMetadatas Response data key attribute information list.
+                     * 获取<p>Returns a list of data key attribute information</p>
+                     * @return DataKeyMetadatas <p>Returns a list of data key attribute information</p>
                      * 
                      */
                     std::vector<DataKeyMetadata> GetDataKeyMetadatas() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Response data key attribute information list.
+                     * <p>Returns a list of data key attribute information</p>
                      */
                     std::vector<DataKeyMetadata> m_dataKeyMetadatas;
                     bool m_dataKeyMetadatasHasBeenSet;

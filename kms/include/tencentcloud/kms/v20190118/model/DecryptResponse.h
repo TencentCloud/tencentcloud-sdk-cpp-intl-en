@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Globally unique CMK ID
-                     * @return KeyId Globally unique CMK ID
+                     * 获取<p>Globally unique identifier of the CMK</p>
+                     * @return KeyId <p>Globally unique identifier of the CMK</p>
                      * 
                      */
                     std::string GetKeyId() const;
@@ -58,10 +58,8 @@ namespace TencentCloud
                     bool KeyIdHasBeenSet() const;
 
                     /**
-                     * 获取If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key.
-                     * @return Plaintext If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key.
+                     * 获取<p>If EncryptionPublicKey is not provided when calling this API, the value of this field is Base64-encoded plaintext. You need to perform Base64 decoding to obtain the plaintext.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext.</p>
+                     * @return Plaintext <p>If EncryptionPublicKey is not provided when calling this API, the value of this field is Base64-encoded plaintext. You need to perform Base64 decoding to obtain the plaintext.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext.</p>
                      * 
                      */
                     std::string GetPlaintext() const;
@@ -76,14 +74,13 @@ If `EncryptionPublicKey` is specified, this field will return the Base64-encoded
                 private:
 
                     /**
-                     * Globally unique CMK ID
+                     * <p>Globally unique identifier of the CMK</p>
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;
 
                     /**
-                     * If `EncryptionPublicKey` is left empty, a Base64-encoded ciphertext will be returned. To get the plaintext, you need to decode the ciphertext first.
-If `EncryptionPublicKey` is specified, this field will return the Base64-encoded ciphertext encrypted with the specified public key. To get the plaintext, you need to decode the ciphertext and upload the corresponding private key.
+                     * <p>If EncryptionPublicKey is not provided when calling this API, the value of this field is Base64-encoded plaintext. You need to perform Base64 decoding to obtain the plaintext.<br>If EncryptionPublicKey is provided when calling this API, the value of this field is the Base64-encoded ciphertext encrypted with the EncryptionPublicKey public key. You need to perform Base64 decoding first, and then use the private key corresponding to the uploaded public key for further decryption to obtain the plaintext.</p>
                      */
                     std::string m_plaintext;
                     bool m_plaintextHasBeenSet;

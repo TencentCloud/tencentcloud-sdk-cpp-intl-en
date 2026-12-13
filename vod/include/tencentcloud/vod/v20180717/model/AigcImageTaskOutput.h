@@ -25,6 +25,8 @@
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/vod/v20180717/model/AigcImageTaskOutputFileInfo.h>
+#include <tencentcloud/vod/v20180717/model/AigcImageTaskUsage.h>
+#include <tencentcloud/vod/v20180717/model/AigcImageTaskSvgUsage.h>
 
 
 namespace TencentCloud
@@ -68,6 +70,48 @@ namespace TencentCloud
                      */
                     bool FileInfosHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Usage of AIGC image generation tasks.</p>
+                     * @return Usage <p>Usage of AIGC image generation tasks.</p>
+                     * 
+                     */
+                    AigcImageTaskUsage GetUsage() const;
+
+                    /**
+                     * 设置<p>Usage of AIGC image generation tasks.</p>
+                     * @param _usage <p>Usage of AIGC image generation tasks.</p>
+                     * 
+                     */
+                    void SetUsage(const AigcImageTaskUsage& _usage);
+
+                    /**
+                     * 判断参数 Usage 是否已赋值
+                     * @return Usage 是否已赋值
+                     * 
+                     */
+                    bool UsageHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Average usage of AIGC image generation tasks.</p>
+                     * @return SvgUsage <p>Average usage of AIGC image generation tasks.</p>
+                     * 
+                     */
+                    AigcImageTaskSvgUsage GetSvgUsage() const;
+
+                    /**
+                     * 设置<p>Average usage of AIGC image generation tasks.</p>
+                     * @param _svgUsage <p>Average usage of AIGC image generation tasks.</p>
+                     * 
+                     */
+                    void SetSvgUsage(const AigcImageTaskSvgUsage& _svgUsage);
+
+                    /**
+                     * 判断参数 SvgUsage 是否已赋值
+                     * @return SvgUsage 是否已赋值
+                     * 
+                     */
+                    bool SvgUsageHasBeenSet() const;
+
                 private:
 
                     /**
@@ -75,6 +119,18 @@ namespace TencentCloud
                      */
                     std::vector<AigcImageTaskOutputFileInfo> m_fileInfos;
                     bool m_fileInfosHasBeenSet;
+
+                    /**
+                     * <p>Usage of AIGC image generation tasks.</p>
+                     */
+                    AigcImageTaskUsage m_usage;
+                    bool m_usageHasBeenSet;
+
+                    /**
+                     * <p>Average usage of AIGC image generation tasks.</p>
+                     */
+                    AigcImageTaskSvgUsage m_svgUsage;
+                    bool m_svgUsageHasBeenSet;
 
                 };
             }

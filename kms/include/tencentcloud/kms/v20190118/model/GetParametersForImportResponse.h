@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Unique ID of a CMK, which is used to specify the CMK into which to import key material.
-                     * @return KeyId Unique ID of a CMK, which is used to specify the CMK into which to import key material.
+                     * 获取<p>Unique identifier of the CMK, used to specify the target CMK for importing key material.</p>
+                     * @return KeyId <p>Unique identifier of the CMK, used to specify the target CMK for importing key material.</p>
                      * 
                      */
                     std::string GetKeyId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool KeyIdHasBeenSet() const;
 
                     /**
-                     * 获取The token required for importing key material, which is used as a parameter for `ImportKeyMaterial`.
-                     * @return ImportToken The token required for importing key material, which is used as a parameter for `ImportKeyMaterial`.
+                     * 获取<p>token required for importing key material, used as a parameter of ImportKeyMaterial.</p>
+                     * @return ImportToken <p>token required for importing key material, used as a parameter of ImportKeyMaterial.</p>
                      * 
                      */
                     std::string GetImportToken() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool ImportTokenHasBeenSet() const;
 
                     /**
-                     * 获取The Base64-encoded RSA public key used to encrypt key material before importing it with `ImportKeyMaterial`.
-                     * @return PublicKey The Base64-encoded RSA public key used to encrypt key material before importing it with `ImportKeyMaterial`.
+                     * 获取<p>RSA public key used to encrypt key material, Base64-encoded. Use the public key decoded from the Base64-encoded PublicKey to encrypt the imported key material, and then use the ciphertext as a parameter of ImportKeyMaterial.</p>
+                     * @return PublicKey <p>RSA public key used to encrypt key material, Base64-encoded. Use the public key decoded from the Base64-encoded PublicKey to encrypt the imported key material, and then use the ciphertext as a parameter of ImportKeyMaterial.</p>
                      * 
                      */
                     std::string GetPublicKey() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool PublicKeyHasBeenSet() const;
 
                     /**
-                     * 获取Validity period of the token and public key. A token and public key can only be imported when they are valid. If they are expired, you will need to call the `GetParametersForImport` API again to get a new token and public key.
-                     * @return ParametersValidTo Validity period of the token and public key. A token and public key can only be imported when they are valid. If they are expired, you will need to call the `GetParametersForImport` API again to get a new token and public key.
+                     * 获取<p>Validity period of the export token and public key. After this period, the key material cannot be imported, and you need to call GetParametersForImport again to obtain new ones.</p>
+                     * @return ParametersValidTo <p>Validity period of the export token and public key. After this period, the key material cannot be imported, and you need to call GetParametersForImport again to obtain new ones.</p>
                      * 
                      */
                     uint64_t GetParametersValidTo() const;
@@ -102,25 +102,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Unique ID of a CMK, which is used to specify the CMK into which to import key material.
+                     * <p>Unique identifier of the CMK, used to specify the target CMK for importing key material.</p>
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;
 
                     /**
-                     * The token required for importing key material, which is used as a parameter for `ImportKeyMaterial`.
+                     * <p>token required for importing key material, used as a parameter of ImportKeyMaterial.</p>
                      */
                     std::string m_importToken;
                     bool m_importTokenHasBeenSet;
 
                     /**
-                     * The Base64-encoded RSA public key used to encrypt key material before importing it with `ImportKeyMaterial`.
+                     * <p>RSA public key used to encrypt key material, Base64-encoded. Use the public key decoded from the Base64-encoded PublicKey to encrypt the imported key material, and then use the ciphertext as a parameter of ImportKeyMaterial.</p>
                      */
                     std::string m_publicKey;
                     bool m_publicKeyHasBeenSet;
 
                     /**
-                     * Validity period of the token and public key. A token and public key can only be imported when they are valid. If they are expired, you will need to call the `GetParametersForImport` API again to get a new token and public key.
+                     * <p>Validity period of the export token and public key. After this period, the key material cannot be imported, and you need to call GetParametersForImport again to obtain new ones.</p>
                      */
                     uint64_t m_parametersValidTo;
                     bool m_parametersValidToHasBeenSet;

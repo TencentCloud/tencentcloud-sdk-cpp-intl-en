@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Globally unique white-box key ID
-                     * @return KeyId Globally unique white-box key ID
+                     * 获取<p>Globally unique identifier of the white-box key</p>
+                     * @return KeyId <p>Globally unique identifier of the white-box key</p>
                      * 
                      */
                     std::string GetKeyId() const;
 
                     /**
-                     * 设置Globally unique white-box key ID
-                     * @param _keyId Globally unique white-box key ID
+                     * 设置<p>Globally unique identifier of the white-box key</p>
+                     * @param _keyId <p>Globally unique identifier of the white-box key</p>
                      * 
                      */
                     void SetKeyId(const std::string& _keyId);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Globally unique white-box key ID
+                     * <p>Globally unique identifier of the white-box key</p>
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;

@@ -396,6 +396,20 @@ namespace TencentCloud
                      */
                     bool MultiAccountUsedCountHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Number of expansion packages for the root key</p><p>Unit: count</p>
+                     * @return CmkExtPackCount <p>Number of expansion packages for the root key</p><p>Unit: count</p>
+                     * 
+                     */
+                    uint64_t GetCmkExtPackCount() const;
+
+                    /**
+                     * 判断参数 CmkExtPackCount 是否已赋值
+                     * @return CmkExtPackCount 是否已赋值
+                     * 
+                     */
+                    bool CmkExtPackCountHasBeenSet() const;
+
                 private:
 
                     /**
@@ -547,6 +561,12 @@ namespace TencentCloud
                      */
                     uint64_t m_multiAccountUsedCount;
                     bool m_multiAccountUsedCountHasBeenSet;
+
+                    /**
+                     * <p>Number of expansion packages for the root key</p><p>Unit: count</p>
+                     */
+                    uint64_t m_cmkExtPackCount;
+                    bool m_cmkExtPackCountHasBeenSet;
 
                 };
             }

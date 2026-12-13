@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Specifies the ID list of datakeys to query. supports up to 100 DataKey ids in a batch query.
-                     * @return DataKeyIds Specifies the ID list of datakeys to query. supports up to 100 DataKey ids in a batch query.
+                     * 获取<p>List of DataKey IDs to query. A maximum of 100 DataKeyIds are supported for a batch query. You can obtain the IDs by calling the data key list API or viewing them in the console.</p>
+                     * @return DataKeyIds <p>List of DataKey IDs to query. A maximum of 100 DataKeyIds are supported for a batch query. You can obtain the IDs by calling the data key list API or viewing them in the console.</p>
                      * 
                      */
                     std::vector<std::string> GetDataKeyIds() const;
 
                     /**
-                     * 设置Specifies the ID list of datakeys to query. supports up to 100 DataKey ids in a batch query.
-                     * @param _dataKeyIds Specifies the ID list of datakeys to query. supports up to 100 DataKey ids in a batch query.
+                     * 设置<p>List of DataKey IDs to query. A maximum of 100 DataKeyIds are supported for a batch query. You can obtain the IDs by calling the data key list API or viewing them in the console.</p>
+                     * @param _dataKeyIds <p>List of DataKey IDs to query. A maximum of 100 DataKeyIds are supported for a batch query. You can obtain the IDs by calling the data key list API or viewing them in the console.</p>
                      * 
                      */
                     void SetDataKeyIds(const std::vector<std::string>& _dataKeyIds);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool DataKeyIdsHasBeenSet() const;
 
                     /**
-                     * 获取Trusted service member account information. valid at that time when the current account is admin or delegated admin.
-                     * @return MemberAccount Trusted service member account information. valid at that time when the current account is admin or delegated admin.
+                     * 获取<p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
+                     * @return MemberAccount <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
                      * 
                      */
                     MemberAccount GetMemberAccount() const;
 
                     /**
-                     * 设置Trusted service member account information. valid at that time when the current account is admin or delegated admin.
-                     * @param _memberAccount Trusted service member account information. valid at that time when the current account is admin or delegated admin.
+                     * 设置<p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
+                     * @param _memberAccount <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
                      * 
                      */
                     void SetMemberAccount(const MemberAccount& _memberAccount);
@@ -88,13 +88,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Specifies the ID list of datakeys to query. supports up to 100 DataKey ids in a batch query.
+                     * <p>List of DataKey IDs to query. A maximum of 100 DataKeyIds are supported for a batch query. You can obtain the IDs by calling the data key list API or viewing them in the console.</p>
                      */
                     std::vector<std::string> m_dataKeyIds;
                     bool m_dataKeyIdsHasBeenSet;
 
                     /**
-                     * Trusted service member account information. valid at that time when the current account is admin or delegated admin.
+                     * <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
                      */
                     MemberAccount m_memberAccount;
                     bool m_memberAccountHasBeenSet;

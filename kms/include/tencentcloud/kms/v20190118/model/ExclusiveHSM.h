@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Dedicated cluster Id.
-                     * @return HsmClusterId Dedicated cluster Id.
+                     * 获取<p>Dedicated cluster Id</p>
+                     * @return HsmClusterId <p>Dedicated cluster Id</p>
                      * 
                      */
                     std::string GetHsmClusterId() const;
 
                     /**
-                     * 设置Dedicated cluster Id.
-                     * @param _hsmClusterId Dedicated cluster Id.
+                     * 设置<p>Dedicated cluster Id</p>
+                     * @param _hsmClusterId <p>Dedicated cluster Id</p>
                      * 
                      */
                     void SetHsmClusterId(const std::string& _hsmClusterId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool HsmClusterIdHasBeenSet() const;
 
                     /**
-                     * 获取Dedicated cluster name.
-                     * @return HsmClusterName Dedicated cluster name.
+                     * 获取<p>Dedicated cluster name</p>
+                     * @return HsmClusterName <p>Dedicated cluster name</p>
                      * 
                      */
                     std::string GetHsmClusterName() const;
 
                     /**
-                     * 设置Dedicated cluster name.
-                     * @param _hsmClusterName Dedicated cluster name.
+                     * 设置<p>Dedicated cluster name</p>
+                     * @param _hsmClusterName <p>Dedicated cluster name</p>
                      * 
                      */
                     void SetHsmClusterName(const std::string& _hsmClusterName);
@@ -88,19 +88,73 @@ namespace TencentCloud
                      */
                     bool HsmClusterNameHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Usage of the root key</p><p>Unit: count</p>
+                     * @return CmkUserCount <p>Usage of the root key</p><p>Unit: count</p>
+                     * 
+                     */
+                    uint64_t GetCmkUserCount() const;
+
+                    /**
+                     * 设置<p>Usage of the root key</p><p>Unit: count</p>
+                     * @param _cmkUserCount <p>Usage of the root key</p><p>Unit: count</p>
+                     * 
+                     */
+                    void SetCmkUserCount(const uint64_t& _cmkUserCount);
+
+                    /**
+                     * 判断参数 CmkUserCount 是否已赋值
+                     * @return CmkUserCount 是否已赋值
+                     * 
+                     */
+                    bool CmkUserCountHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Quota of root keys</p><p>Unit: count</p>
+                     * @return CmkLimit <p>Quota of root keys</p><p>Unit: count</p>
+                     * 
+                     */
+                    uint64_t GetCmkLimit() const;
+
+                    /**
+                     * 设置<p>Quota of root keys</p><p>Unit: count</p>
+                     * @param _cmkLimit <p>Quota of root keys</p><p>Unit: count</p>
+                     * 
+                     */
+                    void SetCmkLimit(const uint64_t& _cmkLimit);
+
+                    /**
+                     * 判断参数 CmkLimit 是否已赋值
+                     * @return CmkLimit 是否已赋值
+                     * 
+                     */
+                    bool CmkLimitHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Dedicated cluster Id.
+                     * <p>Dedicated cluster Id</p>
                      */
                     std::string m_hsmClusterId;
                     bool m_hsmClusterIdHasBeenSet;
 
                     /**
-                     * Dedicated cluster name.
+                     * <p>Dedicated cluster name</p>
                      */
                     std::string m_hsmClusterName;
                     bool m_hsmClusterNameHasBeenSet;
+
+                    /**
+                     * <p>Usage of the root key</p><p>Unit: count</p>
+                     */
+                    uint64_t m_cmkUserCount;
+                    bool m_cmkUserCountHasBeenSet;
+
+                    /**
+                     * <p>Quota of root keys</p><p>Unit: count</p>
+                     */
+                    uint64_t m_cmkLimit;
+                    bool m_cmkLimitHasBeenSet;
 
                 };
             }

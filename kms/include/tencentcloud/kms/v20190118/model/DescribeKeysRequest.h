@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取List of IDs of the CMKs to be queried in batches. Up to 100 `KeyId` values are supported in one query.
-                     * @return KeyIds List of IDs of the CMKs to be queried in batches. Up to 100 `KeyId` values are supported in one query.
+                     * 获取<p>List of CMK IDs to query. A maximum of 100 KeyIds are supported for a batch query. You can obtain the IDs by calling the API to query the CMK list or viewing them in the CMK list in the console.</p>
+                     * @return KeyIds <p>List of CMK IDs to query. A maximum of 100 KeyIds are supported for a batch query. You can obtain the IDs by calling the API to query the CMK list or viewing them in the CMK list in the console.</p>
                      * 
                      */
                     std::vector<std::string> GetKeyIds() const;
 
                     /**
-                     * 设置List of IDs of the CMKs to be queried in batches. Up to 100 `KeyId` values are supported in one query.
-                     * @param _keyIds List of IDs of the CMKs to be queried in batches. Up to 100 `KeyId` values are supported in one query.
+                     * 设置<p>List of CMK IDs to query. A maximum of 100 KeyIds are supported for a batch query. You can obtain the IDs by calling the API to query the CMK list or viewing them in the CMK list in the console.</p>
+                     * @param _keyIds <p>List of CMK IDs to query. A maximum of 100 KeyIds are supported for a batch query. You can obtain the IDs by calling the API to query the CMK list or viewing them in the CMK list in the console.</p>
                      * 
                      */
                     void SetKeyIds(const std::vector<std::string>& _keyIds);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool KeyIdsHasBeenSet() const;
 
                     /**
-                     * 获取Trusted service member account information. valid at that time when the current account is admin or delegated admin.
-                     * @return MemberAccount Trusted service member account information. valid at that time when the current account is admin or delegated admin.
+                     * 获取<p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
+                     * @return MemberAccount <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
                      * 
                      */
                     MemberAccount GetMemberAccount() const;
 
                     /**
-                     * 设置Trusted service member account information. valid at that time when the current account is admin or delegated admin.
-                     * @param _memberAccount Trusted service member account information. valid at that time when the current account is admin or delegated admin.
+                     * 设置<p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
+                     * @param _memberAccount <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
                      * 
                      */
                     void SetMemberAccount(const MemberAccount& _memberAccount);
@@ -88,13 +88,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * List of IDs of the CMKs to be queried in batches. Up to 100 `KeyId` values are supported in one query.
+                     * <p>List of CMK IDs to query. A maximum of 100 KeyIds are supported for a batch query. You can obtain the IDs by calling the API to query the CMK list or viewing them in the CMK list in the console.</p>
                      */
                     std::vector<std::string> m_keyIds;
                     bool m_keyIdsHasBeenSet;
 
                     /**
-                     * Trusted service member account information. valid at that time when the current account is admin or delegated admin.
+                     * <p>Member account information of the trusted service. This parameter is valid only when the current account is an administrator or delegated administrator.</p>
                      */
                     MemberAccount m_memberAccount;
                     bool m_memberAccountHasBeenSet;

@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Globally unique CMK id.
-                     * @return KeyId Globally unique CMK id.
+                     * 获取<p>Globally unique identifier of the CMK</p>
+                     * @return KeyId <p>Globally unique identifier of the CMK</p>
                      * 
                      */
                     std::string GetKeyId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool KeyIdHasBeenSet() const;
 
                     /**
-                     * 获取Globally unique id of DataKey. no. show on portal/domestic and international sites.
-                     * @return DataKeyId Globally unique id of DataKey. no. show on portal/domestic and international sites.
+                     * 获取<p>Globally unique identifier of DataKey</p>
+                     * @return DataKeyId <p>Globally unique identifier of DataKey</p>
                      * 
                      */
                     std::string GetDataKeyId() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool DataKeyIdHasBeenSet() const;
 
                     /**
-                     * 获取Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error.
-                     * @return TagCode Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error.
+                     * 获取<p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
+                     * @return TagCode <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
                      * 
                      */
                     uint64_t GetTagCode() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool TagCodeHasBeenSet() const;
 
                     /**
-                     * 获取Response of the Tag operation.
-                     * @return TagMsg Response of the Tag operation.
+                     * 获取<p>Return message of the tag operation</p>
+                     * @return TagMsg <p>Return message of the tag operation</p>
                      * 
                      */
                     std::string GetTagMsg() const;
@@ -102,25 +102,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Globally unique CMK id.
+                     * <p>Globally unique identifier of the CMK</p>
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;
 
                     /**
-                     * Globally unique id of DataKey. no. show on portal/domestic and international sites.
+                     * <p>Globally unique identifier of DataKey</p>
                      */
                     std::string m_dataKeyId;
                     bool m_dataKeyIdHasBeenSet;
 
                     /**
-                     * Response code of the Tag operation. 0: success; 1: internal error; 2: business processing error.
+                     * <p>Return code of the tag operation. 0: success; 1: internal error; 2: business processing error</p>
                      */
                     uint64_t m_tagCode;
                     bool m_tagCodeHasBeenSet;
 
                     /**
-                     * Response of the Tag operation.
+                     * <p>Return message of the tag operation</p>
                      */
                     std::string m_tagMsg;
                     bool m_tagMsgHasBeenSet;

@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Unique CMK ID
-                     * @return KeyId Unique CMK ID
+                     * 获取<p>Unique identifier of the CMK</p>
+                     * @return KeyId <p>Unique identifier of the CMK</p>
                      * 
                      */
                     std::string GetKeyId() const;
 
                     /**
-                     * 设置Unique CMK ID
-                     * @param _keyId Unique CMK ID
+                     * 设置<p>Unique identifier of the CMK</p>
+                     * @param _keyId <p>Unique identifier of the CMK</p>
                      * 
                      */
                     void SetKeyId(const std::string& _keyId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool KeyIdHasBeenSet() const;
 
                     /**
-                     * 获取Base64-encoded ciphertext encrypted with `PublicKey`
-                     * @return Ciphertext Base64-encoded ciphertext encrypted with `PublicKey`
+                     * 获取<p>Ciphertext encrypted with PublicKey, Base64-encoded</p>
+                     * @return Ciphertext <p>Ciphertext encrypted with PublicKey, Base64-encoded</p>
                      * 
                      */
                     std::string GetCiphertext() const;
 
                     /**
-                     * 设置Base64-encoded ciphertext encrypted with `PublicKey`
-                     * @param _ciphertext Base64-encoded ciphertext encrypted with `PublicKey`
+                     * 设置<p>Ciphertext encrypted with PublicKey, Base64-encoded</p>
+                     * @param _ciphertext <p>Ciphertext encrypted with PublicKey, Base64-encoded</p>
                      * 
                      */
                     void SetCiphertext(const std::string& _ciphertext);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool CiphertextHasBeenSet() const;
 
                     /**
-                     * 获取Corresponding algorithm when a public key is used for encryption. Valid values: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, RSAES_OAEP_SHA_256
-                     * @return Algorithm Corresponding algorithm when a public key is used for encryption. Valid values: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, RSAES_OAEP_SHA_256
+                     * 获取<p>Algorithm used for public key encryption. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
+                     * @return Algorithm <p>Algorithm used for public key encryption. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
                      * 
                      */
                     std::string GetAlgorithm() const;
 
                     /**
-                     * 设置Corresponding algorithm when a public key is used for encryption. Valid values: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, RSAES_OAEP_SHA_256
-                     * @param _algorithm Corresponding algorithm when a public key is used for encryption. Valid values: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, RSAES_OAEP_SHA_256
+                     * 设置<p>Algorithm used for public key encryption. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
+                     * @param _algorithm <p>Algorithm used for public key encryption. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
                      * 
                      */
                     void SetAlgorithm(const std::string& _algorithm);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Unique CMK ID
+                     * <p>Unique identifier of the CMK</p>
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;
 
                     /**
-                     * Base64-encoded ciphertext encrypted with `PublicKey`
+                     * <p>Ciphertext encrypted with PublicKey, Base64-encoded</p>
                      */
                     std::string m_ciphertext;
                     bool m_ciphertextHasBeenSet;
 
                     /**
-                     * Corresponding algorithm when a public key is used for encryption. Valid values: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, RSAES_OAEP_SHA_256
+                     * <p>Algorithm used for public key encryption. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
                      */
                     std::string m_algorithm;
                     bool m_algorithmHasBeenSet;

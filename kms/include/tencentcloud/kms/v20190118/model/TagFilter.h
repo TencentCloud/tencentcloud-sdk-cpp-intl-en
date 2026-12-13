@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Tag key
-                     * @return TagKey Tag key
+                     * 获取<p>Tag key.</p>
+                     * @return TagKey <p>Tag key.</p>
                      * 
                      */
                     std::string GetTagKey() const;
 
                     /**
-                     * 设置Tag key
-                     * @param _tagKey Tag key
+                     * 设置<p>Tag key.</p>
+                     * @param _tagKey <p>Tag key.</p>
                      * 
                      */
                     void SetTagKey(const std::string& _tagKey);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool TagKeyHasBeenSet() const;
 
                     /**
-                     * 获取Tag value
-                     * @return TagValue Tag value
+                     * 获取<p>Tag value.</p>
+                     * @return TagValue <p>Tag value.</p>
                      * 
                      */
                     std::vector<std::string> GetTagValue() const;
 
                     /**
-                     * 设置Tag value
-                     * @param _tagValue Tag value
+                     * 设置<p>Tag value.</p>
+                     * @param _tagValue <p>Tag value.</p>
                      * 
                      */
                     void SetTagValue(const std::vector<std::string>& _tagValue);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Tag key
+                     * <p>Tag key.</p>
                      */
                     std::string m_tagKey;
                     bool m_tagKeyHasBeenSet;
 
                     /**
-                     * Tag value
+                     * <p>Tag value.</p>
                      */
                     std::vector<std::string> m_tagValue;
                     bool m_tagValueHasBeenSet;

@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取List of globally unique white-box key IDs. Note: you should make sure that all provided `KeyId` values are in valid format, unique, and actually exist. Up to 50 ones are allowed.
-                     * @return KeyIds List of globally unique white-box key IDs. Note: you should make sure that all provided `KeyId` values are in valid format, unique, and actually exist. Up to 50 ones are allowed.
+                     * 获取<p>List of globally unique identifiers of white-box keys. Note: Ensure that all provided KeyIds are in valid format, not duplicated, no more than 50 in number, and all exist.</p>
+                     * @return KeyIds <p>List of globally unique identifiers of white-box keys. Note: Ensure that all provided KeyIds are in valid format, not duplicated, no more than 50 in number, and all exist.</p>
                      * 
                      */
                     std::vector<std::string> GetKeyIds() const;
 
                     /**
-                     * 设置List of globally unique white-box key IDs. Note: you should make sure that all provided `KeyId` values are in valid format, unique, and actually exist. Up to 50 ones are allowed.
-                     * @param _keyIds List of globally unique white-box key IDs. Note: you should make sure that all provided `KeyId` values are in valid format, unique, and actually exist. Up to 50 ones are allowed.
+                     * 设置<p>List of globally unique identifiers of white-box keys. Note: Ensure that all provided KeyIds are in valid format, not duplicated, no more than 50 in number, and all exist.</p>
+                     * @param _keyIds <p>List of globally unique identifiers of white-box keys. Note: Ensure that all provided KeyIds are in valid format, not duplicated, no more than 50 in number, and all exist.</p>
                      * 
                      */
                     void SetKeyIds(const std::vector<std::string>& _keyIds);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * List of globally unique white-box key IDs. Note: you should make sure that all provided `KeyId` values are in valid format, unique, and actually exist. Up to 50 ones are allowed.
+                     * <p>List of globally unique identifiers of white-box keys. Note: Ensure that all provided KeyIds are in valid format, not duplicated, no more than 50 in number, and all exist.</p>
                      */
                     std::vector<std::string> m_keyIds;
                     bool m_keyIdsHasBeenSet;

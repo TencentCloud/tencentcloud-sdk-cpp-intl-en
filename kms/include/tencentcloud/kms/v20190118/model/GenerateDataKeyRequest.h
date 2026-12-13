@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Globally unique CMK ID
-                     * @return KeyId Globally unique CMK ID
+                     * 获取<p>Globally unique identifier of the CMK</p>
+                     * @return KeyId <p>Globally unique identifier of the CMK</p>
                      * 
                      */
                     std::string GetKeyId() const;
 
                     /**
-                     * 设置Globally unique CMK ID
-                     * @param _keyId Globally unique CMK ID
+                     * 设置<p>Globally unique identifier of the CMK</p>
+                     * @param _keyId <p>Globally unique identifier of the CMK</p>
                      * 
                      */
                     void SetKeyId(const std::string& _keyId);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool KeyIdHasBeenSet() const;
 
                     /**
-                     * 获取Specifies the encryption algorithm and size of the `DataKey`. Valid values: AES_128, AES_256. Either `KeySpec` or `NumberOfBytes` must be specified.
-                     * @return KeySpec Specifies the encryption algorithm and size of the `DataKey`. Valid values: AES_128, AES_256. Either `KeySpec` or `NumberOfBytes` must be specified.
+                     * 获取<p>Specifies the encryption algorithm and size for generating the data key. Valid values: AES_128 and AES_256. Either KeySpec or NumberOfBytes must be specified.</p>
+                     * @return KeySpec <p>Specifies the encryption algorithm and size for generating the data key. Valid values: AES_128 and AES_256. Either KeySpec or NumberOfBytes must be specified.</p>
                      * 
                      */
                     std::string GetKeySpec() const;
 
                     /**
-                     * 设置Specifies the encryption algorithm and size of the `DataKey`. Valid values: AES_128, AES_256. Either `KeySpec` or `NumberOfBytes` must be specified.
-                     * @param _keySpec Specifies the encryption algorithm and size of the `DataKey`. Valid values: AES_128, AES_256. Either `KeySpec` or `NumberOfBytes` must be specified.
+                     * 设置<p>Specifies the encryption algorithm and size for generating the data key. Valid values: AES_128 and AES_256. Either KeySpec or NumberOfBytes must be specified.</p>
+                     * @param _keySpec <p>Specifies the encryption algorithm and size for generating the data key. Valid values: AES_128 and AES_256. Either KeySpec or NumberOfBytes must be specified.</p>
                      * 
                      */
                     void SetKeySpec(const std::string& _keySpec);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool KeySpecHasBeenSet() const;
 
                     /**
-                     * 获取Length of the `DataKey`. If both `NumberOfBytes` and `KeySpec` are specified, `NumberOfBytes` will prevail. Minimum value: 1; maximum value: 1024. Either `KeySpec` or `NumberOfBytes` must be specified.
-                     * @return NumberOfBytes Length of the `DataKey`. If both `NumberOfBytes` and `KeySpec` are specified, `NumberOfBytes` will prevail. Minimum value: 1; maximum value: 1024. Either `KeySpec` or `NumberOfBytes` must be specified.
+                     * 获取<p>Length of the generated data key. If both NumberOfBytes and KeySpec are specified, NumberOfBytes prevails. The minimum value is 1, and the maximum value is 1024. Either KeySpec or NumberOfBytes must be specified.</p>
+                     * @return NumberOfBytes <p>Length of the generated data key. If both NumberOfBytes and KeySpec are specified, NumberOfBytes prevails. The minimum value is 1, and the maximum value is 1024. Either KeySpec or NumberOfBytes must be specified.</p>
                      * 
                      */
                     uint64_t GetNumberOfBytes() const;
 
                     /**
-                     * 设置Length of the `DataKey`. If both `NumberOfBytes` and `KeySpec` are specified, `NumberOfBytes` will prevail. Minimum value: 1; maximum value: 1024. Either `KeySpec` or `NumberOfBytes` must be specified.
-                     * @param _numberOfBytes Length of the `DataKey`. If both `NumberOfBytes` and `KeySpec` are specified, `NumberOfBytes` will prevail. Minimum value: 1; maximum value: 1024. Either `KeySpec` or `NumberOfBytes` must be specified.
+                     * 设置<p>Length of the generated data key. If both NumberOfBytes and KeySpec are specified, NumberOfBytes prevails. The minimum value is 1, and the maximum value is 1024. Either KeySpec or NumberOfBytes must be specified.</p>
+                     * @param _numberOfBytes <p>Length of the generated data key. If both NumberOfBytes and KeySpec are specified, NumberOfBytes prevails. The minimum value is 1, and the maximum value is 1024. Either KeySpec or NumberOfBytes must be specified.</p>
                      * 
                      */
                     void SetNumberOfBytes(const uint64_t& _numberOfBytes);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool NumberOfBytesHasBeenSet() const;
 
                     /**
-                     * 获取JSON string of key-value pair. If this field is used, the same string should be entered when the returned `DataKey` is decrypted.
-                     * @return EncryptionContext JSON string of key-value pair. If this field is used, the same string should be entered when the returned `DataKey` is decrypted.
+                     * 获取<p>json string of key/value pairs. If this field is used, the same string must be provided when decrypting the returned DataKey.</p>
+                     * @return EncryptionContext <p>json string of key/value pairs. If this field is used, the same string must be provided when decrypting the returned DataKey.</p>
                      * 
                      */
                     std::string GetEncryptionContext() const;
 
                     /**
-                     * 设置JSON string of key-value pair. If this field is used, the same string should be entered when the returned `DataKey` is decrypted.
-                     * @param _encryptionContext JSON string of key-value pair. If this field is used, the same string should be entered when the returned `DataKey` is decrypted.
+                     * 设置<p>json string of key/value pairs. If this field is used, the same string must be provided when decrypting the returned DataKey.</p>
+                     * @param _encryptionContext <p>json string of key/value pairs. If this field is used, the same string must be provided when decrypting the returned DataKey.</p>
                      * 
                      */
                     void SetEncryptionContext(const std::string& _encryptionContext);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool EncryptionContextHasBeenSet() const;
 
                     /**
-                     * 获取PEM-encoded public key (2048-bit RSA/SM2 key), which can be used to encrypt the `Plaintext` returned. If this field is left empty, the `Plaintext` will not be encrypted.
-                     * @return EncryptionPublicKey PEM-encoded public key (2048-bit RSA/SM2 key), which can be used to encrypt the `Plaintext` returned. If this field is left empty, the `Plaintext` will not be encrypted.
+                     * 获取<p>Public key string in PEM format. RSA2048, RSA3072, RSA4096, and SM2 public keys are supported. It is used to encrypt the Plaintext value in the returned data. If this parameter is left empty, the Plaintext value will not be encrypted.</p>
+                     * @return EncryptionPublicKey <p>Public key string in PEM format. RSA2048, RSA3072, RSA4096, and SM2 public keys are supported. It is used to encrypt the Plaintext value in the returned data. If this parameter is left empty, the Plaintext value will not be encrypted.</p>
                      * 
                      */
                     std::string GetEncryptionPublicKey() const;
 
                     /**
-                     * 设置PEM-encoded public key (2048-bit RSA/SM2 key), which can be used to encrypt the `Plaintext` returned. If this field is left empty, the `Plaintext` will not be encrypted.
-                     * @param _encryptionPublicKey PEM-encoded public key (2048-bit RSA/SM2 key), which can be used to encrypt the `Plaintext` returned. If this field is left empty, the `Plaintext` will not be encrypted.
+                     * 设置<p>Public key string in PEM format. RSA2048, RSA3072, RSA4096, and SM2 public keys are supported. It is used to encrypt the Plaintext value in the returned data. If this parameter is left empty, the Plaintext value will not be encrypted.</p>
+                     * @param _encryptionPublicKey <p>Public key string in PEM format. RSA2048, RSA3072, RSA4096, and SM2 public keys are supported. It is used to encrypt the Plaintext value in the returned data. If this parameter is left empty, the Plaintext value will not be encrypted.</p>
                      * 
                      */
                     void SetEncryptionPublicKey(const std::string& _encryptionPublicKey);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool EncryptionPublicKeyHasBeenSet() const;
 
                     /**
-                     * 获取Asymmetric encryption algorithm. Valid values: `SM2` (C1C3C2 ciphertext is returned), `SM2_C1C3C2_ASN1` (C1C3C2 ASN1 ciphertext is returned), `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, and `RSAES_OAEP_SHA_256`. This field is used in combination with `EncryptionPublicKey` for encryption. If it is left empty, an SM2 public key will be used by default.
-                     * @return EncryptionAlgorithm Asymmetric encryption algorithm. Valid values: `SM2` (C1C3C2 ciphertext is returned), `SM2_C1C3C2_ASN1` (C1C3C2 ASN1 ciphertext is returned), `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, and `RSAES_OAEP_SHA_256`. This field is used in combination with `EncryptionPublicKey` for encryption. If it is left empty, an SM2 public key will be used by default.
+                     * 获取<p>Asymmetric encryption algorithm, used together with EncryptionPublicKey to encrypt the returned data. Currently supported algorithms: SM2 (returns ciphertext in C1C3C2 format), SM2_C1C3C2_ASN1 (returns ciphertext in C1C3C2 ASN1 format), RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256. If this parameter is left empty, SM2 is used by default.</p>
+                     * @return EncryptionAlgorithm <p>Asymmetric encryption algorithm, used together with EncryptionPublicKey to encrypt the returned data. Currently supported algorithms: SM2 (returns ciphertext in C1C3C2 format), SM2_C1C3C2_ASN1 (returns ciphertext in C1C3C2 ASN1 format), RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256. If this parameter is left empty, SM2 is used by default.</p>
                      * 
                      */
                     std::string GetEncryptionAlgorithm() const;
 
                     /**
-                     * 设置Asymmetric encryption algorithm. Valid values: `SM2` (C1C3C2 ciphertext is returned), `SM2_C1C3C2_ASN1` (C1C3C2 ASN1 ciphertext is returned), `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, and `RSAES_OAEP_SHA_256`. This field is used in combination with `EncryptionPublicKey` for encryption. If it is left empty, an SM2 public key will be used by default.
-                     * @param _encryptionAlgorithm Asymmetric encryption algorithm. Valid values: `SM2` (C1C3C2 ciphertext is returned), `SM2_C1C3C2_ASN1` (C1C3C2 ASN1 ciphertext is returned), `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, and `RSAES_OAEP_SHA_256`. This field is used in combination with `EncryptionPublicKey` for encryption. If it is left empty, an SM2 public key will be used by default.
+                     * 设置<p>Asymmetric encryption algorithm, used together with EncryptionPublicKey to encrypt the returned data. Currently supported algorithms: SM2 (returns ciphertext in C1C3C2 format), SM2_C1C3C2_ASN1 (returns ciphertext in C1C3C2 ASN1 format), RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256. If this parameter is left empty, SM2 is used by default.</p>
+                     * @param _encryptionAlgorithm <p>Asymmetric encryption algorithm, used together with EncryptionPublicKey to encrypt the returned data. Currently supported algorithms: SM2 (returns ciphertext in C1C3C2 format), SM2_C1C3C2_ASN1 (returns ciphertext in C1C3C2 ASN1 format), RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256. If this parameter is left empty, SM2 is used by default.</p>
                      * 
                      */
                     void SetEncryptionAlgorithm(const std::string& _encryptionAlgorithm);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool EncryptionAlgorithmHasBeenSet() const;
 
                     /**
-                     * 获取Indicates whether the data generated key is managed by KMS. 1 means the key is managed and saved by KMS. 0 means the key is not managed by KMS.
-                     * @return IsHostedByKms Indicates whether the data generated key is managed by KMS. 1 means the key is managed and saved by KMS. 0 means the key is not managed by KMS.
+                     * 获取<p>Indicates whether the generated data key is hosted by KMS. 1: Hosted by KMS. 0: Not hosted by KMS.</p>
+                     * @return IsHostedByKms <p>Indicates whether the generated data key is hosted by KMS. 1: Hosted by KMS. 0: Not hosted by KMS.</p>
                      * 
                      */
                     uint64_t GetIsHostedByKms() const;
 
                     /**
-                     * 设置Indicates whether the data generated key is managed by KMS. 1 means the key is managed and saved by KMS. 0 means the key is not managed by KMS.
-                     * @param _isHostedByKms Indicates whether the data generated key is managed by KMS. 1 means the key is managed and saved by KMS. 0 means the key is not managed by KMS.
+                     * 设置<p>Indicates whether the generated data key is hosted by KMS. 1: Hosted by KMS. 0: Not hosted by KMS.</p>
+                     * @param _isHostedByKms <p>Indicates whether the generated data key is hosted by KMS. 1: Hosted by KMS. 0: Not hosted by KMS.</p>
                      * 
                      */
                     void SetIsHostedByKms(const uint64_t& _isHostedByKms);
@@ -191,15 +191,15 @@ namespace TencentCloud
                     bool IsHostedByKmsHasBeenSet() const;
 
                     /**
-                     * 获取Name of the data key. required when IsHostedByKms is 1. optional when IsHostedByKms is 0 as KMS does not manage it.
-                     * @return DataKeyName Name of the data key. required when IsHostedByKms is 1. optional when IsHostedByKms is 0 as KMS does not manage it.
+                     * 获取<p>Name of the data key. This parameter is required when IsHostedByKms is set to 1. When IsHostedByKms is set to 0, this parameter is optional and KMS does not host the key.</p>
+                     * @return DataKeyName <p>Name of the data key. This parameter is required when IsHostedByKms is set to 1. When IsHostedByKms is set to 0, this parameter is optional and KMS does not host the key.</p>
                      * 
                      */
                     std::string GetDataKeyName() const;
 
                     /**
-                     * 设置Name of the data key. required when IsHostedByKms is 1. optional when IsHostedByKms is 0 as KMS does not manage it.
-                     * @param _dataKeyName Name of the data key. required when IsHostedByKms is 1. optional when IsHostedByKms is 0 as KMS does not manage it.
+                     * 设置<p>Name of the data key. This parameter is required when IsHostedByKms is set to 1. When IsHostedByKms is set to 0, this parameter is optional and KMS does not host the key.</p>
+                     * @param _dataKeyName <p>Name of the data key. This parameter is required when IsHostedByKms is set to 1. When IsHostedByKms is set to 0, this parameter is optional and KMS does not host the key.</p>
                      * 
                      */
                     void SetDataKeyName(const std::string& _dataKeyName);
@@ -212,15 +212,15 @@ namespace TencentCloud
                     bool DataKeyNameHasBeenSet() const;
 
                     /**
-                     * 获取Describes the data key. maximum 100 bytes.
-                     * @return Description Describes the data key. maximum 100 bytes.
+                     * 获取<p>Description of the data key, up to 100 bytes</p>
+                     * @return Description <p>Description of the data key, up to 100 bytes</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置Describes the data key. maximum 100 bytes.
-                     * @param _description Describes the data key. maximum 100 bytes.
+                     * 设置<p>Description of the data key, up to 100 bytes</p>
+                     * @param _description <p>Description of the data key, up to 100 bytes</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -233,15 +233,15 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取HSM cluster ID corresponding to the KMS exclusive edition. if HsmClusterId is specified, it indicates the root key is in this cluster and verifies whether KeyId corresponds to HsmClusterId.
-                     * @return HsmClusterId HSM cluster ID corresponding to the KMS exclusive edition. if HsmClusterId is specified, it indicates the root key is in this cluster and verifies whether KeyId corresponds to HsmClusterId.
+                     * 获取<p>HSM cluster ID corresponding to KMS Exclusive Edition. If HsmClusterId is specified, it indicates that the root key is in this cluster, and the system will verify whether KeyId corresponds to HsmClusterId.</p>
+                     * @return HsmClusterId <p>HSM cluster ID corresponding to KMS Exclusive Edition. If HsmClusterId is specified, it indicates that the root key is in this cluster, and the system will verify whether KeyId corresponds to HsmClusterId.</p>
                      * 
                      */
                     std::string GetHsmClusterId() const;
 
                     /**
-                     * 设置HSM cluster ID corresponding to the KMS exclusive edition. if HsmClusterId is specified, it indicates the root key is in this cluster and verifies whether KeyId corresponds to HsmClusterId.
-                     * @param _hsmClusterId HSM cluster ID corresponding to the KMS exclusive edition. if HsmClusterId is specified, it indicates the root key is in this cluster and verifies whether KeyId corresponds to HsmClusterId.
+                     * 设置<p>HSM cluster ID corresponding to KMS Exclusive Edition. If HsmClusterId is specified, it indicates that the root key is in this cluster, and the system will verify whether KeyId corresponds to HsmClusterId.</p>
+                     * @param _hsmClusterId <p>HSM cluster ID corresponding to KMS Exclusive Edition. If HsmClusterId is specified, it indicates that the root key is in this cluster, and the system will verify whether KeyId corresponds to HsmClusterId.</p>
                      * 
                      */
                     void SetHsmClusterId(const std::string& _hsmClusterId);
@@ -254,15 +254,15 @@ namespace TencentCloud
                     bool HsmClusterIdHasBeenSet() const;
 
                     /**
-                     * 获取Tag list. valid at that time when parameter IsHostedByKms=1 and the data key is hosted by kms.
-                     * @return Tags Tag list. valid at that time when parameter IsHostedByKms=1 and the data key is hosted by kms.
+                     * 获取<p>List of tags. This parameter is valid only when IsHostedByKms=1 and the data key is hosted by kms.</p>
+                     * @return Tags <p>List of tags. This parameter is valid only when IsHostedByKms=1 and the data key is hosted by kms.</p>
                      * 
                      */
                     std::vector<Tag> GetTags() const;
 
                     /**
-                     * 设置Tag list. valid at that time when parameter IsHostedByKms=1 and the data key is hosted by kms.
-                     * @param _tags Tag list. valid at that time when parameter IsHostedByKms=1 and the data key is hosted by kms.
+                     * 设置<p>List of tags. This parameter is valid only when IsHostedByKms=1 and the data key is hosted by kms.</p>
+                     * @param _tags <p>List of tags. This parameter is valid only when IsHostedByKms=1 and the data key is hosted by kms.</p>
                      * 
                      */
                     void SetTags(const std::vector<Tag>& _tags);
@@ -277,67 +277,67 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Globally unique CMK ID
+                     * <p>Globally unique identifier of the CMK</p>
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;
 
                     /**
-                     * Specifies the encryption algorithm and size of the `DataKey`. Valid values: AES_128, AES_256. Either `KeySpec` or `NumberOfBytes` must be specified.
+                     * <p>Specifies the encryption algorithm and size for generating the data key. Valid values: AES_128 and AES_256. Either KeySpec or NumberOfBytes must be specified.</p>
                      */
                     std::string m_keySpec;
                     bool m_keySpecHasBeenSet;
 
                     /**
-                     * Length of the `DataKey`. If both `NumberOfBytes` and `KeySpec` are specified, `NumberOfBytes` will prevail. Minimum value: 1; maximum value: 1024. Either `KeySpec` or `NumberOfBytes` must be specified.
+                     * <p>Length of the generated data key. If both NumberOfBytes and KeySpec are specified, NumberOfBytes prevails. The minimum value is 1, and the maximum value is 1024. Either KeySpec or NumberOfBytes must be specified.</p>
                      */
                     uint64_t m_numberOfBytes;
                     bool m_numberOfBytesHasBeenSet;
 
                     /**
-                     * JSON string of key-value pair. If this field is used, the same string should be entered when the returned `DataKey` is decrypted.
+                     * <p>json string of key/value pairs. If this field is used, the same string must be provided when decrypting the returned DataKey.</p>
                      */
                     std::string m_encryptionContext;
                     bool m_encryptionContextHasBeenSet;
 
                     /**
-                     * PEM-encoded public key (2048-bit RSA/SM2 key), which can be used to encrypt the `Plaintext` returned. If this field is left empty, the `Plaintext` will not be encrypted.
+                     * <p>Public key string in PEM format. RSA2048, RSA3072, RSA4096, and SM2 public keys are supported. It is used to encrypt the Plaintext value in the returned data. If this parameter is left empty, the Plaintext value will not be encrypted.</p>
                      */
                     std::string m_encryptionPublicKey;
                     bool m_encryptionPublicKeyHasBeenSet;
 
                     /**
-                     * Asymmetric encryption algorithm. Valid values: `SM2` (C1C3C2 ciphertext is returned), `SM2_C1C3C2_ASN1` (C1C3C2 ASN1 ciphertext is returned), `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, and `RSAES_OAEP_SHA_256`. This field is used in combination with `EncryptionPublicKey` for encryption. If it is left empty, an SM2 public key will be used by default.
+                     * <p>Asymmetric encryption algorithm, used together with EncryptionPublicKey to encrypt the returned data. Currently supported algorithms: SM2 (returns ciphertext in C1C3C2 format), SM2_C1C3C2_ASN1 (returns ciphertext in C1C3C2 ASN1 format), RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256. If this parameter is left empty, SM2 is used by default.</p>
                      */
                     std::string m_encryptionAlgorithm;
                     bool m_encryptionAlgorithmHasBeenSet;
 
                     /**
-                     * Indicates whether the data generated key is managed by KMS. 1 means the key is managed and saved by KMS. 0 means the key is not managed by KMS.
+                     * <p>Indicates whether the generated data key is hosted by KMS. 1: Hosted by KMS. 0: Not hosted by KMS.</p>
                      */
                     uint64_t m_isHostedByKms;
                     bool m_isHostedByKmsHasBeenSet;
 
                     /**
-                     * Name of the data key. required when IsHostedByKms is 1. optional when IsHostedByKms is 0 as KMS does not manage it.
+                     * <p>Name of the data key. This parameter is required when IsHostedByKms is set to 1. When IsHostedByKms is set to 0, this parameter is optional and KMS does not host the key.</p>
                      */
                     std::string m_dataKeyName;
                     bool m_dataKeyNameHasBeenSet;
 
                     /**
-                     * Describes the data key. maximum 100 bytes.
+                     * <p>Description of the data key, up to 100 bytes</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * HSM cluster ID corresponding to the KMS exclusive edition. if HsmClusterId is specified, it indicates the root key is in this cluster and verifies whether KeyId corresponds to HsmClusterId.
+                     * <p>HSM cluster ID corresponding to KMS Exclusive Edition. If HsmClusterId is specified, it indicates that the root key is in this cluster, and the system will verify whether KeyId corresponds to HsmClusterId.</p>
                      */
                     std::string m_hsmClusterId;
                     bool m_hsmClusterIdHasBeenSet;
 
                     /**
-                     * Tag list. valid at that time when parameter IsHostedByKms=1 and the data key is hosted by kms.
+                     * <p>List of tags. This parameter is valid only when IsHostedByKms=1 and the data key is hosted by kms.</p>
                      */
                     std::vector<Tag> m_tags;
                     bool m_tagsHasBeenSet;

@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Signature algorithm. Supported algorithms: SM2DSA, ECC_P256_R1, ECDSA384_SHA384, RSA_PSS_SHA_256, RSA_PKCS1_SHA_256, RSA_PSS_SHA_384, RSA_PKCS1_SHA_384, RSA_PSS_SHA_512, RSA_PKCS1_SHA_512, etc. For more supported algorithms, query them through the ListAlgorithms API.</p>
-                     * @return Algorithm <p>Signature algorithm. Supported algorithms: SM2DSA, ECC_P256_R1, ECDSA384_SHA384, RSA_PSS_SHA_256, RSA_PKCS1_SHA_256, RSA_PSS_SHA_384, RSA_PKCS1_SHA_384, RSA_PSS_SHA_512, RSA_PKCS1_SHA_512, etc. For more supported algorithms, query them through the ListAlgorithms API.</p>
+                     * 获取<p>Signature algorithm. Supported algorithms: SM2DSA, ECC_P256_R1, ECDSA384_SHA384, RSA_PSS_SHA_256, RSA_PKCS1_SHA_256, RSA_PSS_SHA_384, RSA_PKCS1_SHA_384, RSA_PSS_SHA_512, RSA_PKCS1_SHA_512, ECC_SECG_P256K1, ECC_NIST_P521, ED25519, ML_DSA_SHAKE_256 (signature verification algorithm for ML-DSA), and more. For more supported algorithms, call the ListAlgorithms API.</p>
+                     * @return Algorithm <p>Signature algorithm. Supported algorithms: SM2DSA, ECC_P256_R1, ECDSA384_SHA384, RSA_PSS_SHA_256, RSA_PKCS1_SHA_256, RSA_PSS_SHA_384, RSA_PKCS1_SHA_384, RSA_PSS_SHA_512, RSA_PKCS1_SHA_512, ECC_SECG_P256K1, ECC_NIST_P521, ED25519, ML_DSA_SHAKE_256 (signature verification algorithm for ML-DSA), and more. For more supported algorithms, call the ListAlgorithms API.</p>
                      * 
                      */
                     std::string GetAlgorithm() const;
 
                     /**
-                     * 设置<p>Signature algorithm. Supported algorithms: SM2DSA, ECC_P256_R1, ECDSA384_SHA384, RSA_PSS_SHA_256, RSA_PKCS1_SHA_256, RSA_PSS_SHA_384, RSA_PKCS1_SHA_384, RSA_PSS_SHA_512, RSA_PKCS1_SHA_512, etc. For more supported algorithms, query them through the ListAlgorithms API.</p>
-                     * @param _algorithm <p>Signature algorithm. Supported algorithms: SM2DSA, ECC_P256_R1, ECDSA384_SHA384, RSA_PSS_SHA_256, RSA_PKCS1_SHA_256, RSA_PSS_SHA_384, RSA_PKCS1_SHA_384, RSA_PSS_SHA_512, RSA_PKCS1_SHA_512, etc. For more supported algorithms, query them through the ListAlgorithms API.</p>
+                     * 设置<p>Signature algorithm. Supported algorithms: SM2DSA, ECC_P256_R1, ECDSA384_SHA384, RSA_PSS_SHA_256, RSA_PKCS1_SHA_256, RSA_PSS_SHA_384, RSA_PKCS1_SHA_384, RSA_PSS_SHA_512, RSA_PKCS1_SHA_512, ECC_SECG_P256K1, ECC_NIST_P521, ED25519, ML_DSA_SHAKE_256 (signature verification algorithm for ML-DSA), and more. For more supported algorithms, call the ListAlgorithms API.</p>
+                     * @param _algorithm <p>Signature algorithm. Supported algorithms: SM2DSA, ECC_P256_R1, ECDSA384_SHA384, RSA_PSS_SHA_256, RSA_PKCS1_SHA_256, RSA_PSS_SHA_384, RSA_PKCS1_SHA_384, RSA_PSS_SHA_512, RSA_PKCS1_SHA_512, ECC_SECG_P256K1, ECC_NIST_P521, ED25519, ML_DSA_SHAKE_256 (signature verification algorithm for ML-DSA), and more. For more supported algorithms, call the ListAlgorithms API.</p>
                      * 
                      */
                     void SetAlgorithm(const std::string& _algorithm);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool KeyIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Message type: RAW or DIGEST. If not specified, RAW is used by default, indicating the message original text.</p>
-                     * @return MessageType <p>Message type: RAW or DIGEST. If not specified, RAW is used by default, indicating the message original text.</p>
+                     * 获取<p>Message type: RAW, DIGEST, EXTERNAL_MU. EXTERNAL_MU is a 64-byte external μ signature. The calculation method of EXTERNAL_MU is as follows:<br>M′ = 0x00 || 0x00 || M<br>μ = SHAKE256(SHAKE256(pk_raw, 64) || 0x00 || 0x00 || M, 64) </p><p>The two zero bytes represent the domain separator and the length of the empty context respectively. M is the message bytes. pk_raw is the pkEncode(ρ, t1) output of FIPS 204, that is, the complete 32-byte ρ concatenated with the canonical packed encoding of all t1 polynomials. It is the complete raw public key bytes extracted from the SPKI. || represents byte concatenation, and SHAKE256(X, 64) means outputting 64 bytes. If not passed, the default is RAW, indicating the original message.</p>
+                     * @return MessageType <p>Message type: RAW, DIGEST, EXTERNAL_MU. EXTERNAL_MU is a 64-byte external μ signature. The calculation method of EXTERNAL_MU is as follows:<br>M′ = 0x00 || 0x00 || M<br>μ = SHAKE256(SHAKE256(pk_raw, 64) || 0x00 || 0x00 || M, 64) </p><p>The two zero bytes represent the domain separator and the length of the empty context respectively. M is the message bytes. pk_raw is the pkEncode(ρ, t1) output of FIPS 204, that is, the complete 32-byte ρ concatenated with the canonical packed encoding of all t1 polynomials. It is the complete raw public key bytes extracted from the SPKI. || represents byte concatenation, and SHAKE256(X, 64) means outputting 64 bytes. If not passed, the default is RAW, indicating the original message.</p>
                      * 
                      */
                     std::string GetMessageType() const;
 
                     /**
-                     * 设置<p>Message type: RAW or DIGEST. If not specified, RAW is used by default, indicating the message original text.</p>
-                     * @param _messageType <p>Message type: RAW or DIGEST. If not specified, RAW is used by default, indicating the message original text.</p>
+                     * 设置<p>Message type: RAW, DIGEST, EXTERNAL_MU. EXTERNAL_MU is a 64-byte external μ signature. The calculation method of EXTERNAL_MU is as follows:<br>M′ = 0x00 || 0x00 || M<br>μ = SHAKE256(SHAKE256(pk_raw, 64) || 0x00 || 0x00 || M, 64) </p><p>The two zero bytes represent the domain separator and the length of the empty context respectively. M is the message bytes. pk_raw is the pkEncode(ρ, t1) output of FIPS 204, that is, the complete 32-byte ρ concatenated with the canonical packed encoding of all t1 polynomials. It is the complete raw public key bytes extracted from the SPKI. || represents byte concatenation, and SHAKE256(X, 64) means outputting 64 bytes. If not passed, the default is RAW, indicating the original message.</p>
+                     * @param _messageType <p>Message type: RAW, DIGEST, EXTERNAL_MU. EXTERNAL_MU is a 64-byte external μ signature. The calculation method of EXTERNAL_MU is as follows:<br>M′ = 0x00 || 0x00 || M<br>μ = SHAKE256(SHAKE256(pk_raw, 64) || 0x00 || 0x00 || M, 64) </p><p>The two zero bytes represent the domain separator and the length of the empty context respectively. M is the message bytes. pk_raw is the pkEncode(ρ, t1) output of FIPS 204, that is, the complete 32-byte ρ concatenated with the canonical packed encoding of all t1 polynomials. It is the complete raw public key bytes extracted from the SPKI. || represents byte concatenation, and SHAKE256(X, 64) means outputting 64 bytes. If not passed, the default is RAW, indicating the original message.</p>
                      * 
                      */
                     void SetMessageType(const std::string& _messageType);
@@ -129,7 +129,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Signature algorithm. Supported algorithms: SM2DSA, ECC_P256_R1, ECDSA384_SHA384, RSA_PSS_SHA_256, RSA_PKCS1_SHA_256, RSA_PSS_SHA_384, RSA_PKCS1_SHA_384, RSA_PSS_SHA_512, RSA_PKCS1_SHA_512, etc. For more supported algorithms, query them through the ListAlgorithms API.</p>
+                     * <p>Signature algorithm. Supported algorithms: SM2DSA, ECC_P256_R1, ECDSA384_SHA384, RSA_PSS_SHA_256, RSA_PKCS1_SHA_256, RSA_PSS_SHA_384, RSA_PKCS1_SHA_384, RSA_PSS_SHA_512, RSA_PKCS1_SHA_512, ECC_SECG_P256K1, ECC_NIST_P521, ED25519, ML_DSA_SHAKE_256 (signature verification algorithm for ML-DSA), and more. For more supported algorithms, call the ListAlgorithms API.</p>
                      */
                     std::string m_algorithm;
                     bool m_algorithmHasBeenSet;
@@ -147,7 +147,7 @@ namespace TencentCloud
                     bool m_keyIdHasBeenSet;
 
                     /**
-                     * <p>Message type: RAW or DIGEST. If not specified, RAW is used by default, indicating the message original text.</p>
+                     * <p>Message type: RAW, DIGEST, EXTERNAL_MU. EXTERNAL_MU is a 64-byte external μ signature. The calculation method of EXTERNAL_MU is as follows:<br>M′ = 0x00 || 0x00 || M<br>μ = SHAKE256(SHAKE256(pk_raw, 64) || 0x00 || 0x00 || M, 64) </p><p>The two zero bytes represent the domain separator and the length of the empty context respectively. M is the message bytes. pk_raw is the pkEncode(ρ, t1) output of FIPS 204, that is, the complete 32-byte ρ concatenated with the canonical packed encoding of all t1 polynomials. It is the complete raw public key bytes extracted from the SPKI. || represents byte concatenation, and SHAKE256(X, 64) means outputting 64 bytes. If not passed, the default is RAW, indicating the original message.</p>
                      */
                     std::string m_messageType;
                     bool m_messageTypeHasBeenSet;

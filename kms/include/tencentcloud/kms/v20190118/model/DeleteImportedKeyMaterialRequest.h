@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Specifies the EXTERNAL CMK for which to delete the key material.
-                     * @return KeyId Specifies the EXTERNAL CMK for which to delete the key material.
+                     * 获取<p>Specifies the EXTERNAL CMK whose key material is to be deleted. You can obtain the CMK by calling the key list API or viewing it in the CMK list in the console.</p>
+                     * @return KeyId <p>Specifies the EXTERNAL CMK whose key material is to be deleted. You can obtain the CMK by calling the key list API or viewing it in the CMK list in the console.</p>
                      * 
                      */
                     std::string GetKeyId() const;
 
                     /**
-                     * 设置Specifies the EXTERNAL CMK for which to delete the key material.
-                     * @param _keyId Specifies the EXTERNAL CMK for which to delete the key material.
+                     * 设置<p>Specifies the EXTERNAL CMK whose key material is to be deleted. You can obtain the CMK by calling the key list API or viewing it in the CMK list in the console.</p>
+                     * @param _keyId <p>Specifies the EXTERNAL CMK whose key material is to be deleted. You can obtain the CMK by calling the key list API or viewing it in the CMK list in the console.</p>
                      * 
                      */
                     void SetKeyId(const std::string& _keyId);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Specifies the EXTERNAL CMK for which to delete the key material.
+                     * <p>Specifies the EXTERNAL CMK whose key material is to be deleted. You can obtain the CMK by calling the key list API or viewing it in the CMK list in the console.</p>
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;

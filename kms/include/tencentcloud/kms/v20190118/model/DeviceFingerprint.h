@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Fingerprint information collected by device fingerprint collector. Its format must be in the following regular expression: ^[0-9a-f]{8}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{16}$
-                     * @return Identity Fingerprint information collected by device fingerprint collector. Its format must be in the following regular expression: ^[0-9a-f]{8}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{16}$
+                     * 获取<p>Fingerprint information, collected by the device fingerprint collection tool. The format must meet the regular expression: ^[0-9a-f]{8}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{16}$</p>
+                     * @return Identity <p>Fingerprint information, collected by the device fingerprint collection tool. The format must meet the regular expression: ^[0-9a-f]{8}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{16}$</p>
                      * 
                      */
                     std::string GetIdentity() const;
 
                     /**
-                     * 设置Fingerprint information collected by device fingerprint collector. Its format must be in the following regular expression: ^[0-9a-f]{8}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{16}$
-                     * @param _identity Fingerprint information collected by device fingerprint collector. Its format must be in the following regular expression: ^[0-9a-f]{8}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{16}$
+                     * 设置<p>Fingerprint information, collected by the device fingerprint collection tool. The format must meet the regular expression: ^[0-9a-f]{8}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{16}$</p>
+                     * @param _identity <p>Fingerprint information, collected by the device fingerprint collection tool. The format must meet the regular expression: ^[0-9a-f]{8}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{16}$</p>
                      * 
                      */
                     void SetIdentity(const std::string& _identity);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool IdentityHasBeenSet() const;
 
                     /**
-                     * 获取Description information, such as IP and device name, with a maximum of 1024 bytes.
-                     * @return Description Description information, such as IP and device name, with a maximum of 1024 bytes.
+                     * 获取<p>Description, such as IP and device name. A maximum of 1,024 bytes.</p>
+                     * @return Description <p>Description, such as IP and device name. A maximum of 1,024 bytes.</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置Description information, such as IP and device name, with a maximum of 1024 bytes.
-                     * @param _description Description information, such as IP and device name, with a maximum of 1024 bytes.
+                     * 设置<p>Description, such as IP and device name. A maximum of 1,024 bytes.</p>
+                     * @param _description <p>Description, such as IP and device name. A maximum of 1,024 bytes.</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Fingerprint information collected by device fingerprint collector. Its format must be in the following regular expression: ^[0-9a-f]{8}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{14}[\-][0-9a-f]{16}$
+                     * <p>Fingerprint information, collected by the device fingerprint collection tool. The format must meet the regular expression: ^[0-9a-f]{8}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{14}[-][0-9a-f]{16}$</p>
                      */
                     std::string m_identity;
                     bool m_identityHasBeenSet;
 
                     /**
-                     * Description information, such as IP and device name, with a maximum of 1024 bytes.
+                     * <p>Description, such as IP and device name. A maximum of 1,024 bytes.</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;

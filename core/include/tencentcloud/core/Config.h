@@ -20,6 +20,6 @@
 // version = (major << 16) + (minor << 8) + patch
 #define TENCENTCLOUD_VERSION ((3 << 16) + (0 << 8) + 540)
 
-#define TENCENTCLOUD_VERSION_STR "3.1.229"
+#define TENCENTCLOUD_VERSION_STR "3.1.230"
 
 #endif // !TENCENTCLOUD_CORE_CONFIG_H_

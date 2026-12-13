@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Unique ID of a CMK. The CMK for which to get the key parameters must be of the `EXTERNAL` type, i.e., Type = 2 when the CMK is created by the `CreateKey` API.
-                     * @return KeyId Unique ID of a CMK. The CMK for which to get the key parameters must be of the `EXTERNAL` type, i.e., Type = 2 when the CMK is created by the `CreateKey` API.
+                     * 获取<p>Unique identifier of the CMK. The CMK for which key parameters are obtained must be of the EXTERNAL type, that is, a CMK with Type=2 specified when calling CreateKey.</p>
+                     * @return KeyId <p>Unique identifier of the CMK. The CMK for which key parameters are obtained must be of the EXTERNAL type, that is, a CMK with Type=2 specified when calling CreateKey.</p>
                      * 
                      */
                     std::string GetKeyId() const;
 
                     /**
-                     * 设置Unique ID of a CMK. The CMK for which to get the key parameters must be of the `EXTERNAL` type, i.e., Type = 2 when the CMK is created by the `CreateKey` API.
-                     * @param _keyId Unique ID of a CMK. The CMK for which to get the key parameters must be of the `EXTERNAL` type, i.e., Type = 2 when the CMK is created by the `CreateKey` API.
+                     * 设置<p>Unique identifier of the CMK. The CMK for which key parameters are obtained must be of the EXTERNAL type, that is, a CMK with Type=2 specified when calling CreateKey.</p>
+                     * @param _keyId <p>Unique identifier of the CMK. The CMK for which key parameters are obtained must be of the EXTERNAL type, that is, a CMK with Type=2 specified when calling CreateKey.</p>
                      * 
                      */
                     void SetKeyId(const std::string& _keyId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool KeyIdHasBeenSet() const;
 
                     /**
-                     * 获取Specifies the algorithm for key material encryption. Currently, `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, and `RSAES_OAEP_SHA_256` are supported.
-                     * @return WrappingAlgorithm Specifies the algorithm for key material encryption. Currently, `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, and `RSAES_OAEP_SHA_256` are supported.
+                     * 获取<p>Specifies the algorithm for encrypting key material. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
+                     * @return WrappingAlgorithm <p>Specifies the algorithm for encrypting key material. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
                      * 
                      */
                     std::string GetWrappingAlgorithm() const;
 
                     /**
-                     * 设置Specifies the algorithm for key material encryption. Currently, `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, and `RSAES_OAEP_SHA_256` are supported.
-                     * @param _wrappingAlgorithm Specifies the algorithm for key material encryption. Currently, `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, and `RSAES_OAEP_SHA_256` are supported.
+                     * 设置<p>Specifies the algorithm for encrypting key material. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
+                     * @param _wrappingAlgorithm <p>Specifies the algorithm for encrypting key material. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
                      * 
                      */
                     void SetWrappingAlgorithm(const std::string& _wrappingAlgorithm);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool WrappingAlgorithmHasBeenSet() const;
 
                     /**
-                     * 获取Specifies the type of wrapping key. Currently, only `RSA_2048` is supported.
-                     * @return WrappingKeySpec Specifies the type of wrapping key. Currently, only `RSA_2048` is supported.
+                     * 获取<p>Specifies the type of the key material to encrypt. Currently, only RSA_2048 is supported.</p>
+                     * @return WrappingKeySpec <p>Specifies the type of the key material to encrypt. Currently, only RSA_2048 is supported.</p>
                      * 
                      */
                     std::string GetWrappingKeySpec() const;
 
                     /**
-                     * 设置Specifies the type of wrapping key. Currently, only `RSA_2048` is supported.
-                     * @param _wrappingKeySpec Specifies the type of wrapping key. Currently, only `RSA_2048` is supported.
+                     * 设置<p>Specifies the type of the key material to encrypt. Currently, only RSA_2048 is supported.</p>
+                     * @param _wrappingKeySpec <p>Specifies the type of the key material to encrypt. Currently, only RSA_2048 is supported.</p>
                      * 
                      */
                     void SetWrappingKeySpec(const std::string& _wrappingKeySpec);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Unique ID of a CMK. The CMK for which to get the key parameters must be of the `EXTERNAL` type, i.e., Type = 2 when the CMK is created by the `CreateKey` API.
+                     * <p>Unique identifier of the CMK. The CMK for which key parameters are obtained must be of the EXTERNAL type, that is, a CMK with Type=2 specified when calling CreateKey.</p>
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;
 
                     /**
-                     * Specifies the algorithm for key material encryption. Currently, `RSAES_PKCS1_V1_5`, `RSAES_OAEP_SHA_1`, and `RSAES_OAEP_SHA_256` are supported.
+                     * <p>Specifies the algorithm for encrypting key material. Currently supported algorithms: RSAES_PKCS1_V1_5, RSAES_OAEP_SHA_1, and RSAES_OAEP_SHA_256</p>
                      */
                     std::string m_wrappingAlgorithm;
                     bool m_wrappingAlgorithmHasBeenSet;
 
                     /**
-                     * Specifies the type of wrapping key. Currently, only `RSA_2048` is supported.
+                     * <p>Specifies the type of the key material to encrypt. Currently, only RSA_2048 is supported.</p>
                      */
                     std::string m_wrappingKeySpec;
                     bool m_wrappingKeySpecHasBeenSet;

@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Unique CMK ID.
-                     * @return KeyId Unique CMK ID.
+                     * 获取<p>Unique identifier of the CMK.</p>
+                     * @return KeyId <p>Unique identifier of the CMK.</p>
                      * 
                      */
                     std::string GetKeyId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool KeyIdHasBeenSet() const;
 
                     /**
-                     * 获取Base64-encoded public key content.
-                     * @return PublicKey Base64-encoded public key content.
+                     * 获取<p>Base64-encoded public key content.</p>
+                     * @return PublicKey <p>Base64-encoded public key content.</p>
                      * 
                      */
                     std::string GetPublicKey() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool PublicKeyHasBeenSet() const;
 
                     /**
-                     * 获取Public key content in PEM format.
-                     * @return PublicKeyPem Public key content in PEM format.
+                     * 获取<p>Public key content in PEM format.</p>
+                     * @return PublicKeyPem <p>Public key content in PEM format.</p>
                      * 
                      */
                     std::string GetPublicKeyPem() const;
@@ -88,19 +88,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Unique CMK ID.
+                     * <p>Unique identifier of the CMK.</p>
                      */
                     std::string m_keyId;
                     bool m_keyIdHasBeenSet;
 
                     /**
-                     * Base64-encoded public key content.
+                     * <p>Base64-encoded public key content.</p>
                      */
                     std::string m_publicKey;
                     bool m_publicKeyHasBeenSet;
 
                     /**
-                     * Public key content in PEM format.
+                     * <p>Public key content in PEM format.</p>
                      */
                     std::string m_publicKeyPem;
                     bool m_publicKeyPemHasBeenSet;

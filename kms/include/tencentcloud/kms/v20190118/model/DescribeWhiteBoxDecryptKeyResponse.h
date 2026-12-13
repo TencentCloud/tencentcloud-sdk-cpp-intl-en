@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Base64-encoded white-box decryption key
-                     * @return DecryptKey Base64-encoded white-box decryption key
+                     * 获取<p>White-box decryption key, Base64-encoded</p>
+                     * @return DecryptKey <p>White-box decryption key, Base64-encoded</p>
                      * 
                      */
                     std::string GetDecryptKey() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Base64-encoded white-box decryption key
+                     * <p>White-box decryption key, Base64-encoded</p>
                      */
                     std::string m_decryptKey;
                     bool m_decryptKeyHasBeenSet;

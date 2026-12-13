@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取CMK list array.
-                     * @return Keys CMK list array.
+                     * 获取<p>Array of CMK list</p>
+                     * @return Keys <p>Array of CMK list</p>
                      * 
                      */
                     std::vector<Key> GetKeys() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool KeysHasBeenSet() const;
 
                     /**
-                     * 获取Total number of CMKs
-                     * @return TotalCount Total number of CMKs
+                     * 获取<p>Total number of CMKs</p>
+                     * @return TotalCount <p>Total number of CMKs</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * CMK list array.
+                     * <p>Array of CMK list</p>
                      */
                     std::vector<Key> m_keys;
                     bool m_keysHasBeenSet;
 
                     /**
-                     * Total number of CMKs
+                     * <p>Total number of CMKs</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
