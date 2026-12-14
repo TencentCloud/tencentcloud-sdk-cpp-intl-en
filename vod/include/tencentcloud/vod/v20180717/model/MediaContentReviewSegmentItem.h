@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Moderated segments involving offensive or unsafe content.
+                * Suspected segments involving objectionable or unsafe information in audio/video moderation.
                 */
                 class MediaContentReviewSegmentItem : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Start time offset of a suspected segment, in seconds.
-                     * @return StartTimeOffset Start time offset of a suspected segment, in seconds.
+                     * 获取Offset time of the start of the suspected segment, in seconds.
+                     * @return StartTimeOffset Offset time of the start of the suspected segment, in seconds.
                      * 
                      */
                     double GetStartTimeOffset() const;
 
                     /**
-                     * 设置Start time offset of a suspected segment, in seconds.
-                     * @param _startTimeOffset Start time offset of a suspected segment, in seconds.
+                     * 设置Offset time of the start of the suspected segment, in seconds.
+                     * @param _startTimeOffset Offset time of the start of the suspected segment, in seconds.
                      * 
                      */
                     void SetStartTimeOffset(const double& _startTimeOffset);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool StartTimeOffsetHasBeenSet() const;
 
                     /**
-                     * 获取End time offset of a suspected segment, in seconds.
-                     * @return EndTimeOffset End time offset of a suspected segment, in seconds.
+                     * 获取Offset time of the end of the suspected segment, in seconds.
+                     * @return EndTimeOffset Offset time of the end of the suspected segment, in seconds.
                      * 
                      */
                     double GetEndTimeOffset() const;
 
                     /**
-                     * 设置End time offset of a suspected segment, in seconds.
-                     * @param _endTimeOffset End time offset of a suspected segment, in seconds.
+                     * 设置Offset time of the end of the suspected segment, in seconds.
+                     * @param _endTimeOffset Offset time of the end of the suspected segment, in seconds.
                      * 
                      */
                     void SetEndTimeOffset(const double& _endTimeOffset);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool EndTimeOffsetHasBeenSet() const;
 
                     /**
-                     * 获取Score of offensive information involved in suspected clips.
-                     * @return Confidence Score of offensive information involved in suspected clips.
+                     * 获取Score of the suspected segment involving objectionable information.
+                     * @return Confidence Score of the suspected segment involving objectionable information.
                      * 
                      */
                     double GetConfidence() const;
 
                     /**
-                     * 设置Score of offensive information involved in suspected clips.
-                     * @param _confidence Score of offensive information involved in suspected clips.
+                     * 设置Score of the suspected segment involving objectionable information.
+                     * @param _confidence Score of the suspected segment involving objectionable information.
                      * 
                      */
                     void SetConfidence(const double& _confidence);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool ConfidenceHasBeenSet() const;
 
                     /**
-                     * 获取Tag of the result that the suspected segment involves offensive content.
-                     * @return Label Tag of the result that the suspected segment involves offensive content.
+                     * 获取Result label of the suspected segment involving objectionable information.
+                     * @return Label Result label of the suspected segment involving objectionable information.
                      * 
                      */
                     std::string GetLabel() const;
 
                     /**
-                     * 设置Tag of the result that the suspected segment involves offensive content.
-                     * @param _label Tag of the result that the suspected segment involves offensive content.
+                     * 设置Result label of the suspected segment involving objectionable information.
+                     * @param _label Result label of the suspected segment involving objectionable information.
                      * 
                      */
                     void SetLabel(const std::string& _label);
@@ -131,11 +131,11 @@ namespace TencentCloud
                     bool LabelHasBeenSet() const;
 
                     /**
-                     * 获取Result suggestions for identifying offensive content in suspected segments. Value range:
+                     * 获取Suggestion for the suspected segment identified as involving objectionable information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
-                     * @return Suggestion Result suggestions for identifying offensive content in suspected segments. Value range:
+                     * @return Suggestion Suggestion for the suspected segment identified as involving objectionable information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -144,11 +144,11 @@ namespace TencentCloud
                     std::string GetSuggestion() const;
 
                     /**
-                     * 设置Result suggestions for identifying offensive content in suspected segments. Value range:
+                     * 设置Suggestion for the suspected segment identified as involving objectionable information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
-                     * @param _suggestion Result suggestions for identifying offensive content in suspected segments. Value range:
+                     * @param _suggestion Suggestion for the suspected segment identified as involving objectionable information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -164,19 +164,19 @@ namespace TencentCloud
                     bool SuggestionHasBeenSet() const;
 
                     /**
-                     * 获取Suspected image URL (images are not retained permanently and will reach
-Images will be deleted after the PicUrlExpireTime time point).
-                     * @return Url Suspected image URL (images are not retained permanently and will reach
-Images will be deleted after the PicUrlExpireTime time point).
+                     * 获取URL of the suspected image (the image will not be stored permanently. It will be deleted at
+ The image will be deleted after PicUrlExpireTime).
+                     * @return Url URL of the suspected image (the image will not be stored permanently. It will be deleted at
+ The image will be deleted after PicUrlExpireTime).
                      * 
                      */
                     std::string GetUrl() const;
 
                     /**
-                     * 设置Suspected image URL (images are not retained permanently and will reach
-Images will be deleted after the PicUrlExpireTime time point).
-                     * @param _url Suspected image URL (images are not retained permanently and will reach
-Images will be deleted after the PicUrlExpireTime time point).
+                     * 设置URL of the suspected image (the image will not be stored permanently. It will be deleted at
+ The image will be deleted after PicUrlExpireTime).
+                     * @param _url URL of the suspected image (the image will not be stored permanently. It will be deleted at
+ The image will be deleted after PicUrlExpireTime).
                      * 
                      */
                     void SetUrl(const std::string& _url);
@@ -189,15 +189,15 @@ Images will be deleted after the PicUrlExpireTime time point).
                     bool UrlHasBeenSet() const;
 
                     /**
-                     * 获取Deprecated. Please use PicUrlExpireTime.
-                     * @return PicUrlExpireTimeStamp Deprecated. Please use PicUrlExpireTime.
+                     * 获取This field is deprecated. Use PicUrlExpireTime instead.
+                     * @return PicUrlExpireTimeStamp This field is deprecated. Use PicUrlExpireTime instead.
                      * @deprecated
                      */
                     int64_t GetPicUrlExpireTimeStamp() const;
 
                     /**
-                     * 设置Deprecated. Please use PicUrlExpireTime.
-                     * @param _picUrlExpireTimeStamp Deprecated. Please use PicUrlExpireTime.
+                     * 设置This field is deprecated. Use PicUrlExpireTime instead.
+                     * @param _picUrlExpireTimeStamp This field is deprecated. Use PicUrlExpireTime instead.
                      * @deprecated
                      */
                     void SetPicUrlExpireTimeStamp(const int64_t& _picUrlExpireTimeStamp);
@@ -210,15 +210,15 @@ Images will be deleted after the PicUrlExpireTime time point).
                     bool PicUrlExpireTimeStampHasBeenSet() const;
 
                     /**
-                     * 获取Expiration time of the suspected image URL in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-                     * @return PicUrlExpireTime Expiration time of the suspected image URL in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * 获取Expiration time of the suspected image URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * @return PicUrlExpireTime Expiration time of the suspected image URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
                      * 
                      */
                     std::string GetPicUrlExpireTime() const;
 
                     /**
-                     * 设置Expiration time of the suspected image URL in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-                     * @param _picUrlExpireTime Expiration time of the suspected image URL in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * 设置Expiration time of the suspected image URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * @param _picUrlExpireTime Expiration time of the suspected image URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
                      * 
                      */
                     void SetPicUrlExpireTime(const std::string& _picUrlExpireTime);
@@ -233,31 +233,31 @@ Images will be deleted after the PicUrlExpireTime time point).
                 private:
 
                     /**
-                     * Start time offset of a suspected segment, in seconds.
+                     * Offset time of the start of the suspected segment, in seconds.
                      */
                     double m_startTimeOffset;
                     bool m_startTimeOffsetHasBeenSet;
 
                     /**
-                     * End time offset of a suspected segment, in seconds.
+                     * Offset time of the end of the suspected segment, in seconds.
                      */
                     double m_endTimeOffset;
                     bool m_endTimeOffsetHasBeenSet;
 
                     /**
-                     * Score of offensive information involved in suspected clips.
+                     * Score of the suspected segment involving objectionable information.
                      */
                     double m_confidence;
                     bool m_confidenceHasBeenSet;
 
                     /**
-                     * Tag of the result that the suspected segment involves offensive content.
+                     * Result label of the suspected segment involving objectionable information.
                      */
                     std::string m_label;
                     bool m_labelHasBeenSet;
 
                     /**
-                     * Result suggestions for identifying offensive content in suspected segments. Value range:
+                     * Suggestion for the suspected segment identified as involving objectionable information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -266,20 +266,20 @@ Images will be deleted after the PicUrlExpireTime time point).
                     bool m_suggestionHasBeenSet;
 
                     /**
-                     * Suspected image URL (images are not retained permanently and will reach
-Images will be deleted after the PicUrlExpireTime time point).
+                     * URL of the suspected image (the image will not be stored permanently. It will be deleted at
+ The image will be deleted after PicUrlExpireTime).
                      */
                     std::string m_url;
                     bool m_urlHasBeenSet;
 
                     /**
-                     * Deprecated. Please use PicUrlExpireTime.
+                     * This field is deprecated. Use PicUrlExpireTime instead.
                      */
                     int64_t m_picUrlExpireTimeStamp;
                     bool m_picUrlExpireTimeStampHasBeenSet;
 
                     /**
-                     * Expiration time of the suspected image URL in ISO date format (https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * Expiration time of the suspected image URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
                      */
                     std::string m_picUrlExpireTime;
                     bool m_picUrlExpireTimeHasBeenSet;

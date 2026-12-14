@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Unique identification ID of a person.
-                     * @return Id Unique identification ID of a person.
+                     * 获取Unique ID of the person.
+                     * @return Id Unique ID of the person.
                      * 
                      */
                     std::string GetId() const;
 
                     /**
-                     * 设置Unique identification ID of a person.
-                     * @param _id Unique identification ID of a person.
+                     * 设置Unique ID of the person.
+                     * @param _id Unique ID of the person.
                      * 
                      */
                     void SetId(const std::string& _id);
@@ -69,22 +69,22 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取Library type, which indicates the figure library that the recognized figure comes from:
-<li>Default: default figure library;</li>
+                     * 获取Type of the person library, indicating which person library the recognized person comes from:
+<li>Default: default person library;</li>
 <li>UserDefine: user-defined character library.</li>
-                     * @return Type Library type, which indicates the figure library that the recognized figure comes from:
-<li>Default: default figure library;</li>
+                     * @return Type Type of the person library, indicating which person library the recognized person comes from:
+<li>Default: default person library;</li>
 <li>UserDefine: user-defined character library.</li>
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置Library type, which indicates the figure library that the recognized figure comes from:
-<li>Default: default figure library;</li>
+                     * 设置Type of the person library, indicating which person library the recognized person comes from:
+<li>Default: default person library;</li>
 <li>UserDefine: user-defined character library.</li>
-                     * @param _type Library type, which indicates the figure library that the recognized figure comes from:
-<li>Default: default figure library;</li>
+                     * @param _type Type of the person library, indicating which person library the recognized person comes from:
+<li>Default: default person library;</li>
 <li>UserDefine: user-defined character library.</li>
                      * 
                      */
@@ -98,15 +98,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取Figure name.
-                     * @return Name Figure name.
+                     * 获取Character name.
+                     * @return Name Character name.
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置Figure name.
-                     * @param _name Figure name.
+                     * 设置Character name.
+                     * @param _name Character name.
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -119,15 +119,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取Result set of segments where the person appears.
-                     * @return SegmentSet Result set of segments where the person appears.
+                     * 获取Result set of segments where the character appears.
+                     * @return SegmentSet Result set of segments where the character appears.
                      * 
                      */
                     std::vector<AiRecognitionTaskFaceSegmentItem> GetSegmentSet() const;
 
                     /**
-                     * 设置Result set of segments where the person appears.
-                     * @param _segmentSet Result set of segments where the person appears.
+                     * 设置Result set of segments where the character appears.
+                     * @param _segmentSet Result set of segments where the character appears.
                      * 
                      */
                     void SetSegmentSet(const std::vector<AiRecognitionTaskFaceSegmentItem>& _segmentSet);
@@ -142,27 +142,27 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Unique identification ID of a person.
+                     * Unique ID of the person.
                      */
                     std::string m_id;
                     bool m_idHasBeenSet;
 
                     /**
-                     * Library type, which indicates the figure library that the recognized figure comes from:
-<li>Default: default figure library;</li>
+                     * Type of the person library, indicating which person library the recognized person comes from:
+<li>Default: default person library;</li>
 <li>UserDefine: user-defined character library.</li>
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * Figure name.
+                     * Character name.
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * Result set of segments where the person appears.
+                     * Result set of segments where the character appears.
                      */
                     std::vector<AiRecognitionTaskFaceSegmentItem> m_segmentSet;
                     bool m_segmentSetHasBeenSet;

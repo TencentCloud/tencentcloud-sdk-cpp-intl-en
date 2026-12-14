@@ -24,10 +24,11 @@ using namespace std;
 
 UpdateOIDCConfigRequest::UpdateOIDCConfigRequest() :
     m_identityUrlHasBeenSet(false),
-    m_identityKeyHasBeenSet(false),
     m_clientIdHasBeenSet(false),
     m_nameHasBeenSet(false),
-    m_descriptionHasBeenSet(false)
+    m_identityKeyHasBeenSet(false),
+    m_descriptionHasBeenSet(false),
+    m_autoRotateKeyHasBeenSet(false)
 {
 }
 
@@ -44,14 +45,6 @@ string UpdateOIDCConfigRequest::ToJsonString() const
         string key = "IdentityUrl";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_identityUrl.c_str(), allocator).Move(), allocator);
-    }
-
-    if (m_identityKeyHasBeenSet)
-    {
-        rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "IdentityKey";
-        iKey.SetString(key.c_str(), allocator);
-        d.AddMember(iKey, rapidjson::Value(m_identityKey.c_str(), allocator).Move(), allocator);
     }
 
     if (m_clientIdHasBeenSet)
@@ -75,12 +68,28 @@ string UpdateOIDCConfigRequest::ToJsonString() const
         d.AddMember(iKey, rapidjson::Value(m_name.c_str(), allocator).Move(), allocator);
     }
 
+    if (m_identityKeyHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "IdentityKey";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_identityKey.c_str(), allocator).Move(), allocator);
+    }
+
     if (m_descriptionHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
         string key = "Description";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(m_description.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_autoRotateKeyHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "AutoRotateKey";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, m_autoRotateKey, allocator);
     }
 
 
@@ -105,22 +114,6 @@ void UpdateOIDCConfigRequest::SetIdentityUrl(const string& _identityUrl)
 bool UpdateOIDCConfigRequest::IdentityUrlHasBeenSet() const
 {
     return m_identityUrlHasBeenSet;
-}
-
-string UpdateOIDCConfigRequest::GetIdentityKey() const
-{
-    return m_identityKey;
-}
-
-void UpdateOIDCConfigRequest::SetIdentityKey(const string& _identityKey)
-{
-    m_identityKey = _identityKey;
-    m_identityKeyHasBeenSet = true;
-}
-
-bool UpdateOIDCConfigRequest::IdentityKeyHasBeenSet() const
-{
-    return m_identityKeyHasBeenSet;
 }
 
 vector<string> UpdateOIDCConfigRequest::GetClientId() const
@@ -155,6 +148,22 @@ bool UpdateOIDCConfigRequest::NameHasBeenSet() const
     return m_nameHasBeenSet;
 }
 
+string UpdateOIDCConfigRequest::GetIdentityKey() const
+{
+    return m_identityKey;
+}
+
+void UpdateOIDCConfigRequest::SetIdentityKey(const string& _identityKey)
+{
+    m_identityKey = _identityKey;
+    m_identityKeyHasBeenSet = true;
+}
+
+bool UpdateOIDCConfigRequest::IdentityKeyHasBeenSet() const
+{
+    return m_identityKeyHasBeenSet;
+}
+
 string UpdateOIDCConfigRequest::GetDescription() const
 {
     return m_description;
@@ -169,6 +178,22 @@ void UpdateOIDCConfigRequest::SetDescription(const string& _description)
 bool UpdateOIDCConfigRequest::DescriptionHasBeenSet() const
 {
     return m_descriptionHasBeenSet;
+}
+
+uint64_t UpdateOIDCConfigRequest::GetAutoRotateKey() const
+{
+    return m_autoRotateKey;
+}
+
+void UpdateOIDCConfigRequest::SetAutoRotateKey(const uint64_t& _autoRotateKey)
+{
+    m_autoRotateKey = _autoRotateKey;
+    m_autoRotateKeyHasBeenSet = true;
+}
+
+bool UpdateOIDCConfigRequest::AutoRotateKeyHasBeenSet() const
+{
+    return m_autoRotateKeyHasBeenSet;
 }
 
 

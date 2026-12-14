@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Suspected segments involving inappropriate information in video moderation
+                * Suspect segments involving inappropriate information in audio/video moderation
                 */
                 class MediaContentReviewPoliticalSegmentItem : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Time offset of the start of the suspected segment. Unit: second.
-                     * @return StartTimeOffset Time offset of the start of the suspected segment. Unit: second.
+                     * 获取Offset time of the start of the suspect segment, in seconds.
+                     * @return StartTimeOffset Offset time of the start of the suspect segment, in seconds.
                      * 
                      */
                     double GetStartTimeOffset() const;
 
                     /**
-                     * 设置Time offset of the start of the suspected segment. Unit: second.
-                     * @param _startTimeOffset Time offset of the start of the suspected segment. Unit: second.
+                     * 设置Offset time of the start of the suspect segment, in seconds.
+                     * @param _startTimeOffset Offset time of the start of the suspect segment, in seconds.
                      * 
                      */
                     void SetStartTimeOffset(const double& _startTimeOffset);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool StartTimeOffsetHasBeenSet() const;
 
                     /**
-                     * 获取End time offset of the suspected segment, in seconds.
-                     * @return EndTimeOffset End time offset of the suspected segment, in seconds.
+                     * 获取Offset time of the end of the suspect segment, in seconds.
+                     * @return EndTimeOffset Offset time of the end of the suspect segment, in seconds.
                      * 
                      */
                     double GetEndTimeOffset() const;
 
                     /**
-                     * 设置End time offset of the suspected segment, in seconds.
-                     * @param _endTimeOffset End time offset of the suspected segment, in seconds.
+                     * 设置Offset time of the end of the suspect segment, in seconds.
+                     * @param _endTimeOffset Offset time of the end of the suspect segment, in seconds.
                      * 
                      */
                     void SetEndTimeOffset(const double& _endTimeOffset);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool EndTimeOffsetHasBeenSet() const;
 
                     /**
-                     * 获取Suspected segment score.
-                     * @return Confidence Suspected segment score.
+                     * 获取Score of the suspect segment.
+                     * @return Confidence Score of the suspect segment.
                      * 
                      */
                     double GetConfidence() const;
 
                     /**
-                     * 设置Suspected segment score.
-                     * @param _confidence Suspected segment score.
+                     * 设置Score of the suspect segment.
+                     * @param _confidence Score of the suspect segment.
                      * 
                      */
                     void SetConfidence(const double& _confidence);
@@ -110,11 +110,11 @@ namespace TencentCloud
                     bool ConfidenceHasBeenSet() const;
 
                     /**
-                     * 获取Result suggestions for suspected segments involving inappropriate information. Value range:
+                     * 获取Suggested result for the suspect segment involving inappropriate information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
-                     * @return Suggestion Result suggestions for suspected segments involving inappropriate information. Value range:
+                     * @return Suggestion Suggested result for the suspect segment involving inappropriate information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -123,11 +123,11 @@ namespace TencentCloud
                     std::string GetSuggestion() const;
 
                     /**
-                     * 设置Result suggestions for suspected segments involving inappropriate information. Value range:
+                     * 设置Suggested result for the suspect segment involving inappropriate information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
-                     * @param _suggestion Result suggestions for suspected segments involving inappropriate information. Value range:
+                     * @param _suggestion Suggested result for the suspect segment involving inappropriate information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -143,15 +143,15 @@ namespace TencentCloud
                     bool SuggestionHasBeenSet() const;
 
                     /**
-                     * 获取Involves inappropriate information and violative icon names.
-                     * @return Name Involves inappropriate information and violative icon names.
+                     * 获取Name of the icon involving inappropriate information or violations.
+                     * @return Name Name of the icon involving inappropriate information or violations.
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置Involves inappropriate information and violative icon names.
-                     * @param _name Involves inappropriate information and violative icon names.
+                     * 设置Name of the icon involving inappropriate information or violations.
+                     * @param _name Name of the icon involving inappropriate information or violations.
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -164,107 +164,107 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取Result tag for suspected segments involving inappropriate information. Mapping between the LabelSet parameter in the task control parameter for frames involving inappropriate information in the audio/video moderation template (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the value range of this parameter:
+                     * 获取Result label for the suspect segment involving inappropriate information. Mapping between the LabelSet parameter in the audio/video moderation template [task control parameters for frames involving inappropriate information](https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the valid values of this parameter:
 violation_photo:
-<li>violation_photo: Violation icon.</li>
+<li>violation_photo: Violating icon.</li>
 politician:
-<li>nation_politician: State leaders;</li>
-<li>province_politician: provincial and ministerial leaders;</li>
-<li>bureau_politician: bureau-level official;</li>
-<li>county_politician: county-level official;</li>
-<li>rural_politician: township-level official;</li>
-<li>sensitive_politician: relevant people involved in rule violations;</li>
-<li>foreign_politician: state leaders of other countries.</li>
+<li>nation_politician: National leader.</li>
+<li>province_politician: Provincial or ministerial leader.</li>
+<li>bureau_politician: Bureau-level leader.</li>
+<li>county_politician: County-level leader.</li>
+<li>rural_politician: Township-level leader.</li>
+<li>sensitive_politician: Person related to violations.</li>
+<li>foreign_politician: Foreign leader.</li>
 entertainment:
-<li>sensitive_entertainment: banned people in the entertainment industry.</li>
+<li>sensitive_entertainment: Entertainment celebrity related to violations.</li>
 sport:
-<li>sensitive_sport: sports celebrity involved in rule violations.</li>
+<li>sensitive_sport: Sports figure related to violations.</li>
 entrepreneur:
-<li>sensitive_entrepreneur: commercial figure involved in rule violation.</li>
+<li>sensitive_entrepreneur: Business figure related to violations.</li>
 scholar:
-<li>sensitive_scholar: Educational scholar with rule violation.</li>
+<li>sensitive_scholar: Education scholar related to violations.</li>
 celebrity:
-<li>sensitive_celebrity: rule-violating celebrity;</li>
-<li>historical_celebrity: historic celebrity.</li>
+<li>sensitive_celebrity: Celebrity related to violations.</li>
+<li>historical_celebrity: Historical celebrity.</li>
 military:
-<li>sensitive_military: relevant people involved in rule violation.</li>
-                     * @return Label Result tag for suspected segments involving inappropriate information. Mapping between the LabelSet parameter in the task control parameter for frames involving inappropriate information in the audio/video moderation template (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the value range of this parameter:
+<li>sensitive_military: Person related to violations.</li>
+                     * @return Label Result label for the suspect segment involving inappropriate information. Mapping between the LabelSet parameter in the audio/video moderation template [task control parameters for frames involving inappropriate information](https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the valid values of this parameter:
 violation_photo:
-<li>violation_photo: Violation icon.</li>
+<li>violation_photo: Violating icon.</li>
 politician:
-<li>nation_politician: State leaders;</li>
-<li>province_politician: provincial and ministerial leaders;</li>
-<li>bureau_politician: bureau-level official;</li>
-<li>county_politician: county-level official;</li>
-<li>rural_politician: township-level official;</li>
-<li>sensitive_politician: relevant people involved in rule violations;</li>
-<li>foreign_politician: state leaders of other countries.</li>
+<li>nation_politician: National leader.</li>
+<li>province_politician: Provincial or ministerial leader.</li>
+<li>bureau_politician: Bureau-level leader.</li>
+<li>county_politician: County-level leader.</li>
+<li>rural_politician: Township-level leader.</li>
+<li>sensitive_politician: Person related to violations.</li>
+<li>foreign_politician: Foreign leader.</li>
 entertainment:
-<li>sensitive_entertainment: banned people in the entertainment industry.</li>
+<li>sensitive_entertainment: Entertainment celebrity related to violations.</li>
 sport:
-<li>sensitive_sport: sports celebrity involved in rule violations.</li>
+<li>sensitive_sport: Sports figure related to violations.</li>
 entrepreneur:
-<li>sensitive_entrepreneur: commercial figure involved in rule violation.</li>
+<li>sensitive_entrepreneur: Business figure related to violations.</li>
 scholar:
-<li>sensitive_scholar: Educational scholar with rule violation.</li>
+<li>sensitive_scholar: Education scholar related to violations.</li>
 celebrity:
-<li>sensitive_celebrity: rule-violating celebrity;</li>
-<li>historical_celebrity: historic celebrity.</li>
+<li>sensitive_celebrity: Celebrity related to violations.</li>
+<li>historical_celebrity: Historical celebrity.</li>
 military:
-<li>sensitive_military: relevant people involved in rule violation.</li>
+<li>sensitive_military: Person related to violations.</li>
                      * 
                      */
                     std::string GetLabel() const;
 
                     /**
-                     * 设置Result tag for suspected segments involving inappropriate information. Mapping between the LabelSet parameter in the task control parameter for frames involving inappropriate information in the audio/video moderation template (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the value range of this parameter:
+                     * 设置Result label for the suspect segment involving inappropriate information. Mapping between the LabelSet parameter in the audio/video moderation template [task control parameters for frames involving inappropriate information](https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the valid values of this parameter:
 violation_photo:
-<li>violation_photo: Violation icon.</li>
+<li>violation_photo: Violating icon.</li>
 politician:
-<li>nation_politician: State leaders;</li>
-<li>province_politician: provincial and ministerial leaders;</li>
-<li>bureau_politician: bureau-level official;</li>
-<li>county_politician: county-level official;</li>
-<li>rural_politician: township-level official;</li>
-<li>sensitive_politician: relevant people involved in rule violations;</li>
-<li>foreign_politician: state leaders of other countries.</li>
+<li>nation_politician: National leader.</li>
+<li>province_politician: Provincial or ministerial leader.</li>
+<li>bureau_politician: Bureau-level leader.</li>
+<li>county_politician: County-level leader.</li>
+<li>rural_politician: Township-level leader.</li>
+<li>sensitive_politician: Person related to violations.</li>
+<li>foreign_politician: Foreign leader.</li>
 entertainment:
-<li>sensitive_entertainment: banned people in the entertainment industry.</li>
+<li>sensitive_entertainment: Entertainment celebrity related to violations.</li>
 sport:
-<li>sensitive_sport: sports celebrity involved in rule violations.</li>
+<li>sensitive_sport: Sports figure related to violations.</li>
 entrepreneur:
-<li>sensitive_entrepreneur: commercial figure involved in rule violation.</li>
+<li>sensitive_entrepreneur: Business figure related to violations.</li>
 scholar:
-<li>sensitive_scholar: Educational scholar with rule violation.</li>
+<li>sensitive_scholar: Education scholar related to violations.</li>
 celebrity:
-<li>sensitive_celebrity: rule-violating celebrity;</li>
-<li>historical_celebrity: historic celebrity.</li>
+<li>sensitive_celebrity: Celebrity related to violations.</li>
+<li>historical_celebrity: Historical celebrity.</li>
 military:
-<li>sensitive_military: relevant people involved in rule violation.</li>
-                     * @param _label Result tag for suspected segments involving inappropriate information. Mapping between the LabelSet parameter in the task control parameter for frames involving inappropriate information in the audio/video moderation template (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the value range of this parameter:
+<li>sensitive_military: Person related to violations.</li>
+                     * @param _label Result label for the suspect segment involving inappropriate information. Mapping between the LabelSet parameter in the audio/video moderation template [task control parameters for frames involving inappropriate information](https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the valid values of this parameter:
 violation_photo:
-<li>violation_photo: Violation icon.</li>
+<li>violation_photo: Violating icon.</li>
 politician:
-<li>nation_politician: State leaders;</li>
-<li>province_politician: provincial and ministerial leaders;</li>
-<li>bureau_politician: bureau-level official;</li>
-<li>county_politician: county-level official;</li>
-<li>rural_politician: township-level official;</li>
-<li>sensitive_politician: relevant people involved in rule violations;</li>
-<li>foreign_politician: state leaders of other countries.</li>
+<li>nation_politician: National leader.</li>
+<li>province_politician: Provincial or ministerial leader.</li>
+<li>bureau_politician: Bureau-level leader.</li>
+<li>county_politician: County-level leader.</li>
+<li>rural_politician: Township-level leader.</li>
+<li>sensitive_politician: Person related to violations.</li>
+<li>foreign_politician: Foreign leader.</li>
 entertainment:
-<li>sensitive_entertainment: banned people in the entertainment industry.</li>
+<li>sensitive_entertainment: Entertainment celebrity related to violations.</li>
 sport:
-<li>sensitive_sport: sports celebrity involved in rule violations.</li>
+<li>sensitive_sport: Sports figure related to violations.</li>
 entrepreneur:
-<li>sensitive_entrepreneur: commercial figure involved in rule violation.</li>
+<li>sensitive_entrepreneur: Business figure related to violations.</li>
 scholar:
-<li>sensitive_scholar: Educational scholar with rule violation.</li>
+<li>sensitive_scholar: Education scholar related to violations.</li>
 celebrity:
-<li>sensitive_celebrity: rule-violating celebrity;</li>
-<li>historical_celebrity: historic celebrity.</li>
+<li>sensitive_celebrity: Celebrity related to violations.</li>
+<li>historical_celebrity: Historical celebrity.</li>
 military:
-<li>sensitive_military: relevant people involved in rule violation.</li>
+<li>sensitive_military: Person related to violations.</li>
                      * 
                      */
                     void SetLabel(const std::string& _label);
@@ -277,19 +277,19 @@ military:
                     bool LabelHasBeenSet() const;
 
                     /**
-                     * 获取Suspected image URL (images are not retained permanently and will reach
-Images will be deleted after the PicUrlExpireTime time point).
-                     * @return Url Suspected image URL (images are not retained permanently and will reach
-Images will be deleted after the PicUrlExpireTime time point).
+                     * 获取URL of the suspicious image. (Images are not stored permanently.
+ The image will be deleted after PicUrlExpireTime.)
+                     * @return Url URL of the suspicious image. (Images are not stored permanently.
+ The image will be deleted after PicUrlExpireTime.)
                      * 
                      */
                     std::string GetUrl() const;
 
                     /**
-                     * 设置Suspected image URL (images are not retained permanently and will reach
-Images will be deleted after the PicUrlExpireTime time point).
-                     * @param _url Suspected image URL (images are not retained permanently and will reach
-Images will be deleted after the PicUrlExpireTime time point).
+                     * 设置URL of the suspicious image. (Images are not stored permanently.
+ The image will be deleted after PicUrlExpireTime.)
+                     * @param _url URL of the suspicious image. (Images are not stored permanently.
+ The image will be deleted after PicUrlExpireTime.)
                      * 
                      */
                     void SetUrl(const std::string& _url);
@@ -302,15 +302,15 @@ Images will be deleted after the PicUrlExpireTime time point).
                     bool UrlHasBeenSet() const;
 
                     /**
-                     * 获取Coordinates of the area where inappropriate information or violation icons appear (pixel-level), [x1, y1, x2, y2], i.e., coordinates of the top-left corner and bottom-right corner.
-                     * @return AreaCoordSet Coordinates of the area where inappropriate information or violation icons appear (pixel-level), [x1, y1, x2, y2], i.e., coordinates of the top-left corner and bottom-right corner.
+                     * 获取Coordinates of the area where inappropriate information or violation icons appear, in pixels. [x1, y1, x2, y2] represents the coordinates of the upper-left corner and lower-right corner.
+                     * @return AreaCoordSet Coordinates of the area where inappropriate information or violation icons appear, in pixels. [x1, y1, x2, y2] represents the coordinates of the upper-left corner and lower-right corner.
                      * 
                      */
                     std::vector<int64_t> GetAreaCoordSet() const;
 
                     /**
-                     * 设置Coordinates of the area where inappropriate information or violation icons appear (pixel-level), [x1, y1, x2, y2], i.e., coordinates of the top-left corner and bottom-right corner.
-                     * @param _areaCoordSet Coordinates of the area where inappropriate information or violation icons appear (pixel-level), [x1, y1, x2, y2], i.e., coordinates of the top-left corner and bottom-right corner.
+                     * 设置Coordinates of the area where inappropriate information or violation icons appear, in pixels. [x1, y1, x2, y2] represents the coordinates of the upper-left corner and lower-right corner.
+                     * @param _areaCoordSet Coordinates of the area where inappropriate information or violation icons appear, in pixels. [x1, y1, x2, y2] represents the coordinates of the upper-left corner and lower-right corner.
                      * 
                      */
                     void SetAreaCoordSet(const std::vector<int64_t>& _areaCoordSet);
@@ -323,15 +323,15 @@ Images will be deleted after the PicUrlExpireTime time point).
                     bool AreaCoordSetHasBeenSet() const;
 
                     /**
-                     * 获取Deprecated. Please use PicUrlExpireTime.
-                     * @return PicUrlExpireTimeStamp Deprecated. Please use PicUrlExpireTime.
+                     * 获取This field is deprecated. Use PicUrlExpireTime instead.
+                     * @return PicUrlExpireTimeStamp This field is deprecated. Use PicUrlExpireTime instead.
                      * @deprecated
                      */
                     int64_t GetPicUrlExpireTimeStamp() const;
 
                     /**
-                     * 设置Deprecated. Please use PicUrlExpireTime.
-                     * @param _picUrlExpireTimeStamp Deprecated. Please use PicUrlExpireTime.
+                     * 设置This field is deprecated. Use PicUrlExpireTime instead.
+                     * @param _picUrlExpireTimeStamp This field is deprecated. Use PicUrlExpireTime instead.
                      * @deprecated
                      */
                     void SetPicUrlExpireTimeStamp(const int64_t& _picUrlExpireTimeStamp);
@@ -344,15 +344,15 @@ Images will be deleted after the PicUrlExpireTime time point).
                     bool PicUrlExpireTimeStampHasBeenSet() const;
 
                     /**
-                     * 获取Expiration time of the suspected image URL in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-                     * @return PicUrlExpireTime Expiration time of the suspected image URL in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * 获取Expiration time of the suspicious image URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * @return PicUrlExpireTime Expiration time of the suspicious image URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
                      * 
                      */
                     std::string GetPicUrlExpireTime() const;
 
                     /**
-                     * 设置Expiration time of the suspected image URL in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-                     * @param _picUrlExpireTime Expiration time of the suspected image URL in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * 设置Expiration time of the suspicious image URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * @param _picUrlExpireTime Expiration time of the suspicious image URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
                      * 
                      */
                     void SetPicUrlExpireTime(const std::string& _picUrlExpireTime);
@@ -367,25 +367,25 @@ Images will be deleted after the PicUrlExpireTime time point).
                 private:
 
                     /**
-                     * Time offset of the start of the suspected segment. Unit: second.
+                     * Offset time of the start of the suspect segment, in seconds.
                      */
                     double m_startTimeOffset;
                     bool m_startTimeOffsetHasBeenSet;
 
                     /**
-                     * End time offset of the suspected segment, in seconds.
+                     * Offset time of the end of the suspect segment, in seconds.
                      */
                     double m_endTimeOffset;
                     bool m_endTimeOffsetHasBeenSet;
 
                     /**
-                     * Suspected segment score.
+                     * Score of the suspect segment.
                      */
                     double m_confidence;
                     bool m_confidenceHasBeenSet;
 
                     /**
-                     * Result suggestions for suspected segments involving inappropriate information. Value range:
+                     * Suggested result for the suspect segment involving inappropriate information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -394,61 +394,61 @@ Images will be deleted after the PicUrlExpireTime time point).
                     bool m_suggestionHasBeenSet;
 
                     /**
-                     * Involves inappropriate information and violative icon names.
+                     * Name of the icon involving inappropriate information or violations.
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * Result tag for suspected segments involving inappropriate information. Mapping between the LabelSet parameter in the task control parameter for frames involving inappropriate information in the audio/video moderation template (https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the value range of this parameter:
+                     * Result label for the suspect segment involving inappropriate information. Mapping between the LabelSet parameter in the audio/video moderation template [task control parameters for frames involving inappropriate information](https://www.tencentcloud.com/document/api/266/31773?from_cn_redirect=1#PoliticalImgReviewTemplateInfo) and the valid values of this parameter:
 violation_photo:
-<li>violation_photo: Violation icon.</li>
+<li>violation_photo: Violating icon.</li>
 politician:
-<li>nation_politician: State leaders;</li>
-<li>province_politician: provincial and ministerial leaders;</li>
-<li>bureau_politician: bureau-level official;</li>
-<li>county_politician: county-level official;</li>
-<li>rural_politician: township-level official;</li>
-<li>sensitive_politician: relevant people involved in rule violations;</li>
-<li>foreign_politician: state leaders of other countries.</li>
+<li>nation_politician: National leader.</li>
+<li>province_politician: Provincial or ministerial leader.</li>
+<li>bureau_politician: Bureau-level leader.</li>
+<li>county_politician: County-level leader.</li>
+<li>rural_politician: Township-level leader.</li>
+<li>sensitive_politician: Person related to violations.</li>
+<li>foreign_politician: Foreign leader.</li>
 entertainment:
-<li>sensitive_entertainment: banned people in the entertainment industry.</li>
+<li>sensitive_entertainment: Entertainment celebrity related to violations.</li>
 sport:
-<li>sensitive_sport: sports celebrity involved in rule violations.</li>
+<li>sensitive_sport: Sports figure related to violations.</li>
 entrepreneur:
-<li>sensitive_entrepreneur: commercial figure involved in rule violation.</li>
+<li>sensitive_entrepreneur: Business figure related to violations.</li>
 scholar:
-<li>sensitive_scholar: Educational scholar with rule violation.</li>
+<li>sensitive_scholar: Education scholar related to violations.</li>
 celebrity:
-<li>sensitive_celebrity: rule-violating celebrity;</li>
-<li>historical_celebrity: historic celebrity.</li>
+<li>sensitive_celebrity: Celebrity related to violations.</li>
+<li>historical_celebrity: Historical celebrity.</li>
 military:
-<li>sensitive_military: relevant people involved in rule violation.</li>
+<li>sensitive_military: Person related to violations.</li>
                      */
                     std::string m_label;
                     bool m_labelHasBeenSet;
 
                     /**
-                     * Suspected image URL (images are not retained permanently and will reach
-Images will be deleted after the PicUrlExpireTime time point).
+                     * URL of the suspicious image. (Images are not stored permanently.
+ The image will be deleted after PicUrlExpireTime.)
                      */
                     std::string m_url;
                     bool m_urlHasBeenSet;
 
                     /**
-                     * Coordinates of the area where inappropriate information or violation icons appear (pixel-level), [x1, y1, x2, y2], i.e., coordinates of the top-left corner and bottom-right corner.
+                     * Coordinates of the area where inappropriate information or violation icons appear, in pixels. [x1, y1, x2, y2] represents the coordinates of the upper-left corner and lower-right corner.
                      */
                     std::vector<int64_t> m_areaCoordSet;
                     bool m_areaCoordSetHasBeenSet;
 
                     /**
-                     * Deprecated. Please use PicUrlExpireTime.
+                     * This field is deprecated. Use PicUrlExpireTime instead.
                      */
                     int64_t m_picUrlExpireTimeStamp;
                     bool m_picUrlExpireTimeStampHasBeenSet;
 
                     /**
-                     * Expiration time of the suspected image URL in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * Expiration time of the suspicious image URL, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
                      */
                     std::string m_picUrlExpireTime;
                     bool m_picUrlExpireTimeHasBeenSet;

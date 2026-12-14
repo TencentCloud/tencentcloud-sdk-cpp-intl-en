@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Video splicing task information. This structure is only used for tasks initiated via the 2017 video splicing API.
+                * Video splicing task information. This structure is only used for tasks initiated by the 2017 version of the video splicing API.
                 */
                 class ConcatTask2017 : public AbstractModel
                 {
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool TaskIdHasBeenSet() const;
 
                     /**
-                     * 获取Source file information for video splicing.
-                     * @return FileInfoSet Source file information for video splicing.
+                     * 获取Video splicing source file information.
+                     * @return FileInfoSet Video splicing source file information.
                      * 
                      */
                     std::vector<ConcatFileInfo2017> GetFileInfoSet() const;
 
                     /**
-                     * 设置Source file information for video splicing.
-                     * @param _fileInfoSet Source file information for video splicing.
+                     * 设置Video splicing source file information.
+                     * @param _fileInfoSet Video splicing source file information.
                      * 
                      */
                     void SetFileInfoSet(const std::vector<ConcatFileInfo2017>& _fileInfoSet);
@@ -98,7 +98,7 @@ namespace TencentCloud
                     bool m_taskIdHasBeenSet;
 
                     /**
-                     * Source file information for video splicing.
+                     * Video splicing source file information.
                      */
                     std::vector<ConcatFileInfo2017> m_fileInfoSet;
                     bool m_fileInfoSetHasBeenSet;

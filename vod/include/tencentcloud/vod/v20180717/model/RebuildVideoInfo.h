@@ -46,7 +46,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Audio-visual quality revival video control information.
+                * Audio and video remastering control information.
                 */
                 class RebuildVideoInfo : public AbstractModel
                 {
@@ -100,15 +100,15 @@ namespace TencentCloud
                     bool VideoFrameInterpolationInfoHasBeenSet() const;
 
                     /**
-                     * 获取Image super-resolution control parameters.
-                     * @return SuperResolutionInfo Image super-resolution control parameters.
+                     * 获取Frame super-resolution control parameters.
+                     * @return SuperResolutionInfo Frame super-resolution control parameters.
                      * 
                      */
                     SuperResolutionInfo GetSuperResolutionInfo() const;
 
                     /**
-                     * 设置Image super-resolution control parameters.
-                     * @param _superResolutionInfo Image super-resolution control parameters.
+                     * 设置Frame super-resolution control parameters.
+                     * @param _superResolutionInfo Frame super-resolution control parameters.
                      * 
                      */
                     void SetSuperResolutionInfo(const SuperResolutionInfo& _superResolutionInfo);
@@ -121,15 +121,15 @@ namespace TencentCloud
                     bool SuperResolutionInfoHasBeenSet() const;
 
                     /**
-                     * 获取High dynamic range type control parameter.
-                     * @return HDRInfo High dynamic range type control parameter.
+                     * 获取HDR type control parameters.
+                     * @return HDRInfo HDR type control parameters.
                      * 
                      */
                     HDRInfo GetHDRInfo() const;
 
                     /**
-                     * 设置High dynamic range type control parameter.
-                     * @param _hDRInfo High dynamic range type control parameter.
+                     * 设置HDR type control parameters.
+                     * @param _hDRInfo HDR type control parameters.
                      * 
                      */
                     void SetHDRInfo(const HDRInfo& _hDRInfo);
@@ -142,15 +142,15 @@ namespace TencentCloud
                     bool HDRInfoHasBeenSet() const;
 
                     /**
-                     * 获取Video noise reduction control parameters.
-                     * @return VideoDenoiseInfo Video noise reduction control parameters.
+                     * 获取Video denoising control parameters.
+                     * @return VideoDenoiseInfo Video denoising control parameters.
                      * 
                      */
                     VideoDenoiseInfo GetVideoDenoiseInfo() const;
 
                     /**
-                     * 设置Video noise reduction control parameters.
-                     * @param _videoDenoiseInfo Video noise reduction control parameters.
+                     * 设置Video denoising control parameters.
+                     * @param _videoDenoiseInfo Video denoising control parameters.
                      * 
                      */
                     void SetVideoDenoiseInfo(const VideoDenoiseInfo& _videoDenoiseInfo);
@@ -226,15 +226,15 @@ namespace TencentCloud
                     bool FaceInfoHasBeenSet() const;
 
                     /**
-                     * 获取Low-light control parameters.
-                     * @return LowLightInfo Low-light control parameters.
+                     * 获取Low-light enhancement control parameters.
+                     * @return LowLightInfo Low-light enhancement control parameters.
                      * 
                      */
                     LowLightEnhanceInfo GetLowLightInfo() const;
 
                     /**
-                     * 设置Low-light control parameters.
-                     * @param _lowLightInfo Low-light control parameters.
+                     * 设置Low-light enhancement control parameters.
+                     * @param _lowLightInfo Low-light enhancement control parameters.
                      * 
                      */
                     void SetLowLightInfo(const LowLightEnhanceInfo& _lowLightInfo);
@@ -247,15 +247,15 @@ namespace TencentCloud
                     bool LowLightInfoHasBeenSet() const;
 
                     /**
-                     * 获取Scratch removal control parameter.
-                     * @return ScratchRepairInfo Scratch removal control parameter.
+                     * 获取Scratch removal control parameters.
+                     * @return ScratchRepairInfo Scratch removal control parameters.
                      * 
                      */
                     ScratchRepairInfo GetScratchRepairInfo() const;
 
                     /**
-                     * 设置Scratch removal control parameter.
-                     * @param _scratchRepairInfo Scratch removal control parameter.
+                     * 设置Scratch removal control parameters.
+                     * @param _scratchRepairInfo Scratch removal control parameters.
                      * 
                      */
                     void SetScratchRepairInfo(const ScratchRepairInfo& _scratchRepairInfo);
@@ -268,15 +268,15 @@ namespace TencentCloud
                     bool ScratchRepairInfoHasBeenSet() const;
 
                     /**
-                     * 获取Artifact removal control parameter.
-                     * @return ArtifactRepairInfo Artifact removal control parameter.
+                     * 获取Artifact removal control parameters.
+                     * @return ArtifactRepairInfo Artifact removal control parameters.
                      * 
                      */
                     ArtifactRepairInfo GetArtifactRepairInfo() const;
 
                     /**
-                     * 设置Artifact removal control parameter.
-                     * @param _artifactRepairInfo Artifact removal control parameter.
+                     * 设置Artifact removal control parameters.
+                     * @param _artifactRepairInfo Artifact removal control parameters.
                      * 
                      */
                     void SetArtifactRepairInfo(const ArtifactRepairInfo& _artifactRepairInfo);
@@ -303,19 +303,19 @@ namespace TencentCloud
                     bool m_videoFrameInterpolationInfoHasBeenSet;
 
                     /**
-                     * Image super-resolution control parameters.
+                     * Frame super-resolution control parameters.
                      */
                     SuperResolutionInfo m_superResolutionInfo;
                     bool m_superResolutionInfoHasBeenSet;
 
                     /**
-                     * High dynamic range type control parameter.
+                     * HDR type control parameters.
                      */
                     HDRInfo m_hDRInfo;
                     bool m_hDRInfoHasBeenSet;
 
                     /**
-                     * Video noise reduction control parameters.
+                     * Video denoising control parameters.
                      */
                     VideoDenoiseInfo m_videoDenoiseInfo;
                     bool m_videoDenoiseInfoHasBeenSet;
@@ -339,19 +339,19 @@ namespace TencentCloud
                     bool m_faceInfoHasBeenSet;
 
                     /**
-                     * Low-light control parameters.
+                     * Low-light enhancement control parameters.
                      */
                     LowLightEnhanceInfo m_lowLightInfo;
                     bool m_lowLightInfoHasBeenSet;
 
                     /**
-                     * Scratch removal control parameter.
+                     * Scratch removal control parameters.
                      */
                     ScratchRepairInfo m_scratchRepairInfo;
                     bool m_scratchRepairInfoHasBeenSet;
 
                     /**
-                     * Artifact removal control parameter.
+                     * Artifact removal control parameters.
                      */
                     ArtifactRepairInfo m_artifactRepairInfo;
                     bool m_artifactRepairInfoHasBeenSet;

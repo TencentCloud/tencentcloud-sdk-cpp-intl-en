@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Video screenshot at specified time task information. This structure is only used for tasks initiated by the 2017 SnapshotByTimeOffset API.
+                * Information about the video screenshot task at a specified time point. This structure is only used for tasks initiated by the 2017 version of the screenshot at a specified time point API.
                 */
                 class SnapshotByTimeOffsetTask2017 : public AbstractModel
                 {
@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Screenshot job ID.
-                     * @return TaskId Screenshot job ID.
+                     * 获取Screenshot task ID.
+                     * @return TaskId Screenshot task ID.
                      * 
                      */
                     std::string GetTaskId() const;
 
                     /**
-                     * 设置Screenshot job ID.
-                     * @param _taskId Screenshot job ID.
+                     * 设置Screenshot task ID.
+                     * @param _taskId Screenshot task ID.
                      * 
                      */
                     void SetTaskId(const std::string& _taskId);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool FileIdHasBeenSet() const;
 
                     /**
-                     * 获取Screenshot specification. See [SnapshotByTimeOffset parameter template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
-                     * @return Definition Screenshot specification. See [SnapshotByTimeOffset parameter template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+                     * 获取Screenshot specifications. See [Screenshot at a specified time point template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+                     * @return Definition Screenshot specifications. See [Screenshot at a specified time point template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
                      * 
                      */
                     int64_t GetDefinition() const;
 
                     /**
-                     * 设置Screenshot specification. See [SnapshotByTimeOffset parameter template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
-                     * @param _definition Screenshot specification. See [SnapshotByTimeOffset parameter template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+                     * 设置Screenshot specifications. See [Screenshot at a specified time point template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+                     * @param _definition Screenshot specifications. See [Screenshot at a specified time point template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
                      * 
                      */
                     void SetDefinition(const int64_t& _definition);
@@ -111,15 +111,15 @@ namespace TencentCloud
                     bool DefinitionHasBeenSet() const;
 
                     /**
-                     * 获取Screenshot result info.
-                     * @return SnapshotInfoSet Screenshot result info.
+                     * 获取Screenshot result information.
+                     * @return SnapshotInfoSet Screenshot result information.
                      * 
                      */
                     std::vector<SnapshotByTimeOffset2017> GetSnapshotInfoSet() const;
 
                     /**
-                     * 设置Screenshot result info.
-                     * @param _snapshotInfoSet Screenshot result info.
+                     * 设置Screenshot result information.
+                     * @param _snapshotInfoSet Screenshot result information.
                      * 
                      */
                     void SetSnapshotInfoSet(const std::vector<SnapshotByTimeOffset2017>& _snapshotInfoSet);
@@ -134,7 +134,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Screenshot job ID.
+                     * Screenshot task ID.
                      */
                     std::string m_taskId;
                     bool m_taskIdHasBeenSet;
@@ -146,13 +146,13 @@ namespace TencentCloud
                     bool m_fileIdHasBeenSet;
 
                     /**
-                     * Screenshot specification. See [SnapshotByTimeOffset parameter template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
+                     * Screenshot specifications. See [Screenshot at a specified time point template](https://www.tencentcloud.com/document/product/266/33480?from_cn_redirect=1#.E6.97.B6.E9.97.B4.E7.82.B9.E6.88.AA.E5.9B.BE.E6.A8.A1.E6.9D.BF).
                      */
                     int64_t m_definition;
                     bool m_definitionHasBeenSet;
 
                     /**
-                     * Screenshot result info.
+                     * Screenshot result information.
                      */
                     std::vector<SnapshotByTimeOffset2017> m_snapshotInfoSet;
                     bool m_snapshotInfoSetHasBeenSet;

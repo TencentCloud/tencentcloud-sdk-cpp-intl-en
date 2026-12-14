@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Video transcoding task information. This structure is only used for tasks initiated via the 2017 video transcoding API.
+                * Video transcoding task information. This structure is only used for tasks initiated by the 2017 API version.
                 */
                 class TranscodeTask2017 : public AbstractModel
                 {
@@ -69,23 +69,23 @@ namespace TencentCloud
                     bool TaskIdHasBeenSet() const;
 
                     /**
-                     * 获取Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
-                     * @return ErrCode Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
+                     * 获取Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
+                     * @return ErrCode Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
                      * 
                      */
                     int64_t GetErrCode() const;
 
                     /**
-                     * 设置Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
-                     * @param _errCode Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
+                     * 设置Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
+                     * @param _errCode Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
                      * 
                      */
                     void SetErrCode(const int64_t& _errCode);
@@ -119,15 +119,15 @@ namespace TencentCloud
                     bool MessageHasBeenSet() const;
 
                     /**
-                     * 获取Transcoded file ID.
-                     * @return FileId Transcoded file ID.
+                     * 获取ID of the transcoded file.
+                     * @return FileId ID of the transcoded file.
                      * 
                      */
                     std::string GetFileId() const;
 
                     /**
-                     * 设置Transcoded file ID.
-                     * @param _fileId Transcoded file ID.
+                     * 设置ID of the transcoded file.
+                     * @param _fileId ID of the transcoded file.
                      * 
                      */
                     void SetFileId(const std::string& _fileId);
@@ -182,15 +182,15 @@ namespace TencentCloud
                     bool DurationHasBeenSet() const;
 
                     /**
-                     * 获取Address of a cover.
-                     * @return CoverUrl Address of a cover.
+                     * 获取Cover URL.
+                     * @return CoverUrl Cover URL.
                      * 
                      */
                     std::string GetCoverUrl() const;
 
                     /**
-                     * 设置Address of a cover.
-                     * @param _coverUrl Address of a cover.
+                     * 设置Cover URL.
+                     * @param _coverUrl Cover URL.
                      * 
                      */
                     void SetCoverUrl(const std::string& _coverUrl);
@@ -232,9 +232,9 @@ namespace TencentCloud
                     bool m_taskIdHasBeenSet;
 
                     /**
-                     * Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
+                     * Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
                      */
                     int64_t m_errCode;
                     bool m_errCodeHasBeenSet;
@@ -246,7 +246,7 @@ namespace TencentCloud
                     bool m_messageHasBeenSet;
 
                     /**
-                     * Transcoded file ID.
+                     * ID of the transcoded file.
                      */
                     std::string m_fileId;
                     bool m_fileIdHasBeenSet;
@@ -264,7 +264,7 @@ namespace TencentCloud
                     bool m_durationHasBeenSet;
 
                     /**
-                     * Address of a cover.
+                     * Cover URL.
                      */
                     std::string m_coverUrl;
                     bool m_coverUrlHasBeenSet;

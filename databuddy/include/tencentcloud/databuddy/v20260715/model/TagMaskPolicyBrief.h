@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Brief information of the masking policy associated with the tag (Items[].MaskPolicy returned by ListTags)
+                * Brief information of the masking policy associated with the tag (MaskPolicy in Items[] returned by ListTags).
                 */
                 class TagMaskPolicyBrief : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Masking policy ID (used by the frontend to navigate to the masking policy details page)
-                     * @return PolicyId Masking policy ID (used by the frontend to navigate to the masking policy details page)
+                     * 获取Masking policy ID (used by the frontend to redirect to the masking policy details page).
+                     * @return PolicyId Masking policy ID (used by the frontend to redirect to the masking policy details page).
                      * 
                      */
                     std::string GetPolicyId() const;
 
                     /**
-                     * 设置Masking policy ID (used by the frontend to navigate to the masking policy details page)
-                     * @param _policyId Masking policy ID (used by the frontend to navigate to the masking policy details page)
+                     * 设置Masking policy ID (used by the frontend to redirect to the masking policy details page).
+                     * @param _policyId Masking policy ID (used by the frontend to redirect to the masking policy details page).
                      * 
                      */
                     void SetPolicyId(const std::string& _policyId);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool PolicyNameHasBeenSet() const;
 
                     /**
-                     * 获取Time when the association was established (13-digit timestamp).
-                     * @return BindTime Time when the association was established (13-digit timestamp).
+                     * 获取Time when the association was established (a 13-digit timestamp).
+                     * @return BindTime Time when the association was established (a 13-digit timestamp).
                      * 
                      */
                     std::string GetBindTime() const;
 
                     /**
-                     * 设置Time when the association was established (13-digit timestamp).
-                     * @param _bindTime Time when the association was established (13-digit timestamp).
+                     * 设置Time when the association was established (a 13-digit timestamp).
+                     * @param _bindTime Time when the association was established (a 13-digit timestamp).
                      * 
                      */
                     void SetBindTime(const std::string& _bindTime);
@@ -112,7 +112,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Masking policy ID (used by the frontend to navigate to the masking policy details page)
+                     * Masking policy ID (used by the frontend to redirect to the masking policy details page).
                      */
                     std::string m_policyId;
                     bool m_policyIdHasBeenSet;
@@ -124,7 +124,7 @@ namespace TencentCloud
                     bool m_policyNameHasBeenSet;
 
                     /**
-                     * Time when the association was established (13-digit timestamp).
+                     * Time when the association was established (a 13-digit timestamp).
                      */
                     std::string m_bindTime;
                     bool m_bindTimeHasBeenSet;

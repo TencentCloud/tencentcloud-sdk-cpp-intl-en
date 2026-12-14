@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Audio gain adjustment parameter
+                * Audio gain adjustment parameters.
                 */
                 class AudioVolumeParam : public AbstractModel
                 {
@@ -47,26 +47,26 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Whether to mute. Value range: 0 or 1.
-<li>0 means unmuted.</li>
-<li>1 means mute.</li>
+                     * 获取Whether to mute. Valid values: 0 and 1.
+<li>0: Not muted.</li>
+<li>1: Muted.</li>
 Default value: 0.
-                     * @return Mute Whether to mute. Value range: 0 or 1.
-<li>0 means unmuted.</li>
-<li>1 means mute.</li>
+                     * @return Mute Whether to mute. Valid values: 0 and 1.
+<li>0: Not muted.</li>
+<li>1: Muted.</li>
 Default value: 0.
                      * 
                      */
                     int64_t GetMute() const;
 
                     /**
-                     * 设置Whether to mute. Value range: 0 or 1.
-<li>0 means unmuted.</li>
-<li>1 means mute.</li>
+                     * 设置Whether to mute. Valid values: 0 and 1.
+<li>0: Not muted.</li>
+<li>1: Muted.</li>
 Default value: 0.
-                     * @param _mute Whether to mute. Value range: 0 or 1.
-<li>0 means unmuted.</li>
-<li>1 means mute.</li>
+                     * @param _mute Whether to mute. Valid values: 0 and 1.
+<li>0: Not muted.</li>
+<li>1: Muted.</li>
 Default value: 0.
                      * 
                      */
@@ -80,30 +80,30 @@ Default value: 0.
                     bool MuteHasBeenSet() const;
 
                     /**
-                     * 获取Audio gain. Value range: 0-10.
-<li>A value greater than 1 means volume increase.</li>
-<li>Less than 1 means low volume.</li>
-<li>0 and 1: means do not change.</li>
+                     * 获取Audio gain. Valid range: 0–10.
+<li>Greater than 1: Increase the volume.</li>
+<li>Less than 1: Decrease the volume.</li>
+<li>0 and 1: No change.</li>
 Default value: 0.
-                     * @return Gain Audio gain. Value range: 0-10.
-<li>A value greater than 1 means volume increase.</li>
-<li>Less than 1 means low volume.</li>
-<li>0 and 1: means do not change.</li>
+                     * @return Gain Audio gain. Valid range: 0–10.
+<li>Greater than 1: Increase the volume.</li>
+<li>Less than 1: Decrease the volume.</li>
+<li>0 and 1: No change.</li>
 Default value: 0.
                      * 
                      */
                     double GetGain() const;
 
                     /**
-                     * 设置Audio gain. Value range: 0-10.
-<li>A value greater than 1 means volume increase.</li>
-<li>Less than 1 means low volume.</li>
-<li>0 and 1: means do not change.</li>
+                     * 设置Audio gain. Valid range: 0–10.
+<li>Greater than 1: Increase the volume.</li>
+<li>Less than 1: Decrease the volume.</li>
+<li>0 and 1: No change.</li>
 Default value: 0.
-                     * @param _gain Audio gain. Value range: 0-10.
-<li>A value greater than 1 means volume increase.</li>
-<li>Less than 1 means low volume.</li>
-<li>0 and 1: means do not change.</li>
+                     * @param _gain Audio gain. Valid range: 0–10.
+<li>Greater than 1: Increase the volume.</li>
+<li>Less than 1: Decrease the volume.</li>
+<li>0 and 1: No change.</li>
 Default value: 0.
                      * 
                      */
@@ -119,19 +119,19 @@ Default value: 0.
                 private:
 
                     /**
-                     * Whether to mute. Value range: 0 or 1.
-<li>0 means unmuted.</li>
-<li>1 means mute.</li>
+                     * Whether to mute. Valid values: 0 and 1.
+<li>0: Not muted.</li>
+<li>1: Muted.</li>
 Default value: 0.
                      */
                     int64_t m_mute;
                     bool m_muteHasBeenSet;
 
                     /**
-                     * Audio gain. Value range: 0-10.
-<li>A value greater than 1 means volume increase.</li>
-<li>Less than 1 means low volume.</li>
-<li>0 and 1: means do not change.</li>
+                     * Audio gain. Valid range: 0–10.
+<li>Greater than 1: Increase the volume.</li>
+<li>Less than 1: Decrease the volume.</li>
+<li>0 and 1: No change.</li>
 Default value: 0.
                      */
                     double m_gain;

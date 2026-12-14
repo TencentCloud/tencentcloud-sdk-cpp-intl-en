@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Video clipping task ID.
-                     * @return TaskId Video clipping task ID.
+                     * 获取Video editing task ID.
+                     * @return TaskId Video editing task ID.
                      * 
                      */
                     std::string GetTaskId() const;
 
                     /**
-                     * 设置Video clipping task ID.
-                     * @param _taskId Video clipping task ID.
+                     * 设置Video editing task ID.
+                     * @param _taskId Video editing task ID.
                      * 
                      */
                     void SetTaskId(const std::string& _taskId);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool TaskIdHasBeenSet() const;
 
                     /**
-                     * 获取Video editing task source file ID.
-                     * @return SrcFileId Video editing task source file ID.
+                     * 获取Source file ID of the video editing task.
+                     * @return SrcFileId Source file ID of the video editing task.
                      * 
                      */
                     std::string GetSrcFileId() const;
 
                     /**
-                     * 设置Video editing task source file ID.
-                     * @param _srcFileId Video editing task source file ID.
+                     * 设置Source file ID of the video editing task.
+                     * @param _srcFileId Source file ID of the video editing task.
                      * 
                      */
                     void SetSrcFileId(const std::string& _srcFileId);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool SrcFileIdHasBeenSet() const;
 
                     /**
-                     * 获取Video editing output file information.
-                     * @return FileInfo Video editing output file information.
+                     * 获取File information of the video editing output.
+                     * @return FileInfo File information of the video editing output.
                      * 
                      */
                     ClipFileInfo2017 GetFileInfo() const;
 
                     /**
-                     * 设置Video editing output file information.
-                     * @param _fileInfo Video editing output file information.
+                     * 设置File information of the video editing output.
+                     * @param _fileInfo File information of the video editing output.
                      * 
                      */
                     void SetFileInfo(const ClipFileInfo2017& _fileInfo);
@@ -113,19 +113,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Video clipping task ID.
+                     * Video editing task ID.
                      */
                     std::string m_taskId;
                     bool m_taskIdHasBeenSet;
 
                     /**
-                     * Video editing task source file ID.
+                     * Source file ID of the video editing task.
                      */
                     std::string m_srcFileId;
                     bool m_srcFileIdHasBeenSet;
 
                     /**
-                     * Video editing output file information.
+                     * File information of the video editing output.
                      */
                     ClipFileInfo2017 m_fileInfo;
                     bool m_fileInfoHasBeenSet;

@@ -33,6 +33,10 @@
 #include <tencentcloud/makers/v20261113/model/CreateDatabaseResponse.h>
 #include <tencentcloud/makers/v20261113/model/CreateDeploymentRequest.h>
 #include <tencentcloud/makers/v20261113/model/CreateDeploymentResponse.h>
+#include <tencentcloud/makers/v20261113/model/CreateEnvironmentRequest.h>
+#include <tencentcloud/makers/v20261113/model/CreateEnvironmentResponse.h>
+#include <tencentcloud/makers/v20261113/model/CreateEventSubscriptionsRequest.h>
+#include <tencentcloud/makers/v20261113/model/CreateEventSubscriptionsResponse.h>
 #include <tencentcloud/makers/v20261113/model/CreateProjectRequest.h>
 #include <tencentcloud/makers/v20261113/model/CreateProjectResponse.h>
 #include <tencentcloud/makers/v20261113/model/CreateTenantTokenRequest.h>
@@ -41,6 +45,10 @@
 #include <tencentcloud/makers/v20261113/model/CreateZoneCustomDomainResponse.h>
 #include <tencentcloud/makers/v20261113/model/DeleteDatabaseRequest.h>
 #include <tencentcloud/makers/v20261113/model/DeleteDatabaseResponse.h>
+#include <tencentcloud/makers/v20261113/model/DeleteEnvironmentRequest.h>
+#include <tencentcloud/makers/v20261113/model/DeleteEnvironmentResponse.h>
+#include <tencentcloud/makers/v20261113/model/DeleteEventSubscriptionsRequest.h>
+#include <tencentcloud/makers/v20261113/model/DeleteEventSubscriptionsResponse.h>
 #include <tencentcloud/makers/v20261113/model/DeleteProjectRequest.h>
 #include <tencentcloud/makers/v20261113/model/DeleteProjectResponse.h>
 #include <tencentcloud/makers/v20261113/model/DeleteProjectCustomDomainsRequest.h>
@@ -75,6 +83,8 @@
 #include <tencentcloud/makers/v20261113/model/DescribeDeploymentsResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeEnvironmentsRequest.h>
 #include <tencentcloud/makers/v20261113/model/DescribeEnvironmentsResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeEventSubscriptionsRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeEventSubscriptionsResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeProjectDatabasesRequest.h>
 #include <tencentcloud/makers/v20261113/model/DescribeProjectDatabasesResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeProjectEnvsRequest.h>
@@ -95,6 +105,10 @@
 #include <tencentcloud/makers/v20261113/model/ExecuteDatabaseStatementResponse.h>
 #include <tencentcloud/makers/v20261113/model/ModifyDatabaseBindingRequest.h>
 #include <tencentcloud/makers/v20261113/model/ModifyDatabaseBindingResponse.h>
+#include <tencentcloud/makers/v20261113/model/ModifyEnvironmentRequest.h>
+#include <tencentcloud/makers/v20261113/model/ModifyEnvironmentResponse.h>
+#include <tencentcloud/makers/v20261113/model/ModifyEventSubscriptionsRequest.h>
+#include <tencentcloud/makers/v20261113/model/ModifyEventSubscriptionsResponse.h>
 #include <tencentcloud/makers/v20261113/model/ModifyProjectRequest.h>
 #include <tencentcloud/makers/v20261113/model/ModifyProjectResponse.h>
 #include <tencentcloud/makers/v20261113/model/ModifyProjectEnvsRequest.h>
@@ -138,6 +152,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateDeploymentResponse> CreateDeploymentOutcome;
                 typedef std::future<CreateDeploymentOutcome> CreateDeploymentOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::CreateDeploymentRequest&, CreateDeploymentOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateDeploymentAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateEnvironmentResponse> CreateEnvironmentOutcome;
+                typedef std::future<CreateEnvironmentOutcome> CreateEnvironmentOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::CreateEnvironmentRequest&, CreateEnvironmentOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateEnvironmentAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateEventSubscriptionsResponse> CreateEventSubscriptionsOutcome;
+                typedef std::future<CreateEventSubscriptionsOutcome> CreateEventSubscriptionsOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::CreateEventSubscriptionsRequest&, CreateEventSubscriptionsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateEventSubscriptionsAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateProjectResponse> CreateProjectOutcome;
                 typedef std::future<CreateProjectOutcome> CreateProjectOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::CreateProjectRequest&, CreateProjectOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateProjectAsyncHandler;
@@ -150,6 +170,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteDatabaseResponse> DeleteDatabaseOutcome;
                 typedef std::future<DeleteDatabaseOutcome> DeleteDatabaseOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DeleteDatabaseRequest&, DeleteDatabaseOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteDatabaseAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteEnvironmentResponse> DeleteEnvironmentOutcome;
+                typedef std::future<DeleteEnvironmentOutcome> DeleteEnvironmentOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DeleteEnvironmentRequest&, DeleteEnvironmentOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteEnvironmentAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteEventSubscriptionsResponse> DeleteEventSubscriptionsOutcome;
+                typedef std::future<DeleteEventSubscriptionsOutcome> DeleteEventSubscriptionsOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DeleteEventSubscriptionsRequest&, DeleteEventSubscriptionsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteEventSubscriptionsAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteProjectResponse> DeleteProjectOutcome;
                 typedef std::future<DeleteProjectOutcome> DeleteProjectOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DeleteProjectRequest&, DeleteProjectOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteProjectAsyncHandler;
@@ -201,6 +227,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeEnvironmentsResponse> DescribeEnvironmentsOutcome;
                 typedef std::future<DescribeEnvironmentsOutcome> DescribeEnvironmentsOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DescribeEnvironmentsRequest&, DescribeEnvironmentsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeEnvironmentsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeEventSubscriptionsResponse> DescribeEventSubscriptionsOutcome;
+                typedef std::future<DescribeEventSubscriptionsOutcome> DescribeEventSubscriptionsOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeEventSubscriptionsRequest&, DescribeEventSubscriptionsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeEventSubscriptionsAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeProjectDatabasesResponse> DescribeProjectDatabasesOutcome;
                 typedef std::future<DescribeProjectDatabasesOutcome> DescribeProjectDatabasesOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DescribeProjectDatabasesRequest&, DescribeProjectDatabasesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeProjectDatabasesAsyncHandler;
@@ -231,6 +260,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyDatabaseBindingResponse> ModifyDatabaseBindingOutcome;
                 typedef std::future<ModifyDatabaseBindingOutcome> ModifyDatabaseBindingOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::ModifyDatabaseBindingRequest&, ModifyDatabaseBindingOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyDatabaseBindingAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyEnvironmentResponse> ModifyEnvironmentOutcome;
+                typedef std::future<ModifyEnvironmentOutcome> ModifyEnvironmentOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::ModifyEnvironmentRequest&, ModifyEnvironmentOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyEnvironmentAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyEventSubscriptionsResponse> ModifyEventSubscriptionsOutcome;
+                typedef std::future<ModifyEventSubscriptionsOutcome> ModifyEventSubscriptionsOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::ModifyEventSubscriptionsRequest&, ModifyEventSubscriptionsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyEventSubscriptionsAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyProjectResponse> ModifyProjectOutcome;
                 typedef std::future<ModifyProjectOutcome> ModifyProjectOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::ModifyProjectRequest&, ModifyProjectOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyProjectAsyncHandler;
@@ -301,6 +336,24 @@ namespace TencentCloud
                 CreateDeploymentOutcomeCallable CreateDeploymentCallable(const Model::CreateDeploymentRequest& request);
 
                 /**
+                 *This API is used to create a custom environment (`Custom` type) for a project. You can specify the environment identifier `Slug`, the associated Git branch, the auto-deployment switch, and environment-specific environment variables. The number of custom environments is limited by the site plan, and the free plan does not support them. Branch rules cannot overlap with those of other environments in the project.
+                 * @param req CreateEnvironmentRequest
+                 * @return CreateEnvironmentOutcome
+                 */
+                CreateEnvironmentOutcome CreateEnvironment(const Model::CreateEnvironmentRequest &request);
+                void CreateEnvironmentAsync(const Model::CreateEnvironmentRequest& request, const CreateEnvironmentAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateEnvironmentOutcomeCallable CreateEnvironmentCallable(const Model::CreateEnvironmentRequest& request);
+
+                /**
+                 *This API is used to create an event subscription under a site. Notifications are pushed through the specified notification method when events such as project deployment, project changes, and domain changes occur. Only one subscription can be created for each notification method per site. For the Webhook method, a push URL is required. During push, the WebhookToken is used by the receiver to verify the source, and it is automatically generated if not specified.
+                 * @param req CreateEventSubscriptionsRequest
+                 * @return CreateEventSubscriptionsOutcome
+                 */
+                CreateEventSubscriptionsOutcome CreateEventSubscriptions(const Model::CreateEventSubscriptionsRequest &request);
+                void CreateEventSubscriptionsAsync(const Model::CreateEventSubscriptionsRequest& request, const CreateEventSubscriptionsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateEventSubscriptionsOutcomeCallable CreateEventSubscriptionsCallable(const Model::CreateEventSubscriptionsRequest& request);
+
+                /**
                  *This API is used to create a project. When uploading artifacts, pass `Upload` for `Provider` and `Custom` for `Channel`.
                  * @param req CreateProjectRequest
                  * @return CreateProjectOutcome
@@ -335,6 +388,24 @@ namespace TencentCloud
                 DeleteDatabaseOutcome DeleteDatabase(const Model::DeleteDatabaseRequest &request);
                 void DeleteDatabaseAsync(const Model::DeleteDatabaseRequest& request, const DeleteDatabaseAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DeleteDatabaseOutcomeCallable DeleteDatabaseCallable(const Model::DeleteDatabaseRequest& request);
+
+                /**
+                 *This API is used to delete a custom environment of a project. Built-in environments (`Production` and `Preview`) cannot be deleted. After deletion, the deployment records under the environment are moved to the `Preview` environment. Environment variables that apply only to the environment are deleted, and for variables shared by multiple environments, only the scope of the environment is removed.
+                 * @param req DeleteEnvironmentRequest
+                 * @return DeleteEnvironmentOutcome
+                 */
+                DeleteEnvironmentOutcome DeleteEnvironment(const Model::DeleteEnvironmentRequest &request);
+                void DeleteEnvironmentAsync(const Model::DeleteEnvironmentRequest& request, const DeleteEnvironmentAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteEnvironmentOutcomeCallable DeleteEnvironmentCallable(const Model::DeleteEnvironmentRequest& request);
+
+                /**
+                 *This API is used to delete event subscriptions under a site in batches, with a maximum of 100 per request. Duplicate IDs are automatically deduplicated. If any subscription does not exist or does not belong to the site, the entire batch is not deleted and an error is returned.
+                 * @param req DeleteEventSubscriptionsRequest
+                 * @return DeleteEventSubscriptionsOutcome
+                 */
+                DeleteEventSubscriptionsOutcome DeleteEventSubscriptions(const Model::DeleteEventSubscriptionsRequest &request);
+                void DeleteEventSubscriptionsAsync(const Model::DeleteEventSubscriptionsRequest& request, const DeleteEventSubscriptionsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteEventSubscriptionsOutcomeCallable DeleteEventSubscriptionsCallable(const Model::DeleteEventSubscriptionsRequest& request);
 
                 /**
                  *Delete a project. In-progress builds prevent deletion.
@@ -490,6 +561,15 @@ namespace TencentCloud
                 DescribeEnvironmentsOutcomeCallable DescribeEnvironmentsCallable(const Model::DescribeEnvironmentsRequest& request);
 
                 /**
+                 *This API is used to query event subscriptions under a site with pagination. It supports filtering by project, event type, notification method, and enablement status, and returns results in ascending order by subscription ID.
+                 * @param req DescribeEventSubscriptionsRequest
+                 * @return DescribeEventSubscriptionsOutcome
+                 */
+                DescribeEventSubscriptionsOutcome DescribeEventSubscriptions(const Model::DescribeEventSubscriptionsRequest &request);
+                void DescribeEventSubscriptionsAsync(const Model::DescribeEventSubscriptionsRequest& request, const DescribeEventSubscriptionsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeEventSubscriptionsOutcomeCallable DescribeEventSubscriptionsCallable(const Model::DescribeEventSubscriptionsRequest& request);
+
+                /**
                  *This API is used to list the databases bound to a project in descending order by binding time. Deleted databases are not displayed.
                  * @param req DescribeProjectDatabasesRequest
                  * @return DescribeProjectDatabasesOutcome
@@ -578,6 +658,24 @@ namespace TencentCloud
                 ModifyDatabaseBindingOutcome ModifyDatabaseBinding(const Model::ModifyDatabaseBindingRequest &request);
                 void ModifyDatabaseBindingAsync(const Model::ModifyDatabaseBindingRequest& request, const ModifyDatabaseBindingAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyDatabaseBindingOutcomeCallable ModifyDatabaseBindingCallable(const Model::ModifyDatabaseBindingRequest& request);
+
+                /**
+                 *This API is used to modify the name, associated branch, auto-deployment switch, or environment-specific environment variables of a project environment. The environment is located by `ProjectId` + `Slug`, and `Slug` cannot be modified. The name of built-in environments (`Production` and `Preview`) cannot be modified. `Production` is always auto-deployed, and `AutoDeploy` does not take effect for it. When `EnvVars` is passed in, all environment variables visible under the environment are replaced.
+                 * @param req ModifyEnvironmentRequest
+                 * @return ModifyEnvironmentOutcome
+                 */
+                ModifyEnvironmentOutcome ModifyEnvironment(const Model::ModifyEnvironmentRequest &request);
+                void ModifyEnvironmentAsync(const Model::ModifyEnvironmentRequest& request, const ModifyEnvironmentAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyEnvironmentOutcomeCallable ModifyEnvironmentCallable(const Model::ModifyEnvironmentRequest& request);
+
+                /**
+                 *This API is used to modify the project scope, event types, push URL, authentication Token, or enablement status of an existing event subscription under a site. The subscription is located by `SubscriptionId`, and the notification method cannot be modified. Fields that are not passed in remain unchanged. If `ProjectIds` or `EventTypes` is passed in, it is replaced as a whole. At least one modifiable field must be passed in.
+                 * @param req ModifyEventSubscriptionsRequest
+                 * @return ModifyEventSubscriptionsOutcome
+                 */
+                ModifyEventSubscriptionsOutcome ModifyEventSubscriptions(const Model::ModifyEventSubscriptionsRequest &request);
+                void ModifyEventSubscriptionsAsync(const Model::ModifyEventSubscriptionsRequest& request, const ModifyEventSubscriptionsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyEventSubscriptionsOutcomeCallable ModifyEventSubscriptionsCallable(const Model::ModifyEventSubscriptionsRequest& request);
 
                 /**
                  *This API is used to modify the project name and build configuration. Fields that are not passed retain their original values.

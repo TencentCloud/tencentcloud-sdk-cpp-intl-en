@@ -50,26 +50,26 @@ namespace TencentCloud
 
                     /**
                      * 获取Media material source of the video clip, which can be:
-<li>Media file ID of on-demand video;</li>
+<li>VOD media file ID.</li>
 <li>Download URL of other media files.</li>
-Note: When using the download URL of another media file as the material source, and access control (such as anti-hotlinking) is enabled, the URL needs to carry access control parameters (such as a hotlink protection signature).
+Note: When you use the download URL of other media files as the material source and access control (such as hotlink protection) is enabled, you need to include access control parameters (such as the hotlink protection signature) in the URL.
                      * @return SourceMedia Media material source of the video clip, which can be:
-<li>Media file ID of on-demand video;</li>
+<li>VOD media file ID.</li>
 <li>Download URL of other media files.</li>
-Note: When using the download URL of another media file as the material source, and access control (such as anti-hotlinking) is enabled, the URL needs to carry access control parameters (such as a hotlink protection signature).
+Note: When you use the download URL of other media files as the material source and access control (such as hotlink protection) is enabled, you need to include access control parameters (such as the hotlink protection signature) in the URL.
                      * 
                      */
                     std::string GetSourceMedia() const;
 
                     /**
                      * 设置Media material source of the video clip, which can be:
-<li>Media file ID of on-demand video;</li>
+<li>VOD media file ID.</li>
 <li>Download URL of other media files.</li>
-Note: When using the download URL of another media file as the material source, and access control (such as anti-hotlinking) is enabled, the URL needs to carry access control parameters (such as a hotlink protection signature).
+Note: When you use the download URL of other media files as the material source and access control (such as hotlink protection) is enabled, you need to include access control parameters (such as the hotlink protection signature) in the URL.
                      * @param _sourceMedia Media material source of the video clip, which can be:
-<li>Media file ID of on-demand video;</li>
+<li>VOD media file ID.</li>
 <li>Download URL of other media files.</li>
-Note: When using the download URL of another media file as the material source, and access control (such as anti-hotlinking) is enabled, the URL needs to carry access control parameters (such as a hotlink protection signature).
+Note: When you use the download URL of other media files as the material source and access control (such as hotlink protection) is enabled, you need to include access control parameters (such as the hotlink protection signature) in the URL.
                      * 
                      */
                     void SetSourceMedia(const std::string& _sourceMedia);
@@ -103,15 +103,15 @@ Note: When using the download URL of another media file as the material source, 
                     bool SourceMediaStartTimeHasBeenSet() const;
 
                     /**
-                     * 获取Video segment duration in seconds. The default value is the length of the video material itself, which means the entire material is captured. If the source file is an image, Duration must be greater than 0.
-                     * @return Duration Video segment duration in seconds. The default value is the length of the video material itself, which means the entire material is captured. If the source file is an image, Duration must be greater than 0.
+                     * 获取Duration of the video clip, in seconds. By default, the length of the video material itself is used, indicating that the entire material is captured. If the source file is an image, Duration must be greater than 0.
+                     * @return Duration Duration of the video clip, in seconds. By default, the length of the video material itself is used, indicating that the entire material is captured. If the source file is an image, Duration must be greater than 0.
                      * 
                      */
                     double GetDuration() const;
 
                     /**
-                     * 设置Video segment duration in seconds. The default value is the length of the video material itself, which means the entire material is captured. If the source file is an image, Duration must be greater than 0.
-                     * @param _duration Video segment duration in seconds. The default value is the length of the video material itself, which means the entire material is captured. If the source file is an image, Duration must be greater than 0.
+                     * 设置Duration of the video clip, in seconds. By default, the length of the video material itself is used, indicating that the entire material is captured. If the source file is an image, Duration must be greater than 0.
+                     * @param _duration Duration of the video clip, in seconds. By default, the length of the video material itself is used, indicating that the entire material is captured. If the source file is an image, Duration must be greater than 0.
                      * 
                      */
                     void SetDuration(const double& _duration);
@@ -125,22 +125,22 @@ Note: When using the download URL of another media file as the material source, 
 
                     /**
                      * 获取Target duration of the video clip, in seconds.
-<li>If TargetDuration is not specified or set to 0, it means the target duration is the same as Duration;</li>
-<li>When TargetDuration is set to a value more than 0, the video clip will be fast-forwarded or slowed down so that the duration of the output segment equals TargetDuration.</li>
+<li>When TargetDuration is not specified or is set to 0, the target duration is the same as Duration.</li>
+<li>When TargetDuration is set to a value greater than 0, the video clip will be sped up or slowed down so that the duration of the output clip equals TargetDuration.</li>
                      * @return TargetDuration Target duration of the video clip, in seconds.
-<li>If TargetDuration is not specified or set to 0, it means the target duration is the same as Duration;</li>
-<li>When TargetDuration is set to a value more than 0, the video clip will be fast-forwarded or slowed down so that the duration of the output segment equals TargetDuration.</li>
+<li>When TargetDuration is not specified or is set to 0, the target duration is the same as Duration.</li>
+<li>When TargetDuration is set to a value greater than 0, the video clip will be sped up or slowed down so that the duration of the output clip equals TargetDuration.</li>
                      * 
                      */
                     double GetTargetDuration() const;
 
                     /**
                      * 设置Target duration of the video clip, in seconds.
-<li>If TargetDuration is not specified or set to 0, it means the target duration is the same as Duration;</li>
-<li>When TargetDuration is set to a value more than 0, the video clip will be fast-forwarded or slowed down so that the duration of the output segment equals TargetDuration.</li>
+<li>When TargetDuration is not specified or is set to 0, the target duration is the same as Duration.</li>
+<li>When TargetDuration is set to a value greater than 0, the video clip will be sped up or slowed down so that the duration of the output clip equals TargetDuration.</li>
                      * @param _targetDuration Target duration of the video clip, in seconds.
-<li>If TargetDuration is not specified or set to 0, it means the target duration is the same as Duration;</li>
-<li>When TargetDuration is set to a value more than 0, the video clip will be fast-forwarded or slowed down so that the duration of the output segment equals TargetDuration.</li>
+<li>When TargetDuration is not specified or is set to 0, the target duration is the same as Duration.</li>
+<li>When TargetDuration is set to a value greater than 0, the video clip will be sped up or slowed down so that the duration of the output clip equals TargetDuration.</li>
                      * 
                      */
                     void SetTargetDuration(const double& _targetDuration);
@@ -154,10 +154,10 @@ Note: When using the download URL of another media file as the material source, 
 
                     /**
                      * 获取Video origin position. Valid values:
-<li>Center: The coordinate origin is the central position, such as the center of the canvas.</li>
+<li>Center: The coordinate origin is the center position, such as the center of the canvas.</li>
 Default value: Center.
                      * @return CoordinateOrigin Video origin position. Valid values:
-<li>Center: The coordinate origin is the central position, such as the center of the canvas.</li>
+<li>Center: The coordinate origin is the center position, such as the center of the canvas.</li>
 Default value: Center.
                      * 
                      */
@@ -165,10 +165,10 @@ Default value: Center.
 
                     /**
                      * 设置Video origin position. Valid values:
-<li>Center: The coordinate origin is the central position, such as the center of the canvas.</li>
+<li>Center: The coordinate origin is the center position, such as the center of the canvas.</li>
 Default value: Center.
                      * @param _coordinateOrigin Video origin position. Valid values:
-<li>Center: The coordinate origin is the central position, such as the center of the canvas.</li>
+<li>Center: The coordinate origin is the center position, such as the center of the canvas.</li>
 Default value: Center.
                      * 
                      */
@@ -182,26 +182,26 @@ Default value: Center.
                     bool CoordinateOriginHasBeenSet() const;
 
                     /**
-                     * 获取Horizontal position of the origin point of a video clip relative to the origin of the canvas. Supports two formats: % and px.
-<li>When the string ends with %, it means the video clip XPos is at a position of the specified percentage of the canvas width. For example, 10% means XPos is at 10% of the canvas width.</li>
-<li>If a string ends with px, it means the unit of the video clip XPos is pixel. For example, 100px means XPos is 100 pixels.</li>
+                     * 获取Horizontal distance between the origin of the video clip and the origin of the canvas. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that XPos of the video clip is at the specified percentage of the canvas width. For example, 10% means XPos is 10% of the canvas width.</li>
+<li>When the string ends with px, it indicates that the unit of XPos of the video clip is pixel. For example, 100px means XPos is 100 pixels.</li>
 Default value: 0px.
-                     * @return XPos Horizontal position of the origin point of a video clip relative to the origin of the canvas. Supports two formats: % and px.
-<li>When the string ends with %, it means the video clip XPos is at a position of the specified percentage of the canvas width. For example, 10% means XPos is at 10% of the canvas width.</li>
-<li>If a string ends with px, it means the unit of the video clip XPos is pixel. For example, 100px means XPos is 100 pixels.</li>
+                     * @return XPos Horizontal distance between the origin of the video clip and the origin of the canvas. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that XPos of the video clip is at the specified percentage of the canvas width. For example, 10% means XPos is 10% of the canvas width.</li>
+<li>When the string ends with px, it indicates that the unit of XPos of the video clip is pixel. For example, 100px means XPos is 100 pixels.</li>
 Default value: 0px.
                      * 
                      */
                     std::string GetXPos() const;
 
                     /**
-                     * 设置Horizontal position of the origin point of a video clip relative to the origin of the canvas. Supports two formats: % and px.
-<li>When the string ends with %, it means the video clip XPos is at a position of the specified percentage of the canvas width. For example, 10% means XPos is at 10% of the canvas width.</li>
-<li>If a string ends with px, it means the unit of the video clip XPos is pixel. For example, 100px means XPos is 100 pixels.</li>
+                     * 设置Horizontal distance between the origin of the video clip and the origin of the canvas. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that XPos of the video clip is at the specified percentage of the canvas width. For example, 10% means XPos is 10% of the canvas width.</li>
+<li>When the string ends with px, it indicates that the unit of XPos of the video clip is pixel. For example, 100px means XPos is 100 pixels.</li>
 Default value: 0px.
-                     * @param _xPos Horizontal position of the origin point of a video clip relative to the origin of the canvas. Supports two formats: % and px.
-<li>When the string ends with %, it means the video clip XPos is at a position of the specified percentage of the canvas width. For example, 10% means XPos is at 10% of the canvas width.</li>
-<li>If a string ends with px, it means the unit of the video clip XPos is pixel. For example, 100px means XPos is 100 pixels.</li>
+                     * @param _xPos Horizontal distance between the origin of the video clip and the origin of the canvas. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that XPos of the video clip is at the specified percentage of the canvas width. For example, 10% means XPos is 10% of the canvas width.</li>
+<li>When the string ends with px, it indicates that the unit of XPos of the video clip is pixel. For example, 100px means XPos is 100 pixels.</li>
 Default value: 0px.
                      * 
                      */
@@ -215,26 +215,26 @@ Default value: 0px.
                     bool XPosHasBeenSet() const;
 
                     /**
-                     * 获取Vertical position of the origin point of a video clip relative to the origin of the canvas. Supports % and px.
-<li>If a string ends with %, it indicates that the `YPos` of a video clip is at a specified percentage of the canvas height. For example, `10%` means that `YPos` is at 10% of the canvas height.</li>
-<li>If a string ends with px, it means the unit of the video clip YPos is pixel. For example, 100px means YPos is 100 pixels.</li>
+                     * 获取Vertical distance between the origin of the video clip and the origin of the canvas. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that YPos of the video clip is at the specified percentage of the canvas height. For example, 10% means YPos is 10% of the canvas height.</li>
+<li>When the string ends with px, it indicates that the unit of YPos of the video clip is pixel. For example, 100px means YPos is 100 pixels.</li>
 Default value: 0px.
-                     * @return YPos Vertical position of the origin point of a video clip relative to the origin of the canvas. Supports % and px.
-<li>If a string ends with %, it indicates that the `YPos` of a video clip is at a specified percentage of the canvas height. For example, `10%` means that `YPos` is at 10% of the canvas height.</li>
-<li>If a string ends with px, it means the unit of the video clip YPos is pixel. For example, 100px means YPos is 100 pixels.</li>
+                     * @return YPos Vertical distance between the origin of the video clip and the origin of the canvas. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that YPos of the video clip is at the specified percentage of the canvas height. For example, 10% means YPos is 10% of the canvas height.</li>
+<li>When the string ends with px, it indicates that the unit of YPos of the video clip is pixel. For example, 100px means YPos is 100 pixels.</li>
 Default value: 0px.
                      * 
                      */
                     std::string GetYPos() const;
 
                     /**
-                     * 设置Vertical position of the origin point of a video clip relative to the origin of the canvas. Supports % and px.
-<li>If a string ends with %, it indicates that the `YPos` of a video clip is at a specified percentage of the canvas height. For example, `10%` means that `YPos` is at 10% of the canvas height.</li>
-<li>If a string ends with px, it means the unit of the video clip YPos is pixel. For example, 100px means YPos is 100 pixels.</li>
+                     * 设置Vertical distance between the origin of the video clip and the origin of the canvas. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that YPos of the video clip is at the specified percentage of the canvas height. For example, 10% means YPos is 10% of the canvas height.</li>
+<li>When the string ends with px, it indicates that the unit of YPos of the video clip is pixel. For example, 100px means YPos is 100 pixels.</li>
 Default value: 0px.
-                     * @param _yPos Vertical position of the origin point of a video clip relative to the origin of the canvas. Supports % and px.
-<li>If a string ends with %, it indicates that the `YPos` of a video clip is at a specified percentage of the canvas height. For example, `10%` means that `YPos` is at 10% of the canvas height.</li>
-<li>If a string ends with px, it means the unit of the video clip YPos is pixel. For example, 100px means YPos is 100 pixels.</li>
+                     * @param _yPos Vertical distance between the origin of the video clip and the origin of the canvas. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that YPos of the video clip is at the specified percentage of the canvas height. For example, 10% means YPos is 10% of the canvas height.</li>
+<li>When the string ends with px, it indicates that the unit of YPos of the video clip is pixel. For example, 100px means YPos is 100 pixels.</li>
 Default value: 0px.
                      * 
                      */
@@ -248,35 +248,35 @@ Default value: 0px.
                     bool YPosHasBeenSet() const;
 
                     /**
-                     * 获取Width of a video clip, supporting two formats: % and px.
-<li>If a string ends with %, it indicates that the `Width` of a video clip is a percentage of the canvas width. For example, `10%` means that `Width` is 10% of the canvas width.</li>
-<li>If a string ends with px, it means the video clip Width unit is pixel. For example, 100px means the Width is 100 pixels.</li>
-<li>If both Width and Height are empty, the width and height of the video footage itself will be used.</li>
-<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
-<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
-                     * @return Width Width of a video clip, supporting two formats: % and px.
-<li>If a string ends with %, it indicates that the `Width` of a video clip is a percentage of the canvas width. For example, `10%` means that `Width` is 10% of the canvas width.</li>
-<li>If a string ends with px, it means the video clip Width unit is pixel. For example, 100px means the Width is 100 pixels.</li>
-<li>If both Width and Height are empty, the width and height of the video footage itself will be used.</li>
-<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
-<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
+                     * 获取Width of the video clip. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that Width of the video clip is a percentage of the canvas width. For example, 10% means Width is 10% of the canvas width.</li>
+<li>When the string ends with px, it indicates that the unit of Width of the video clip is pixel. For example, 100px means Width is 100 pixels.</li>
+<li>When both Width and Height are empty, the Width and Height of the video material itself are used.</li>
+<li>When Width is empty and Height is not empty, Width is scaled proportionally.</li>
+<li>When Width is not empty and Height is empty, Height is scaled proportionally.</li>
+                     * @return Width Width of the video clip. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that Width of the video clip is a percentage of the canvas width. For example, 10% means Width is 10% of the canvas width.</li>
+<li>When the string ends with px, it indicates that the unit of Width of the video clip is pixel. For example, 100px means Width is 100 pixels.</li>
+<li>When both Width and Height are empty, the Width and Height of the video material itself are used.</li>
+<li>When Width is empty and Height is not empty, Width is scaled proportionally.</li>
+<li>When Width is not empty and Height is empty, Height is scaled proportionally.</li>
                      * 
                      */
                     std::string GetWidth() const;
 
                     /**
-                     * 设置Width of a video clip, supporting two formats: % and px.
-<li>If a string ends with %, it indicates that the `Width` of a video clip is a percentage of the canvas width. For example, `10%` means that `Width` is 10% of the canvas width.</li>
-<li>If a string ends with px, it means the video clip Width unit is pixel. For example, 100px means the Width is 100 pixels.</li>
-<li>If both Width and Height are empty, the width and height of the video footage itself will be used.</li>
-<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
-<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
-                     * @param _width Width of a video clip, supporting two formats: % and px.
-<li>If a string ends with %, it indicates that the `Width` of a video clip is a percentage of the canvas width. For example, `10%` means that `Width` is 10% of the canvas width.</li>
-<li>If a string ends with px, it means the video clip Width unit is pixel. For example, 100px means the Width is 100 pixels.</li>
-<li>If both Width and Height are empty, the width and height of the video footage itself will be used.</li>
-<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
-<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
+                     * 设置Width of the video clip. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that Width of the video clip is a percentage of the canvas width. For example, 10% means Width is 10% of the canvas width.</li>
+<li>When the string ends with px, it indicates that the unit of Width of the video clip is pixel. For example, 100px means Width is 100 pixels.</li>
+<li>When both Width and Height are empty, the Width and Height of the video material itself are used.</li>
+<li>When Width is empty and Height is not empty, Width is scaled proportionally.</li>
+<li>When Width is not empty and Height is empty, Height is scaled proportionally.</li>
+                     * @param _width Width of the video clip. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that Width of the video clip is a percentage of the canvas width. For example, 10% means Width is 10% of the canvas width.</li>
+<li>When the string ends with px, it indicates that the unit of Width of the video clip is pixel. For example, 100px means Width is 100 pixels.</li>
+<li>When both Width and Height are empty, the Width and Height of the video material itself are used.</li>
+<li>When Width is empty and Height is not empty, Width is scaled proportionally.</li>
+<li>When Width is not empty and Height is empty, Height is scaled proportionally.</li>
                      * 
                      */
                     void SetWidth(const std::string& _width);
@@ -289,35 +289,35 @@ Default value: 0px.
                     bool WidthHasBeenSet() const;
 
                     /**
-                     * 获取Height of a video clip, supporting two formats: % and px.
-<li>If a string ends with %, it indicates that the `Height` of a video clip is a percentage of the canvas height. For example, `10%` means that `Height` is 10% of the canvas height.</li>
-</li><li>If a string ends with px, it means the video clip Height unit is pixel. For example, 100px means the Height is 100 pixels.</li>
-<li>If both Width and Height are empty, the width and height of the video footage itself will be used.</li>
-<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
-<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
-                     * @return Height Height of a video clip, supporting two formats: % and px.
-<li>If a string ends with %, it indicates that the `Height` of a video clip is a percentage of the canvas height. For example, `10%` means that `Height` is 10% of the canvas height.</li>
-</li><li>If a string ends with px, it means the video clip Height unit is pixel. For example, 100px means the Height is 100 pixels.</li>
-<li>If both Width and Height are empty, the width and height of the video footage itself will be used.</li>
-<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
-<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
+                     * 获取Height of the video clip. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that Height of the video clip is a percentage of the canvas height. For example, 10% means Height is 10% of the canvas height;
+</li><li>When the string ends with px, it indicates that the unit of Height of the video clip is pixel. For example, 100px means Height is 100 pixels.</li>
+<li>When both Width and Height are empty, the Width and Height of the video material itself are used.</li>
+<li>When Width is empty and Height is not empty, Width is scaled proportionally.</li>
+<li>When Width is not empty and Height is empty, Height is scaled proportionally.</li>
+                     * @return Height Height of the video clip. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that Height of the video clip is a percentage of the canvas height. For example, 10% means Height is 10% of the canvas height;
+</li><li>When the string ends with px, it indicates that the unit of Height of the video clip is pixel. For example, 100px means Height is 100 pixels.</li>
+<li>When both Width and Height are empty, the Width and Height of the video material itself are used.</li>
+<li>When Width is empty and Height is not empty, Width is scaled proportionally.</li>
+<li>When Width is not empty and Height is empty, Height is scaled proportionally.</li>
                      * 
                      */
                     std::string GetHeight() const;
 
                     /**
-                     * 设置Height of a video clip, supporting two formats: % and px.
-<li>If a string ends with %, it indicates that the `Height` of a video clip is a percentage of the canvas height. For example, `10%` means that `Height` is 10% of the canvas height.</li>
-</li><li>If a string ends with px, it means the video clip Height unit is pixel. For example, 100px means the Height is 100 pixels.</li>
-<li>If both Width and Height are empty, the width and height of the video footage itself will be used.</li>
-<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
-<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
-                     * @param _height Height of a video clip, supporting two formats: % and px.
-<li>If a string ends with %, it indicates that the `Height` of a video clip is a percentage of the canvas height. For example, `10%` means that `Height` is 10% of the canvas height.</li>
-</li><li>If a string ends with px, it means the video clip Height unit is pixel. For example, 100px means the Height is 100 pixels.</li>
-<li>If both Width and Height are empty, the width and height of the video footage itself will be used.</li>
-<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
-<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
+                     * 设置Height of the video clip. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that Height of the video clip is a percentage of the canvas height. For example, 10% means Height is 10% of the canvas height;
+</li><li>When the string ends with px, it indicates that the unit of Height of the video clip is pixel. For example, 100px means Height is 100 pixels.</li>
+<li>When both Width and Height are empty, the Width and Height of the video material itself are used.</li>
+<li>When Width is empty and Height is not empty, Width is scaled proportionally.</li>
+<li>When Width is not empty and Height is empty, Height is scaled proportionally.</li>
+                     * @param _height Height of the video clip. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that Height of the video clip is a percentage of the canvas height. For example, 10% means Height is 10% of the canvas height;
+</li><li>When the string ends with px, it indicates that the unit of Height of the video clip is pixel. For example, 100px means Height is 100 pixels.</li>
+<li>When both Width and Height are empty, the Width and Height of the video material itself are used.</li>
+<li>When Width is empty and Height is not empty, Width is scaled proportionally.</li>
+<li>When Width is not empty and Height is empty, Height is scaled proportionally.</li>
                      * 
                      */
                     void SetHeight(const std::string& _height);
@@ -330,15 +330,15 @@ Default value: 0px.
                     bool HeightHasBeenSet() const;
 
                     /**
-                     * 获取Perform operations on audio, such as muting.
-                     * @return AudioOperations Perform operations on audio, such as muting.
+                     * 获取Performs operations on the audio, such as muting.
+                     * @return AudioOperations Performs operations on the audio, such as muting.
                      * 
                      */
                     std::vector<AudioTransform> GetAudioOperations() const;
 
                     /**
-                     * 设置Perform operations on audio, such as muting.
-                     * @param _audioOperations Perform operations on audio, such as muting.
+                     * 设置Performs operations on the audio, such as muting.
+                     * @param _audioOperations Performs operations on the audio, such as muting.
                      * 
                      */
                     void SetAudioOperations(const std::vector<AudioTransform>& _audioOperations);
@@ -351,15 +351,15 @@ Default value: 0px.
                     bool AudioOperationsHasBeenSet() const;
 
                     /**
-                     * 获取Operation performed on the image, such as image rotation.
-                     * @return ImageOperations Operation performed on the image, such as image rotation.
+                     * 获取Performs operations on the image, such as image rotation.
+                     * @return ImageOperations Performs operations on the image, such as image rotation.
                      * 
                      */
                     std::vector<ImageTransform> GetImageOperations() const;
 
                     /**
-                     * 设置Operation performed on the image, such as image rotation.
-                     * @param _imageOperations Operation performed on the image, such as image rotation.
+                     * 设置Performs operations on the image, such as image rotation.
+                     * @param _imageOperations Performs operations on the image, such as image rotation.
                      * 
                      */
                     void SetImageOperations(const std::vector<ImageTransform>& _imageOperations);
@@ -375,9 +375,9 @@ Default value: 0px.
 
                     /**
                      * Media material source of the video clip, which can be:
-<li>Media file ID of on-demand video;</li>
+<li>VOD media file ID.</li>
 <li>Download URL of other media files.</li>
-Note: When using the download URL of another media file as the material source, and access control (such as anti-hotlinking) is enabled, the URL needs to carry access control parameters (such as a hotlink protection signature).
+Note: When you use the download URL of other media files as the material source and access control (such as hotlink protection) is enabled, you need to include access control parameters (such as the hotlink protection signature) in the URL.
                      */
                     std::string m_sourceMedia;
                     bool m_sourceMediaHasBeenSet;
@@ -389,75 +389,75 @@ Note: When using the download URL of another media file as the material source, 
                     bool m_sourceMediaStartTimeHasBeenSet;
 
                     /**
-                     * Video segment duration in seconds. The default value is the length of the video material itself, which means the entire material is captured. If the source file is an image, Duration must be greater than 0.
+                     * Duration of the video clip, in seconds. By default, the length of the video material itself is used, indicating that the entire material is captured. If the source file is an image, Duration must be greater than 0.
                      */
                     double m_duration;
                     bool m_durationHasBeenSet;
 
                     /**
                      * Target duration of the video clip, in seconds.
-<li>If TargetDuration is not specified or set to 0, it means the target duration is the same as Duration;</li>
-<li>When TargetDuration is set to a value more than 0, the video clip will be fast-forwarded or slowed down so that the duration of the output segment equals TargetDuration.</li>
+<li>When TargetDuration is not specified or is set to 0, the target duration is the same as Duration.</li>
+<li>When TargetDuration is set to a value greater than 0, the video clip will be sped up or slowed down so that the duration of the output clip equals TargetDuration.</li>
                      */
                     double m_targetDuration;
                     bool m_targetDurationHasBeenSet;
 
                     /**
                      * Video origin position. Valid values:
-<li>Center: The coordinate origin is the central position, such as the center of the canvas.</li>
+<li>Center: The coordinate origin is the center position, such as the center of the canvas.</li>
 Default value: Center.
                      */
                     std::string m_coordinateOrigin;
                     bool m_coordinateOriginHasBeenSet;
 
                     /**
-                     * Horizontal position of the origin point of a video clip relative to the origin of the canvas. Supports two formats: % and px.
-<li>When the string ends with %, it means the video clip XPos is at a position of the specified percentage of the canvas width. For example, 10% means XPos is at 10% of the canvas width.</li>
-<li>If a string ends with px, it means the unit of the video clip XPos is pixel. For example, 100px means XPos is 100 pixels.</li>
+                     * Horizontal distance between the origin of the video clip and the origin of the canvas. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that XPos of the video clip is at the specified percentage of the canvas width. For example, 10% means XPos is 10% of the canvas width.</li>
+<li>When the string ends with px, it indicates that the unit of XPos of the video clip is pixel. For example, 100px means XPos is 100 pixels.</li>
 Default value: 0px.
                      */
                     std::string m_xPos;
                     bool m_xPosHasBeenSet;
 
                     /**
-                     * Vertical position of the origin point of a video clip relative to the origin of the canvas. Supports % and px.
-<li>If a string ends with %, it indicates that the `YPos` of a video clip is at a specified percentage of the canvas height. For example, `10%` means that `YPos` is at 10% of the canvas height.</li>
-<li>If a string ends with px, it means the unit of the video clip YPos is pixel. For example, 100px means YPos is 100 pixels.</li>
+                     * Vertical distance between the origin of the video clip and the origin of the canvas. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that YPos of the video clip is at the specified percentage of the canvas height. For example, 10% means YPos is 10% of the canvas height.</li>
+<li>When the string ends with px, it indicates that the unit of YPos of the video clip is pixel. For example, 100px means YPos is 100 pixels.</li>
 Default value: 0px.
                      */
                     std::string m_yPos;
                     bool m_yPosHasBeenSet;
 
                     /**
-                     * Width of a video clip, supporting two formats: % and px.
-<li>If a string ends with %, it indicates that the `Width` of a video clip is a percentage of the canvas width. For example, `10%` means that `Width` is 10% of the canvas width.</li>
-<li>If a string ends with px, it means the video clip Width unit is pixel. For example, 100px means the Width is 100 pixels.</li>
-<li>If both Width and Height are empty, the width and height of the video footage itself will be used.</li>
-<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
-<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
+                     * Width of the video clip. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that Width of the video clip is a percentage of the canvas width. For example, 10% means Width is 10% of the canvas width.</li>
+<li>When the string ends with px, it indicates that the unit of Width of the video clip is pixel. For example, 100px means Width is 100 pixels.</li>
+<li>When both Width and Height are empty, the Width and Height of the video material itself are used.</li>
+<li>When Width is empty and Height is not empty, Width is scaled proportionally.</li>
+<li>When Width is not empty and Height is empty, Height is scaled proportionally.</li>
                      */
                     std::string m_width;
                     bool m_widthHasBeenSet;
 
                     /**
-                     * Height of a video clip, supporting two formats: % and px.
-<li>If a string ends with %, it indicates that the `Height` of a video clip is a percentage of the canvas height. For example, `10%` means that `Height` is 10% of the canvas height.</li>
-</li><li>If a string ends with px, it means the video clip Height unit is pixel. For example, 100px means the Height is 100 pixels.</li>
-<li>If both Width and Height are empty, the width and height of the video footage itself will be used.</li>
-<li>If Width is empty but Height is not empty, the width will be proportionally scaled.</li>
-<li>If Width is not empty but Height is empty, the height will be proportionally scaled.</li>
+                     * Height of the video clip. Supports two formats: % and px.
+<li>When the string ends with %, it indicates that Height of the video clip is a percentage of the canvas height. For example, 10% means Height is 10% of the canvas height;
+</li><li>When the string ends with px, it indicates that the unit of Height of the video clip is pixel. For example, 100px means Height is 100 pixels.</li>
+<li>When both Width and Height are empty, the Width and Height of the video material itself are used.</li>
+<li>When Width is empty and Height is not empty, Width is scaled proportionally.</li>
+<li>When Width is not empty and Height is empty, Height is scaled proportionally.</li>
                      */
                     std::string m_height;
                     bool m_heightHasBeenSet;
 
                     /**
-                     * Perform operations on audio, such as muting.
+                     * Performs operations on the audio, such as muting.
                      */
                     std::vector<AudioTransform> m_audioOperations;
                     bool m_audioOperationsHasBeenSet;
 
                     /**
-                     * Operation performed on the image, such as image rotation.
+                     * Performs operations on the image, such as image rotation.
                      */
                     std::vector<ImageTransform> m_imageOperations;
                     bool m_imageOperationsHasBeenSet;

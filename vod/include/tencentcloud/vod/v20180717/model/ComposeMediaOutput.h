@@ -37,7 +37,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Output media file information.
+                * Information about the output media file.
                 */
                 class ComposeMediaOutput : public AbstractModel
                 {
@@ -49,15 +49,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Filename, up to 64 characters.
-                     * @return FileName Filename, up to 64 characters.
+                     * 获取File name, up to 64 characters.
+                     * @return FileName File name, up to 64 characters.
                      * 
                      */
                     std::string GetFileName() const;
 
                     /**
-                     * 设置Filename, up to 64 characters.
-                     * @param _fileName Filename, up to 64 characters.
+                     * 设置File name, up to 64 characters.
+                     * @param _fileName File name, up to 64 characters.
                      * 
                      */
                     void SetFileName(const std::string& _fileName);
@@ -70,15 +70,15 @@ namespace TencentCloud
                     bool FileNameHasBeenSet() const;
 
                     /**
-                     * 获取Description. The maximum length is 128 characters.
-                     * @return Description Description. The maximum length is 128 characters.
+                     * 获取Description, up to 128 characters.
+                     * @return Description Description, up to 128 characters.
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置Description. The maximum length is 128 characters.
-                     * @param _description Description. The maximum length is 128 characters.
+                     * 设置Description, up to 128 characters.
+                     * @param _description Description, up to 128 characters.
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -91,19 +91,19 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
-<li>Default value: 0, indicate other categories.</li>
-                     * @return ClassId Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
-<li>Default value: 0, indicate other categories.</li>
+                     * 获取Category ID, used for category management of media. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
+<li>Default value: 0, indicating other categories.</li>
+                     * @return ClassId Category ID, used for category management of media. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
+<li>Default value: 0, indicating other categories.</li>
                      * 
                      */
                     int64_t GetClassId() const;
 
                     /**
-                     * 设置Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
-<li>Default value: 0, indicate other categories.</li>
-                     * @param _classId Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
-<li>Default value: 0, indicate other categories.</li>
+                     * 设置Category ID, used for category management of media. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
+<li>Default value: 0, indicating other categories.</li>
+                     * @param _classId Category ID, used for category management of media. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
+<li>Default value: 0, indicating other categories.</li>
                      * 
                      */
                     void SetClassId(const int64_t& _classId);
@@ -116,15 +116,15 @@ namespace TencentCloud
                     bool ClassIdHasBeenSet() const;
 
                     /**
-                     * 获取Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-                     * @return ExpireTime Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * 获取Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The time is in the ISO 8601 format. For more information, see [ISO Date Format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * @return ExpireTime Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The time is in the ISO 8601 format. For more information, see [ISO Date Format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
                      * 
                      */
                     std::string GetExpireTime() const;
 
                     /**
-                     * 设置Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-                     * @param _expireTime Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * 设置Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The time is in the ISO 8601 format. For more information, see [ISO Date Format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * @param _expireTime Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The time is in the ISO 8601 format. For more information, see [ISO Date Format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
                      * 
                      */
                     void SetExpireTime(const std::string& _expireTime);
@@ -137,15 +137,15 @@ namespace TencentCloud
                     bool ExpireTimeHasBeenSet() const;
 
                     /**
-                     * 获取Muxing format. Available values: mp4 and mp3. Among them, mp3 is for audio-only files.
-                     * @return Container Muxing format. Available values: mp4 and mp3. Among them, mp3 is for audio-only files.
+                     * 获取Container format. Valid values: mp4 and mp3. mp3 is a pure audio file.
+                     * @return Container Container format. Valid values: mp4 and mp3. mp3 is a pure audio file.
                      * 
                      */
                     std::string GetContainer() const;
 
                     /**
-                     * 设置Muxing format. Available values: mp4 and mp3. Among them, mp3 is for audio-only files.
-                     * @param _container Muxing format. Available values: mp4 and mp3. Among them, mp3 is for audio-only files.
+                     * 设置Container format. Valid values: mp4 and mp3. mp3 is a pure audio file.
+                     * @param _container Container format. Valid values: mp4 and mp3. mp3 is a pure audio file.
                      * 
                      */
                     void SetContainer(const std::string& _container);
@@ -158,15 +158,15 @@ namespace TencentCloud
                     bool ContainerHasBeenSet() const;
 
                     /**
-                     * 获取Output video information.
-                     * @return VideoStream Output video information.
+                     * 获取Information about the output video.
+                     * @return VideoStream Information about the output video.
                      * 
                      */
                     OutputVideoStream GetVideoStream() const;
 
                     /**
-                     * 设置Output video information.
-                     * @param _videoStream Output video information.
+                     * 设置Information about the output video.
+                     * @param _videoStream Information about the output video.
                      * 
                      */
                     void SetVideoStream(const OutputVideoStream& _videoStream);
@@ -179,15 +179,15 @@ namespace TencentCloud
                     bool VideoStreamHasBeenSet() const;
 
                     /**
-                     * 获取Output audio content.
-                     * @return AudioStream Output audio content.
+                     * 获取Information about the output audio.
+                     * @return AudioStream Information about the output audio.
                      * 
                      */
                     OutputAudioStream GetAudioStream() const;
 
                     /**
-                     * 设置Output audio content.
-                     * @param _audioStream Output audio content.
+                     * 设置Information about the output audio.
+                     * @param _audioStream Information about the output audio.
                      * 
                      */
                     void SetAudioStream(const OutputAudioStream& _audioStream);
@@ -200,12 +200,12 @@ namespace TencentCloud
                     bool AudioStreamHasBeenSet() const;
 
                     /**
-                     * 获取Indicates whether to remove video data. Available values:
-<li>`0`: reserved</li>
+                     * 获取Indicates whether to remove video data. Valid values:
+<li>0: Keep</li>
 <li>1: Remove</li>
 Default value: 0.
-                     * @return RemoveVideo Indicates whether to remove video data. Available values:
-<li>`0`: reserved</li>
+                     * @return RemoveVideo Indicates whether to remove video data. Valid values:
+<li>0: Keep</li>
 <li>1: Remove</li>
 Default value: 0.
                      * 
@@ -213,12 +213,12 @@ Default value: 0.
                     int64_t GetRemoveVideo() const;
 
                     /**
-                     * 设置Indicates whether to remove video data. Available values:
-<li>`0`: reserved</li>
+                     * 设置Indicates whether to remove video data. Valid values:
+<li>0: Keep</li>
 <li>1: Remove</li>
 Default value: 0.
-                     * @param _removeVideo Indicates whether to remove video data. Available values:
-<li>`0`: reserved</li>
+                     * @param _removeVideo Indicates whether to remove video data. Valid values:
+<li>0: Keep</li>
 <li>1: Remove</li>
 Default value: 0.
                      * 
@@ -233,12 +233,12 @@ Default value: 0.
                     bool RemoveVideoHasBeenSet() const;
 
                     /**
-                     * 获取Indicates whether to remove audio data. Available values:
-<li>`0`: reserved</li>
+                     * 获取Indicates whether to remove audio data. Valid values:
+<li>0: Keep</li>
 <li>1: Remove</li>
 Default value: 0.
-                     * @return RemoveAudio Indicates whether to remove audio data. Available values:
-<li>`0`: reserved</li>
+                     * @return RemoveAudio Indicates whether to remove audio data. Valid values:
+<li>0: Keep</li>
 <li>1: Remove</li>
 Default value: 0.
                      * 
@@ -246,12 +246,12 @@ Default value: 0.
                     int64_t GetRemoveAudio() const;
 
                     /**
-                     * 设置Indicates whether to remove audio data. Available values:
-<li>`0`: reserved</li>
+                     * 设置Indicates whether to remove audio data. Valid values:
+<li>0: Keep</li>
 <li>1: Remove</li>
 Default value: 0.
-                     * @param _removeAudio Indicates whether to remove audio data. Available values:
-<li>`0`: reserved</li>
+                     * @param _removeAudio Indicates whether to remove audio data. Valid values:
+<li>0: Keep</li>
 <li>1: Remove</li>
 Default value: 0.
                      * 
@@ -268,51 +268,51 @@ Default value: 0.
                 private:
 
                     /**
-                     * Filename, up to 64 characters.
+                     * File name, up to 64 characters.
                      */
                     std::string m_fileName;
                     bool m_fileNameHasBeenSet;
 
                     /**
-                     * Description. The maximum length is 128 characters.
+                     * Description, up to 128 characters.
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * Category ID, used to categorize and manage media. You can create a category and obtain the category ID through the [create category](https://www.tencentcloud.com/document/product/266/7812) API.
-<li>Default value: 0, indicate other categories.</li>
+                     * Category ID, used for category management of media. You can create a category and obtain the category ID through the [Create Category](https://www.tencentcloud.com/document/product/266/7812?from_cn_redirect=1) API.
+<li>Default value: 0, indicating other categories.</li>
                      */
                     int64_t m_classId;
                     bool m_classIdHasBeenSet;
 
                     /**
-                     * Expiry date of the output file. The file will be deleted after this time. It never expires by default. The format follows the ISO 8601 standard. For details, see [ISO date format description](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * Expiration time of the output file. The file will be deleted after the expiration time. By default, the file never expires. The time is in the ISO 8601 format. For more information, see [ISO Date Format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
                      */
                     std::string m_expireTime;
                     bool m_expireTimeHasBeenSet;
 
                     /**
-                     * Muxing format. Available values: mp4 and mp3. Among them, mp3 is for audio-only files.
+                     * Container format. Valid values: mp4 and mp3. mp3 is a pure audio file.
                      */
                     std::string m_container;
                     bool m_containerHasBeenSet;
 
                     /**
-                     * Output video information.
+                     * Information about the output video.
                      */
                     OutputVideoStream m_videoStream;
                     bool m_videoStreamHasBeenSet;
 
                     /**
-                     * Output audio content.
+                     * Information about the output audio.
                      */
                     OutputAudioStream m_audioStream;
                     bool m_audioStreamHasBeenSet;
 
                     /**
-                     * Indicates whether to remove video data. Available values:
-<li>`0`: reserved</li>
+                     * Indicates whether to remove video data. Valid values:
+<li>0: Keep</li>
 <li>1: Remove</li>
 Default value: 0.
                      */
@@ -320,8 +320,8 @@ Default value: 0.
                     bool m_removeVideoHasBeenSet;
 
                     /**
-                     * Indicates whether to remove audio data. Available values:
-<li>`0`: reserved</li>
+                     * Indicates whether to remove audio data. Valid values:
+<li>0: Keep</li>
 <li>1: Remove</li>
 Default value: 0.
                      */

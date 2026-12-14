@@ -69,27 +69,27 @@ namespace TencentCloud
                     bool FileIdHasBeenSet() const;
 
                     /**
-                     * 获取Start time offset of video splitting, in seconds.
-<li>Leave it empty or set it to 0, indicating that the transcoded video starts from the start position of the original video;</li>
+                     * 获取Offset time of the start of video splitting, in seconds.
+<li>If not specified or set to 0, the transcoded video starts from the beginning of the original video;</li>
 <li>When the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video;</li>
-<li>When the value is less than 0 (assuming -n), the transcoded video starts n seconds before the end of the original video.</li>
-                     * @return StartTimeOffset Start time offset of video splitting, in seconds.
-<li>Leave it empty or set it to 0, indicating that the transcoded video starts from the start position of the original video;</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video starts from n seconds before the end of the original video.</li>
+                     * @return StartTimeOffset Offset time of the start of video splitting, in seconds.
+<li>If not specified or set to 0, the transcoded video starts from the beginning of the original video;</li>
 <li>When the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video;</li>
-<li>When the value is less than 0 (assuming -n), the transcoded video starts n seconds before the end of the original video.</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video starts from n seconds before the end of the original video.</li>
                      * 
                      */
                     double GetStartTimeOffset() const;
 
                     /**
-                     * 设置Start time offset of video splitting, in seconds.
-<li>Leave it empty or set it to 0, indicating that the transcoded video starts from the start position of the original video;</li>
+                     * 设置Offset time of the start of video splitting, in seconds.
+<li>If not specified or set to 0, the transcoded video starts from the beginning of the original video;</li>
 <li>When the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video;</li>
-<li>When the value is less than 0 (assuming -n), the transcoded video starts n seconds before the end of the original video.</li>
-                     * @param _startTimeOffset Start time offset of video splitting, in seconds.
-<li>Leave it empty or set it to 0, indicating that the transcoded video starts from the start position of the original video;</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video starts from n seconds before the end of the original video.</li>
+                     * @param _startTimeOffset Offset time of the start of video splitting, in seconds.
+<li>If not specified or set to 0, the transcoded video starts from the beginning of the original video;</li>
 <li>When the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video;</li>
-<li>When the value is less than 0 (assuming -n), the transcoded video starts n seconds before the end of the original video.</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video starts from n seconds before the end of the original video.</li>
                      * 
                      */
                     void SetStartTimeOffset(const double& _startTimeOffset);
@@ -102,27 +102,27 @@ namespace TencentCloud
                     bool StartTimeOffsetHasBeenSet() const;
 
                     /**
-                     * 获取End time offset of video splitting, in seconds.
-<li>If not set or set to 0, the transcoded video will last until the end of the original video.</li>
-<li>When the value is greater than 0 (assuming n), the transcoded video lasts until the nth second of the original video.</li>
-<li>When the value is less than 0 (assuming -n), it means the transcoded video lasts until n seconds before the original video ends.</li>
-                     * @return EndTimeOffset End time offset of video splitting, in seconds.
-<li>If not set or set to 0, the transcoded video will last until the end of the original video.</li>
-<li>When the value is greater than 0 (assuming n), the transcoded video lasts until the nth second of the original video.</li>
-<li>When the value is less than 0 (assuming -n), it means the transcoded video lasts until n seconds before the original video ends.</li>
+                     * 获取Offset time of the end of video splitting, in seconds.
+<li>If not specified or set to 0, the transcoded video continues to the end of the original video;</li>
+<li>When the value is greater than 0 (assuming n), the transcoded video ends at the nth second of the original video;</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video ends n seconds before the end of the original video.</li>
+                     * @return EndTimeOffset Offset time of the end of video splitting, in seconds.
+<li>If not specified or set to 0, the transcoded video continues to the end of the original video;</li>
+<li>When the value is greater than 0 (assuming n), the transcoded video ends at the nth second of the original video;</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video ends n seconds before the end of the original video.</li>
                      * 
                      */
                     double GetEndTimeOffset() const;
 
                     /**
-                     * 设置End time offset of video splitting, in seconds.
-<li>If not set or set to 0, the transcoded video will last until the end of the original video.</li>
-<li>When the value is greater than 0 (assuming n), the transcoded video lasts until the nth second of the original video.</li>
-<li>When the value is less than 0 (assuming -n), it means the transcoded video lasts until n seconds before the original video ends.</li>
-                     * @param _endTimeOffset End time offset of video splitting, in seconds.
-<li>If not set or set to 0, the transcoded video will last until the end of the original video.</li>
-<li>When the value is greater than 0 (assuming n), the transcoded video lasts until the nth second of the original video.</li>
-<li>When the value is less than 0 (assuming -n), it means the transcoded video lasts until n seconds before the original video ends.</li>
+                     * 设置Offset time of the end of video splitting, in seconds.
+<li>If not specified or set to 0, the transcoded video continues to the end of the original video;</li>
+<li>When the value is greater than 0 (assuming n), the transcoded video ends at the nth second of the original video;</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video ends n seconds before the end of the original video.</li>
+                     * @param _endTimeOffset Offset time of the end of video splitting, in seconds.
+<li>If not specified or set to 0, the transcoded video continues to the end of the original video;</li>
+<li>When the value is greater than 0 (assuming n), the transcoded video ends at the nth second of the original video;</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video ends n seconds before the end of the original video.</li>
                      * 
                      */
                     void SetEndTimeOffset(const double& _endTimeOffset);
@@ -135,15 +135,15 @@ namespace TencentCloud
                     bool EndTimeOffsetHasBeenSet() const;
 
                     /**
-                     * 获取[Task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81) name. Fill in if you want to execute a task flow on the generated new video.
-                     * @return ProcedureName [Task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81) name. Fill in if you want to execute a task flow on the generated new video.
+                     * 获取Name of the [task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81), which is required if you want to execute a task flow on the generated new video.
+                     * @return ProcedureName Name of the [task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81), which is required if you want to execute a task flow on the generated new video.
                      * 
                      */
                     std::string GetProcedureName() const;
 
                     /**
-                     * 设置[Task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81) name. Fill in if you want to execute a task flow on the generated new video.
-                     * @param _procedureName [Task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81) name. Fill in if you want to execute a task flow on the generated new video.
+                     * 设置Name of the [task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81), which is required if you want to execute a task flow on the generated new video.
+                     * @param _procedureName Name of the [task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81), which is required if you want to execute a task flow on the generated new video.
                      * 
                      */
                     void SetProcedureName(const std::string& _procedureName);
@@ -156,15 +156,15 @@ namespace TencentCloud
                     bool ProcedureNameHasBeenSet() const;
 
                     /**
-                     * 获取Output information of video splitting.
-                     * @return OutputConfig Output information of video splitting.
+                     * 获取Video splitting output information.
+                     * @return OutputConfig Video splitting output information.
                      * 
                      */
                     SplitMediaOutputConfig GetOutputConfig() const;
 
                     /**
-                     * 设置Output information of video splitting.
-                     * @param _outputConfig Output information of video splitting.
+                     * 设置Video splitting output information.
+                     * @param _outputConfig Video splitting output information.
                      * 
                      */
                     void SetOutputConfig(const SplitMediaOutputConfig& _outputConfig);
@@ -185,31 +185,31 @@ namespace TencentCloud
                     bool m_fileIdHasBeenSet;
 
                     /**
-                     * Start time offset of video splitting, in seconds.
-<li>Leave it empty or set it to 0, indicating that the transcoded video starts from the start position of the original video;</li>
+                     * Offset time of the start of video splitting, in seconds.
+<li>If not specified or set to 0, the transcoded video starts from the beginning of the original video;</li>
 <li>When the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video;</li>
-<li>When the value is less than 0 (assuming -n), the transcoded video starts n seconds before the end of the original video.</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video starts from n seconds before the end of the original video.</li>
                      */
                     double m_startTimeOffset;
                     bool m_startTimeOffsetHasBeenSet;
 
                     /**
-                     * End time offset of video splitting, in seconds.
-<li>If not set or set to 0, the transcoded video will last until the end of the original video.</li>
-<li>When the value is greater than 0 (assuming n), the transcoded video lasts until the nth second of the original video.</li>
-<li>When the value is less than 0 (assuming -n), it means the transcoded video lasts until n seconds before the original video ends.</li>
+                     * Offset time of the end of video splitting, in seconds.
+<li>If not specified or set to 0, the transcoded video continues to the end of the original video;</li>
+<li>When the value is greater than 0 (assuming n), the transcoded video ends at the nth second of the original video;</li>
+<li>When the value is less than 0 (assuming -n), the transcoded video ends n seconds before the end of the original video.</li>
                      */
                     double m_endTimeOffset;
                     bool m_endTimeOffsetHasBeenSet;
 
                     /**
-                     * [Task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81) name. Fill in if you want to execute a task flow on the generated new video.
+                     * Name of the [task flow](https://www.tencentcloud.com/document/product/266/33475?from_cn_redirect=1#.E4.BB.BB.E5.8A.A1.E6.B5.81), which is required if you want to execute a task flow on the generated new video.
                      */
                     std::string m_procedureName;
                     bool m_procedureNameHasBeenSet;
 
                     /**
-                     * Output information of video splitting.
+                     * Video splitting output information.
                      */
                     SplitMediaOutputConfig m_outputConfig;
                     bool m_outputConfigHasBeenSet;

@@ -44,7 +44,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Intelligent identification result.
+                * Intelligent recognition result.
                 */
                 class AiRecognitionResult : public AbstractModel
                 {
@@ -57,22 +57,22 @@ namespace TencentCloud
 
                     /**
                      * 获取Task type. Valid values:
-<li>FaceRecognition: face recognition.</li>
-<li>AsrWordsRecognition: speech keyword recognition.</li>
-<li>OcrWordsRecognition: text keyword recognition.</li>
-<li>AsrFullTextRecognition: full speech recognition.</li>
-<li>AsrTranslateRecognition: voice translation recognition,</li>
-<li>OcrFullTextRecognition: full text recognition,</li>
-<li>HeadTailRecognition: video start and end recognition,</li>
+<li>FaceRecognition: face recognition,</li>
+<li>AsrWordsRecognition: ASR keyword recognition,</li>
+<li>OcrWordsRecognition: text keyword recognition,</li>
+<li>AsrFullTextRecognition: ASR full-text recognition,</li>
+<li>AsrTranslateRecognition: ASR translation recognition,</li>
+<li>OcrFullTextRecognition: text full-text recognition,</li>
+<li>HeadTailRecognition: video opening and ending recognition,</li>
 <li>ObjectRecognition: object recognition.</li>
                      * @return Type Task type. Valid values:
-<li>FaceRecognition: face recognition.</li>
-<li>AsrWordsRecognition: speech keyword recognition.</li>
-<li>OcrWordsRecognition: text keyword recognition.</li>
-<li>AsrFullTextRecognition: full speech recognition.</li>
-<li>AsrTranslateRecognition: voice translation recognition,</li>
-<li>OcrFullTextRecognition: full text recognition,</li>
-<li>HeadTailRecognition: video start and end recognition,</li>
+<li>FaceRecognition: face recognition,</li>
+<li>AsrWordsRecognition: ASR keyword recognition,</li>
+<li>OcrWordsRecognition: text keyword recognition,</li>
+<li>AsrFullTextRecognition: ASR full-text recognition,</li>
+<li>AsrTranslateRecognition: ASR translation recognition,</li>
+<li>OcrFullTextRecognition: text full-text recognition,</li>
+<li>HeadTailRecognition: video opening and ending recognition,</li>
 <li>ObjectRecognition: object recognition.</li>
                      * 
                      */
@@ -80,22 +80,22 @@ namespace TencentCloud
 
                     /**
                      * 设置Task type. Valid values:
-<li>FaceRecognition: face recognition.</li>
-<li>AsrWordsRecognition: speech keyword recognition.</li>
-<li>OcrWordsRecognition: text keyword recognition.</li>
-<li>AsrFullTextRecognition: full speech recognition.</li>
-<li>AsrTranslateRecognition: voice translation recognition,</li>
-<li>OcrFullTextRecognition: full text recognition,</li>
-<li>HeadTailRecognition: video start and end recognition,</li>
+<li>FaceRecognition: face recognition,</li>
+<li>AsrWordsRecognition: ASR keyword recognition,</li>
+<li>OcrWordsRecognition: text keyword recognition,</li>
+<li>AsrFullTextRecognition: ASR full-text recognition,</li>
+<li>AsrTranslateRecognition: ASR translation recognition,</li>
+<li>OcrFullTextRecognition: text full-text recognition,</li>
+<li>HeadTailRecognition: video opening and ending recognition,</li>
 <li>ObjectRecognition: object recognition.</li>
                      * @param _type Task type. Valid values:
-<li>FaceRecognition: face recognition.</li>
-<li>AsrWordsRecognition: speech keyword recognition.</li>
-<li>OcrWordsRecognition: text keyword recognition.</li>
-<li>AsrFullTextRecognition: full speech recognition.</li>
-<li>AsrTranslateRecognition: voice translation recognition,</li>
-<li>OcrFullTextRecognition: full text recognition,</li>
-<li>HeadTailRecognition: video start and end recognition,</li>
+<li>FaceRecognition: face recognition,</li>
+<li>AsrWordsRecognition: ASR keyword recognition,</li>
+<li>OcrWordsRecognition: text keyword recognition,</li>
+<li>AsrFullTextRecognition: ASR full-text recognition,</li>
+<li>AsrTranslateRecognition: ASR translation recognition,</li>
+<li>OcrFullTextRecognition: text full-text recognition,</li>
+<li>HeadTailRecognition: video opening and ending recognition,</li>
 <li>ObjectRecognition: object recognition.</li>
                      * 
                      */
@@ -109,19 +109,19 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取Video start and end recognition result when Type is
-Valid when HeadTailRecognition is used.
-                     * @return HeadTailTask Video start and end recognition result when Type is
-Valid when HeadTailRecognition is used.
+                     * 获取Video opening and ending recognition result, when Type is
+ Valid when Type is HeadTailRecognition.
+                     * @return HeadTailTask Video opening and ending recognition result, when Type is
+ Valid when Type is HeadTailRecognition.
                      * 
                      */
                     AiRecognitionTaskHeadTailResult GetHeadTailTask() const;
 
                     /**
-                     * 设置Video start and end recognition result when Type is
-Valid when HeadTailRecognition is used.
-                     * @param _headTailTask Video start and end recognition result when Type is
-Valid when HeadTailRecognition is used.
+                     * 设置Video opening and ending recognition result, when Type is
+ Valid when Type is HeadTailRecognition.
+                     * @param _headTailTask Video opening and ending recognition result, when Type is
+ Valid when Type is HeadTailRecognition.
                      * 
                      */
                     void SetHeadTailTask(const AiRecognitionTaskHeadTailResult& _headTailTask);
@@ -134,19 +134,19 @@ Valid when HeadTailRecognition is used.
                     bool HeadTailTaskHasBeenSet() const;
 
                     /**
-                     * 获取Video splitting recognition result, which is valid when Type is
-Valid when set to SegmentRecognition.
-                     * @return SegmentTask Video splitting recognition result, which is valid when Type is
-Valid when set to SegmentRecognition.
+                     * 获取Video splitting recognition result, when Type is
+ Valid when Type is SegmentRecognition.
+                     * @return SegmentTask Video splitting recognition result, when Type is
+ Valid when Type is SegmentRecognition.
                      * 
                      */
                     AiRecognitionTaskSegmentResult GetSegmentTask() const;
 
                     /**
-                     * 设置Video splitting recognition result, which is valid when Type is
-Valid when set to SegmentRecognition.
-                     * @param _segmentTask Video splitting recognition result, which is valid when Type is
-Valid when set to SegmentRecognition.
+                     * 设置Video splitting recognition result, when Type is
+ Valid when Type is SegmentRecognition.
+                     * @param _segmentTask Video splitting recognition result, when Type is
+ Valid when Type is SegmentRecognition.
                      * 
                      */
                     void SetSegmentTask(const AiRecognitionTaskSegmentResult& _segmentTask);
@@ -159,19 +159,19 @@ Valid when set to SegmentRecognition.
                     bool SegmentTaskHasBeenSet() const;
 
                     /**
-                     * 获取Face recognition result, which is valid when Type is 
-Valid for FaceRecognition.
-                     * @return FaceTask Face recognition result, which is valid when Type is 
-Valid for FaceRecognition.
+                     * 获取Face recognition result, when Type is 
+ Valid when Type is FaceRecognition.
+                     * @return FaceTask Face recognition result, when Type is 
+ Valid when Type is FaceRecognition.
                      * 
                      */
                     AiRecognitionTaskFaceResult GetFaceTask() const;
 
                     /**
-                     * 设置Face recognition result, which is valid when Type is 
-Valid for FaceRecognition.
-                     * @param _faceTask Face recognition result, which is valid when Type is 
-Valid for FaceRecognition.
+                     * 设置Face recognition result, when Type is 
+ Valid when Type is FaceRecognition.
+                     * @param _faceTask Face recognition result, when Type is 
+ Valid when Type is FaceRecognition.
                      * 
                      */
                     void SetFaceTask(const AiRecognitionTaskFaceResult& _faceTask);
@@ -184,19 +184,19 @@ Valid for FaceRecognition.
                     bool FaceTaskHasBeenSet() const;
 
                     /**
-                     * 获取Speech keyword recognition result. When Type is
-Valid when set to AsrWordsRecognition.
-                     * @return AsrWordsTask Speech keyword recognition result. When Type is
-Valid when set to AsrWordsRecognition.
+                     * 获取Speech keyword recognition result, when Type is
+ Valid when Type is AsrWordsRecognition.
+                     * @return AsrWordsTask Speech keyword recognition result, when Type is
+ Valid when Type is AsrWordsRecognition.
                      * 
                      */
                     AiRecognitionTaskAsrWordsResult GetAsrWordsTask() const;
 
                     /**
-                     * 设置Speech keyword recognition result. When Type is
-Valid when set to AsrWordsRecognition.
-                     * @param _asrWordsTask Speech keyword recognition result. When Type is
-Valid when set to AsrWordsRecognition.
+                     * 设置Speech keyword recognition result, when Type is
+ Valid when Type is AsrWordsRecognition.
+                     * @param _asrWordsTask Speech keyword recognition result, when Type is
+ Valid when Type is AsrWordsRecognition.
                      * 
                      */
                     void SetAsrWordsTask(const AiRecognitionTaskAsrWordsResult& _asrWordsTask);
@@ -209,19 +209,19 @@ Valid when set to AsrWordsRecognition.
                     bool AsrWordsTaskHasBeenSet() const;
 
                     /**
-                     * 获取Full speech recognition result. When Type is
-Valid when set to AsrFullTextRecognition.
-                     * @return AsrFullTextTask Full speech recognition result. When Type is
-Valid when set to AsrFullTextRecognition.
+                     * 获取Full speech recognition result, when Type is
+ Valid when Type is AsrFullTextRecognition.
+                     * @return AsrFullTextTask Full speech recognition result, when Type is
+ Valid when Type is AsrFullTextRecognition.
                      * 
                      */
                     AiRecognitionTaskAsrFullTextResult GetAsrFullTextTask() const;
 
                     /**
-                     * 设置Full speech recognition result. When Type is
-Valid when set to AsrFullTextRecognition.
-                     * @param _asrFullTextTask Full speech recognition result. When Type is
-Valid when set to AsrFullTextRecognition.
+                     * 设置Full speech recognition result, when Type is
+ Valid when Type is AsrFullTextRecognition.
+                     * @param _asrFullTextTask Full speech recognition result, when Type is
+ Valid when Type is AsrFullTextRecognition.
                      * 
                      */
                     void SetAsrFullTextTask(const AiRecognitionTaskAsrFullTextResult& _asrFullTextTask);
@@ -234,15 +234,15 @@ Valid when set to AsrFullTextRecognition.
                     bool AsrFullTextTaskHasBeenSet() const;
 
                     /**
-                     * 获取Voice translation result. Valid when Type is AsrTranslateRecognition.
-                     * @return AsrTranslateTask Voice translation result. Valid when Type is AsrTranslateRecognition.
+                     * 获取Speech translation result, valid when Type is AsrTranslateRecognition.
+                     * @return AsrTranslateTask Speech translation result, valid when Type is AsrTranslateRecognition.
                      * 
                      */
                     AiRecognitionTaskAsrTranslateResult GetAsrTranslateTask() const;
 
                     /**
-                     * 设置Voice translation result. Valid when Type is AsrTranslateRecognition.
-                     * @param _asrTranslateTask Voice translation result. Valid when Type is AsrTranslateRecognition.
+                     * 设置Speech translation result, valid when Type is AsrTranslateRecognition.
+                     * @param _asrTranslateTask Speech translation result, valid when Type is AsrTranslateRecognition.
                      * 
                      */
                     void SetAsrTranslateTask(const AiRecognitionTaskAsrTranslateResult& _asrTranslateTask);
@@ -255,19 +255,19 @@ Valid when set to AsrFullTextRecognition.
                     bool AsrTranslateTaskHasBeenSet() const;
 
                     /**
-                     * 获取Text keyword recognition result. When Type is
-Valid when set to OcrWordsRecognition.
-                     * @return OcrWordsTask Text keyword recognition result. When Type is
-Valid when set to OcrWordsRecognition.
+                     * 获取Text keyword recognition result, when Type is
+ Valid when Type is OcrWordsRecognition.
+                     * @return OcrWordsTask Text keyword recognition result, when Type is
+ Valid when Type is OcrWordsRecognition.
                      * 
                      */
                     AiRecognitionTaskOcrWordsResult GetOcrWordsTask() const;
 
                     /**
-                     * 设置Text keyword recognition result. When Type is
-Valid when set to OcrWordsRecognition.
-                     * @param _ocrWordsTask Text keyword recognition result. When Type is
-Valid when set to OcrWordsRecognition.
+                     * 设置Text keyword recognition result, when Type is
+ Valid when Type is OcrWordsRecognition.
+                     * @param _ocrWordsTask Text keyword recognition result, when Type is
+ Valid when Type is OcrWordsRecognition.
                      * 
                      */
                     void SetOcrWordsTask(const AiRecognitionTaskOcrWordsResult& _ocrWordsTask);
@@ -280,19 +280,19 @@ Valid when set to OcrWordsRecognition.
                     bool OcrWordsTaskHasBeenSet() const;
 
                     /**
-                     * 获取Full text recognition result. When Type is
-Valid when set to OcrFullTextRecognition.
-                     * @return OcrFullTextTask Full text recognition result. When Type is
-Valid when set to OcrFullTextRecognition.
+                     * 获取Full text recognition result, when Type is
+ Valid when Type is OcrFullTextRecognition.
+                     * @return OcrFullTextTask Full text recognition result, when Type is
+ Valid when Type is OcrFullTextRecognition.
                      * 
                      */
                     AiRecognitionTaskOcrFullTextResult GetOcrFullTextTask() const;
 
                     /**
-                     * 设置Full text recognition result. When Type is
-Valid when set to OcrFullTextRecognition.
-                     * @param _ocrFullTextTask Full text recognition result. When Type is
-Valid when set to OcrFullTextRecognition.
+                     * 设置Full text recognition result, when Type is
+ Valid when Type is OcrFullTextRecognition.
+                     * @param _ocrFullTextTask Full text recognition result, when Type is
+ Valid when Type is OcrFullTextRecognition.
                      * 
                      */
                     void SetOcrFullTextTask(const AiRecognitionTaskOcrFullTextResult& _ocrFullTextTask);
@@ -305,19 +305,19 @@ Valid when set to OcrFullTextRecognition.
                     bool OcrFullTextTaskHasBeenSet() const;
 
                     /**
-                     * 获取Object recognition result, which is valid when Type is
-Valid when set to ObjectRecognition.
-                     * @return ObjectTask Object recognition result, which is valid when Type is
-Valid when set to ObjectRecognition.
+                     * 获取Object recognition result, when Type is
+ Valid when Type is ObjectRecognition.
+                     * @return ObjectTask Object recognition result, when Type is
+ Valid when Type is ObjectRecognition.
                      * 
                      */
                     AiRecognitionTaskObjectResult GetObjectTask() const;
 
                     /**
-                     * 设置Object recognition result, which is valid when Type is
-Valid when set to ObjectRecognition.
-                     * @param _objectTask Object recognition result, which is valid when Type is
-Valid when set to ObjectRecognition.
+                     * 设置Object recognition result, when Type is
+ Valid when Type is ObjectRecognition.
+                     * @param _objectTask Object recognition result, when Type is
+ Valid when Type is ObjectRecognition.
                      * 
                      */
                     void SetObjectTask(const AiRecognitionTaskObjectResult& _objectTask);
@@ -333,76 +333,76 @@ Valid when set to ObjectRecognition.
 
                     /**
                      * Task type. Valid values:
-<li>FaceRecognition: face recognition.</li>
-<li>AsrWordsRecognition: speech keyword recognition.</li>
-<li>OcrWordsRecognition: text keyword recognition.</li>
-<li>AsrFullTextRecognition: full speech recognition.</li>
-<li>AsrTranslateRecognition: voice translation recognition,</li>
-<li>OcrFullTextRecognition: full text recognition,</li>
-<li>HeadTailRecognition: video start and end recognition,</li>
+<li>FaceRecognition: face recognition,</li>
+<li>AsrWordsRecognition: ASR keyword recognition,</li>
+<li>OcrWordsRecognition: text keyword recognition,</li>
+<li>AsrFullTextRecognition: ASR full-text recognition,</li>
+<li>AsrTranslateRecognition: ASR translation recognition,</li>
+<li>OcrFullTextRecognition: text full-text recognition,</li>
+<li>HeadTailRecognition: video opening and ending recognition,</li>
 <li>ObjectRecognition: object recognition.</li>
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * Video start and end recognition result when Type is
-Valid when HeadTailRecognition is used.
+                     * Video opening and ending recognition result, when Type is
+ Valid when Type is HeadTailRecognition.
                      */
                     AiRecognitionTaskHeadTailResult m_headTailTask;
                     bool m_headTailTaskHasBeenSet;
 
                     /**
-                     * Video splitting recognition result, which is valid when Type is
-Valid when set to SegmentRecognition.
+                     * Video splitting recognition result, when Type is
+ Valid when Type is SegmentRecognition.
                      */
                     AiRecognitionTaskSegmentResult m_segmentTask;
                     bool m_segmentTaskHasBeenSet;
 
                     /**
-                     * Face recognition result, which is valid when Type is 
-Valid for FaceRecognition.
+                     * Face recognition result, when Type is 
+ Valid when Type is FaceRecognition.
                      */
                     AiRecognitionTaskFaceResult m_faceTask;
                     bool m_faceTaskHasBeenSet;
 
                     /**
-                     * Speech keyword recognition result. When Type is
-Valid when set to AsrWordsRecognition.
+                     * Speech keyword recognition result, when Type is
+ Valid when Type is AsrWordsRecognition.
                      */
                     AiRecognitionTaskAsrWordsResult m_asrWordsTask;
                     bool m_asrWordsTaskHasBeenSet;
 
                     /**
-                     * Full speech recognition result. When Type is
-Valid when set to AsrFullTextRecognition.
+                     * Full speech recognition result, when Type is
+ Valid when Type is AsrFullTextRecognition.
                      */
                     AiRecognitionTaskAsrFullTextResult m_asrFullTextTask;
                     bool m_asrFullTextTaskHasBeenSet;
 
                     /**
-                     * Voice translation result. Valid when Type is AsrTranslateRecognition.
+                     * Speech translation result, valid when Type is AsrTranslateRecognition.
                      */
                     AiRecognitionTaskAsrTranslateResult m_asrTranslateTask;
                     bool m_asrTranslateTaskHasBeenSet;
 
                     /**
-                     * Text keyword recognition result. When Type is
-Valid when set to OcrWordsRecognition.
+                     * Text keyword recognition result, when Type is
+ Valid when Type is OcrWordsRecognition.
                      */
                     AiRecognitionTaskOcrWordsResult m_ocrWordsTask;
                     bool m_ocrWordsTaskHasBeenSet;
 
                     /**
-                     * Full text recognition result. When Type is
-Valid when set to OcrFullTextRecognition.
+                     * Full text recognition result, when Type is
+ Valid when Type is OcrFullTextRecognition.
                      */
                     AiRecognitionTaskOcrFullTextResult m_ocrFullTextTask;
                     bool m_ocrFullTextTaskHasBeenSet;
 
                     /**
-                     * Object recognition result, which is valid when Type is
-Valid when set to ObjectRecognition.
+                     * Object recognition result, when Type is
+ Valid when Type is ObjectRecognition.
                      */
                     AiRecognitionTaskObjectResult m_objectTask;
                     bool m_objectTaskHasBeenSet;

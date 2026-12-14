@@ -40,7 +40,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Audio/Video processing task information
+                * Audio/video processing task information
                 */
                 class ProcedureTask : public AbstractModel
                 {
@@ -52,15 +52,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Media processing task ID.
-                     * @return TaskId Media processing task ID.
+                     * 获取Audio/video processing task ID.
+                     * @return TaskId Audio/video processing task ID.
                      * 
                      */
                     std::string GetTaskId() const;
 
                     /**
-                     * 设置Media processing task ID.
-                     * @param _taskId Media processing task ID.
+                     * 设置Audio/video processing task ID.
+                     * @param _taskId Audio/video processing task ID.
                      * 
                      */
                     void SetTaskId(const std::string& _taskId);
@@ -74,10 +74,10 @@ namespace TencentCloud
 
                     /**
                      * 获取Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing;</li>
 <li>FINISH: completed</li>
                      * @return Status Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing;</li>
 <li>FINISH: completed</li>
                      * 
                      */
@@ -85,10 +85,10 @@ namespace TencentCloud
 
                     /**
                      * 设置Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing;</li>
 <li>FINISH: completed</li>
                      * @param _status Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing;</li>
 <li>FINISH: completed</li>
                      * 
                      */
@@ -102,15 +102,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取Deprecated. Please use the ErrCode of each specific task.
-                     * @return ErrCode Deprecated. Please use the ErrCode of each specific task.
+                     * 获取Deprecated. Use ErrCode of each specific task instead.
+                     * @return ErrCode Deprecated. Use ErrCode of each specific task instead.
                      * @deprecated
                      */
                     int64_t GetErrCode() const;
 
                     /**
-                     * 设置Deprecated. Please use the ErrCode of each specific task.
-                     * @param _errCode Deprecated. Please use the ErrCode of each specific task.
+                     * 设置Deprecated. Use ErrCode of each specific task instead.
+                     * @param _errCode Deprecated. Use ErrCode of each specific task instead.
                      * @deprecated
                      */
                     void SetErrCode(const int64_t& _errCode);
@@ -123,15 +123,15 @@ namespace TencentCloud
                     bool ErrCodeHasBeenSet() const;
 
                     /**
-                     * 获取Deprecated. Please use the Message of each specific task.
-                     * @return Message Deprecated. Please use the Message of each specific task.
+                     * 获取Deprecated. Use Message of each specific task instead.
+                     * @return Message Deprecated. Use Message of each specific task instead.
                      * @deprecated
                      */
                     std::string GetMessage() const;
 
                     /**
-                     * 设置Deprecated. Please use the Message of each specific task.
-                     * @param _message Deprecated. Please use the Message of each specific task.
+                     * 设置Deprecated. Use Message of each specific task instead.
+                     * @param _message Deprecated. Use Message of each specific task instead.
                      * @deprecated
                      */
                     void SetMessage(const std::string& _message);
@@ -145,22 +145,22 @@ namespace TencentCloud
 
                     /**
                      * 获取Media file ID
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
                      * @return FileId Media file ID
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
                      * 
                      */
                     std::string GetFileId() const;
 
                     /**
                      * 设置Media file ID
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
                      * @param _fileId Media file ID
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
                      * 
                      */
                     void SetFileId(const std::string& _fileId);
@@ -174,22 +174,22 @@ namespace TencentCloud
 
                     /**
                      * 获取Media file name
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
                      * @return FileName Media file name
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
                      * 
                      */
                     std::string GetFileName() const;
 
                     /**
                      * 设置Media file name
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
                      * @param _fileName Media file name
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
                      * 
                      */
                     void SetFileName(const std::string& _fileName);
@@ -202,23 +202,23 @@ namespace TencentCloud
                     bool FileNameHasBeenSet() const;
 
                     /**
-                     * 获取Media file address
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
-                     * @return FileUrl Media file address
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+                     * 获取Media file URL
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+                     * @return FileUrl Media file URL
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
                      * 
                      */
                     std::string GetFileUrl() const;
 
                     /**
-                     * 设置Media file address
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
-                     * @param _fileUrl Media file address
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+                     * 设置Media file URL
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+                     * @param _fileUrl Media file URL
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
                      * 
                      */
                     void SetFileUrl(const std::string& _fileUrl);
@@ -252,15 +252,15 @@ namespace TencentCloud
                     bool MetaDataHasBeenSet() const;
 
                     /**
-                     * 获取Execution status and results of the audio/video processing task.
-                     * @return MediaProcessResultSet Execution status and results of the audio/video processing task.
+                     * 获取Execution status and result of the audio/video processing task.
+                     * @return MediaProcessResultSet Execution status and result of the audio/video processing task.
                      * 
                      */
                     std::vector<MediaProcessTaskResult> GetMediaProcessResultSet() const;
 
                     /**
-                     * 设置Execution status and results of the audio/video processing task.
-                     * @param _mediaProcessResultSet Execution status and results of the audio/video processing task.
+                     * 设置Execution status and result of the audio/video processing task.
+                     * @param _mediaProcessResultSet Execution status and result of the audio/video processing task.
                      * 
                      */
                     void SetMediaProcessResultSet(const std::vector<MediaProcessTaskResult>& _mediaProcessResultSet);
@@ -273,15 +273,15 @@ namespace TencentCloud
                     bool MediaProcessResultSetHasBeenSet() const;
 
                     /**
-                     * 获取Execution status and results of a video moderation task.
-                     * @return AiContentReviewResultSet Execution status and results of a video moderation task.
+                     * 获取Execution status and result of the audio/video moderation task.
+                     * @return AiContentReviewResultSet Execution status and result of the audio/video moderation task.
                      * 
                      */
                     std::vector<AiContentReviewResult> GetAiContentReviewResultSet() const;
 
                     /**
-                     * 设置Execution status and results of a video moderation task.
-                     * @param _aiContentReviewResultSet Execution status and results of a video moderation task.
+                     * 设置Execution status and result of the audio/video moderation task.
+                     * @param _aiContentReviewResultSet Execution status and result of the audio/video moderation task.
                      * 
                      */
                     void SetAiContentReviewResultSet(const std::vector<AiContentReviewResult>& _aiContentReviewResultSet);
@@ -294,15 +294,15 @@ namespace TencentCloud
                     bool AiContentReviewResultSetHasBeenSet() const;
 
                     /**
-                     * 获取Execution status and results of an audio/video content analysis task.
-                     * @return AiAnalysisResultSet Execution status and results of an audio/video content analysis task.
+                     * 获取Execution status and result of the audio/video content analysis task.
+                     * @return AiAnalysisResultSet Execution status and result of the audio/video content analysis task.
                      * 
                      */
                     std::vector<AiAnalysisResult> GetAiAnalysisResultSet() const;
 
                     /**
-                     * 设置Execution status and results of an audio/video content analysis task.
-                     * @param _aiAnalysisResultSet Execution status and results of an audio/video content analysis task.
+                     * 设置Execution status and result of the audio/video content analysis task.
+                     * @param _aiAnalysisResultSet Execution status and result of the audio/video content analysis task.
                      * 
                      */
                     void SetAiAnalysisResultSet(const std::vector<AiAnalysisResult>& _aiAnalysisResultSet);
@@ -315,15 +315,15 @@ namespace TencentCloud
                     bool AiAnalysisResultSetHasBeenSet() const;
 
                     /**
-                     * 获取Execution status and results of an audio/video content recognition task.
-                     * @return AiRecognitionResultSet Execution status and results of an audio/video content recognition task.
+                     * 获取Execution status and result of the audio/video content recognition task.
+                     * @return AiRecognitionResultSet Execution status and result of the audio/video content recognition task.
                      * 
                      */
                     std::vector<AiRecognitionResult> GetAiRecognitionResultSet() const;
 
                     /**
-                     * 设置Execution status and results of an audio/video content recognition task.
-                     * @param _aiRecognitionResultSet Execution status and results of an audio/video content recognition task.
+                     * 设置Execution status and result of the audio/video content recognition task.
+                     * @param _aiRecognitionResultSet Execution status and result of the audio/video content recognition task.
                      * 
                      */
                     void SetAiRecognitionResultSet(const std::vector<AiRecognitionResult>& _aiRecognitionResultSet);
@@ -357,27 +357,27 @@ namespace TencentCloud
                     bool TasksPriorityHasBeenSet() const;
 
                     /**
-                     * 获取Task flow status change notification mode.
-<li>Finish: Initiate an event notification only when all task flows are completed;</li>
-<li>Change: As long as the state of each subtask in the task flow changes, an event notification will be sent;</li>
-<li>None: non-acceptance of the task flow callback.</li>
-                     * @return TasksNotifyMode Task flow status change notification mode.
-<li>Finish: Initiate an event notification only when all task flows are completed;</li>
-<li>Change: As long as the state of each subtask in the task flow changes, an event notification will be sent;</li>
-<li>None: non-acceptance of the task flow callback.</li>
+                     * 获取Notification mode for task flow status changes.
+<li>Finish: An event notification is sent only when the entire task flow is completed;</li>
+<li>Change: An event notification is sent whenever the status of any subtask in the task flow changes;</li>
+<li>None: Do not accept callbacks for this task flow.</li>
+                     * @return TasksNotifyMode Notification mode for task flow status changes.
+<li>Finish: An event notification is sent only when the entire task flow is completed;</li>
+<li>Change: An event notification is sent whenever the status of any subtask in the task flow changes;</li>
+<li>None: Do not accept callbacks for this task flow.</li>
                      * 
                      */
                     std::string GetTasksNotifyMode() const;
 
                     /**
-                     * 设置Task flow status change notification mode.
-<li>Finish: Initiate an event notification only when all task flows are completed;</li>
-<li>Change: As long as the state of each subtask in the task flow changes, an event notification will be sent;</li>
-<li>None: non-acceptance of the task flow callback.</li>
-                     * @param _tasksNotifyMode Task flow status change notification mode.
-<li>Finish: Initiate an event notification only when all task flows are completed;</li>
-<li>Change: As long as the state of each subtask in the task flow changes, an event notification will be sent;</li>
-<li>None: non-acceptance of the task flow callback.</li>
+                     * 设置Notification mode for task flow status changes.
+<li>Finish: An event notification is sent only when the entire task flow is completed;</li>
+<li>Change: An event notification is sent whenever the status of any subtask in the task flow changes;</li>
+<li>None: Do not accept callbacks for this task flow.</li>
+                     * @param _tasksNotifyMode Notification mode for task flow status changes.
+<li>Finish: An event notification is sent only when the entire task flow is completed;</li>
+<li>Change: An event notification is sent whenever the status of any subtask in the task flow changes;</li>
+<li>None: Do not accept callbacks for this task flow.</li>
                      * 
                      */
                     void SetTasksNotifyMode(const std::string& _tasksNotifyMode);
@@ -411,15 +411,15 @@ namespace TencentCloud
                     bool SessionContextHasBeenSet() const;
 
                     /**
-                     * 获取An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
-                     * @return SessionId An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+                     * 获取Deduplication identifier. If a request with the same identifier was made within the last seven days, this request will return an error. The maximum length is 50 characters. An empty or null value indicates that no deduplication is performed.
+                     * @return SessionId Deduplication identifier. If a request with the same identifier was made within the last seven days, this request will return an error. The maximum length is 50 characters. An empty or null value indicates that no deduplication is performed.
                      * 
                      */
                     std::string GetSessionId() const;
 
                     /**
-                     * 设置An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
-                     * @param _sessionId An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+                     * 设置Deduplication identifier. If a request with the same identifier was made within the last seven days, this request will return an error. The maximum length is 50 characters. An empty or null value indicates that no deduplication is performed.
+                     * @param _sessionId Deduplication identifier. If a request with the same identifier was made within the last seven days, this request will return an error. The maximum length is 50 characters. An empty or null value indicates that no deduplication is performed.
                      * 
                      */
                     void SetSessionId(const std::string& _sessionId);
@@ -432,19 +432,19 @@ namespace TencentCloud
                     bool SessionIdHasBeenSet() const;
 
                     /**
-                     * 获取Operator. Value range:
-<li>System: indicates a system trigger.</li>
-                     * @return Operator Operator. Value range:
-<li>System: indicates a system trigger.</li>
+                     * 获取Operator. Valid values:
+<li>System: Indicates that the task is triggered by the system.</li>
+                     * @return Operator Operator. Valid values:
+<li>System: Indicates that the task is triggered by the system.</li>
                      * 
                      */
                     std::string GetOperator() const;
 
                     /**
-                     * 设置Operator. Value range:
-<li>System: indicates a system trigger.</li>
-                     * @param _operator Operator. Value range:
-<li>System: indicates a system trigger.</li>
+                     * 设置Operator. Valid values:
+<li>System: Indicates that the task is triggered by the system.</li>
+                     * @param _operator Operator. Valid values:
+<li>System: Indicates that the task is triggered by the system.</li>
                      * 
                      */
                     void SetOperator(const std::string& _operator);
@@ -458,18 +458,18 @@ namespace TencentCloud
 
                     /**
                      * 获取Operation type. Valid values:
-<li>TSC: indicates usage of top speed Codec for smart bitrate reduction.</li>
+<li>TSC: Indicates that the top speed codec is used for intelligent bitrate reduction.</li>
                      * @return OperationType Operation type. Valid values:
-<li>TSC: indicates usage of top speed Codec for smart bitrate reduction.</li>
+<li>TSC: Indicates that the top speed codec is used for intelligent bitrate reduction.</li>
                      * 
                      */
                     std::string GetOperationType() const;
 
                     /**
                      * 设置Operation type. Valid values:
-<li>TSC: indicates usage of top speed Codec for smart bitrate reduction.</li>
+<li>TSC: Indicates that the top speed codec is used for intelligent bitrate reduction.</li>
                      * @param _operationType Operation type. Valid values:
-<li>TSC: indicates usage of top speed Codec for smart bitrate reduction.</li>
+<li>TSC: Indicates that the top speed codec is used for intelligent bitrate reduction.</li>
                      * 
                      */
                     void SetOperationType(const std::string& _operationType);
@@ -484,51 +484,51 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Media processing task ID.
+                     * Audio/video processing task ID.
                      */
                     std::string m_taskId;
                     bool m_taskIdHasBeenSet;
 
                     /**
                      * Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing;</li>
 <li>FINISH: completed</li>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * Deprecated. Please use the ErrCode of each specific task.
+                     * Deprecated. Use ErrCode of each specific task instead.
                      */
                     int64_t m_errCode;
                     bool m_errCodeHasBeenSet;
 
                     /**
-                     * Deprecated. Please use the Message of each specific task.
+                     * Deprecated. Use Message of each specific task instead.
                      */
                     std::string m_message;
                     bool m_messageHasBeenSet;
 
                     /**
                      * Media file ID
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the FileId of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Id of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
                      */
                     std::string m_fileId;
                     bool m_fileIdHasBeenSet;
 
                     /**
                      * Media file name
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.Name of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Name of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
                      */
                     std::string m_fileName;
                     bool m_fileNameHasBeenSet;
 
                     /**
-                     * Media file address
-<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field represents BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
-<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field represents the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
+                     * Media file URL
+<li>If the process is initiated by [ProcessMedia](https://www.tencentcloud.com/document/product/266/33427?from_cn_redirect=1), this field indicates the BasicInfo.MediaUrl of [MediaInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInfo);</li>
+<li>If the process is initiated by [ProcessMediaByUrl](https://www.tencentcloud.com/document/product/266/33426?from_cn_redirect=1), this field indicates the Url of [MediaInputInfo](https://www.tencentcloud.com/document/product/266/31773?from_cn_redirect=1#MediaInputInfo).</li>
                      */
                     std::string m_fileUrl;
                     bool m_fileUrlHasBeenSet;
@@ -540,25 +540,25 @@ namespace TencentCloud
                     bool m_metaDataHasBeenSet;
 
                     /**
-                     * Execution status and results of the audio/video processing task.
+                     * Execution status and result of the audio/video processing task.
                      */
                     std::vector<MediaProcessTaskResult> m_mediaProcessResultSet;
                     bool m_mediaProcessResultSetHasBeenSet;
 
                     /**
-                     * Execution status and results of a video moderation task.
+                     * Execution status and result of the audio/video moderation task.
                      */
                     std::vector<AiContentReviewResult> m_aiContentReviewResultSet;
                     bool m_aiContentReviewResultSetHasBeenSet;
 
                     /**
-                     * Execution status and results of an audio/video content analysis task.
+                     * Execution status and result of the audio/video content analysis task.
                      */
                     std::vector<AiAnalysisResult> m_aiAnalysisResultSet;
                     bool m_aiAnalysisResultSetHasBeenSet;
 
                     /**
-                     * Execution status and results of an audio/video content recognition task.
+                     * Execution status and result of the audio/video content recognition task.
                      */
                     std::vector<AiRecognitionResult> m_aiRecognitionResultSet;
                     bool m_aiRecognitionResultSetHasBeenSet;
@@ -570,10 +570,10 @@ namespace TencentCloud
                     bool m_tasksPriorityHasBeenSet;
 
                     /**
-                     * Task flow status change notification mode.
-<li>Finish: Initiate an event notification only when all task flows are completed;</li>
-<li>Change: As long as the state of each subtask in the task flow changes, an event notification will be sent;</li>
-<li>None: non-acceptance of the task flow callback.</li>
+                     * Notification mode for task flow status changes.
+<li>Finish: An event notification is sent only when the entire task flow is completed;</li>
+<li>Change: An event notification is sent whenever the status of any subtask in the task flow changes;</li>
+<li>None: Do not accept callbacks for this task flow.</li>
                      */
                     std::string m_tasksNotifyMode;
                     bool m_tasksNotifyModeHasBeenSet;
@@ -585,21 +585,21 @@ namespace TencentCloud
                     bool m_sessionContextHasBeenSet;
 
                     /**
-                     * An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+                     * Deduplication identifier. If a request with the same identifier was made within the last seven days, this request will return an error. The maximum length is 50 characters. An empty or null value indicates that no deduplication is performed.
                      */
                     std::string m_sessionId;
                     bool m_sessionIdHasBeenSet;
 
                     /**
-                     * Operator. Value range:
-<li>System: indicates a system trigger.</li>
+                     * Operator. Valid values:
+<li>System: Indicates that the task is triggered by the system.</li>
                      */
                     std::string m_operator;
                     bool m_operatorHasBeenSet;
 
                     /**
                      * Operation type. Valid values:
-<li>TSC: indicates usage of top speed Codec for smart bitrate reduction.</li>
+<li>TSC: Indicates that the top speed codec is used for intelligent bitrate reduction.</li>
                      */
                     std::string m_operationType;
                     bool m_operationTypeHasBeenSet;

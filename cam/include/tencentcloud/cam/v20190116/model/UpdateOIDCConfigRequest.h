@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取IdP URL.
-                     * @return IdentityUrl IdP URL.
+                     * 获取<p>Identity provider URL</p>
+                     * @return IdentityUrl <p>Identity provider URL</p>
                      * 
                      */
                     std::string GetIdentityUrl() const;
 
                     /**
-                     * 设置IdP URL.
-                     * @param _identityUrl IdP URL.
+                     * 设置<p>Identity provider URL</p>
+                     * @param _identityUrl <p>Identity provider URL</p>
                      * 
                      */
                     void SetIdentityUrl(const std::string& _identityUrl);
@@ -64,36 +64,15 @@ namespace TencentCloud
                     bool IdentityUrlHasBeenSet() const;
 
                     /**
-                     * 获取Public key for signature, which must be Base64-encoded.
-                     * @return IdentityKey Public key for signature, which must be Base64-encoded.
-                     * 
-                     */
-                    std::string GetIdentityKey() const;
-
-                    /**
-                     * 设置Public key for signature, which must be Base64-encoded.
-                     * @param _identityKey Public key for signature, which must be Base64-encoded.
-                     * 
-                     */
-                    void SetIdentityKey(const std::string& _identityKey);
-
-                    /**
-                     * 判断参数 IdentityKey 是否已赋值
-                     * @return IdentityKey 是否已赋值
-                     * 
-                     */
-                    bool IdentityKeyHasBeenSet() const;
-
-                    /**
-                     * 获取Client ID.
-                     * @return ClientId Client ID.
+                     * 获取<p>Client ID</p>
+                     * @return ClientId <p>Client ID</p>
                      * 
                      */
                     std::vector<std::string> GetClientId() const;
 
                     /**
-                     * 设置Client ID.
-                     * @param _clientId Client ID.
+                     * 设置<p>Client ID</p>
+                     * @param _clientId <p>Client ID</p>
                      * 
                      */
                     void SetClientId(const std::vector<std::string>& _clientId);
@@ -106,15 +85,15 @@ namespace TencentCloud
                     bool ClientIdHasBeenSet() const;
 
                     /**
-                     * 获取Name.
-                     * @return Name Name.
+                     * 获取<p>Name.</p>
+                     * @return Name <p>Name.</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置Name.
-                     * @param _name Name.
+                     * 设置<p>Name.</p>
+                     * @param _name <p>Name.</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -127,15 +106,36 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取Description.
-                     * @return Description Description.
+                     * 获取<p>Signature public key, base64 required</p>
+                     * @return IdentityKey <p>Signature public key, base64 required</p>
+                     * 
+                     */
+                    std::string GetIdentityKey() const;
+
+                    /**
+                     * 设置<p>Signature public key, base64 required</p>
+                     * @param _identityKey <p>Signature public key, base64 required</p>
+                     * 
+                     */
+                    void SetIdentityKey(const std::string& _identityKey);
+
+                    /**
+                     * 判断参数 IdentityKey 是否已赋值
+                     * @return IdentityKey 是否已赋值
+                     * 
+                     */
+                    bool IdentityKeyHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Description.</p>
+                     * @return Description <p>Description.</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置Description.
-                     * @param _description Description.
+                     * 设置<p>Description.</p>
+                     * @param _description <p>Description.</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -147,37 +147,64 @@ namespace TencentCloud
                      */
                     bool DescriptionHasBeenSet() const;
 
+                    /**
+                     * 获取<p>OIDC public key automatic rotation switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul><p>Default value: 0</p>
+                     * @return AutoRotateKey <p>OIDC public key automatic rotation switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul><p>Default value: 0</p>
+                     * 
+                     */
+                    uint64_t GetAutoRotateKey() const;
+
+                    /**
+                     * 设置<p>OIDC public key automatic rotation switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul><p>Default value: 0</p>
+                     * @param _autoRotateKey <p>OIDC public key automatic rotation switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul><p>Default value: 0</p>
+                     * 
+                     */
+                    void SetAutoRotateKey(const uint64_t& _autoRotateKey);
+
+                    /**
+                     * 判断参数 AutoRotateKey 是否已赋值
+                     * @return AutoRotateKey 是否已赋值
+                     * 
+                     */
+                    bool AutoRotateKeyHasBeenSet() const;
+
                 private:
 
                     /**
-                     * IdP URL.
+                     * <p>Identity provider URL</p>
                      */
                     std::string m_identityUrl;
                     bool m_identityUrlHasBeenSet;
 
                     /**
-                     * Public key for signature, which must be Base64-encoded.
-                     */
-                    std::string m_identityKey;
-                    bool m_identityKeyHasBeenSet;
-
-                    /**
-                     * Client ID.
+                     * <p>Client ID</p>
                      */
                     std::vector<std::string> m_clientId;
                     bool m_clientIdHasBeenSet;
 
                     /**
-                     * Name.
+                     * <p>Name.</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * Description.
+                     * <p>Signature public key, base64 required</p>
+                     */
+                    std::string m_identityKey;
+                    bool m_identityKeyHasBeenSet;
+
+                    /**
+                     * <p>Description.</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
+
+                    /**
+                     * <p>OIDC public key automatic rotation switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul><p>Default value: 0</p>
+                     */
+                    uint64_t m_autoRotateKey;
+                    bool m_autoRotateKeyHasBeenSet;
 
                 };
             }

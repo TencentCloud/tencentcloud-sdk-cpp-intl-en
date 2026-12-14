@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool TagValueHasBeenSet() const;
 
                     /**
-                     * 获取Tag value weight, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
-                     * @return Weight Tag value weight, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
+                     * 获取Weight of the tag value, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
+                     * @return Weight Weight of the tag value, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
                      * 
                      */
                     int64_t GetWeight() const;
 
                     /**
-                     * 设置Tag value weight, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
-                     * @param _weight Tag value weight, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
+                     * 设置Weight of the tag value, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
+                     * @param _weight Weight of the tag value, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
                      * 
                      */
                     void SetWeight(const int64_t& _weight);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool WeightHasBeenSet() const;
 
                     /**
-                     * 获取UIN of the Tencent Cloud sub-account that created the tag value.
-                     * @return CreateUserUin UIN of the Tencent Cloud sub-account that created the tag value.
+                     * 获取UIN of the Tencent Cloud sub-account that created the tag.
+                     * @return CreateUserUin UIN of the Tencent Cloud sub-account that created the tag.
                      * 
                      */
                     std::string GetCreateUserUin() const;
 
                     /**
-                     * 设置UIN of the Tencent Cloud sub-account that created the tag value.
-                     * @param _createUserUin UIN of the Tencent Cloud sub-account that created the tag value.
+                     * 设置UIN of the Tencent Cloud sub-account that created the tag.
+                     * @param _createUserUin UIN of the Tencent Cloud sub-account that created the tag.
                      * 
                      */
                     void SetCreateUserUin(const std::string& _createUserUin);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool CreateUserUinHasBeenSet() const;
 
                     /**
-                     * 获取UIN of the Tencent Cloud sub-account that last modified the tag value.
-                     * @return UpdateUserUin UIN of the Tencent Cloud sub-account that last modified the tag value.
+                     * 获取UIN of the Tencent Cloud sub-account that last modified the tag.
+                     * @return UpdateUserUin UIN of the Tencent Cloud sub-account that last modified the tag.
                      * 
                      */
                     std::string GetUpdateUserUin() const;
 
                     /**
-                     * 设置UIN of the Tencent Cloud sub-account that last modified the tag value.
-                     * @param _updateUserUin UIN of the Tencent Cloud sub-account that last modified the tag value.
+                     * 设置UIN of the Tencent Cloud sub-account that last modified the tag.
+                     * @param _updateUserUin UIN of the Tencent Cloud sub-account that last modified the tag.
                      * 
                      */
                     void SetUpdateUserUin(const std::string& _updateUserUin);
@@ -235,19 +235,19 @@ namespace TencentCloud
                     bool m_tagValueHasBeenSet;
 
                     /**
-                     * Tag value weight, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
+                     * Weight of the tag value, a positive integer. A smaller value indicates a higher ranking. Default value: 1.
                      */
                     int64_t m_weight;
                     bool m_weightHasBeenSet;
 
                     /**
-                     * UIN of the Tencent Cloud sub-account that created the tag value.
+                     * UIN of the Tencent Cloud sub-account that created the tag.
                      */
                     std::string m_createUserUin;
                     bool m_createUserUinHasBeenSet;
 
                     /**
-                     * UIN of the Tencent Cloud sub-account that last modified the tag value.
+                     * UIN of the Tencent Cloud sub-account that last modified the tag.
                      */
                     std::string m_updateUserUin;
                     bool m_updateUserUinHasBeenSet;

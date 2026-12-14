@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Ocr text involves inappropriate information
+                * Ocr text contains inappropriate information.
                 */
                 class AiReviewPoliticalOcrTaskOutput : public AbstractModel
                 {
@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Ocr text involving inappropriate information and rule violation score. The score ranges from 0 to 100.
-                     * @return Confidence Ocr text involving inappropriate information and rule violation score. The score ranges from 0 to 100.
+                     * 获取Ocr text contains inappropriate information. Violation score, ranging from 0 to 100.
+                     * @return Confidence Ocr text contains inappropriate information. Violation score, ranging from 0 to 100.
                      * 
                      */
                     double GetConfidence() const;
 
                     /**
-                     * 设置Ocr text involving inappropriate information and rule violation score. The score ranges from 0 to 100.
-                     * @param _confidence Ocr text involving inappropriate information and rule violation score. The score ranges from 0 to 100.
+                     * 设置Ocr text contains inappropriate information. Violation score, ranging from 0 to 100.
+                     * @param _confidence Ocr text contains inappropriate information. Violation score, ranging from 0 to 100.
                      * 
                      */
                     void SetConfidence(const double& _confidence);
@@ -69,11 +69,11 @@ namespace TencentCloud
                     bool ConfidenceHasBeenSet() const;
 
                     /**
-                     * 获取Ocr text involving inappropriate information and violation result recommendations. Value ranges from...to...
+                     * 获取Ocr text contains inappropriate information. Recommended violation handling result. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
-                     * @return Suggestion Ocr text involving inappropriate information and violation result recommendations. Value ranges from...to...
+                     * @return Suggestion Ocr text contains inappropriate information. Recommended violation handling result. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -82,11 +82,11 @@ namespace TencentCloud
                     std::string GetSuggestion() const;
 
                     /**
-                     * 设置Ocr text involving inappropriate information and violation result recommendations. Value ranges from...to...
+                     * 设置Ocr text contains inappropriate information. Recommended violation handling result. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
-                     * @param _suggestion Ocr text involving inappropriate information and violation result recommendations. Value ranges from...to...
+                     * @param _suggestion Ocr text contains inappropriate information. Recommended violation handling result. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -102,19 +102,19 @@ namespace TencentCloud
                     bool SuggestionHasBeenSet() const;
 
                     /**
-                     * 获取List of video segments whose Ocr text involves inappropriate information or is suspected of rule violations.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
-                     * @return SegmentSet List of video segments whose Ocr text involves inappropriate information or is suspected of rule violations.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
+                     * 获取List of video segments suspected of containing inappropriate information in Ocr text.
+<font color=red>Note</font>: This list displays only the first 100 elements. To get the complete result, obtain it from the file corresponding to SegmentSetFileUrl.
+                     * @return SegmentSet List of video segments suspected of containing inappropriate information in Ocr text.
+<font color=red>Note</font>: This list displays only the first 100 elements. To get the complete result, obtain it from the file corresponding to SegmentSetFileUrl.
                      * 
                      */
                     std::vector<MediaContentReviewOcrTextSegmentItem> GetSegmentSet() const;
 
                     /**
-                     * 设置List of video segments whose Ocr text involves inappropriate information or is suspected of rule violations.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
-                     * @param _segmentSet List of video segments whose Ocr text involves inappropriate information or is suspected of rule violations.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
+                     * 设置List of video segments suspected of containing inappropriate information in Ocr text.
+<font color=red>Note</font>: This list displays only the first 100 elements. To get the complete result, obtain it from the file corresponding to SegmentSetFileUrl.
+                     * @param _segmentSet List of video segments suspected of containing inappropriate information in Ocr text.
+<font color=red>Note</font>: This list displays only the first 100 elements. To get the complete result, obtain it from the file corresponding to SegmentSetFileUrl.
                      * 
                      */
                     void SetSegmentSet(const std::vector<MediaContentReviewOcrTextSegmentItem>& _segmentSet);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool SegmentSetHasBeenSet() const;
 
                     /**
-                     * 获取URL of the segment list file for videos where the Ocr text involves inappropriate information or suspected rule violations. The content of the file is in JSON format, and the data structure is consistent with the fields of SegmentSet. (The file will not be retained permanently and will be deleted after reaching SegmentSetFileUrlExpireTime.)
-                     * @return SegmentSetFileUrl URL of the segment list file for videos where the Ocr text involves inappropriate information or suspected rule violations. The content of the file is in JSON format, and the data structure is consistent with the fields of SegmentSet. (The file will not be retained permanently and will be deleted after reaching SegmentSetFileUrlExpireTime.)
+                     * 获取URL of the file containing the list of video segments suspected of involving inappropriate information in Ocr text. The file content is in JSON format, and its data structure is the same as that of the SegmentSet field. (The file is not stored permanently and will be deleted after the time specified by SegmentSetFileUrlExpireTime.)
+                     * @return SegmentSetFileUrl URL of the file containing the list of video segments suspected of involving inappropriate information in Ocr text. The file content is in JSON format, and its data structure is the same as that of the SegmentSet field. (The file is not stored permanently and will be deleted after the time specified by SegmentSetFileUrlExpireTime.)
                      * 
                      */
                     std::string GetSegmentSetFileUrl() const;
 
                     /**
-                     * 设置URL of the segment list file for videos where the Ocr text involves inappropriate information or suspected rule violations. The content of the file is in JSON format, and the data structure is consistent with the fields of SegmentSet. (The file will not be retained permanently and will be deleted after reaching SegmentSetFileUrlExpireTime.)
-                     * @param _segmentSetFileUrl URL of the segment list file for videos where the Ocr text involves inappropriate information or suspected rule violations. The content of the file is in JSON format, and the data structure is consistent with the fields of SegmentSet. (The file will not be retained permanently and will be deleted after reaching SegmentSetFileUrlExpireTime.)
+                     * 设置URL of the file containing the list of video segments suspected of involving inappropriate information in Ocr text. The file content is in JSON format, and its data structure is the same as that of the SegmentSet field. (The file is not stored permanently and will be deleted after the time specified by SegmentSetFileUrlExpireTime.)
+                     * @param _segmentSetFileUrl URL of the file containing the list of video segments suspected of involving inappropriate information in Ocr text. The file content is in JSON format, and its data structure is the same as that of the SegmentSet field. (The file is not stored permanently and will be deleted after the time specified by SegmentSetFileUrlExpireTime.)
                      * 
                      */
                     void SetSegmentSetFileUrl(const std::string& _segmentSetFileUrl);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool SegmentSetFileUrlHasBeenSet() const;
 
                     /**
-                     * 获取Expiration time of the Segment List File URL for video segments with Ocr text involving inappropriate information or suspected rule violations, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-                     * @return SegmentSetFileUrlExpireTime Expiration time of the Segment List File URL for video segments with Ocr text involving inappropriate information or suspected rule violations, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * 获取Expiration time of the URL of the file containing the list of video segments suspected of involving inappropriate information in Ocr text, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * @return SegmentSetFileUrlExpireTime Expiration time of the URL of the file containing the list of video segments suspected of involving inappropriate information in Ocr text, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
                      * 
                      */
                     std::string GetSegmentSetFileUrlExpireTime() const;
 
                     /**
-                     * 设置Expiration time of the Segment List File URL for video segments with Ocr text involving inappropriate information or suspected rule violations, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-                     * @param _segmentSetFileUrlExpireTime Expiration time of the Segment List File URL for video segments with Ocr text involving inappropriate information or suspected rule violations, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * 设置Expiration time of the URL of the file containing the list of video segments suspected of involving inappropriate information in Ocr text, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * @param _segmentSetFileUrlExpireTime Expiration time of the URL of the file containing the list of video segments suspected of involving inappropriate information in Ocr text, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
                      * 
                      */
                     void SetSegmentSetFileUrlExpireTime(const std::string& _segmentSetFileUrlExpireTime);
@@ -171,13 +171,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Ocr text involving inappropriate information and rule violation score. The score ranges from 0 to 100.
+                     * Ocr text contains inappropriate information. Violation score, ranging from 0 to 100.
                      */
                     double m_confidence;
                     bool m_confidenceHasBeenSet;
 
                     /**
-                     * Ocr text involving inappropriate information and violation result recommendations. Value ranges from...to...
+                     * Ocr text contains inappropriate information. Recommended violation handling result. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -186,20 +186,20 @@ namespace TencentCloud
                     bool m_suggestionHasBeenSet;
 
                     /**
-                     * List of video segments whose Ocr text involves inappropriate information or is suspected of rule violations.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
+                     * List of video segments suspected of containing inappropriate information in Ocr text.
+<font color=red>Note</font>: This list displays only the first 100 elements. To get the complete result, obtain it from the file corresponding to SegmentSetFileUrl.
                      */
                     std::vector<MediaContentReviewOcrTextSegmentItem> m_segmentSet;
                     bool m_segmentSetHasBeenSet;
 
                     /**
-                     * URL of the segment list file for videos where the Ocr text involves inappropriate information or suspected rule violations. The content of the file is in JSON format, and the data structure is consistent with the fields of SegmentSet. (The file will not be retained permanently and will be deleted after reaching SegmentSetFileUrlExpireTime.)
+                     * URL of the file containing the list of video segments suspected of involving inappropriate information in Ocr text. The file content is in JSON format, and its data structure is the same as that of the SegmentSet field. (The file is not stored permanently and will be deleted after the time specified by SegmentSetFileUrlExpireTime.)
                      */
                     std::string m_segmentSetFileUrl;
                     bool m_segmentSetFileUrlHasBeenSet;
 
                     /**
-                     * Expiration time of the Segment List File URL for video segments with Ocr text involving inappropriate information or suspected rule violations, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * Expiration time of the URL of the file containing the list of video segments suspected of involving inappropriate information in Ocr text, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
                      */
                     std::string m_segmentSetFileUrlExpireTime;
                     bool m_segmentSetFileUrlExpireTimeHasBeenSet;

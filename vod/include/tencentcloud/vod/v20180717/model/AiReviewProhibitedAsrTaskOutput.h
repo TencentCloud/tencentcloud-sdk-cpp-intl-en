@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Asr text violation score. Value range: 0-100.
-                     * @return Confidence Asr text violation score. Value range: 0-100.
+                     * 获取Score of Asr text involving prohibited information. The score ranges from 0 to 100.
+                     * @return Confidence Score of Asr text involving prohibited information. The score ranges from 0 to 100.
                      * 
                      */
                     double GetConfidence() const;
 
                     /**
-                     * 设置Asr text violation score. Value range: 0-100.
-                     * @param _confidence Asr text violation score. Value range: 0-100.
+                     * 设置Score of Asr text involving prohibited information. The score ranges from 0 to 100.
+                     * @param _confidence Score of Asr text involving prohibited information. The score ranges from 0 to 100.
                      * 
                      */
                     void SetConfidence(const double& _confidence);
@@ -69,11 +69,11 @@ namespace TencentCloud
                     bool ConfidenceHasBeenSet() const;
 
                     /**
-                     * 获取Asr text violation result suggestion. Value range:
+                     * 获取Suggestion for Asr text involving prohibited information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
-                     * @return Suggestion Asr text violation result suggestion. Value range:
+                     * @return Suggestion Suggestion for Asr text involving prohibited information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -82,11 +82,11 @@ namespace TencentCloud
                     std::string GetSuggestion() const;
 
                     /**
-                     * 设置Asr text violation result suggestion. Value range:
+                     * 设置Suggestion for Asr text involving prohibited information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
-                     * @param _suggestion Asr text violation result suggestion. Value range:
+                     * @param _suggestion Suggestion for Asr text involving prohibited information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -102,19 +102,19 @@ namespace TencentCloud
                     bool SuggestionHasBeenSet() const;
 
                     /**
-                     * 获取List of video segments whose Asr text is suspected of prohibition violations.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
-                     * @return SegmentSet List of video segments whose Asr text is suspected of prohibition violations.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
+                     * 获取List of video segments suspected of containing prohibited Asr text.
+<font color=red>Note</font>: This list displays only the first 100 elements at most. To obtain the complete results, get them from the file corresponding to SegmentSetFileUrl.
+                     * @return SegmentSet List of video segments suspected of containing prohibited Asr text.
+<font color=red>Note</font>: This list displays only the first 100 elements at most. To obtain the complete results, get them from the file corresponding to SegmentSetFileUrl.
                      * 
                      */
                     std::vector<MediaContentReviewAsrTextSegmentItem> GetSegmentSet() const;
 
                     /**
-                     * 设置List of video segments whose Asr text is suspected of prohibition violations.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
-                     * @param _segmentSet List of video segments whose Asr text is suspected of prohibition violations.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
+                     * 设置List of video segments suspected of containing prohibited Asr text.
+<font color=red>Note</font>: This list displays only the first 100 elements at most. To obtain the complete results, get them from the file corresponding to SegmentSetFileUrl.
+                     * @param _segmentSet List of video segments suspected of containing prohibited Asr text.
+<font color=red>Note</font>: This list displays only the first 100 elements at most. To obtain the complete results, get them from the file corresponding to SegmentSetFileUrl.
                      * 
                      */
                     void SetSegmentSet(const std::vector<MediaContentReviewAsrTextSegmentItem>& _segmentSet);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool SegmentSetHasBeenSet() const;
 
                     /**
-                     * 获取URL of the video segment list file where the Asr text is suspected of prohibition violations. The content of the file is in JSON, and the data structure is consistent with the SegmentSet fields. (The file is not retained permanently and will be deleted after reaching SegmentSetFileUrlExpireTime.)
-                     * @return SegmentSetFileUrl URL of the video segment list file where the Asr text is suspected of prohibition violations. The content of the file is in JSON, and the data structure is consistent with the SegmentSet fields. (The file is not retained permanently and will be deleted after reaching SegmentSetFileUrlExpireTime.)
+                     * 获取URL of the file containing the list of video segments suspected of having prohibited Asr text. The file content is in JSON format, and its data structure is consistent with the SegmentSet field. (The file is not stored permanently and will be deleted after the SegmentSetFileUrlExpireTime is reached.)
+                     * @return SegmentSetFileUrl URL of the file containing the list of video segments suspected of having prohibited Asr text. The file content is in JSON format, and its data structure is consistent with the SegmentSet field. (The file is not stored permanently and will be deleted after the SegmentSetFileUrlExpireTime is reached.)
                      * 
                      */
                     std::string GetSegmentSetFileUrl() const;
 
                     /**
-                     * 设置URL of the video segment list file where the Asr text is suspected of prohibition violations. The content of the file is in JSON, and the data structure is consistent with the SegmentSet fields. (The file is not retained permanently and will be deleted after reaching SegmentSetFileUrlExpireTime.)
-                     * @param _segmentSetFileUrl URL of the video segment list file where the Asr text is suspected of prohibition violations. The content of the file is in JSON, and the data structure is consistent with the SegmentSet fields. (The file is not retained permanently and will be deleted after reaching SegmentSetFileUrlExpireTime.)
+                     * 设置URL of the file containing the list of video segments suspected of having prohibited Asr text. The file content is in JSON format, and its data structure is consistent with the SegmentSet field. (The file is not stored permanently and will be deleted after the SegmentSetFileUrlExpireTime is reached.)
+                     * @param _segmentSetFileUrl URL of the file containing the list of video segments suspected of having prohibited Asr text. The file content is in JSON format, and its data structure is consistent with the SegmentSet field. (The file is not stored permanently and will be deleted after the SegmentSetFileUrlExpireTime is reached.)
                      * 
                      */
                     void SetSegmentSetFileUrl(const std::string& _segmentSetFileUrl);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool SegmentSetFileUrlHasBeenSet() const;
 
                     /**
-                     * 获取Expiration time of the file URL for the video segment list where the Asr text is suspected of prohibition violations, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-                     * @return SegmentSetFileUrlExpireTime Expiration time of the file URL for the video segment list where the Asr text is suspected of prohibition violations, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * 获取Expiration time of the URL of the file containing the list of video segments suspected of having prohibited Asr text, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * @return SegmentSetFileUrlExpireTime Expiration time of the URL of the file containing the list of video segments suspected of having prohibited Asr text, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
                      * 
                      */
                     std::string GetSegmentSetFileUrlExpireTime() const;
 
                     /**
-                     * 设置Expiration time of the file URL for the video segment list where the Asr text is suspected of prohibition violations, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
-                     * @param _segmentSetFileUrlExpireTime Expiration time of the file URL for the video segment list where the Asr text is suspected of prohibition violations, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * 设置Expiration time of the URL of the file containing the list of video segments suspected of having prohibited Asr text, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * @param _segmentSetFileUrlExpireTime Expiration time of the URL of the file containing the list of video segments suspected of having prohibited Asr text, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
                      * 
                      */
                     void SetSegmentSetFileUrlExpireTime(const std::string& _segmentSetFileUrlExpireTime);
@@ -171,13 +171,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Asr text violation score. Value range: 0-100.
+                     * Score of Asr text involving prohibited information. The score ranges from 0 to 100.
                      */
                     double m_confidence;
                     bool m_confidenceHasBeenSet;
 
                     /**
-                     * Asr text violation result suggestion. Value range:
+                     * Suggestion for Asr text involving prohibited information. Valid values:
 <li>pass.</li>
 <li>review.</li>
 <li>block.</li>
@@ -186,20 +186,20 @@ namespace TencentCloud
                     bool m_suggestionHasBeenSet;
 
                     /**
-                     * List of video segments whose Asr text is suspected of prohibition violations.
-<font color=red>Note</font>: This list can only display up to the first 100 elements. To obtain the complete result, get it from the file corresponding to SegmentSetFileUrl.
+                     * List of video segments suspected of containing prohibited Asr text.
+<font color=red>Note</font>: This list displays only the first 100 elements at most. To obtain the complete results, get them from the file corresponding to SegmentSetFileUrl.
                      */
                     std::vector<MediaContentReviewAsrTextSegmentItem> m_segmentSet;
                     bool m_segmentSetHasBeenSet;
 
                     /**
-                     * URL of the video segment list file where the Asr text is suspected of prohibition violations. The content of the file is in JSON, and the data structure is consistent with the SegmentSet fields. (The file is not retained permanently and will be deleted after reaching SegmentSetFileUrlExpireTime.)
+                     * URL of the file containing the list of video segments suspected of having prohibited Asr text. The file content is in JSON format, and its data structure is consistent with the SegmentSet field. (The file is not stored permanently and will be deleted after the SegmentSetFileUrlExpireTime is reached.)
                      */
                     std::string m_segmentSetFileUrl;
                     bool m_segmentSetFileUrlHasBeenSet;
 
                     /**
-                     * Expiration time of the file URL for the video segment list where the Asr text is suspected of prohibition violations, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
+                     * Expiration time of the URL of the file containing the list of video segments suspected of having prohibited Asr text, in [ISO date format](https://www.tencentcloud.com/document/product/266/11732?from_cn_redirect=1#I).
                      */
                     std::string m_segmentSetFileUrlExpireTime;
                     bool m_segmentSetFileUrlExpireTimeHasBeenSet;

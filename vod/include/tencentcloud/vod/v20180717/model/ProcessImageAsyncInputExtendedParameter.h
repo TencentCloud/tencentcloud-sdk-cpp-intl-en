@@ -24,6 +24,7 @@
 #include <tencentcloud/core/utils/rapidjson/writer.h>
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
+#include <tencentcloud/vod/v20180717/model/ImageMaskInfo.h>
 
 
 namespace TencentCloud
@@ -35,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Additional parameters for image asynchronous processing.
+                * Extended parameters for asynchronous image processing.
                 */
                 class ProcessImageAsyncInputExtendedParameter : public AbstractModel
                 {
@@ -47,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Prompt input to the model.
-                     * @return Prompts Prompt input to the model.
+                     * 获取<p>Prompt for the input model.</p>
+                     * @return Prompts <p>Prompt for the input model.</p>
                      * 
                      */
                     std::vector<std::string> GetPrompts() const;
 
                     /**
-                     * 设置Prompt input to the model.
-                     * @param _prompts Prompt input to the model.
+                     * 设置<p>Prompt for the input model.</p>
+                     * @param _prompts <p>Prompt for the input model.</p>
                      * 
                      */
                     void SetPrompts(const std::vector<std::string>& _prompts);
@@ -67,13 +68,40 @@ namespace TencentCloud
                      */
                     bool PromptsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Erase mask. White areas are erased, and black areas are retained.<br>Valid only in the general object and person erasure template.</p>
+                     * @return MaskInfo <p>Erase mask. White areas are erased, and black areas are retained.<br>Valid only in the general object and person erasure template.</p>
+                     * 
+                     */
+                    ImageMaskInfo GetMaskInfo() const;
+
+                    /**
+                     * 设置<p>Erase mask. White areas are erased, and black areas are retained.<br>Valid only in the general object and person erasure template.</p>
+                     * @param _maskInfo <p>Erase mask. White areas are erased, and black areas are retained.<br>Valid only in the general object and person erasure template.</p>
+                     * 
+                     */
+                    void SetMaskInfo(const ImageMaskInfo& _maskInfo);
+
+                    /**
+                     * 判断参数 MaskInfo 是否已赋值
+                     * @return MaskInfo 是否已赋值
+                     * 
+                     */
+                    bool MaskInfoHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Prompt input to the model.
+                     * <p>Prompt for the input model.</p>
                      */
                     std::vector<std::string> m_prompts;
                     bool m_promptsHasBeenSet;
+
+                    /**
+                     * <p>Erase mask. White areas are erased, and black areas are retained.<br>Valid only in the general object and person erasure template.</p>
+                     */
+                    ImageMaskInfo m_maskInfo;
+                    bool m_maskInfoHasBeenSet;
 
                 };
             }

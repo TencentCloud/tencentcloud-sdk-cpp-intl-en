@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Response to querying the tag list.
+                * Response for querying the tag list.
                 */
                 class ListTagsRsp : public AbstractModel
                 {
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool ItemsHasBeenSet() const;
 
                     /**
-                     * 获取Total number of data entries that meet the query criteria.
-                     * @return TotalCount Total number of data entries that meet the query criteria.
+                     * 获取Total number of entries that meet the query conditions.
+                     * @return TotalCount Total number of entries that meet the query conditions.
                      * 
                      */
                     int64_t GetTotalCount() const;
 
                     /**
-                     * 设置Total number of data entries that meet the query criteria.
-                     * @param _totalCount Total number of data entries that meet the query criteria.
+                     * 设置Total number of entries that meet the query conditions.
+                     * @param _totalCount Total number of entries that meet the query conditions.
                      * 
                      */
                     void SetTotalCount(const int64_t& _totalCount);
@@ -111,15 +111,15 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取Number of data pages in the current request.
-                     * @return PageNumber Number of data pages in the current request.
+                     * 获取Page number of the current request.
+                     * @return PageNumber Page number of the current request.
                      * 
                      */
                     int64_t GetPageNumber() const;
 
                     /**
-                     * 设置Number of data pages in the current request.
-                     * @param _pageNumber Number of data pages in the current request.
+                     * 设置Page number of the current request.
+                     * @param _pageNumber Page number of the current request.
                      * 
                      */
                     void SetPageNumber(const int64_t& _pageNumber);
@@ -132,15 +132,15 @@ namespace TencentCloud
                     bool PageNumberHasBeenSet() const;
 
                     /**
-                     * 获取Number of data entries per page in the current request.
-                     * @return PageSize Number of data entries per page in the current request.
+                     * 获取Number of entries per page in the current request.
+                     * @return PageSize Number of entries per page in the current request.
                      * 
                      */
                     int64_t GetPageSize() const;
 
                     /**
-                     * 设置Number of data entries per page in the current request.
-                     * @param _pageSize Number of data entries per page in the current request.
+                     * 设置Number of entries per page in the current request.
+                     * @param _pageSize Number of entries per page in the current request.
                      * 
                      */
                     void SetPageSize(const int64_t& _pageSize);
@@ -153,15 +153,15 @@ namespace TencentCloud
                     bool PageSizeHasBeenSet() const;
 
                     /**
-                     * 获取Total number of data pages that meet the query criteria.
-                     * @return TotalPageNumber Total number of data pages that meet the query criteria.
+                     * 获取Total number of pages that meet the query conditions.
+                     * @return TotalPageNumber Total number of pages that meet the query conditions.
                      * 
                      */
                     int64_t GetTotalPageNumber() const;
 
                     /**
-                     * 设置Total number of data pages that meet the query criteria.
-                     * @param _totalPageNumber Total number of data pages that meet the query criteria.
+                     * 设置Total number of pages that meet the query conditions.
+                     * @param _totalPageNumber Total number of pages that meet the query conditions.
                      * 
                      */
                     void SetTotalPageNumber(const int64_t& _totalPageNumber);
@@ -188,25 +188,25 @@ namespace TencentCloud
                     bool m_itemsHasBeenSet;
 
                     /**
-                     * Total number of data entries that meet the query criteria.
+                     * Total number of entries that meet the query conditions.
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * Number of data pages in the current request.
+                     * Page number of the current request.
                      */
                     int64_t m_pageNumber;
                     bool m_pageNumberHasBeenSet;
 
                     /**
-                     * Number of data entries per page in the current request.
+                     * Number of entries per page in the current request.
                      */
                     int64_t m_pageSize;
                     bool m_pageSizeHasBeenSet;
 
                     /**
-                     * Total number of data pages that meet the query criteria.
+                     * Total number of pages that meet the query conditions.
                      */
                     int64_t m_totalPageNumber;
                     bool m_totalPageNumberHasBeenSet;

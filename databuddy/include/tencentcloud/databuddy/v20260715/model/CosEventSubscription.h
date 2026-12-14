@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取CKafka instance ID, for example, ckafka-xxxxxxxx (required for subscription)
-                     * @return InstanceId CKafka instance ID, for example, ckafka-xxxxxxxx (required for subscription)
+                     * 获取CKafka instance ID, for example, ckafka-xxxxxxxx (required when subscribing)
+                     * @return InstanceId CKafka instance ID, for example, ckafka-xxxxxxxx (required when subscribing)
                      * 
                      */
                     std::string GetInstanceId() const;
 
                     /**
-                     * 设置CKafka instance ID, for example, ckafka-xxxxxxxx (required for subscription)
-                     * @param _instanceId CKafka instance ID, for example, ckafka-xxxxxxxx (required for subscription)
+                     * 设置CKafka instance ID, for example, ckafka-xxxxxxxx (required when subscribing)
+                     * @param _instanceId CKafka instance ID, for example, ckafka-xxxxxxxx (required when subscribing)
                      * 
                      */
                     void SetInstanceId(const std::string& _instanceId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取CKafka topic name (required for subscription)
-                     * @return TopicName CKafka topic name (required for subscription)
+                     * 获取CKafka topic name (required when subscribing)
+                     * @return TopicName CKafka topic name (required when subscribing)
                      * 
                      */
                     std::string GetTopicName() const;
 
                     /**
-                     * 设置CKafka topic name (required for subscription)
-                     * @param _topicName CKafka topic name (required for subscription)
+                     * 设置CKafka topic name (required when subscribing)
+                     * @param _topicName CKafka topic name (required when subscribing)
                      * 
                      */
                     void SetTopicName(const std::string& _topicName);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool TopicNameHasBeenSet() const;
 
                     /**
-                     * 获取Service role name, for example, COSNotifyRole (required for subscription; the server concatenates the full ARN based on the current tenant)
-                     * @return RoleArn Service role name, for example, COSNotifyRole (required for subscription; the server concatenates the full ARN based on the current tenant)
+                     * 获取Service role name, for example, COSNotifyRole (required when subscribing; the server concatenates the full ARN based on the current tenant)
+                     * @return RoleArn Service role name, for example, COSNotifyRole (required when subscribing; the server concatenates the full ARN based on the current tenant)
                      * 
                      */
                     std::string GetRoleArn() const;
 
                     /**
-                     * 设置Service role name, for example, COSNotifyRole (required for subscription; the server concatenates the full ARN based on the current tenant)
-                     * @param _roleArn Service role name, for example, COSNotifyRole (required for subscription; the server concatenates the full ARN based on the current tenant)
+                     * 设置Service role name, for example, COSNotifyRole (required when subscribing; the server concatenates the full ARN based on the current tenant)
+                     * @param _roleArn Service role name, for example, COSNotifyRole (required when subscribing; the server concatenates the full ARN based on the current tenant)
                      * 
                      */
                     void SetRoleArn(const std::string& _roleArn);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool RoleArnHasBeenSet() const;
 
                     /**
-                     * 获取Region where the COS bucket resides, for example, ap-guangzhou (required for subscription; transitional solution, which may be replaced by automatic server-side resolution and removal in the future)
-                     * @return Region Region where the COS bucket resides, for example, ap-guangzhou (required for subscription; transitional solution, which may be replaced by automatic server-side resolution and removal in the future)
+                     * 获取Region where the COS bucket is located, for example, ap-guangzhou (required when subscribing; transitional solution, may be changed to server-side automatic resolution and removal later)
+                     * @return Region Region where the COS bucket is located, for example, ap-guangzhou (required when subscribing; transitional solution, may be changed to server-side automatic resolution and removal later)
                      * 
                      */
                     std::string GetRegion() const;
 
                     /**
-                     * 设置Region where the COS bucket resides, for example, ap-guangzhou (required for subscription; transitional solution, which may be replaced by automatic server-side resolution and removal in the future)
-                     * @param _region Region where the COS bucket resides, for example, ap-guangzhou (required for subscription; transitional solution, which may be replaced by automatic server-side resolution and removal in the future)
+                     * 设置Region where the COS bucket is located, for example, ap-guangzhou (required when subscribing; transitional solution, may be changed to server-side automatic resolution and removal later)
+                     * @param _region Region where the COS bucket is located, for example, ap-guangzhou (required when subscribing; transitional solution, may be changed to server-side automatic resolution and removal later)
                      * 
                      */
                     void SetRegion(const std::string& _region);
@@ -133,25 +133,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * CKafka instance ID, for example, ckafka-xxxxxxxx (required for subscription)
+                     * CKafka instance ID, for example, ckafka-xxxxxxxx (required when subscribing)
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * CKafka topic name (required for subscription)
+                     * CKafka topic name (required when subscribing)
                      */
                     std::string m_topicName;
                     bool m_topicNameHasBeenSet;
 
                     /**
-                     * Service role name, for example, COSNotifyRole (required for subscription; the server concatenates the full ARN based on the current tenant)
+                     * Service role name, for example, COSNotifyRole (required when subscribing; the server concatenates the full ARN based on the current tenant)
                      */
                     std::string m_roleArn;
                     bool m_roleArnHasBeenSet;
 
                     /**
-                     * Region where the COS bucket resides, for example, ap-guangzhou (required for subscription; transitional solution, which may be replaced by automatic server-side resolution and removal in the future)
+                     * Region where the COS bucket is located, for example, ap-guangzhou (required when subscribing; transitional solution, may be changed to server-side automatic resolution and removal later)
                      */
                     std::string m_region;
                     bool m_regionHasBeenSet;

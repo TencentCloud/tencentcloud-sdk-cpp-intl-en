@@ -47,23 +47,23 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Audio noise reduction control switch. Available values:
-<li>ON: turn on audio noise reduction;</li>
-<li>OFF: disable audio noise reduction.</li>
-                     * @return Switch Audio noise reduction control switch. Available values:
-<li>ON: turn on audio noise reduction;</li>
-<li>OFF: disable audio noise reduction.</li>
+                     * 获取Switch for audio noise reduction control. Valid values:
+<li>ON: Enables audio noise reduction.</li>
+<li>OFF: Disables audio noise reduction.</li>
+                     * @return Switch Switch for audio noise reduction control. Valid values:
+<li>ON: Enables audio noise reduction.</li>
+<li>OFF: Disables audio noise reduction.</li>
                      * 
                      */
                     std::string GetSwitch() const;
 
                     /**
-                     * 设置Audio noise reduction control switch. Available values:
-<li>ON: turn on audio noise reduction;</li>
-<li>OFF: disable audio noise reduction.</li>
-                     * @param _switch Audio noise reduction control switch. Available values:
-<li>ON: turn on audio noise reduction;</li>
-<li>OFF: disable audio noise reduction.</li>
+                     * 设置Switch for audio noise reduction control. Valid values:
+<li>ON: Enables audio noise reduction.</li>
+<li>OFF: Disables audio noise reduction.</li>
+                     * @param _switch Switch for audio noise reduction control. Valid values:
+<li>ON: Enables audio noise reduction.</li>
+<li>OFF: Disables audio noise reduction.</li>
                      * 
                      */
                     void SetSwitch(const std::string& _switch);
@@ -76,22 +76,22 @@ namespace TencentCloud
                     bool SwitchHasBeenSet() const;
 
                     /**
-                     * 获取Audio noise reduction type. It is valid only when the audio noise reduction control switch is ON. Available values:
-<li>normal: Normal audio noise reduction;</li>
+                     * 获取Audio noise reduction type. This parameter is valid only when the audio noise reduction control switch is set to ON. Valid values:
+<li>normal: Normal audio noise reduction.</li>
 Default value: normal.
-                     * @return Type Audio noise reduction type. It is valid only when the audio noise reduction control switch is ON. Available values:
-<li>normal: Normal audio noise reduction;</li>
+                     * @return Type Audio noise reduction type. This parameter is valid only when the audio noise reduction control switch is set to ON. Valid values:
+<li>normal: Normal audio noise reduction.</li>
 Default value: normal.
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置Audio noise reduction type. It is valid only when the audio noise reduction control switch is ON. Available values:
-<li>normal: Normal audio noise reduction;</li>
+                     * 设置Audio noise reduction type. This parameter is valid only when the audio noise reduction control switch is set to ON. Valid values:
+<li>normal: Normal audio noise reduction.</li>
 Default value: normal.
-                     * @param _type Audio noise reduction type. It is valid only when the audio noise reduction control switch is ON. Available values:
-<li>normal: Normal audio noise reduction;</li>
+                     * @param _type Audio noise reduction type. This parameter is valid only when the audio noise reduction control switch is set to ON. Valid values:
+<li>normal: Normal audio noise reduction.</li>
 Default value: normal.
                      * 
                      */
@@ -107,16 +107,16 @@ Default value: normal.
                 private:
 
                     /**
-                     * Audio noise reduction control switch. Available values:
-<li>ON: turn on audio noise reduction;</li>
-<li>OFF: disable audio noise reduction.</li>
+                     * Switch for audio noise reduction control. Valid values:
+<li>ON: Enables audio noise reduction.</li>
+<li>OFF: Disables audio noise reduction.</li>
                      */
                     std::string m_switch;
                     bool m_switchHasBeenSet;
 
                     /**
-                     * Audio noise reduction type. It is valid only when the audio noise reduction control switch is ON. Available values:
-<li>normal: Normal audio noise reduction;</li>
+                     * Audio noise reduction type. This parameter is valid only when the audio noise reduction control switch is set to ON. Valid values:
+<li>normal: Normal audio noise reduction.</li>
 Default value: normal.
                      */
                     std::string m_type;

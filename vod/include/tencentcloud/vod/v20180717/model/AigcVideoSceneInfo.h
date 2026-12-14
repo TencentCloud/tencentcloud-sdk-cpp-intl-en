@@ -25,6 +25,7 @@
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/vod/v20180717/model/ProductShowcaseConfig.h>
+#include <tencentcloud/vod/v20180717/model/CharacterSceneConfig.h>
 
 
 namespace TencentCloud
@@ -48,18 +49,18 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取AI video generation scenario type. Optional values:
+                     * 获取AI video generation scenario type. Valid values:
 - product_showcase: 360-degree product showcase.
-                     * @return Type AI video generation scenario type. Optional values:
+                     * @return Type AI video generation scenario type. Valid values:
 - product_showcase: 360-degree product showcase.
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置AI video generation scenario type. Optional values:
+                     * 设置AI video generation scenario type. Valid values:
 - product_showcase: 360-degree product showcase.
-                     * @param _type AI video generation scenario type. Optional values:
+                     * @param _type AI video generation scenario type. Valid values:
 - product_showcase: 360-degree product showcase.
                      * 
                      */
@@ -73,15 +74,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取Product display parameters
-                     * @return ProductShowcaseConfig Product display parameters
+                     * 获取Product showcase parameters.
+                     * @return ProductShowcaseConfig Product showcase parameters.
                      * 
                      */
                     ProductShowcaseConfig GetProductShowcaseConfig() const;
 
                     /**
-                     * 设置Product display parameters
-                     * @param _productShowcaseConfig Product display parameters
+                     * 设置Product showcase parameters.
+                     * @param _productShowcaseConfig Product showcase parameters.
                      * 
                      */
                     void SetProductShowcaseConfig(const ProductShowcaseConfig& _productShowcaseConfig);
@@ -93,20 +94,47 @@ namespace TencentCloud
                      */
                     bool ProductShowcaseConfigHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Character scenario parameter configuration.</p>
+                     * @return CharacterSceneConfig <p>Character scenario parameter configuration.</p>
+                     * 
+                     */
+                    CharacterSceneConfig GetCharacterSceneConfig() const;
+
+                    /**
+                     * 设置<p>Character scenario parameter configuration.</p>
+                     * @param _characterSceneConfig <p>Character scenario parameter configuration.</p>
+                     * 
+                     */
+                    void SetCharacterSceneConfig(const CharacterSceneConfig& _characterSceneConfig);
+
+                    /**
+                     * 判断参数 CharacterSceneConfig 是否已赋值
+                     * @return CharacterSceneConfig 是否已赋值
+                     * 
+                     */
+                    bool CharacterSceneConfigHasBeenSet() const;
+
                 private:
 
                     /**
-                     * AI video generation scenario type. Optional values:
+                     * AI video generation scenario type. Valid values:
 - product_showcase: 360-degree product showcase.
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * Product display parameters
+                     * Product showcase parameters.
                      */
                     ProductShowcaseConfig m_productShowcaseConfig;
                     bool m_productShowcaseConfigHasBeenSet;
+
+                    /**
+                     * <p>Character scenario parameter configuration.</p>
+                     */
+                    CharacterSceneConfig m_characterSceneConfig;
+                    bool m_characterSceneConfigHasBeenSet;
 
                 };
             }

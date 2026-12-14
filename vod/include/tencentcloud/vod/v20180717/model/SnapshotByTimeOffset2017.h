@@ -47,23 +47,23 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
-                     * @return ErrCode Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
+                     * 获取Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
+                     * @return ErrCode Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
                      * 
                      */
                     int64_t GetErrCode() const;
 
                     /**
-                     * 设置Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
-                     * @param _errCode Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
+                     * 设置Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
+                     * @param _errCode Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
                      * 
                      */
                     void SetErrCode(const int64_t& _errCode);
@@ -76,15 +76,15 @@ namespace TencentCloud
                     bool ErrCodeHasBeenSet() const;
 
                     /**
-                     * 获取Screenshot time, in ms.
-                     * @return TimeOffset Screenshot time, in ms.
+                     * 获取The specific time point of the screenshot, in milliseconds.
+                     * @return TimeOffset The specific time point of the screenshot, in milliseconds.
                      * 
                      */
                     uint64_t GetTimeOffset() const;
 
                     /**
-                     * 设置Screenshot time, in ms.
-                     * @param _timeOffset Screenshot time, in ms.
+                     * 设置The specific time point of the screenshot, in milliseconds.
+                     * @param _timeOffset The specific time point of the screenshot, in milliseconds.
                      * 
                      */
                     void SetTimeOffset(const uint64_t& _timeOffset);
@@ -120,15 +120,15 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Error code.
-<li>0: success;</li>
-<li>Other value: failure.</li>
+                     * Error code
+<li>0: Success;</li>
+<li>Other values: Failure.</li>
                      */
                     int64_t m_errCode;
                     bool m_errCodeHasBeenSet;
 
                     /**
-                     * Screenshot time, in ms.
+                     * The specific time point of the screenshot, in milliseconds.
                      */
                     uint64_t m_timeOffset;
                     bool m_timeOffsetHasBeenSet;

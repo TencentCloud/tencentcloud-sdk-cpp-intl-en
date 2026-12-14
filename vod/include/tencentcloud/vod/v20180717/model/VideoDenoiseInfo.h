@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Video noise reduction control parameters
+                * Video denoising control parameters
                 */
                 class VideoDenoiseInfo : public AbstractModel
                 {
@@ -47,23 +47,23 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Video noise reduction control switch. Available values:
-<li>ON: enable video noise reduction;</li>
-<li>OFF: disable video noise reduction.</li>
-                     * @return Switch Video noise reduction control switch. Available values:
-<li>ON: enable video noise reduction;</li>
-<li>OFF: disable video noise reduction.</li>
+                     * 获取Video denoising control switch. Valid values:
+<li>ON: enable video denoising;</li>
+<li>OFF: disable video denoising.</li>
+                     * @return Switch Video denoising control switch. Valid values:
+<li>ON: enable video denoising;</li>
+<li>OFF: disable video denoising.</li>
                      * 
                      */
                     std::string GetSwitch() const;
 
                     /**
-                     * 设置Video noise reduction control switch. Available values:
-<li>ON: enable video noise reduction;</li>
-<li>OFF: disable video noise reduction.</li>
-                     * @param _switch Video noise reduction control switch. Available values:
-<li>ON: enable video noise reduction;</li>
-<li>OFF: disable video noise reduction.</li>
+                     * 设置Video denoising control switch. Valid values:
+<li>ON: enable video denoising;</li>
+<li>OFF: disable video denoising.</li>
+                     * @param _switch Video denoising control switch. Valid values:
+<li>ON: enable video denoising;</li>
+<li>OFF: disable video denoising.</li>
                      * 
                      */
                     void SetSwitch(const std::string& _switch);
@@ -76,26 +76,26 @@ namespace TencentCloud
                     bool SwitchHasBeenSet() const;
 
                     /**
-                     * 获取Video noise reduction type. Valid only when the video noise reduction control switch is ON. Available values:
-<li>weak: light video noise reduction;</li>
-<li>strong: strong video noise reduction.</li>
+                     * 获取Video denoising type. This parameter is valid only when the video denoising control switch is set to ON. Valid values:
+<li>weak: light video denoising;</li>
+<li>strong: strong video denoising.</li>
 Default value: weak.
-                     * @return Type Video noise reduction type. Valid only when the video noise reduction control switch is ON. Available values:
-<li>weak: light video noise reduction;</li>
-<li>strong: strong video noise reduction.</li>
+                     * @return Type Video denoising type. This parameter is valid only when the video denoising control switch is set to ON. Valid values:
+<li>weak: light video denoising;</li>
+<li>strong: strong video denoising.</li>
 Default value: weak.
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置Video noise reduction type. Valid only when the video noise reduction control switch is ON. Available values:
-<li>weak: light video noise reduction;</li>
-<li>strong: strong video noise reduction.</li>
+                     * 设置Video denoising type. This parameter is valid only when the video denoising control switch is set to ON. Valid values:
+<li>weak: light video denoising;</li>
+<li>strong: strong video denoising.</li>
 Default value: weak.
-                     * @param _type Video noise reduction type. Valid only when the video noise reduction control switch is ON. Available values:
-<li>weak: light video noise reduction;</li>
-<li>strong: strong video noise reduction.</li>
+                     * @param _type Video denoising type. This parameter is valid only when the video denoising control switch is set to ON. Valid values:
+<li>weak: light video denoising;</li>
+<li>strong: strong video denoising.</li>
 Default value: weak.
                      * 
                      */
@@ -111,17 +111,17 @@ Default value: weak.
                 private:
 
                     /**
-                     * Video noise reduction control switch. Available values:
-<li>ON: enable video noise reduction;</li>
-<li>OFF: disable video noise reduction.</li>
+                     * Video denoising control switch. Valid values:
+<li>ON: enable video denoising;</li>
+<li>OFF: disable video denoising.</li>
                      */
                     std::string m_switch;
                     bool m_switchHasBeenSet;
 
                     /**
-                     * Video noise reduction type. Valid only when the video noise reduction control switch is ON. Available values:
-<li>weak: light video noise reduction;</li>
-<li>strong: strong video noise reduction.</li>
+                     * Video denoising type. This parameter is valid only when the video denoising control switch is set to ON. Valid values:
+<li>weak: light video denoising;</li>
+<li>strong: strong video denoising.</li>
 Default value: weak.
                      */
                     std::string m_type;

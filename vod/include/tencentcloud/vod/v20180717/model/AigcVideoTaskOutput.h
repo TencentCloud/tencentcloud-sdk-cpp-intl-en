@@ -37,7 +37,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Output information of the AIGC video task.
+                * Output information of the AIGC video generation task.
                 */
                 class AigcVideoTaskOutput : public AbstractModel
                 {
@@ -70,15 +70,15 @@ namespace TencentCloud
                     bool FileInfosHasBeenSet() const;
 
                     /**
-                     * 获取<p>Task ID of the task whose task type is Procedure. If a task flow template (Procedure) is specified when initiating an <a href="https://www.tencentcloud.com/document/product/266/126239?from_cn_redirect=1">AIGC video generation task</a>, the task is initiated when the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.</p>
-                     * @return ProcedureTaskIds <p>Task ID of the task whose task type is Procedure. If a task flow template (Procedure) is specified when initiating an <a href="https://www.tencentcloud.com/document/product/266/126239?from_cn_redirect=1">AIGC video generation task</a>, the task is initiated when the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.</p>
+                     * 获取<p>Task ID of the task whose type is Procedure. This task is initiated if a task flow template (Procedure) is specified when initiating <a href="https://www.tencentcloud.com/document/product/266/126239?from_cn_redirect=1">Create AIGC Video Generation Task</a>, and the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.</p>
+                     * @return ProcedureTaskIds <p>Task ID of the task whose type is Procedure. This task is initiated if a task flow template (Procedure) is specified when initiating <a href="https://www.tencentcloud.com/document/product/266/126239?from_cn_redirect=1">Create AIGC Video Generation Task</a>, and the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.</p>
                      * 
                      */
                     std::vector<std::string> GetProcedureTaskIds() const;
 
                     /**
-                     * 设置<p>Task ID of the task whose task type is Procedure. If a task flow template (Procedure) is specified when initiating an <a href="https://www.tencentcloud.com/document/product/266/126239?from_cn_redirect=1">AIGC video generation task</a>, the task is initiated when the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.</p>
-                     * @param _procedureTaskIds <p>Task ID of the task whose task type is Procedure. If a task flow template (Procedure) is specified when initiating an <a href="https://www.tencentcloud.com/document/product/266/126239?from_cn_redirect=1">AIGC video generation task</a>, the task is initiated when the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.</p>
+                     * 设置<p>Task ID of the task whose type is Procedure. This task is initiated if a task flow template (Procedure) is specified when initiating <a href="https://www.tencentcloud.com/document/product/266/126239?from_cn_redirect=1">Create AIGC Video Generation Task</a>, and the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.</p>
+                     * @param _procedureTaskIds <p>Task ID of the task whose type is Procedure. This task is initiated if a task flow template (Procedure) is specified when initiating <a href="https://www.tencentcloud.com/document/product/266/126239?from_cn_redirect=1">Create AIGC Video Generation Task</a>, and the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.</p>
                      * 
                      */
                     void SetProcedureTaskIds(const std::vector<std::string>& _procedureTaskIds);
@@ -91,15 +91,15 @@ namespace TencentCloud
                     bool ProcedureTaskIdsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Input video duration.</p>
-                     * @return TotalInputVideoDuration <p>Input video duration.</p>
+                     * 获取<p>Duration of the input video, in seconds.</p>
+                     * @return TotalInputVideoDuration <p>Duration of the input video, in seconds.</p>
                      * 
                      */
                     uint64_t GetTotalInputVideoDuration() const;
 
                     /**
-                     * 设置<p>Input video duration.</p>
-                     * @param _totalInputVideoDuration <p>Input video duration.</p>
+                     * 设置<p>Duration of the input video, in seconds.</p>
+                     * @param _totalInputVideoDuration <p>Duration of the input video, in seconds.</p>
                      * 
                      */
                     void SetTotalInputVideoDuration(const uint64_t& _totalInputVideoDuration);
@@ -112,15 +112,15 @@ namespace TencentCloud
                     bool TotalInputVideoDurationHasBeenSet() const;
 
                     /**
-                     * 获取<p>Usage information of AIGC video tasks.</p>
-                     * @return Usage <p>Usage information of AIGC video tasks.</p>
+                     * 获取<p>Usage information of the AIGC video generation task.</p>
+                     * @return Usage <p>Usage information of the AIGC video generation task.</p>
                      * 
                      */
                     AigcVideoTaskUsage GetUsage() const;
 
                     /**
-                     * 设置<p>Usage information of AIGC video tasks.</p>
-                     * @param _usage <p>Usage information of AIGC video tasks.</p>
+                     * 设置<p>Usage information of the AIGC video generation task.</p>
+                     * @param _usage <p>Usage information of the AIGC video generation task.</p>
                      * 
                      */
                     void SetUsage(const AigcVideoTaskUsage& _usage);
@@ -141,19 +141,19 @@ namespace TencentCloud
                     bool m_fileInfosHasBeenSet;
 
                     /**
-                     * <p>Task ID of the task whose task type is Procedure. If a task flow template (Procedure) is specified when initiating an <a href="https://www.tencentcloud.com/document/product/266/126239?from_cn_redirect=1">AIGC video generation task</a>, the task is initiated when the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.</p>
+                     * <p>Task ID of the task whose type is Procedure. This task is initiated if a task flow template (Procedure) is specified when initiating <a href="https://www.tencentcloud.com/document/product/266/126239?from_cn_redirect=1">Create AIGC Video Generation Task</a>, and the task flow template specifies one or more of MediaProcessTask, AiAnalysisTask, and AiRecognitionTask.</p>
                      */
                     std::vector<std::string> m_procedureTaskIds;
                     bool m_procedureTaskIdsHasBeenSet;
 
                     /**
-                     * <p>Input video duration.</p>
+                     * <p>Duration of the input video, in seconds.</p>
                      */
                     uint64_t m_totalInputVideoDuration;
                     bool m_totalInputVideoDurationHasBeenSet;
 
                     /**
-                     * <p>Usage information of AIGC video tasks.</p>
+                     * <p>Usage information of the AIGC video generation task.</p>
                      */
                     AigcVideoTaskUsage m_usage;
                     bool m_usageHasBeenSet;

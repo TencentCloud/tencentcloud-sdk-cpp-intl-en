@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Image async processing template ID.
-                     * @return Definition Image async processing template ID.
+                     * 获取<p>ID of the asynchronous image processing template.</p>
+                     * @return Definition <p>ID of the asynchronous image processing template.</p>
                      * 
                      */
                     int64_t GetDefinition() const;
 
                     /**
-                     * 设置Image async processing template ID.
-                     * @param _definition Image async processing template ID.
+                     * 设置<p>ID of the asynchronous image processing template.</p>
+                     * @param _definition <p>ID of the asynchronous image processing template.</p>
                      * 
                      */
                     void SetDefinition(const int64_t& _definition);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool DefinitionHasBeenSet() const;
 
                     /**
-                     * 获取Extended parameters for asynchronous image processing.
-                     * @return ExtendedParameter Extended parameters for asynchronous image processing.
+                     * 获取<p>Extended parameters for asynchronous image processing.</p>
+                     * @return ExtendedParameter <p>Extended parameters for asynchronous image processing.</p>
                      * 
                      */
                     ProcessImageAsyncInputExtendedParameter GetExtendedParameter() const;
 
                     /**
-                     * 设置Extended parameters for asynchronous image processing.
-                     * @param _extendedParameter Extended parameters for asynchronous image processing.
+                     * 设置<p>Extended parameters for asynchronous image processing.</p>
+                     * @param _extendedParameter <p>Extended parameters for asynchronous image processing.</p>
                      * 
                      */
                     void SetExtendedParameter(const ProcessImageAsyncInputExtendedParameter& _extendedParameter);
@@ -92,13 +92,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Image async processing template ID.
+                     * <p>ID of the asynchronous image processing template.</p>
                      */
                     int64_t m_definition;
                     bool m_definitionHasBeenSet;
 
                     /**
-                     * Extended parameters for asynchronous image processing.
+                     * <p>Extended parameters for asynchronous image processing.</p>
                      */
                     ProcessImageAsyncInputExtendedParameter m_extendedParameter;
                     bool m_extendedParameterHasBeenSet;

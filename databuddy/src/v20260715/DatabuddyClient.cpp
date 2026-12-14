@@ -540,6 +540,56 @@ DatabuddyClient::CreateFolderOutcomeCallable DatabuddyClient::CreateFolderCallab
     return prom->get_future();
 }
 
+DatabuddyClient::CreateLocationOutcome DatabuddyClient::CreateLocation(const CreateLocationRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLocation");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLocationResponse rsp = CreateLocationResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLocationOutcome(rsp);
+        else
+            return CreateLocationOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLocationOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::CreateLocationAsync(const CreateLocationRequest& request, const CreateLocationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLocationRequest&;
+    using Resp = CreateLocationResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLocation", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::CreateLocationOutcomeCallable DatabuddyClient::CreateLocationCallable(const CreateLocationRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLocationOutcome>>();
+    CreateLocationAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const CreateLocationRequest&,
+        CreateLocationOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 DatabuddyClient::CreateModelOutcome DatabuddyClient::CreateModel(const CreateModelRequest &request)
 {
     auto outcome = MakeRequest(request, "CreateModel");
@@ -3190,6 +3240,56 @@ DatabuddyClient::KillWorkflowRunOutcomeCallable DatabuddyClient::KillWorkflowRun
     return prom->get_future();
 }
 
+DatabuddyClient::ListAnalysisSpacesOutcome DatabuddyClient::ListAnalysisSpaces(const ListAnalysisSpacesRequest &request)
+{
+    auto outcome = MakeRequest(request, "ListAnalysisSpaces");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ListAnalysisSpacesResponse rsp = ListAnalysisSpacesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ListAnalysisSpacesOutcome(rsp);
+        else
+            return ListAnalysisSpacesOutcome(o.GetError());
+    }
+    else
+    {
+        return ListAnalysisSpacesOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::ListAnalysisSpacesAsync(const ListAnalysisSpacesRequest& request, const ListAnalysisSpacesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ListAnalysisSpacesRequest&;
+    using Resp = ListAnalysisSpacesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ListAnalysisSpaces", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::ListAnalysisSpacesOutcomeCallable DatabuddyClient::ListAnalysisSpacesCallable(const ListAnalysisSpacesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ListAnalysisSpacesOutcome>>();
+    ListAnalysisSpacesAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const ListAnalysisSpacesRequest&,
+        ListAnalysisSpacesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 DatabuddyClient::ListCatalogNamesOutcome DatabuddyClient::ListCatalogNames(const ListCatalogNamesRequest &request)
 {
     auto outcome = MakeRequest(request, "ListCatalogNames");
@@ -5832,6 +5932,56 @@ DatabuddyClient::UpdateFolderOutcomeCallable DatabuddyClient::UpdateFolderCallab
         const DatabuddyClient*,
         const UpdateFolderRequest&,
         UpdateFolderOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+DatabuddyClient::UpdateLocationOutcome DatabuddyClient::UpdateLocation(const UpdateLocationRequest &request)
+{
+    auto outcome = MakeRequest(request, "UpdateLocation");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        UpdateLocationResponse rsp = UpdateLocationResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return UpdateLocationOutcome(rsp);
+        else
+            return UpdateLocationOutcome(o.GetError());
+    }
+    else
+    {
+        return UpdateLocationOutcome(outcome.GetError());
+    }
+}
+
+void DatabuddyClient::UpdateLocationAsync(const UpdateLocationRequest& request, const UpdateLocationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const UpdateLocationRequest&;
+    using Resp = UpdateLocationResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "UpdateLocation", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+DatabuddyClient::UpdateLocationOutcomeCallable DatabuddyClient::UpdateLocationCallable(const UpdateLocationRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<UpdateLocationOutcome>>();
+    UpdateLocationAsync(
+    request,
+    [prom](
+        const DatabuddyClient*,
+        const UpdateLocationRequest&,
+        UpdateLocationOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

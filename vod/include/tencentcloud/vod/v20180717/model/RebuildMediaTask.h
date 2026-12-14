@@ -38,7 +38,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Audio and video quality regeneration task
+                * Audio/video quality remastering task
                 */
                 class RebuildMediaTask : public AbstractModel
                 {
@@ -72,10 +72,10 @@ namespace TencentCloud
 
                     /**
                      * 获取Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li>
                      * @return Status Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li>
                      * 
                      */
@@ -83,10 +83,10 @@ namespace TencentCloud
 
                     /**
                      * 设置Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li>
                      * @param _status Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li>
                      * 
                      */
@@ -100,27 +100,27 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取Error code. 0 indicates success, and additional values indicate failure:
-<li>40000: Invalid input parameter. Check the input parameter;</li>
-<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
-<li>70000: internal service error. Retry is recommended.</li>
-                     * @return ErrCode Error code. 0 indicates success, and additional values indicate failure:
-<li>40000: Invalid input parameter. Check the input parameter;</li>
-<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
-<li>70000: internal service error. Retry is recommended.</li>
+                     * 获取Error code. 0 indicates success, and other values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter.</li>
+<li>60000: Source file error (for example, video data is corrupted). Check whether the source file is normal.</li>
+<li>70000: Internal service error. Retry is recommended.</li>
+                     * @return ErrCode Error code. 0 indicates success, and other values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter.</li>
+<li>60000: Source file error (for example, video data is corrupted). Check whether the source file is normal.</li>
+<li>70000: Internal service error. Retry is recommended.</li>
                      * 
                      */
                     int64_t GetErrCode() const;
 
                     /**
-                     * 设置Error code. 0 indicates success, and additional values indicate failure:
-<li>40000: Invalid input parameter. Check the input parameter;</li>
-<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
-<li>70000: internal service error. Retry is recommended.</li>
-                     * @param _errCode Error code. 0 indicates success, and additional values indicate failure:
-<li>40000: Invalid input parameter. Check the input parameter;</li>
-<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
-<li>70000: internal service error. Retry is recommended.</li>
+                     * 设置Error code. 0 indicates success, and other values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter.</li>
+<li>60000: Source file error (for example, video data is corrupted). Check whether the source file is normal.</li>
+<li>70000: Internal service error. Retry is recommended.</li>
+                     * @param _errCode Error code. 0 indicates success, and other values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter.</li>
+<li>60000: Source file error (for example, video data is corrupted). Check whether the source file is normal.</li>
+<li>70000: Internal service error. Retry is recommended.</li>
                      * 
                      */
                     void SetErrCode(const int64_t& _errCode);
@@ -154,15 +154,15 @@ namespace TencentCloud
                     bool MessageHasBeenSet() const;
 
                     /**
-                     * 获取Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
-                     * @return ErrCodeExt Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+                     * 获取Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+                     * @return ErrCodeExt Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
                      * 
                      */
                     std::string GetErrCodeExt() const;
 
                     /**
-                     * 设置Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
-                     * @param _errCodeExt Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+                     * 设置Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+                     * @param _errCodeExt Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
                      * 
                      */
                     void SetErrCodeExt(const std::string& _errCodeExt);
@@ -175,15 +175,15 @@ namespace TencentCloud
                     bool ErrCodeExtHasBeenSet() const;
 
                     /**
-                     * 获取Progress of the audio and video quality regeneration task, in the range of [0,100].
-                     * @return Progress Progress of the audio and video quality regeneration task, in the range of [0,100].
+                     * 获取Progress of the audio/video remastering task. Value range: [0-100].
+                     * @return Progress Progress of the audio/video remastering task. Value range: [0-100].
                      * 
                      */
                     int64_t GetProgress() const;
 
                     /**
-                     * 设置Progress of the audio and video quality regeneration task, in the range of [0,100].
-                     * @param _progress Progress of the audio and video quality regeneration task, in the range of [0,100].
+                     * 设置Progress of the audio/video remastering task. Value range: [0-100].
+                     * @param _progress Progress of the audio/video remastering task. Value range: [0-100].
                      * 
                      */
                     void SetProgress(const int64_t& _progress);
@@ -196,15 +196,15 @@ namespace TencentCloud
                     bool ProgressHasBeenSet() const;
 
                     /**
-                     * 获取Input of the audio and video quality regeneration task.
-                     * @return Input Input of the audio and video quality regeneration task.
+                     * 获取Input of the audio/video remastering task.
+                     * @return Input Input of the audio/video remastering task.
                      * 
                      */
                     RebuildMediaTaskInput GetInput() const;
 
                     /**
-                     * 设置Input of the audio and video quality regeneration task.
-                     * @param _input Input of the audio and video quality regeneration task.
+                     * 设置Input of the audio/video remastering task.
+                     * @param _input Input of the audio/video remastering task.
                      * 
                      */
                     void SetInput(const RebuildMediaTaskInput& _input);
@@ -217,15 +217,15 @@ namespace TencentCloud
                     bool InputHasBeenSet() const;
 
                     /**
-                     * 获取Output of the audio and video quality regeneration task.
-                     * @return Output Output of the audio and video quality regeneration task.
+                     * 获取Output of the audio/video remastering task.
+                     * @return Output Output of the audio/video remastering task.
                      * 
                      */
                     RebuildMediaTaskOutput GetOutput() const;
 
                     /**
-                     * 设置Output of the audio and video quality regeneration task.
-                     * @param _output Output of the audio and video quality regeneration task.
+                     * 设置Output of the audio/video remastering task.
+                     * @param _output Output of the audio/video remastering task.
                      * 
                      */
                     void SetOutput(const RebuildMediaTaskOutput& _output);
@@ -238,15 +238,15 @@ namespace TencentCloud
                     bool OutputHasBeenSet() const;
 
                     /**
-                     * 获取Meta-information of the output video after audio and video quality revival.
-                     * @return MetaData Meta-information of the output video after audio and video quality revival.
+                     * 获取Metadata of the output video of audio/video remastering.
+                     * @return MetaData Metadata of the output video of audio/video remastering.
                      * 
                      */
                     MediaMetaData GetMetaData() const;
 
                     /**
-                     * 设置Meta-information of the output video after audio and video quality revival.
-                     * @param _metaData Meta-information of the output video after audio and video quality revival.
+                     * 设置Metadata of the output video of audio/video remastering.
+                     * @param _metaData Metadata of the output video of audio/video remastering.
                      * 
                      */
                     void SetMetaData(const MediaMetaData& _metaData);
@@ -259,15 +259,15 @@ namespace TencentCloud
                     bool MetaDataHasBeenSet() const;
 
                     /**
-                     * 获取An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
-                     * @return SessionId An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+                     * 获取Deduplication identifier. If a request with the same identifier was made within the last 7 days, the current request will return an error. The maximum length is 50 characters. An empty string or no value indicates that deduplication is not performed.
+                     * @return SessionId Deduplication identifier. If a request with the same identifier was made within the last 7 days, the current request will return an error. The maximum length is 50 characters. An empty string or no value indicates that deduplication is not performed.
                      * 
                      */
                     std::string GetSessionId() const;
 
                     /**
-                     * 设置An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
-                     * @param _sessionId An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+                     * 设置Deduplication identifier. If a request with the same identifier was made within the last 7 days, the current request will return an error. The maximum length is 50 characters. An empty string or no value indicates that deduplication is not performed.
+                     * @param _sessionId Deduplication identifier. If a request with the same identifier was made within the last 7 days, the current request will return an error. The maximum length is 50 characters. An empty string or no value indicates that deduplication is not performed.
                      * 
                      */
                     void SetSessionId(const std::string& _sessionId);
@@ -310,17 +310,17 @@ namespace TencentCloud
 
                     /**
                      * Task flow status. Valid values:
-<li>PROCESSING: Processing;</li>
+<li>PROCESSING: processing</li>
 <li>FINISH: completed</li>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * Error code. 0 indicates success, and additional values indicate failure:
-<li>40000: Invalid input parameter. Check the input parameter;</li>
-<li>60000: Source file error (for example, video data damage). Confirm whether the source file is normal;</li>
-<li>70000: internal service error. Retry is recommended.</li>
+                     * Error code. 0 indicates success, and other values indicate failure:
+<li>40000: Invalid input parameter. Check the input parameter.</li>
+<li>60000: Source file error (for example, video data is corrupted). Check whether the source file is normal.</li>
+<li>70000: Internal service error. Retry is recommended.</li>
                      */
                     int64_t m_errCode;
                     bool m_errCodeHasBeenSet;
@@ -332,37 +332,37 @@ namespace TencentCloud
                     bool m_messageHasBeenSet;
 
                     /**
-                     * Error code. An empty string indicates success, and other values indicate failure. For values, see [Video Processing Error Codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
+                     * Error code. An empty string indicates success, and other values indicate failure. For valid values, see [Video processing error codes](https://www.tencentcloud.com/document/product/266/50368?from_cn_redirect=1#.E8.A7.86.E9.A2.91.E5.A4.84.E7.90.86.E7.B1.BB.E9.94.99.E8.AF.AF.E7.A0.81).
                      */
                     std::string m_errCodeExt;
                     bool m_errCodeExtHasBeenSet;
 
                     /**
-                     * Progress of the audio and video quality regeneration task, in the range of [0,100].
+                     * Progress of the audio/video remastering task. Value range: [0-100].
                      */
                     int64_t m_progress;
                     bool m_progressHasBeenSet;
 
                     /**
-                     * Input of the audio and video quality regeneration task.
+                     * Input of the audio/video remastering task.
                      */
                     RebuildMediaTaskInput m_input;
                     bool m_inputHasBeenSet;
 
                     /**
-                     * Output of the audio and video quality regeneration task.
+                     * Output of the audio/video remastering task.
                      */
                     RebuildMediaTaskOutput m_output;
                     bool m_outputHasBeenSet;
 
                     /**
-                     * Meta-information of the output video after audio and video quality revival.
+                     * Metadata of the output video of audio/video remastering.
                      */
                     MediaMetaData m_metaData;
                     bool m_metaDataHasBeenSet;
 
                     /**
-                     * An identifier for deduplication. If there has been a request with the same identifier within the past seven days, an error will be returned for the current request. The maximum length is 50 characters. Leaving it blank or using a null string indicates no deduplication is required.
+                     * Deduplication identifier. If a request with the same identifier was made within the last 7 days, the current request will return an error. The maximum length is 50 characters. An empty string or no value indicates that deduplication is not performed.
                      */
                     std::string m_sessionId;
                     bool m_sessionIdHasBeenSet;

@@ -50,38 +50,38 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Media file source category:
-<li>Record: comes from recording, for example, live recording and live streaming time shift recording.</li>
-<li>Upload: comes from upload, such as pull upload, server-side upload, and client UGC upload.</li>
-<li>VideoProcessing: comes from video processing, such as video splicing and video editing.</li>
-<li>TrtcRecord: comes from TRTC simultaneous recording.</li>
-<li>WebPageRecord: comes from panoramic recording.</li>
+                     * 获取Source type of the media file:
+<li>Record: From recording, such as live recording and live time-shift recording.</li>
+<li>Upload: From upload, such as pull-based upload, server-side upload, and client UGC upload.</li>
+<li>VideoProcessing: From video processing, such as video concatenation and video clipping.</li>
+<li>TrtcRecord: From TRTC companion recording.</li>
+<li>WebPageRecord: From panoramic recording.</li>
 <li>Unknown: Unknown source.</li>
-                     * @return SourceType Media file source category:
-<li>Record: comes from recording, for example, live recording and live streaming time shift recording.</li>
-<li>Upload: comes from upload, such as pull upload, server-side upload, and client UGC upload.</li>
-<li>VideoProcessing: comes from video processing, such as video splicing and video editing.</li>
-<li>TrtcRecord: comes from TRTC simultaneous recording.</li>
-<li>WebPageRecord: comes from panoramic recording.</li>
+                     * @return SourceType Source type of the media file:
+<li>Record: From recording, such as live recording and live time-shift recording.</li>
+<li>Upload: From upload, such as pull-based upload, server-side upload, and client UGC upload.</li>
+<li>VideoProcessing: From video processing, such as video concatenation and video clipping.</li>
+<li>TrtcRecord: From TRTC companion recording.</li>
+<li>WebPageRecord: From panoramic recording.</li>
 <li>Unknown: Unknown source.</li>
                      * 
                      */
                     std::string GetSourceType() const;
 
                     /**
-                     * 设置Media file source category:
-<li>Record: comes from recording, for example, live recording and live streaming time shift recording.</li>
-<li>Upload: comes from upload, such as pull upload, server-side upload, and client UGC upload.</li>
-<li>VideoProcessing: comes from video processing, such as video splicing and video editing.</li>
-<li>TrtcRecord: comes from TRTC simultaneous recording.</li>
-<li>WebPageRecord: comes from panoramic recording.</li>
+                     * 设置Source type of the media file:
+<li>Record: From recording, such as live recording and live time-shift recording.</li>
+<li>Upload: From upload, such as pull-based upload, server-side upload, and client UGC upload.</li>
+<li>VideoProcessing: From video processing, such as video concatenation and video clipping.</li>
+<li>TrtcRecord: From TRTC companion recording.</li>
+<li>WebPageRecord: From panoramic recording.</li>
 <li>Unknown: Unknown source.</li>
-                     * @param _sourceType Media file source category:
-<li>Record: comes from recording, for example, live recording and live streaming time shift recording.</li>
-<li>Upload: comes from upload, such as pull upload, server-side upload, and client UGC upload.</li>
-<li>VideoProcessing: comes from video processing, such as video splicing and video editing.</li>
-<li>TrtcRecord: comes from TRTC simultaneous recording.</li>
-<li>WebPageRecord: comes from panoramic recording.</li>
+                     * @param _sourceType Source type of the media file:
+<li>Record: From recording, such as live recording and live time-shift recording.</li>
+<li>Upload: From upload, such as pull-based upload, server-side upload, and client UGC upload.</li>
+<li>VideoProcessing: From video processing, such as video concatenation and video clipping.</li>
+<li>TrtcRecord: From TRTC companion recording.</li>
+<li>WebPageRecord: From panoramic recording.</li>
 <li>Unknown: Unknown source.</li>
                      * 
                      */
@@ -95,15 +95,15 @@ namespace TencentCloud
                     bool SourceTypeHasBeenSet() const;
 
                     /**
-                     * 获取Field passed through when the user creates a file.
-                     * @return SourceContext Field passed through when the user creates a file.
+                     * 获取Field passed through when the user creates the file.
+                     * @return SourceContext Field passed through when the user creates the file.
                      * 
                      */
                     std::string GetSourceContext() const;
 
                     /**
-                     * 设置Field passed through when the user creates a file.
-                     * @param _sourceContext Field passed through when the user creates a file.
+                     * 设置Field passed through when the user creates the file.
+                     * @param _sourceContext Field passed through when the user creates the file.
                      * 
                      */
                     void SetSourceContext(const std::string& _sourceContext);
@@ -116,15 +116,15 @@ namespace TencentCloud
                     bool SourceContextHasBeenSet() const;
 
                     /**
-                     * 获取Live recording information is valid when the file source is Record.
-                     * @return LiveRecordInfo Live recording information is valid when the file source is Record.
+                     * 获取Live recording information. This parameter is valid only when the file source is Record.
+                     * @return LiveRecordInfo Live recording information. This parameter is valid only when the file source is Record.
                      * 
                      */
                     LiveRecordInfo GetLiveRecordInfo() const;
 
                     /**
-                     * 设置Live recording information is valid when the file source is Record.
-                     * @param _liveRecordInfo Live recording information is valid when the file source is Record.
+                     * 设置Live recording information. This parameter is valid only when the file source is Record.
+                     * @param _liveRecordInfo Live recording information. This parameter is valid only when the file source is Record.
                      * 
                      */
                     void SetLiveRecordInfo(const LiveRecordInfo& _liveRecordInfo);
@@ -137,15 +137,15 @@ namespace TencentCloud
                     bool LiveRecordInfoHasBeenSet() const;
 
                     /**
-                     * 获取TRTC Companion Recording Information. Valid when the file source is TrtcRecord.
-                     * @return TrtcRecordInfo TRTC Companion Recording Information. Valid when the file source is TrtcRecord.
+                     * 获取TRTC companion recording information. This parameter is valid only when the file source is TrtcRecord.
+                     * @return TrtcRecordInfo TRTC companion recording information. This parameter is valid only when the file source is TrtcRecord.
                      * 
                      */
                     TrtcRecordInfo GetTrtcRecordInfo() const;
 
                     /**
-                     * 设置TRTC Companion Recording Information. Valid when the file source is TrtcRecord.
-                     * @param _trtcRecordInfo TRTC Companion Recording Information. Valid when the file source is TrtcRecord.
+                     * 设置TRTC companion recording information. This parameter is valid only when the file source is TrtcRecord.
+                     * @param _trtcRecordInfo TRTC companion recording information. This parameter is valid only when the file source is TrtcRecord.
                      * 
                      */
                     void SetTrtcRecordInfo(const TrtcRecordInfo& _trtcRecordInfo);
@@ -158,15 +158,15 @@ namespace TencentCloud
                     bool TrtcRecordInfoHasBeenSet() const;
 
                     /**
-                     * 获取Panoramic recording information. Valid when the file source is WebPageRecord.
-                     * @return WebPageRecordInfo Panoramic recording information. Valid when the file source is WebPageRecord.
+                     * 获取Panoramic recording information. This parameter is valid only when the file source is WebPageRecord.
+                     * @return WebPageRecordInfo Panoramic recording information. This parameter is valid only when the file source is WebPageRecord.
                      * 
                      */
                     WebPageRecordInfo GetWebPageRecordInfo() const;
 
                     /**
-                     * 设置Panoramic recording information. Valid when the file source is WebPageRecord.
-                     * @param _webPageRecordInfo Panoramic recording information. Valid when the file source is WebPageRecord.
+                     * 设置Panoramic recording information. This parameter is valid only when the file source is WebPageRecord.
+                     * @param _webPageRecordInfo Panoramic recording information. This parameter is valid only when the file source is WebPageRecord.
                      * 
                      */
                     void SetWebPageRecordInfo(const WebPageRecordInfo& _webPageRecordInfo);
@@ -181,37 +181,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Media file source category:
-<li>Record: comes from recording, for example, live recording and live streaming time shift recording.</li>
-<li>Upload: comes from upload, such as pull upload, server-side upload, and client UGC upload.</li>
-<li>VideoProcessing: comes from video processing, such as video splicing and video editing.</li>
-<li>TrtcRecord: comes from TRTC simultaneous recording.</li>
-<li>WebPageRecord: comes from panoramic recording.</li>
+                     * Source type of the media file:
+<li>Record: From recording, such as live recording and live time-shift recording.</li>
+<li>Upload: From upload, such as pull-based upload, server-side upload, and client UGC upload.</li>
+<li>VideoProcessing: From video processing, such as video concatenation and video clipping.</li>
+<li>TrtcRecord: From TRTC companion recording.</li>
+<li>WebPageRecord: From panoramic recording.</li>
 <li>Unknown: Unknown source.</li>
                      */
                     std::string m_sourceType;
                     bool m_sourceTypeHasBeenSet;
 
                     /**
-                     * Field passed through when the user creates a file.
+                     * Field passed through when the user creates the file.
                      */
                     std::string m_sourceContext;
                     bool m_sourceContextHasBeenSet;
 
                     /**
-                     * Live recording information is valid when the file source is Record.
+                     * Live recording information. This parameter is valid only when the file source is Record.
                      */
                     LiveRecordInfo m_liveRecordInfo;
                     bool m_liveRecordInfoHasBeenSet;
 
                     /**
-                     * TRTC Companion Recording Information. Valid when the file source is TrtcRecord.
+                     * TRTC companion recording information. This parameter is valid only when the file source is TrtcRecord.
                      */
                     TrtcRecordInfo m_trtcRecordInfo;
                     bool m_trtcRecordInfoHasBeenSet;
 
                     /**
-                     * Panoramic recording information. Valid when the file source is WebPageRecord.
+                     * Panoramic recording information. This parameter is valid only when the file source is WebPageRecord.
                      */
                     WebPageRecordInfo m_webPageRecordInfo;
                     bool m_webPageRecordInfoHasBeenSet;

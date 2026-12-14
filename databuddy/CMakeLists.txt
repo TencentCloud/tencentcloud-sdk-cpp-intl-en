@@ -36,7 +36,7 @@ set(databuddy_public_header_model
   include/tencentcloud/databuddy/v20260715/model/RevokeEntityPermissionResponse.h
   include/tencentcloud/databuddy/v20260715/model/DeleteVolumeRsp.h
   include/tencentcloud/databuddy/v20260715/model/CreateTagValueInfo.h
-  include/tencentcloud/databuddy/v20260715/model/YamlDetail.h
+  include/tencentcloud/databuddy/v20260715/model/UpdateWorkspaceResponse.h
   include/tencentcloud/databuddy/v20260715/model/GrantEntityPermissionRequest.h
   include/tencentcloud/databuddy/v20260715/model/UpdateWorkspaceGroupsRolesResponse.h
   include/tencentcloud/databuddy/v20260715/model/DeleteWorkflowRequest.h
@@ -88,7 +88,7 @@ set(databuddy_public_header_model
   include/tencentcloud/databuddy/v20260715/model/RerunWorkflowRunRequest.h
   include/tencentcloud/databuddy/v20260715/model/TagValueItem.h
   include/tencentcloud/databuddy/v20260715/model/LabelBrief.h
-  include/tencentcloud/databuddy/v20260715/model/DeleteTableResponse.h
+  include/tencentcloud/databuddy/v20260715/model/CreateLocationRequest.h
   include/tencentcloud/databuddy/v20260715/model/CreateConsoleGroupRsp.h
   include/tencentcloud/databuddy/v20260715/model/Owner.h
   include/tencentcloud/databuddy/v20260715/model/ExportYamlRsp.h
@@ -114,7 +114,7 @@ set(databuddy_public_header_model
   include/tencentcloud/databuddy/v20260715/model/GetWorkflowRequest.h
   include/tencentcloud/databuddy/v20260715/model/TruncatePartitioning.h
   include/tencentcloud/databuddy/v20260715/model/DeleteAnalysisSpaceRsp.h
-  include/tencentcloud/databuddy/v20260715/model/UpdateWorkspaceResponse.h
+  include/tencentcloud/databuddy/v20260715/model/ListAnalysisSpacesResponse.h
   include/tencentcloud/databuddy/v20260715/model/SimpleDimensionVO.h
   include/tencentcloud/databuddy/v20260715/model/UpdateSchemaResponse.h
   include/tencentcloud/databuddy/v20260715/model/CreateFileRequest.h
@@ -214,7 +214,7 @@ set(databuddy_public_header_model
   include/tencentcloud/databuddy/v20260715/model/GetWorkflowRunRsp.h
   include/tencentcloud/databuddy/v20260715/model/LocationInfo.h
   include/tencentcloud/databuddy/v20260715/model/ListConsoleGroupUsersResponse.h
-  include/tencentcloud/databuddy/v20260715/model/UserInfo.h
+  include/tencentcloud/databuddy/v20260715/model/LocationUpdate.h
   include/tencentcloud/databuddy/v20260715/model/AddWorkspaceGroupsResponse.h
   include/tencentcloud/databuddy/v20260715/model/BatchAttachAssetTagRsp.h
   include/tencentcloud/databuddy/v20260715/model/GetWorkspaceRsp.h
@@ -229,7 +229,8 @@ set(databuddy_public_header_model
   include/tencentcloud/databuddy/v20260715/model/DeleteWorkspaceRsp.h
   include/tencentcloud/databuddy/v20260715/model/WorkflowBrief.h
   include/tencentcloud/databuddy/v20260715/model/Index.h
-  include/tencentcloud/databuddy/v20260715/model/WorkspaceUserInfo.h
+  include/tencentcloud/databuddy/v20260715/model/ListAnalysisSpacesRsp.h
+  include/tencentcloud/databuddy/v20260715/model/UpdateLocationRsp.h
   include/tencentcloud/databuddy/v20260715/model/FileMeta.h
   include/tencentcloud/databuddy/v20260715/model/QueryConfig.h
   include/tencentcloud/databuddy/v20260715/model/UpdateModelVersionRsp.h
@@ -239,6 +240,7 @@ set(databuddy_public_header_model
   include/tencentcloud/databuddy/v20260715/model/UpdateConsoleGroupRequest.h
   include/tencentcloud/databuddy/v20260715/model/SemanticModelVO.h
   include/tencentcloud/databuddy/v20260715/model/GetSemanticModelResponse.h
+  include/tencentcloud/databuddy/v20260715/model/AnalysisSpaceListItem.h
   include/tencentcloud/databuddy/v20260715/model/EdgeVO.h
   include/tencentcloud/databuddy/v20260715/model/GetWorkflowResponse.h
   include/tencentcloud/databuddy/v20260715/model/UpdateTagsRequest.h
@@ -263,6 +265,7 @@ set(databuddy_public_header_model
   include/tencentcloud/databuddy/v20260715/model/AdvancedParameter.h
   include/tencentcloud/databuddy/v20260715/model/ListWorkspaceRolesRequest.h
   include/tencentcloud/databuddy/v20260715/model/UpdateWorkspaceGroupsTagsRequest.h
+  include/tencentcloud/databuddy/v20260715/model/UpdateLocationRequest.h
   include/tencentcloud/databuddy/v20260715/model/ListQueryRunsRequest.h
   include/tencentcloud/databuddy/v20260715/model/CreateVolumeResponse.h
   include/tencentcloud/databuddy/v20260715/model/DeleteCatalogRequest.h
@@ -272,7 +275,7 @@ set(databuddy_public_header_model
   include/tencentcloud/databuddy/v20260715/model/CreateModelVersionRsp.h
   include/tencentcloud/databuddy/v20260715/model/ExportSemanticModelRequest.h
   include/tencentcloud/databuddy/v20260715/model/SearchAssetResponse.h
-  include/tencentcloud/databuddy/v20260715/model/TagInfo.h
+  include/tencentcloud/databuddy/v20260715/model/ListAnalysisSpacesRequest.h
   include/tencentcloud/databuddy/v20260715/model/GetTableResponse.h
   include/tencentcloud/databuddy/v20260715/model/TagRefVO.h
   include/tencentcloud/databuddy/v20260715/model/ListConsoleRolesRequest.h
@@ -306,6 +309,7 @@ set(databuddy_public_header_model
   include/tencentcloud/databuddy/v20260715/model/RemoveWorkspaceGroupsResponse.h
   include/tencentcloud/databuddy/v20260715/model/UpdateConsoleUsersResponse.h
   include/tencentcloud/databuddy/v20260715/model/ListViewNamesResponse.h
+  include/tencentcloud/databuddy/v20260715/model/WorkspaceUserInfo.h
   include/tencentcloud/databuddy/v20260715/model/TagValueResultItem.h
   include/tencentcloud/databuddy/v20260715/model/DeleteModelRsp.h
   include/tencentcloud/databuddy/v20260715/model/CreateVolumeRequest.h
@@ -336,6 +340,7 @@ set(databuddy_public_header_model
   include/tencentcloud/databuddy/v20260715/model/ListFilesRequest.h
   include/tencentcloud/databuddy/v20260715/model/ListTableNamesResponse.h
   include/tencentcloud/databuddy/v20260715/model/AsyncActionRsp.h
+  include/tencentcloud/databuddy/v20260715/model/CreateLocationResponse.h
   include/tencentcloud/databuddy/v20260715/model/AsyncOperation.h
   include/tencentcloud/databuddy/v20260715/model/UpdateWorkflowRequest.h
   include/tencentcloud/databuddy/v20260715/model/UpdateTableColumnResponse.h
@@ -425,6 +430,7 @@ set(databuddy_public_header_model
   include/tencentcloud/databuddy/v20260715/model/UpdateTableColumnRsp.h
   include/tencentcloud/databuddy/v20260715/model/OrderBy.h
   include/tencentcloud/databuddy/v20260715/model/DeleteFolderRsp.h
+  include/tencentcloud/databuddy/v20260715/model/DeleteTableResponse.h
   include/tencentcloud/databuddy/v20260715/model/WorkflowAdvanceConfig.h
   include/tencentcloud/databuddy/v20260715/model/MonitorMetricItem.h
   include/tencentcloud/databuddy/v20260715/model/CreateWorkflowResponse.h
@@ -453,6 +459,7 @@ set(databuddy_public_header_model
   include/tencentcloud/databuddy/v20260715/model/WorkflowTriggerAdvancedConfiguration.h
   include/tencentcloud/databuddy/v20260715/model/BucketPartitioning.h
   include/tencentcloud/databuddy/v20260715/model/ListConsoleRolesRsp.h
+  include/tencentcloud/databuddy/v20260715/model/TagInfo.h
   include/tencentcloud/databuddy/v20260715/model/ListConsoleUsersResponse.h
   include/tencentcloud/databuddy/v20260715/model/InnerWorkflowTaskBrief.h
   include/tencentcloud/databuddy/v20260715/model/ColumnErrorMessages.h
@@ -486,6 +493,7 @@ set(databuddy_public_header_model
   include/tencentcloud/databuddy/v20260715/model/UpdateEntityPermissionRsp.h
   include/tencentcloud/databuddy/v20260715/model/AssetTagVote.h
   include/tencentcloud/databuddy/v20260715/model/Catalog.h
+  include/tencentcloud/databuddy/v20260715/model/AnalysisAgentHealth.h
   include/tencentcloud/databuddy/v20260715/model/GetTablesRsp.h
   include/tencentcloud/databuddy/v20260715/model/CreateModelResponse.h
   include/tencentcloud/databuddy/v20260715/model/CreateAnalysisSpaceResponse.h
@@ -524,6 +532,7 @@ set(databuddy_public_header_model
   include/tencentcloud/databuddy/v20260715/model/ListFilesResponse.h
   include/tencentcloud/databuddy/v20260715/model/WorkflowTask.h
   include/tencentcloud/databuddy/v20260715/model/UpdateModelVersionResponse.h
+  include/tencentcloud/databuddy/v20260715/model/UpdateLocationResponse.h
   include/tencentcloud/databuddy/v20260715/model/FileArrivalConfig.h
   include/tencentcloud/databuddy/v20260715/model/CreateQueryResponse.h
   include/tencentcloud/databuddy/v20260715/model/GetVolumeRsp.h
@@ -534,6 +543,7 @@ set(databuddy_public_header_model
   include/tencentcloud/databuddy/v20260715/model/NodeVO.h
   include/tencentcloud/databuddy/v20260715/model/UpdateFileRequest.h
   include/tencentcloud/databuddy/v20260715/model/GetWorkflowRunRequest.h
+  include/tencentcloud/databuddy/v20260715/model/UserInfo.h
   include/tencentcloud/databuddy/v20260715/model/ListFeatureTablesResponse.h
   include/tencentcloud/databuddy/v20260715/model/CosEventSubscription.h
   include/tencentcloud/databuddy/v20260715/model/ListCatalogsRequest.h
@@ -549,6 +559,7 @@ set(databuddy_public_header_model
   include/tencentcloud/databuddy/v20260715/model/Fragment.h
   include/tencentcloud/databuddy/v20260715/model/ListSchemasRequest.h
   include/tencentcloud/databuddy/v20260715/model/Volume.h
+  include/tencentcloud/databuddy/v20260715/model/YamlDetail.h
   include/tencentcloud/databuddy/v20260715/model/ListWorkspaceUsersRsp.h
   include/tencentcloud/databuddy/v20260715/model/ListConsoleGroupUsersRsp.h
   include/tencentcloud/databuddy/v20260715/model/Audit.h
@@ -593,7 +604,7 @@ set(databuddy_src
   src/v20260715/model/RevokeEntityPermissionResponse.cpp
   src/v20260715/model/DeleteVolumeRsp.cpp
   src/v20260715/model/CreateTagValueInfo.cpp
-  src/v20260715/model/YamlDetail.cpp
+  src/v20260715/model/UpdateWorkspaceResponse.cpp
   src/v20260715/model/GrantEntityPermissionRequest.cpp
   src/v20260715/model/UpdateWorkspaceGroupsRolesResponse.cpp
   src/v20260715/model/DeleteWorkflowRequest.cpp
@@ -645,7 +656,7 @@ set(databuddy_src
   src/v20260715/model/RerunWorkflowRunRequest.cpp
   src/v20260715/model/TagValueItem.cpp
   src/v20260715/model/LabelBrief.cpp
-  src/v20260715/model/DeleteTableResponse.cpp
+  src/v20260715/model/CreateLocationRequest.cpp
   src/v20260715/model/CreateConsoleGroupRsp.cpp
   src/v20260715/model/Owner.cpp
   src/v20260715/model/ExportYamlRsp.cpp
@@ -671,7 +682,7 @@ set(databuddy_src
   src/v20260715/model/GetWorkflowRequest.cpp
   src/v20260715/model/TruncatePartitioning.cpp
   src/v20260715/model/DeleteAnalysisSpaceRsp.cpp
-  src/v20260715/model/UpdateWorkspaceResponse.cpp
+  src/v20260715/model/ListAnalysisSpacesResponse.cpp
   src/v20260715/model/SimpleDimensionVO.cpp
   src/v20260715/model/UpdateSchemaResponse.cpp
   src/v20260715/model/CreateFileRequest.cpp
@@ -771,7 +782,7 @@ set(databuddy_src
   src/v20260715/model/GetWorkflowRunRsp.cpp
   src/v20260715/model/LocationInfo.cpp
   src/v20260715/model/ListConsoleGroupUsersResponse.cpp
-  src/v20260715/model/UserInfo.cpp
+  src/v20260715/model/LocationUpdate.cpp
   src/v20260715/model/AddWorkspaceGroupsResponse.cpp
   src/v20260715/model/BatchAttachAssetTagRsp.cpp
   src/v20260715/model/GetWorkspaceRsp.cpp
@@ -786,7 +797,8 @@ set(databuddy_src
   src/v20260715/model/DeleteWorkspaceRsp.cpp
   src/v20260715/model/WorkflowBrief.cpp
   src/v20260715/model/Index.cpp
-  src/v20260715/model/WorkspaceUserInfo.cpp
+  src/v20260715/model/ListAnalysisSpacesRsp.cpp
+  src/v20260715/model/UpdateLocationRsp.cpp
   src/v20260715/model/FileMeta.cpp
   src/v20260715/model/QueryConfig.cpp
   src/v20260715/model/UpdateModelVersionRsp.cpp
@@ -796,6 +808,7 @@ set(databuddy_src
   src/v20260715/model/UpdateConsoleGroupRequest.cpp
   src/v20260715/model/SemanticModelVO.cpp
   src/v20260715/model/GetSemanticModelResponse.cpp
+  src/v20260715/model/AnalysisSpaceListItem.cpp
   src/v20260715/model/EdgeVO.cpp
   src/v20260715/model/GetWorkflowResponse.cpp
   src/v20260715/model/UpdateTagsRequest.cpp
@@ -820,6 +833,7 @@ set(databuddy_src
   src/v20260715/model/AdvancedParameter.cpp
   src/v20260715/model/ListWorkspaceRolesRequest.cpp
   src/v20260715/model/UpdateWorkspaceGroupsTagsRequest.cpp
+  src/v20260715/model/UpdateLocationRequest.cpp
   src/v20260715/model/ListQueryRunsRequest.cpp
   src/v20260715/model/CreateVolumeResponse.cpp
   src/v20260715/model/DeleteCatalogRequest.cpp
@@ -829,7 +843,7 @@ set(databuddy_src
   src/v20260715/model/CreateModelVersionRsp.cpp
   src/v20260715/model/ExportSemanticModelRequest.cpp
   src/v20260715/model/SearchAssetResponse.cpp
-  src/v20260715/model/TagInfo.cpp
+  src/v20260715/model/ListAnalysisSpacesRequest.cpp
   src/v20260715/model/GetTableResponse.cpp
   src/v20260715/model/TagRefVO.cpp
   src/v20260715/model/ListConsoleRolesRequest.cpp
@@ -863,6 +877,7 @@ set(databuddy_src
   src/v20260715/model/RemoveWorkspaceGroupsResponse.cpp
   src/v20260715/model/UpdateConsoleUsersResponse.cpp
   src/v20260715/model/ListViewNamesResponse.cpp
+  src/v20260715/model/WorkspaceUserInfo.cpp
   src/v20260715/model/TagValueResultItem.cpp
   src/v20260715/model/DeleteModelRsp.cpp
   src/v20260715/model/CreateVolumeRequest.cpp
@@ -893,6 +908,7 @@ set(databuddy_src
   src/v20260715/model/ListFilesRequest.cpp
   src/v20260715/model/ListTableNamesResponse.cpp
   src/v20260715/model/AsyncActionRsp.cpp
+  src/v20260715/model/CreateLocationResponse.cpp
   src/v20260715/model/AsyncOperation.cpp
   src/v20260715/model/UpdateWorkflowRequest.cpp
   src/v20260715/model/UpdateTableColumnResponse.cpp
@@ -982,6 +998,7 @@ set(databuddy_src
   src/v20260715/model/UpdateTableColumnRsp.cpp
   src/v20260715/model/OrderBy.cpp
   src/v20260715/model/DeleteFolderRsp.cpp
+  src/v20260715/model/DeleteTableResponse.cpp
   src/v20260715/model/WorkflowAdvanceConfig.cpp
   src/v20260715/model/MonitorMetricItem.cpp
   src/v20260715/model/CreateWorkflowResponse.cpp
@@ -1010,6 +1027,7 @@ set(databuddy_src
   src/v20260715/model/WorkflowTriggerAdvancedConfiguration.cpp
   src/v20260715/model/BucketPartitioning.cpp
   src/v20260715/model/ListConsoleRolesRsp.cpp
+  src/v20260715/model/TagInfo.cpp
   src/v20260715/model/ListConsoleUsersResponse.cpp
   src/v20260715/model/InnerWorkflowTaskBrief.cpp
   src/v20260715/model/ColumnErrorMessages.cpp
@@ -1043,6 +1061,7 @@ set(databuddy_src
   src/v20260715/model/UpdateEntityPermissionRsp.cpp
   src/v20260715/model/AssetTagVote.cpp
   src/v20260715/model/Catalog.cpp
+  src/v20260715/model/AnalysisAgentHealth.cpp
   src/v20260715/model/GetTablesRsp.cpp
   src/v20260715/model/CreateModelResponse.cpp
   src/v20260715/model/CreateAnalysisSpaceResponse.cpp
@@ -1081,6 +1100,7 @@ set(databuddy_src
   src/v20260715/model/ListFilesResponse.cpp
   src/v20260715/model/WorkflowTask.cpp
   src/v20260715/model/UpdateModelVersionResponse.cpp
+  src/v20260715/model/UpdateLocationResponse.cpp
   src/v20260715/model/FileArrivalConfig.cpp
   src/v20260715/model/CreateQueryResponse.cpp
   src/v20260715/model/GetVolumeRsp.cpp
@@ -1091,6 +1111,7 @@ set(databuddy_src
   src/v20260715/model/NodeVO.cpp
   src/v20260715/model/UpdateFileRequest.cpp
   src/v20260715/model/GetWorkflowRunRequest.cpp
+  src/v20260715/model/UserInfo.cpp
   src/v20260715/model/ListFeatureTablesResponse.cpp
   src/v20260715/model/CosEventSubscription.cpp
   src/v20260715/model/ListCatalogsRequest.cpp
@@ -1106,6 +1127,7 @@ set(databuddy_src
   src/v20260715/model/Fragment.cpp
   src/v20260715/model/ListSchemasRequest.cpp
   src/v20260715/model/Volume.cpp
+  src/v20260715/model/YamlDetail.cpp
   src/v20260715/model/ListWorkspaceUsersRsp.cpp
   src/v20260715/model/ListConsoleGroupUsersRsp.cpp
   src/v20260715/model/Audit.cpp

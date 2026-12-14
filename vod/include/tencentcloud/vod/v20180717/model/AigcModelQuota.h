@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * AIGC single-quota model.
+                * AIGC single quota model.
                 */
                 class AigcModelQuota : public AbstractModel
                 {
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool ModelNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Quota quantity of tasks.</p><p>Unit: frames/second.</p><ul><li>When QuotaType is Image, the unit is frames;</li><li>When QuotaType is Video, the unit is seconds;</li></ul>
-                     * @return QuotaLimit <p>Quota quantity of tasks.</p><p>Unit: frames/second.</p><ul><li>When QuotaType is Image, the unit is frames;</li><li>When QuotaType is Video, the unit is seconds;</li></ul>
+                     * 获取<p>Quota of the task.</p><p>The unit varies by QuotaType:</p><ul><li>If QuotaType is Image, the unit is image.</li><li>If QuotaType is Video, the unit is second.</li></ul>
+                     * @return QuotaLimit <p>Quota of the task.</p><p>The unit varies by QuotaType:</p><ul><li>If QuotaType is Image, the unit is image.</li><li>If QuotaType is Video, the unit is second.</li></ul>
                      * 
                      */
                     uint64_t GetQuotaLimit() const;
 
                     /**
-                     * 设置<p>Quota quantity of tasks.</p><p>Unit: frames/second.</p><ul><li>When QuotaType is Image, the unit is frames;</li><li>When QuotaType is Video, the unit is seconds;</li></ul>
-                     * @param _quotaLimit <p>Quota quantity of tasks.</p><p>Unit: frames/second.</p><ul><li>When QuotaType is Image, the unit is frames;</li><li>When QuotaType is Video, the unit is seconds;</li></ul>
+                     * 设置<p>Quota of the task.</p><p>The unit varies by QuotaType:</p><ul><li>If QuotaType is Image, the unit is image.</li><li>If QuotaType is Video, the unit is second.</li></ul>
+                     * @param _quotaLimit <p>Quota of the task.</p><p>The unit varies by QuotaType:</p><ul><li>If QuotaType is Image, the unit is image.</li><li>If QuotaType is Video, the unit is second.</li></ul>
                      * 
                      */
                     void SetQuotaLimit(const uint64_t& _quotaLimit);
@@ -118,7 +118,7 @@ namespace TencentCloud
                     bool m_modelNameHasBeenSet;
 
                     /**
-                     * <p>Quota quantity of tasks.</p><p>Unit: frames/second.</p><ul><li>When QuotaType is Image, the unit is frames;</li><li>When QuotaType is Video, the unit is seconds;</li></ul>
+                     * <p>Quota of the task.</p><p>The unit varies by QuotaType:</p><ul><li>If QuotaType is Image, the unit is image.</li><li>If QuotaType is Video, the unit is second.</li></ul>
                      */
                     uint64_t m_quotaLimit;
                     bool m_quotaLimitHasBeenSet;

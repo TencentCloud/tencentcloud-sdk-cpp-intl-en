@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * AIGC video conversion figure parameter information.
+                * Character parameter information of the AIGC video stylization task.
                 */
                 class AigcVideoRedrawTaskInfo : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>For description of the style. Limited to 50 characters.</p>
-                     * @return Style <p>For description of the style. Limited to 50 characters.</p>
+                     * 获取<p>Used to describe the stylization style. Maximum length: 50 characters.</p>
+                     * @return Style <p>Used to describe the stylization style. Maximum length: 50 characters.</p>
                      * 
                      */
                     std::string GetStyle() const;
 
                     /**
-                     * 设置<p>For description of the style. Limited to 50 characters.</p>
-                     * @param _style <p>For description of the style. Limited to 50 characters.</p>
+                     * 设置<p>Used to describe the stylization style. Maximum length: 50 characters.</p>
+                     * @param _style <p>Used to describe the stylization style. Maximum length: 50 characters.</p>
                      * 
                      */
                     void SetStyle(const std::string& _style);
@@ -70,7 +70,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>For description of the style. Limited to 50 characters.</p>
+                     * <p>Used to describe the stylization style. Maximum length: 50 characters.</p>
                      */
                     std::string m_style;
                     bool m_styleHasBeenSet;

@@ -37,7 +37,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Meta-information of on-demand media files
+                * VOD media file metadata
                 */
                 class MediaMetaData : public AbstractModel
                 {
@@ -49,15 +49,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), unit: byte.
-                     * @return Size Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), unit: byte.
+                     * 获取Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), in bytes.
+                     * @return Size Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), in bytes.
                      * 
                      */
                     int64_t GetSize() const;
 
                     /**
-                     * 设置Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), unit: byte.
-                     * @param _size Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), unit: byte.
+                     * 设置Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), in bytes.
+                     * @param _size Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), in bytes.
                      * 
                      */
                     void SetSize(const int64_t& _size);
@@ -70,15 +70,15 @@ namespace TencentCloud
                     bool SizeHasBeenSet() const;
 
                     /**
-                     * 获取Container type, such as m4a, mp4.
-                     * @return Container Container type, such as m4a, mp4.
+                     * 获取Container type, such as m4a and mp4.
+                     * @return Container Container type, such as m4a and mp4.
                      * 
                      */
                     std::string GetContainer() const;
 
                     /**
-                     * 设置Container type, such as m4a, mp4.
-                     * @param _container Container type, such as m4a, mp4.
+                     * 设置Container type, such as m4a and mp4.
+                     * @param _container Container type, such as m4a and mp4.
                      * 
                      */
                     void SetContainer(const std::string& _container);
@@ -91,15 +91,15 @@ namespace TencentCloud
                     bool ContainerHasBeenSet() const;
 
                     /**
-                     * 获取Sum of the average video stream bitrate and average audio stream bitrate, in bps.
-                     * @return Bitrate Sum of the average video stream bitrate and average audio stream bitrate, in bps.
+                     * 获取Sum of the average video bitrate and average audio bitrate, in bps.
+                     * @return Bitrate Sum of the average video bitrate and average audio bitrate, in bps.
                      * 
                      */
                     int64_t GetBitrate() const;
 
                     /**
-                     * 设置Sum of the average video stream bitrate and average audio stream bitrate, in bps.
-                     * @param _bitrate Sum of the average video stream bitrate and average audio stream bitrate, in bps.
+                     * 设置Sum of the average video bitrate and average audio bitrate, in bps.
+                     * @param _bitrate Sum of the average video bitrate and average audio bitrate, in bps.
                      * 
                      */
                     void SetBitrate(const int64_t& _bitrate);
@@ -112,15 +112,15 @@ namespace TencentCloud
                     bool BitrateHasBeenSet() const;
 
                     /**
-                     * 获取Maximum value of the video stream height in px.
-                     * @return Height Maximum value of the video stream height in px.
+                     * 获取Maximum video height, in px.
+                     * @return Height Maximum video height, in px.
                      * 
                      */
                     int64_t GetHeight() const;
 
                     /**
-                     * 设置Maximum value of the video stream height in px.
-                     * @param _height Maximum value of the video stream height in px.
+                     * 设置Maximum video height, in px.
+                     * @param _height Maximum video height, in px.
                      * 
                      */
                     void SetHeight(const int64_t& _height);
@@ -133,15 +133,15 @@ namespace TencentCloud
                     bool HeightHasBeenSet() const;
 
                     /**
-                     * 获取Maximum value of the video stream width in px.
-                     * @return Width Maximum value of the video stream width in px.
+                     * 获取Maximum video width, in px.
+                     * @return Width Maximum video width, in px.
                      * 
                      */
                     int64_t GetWidth() const;
 
                     /**
-                     * 设置Maximum value of the video stream width in px.
-                     * @param _width Maximum value of the video stream width in px.
+                     * 设置Maximum video width, in px.
+                     * @param _width Maximum video width, in px.
                      * 
                      */
                     void SetWidth(const int64_t& _width);
@@ -154,15 +154,15 @@ namespace TencentCloud
                     bool WidthHasBeenSet() const;
 
                     /**
-                     * 获取Video duration, unit: seconds.
-                     * @return Duration Video duration, unit: seconds.
+                     * 获取Video duration, in seconds.
+                     * @return Duration Video duration, in seconds.
                      * 
                      */
                     double GetDuration() const;
 
                     /**
-                     * 设置Video duration, unit: seconds.
-                     * @param _duration Video duration, unit: seconds.
+                     * 设置Video duration, in seconds.
+                     * @param _duration Video duration, in seconds.
                      * 
                      */
                     void SetDuration(const double& _duration);
@@ -175,15 +175,15 @@ namespace TencentCloud
                     bool DurationHasBeenSet() const;
 
                     /**
-                     * 获取Selection angle during video shooting. Unit: degree.
-                     * @return Rotate Selection angle during video shooting. Unit: degree.
+                     * 获取Angle selected when shooting the video, in degrees.
+                     * @return Rotate Angle selected when shooting the video, in degrees.
                      * 
                      */
                     int64_t GetRotate() const;
 
                     /**
-                     * 设置Selection angle during video shooting. Unit: degree.
-                     * @param _rotate Selection angle during video shooting. Unit: degree.
+                     * 设置Angle selected when shooting the video, in degrees.
+                     * @param _rotate Angle selected when shooting the video, in degrees.
                      * 
                      */
                     void SetRotate(const int64_t& _rotate);
@@ -238,15 +238,15 @@ namespace TencentCloud
                     bool AudioStreamSetHasBeenSet() const;
 
                     /**
-                     * 获取Video duration, unit: seconds.
-                     * @return VideoDuration Video duration, unit: seconds.
+                     * 获取Video duration, in seconds.
+                     * @return VideoDuration Video duration, in seconds.
                      * 
                      */
                     double GetVideoDuration() const;
 
                     /**
-                     * 设置Video duration, unit: seconds.
-                     * @param _videoDuration Video duration, unit: seconds.
+                     * 设置Video duration, in seconds.
+                     * @param _videoDuration Video duration, in seconds.
                      * 
                      */
                     void SetVideoDuration(const double& _videoDuration);
@@ -281,18 +281,18 @@ namespace TencentCloud
 
                     /**
                      * 获取Md5 value of the media file.
-<li><font color=red>Note</font>: To get the Md5 of a media file, call the DescribeFileAttributes API and get it after the task is completed.</li>
+<li><font color=red>Note</font>: To get the Md5 value of a media file, call the DescribeFileAttributes API after the task is completed.</li>
                      * @return Md5 Md5 value of the media file.
-<li><font color=red>Note</font>: To get the Md5 of a media file, call the DescribeFileAttributes API and get it after the task is completed.</li>
+<li><font color=red>Note</font>: To get the Md5 value of a media file, call the DescribeFileAttributes API after the task is completed.</li>
                      * 
                      */
                     std::string GetMd5() const;
 
                     /**
                      * 设置Md5 value of the media file.
-<li><font color=red>Note</font>: To get the Md5 of a media file, call the DescribeFileAttributes API and get it after the task is completed.</li>
+<li><font color=red>Note</font>: To get the Md5 value of a media file, call the DescribeFileAttributes API after the task is completed.</li>
                      * @param _md5 Md5 value of the media file.
-<li><font color=red>Note</font>: To get the Md5 of a media file, call the DescribeFileAttributes API and get it after the task is completed.</li>
+<li><font color=red>Note</font>: To get the Md5 value of a media file, call the DescribeFileAttributes API after the task is completed.</li>
                      * 
                      */
                     void SetMd5(const std::string& _md5);
@@ -307,43 +307,43 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), unit: byte.
+                     * Size of the uploaded media file (for HLS videos, the size is the sum of the m3u8 and ts file sizes), in bytes.
                      */
                     int64_t m_size;
                     bool m_sizeHasBeenSet;
 
                     /**
-                     * Container type, such as m4a, mp4.
+                     * Container type, such as m4a and mp4.
                      */
                     std::string m_container;
                     bool m_containerHasBeenSet;
 
                     /**
-                     * Sum of the average video stream bitrate and average audio stream bitrate, in bps.
+                     * Sum of the average video bitrate and average audio bitrate, in bps.
                      */
                     int64_t m_bitrate;
                     bool m_bitrateHasBeenSet;
 
                     /**
-                     * Maximum value of the video stream height in px.
+                     * Maximum video height, in px.
                      */
                     int64_t m_height;
                     bool m_heightHasBeenSet;
 
                     /**
-                     * Maximum value of the video stream width in px.
+                     * Maximum video width, in px.
                      */
                     int64_t m_width;
                     bool m_widthHasBeenSet;
 
                     /**
-                     * Video duration, unit: seconds.
+                     * Video duration, in seconds.
                      */
                     double m_duration;
                     bool m_durationHasBeenSet;
 
                     /**
-                     * Selection angle during video shooting. Unit: degree.
+                     * Angle selected when shooting the video, in degrees.
                      */
                     int64_t m_rotate;
                     bool m_rotateHasBeenSet;
@@ -361,7 +361,7 @@ namespace TencentCloud
                     bool m_audioStreamSetHasBeenSet;
 
                     /**
-                     * Video duration, unit: seconds.
+                     * Video duration, in seconds.
                      */
                     double m_videoDuration;
                     bool m_videoDurationHasBeenSet;
@@ -374,7 +374,7 @@ namespace TencentCloud
 
                     /**
                      * Md5 value of the media file.
-<li><font color=red>Note</font>: To get the Md5 of a media file, call the DescribeFileAttributes API and get it after the task is completed.</li>
+<li><font color=red>Note</font>: To get the Md5 value of a media file, call the DescribeFileAttributes API after the task is completed.</li>
                      */
                     std::string m_md5;
                     bool m_md5HasBeenSet;

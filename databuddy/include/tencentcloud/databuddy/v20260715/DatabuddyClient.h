@@ -43,6 +43,8 @@
 #include <tencentcloud/databuddy/v20260715/model/CreateFileResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateFolderRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateFolderResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/CreateLocationRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/CreateLocationResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateModelRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateModelResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/CreateModelVersionRequest.h>
@@ -149,6 +151,8 @@
 #include <tencentcloud/databuddy/v20260715/model/GrantEntityPermissionResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/KillWorkflowRunRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/KillWorkflowRunResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/ListAnalysisSpacesRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/ListAnalysisSpacesResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/ListCatalogNamesRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/ListCatalogNamesResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/ListCatalogsRequest.h>
@@ -255,6 +259,8 @@
 #include <tencentcloud/databuddy/v20260715/model/UpdateFileResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateFolderRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateFolderResponse.h>
+#include <tencentcloud/databuddy/v20260715/model/UpdateLocationRequest.h>
+#include <tencentcloud/databuddy/v20260715/model/UpdateLocationResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateModelVersionRequest.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateModelVersionResponse.h>
 #include <tencentcloud/databuddy/v20260715/model/UpdateQueryRequest.h>
@@ -327,6 +333,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateFolderResponse> CreateFolderOutcome;
                 typedef std::future<CreateFolderOutcome> CreateFolderOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::CreateFolderRequest&, CreateFolderOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateFolderAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLocationResponse> CreateLocationOutcome;
+                typedef std::future<CreateLocationOutcome> CreateLocationOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::CreateLocationRequest&, CreateLocationOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLocationAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateModelResponse> CreateModelOutcome;
                 typedef std::future<CreateModelOutcome> CreateModelOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::CreateModelRequest&, CreateModelOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateModelAsyncHandler;
@@ -486,6 +495,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::KillWorkflowRunResponse> KillWorkflowRunOutcome;
                 typedef std::future<KillWorkflowRunOutcome> KillWorkflowRunOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::KillWorkflowRunRequest&, KillWorkflowRunOutcome, const std::shared_ptr<const AsyncCallerContext>&)> KillWorkflowRunAsyncHandler;
+                typedef Outcome<Core::Error, Model::ListAnalysisSpacesResponse> ListAnalysisSpacesOutcome;
+                typedef std::future<ListAnalysisSpacesOutcome> ListAnalysisSpacesOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::ListAnalysisSpacesRequest&, ListAnalysisSpacesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListAnalysisSpacesAsyncHandler;
                 typedef Outcome<Core::Error, Model::ListCatalogNamesResponse> ListCatalogNamesOutcome;
                 typedef std::future<ListCatalogNamesOutcome> ListCatalogNamesOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::ListCatalogNamesRequest&, ListCatalogNamesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ListCatalogNamesAsyncHandler;
@@ -645,6 +657,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::UpdateFolderResponse> UpdateFolderOutcome;
                 typedef std::future<UpdateFolderOutcome> UpdateFolderOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::UpdateFolderRequest&, UpdateFolderOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateFolderAsyncHandler;
+                typedef Outcome<Core::Error, Model::UpdateLocationResponse> UpdateLocationOutcome;
+                typedef std::future<UpdateLocationOutcome> UpdateLocationOutcomeCallable;
+                typedef std::function<void(const DatabuddyClient*, const Model::UpdateLocationRequest&, UpdateLocationOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateLocationAsyncHandler;
                 typedef Outcome<Core::Error, Model::UpdateModelVersionResponse> UpdateModelVersionOutcome;
                 typedef std::future<UpdateModelVersionOutcome> UpdateModelVersionOutcomeCallable;
                 typedef std::function<void(const DatabuddyClient*, const Model::UpdateModelVersionRequest&, UpdateModelVersionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UpdateModelVersionAsyncHandler;
@@ -786,6 +801,16 @@ namespace TencentCloud
                 CreateFolderOutcome CreateFolder(const Model::CreateFolderRequest &request);
                 void CreateFolderAsync(const Model::CreateFolderRequest& request, const CreateFolderAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 CreateFolderOutcomeCallable CreateFolderCallable(const Model::CreateFolderRequest& request);
+
+                /**
+                 *This API is used to create a storage location.
+Use case: This API is used to create a new storage location in a data lake warehouse.
+                 * @param req CreateLocationRequest
+                 * @return CreateLocationOutcome
+                 */
+                CreateLocationOutcome CreateLocation(const Model::CreateLocationRequest &request);
+                void CreateLocationAsync(const Model::CreateLocationRequest& request, const CreateLocationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLocationOutcomeCallable CreateLocationCallable(const Model::CreateLocationRequest& request);
 
                 /**
                  *This API is used to create a model.
@@ -1299,6 +1324,15 @@ namespace TencentCloud
                 KillWorkflowRunOutcomeCallable KillWorkflowRunCallable(const Model::KillWorkflowRunRequest& request);
 
                 /**
+                 *This API is used to query the list of analysis spaces with page-based pagination. Enterprise sharing: visible to all members in the same workspace of the enterprise. The list is sorted by creation time in descending order.
+                 * @param req ListAnalysisSpacesRequest
+                 * @return ListAnalysisSpacesOutcome
+                 */
+                ListAnalysisSpacesOutcome ListAnalysisSpaces(const Model::ListAnalysisSpacesRequest &request);
+                void ListAnalysisSpacesAsync(const Model::ListAnalysisSpacesRequest& request, const ListAnalysisSpacesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ListAnalysisSpacesOutcomeCallable ListAnalysisSpacesCallable(const Model::ListAnalysisSpacesRequest& request);
+
+                /**
                  *This API is used to query the data catalog name list by page.
                  * @param req ListCatalogNamesRequest
                  * @return ListCatalogNamesOutcome
@@ -1797,6 +1831,18 @@ Prerequisite: The data catalog must exist.
                 UpdateFolderOutcome UpdateFolder(const Model::UpdateFolderRequest &request);
                 void UpdateFolderAsync(const Model::UpdateFolderRequest& request, const UpdateFolderAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 UpdateFolderOutcomeCallable UpdateFolderCallable(const Model::UpdateFolderRequest& request);
+
+                /**
+                 *Modify the storage location
+Use case: Modify the name, description, or attribute information of a storage location
+Prerequisite: The storage location name must exist
+Error code: MetaLakeNotFound - The storage location does not exist.
+                 * @param req UpdateLocationRequest
+                 * @return UpdateLocationOutcome
+                 */
+                UpdateLocationOutcome UpdateLocation(const Model::UpdateLocationRequest &request);
+                void UpdateLocationAsync(const Model::UpdateLocationRequest& request, const UpdateLocationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                UpdateLocationOutcomeCallable UpdateLocationCallable(const Model::UpdateLocationRequest& request);
 
                 /**
                  *This API is used to modify model version information.

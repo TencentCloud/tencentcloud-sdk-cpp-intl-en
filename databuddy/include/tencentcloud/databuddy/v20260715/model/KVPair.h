@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Extended information key-value pair
+                * Extended information key-value pairs.
                 */
                 class KVPair : public AbstractModel
                 {

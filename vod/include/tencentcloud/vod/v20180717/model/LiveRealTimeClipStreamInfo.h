@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Live streaming Instant Editing stream info
+                * Live stream real-time editing stream information
                 */
                 class LiveRealTimeClipStreamInfo : public AbstractModel
                 {
@@ -76,19 +76,19 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取Live streaming transcoding template ID.
-<b>Required when Type is "Transcoding".</b>
-                     * @return TemplateId Live streaming transcoding template ID.
-<b>Required when Type is "Transcoding".</b>
+                     * 获取Live transcoding template ID.
+<b>Required when `Type` is `Transcoding`.</b>
+                     * @return TemplateId Live transcoding template ID.
+<b>Required when `Type` is `Transcoding`.</b>
                      * 
                      */
                     uint64_t GetTemplateId() const;
 
                     /**
-                     * 设置Live streaming transcoding template ID.
-<b>Required when Type is "Transcoding".</b>
-                     * @param _templateId Live streaming transcoding template ID.
-<b>Required when Type is "Transcoding".</b>
+                     * 设置Live transcoding template ID.
+<b>Required when `Type` is `Transcoding`.</b>
+                     * @param _templateId Live transcoding template ID.
+<b>Required when `Type` is `Transcoding`.</b>
                      * 
                      */
                     void SetTemplateId(const uint64_t& _templateId);
@@ -111,8 +111,8 @@ namespace TencentCloud
                     bool m_typeHasBeenSet;
 
                     /**
-                     * Live streaming transcoding template ID.
-<b>Required when Type is "Transcoding".</b>
+                     * Live transcoding template ID.
+<b>Required when `Type` is `Transcoding`.</b>
                      */
                     uint64_t m_templateId;
                     bool m_templateIdHasBeenSet;

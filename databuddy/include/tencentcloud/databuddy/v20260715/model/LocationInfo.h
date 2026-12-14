@@ -37,7 +37,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Storage location details
+                * Storage location details.
                 */
                 class LocationInfo : public AbstractModel
                 {
@@ -49,15 +49,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Storage location name
-                     * @return LocationName Storage location name
+                     * 获取Storage location name.
+                     * @return LocationName Storage location name.
                      * 
                      */
                     std::string GetLocationName() const;
 
                     /**
-                     * 设置Storage location name
-                     * @param _locationName Storage location name
+                     * 设置Storage location name.
+                     * @param _locationName Storage location name.
                      * 
                      */
                     void SetLocationName(const std::string& _locationName);
@@ -70,15 +70,15 @@ namespace TencentCloud
                     bool LocationNameHasBeenSet() const;
 
                     /**
-                     * 获取Storage location URI
-                     * @return LocationUri Storage location URI
+                     * 获取Storage location URI.
+                     * @return LocationUri Storage location URI.
                      * 
                      */
                     std::string GetLocationUri() const;
 
                     /**
-                     * 设置Storage location URI
-                     * @param _locationUri Storage location URI
+                     * 设置Storage location URI.
+                     * @param _locationUri Storage location URI.
                      * 
                      */
                     void SetLocationUri(const std::string& _locationUri);
@@ -91,15 +91,15 @@ namespace TencentCloud
                     bool LocationUriHasBeenSet() const;
 
                     /**
-                     * 获取Storage location description
-                     * @return Comment Storage location description
+                     * 获取Storage location description.
+                     * @return Comment Storage location description.
                      * 
                      */
                     std::string GetComment() const;
 
                     /**
-                     * 设置Storage location description
-                     * @param _comment Storage location description
+                     * 设置Storage location description.
+                     * @param _comment Storage location description.
                      * 
                      */
                     void SetComment(const std::string& _comment);
@@ -112,15 +112,15 @@ namespace TencentCloud
                     bool CommentHasBeenSet() const;
 
                     /**
-                     * 获取Storage location properties
-                     * @return Properties Storage location properties
+                     * 获取Storage location attributes.
+                     * @return Properties Storage location attributes.
                      * 
                      */
                     std::vector<KVPair> GetProperties() const;
 
                     /**
-                     * 设置Storage location properties
-                     * @param _properties Storage location properties
+                     * 设置Storage location attributes.
+                     * @param _properties Storage location attributes.
                      * 
                      */
                     void SetProperties(const std::vector<KVPair>& _properties);
@@ -133,15 +133,15 @@ namespace TencentCloud
                     bool PropertiesHasBeenSet() const;
 
                     /**
-                     * 获取Audit information
-                     * @return Audit Audit information
+                     * 获取Audit information.
+                     * @return Audit Audit information.
                      * 
                      */
                     Audit GetAudit() const;
 
                     /**
-                     * 设置Audit information
-                     * @param _audit Audit information
+                     * 设置Audit information.
+                     * @param _audit Audit information.
                      * 
                      */
                     void SetAudit(const Audit& _audit);
@@ -156,31 +156,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Storage location name
+                     * Storage location name.
                      */
                     std::string m_locationName;
                     bool m_locationNameHasBeenSet;
 
                     /**
-                     * Storage location URI
+                     * Storage location URI.
                      */
                     std::string m_locationUri;
                     bool m_locationUriHasBeenSet;
 
                     /**
-                     * Storage location description
+                     * Storage location description.
                      */
                     std::string m_comment;
                     bool m_commentHasBeenSet;
 
                     /**
-                     * Storage location properties
+                     * Storage location attributes.
                      */
                     std::vector<KVPair> m_properties;
                     bool m_propertiesHasBeenSet;
 
                     /**
-                     * Audit information
+                     * Audit information.
                      */
                     Audit m_audit;
                     bool m_auditHasBeenSet;

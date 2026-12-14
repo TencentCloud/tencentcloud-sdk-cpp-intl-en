@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Image rotation, flipping, and other operations.
+                * Image rotation, flipping, and other operations
                 */
                 class ImageTransform : public AbstractModel
                 {
@@ -76,15 +76,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取Angle to rotate the image around the center point. Value range: 0-360. Valid when Type is Rotate.
-                     * @return RotateAngle Angle to rotate the image around the center point. Value range: 0-360. Valid when Type is Rotate.
+                     * 获取Angle by which the image is rotated around its center point. Value range: 0–360. This parameter is valid only when Type = Rotate.
+                     * @return RotateAngle Angle by which the image is rotated around its center point. Value range: 0–360. This parameter is valid only when Type = Rotate.
                      * 
                      */
                     double GetRotateAngle() const;
 
                     /**
-                     * 设置Angle to rotate the image around the center point. Value range: 0-360. Valid when Type is Rotate.
-                     * @param _rotateAngle Angle to rotate the image around the center point. Value range: 0-360. Valid when Type is Rotate.
+                     * 设置Angle by which the image is rotated around its center point. Value range: 0–360. This parameter is valid only when Type = Rotate.
+                     * @param _rotateAngle Angle by which the image is rotated around its center point. Value range: 0–360. This parameter is valid only when Type = Rotate.
                      * 
                      */
                     void SetRotateAngle(const double& _rotateAngle);
@@ -98,26 +98,26 @@ namespace TencentCloud
 
                     /**
                      * 获取Image flipping action. Valid values:
-<li>Horizental: Flip horizontally, i.e., left and right mirroring.</li>
-<li>Vertical: Flip vertically, that is, vertically mirrored.</li>
-Valid when Type is set to Flip.
+<li>Horizental: horizontal flipping, that is, left-right mirroring.</li>
+<li>Vertical: vertical flipping, that is, top-bottom mirroring.</li>
+This parameter is valid only when Type = Flip.
                      * @return Flip Image flipping action. Valid values:
-<li>Horizental: Flip horizontally, i.e., left and right mirroring.</li>
-<li>Vertical: Flip vertically, that is, vertically mirrored.</li>
-Valid when Type is set to Flip.
+<li>Horizental: horizontal flipping, that is, left-right mirroring.</li>
+<li>Vertical: vertical flipping, that is, top-bottom mirroring.</li>
+This parameter is valid only when Type = Flip.
                      * 
                      */
                     std::string GetFlip() const;
 
                     /**
                      * 设置Image flipping action. Valid values:
-<li>Horizental: Flip horizontally, i.e., left and right mirroring.</li>
-<li>Vertical: Flip vertically, that is, vertically mirrored.</li>
-Valid when Type is set to Flip.
+<li>Horizental: horizontal flipping, that is, left-right mirroring.</li>
+<li>Vertical: vertical flipping, that is, top-bottom mirroring.</li>
+This parameter is valid only when Type = Flip.
                      * @param _flip Image flipping action. Valid values:
-<li>Horizental: Flip horizontally, i.e., left and right mirroring.</li>
-<li>Vertical: Flip vertically, that is, vertically mirrored.</li>
-Valid when Type is set to Flip.
+<li>Horizental: horizontal flipping, that is, left-right mirroring.</li>
+<li>Vertical: vertical flipping, that is, top-bottom mirroring.</li>
+This parameter is valid only when Type = Flip.
                      * 
                      */
                     void SetFlip(const std::string& _flip);
@@ -140,16 +140,16 @@ Valid when Type is set to Flip.
                     bool m_typeHasBeenSet;
 
                     /**
-                     * Angle to rotate the image around the center point. Value range: 0-360. Valid when Type is Rotate.
+                     * Angle by which the image is rotated around its center point. Value range: 0–360. This parameter is valid only when Type = Rotate.
                      */
                     double m_rotateAngle;
                     bool m_rotateAngleHasBeenSet;
 
                     /**
                      * Image flipping action. Valid values:
-<li>Horizental: Flip horizontally, i.e., left and right mirroring.</li>
-<li>Vertical: Flip vertically, that is, vertically mirrored.</li>
-Valid when Type is set to Flip.
+<li>Horizental: horizontal flipping, that is, left-right mirroring.</li>
+<li>Vertical: vertical flipping, that is, top-bottom mirroring.</li>
+This parameter is valid only when Type = Flip.
                      */
                     std::string m_flip;
                     bool m_flipHasBeenSet;

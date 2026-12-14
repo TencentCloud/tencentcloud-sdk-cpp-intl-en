@@ -1151,7 +1151,7 @@ Calling this API is a high-risk operation because the key cannot be recovered on
                 UpdateGroupOutcomeCallable UpdateGroupCallable(const Model::UpdateGroupRequest& request);
 
                 /**
-                 *This API is used to modify role OIDC configurations.
+                 *This API is used to modify the OIDC configuration of a role.
                  * @param req UpdateOIDCConfigRequest
                  * @return UpdateOIDCConfigOutcome
                  */

@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Creator. Note: This field may return null, indicating that no valid values can be obtained.
-                     * @return Creator Creator. Note: This field may return null, indicating that no valid values can be obtained.
+                     * 获取Creator. Note: This field may return null, indicating that no valid value can be obtained.
+                     * @return Creator Creator. Note: This field may return null, indicating that no valid value can be obtained.
                      * 
                      */
                     std::string GetCreator() const;
 
                     /**
-                     * 设置Creator. Note: This field may return null, indicating that no valid values can be obtained.
-                     * @param _creator Creator. Note: This field may return null, indicating that no valid values can be obtained.
+                     * 设置Creator. Note: This field may return null, indicating that no valid value can be obtained.
+                     * @param _creator Creator. Note: This field may return null, indicating that no valid value can be obtained.
                      * 
                      */
                     void SetCreator(const std::string& _creator);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool CreatedAtHasBeenSet() const;
 
                     /**
-                     * 获取Last modifier. Note: This field may return null, indicating that no valid value can be obtained.
-                     * @return LastModifier Last modifier. Note: This field may return null, indicating that no valid value can be obtained.
+                     * 获取Last modified by. Note: This field may return null, indicating that no valid value can be obtained.
+                     * @return LastModifier Last modified by. Note: This field may return null, indicating that no valid value can be obtained.
                      * 
                      */
                     std::string GetLastModifier() const;
 
                     /**
-                     * 设置Last modifier. Note: This field may return null, indicating that no valid value can be obtained.
-                     * @param _lastModifier Last modifier. Note: This field may return null, indicating that no valid value can be obtained.
+                     * 设置Last modified by. Note: This field may return null, indicating that no valid value can be obtained.
+                     * @param _lastModifier Last modified by. Note: This field may return null, indicating that no valid value can be obtained.
                      * 
                      */
                     void SetLastModifier(const std::string& _lastModifier);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool LastModifierHasBeenSet() const;
 
                     /**
-                     * 获取Last modification timestamp
-                     * @return LastModifiedAt Last modification timestamp
+                     * 获取Last modified timestamp.
+                     * @return LastModifiedAt Last modified timestamp.
                      * 
                      */
                     std::string GetLastModifiedAt() const;
 
                     /**
-                     * 设置Last modification timestamp
-                     * @param _lastModifiedAt Last modification timestamp
+                     * 设置Last modified timestamp.
+                     * @param _lastModifiedAt Last modified timestamp.
                      * 
                      */
                     void SetLastModifiedAt(const std::string& _lastModifiedAt);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool CreatorNameHasBeenSet() const;
 
                     /**
-                     * 获取Name of the last modifier
-                     * @return LastModifierName Name of the last modifier
+                     * 获取Last modified by name.
+                     * @return LastModifierName Last modified by name.
                      * 
                      */
                     std::string GetLastModifierName() const;
 
                     /**
-                     * 设置Name of the last modifier
-                     * @param _lastModifierName Name of the last modifier
+                     * 设置Last modified by name.
+                     * @param _lastModifierName Last modified by name.
                      * 
                      */
                     void SetLastModifierName(const std::string& _lastModifierName);
@@ -175,7 +175,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Creator. Note: This field may return null, indicating that no valid values can be obtained.
+                     * Creator. Note: This field may return null, indicating that no valid value can be obtained.
                      */
                     std::string m_creator;
                     bool m_creatorHasBeenSet;
@@ -187,13 +187,13 @@ namespace TencentCloud
                     bool m_createdAtHasBeenSet;
 
                     /**
-                     * Last modifier. Note: This field may return null, indicating that no valid value can be obtained.
+                     * Last modified by. Note: This field may return null, indicating that no valid value can be obtained.
                      */
                     std::string m_lastModifier;
                     bool m_lastModifierHasBeenSet;
 
                     /**
-                     * Last modification timestamp
+                     * Last modified timestamp.
                      */
                     std::string m_lastModifiedAt;
                     bool m_lastModifiedAtHasBeenSet;
@@ -205,7 +205,7 @@ namespace TencentCloud
                     bool m_creatorNameHasBeenSet;
 
                     /**
-                     * Name of the last modifier
+                     * Last modified by name.
                      */
                     std::string m_lastModifierName;
                     bool m_lastModifierNameHasBeenSet;

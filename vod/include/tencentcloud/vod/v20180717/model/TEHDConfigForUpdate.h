@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取Maximum video bitrate. If this parameter is not specified, no modification is made.
-                     * @return MaxVideoBitrate Maximum video bitrate. If this parameter is not specified, no modification is made.
+                     * 获取<p>Maximum video bitrate, in kbps. If not specified, no modification is made.</p>
+                     * @return MaxVideoBitrate <p>Maximum video bitrate, in kbps. If not specified, no modification is made.</p>
                      * 
                      */
                     uint64_t GetMaxVideoBitrate() const;
 
                     /**
-                     * 设置Maximum video bitrate. If this parameter is not specified, no modification is made.
-                     * @param _maxVideoBitrate Maximum video bitrate. If this parameter is not specified, no modification is made.
+                     * 设置<p>Maximum video bitrate, in kbps. If not specified, no modification is made.</p>
+                     * @param _maxVideoBitrate <p>Maximum video bitrate, in kbps. If not specified, no modification is made.</p>
                      * 
                      */
                     void SetMaxVideoBitrate(const uint64_t& _maxVideoBitrate);
@@ -97,7 +97,7 @@ namespace TencentCloud
                     bool m_typeHasBeenSet;
 
                     /**
-                     * Maximum video bitrate. If this parameter is not specified, no modification is made.
+                     * <p>Maximum video bitrate, in kbps. If not specified, no modification is made.</p>
                      */
                     uint64_t m_maxVideoBitrate;
                     bool m_maxVideoBitrateHasBeenSet;

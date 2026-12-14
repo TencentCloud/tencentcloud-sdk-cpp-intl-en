@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * High dynamic range type control parameter.
+                * Control parameters for the HDR type.
                 */
                 class HDRInfo : public AbstractModel
                 {
@@ -47,23 +47,23 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取HDR type control switch. Available values:
-<li>ON: enable high dynamic range type conversion;</li>
-<li>OFF: Disable high dynamic range type switch.</li>
-                     * @return Switch HDR type control switch. Available values:
-<li>ON: enable high dynamic range type conversion;</li>
-<li>OFF: Disable high dynamic range type switch.</li>
+                     * 获取HDR type control switch. Valid values:
+<li>ON: enables HDR type conversion;</li>
+<li>OFF: disables HDR type conversion.</li>
+                     * @return Switch HDR type control switch. Valid values:
+<li>ON: enables HDR type conversion;</li>
+<li>OFF: disables HDR type conversion.</li>
                      * 
                      */
                     std::string GetSwitch() const;
 
                     /**
-                     * 设置HDR type control switch. Available values:
-<li>ON: enable high dynamic range type conversion;</li>
-<li>OFF: Disable high dynamic range type switch.</li>
-                     * @param _switch HDR type control switch. Available values:
-<li>ON: enable high dynamic range type conversion;</li>
-<li>OFF: Disable high dynamic range type switch.</li>
+                     * 设置HDR type control switch. Valid values:
+<li>ON: enables HDR type conversion;</li>
+<li>OFF: disables HDR type conversion.</li>
+                     * @param _switch HDR type control switch. Valid values:
+<li>ON: enables HDR type conversion;</li>
+<li>OFF: disables HDR type conversion.</li>
                      * 
                      */
                     void SetSwitch(const std::string& _switch);
@@ -76,39 +76,39 @@ namespace TencentCloud
                     bool SwitchHasBeenSet() const;
 
                     /**
-                     * 获取High dynamic range type. Valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
+                     * 获取HDR type. Valid values:
+<li>hdr10: hdr10 standard;</li>
+<li>hlg: hlg standard.</li>
 
 Note:
-<li> Valid only when the high dynamic range type control switch is ON;</li>
-<li>Valid when the video stream encoding format Codec of the video output parameter is specified as libx264 or libx265 in the target parameter.</li>
-                     * @return Type High dynamic range type. Valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
+<li> Valid only when the HDR type control switch is ON;</li>
+<li>Valid only when the video stream encoding format Codec in the target parameter is set to libx264 or libx265.</li>
+                     * @return Type HDR type. Valid values:
+<li>hdr10: hdr10 standard;</li>
+<li>hlg: hlg standard.</li>
 
 Note:
-<li> Valid only when the high dynamic range type control switch is ON;</li>
-<li>Valid when the video stream encoding format Codec of the video output parameter is specified as libx264 or libx265 in the target parameter.</li>
+<li> Valid only when the HDR type control switch is ON;</li>
+<li>Valid only when the video stream encoding format Codec in the target parameter is set to libx264 or libx265.</li>
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置High dynamic range type. Valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
+                     * 设置HDR type. Valid values:
+<li>hdr10: hdr10 standard;</li>
+<li>hlg: hlg standard.</li>
 
 Note:
-<li> Valid only when the high dynamic range type control switch is ON;</li>
-<li>Valid when the video stream encoding format Codec of the video output parameter is specified as libx264 or libx265 in the target parameter.</li>
-                     * @param _type High dynamic range type. Valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
+<li> Valid only when the HDR type control switch is ON;</li>
+<li>Valid only when the video stream encoding format Codec in the target parameter is set to libx264 or libx265.</li>
+                     * @param _type HDR type. Valid values:
+<li>hdr10: hdr10 standard;</li>
+<li>hlg: hlg standard.</li>
 
 Note:
-<li> Valid only when the high dynamic range type control switch is ON;</li>
-<li>Valid when the video stream encoding format Codec of the video output parameter is specified as libx264 or libx265 in the target parameter.</li>
+<li> Valid only when the HDR type control switch is ON;</li>
+<li>Valid only when the video stream encoding format Codec in the target parameter is set to libx264 or libx265.</li>
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -123,21 +123,21 @@ Note:
                 private:
 
                     /**
-                     * HDR type control switch. Available values:
-<li>ON: enable high dynamic range type conversion;</li>
-<li>OFF: Disable high dynamic range type switch.</li>
+                     * HDR type control switch. Valid values:
+<li>ON: enables HDR type conversion;</li>
+<li>OFF: disables HDR type conversion.</li>
                      */
                     std::string m_switch;
                     bool m_switchHasBeenSet;
 
                     /**
-                     * High dynamic range type. Valid values:
-<li>hdr10: refers to the hdr10 standard;</li>
-<li>hlg: refers to the hlg standard.</li>
+                     * HDR type. Valid values:
+<li>hdr10: hdr10 standard;</li>
+<li>hlg: hlg standard.</li>
 
 Note:
-<li> Valid only when the high dynamic range type control switch is ON;</li>
-<li>Valid when the video stream encoding format Codec of the video output parameter is specified as libx264 or libx265 in the target parameter.</li>
+<li> Valid only when the HDR type control switch is ON;</li>
+<li>Valid only when the video stream encoding format Codec in the target parameter is set to libx264 or libx265.</li>
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;

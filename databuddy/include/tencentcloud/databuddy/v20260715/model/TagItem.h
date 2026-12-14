@@ -37,7 +37,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Tag entry in ListTags output parameters
+                * Tag entry in the ListTags response parameters.
                 */
                 class TagItem : public AbstractModel
                 {
@@ -133,15 +133,15 @@ namespace TencentCloud
                     bool WorkspaceIdHasBeenSet() const;
 
                     /**
-                     * 获取Management status. Valid values: 1-UNCONTROLLED: Unmanaged; 2-SYSTEM_CONTROLLED: System-defined and managed; 3-CUSTOMER_CONTROLLED: User-defined and managed.
-                     * @return Control Management status. Valid values: 1-UNCONTROLLED: Unmanaged; 2-SYSTEM_CONTROLLED: System-defined and managed; 3-CUSTOMER_CONTROLLED: User-defined and managed.
+                     * 获取Management status. Valid values: 1 - UNCONTROLLED: unmanaged; 2 - SYSTEM_CONTROLLED: system-defined and managed; 3 - CUSTOMER_CONTROLLED: user-defined and managed.
+                     * @return Control Management status. Valid values: 1 - UNCONTROLLED: unmanaged; 2 - SYSTEM_CONTROLLED: system-defined and managed; 3 - CUSTOMER_CONTROLLED: user-defined and managed.
                      * 
                      */
                     int64_t GetControl() const;
 
                     /**
-                     * 设置Management status. Valid values: 1-UNCONTROLLED: Unmanaged; 2-SYSTEM_CONTROLLED: System-defined and managed; 3-CUSTOMER_CONTROLLED: User-defined and managed.
-                     * @param _control Management status. Valid values: 1-UNCONTROLLED: Unmanaged; 2-SYSTEM_CONTROLLED: System-defined and managed; 3-CUSTOMER_CONTROLLED: User-defined and managed.
+                     * 设置Management status. Valid values: 1 - UNCONTROLLED: unmanaged; 2 - SYSTEM_CONTROLLED: system-defined and managed; 3 - CUSTOMER_CONTROLLED: user-defined and managed.
+                     * @param _control Management status. Valid values: 1 - UNCONTROLLED: unmanaged; 2 - SYSTEM_CONTROLLED: system-defined and managed; 3 - CUSTOMER_CONTROLLED: user-defined and managed.
                      * 
                      */
                     void SetControl(const int64_t& _control);
@@ -238,15 +238,15 @@ namespace TencentCloud
                     bool ModifyTimeHasBeenSet() const;
 
                     /**
-                     * 获取List of tag values. It can be empty when TagType=4 (desensitized tag).
-                     * @return TagValues List of tag values. It can be empty when TagType=4 (desensitized tag).
+                     * 获取List of tag values. This parameter can be empty when TagType=4 (desensitized tag).
+                     * @return TagValues List of tag values. This parameter can be empty when TagType=4 (desensitized tag).
                      * 
                      */
                     std::vector<TagValueItem> GetTagValues() const;
 
                     /**
-                     * 设置List of tag values. It can be empty when TagType=4 (desensitized tag).
-                     * @param _tagValues List of tag values. It can be empty when TagType=4 (desensitized tag).
+                     * 设置List of tag values. This parameter can be empty when TagType=4 (desensitized tag).
+                     * @param _tagValues List of tag values. This parameter can be empty when TagType=4 (desensitized tag).
                      * 
                      */
                     void SetTagValues(const std::vector<TagValueItem>& _tagValues);
@@ -259,15 +259,15 @@ namespace TencentCloud
                     bool TagValuesHasBeenSet() const;
 
                     /**
-                     * 获取Tag type. Valid values: 1-GOVERNANCE_LABEL: Governance tag; 2-CUSTOM_LABEL: Custom tag; 3-PROPERTY_LABEL: Property tag; 4-DESENSITIZATION_LABEL: Desensitization tag.
-                     * @return Type Tag type. Valid values: 1-GOVERNANCE_LABEL: Governance tag; 2-CUSTOM_LABEL: Custom tag; 3-PROPERTY_LABEL: Property tag; 4-DESENSITIZATION_LABEL: Desensitization tag.
+                     * 获取Tag type. Valid values: 1 - GOVERNANCE_LABEL: Governance tag; 2 - CUSTOM_LABEL: Custom tag; 3 - PROPERTY_LABEL: Property tag; 4 - DESENSITIZATION_LABEL: Desensitized tag.
+                     * @return Type Tag type. Valid values: 1 - GOVERNANCE_LABEL: Governance tag; 2 - CUSTOM_LABEL: Custom tag; 3 - PROPERTY_LABEL: Property tag; 4 - DESENSITIZATION_LABEL: Desensitized tag.
                      * 
                      */
                     int64_t GetType() const;
 
                     /**
-                     * 设置Tag type. Valid values: 1-GOVERNANCE_LABEL: Governance tag; 2-CUSTOM_LABEL: Custom tag; 3-PROPERTY_LABEL: Property tag; 4-DESENSITIZATION_LABEL: Desensitization tag.
-                     * @param _type Tag type. Valid values: 1-GOVERNANCE_LABEL: Governance tag; 2-CUSTOM_LABEL: Custom tag; 3-PROPERTY_LABEL: Property tag; 4-DESENSITIZATION_LABEL: Desensitization tag.
+                     * 设置Tag type. Valid values: 1 - GOVERNANCE_LABEL: Governance tag; 2 - CUSTOM_LABEL: Custom tag; 3 - PROPERTY_LABEL: Property tag; 4 - DESENSITIZATION_LABEL: Desensitized tag.
+                     * @param _type Tag type. Valid values: 1 - GOVERNANCE_LABEL: Governance tag; 2 - CUSTOM_LABEL: Custom tag; 3 - PROPERTY_LABEL: Property tag; 4 - DESENSITIZATION_LABEL: Desensitized tag.
                      * 
                      */
                     void SetType(const int64_t& _type);
@@ -280,15 +280,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取Tag source type. Valid values: 1-System; 2-Custom.
-                     * @return SourceType Tag source type. Valid values: 1-System; 2-Custom.
+                     * 获取Tag source type. Valid values: 1 - system; 2 - custom.
+                     * @return SourceType Tag source type. Valid values: 1 - system; 2 - custom.
                      * 
                      */
                     int64_t GetSourceType() const;
 
                     /**
-                     * 设置Tag source type. Valid values: 1-System; 2-Custom.
-                     * @param _sourceType Tag source type. Valid values: 1-System; 2-Custom.
+                     * 设置Tag source type. Valid values: 1 - system; 2 - custom.
+                     * @param _sourceType Tag source type. Valid values: 1 - system; 2 - custom.
                      * 
                      */
                     void SetSourceType(const int64_t& _sourceType);
@@ -369,7 +369,7 @@ namespace TencentCloud
                     bool m_workspaceIdHasBeenSet;
 
                     /**
-                     * Management status. Valid values: 1-UNCONTROLLED: Unmanaged; 2-SYSTEM_CONTROLLED: System-defined and managed; 3-CUSTOMER_CONTROLLED: User-defined and managed.
+                     * Management status. Valid values: 1 - UNCONTROLLED: unmanaged; 2 - SYSTEM_CONTROLLED: system-defined and managed; 3 - CUSTOMER_CONTROLLED: user-defined and managed.
                      */
                     int64_t m_control;
                     bool m_controlHasBeenSet;
@@ -399,19 +399,19 @@ namespace TencentCloud
                     bool m_modifyTimeHasBeenSet;
 
                     /**
-                     * List of tag values. It can be empty when TagType=4 (desensitized tag).
+                     * List of tag values. This parameter can be empty when TagType=4 (desensitized tag).
                      */
                     std::vector<TagValueItem> m_tagValues;
                     bool m_tagValuesHasBeenSet;
 
                     /**
-                     * Tag type. Valid values: 1-GOVERNANCE_LABEL: Governance tag; 2-CUSTOM_LABEL: Custom tag; 3-PROPERTY_LABEL: Property tag; 4-DESENSITIZATION_LABEL: Desensitization tag.
+                     * Tag type. Valid values: 1 - GOVERNANCE_LABEL: Governance tag; 2 - CUSTOM_LABEL: Custom tag; 3 - PROPERTY_LABEL: Property tag; 4 - DESENSITIZATION_LABEL: Desensitized tag.
                      */
                     int64_t m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * Tag source type. Valid values: 1-System; 2-Custom.
+                     * Tag source type. Valid values: 1 - system; 2 - custom.
                      */
                     int64_t m_sourceType;
                     bool m_sourceTypeHasBeenSet;

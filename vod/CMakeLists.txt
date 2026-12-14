@@ -127,6 +127,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/AiReviewTaskPoliticalOcrResult.h
   include/tencentcloud/vod/v20180717/model/VideoDubbingAsyncInput.h
   include/tencentcloud/vod/v20180717/model/QualityEnhanceTask.h
+  include/tencentcloud/vod/v20180717/model/MediaMiniProgramReviewElem.h
   include/tencentcloud/vod/v20180717/model/AiSampleWord.h
   include/tencentcloud/vod/v20180717/model/OverrideTranscodeParameter.h
   include/tencentcloud/vod/v20180717/model/PoliticalOcrReviewTemplateInfo.h
@@ -293,7 +294,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/WatermarkConfigureInfoForUpdate.h
   include/tencentcloud/vod/v20180717/model/ModifyQualityInspectTemplateResponse.h
   include/tencentcloud/vod/v20180717/model/AigcAudioTaskInput.h
-  include/tencentcloud/vod/v20180717/model/MediaMiniProgramReviewElem.h
+  include/tencentcloud/vod/v20180717/model/AigcModelQuotaWithUsage.h
   include/tencentcloud/vod/v20180717/model/ModifyAdaptiveDynamicStreamingTemplateRequest.h
   include/tencentcloud/vod/v20180717/model/ForbidMediaDistributionRequest.h
   include/tencentcloud/vod/v20180717/model/DescribeAIRecognitionTemplatesResponse.h
@@ -537,6 +538,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/ProhibitedOcrReviewTemplateInfo.h
   include/tencentcloud/vod/v20180717/model/MPSSubTaskResult.h
   include/tencentcloud/vod/v20180717/model/CloneVoiceSyncResponse.h
+  include/tencentcloud/vod/v20180717/model/SplitMediaTaskInput.h
   include/tencentcloud/vod/v20180717/model/ImportMediaKnowledgeResponse.h
   include/tencentcloud/vod/v20180717/model/RestoreMediaResponse.h
   include/tencentcloud/vod/v20180717/model/ImageUnderstandingItem.h
@@ -871,6 +873,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/UserDefineConfigureInfoForUpdate.h
   include/tencentcloud/vod/v20180717/model/TerrorismConfigureInfo.h
   include/tencentcloud/vod/v20180717/model/ExtractTraceWatermarkTaskInput.h
+  include/tencentcloud/vod/v20180717/model/DescribeAigcUsageDataResponse.h
   include/tencentcloud/vod/v20180717/model/AiReviewPoliticalAsrTaskOutput.h
   include/tencentcloud/vod/v20180717/model/KnowledgeAnalysisResult.h
   include/tencentcloud/vod/v20180717/model/ModifyClassRequest.h
@@ -978,6 +981,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/DomainHTTPSConfig.h
   include/tencentcloud/vod/v20180717/model/DescribeMediaProcessUsageDataResponse.h
   include/tencentcloud/vod/v20180717/model/DescribeSuperPlayerConfigsRequest.h
+  include/tencentcloud/vod/v20180717/model/VoiceSlotInfo.h
   include/tencentcloud/vod/v20180717/model/ReduceMediaBitrateMediaProcessTaskResult.h
   include/tencentcloud/vod/v20180717/model/CreateAigcAdvancedCustomElementOutput.h
   include/tencentcloud/vod/v20180717/model/AiRecognitionTaskOcrFullTextResultInput.h
@@ -1114,7 +1118,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/DescribePersonSamplesResponse.h
   include/tencentcloud/vod/v20180717/model/ExtractCopyRightWatermarkTaskOutput.h
   include/tencentcloud/vod/v20180717/model/AigcAudioReferenceVideoInfo.h
-  include/tencentcloud/vod/v20180717/model/SplitMediaTaskInput.h
+  include/tencentcloud/vod/v20180717/model/ImageMaskInfo.h
   include/tencentcloud/vod/v20180717/model/DescribeVodDomainsRequest.h
   include/tencentcloud/vod/v20180717/model/PornConfigureInfo.h
   include/tencentcloud/vod/v20180717/model/AiRecognitionTaskObjectSeqmentItem.h
@@ -1173,7 +1177,7 @@ set(vod_public_header_model
   include/tencentcloud/vod/v20180717/model/MediaAiAnalysisFrameTagItem.h
   include/tencentcloud/vod/v20180717/model/DeleteKnowledgeBaseRequest.h
   include/tencentcloud/vod/v20180717/model/QualityInspectItem.h
-  include/tencentcloud/vod/v20180717/model/DescribeAigcUsageDataResponse.h
+  include/tencentcloud/vod/v20180717/model/CharacterSceneConfig.h
   include/tencentcloud/vod/v20180717/model/DescribeCLSPushTargetsResponse.h
   include/tencentcloud/vod/v20180717/model/PullUploadTask.h
   include/tencentcloud/vod/v20180717/model/DescribeImageProcessingTemplatesResponse.h
@@ -1350,6 +1354,7 @@ set(vod_src
   src/v20180717/model/AiReviewTaskPoliticalOcrResult.cpp
   src/v20180717/model/VideoDubbingAsyncInput.cpp
   src/v20180717/model/QualityEnhanceTask.cpp
+  src/v20180717/model/MediaMiniProgramReviewElem.cpp
   src/v20180717/model/AiSampleWord.cpp
   src/v20180717/model/OverrideTranscodeParameter.cpp
   src/v20180717/model/PoliticalOcrReviewTemplateInfo.cpp
@@ -1516,7 +1521,7 @@ set(vod_src
   src/v20180717/model/WatermarkConfigureInfoForUpdate.cpp
   src/v20180717/model/ModifyQualityInspectTemplateResponse.cpp
   src/v20180717/model/AigcAudioTaskInput.cpp
-  src/v20180717/model/MediaMiniProgramReviewElem.cpp
+  src/v20180717/model/AigcModelQuotaWithUsage.cpp
   src/v20180717/model/ModifyAdaptiveDynamicStreamingTemplateRequest.cpp
   src/v20180717/model/ForbidMediaDistributionRequest.cpp
   src/v20180717/model/DescribeAIRecognitionTemplatesResponse.cpp
@@ -1760,6 +1765,7 @@ set(vod_src
   src/v20180717/model/ProhibitedOcrReviewTemplateInfo.cpp
   src/v20180717/model/MPSSubTaskResult.cpp
   src/v20180717/model/CloneVoiceSyncResponse.cpp
+  src/v20180717/model/SplitMediaTaskInput.cpp
   src/v20180717/model/ImportMediaKnowledgeResponse.cpp
   src/v20180717/model/RestoreMediaResponse.cpp
   src/v20180717/model/ImageUnderstandingItem.cpp
@@ -2094,6 +2100,7 @@ set(vod_src
   src/v20180717/model/UserDefineConfigureInfoForUpdate.cpp
   src/v20180717/model/TerrorismConfigureInfo.cpp
   src/v20180717/model/ExtractTraceWatermarkTaskInput.cpp
+  src/v20180717/model/DescribeAigcUsageDataResponse.cpp
   src/v20180717/model/AiReviewPoliticalAsrTaskOutput.cpp
   src/v20180717/model/KnowledgeAnalysisResult.cpp
   src/v20180717/model/ModifyClassRequest.cpp
@@ -2201,6 +2208,7 @@ set(vod_src
   src/v20180717/model/DomainHTTPSConfig.cpp
   src/v20180717/model/DescribeMediaProcessUsageDataResponse.cpp
   src/v20180717/model/DescribeSuperPlayerConfigsRequest.cpp
+  src/v20180717/model/VoiceSlotInfo.cpp
   src/v20180717/model/ReduceMediaBitrateMediaProcessTaskResult.cpp
   src/v20180717/model/CreateAigcAdvancedCustomElementOutput.cpp
   src/v20180717/model/AiRecognitionTaskOcrFullTextResultInput.cpp
@@ -2337,7 +2345,7 @@ set(vod_src
   src/v20180717/model/DescribePersonSamplesResponse.cpp
   src/v20180717/model/ExtractCopyRightWatermarkTaskOutput.cpp
   src/v20180717/model/AigcAudioReferenceVideoInfo.cpp
-  src/v20180717/model/SplitMediaTaskInput.cpp
+  src/v20180717/model/ImageMaskInfo.cpp
   src/v20180717/model/DescribeVodDomainsRequest.cpp
   src/v20180717/model/PornConfigureInfo.cpp
   src/v20180717/model/AiRecognitionTaskObjectSeqmentItem.cpp
@@ -2396,7 +2404,7 @@ set(vod_src
   src/v20180717/model/MediaAiAnalysisFrameTagItem.cpp
   src/v20180717/model/DeleteKnowledgeBaseRequest.cpp
   src/v20180717/model/QualityInspectItem.cpp
-  src/v20180717/model/DescribeAigcUsageDataResponse.cpp
+  src/v20180717/model/CharacterSceneConfig.cpp
   src/v20180717/model/DescribeCLSPushTargetsResponse.cpp
   src/v20180717/model/PullUploadTask.cpp
   src/v20180717/model/DescribeImageProcessingTemplatesResponse.cpp

@@ -47,19 +47,19 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Media asset subtitle ID, used for media asset subtitle management. Valid only when Format is vtt.
-<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
-                     * @return Id Media asset subtitle ID, used for media asset subtitle management. Valid only when Format is vtt.
-<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
+                     * 获取Media asset subtitle ID, used for media asset subtitle management. It is valid only when Format is vtt.
+<font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z.
+                     * @return Id Media asset subtitle ID, used for media asset subtitle management. It is valid only when Format is vtt.
+<font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z.
                      * 
                      */
                     std::string GetId() const;
 
                     /**
-                     * 设置Media asset subtitle ID, used for media asset subtitle management. Valid only when Format is vtt.
-<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
-                     * @param _id Media asset subtitle ID, used for media asset subtitle management. Valid only when Format is vtt.
-<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
+                     * 设置Media asset subtitle ID, used for media asset subtitle management. It is valid only when Format is vtt.
+<font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z.
+                     * @param _id Media asset subtitle ID, used for media asset subtitle management. It is valid only when Format is vtt.
+<font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z.
                      * 
                      */
                     void SetId(const std::string& _id);
@@ -72,19 +72,19 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取Media asset subtitle name for player display. Valid only when Format is vtt.
-<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
-                     * @return Name Media asset subtitle name for player display. Valid only when Format is vtt.
-<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
+                     * 获取Media asset subtitle name, used for player display. It is valid only when Format is vtt.
+<font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z.
+                     * @return Name Media asset subtitle name, used for player display. It is valid only when Format is vtt.
+<font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z.
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置Media asset subtitle name for player display. Valid only when Format is vtt.
-<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
-                     * @param _name Media asset subtitle name for player display. Valid only when Format is vtt.
-<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
+                     * 设置Media asset subtitle name, used for player display. It is valid only when Format is vtt.
+<font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z.
+                     * @param _name Media asset subtitle name, used for player display. It is valid only when Format is vtt.
+<font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z.
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -120,10 +120,10 @@ namespace TencentCloud
                     /**
                      * 获取Subtitle file format. Valid values:
 <li>vtt: WebVTT subtitle file;</li>
-<li>srt: SRT Subtitle File.</li>
+<li>srt: SRT subtitle file.</li>
                      * @return Format Subtitle file format. Valid values:
 <li>vtt: WebVTT subtitle file;</li>
-<li>srt: SRT Subtitle File.</li>
+<li>srt: SRT subtitle file.</li>
                      * 
                      */
                     std::string GetFormat() const;
@@ -131,10 +131,10 @@ namespace TencentCloud
                     /**
                      * 设置Subtitle file format. Valid values:
 <li>vtt: WebVTT subtitle file;</li>
-<li>srt: SRT Subtitle File.</li>
+<li>srt: SRT subtitle file.</li>
                      * @param _format Subtitle file format. Valid values:
 <li>vtt: WebVTT subtitle file;</li>
-<li>srt: SRT Subtitle File.</li>
+<li>srt: SRT subtitle file.</li>
                      * 
                      */
                     void SetFormat(const std::string& _format);
@@ -170,15 +170,15 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Media asset subtitle ID, used for media asset subtitle management. Valid only when Format is vtt.
-<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
+                     * Media asset subtitle ID, used for media asset subtitle management. It is valid only when Format is vtt.
+<font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z.
                      */
                     std::string m_id;
                     bool m_idHasBeenSet;
 
                     /**
-                     * Media asset subtitle name for player display. Valid only when Format is vtt.
-<font color=red>Note:</font> For tasks earlier than 2024-11-01T10:00:00Z, this field is invalid.
+                     * Media asset subtitle name, used for player display. It is valid only when Format is vtt.
+<font color=red>Note:</font> This field is invalid for tasks before 2024-11-01T10:00:00Z.
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
@@ -192,7 +192,7 @@ namespace TencentCloud
                     /**
                      * Subtitle file format. Valid values:
 <li>vtt: WebVTT subtitle file;</li>
-<li>srt: SRT Subtitle File.</li>
+<li>srt: SRT subtitle file.</li>
                      */
                     std::string m_format;
                     bool m_formatHasBeenSet;

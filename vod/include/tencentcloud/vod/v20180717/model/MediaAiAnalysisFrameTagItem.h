@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Intelligent frame-specific tagging result information.
+                * Information about intelligent frame-by-frame labeling results.
                 */
                 class MediaAiAnalysisFrameTagItem : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取By frame tag name.
-                     * @return Tag By frame tag name.
+                     * 获取Frame-by-frame label name.
+                     * @return Tag Frame-by-frame label name.
                      * 
                      */
                     std::string GetTag() const;
 
                     /**
-                     * 设置By frame tag name.
-                     * @param _tag By frame tag name.
+                     * 设置Frame-by-frame label name.
+                     * @param _tag Frame-by-frame label name.
                      * 
                      */
                     void SetTag(const std::string& _tag);
@@ -68,19 +68,19 @@ namespace TencentCloud
                     bool TagHasBeenSet() const;
 
                     /**
-                     * 获取Classification list by frame tag name. CategorySet.N indicates the (N+1)-th level category.
-For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scenario" and CategorySet.1 is "building", indicating the frame tag is "tower", with "scenario" as the level-1 category and "building" as the level-2 category.
-                     * @return CategorySet Classification list by frame tag name. CategorySet.N indicates the (N+1)-th level category.
-For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scenario" and CategorySet.1 is "building", indicating the frame tag is "tower", with "scenario" as the level-1 category and "building" as the level-2 category.
+                     * 获取List of categories for the frame-by-frame label name. CategorySet.N represents the (N+1)th level category.
+For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scene", and CategorySet.1 is "building", indicating that the frame-by-frame label is "tower", with the level-1 category being "scene" and the level-2 category being "building".
+                     * @return CategorySet List of categories for the frame-by-frame label name. CategorySet.N represents the (N+1)th level category.
+For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scene", and CategorySet.1 is "building", indicating that the frame-by-frame label is "tower", with the level-1 category being "scene" and the level-2 category being "building".
                      * 
                      */
                     std::vector<std::string> GetCategorySet() const;
 
                     /**
-                     * 设置Classification list by frame tag name. CategorySet.N indicates the (N+1)-th level category.
-For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scenario" and CategorySet.1 is "building", indicating the frame tag is "tower", with "scenario" as the level-1 category and "building" as the level-2 category.
-                     * @param _categorySet Classification list by frame tag name. CategorySet.N indicates the (N+1)-th level category.
-For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scenario" and CategorySet.1 is "building", indicating the frame tag is "tower", with "scenario" as the level-1 category and "building" as the level-2 category.
+                     * 设置List of categories for the frame-by-frame label name. CategorySet.N represents the (N+1)th level category.
+For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scene", and CategorySet.1 is "building", indicating that the frame-by-frame label is "tower", with the level-1 category being "scene" and the level-2 category being "building".
+                     * @param _categorySet List of categories for the frame-by-frame label name. CategorySet.N represents the (N+1)th level category.
+For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scene", and CategorySet.1 is "building", indicating that the frame-by-frame label is "tower", with the level-1 category being "scene" and the level-2 category being "building".
                      * 
                      */
                     void SetCategorySet(const std::vector<std::string>& _categorySet);
@@ -93,15 +93,15 @@ For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0
                     bool CategorySetHasBeenSet() const;
 
                     /**
-                     * 获取Confidence of the frame tagging, with a value range from 0 to 100.
-                     * @return Confidence Confidence of the frame tagging, with a value range from 0 to 100.
+                     * 获取Confidence score of the frame-by-frame label. Valid values: 0–100.
+                     * @return Confidence Confidence score of the frame-by-frame label. Valid values: 0–100.
                      * 
                      */
                     double GetConfidence() const;
 
                     /**
-                     * 设置Confidence of the frame tagging, with a value range from 0 to 100.
-                     * @param _confidence Confidence of the frame tagging, with a value range from 0 to 100.
+                     * 设置Confidence score of the frame-by-frame label. Valid values: 0–100.
+                     * @param _confidence Confidence score of the frame-by-frame label. Valid values: 0–100.
                      * 
                      */
                     void SetConfidence(const double& _confidence);
@@ -116,20 +116,20 @@ For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0
                 private:
 
                     /**
-                     * By frame tag name.
+                     * Frame-by-frame label name.
                      */
                     std::string m_tag;
                     bool m_tagHasBeenSet;
 
                     /**
-                     * Classification list by frame tag name. CategorySet.N indicates the (N+1)-th level category.
-For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scenario" and CategorySet.1 is "building", indicating the frame tag is "tower", with "scenario" as the level-1 category and "building" as the level-2 category.
+                     * List of categories for the frame-by-frame label name. CategorySet.N represents the (N+1)th level category.
+For example, if Tag is "tower", CategorySet contains two elements: CategorySet.0 is "scene", and CategorySet.1 is "building", indicating that the frame-by-frame label is "tower", with the level-1 category being "scene" and the level-2 category being "building".
                      */
                     std::vector<std::string> m_categorySet;
                     bool m_categorySetHasBeenSet;
 
                     /**
-                     * Confidence of the frame tagging, with a value range from 0 to 100.
+                     * Confidence score of the frame-by-frame label. Valid values: 0–100.
                      */
                     double m_confidence;
                     bool m_confidenceHasBeenSet;
