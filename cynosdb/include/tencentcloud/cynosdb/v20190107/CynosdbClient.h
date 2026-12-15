@@ -261,6 +261,8 @@
 #include <tencentcloud/cynosdb/v20190107/model/DescribeRollbackTimeRangeResponse.h>
 #include <tencentcloud/cynosdb/v20190107/model/DescribeSQLExecutionPlanRequest.h>
 #include <tencentcloud/cynosdb/v20190107/model/DescribeSQLExecutionPlanResponse.h>
+#include <tencentcloud/cynosdb/v20190107/model/DescribeSSLStatusRequest.h>
+#include <tencentcloud/cynosdb/v20190107/model/DescribeSSLStatusResponse.h>
 #include <tencentcloud/cynosdb/v20190107/model/DescribeSaveBackupClustersRequest.h>
 #include <tencentcloud/cynosdb/v20190107/model/DescribeSaveBackupClustersResponse.h>
 #include <tencentcloud/cynosdb/v20190107/model/DescribeServerlessInstanceSpecsRequest.h>
@@ -385,6 +387,8 @@
 #include <tencentcloud/cynosdb/v20190107/model/ModifyResourcePackageNameResponse.h>
 #include <tencentcloud/cynosdb/v20190107/model/ModifyResourcePackagesDeductionPriorityRequest.h>
 #include <tencentcloud/cynosdb/v20190107/model/ModifyResourcePackagesDeductionPriorityResponse.h>
+#include <tencentcloud/cynosdb/v20190107/model/ModifySSLRequest.h>
+#include <tencentcloud/cynosdb/v20190107/model/ModifySSLResponse.h>
 #include <tencentcloud/cynosdb/v20190107/model/ModifyServerlessStrategyRequest.h>
 #include <tencentcloud/cynosdb/v20190107/model/ModifyServerlessStrategyResponse.h>
 #include <tencentcloud/cynosdb/v20190107/model/ModifySnapBackupCrossRegionConfigRequest.h>
@@ -413,6 +417,8 @@
 #include <tencentcloud/cynosdb/v20190107/model/OpenClusterTransparentEncryptResponse.h>
 #include <tencentcloud/cynosdb/v20190107/model/OpenReadOnlyInstanceExclusiveAccessRequest.h>
 #include <tencentcloud/cynosdb/v20190107/model/OpenReadOnlyInstanceExclusiveAccessResponse.h>
+#include <tencentcloud/cynosdb/v20190107/model/OpenSSLRequest.h>
+#include <tencentcloud/cynosdb/v20190107/model/OpenSSLResponse.h>
 #include <tencentcloud/cynosdb/v20190107/model/OpenWanRequest.h>
 #include <tencentcloud/cynosdb/v20190107/model/OpenWanResponse.h>
 #include <tencentcloud/cynosdb/v20190107/model/PauseServerlessRequest.h>
@@ -848,6 +854,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeSQLExecutionPlanResponse> DescribeSQLExecutionPlanOutcome;
                 typedef std::future<DescribeSQLExecutionPlanOutcome> DescribeSQLExecutionPlanOutcomeCallable;
                 typedef std::function<void(const CynosdbClient*, const Model::DescribeSQLExecutionPlanRequest&, DescribeSQLExecutionPlanOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeSQLExecutionPlanAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeSSLStatusResponse> DescribeSSLStatusOutcome;
+                typedef std::future<DescribeSSLStatusOutcome> DescribeSSLStatusOutcomeCallable;
+                typedef std::function<void(const CynosdbClient*, const Model::DescribeSSLStatusRequest&, DescribeSSLStatusOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeSSLStatusAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeSaveBackupClustersResponse> DescribeSaveBackupClustersOutcome;
                 typedef std::future<DescribeSaveBackupClustersOutcome> DescribeSaveBackupClustersOutcomeCallable;
                 typedef std::function<void(const CynosdbClient*, const Model::DescribeSaveBackupClustersRequest&, DescribeSaveBackupClustersOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeSaveBackupClustersAsyncHandler;
@@ -1034,6 +1043,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyResourcePackagesDeductionPriorityResponse> ModifyResourcePackagesDeductionPriorityOutcome;
                 typedef std::future<ModifyResourcePackagesDeductionPriorityOutcome> ModifyResourcePackagesDeductionPriorityOutcomeCallable;
                 typedef std::function<void(const CynosdbClient*, const Model::ModifyResourcePackagesDeductionPriorityRequest&, ModifyResourcePackagesDeductionPriorityOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyResourcePackagesDeductionPriorityAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifySSLResponse> ModifySSLOutcome;
+                typedef std::future<ModifySSLOutcome> ModifySSLOutcomeCallable;
+                typedef std::function<void(const CynosdbClient*, const Model::ModifySSLRequest&, ModifySSLOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifySSLAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyServerlessStrategyResponse> ModifyServerlessStrategyOutcome;
                 typedef std::future<ModifyServerlessStrategyOutcome> ModifyServerlessStrategyOutcomeCallable;
                 typedef std::function<void(const CynosdbClient*, const Model::ModifyServerlessStrategyRequest&, ModifyServerlessStrategyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyServerlessStrategyAsyncHandler;
@@ -1076,6 +1088,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::OpenReadOnlyInstanceExclusiveAccessResponse> OpenReadOnlyInstanceExclusiveAccessOutcome;
                 typedef std::future<OpenReadOnlyInstanceExclusiveAccessOutcome> OpenReadOnlyInstanceExclusiveAccessOutcomeCallable;
                 typedef std::function<void(const CynosdbClient*, const Model::OpenReadOnlyInstanceExclusiveAccessRequest&, OpenReadOnlyInstanceExclusiveAccessOutcome, const std::shared_ptr<const AsyncCallerContext>&)> OpenReadOnlyInstanceExclusiveAccessAsyncHandler;
+                typedef Outcome<Core::Error, Model::OpenSSLResponse> OpenSSLOutcome;
+                typedef std::future<OpenSSLOutcome> OpenSSLOutcomeCallable;
+                typedef std::function<void(const CynosdbClient*, const Model::OpenSSLRequest&, OpenSSLOutcome, const std::shared_ptr<const AsyncCallerContext>&)> OpenSSLAsyncHandler;
                 typedef Outcome<Core::Error, Model::OpenWanResponse> OpenWanOutcome;
                 typedef std::future<OpenWanOutcome> OpenWanOutcomeCallable;
                 typedef std::function<void(const CynosdbClient*, const Model::OpenWanRequest&, OpenWanOutcome, const std::shared_ptr<const AsyncCallerContext>&)> OpenWanAsyncHandler;
@@ -1329,7 +1344,7 @@ namespace TencentCloud
                 CloseProxyEndPointOutcomeCallable CloseProxyEndPointCallable(const Model::CloseProxyEndPointRequest& request);
 
                 /**
-                 *Disable SSL encryption
+                 *This API is used to disable SSL encryption.
                  * @param req CloseSSLRequest
                  * @return CloseSSLOutcome
                  */
@@ -2247,6 +2262,15 @@ namespace TencentCloud
                 DescribeSQLExecutionPlanOutcomeCallable DescribeSQLExecutionPlanCallable(const Model::DescribeSQLExecutionPlanRequest& request);
 
                 /**
+                 *This API is used to query the SSL status of an instance.
+                 * @param req DescribeSSLStatusRequest
+                 * @return DescribeSSLStatusOutcome
+                 */
+                DescribeSSLStatusOutcome DescribeSSLStatus(const Model::DescribeSSLStatusRequest &request);
+                void DescribeSSLStatusAsync(const Model::DescribeSSLStatusRequest& request, const DescribeSSLStatusAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeSSLStatusOutcomeCallable DescribeSSLStatusCallable(const Model::DescribeSSLStatusRequest& request);
+
+                /**
                  *This API is used to query legacy backup cluster information.
                  * @param req DescribeSaveBackupClustersRequest
                  * @return DescribeSaveBackupClustersOutcome
@@ -2805,6 +2829,15 @@ namespace TencentCloud
                 ModifyResourcePackagesDeductionPriorityOutcomeCallable ModifyResourcePackagesDeductionPriorityCallable(const Model::ModifyResourcePackagesDeductionPriorityRequest& request);
 
                 /**
+                 *This API is used to replace an SSL certificate.
+                 * @param req ModifySSLRequest
+                 * @return ModifySSLOutcome
+                 */
+                ModifySSLOutcome ModifySSL(const Model::ModifySSLRequest &request);
+                void ModifySSLAsync(const Model::ModifySSLRequest& request, const ModifySSLAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifySSLOutcomeCallable ModifySSLCallable(const Model::ModifySSLRequest& request);
+
+                /**
                  *Modify a serverless policy
                  * @param req ModifyServerlessStrategyRequest
                  * @return ModifyServerlessStrategyOutcome
@@ -2929,6 +2962,15 @@ namespace TencentCloud
                 OpenReadOnlyInstanceExclusiveAccessOutcome OpenReadOnlyInstanceExclusiveAccess(const Model::OpenReadOnlyInstanceExclusiveAccessRequest &request);
                 void OpenReadOnlyInstanceExclusiveAccessAsync(const Model::OpenReadOnlyInstanceExclusiveAccessRequest& request, const OpenReadOnlyInstanceExclusiveAccessAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 OpenReadOnlyInstanceExclusiveAccessOutcomeCallable OpenReadOnlyInstanceExclusiveAccessCallable(const Model::OpenReadOnlyInstanceExclusiveAccessRequest& request);
+
+                /**
+                 *This API is used to enable SSL encryption.
+                 * @param req OpenSSLRequest
+                 * @return OpenSSLOutcome
+                 */
+                OpenSSLOutcome OpenSSL(const Model::OpenSSLRequest &request);
+                void OpenSSLAsync(const Model::OpenSSLRequest& request, const OpenSSLAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                OpenSSLOutcomeCallable OpenSSLCallable(const Model::OpenSSLRequest& request);
 
                 /**
                  *This API is used to enable public network access.

@@ -5990,6 +5990,56 @@ CynosdbClient::DescribeSQLExecutionPlanOutcomeCallable CynosdbClient::DescribeSQ
     return prom->get_future();
 }
 
+CynosdbClient::DescribeSSLStatusOutcome CynosdbClient::DescribeSSLStatus(const DescribeSSLStatusRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeSSLStatus");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeSSLStatusResponse rsp = DescribeSSLStatusResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeSSLStatusOutcome(rsp);
+        else
+            return DescribeSSLStatusOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeSSLStatusOutcome(outcome.GetError());
+    }
+}
+
+void CynosdbClient::DescribeSSLStatusAsync(const DescribeSSLStatusRequest& request, const DescribeSSLStatusAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeSSLStatusRequest&;
+    using Resp = DescribeSSLStatusResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeSSLStatus", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CynosdbClient::DescribeSSLStatusOutcomeCallable CynosdbClient::DescribeSSLStatusCallable(const DescribeSSLStatusRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeSSLStatusOutcome>>();
+    DescribeSSLStatusAsync(
+    request,
+    [prom](
+        const CynosdbClient*,
+        const DescribeSSLStatusRequest&,
+        DescribeSSLStatusOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CynosdbClient::DescribeSaveBackupClustersOutcome CynosdbClient::DescribeSaveBackupClusters(const DescribeSaveBackupClustersRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeSaveBackupClusters");
@@ -9090,6 +9140,56 @@ CynosdbClient::ModifyResourcePackagesDeductionPriorityOutcomeCallable CynosdbCli
     return prom->get_future();
 }
 
+CynosdbClient::ModifySSLOutcome CynosdbClient::ModifySSL(const ModifySSLRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifySSL");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifySSLResponse rsp = ModifySSLResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifySSLOutcome(rsp);
+        else
+            return ModifySSLOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifySSLOutcome(outcome.GetError());
+    }
+}
+
+void CynosdbClient::ModifySSLAsync(const ModifySSLRequest& request, const ModifySSLAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifySSLRequest&;
+    using Resp = ModifySSLResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifySSL", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CynosdbClient::ModifySSLOutcomeCallable CynosdbClient::ModifySSLCallable(const ModifySSLRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifySSLOutcome>>();
+    ModifySSLAsync(
+    request,
+    [prom](
+        const CynosdbClient*,
+        const ModifySSLRequest&,
+        ModifySSLOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CynosdbClient::ModifyServerlessStrategyOutcome CynosdbClient::ModifyServerlessStrategy(const ModifyServerlessStrategyRequest &request)
 {
     auto outcome = MakeRequest(request, "ModifyServerlessStrategy");
@@ -9782,6 +9882,56 @@ CynosdbClient::OpenReadOnlyInstanceExclusiveAccessOutcomeCallable CynosdbClient:
         const CynosdbClient*,
         const OpenReadOnlyInstanceExclusiveAccessRequest&,
         OpenReadOnlyInstanceExclusiveAccessOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CynosdbClient::OpenSSLOutcome CynosdbClient::OpenSSL(const OpenSSLRequest &request)
+{
+    auto outcome = MakeRequest(request, "OpenSSL");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        OpenSSLResponse rsp = OpenSSLResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return OpenSSLOutcome(rsp);
+        else
+            return OpenSSLOutcome(o.GetError());
+    }
+    else
+    {
+        return OpenSSLOutcome(outcome.GetError());
+    }
+}
+
+void CynosdbClient::OpenSSLAsync(const OpenSSLRequest& request, const OpenSSLAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const OpenSSLRequest&;
+    using Resp = OpenSSLResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "OpenSSL", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CynosdbClient::OpenSSLOutcomeCallable CynosdbClient::OpenSSLCallable(const OpenSSLRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<OpenSSLOutcome>>();
+    OpenSSLAsync(
+    request,
+    [prom](
+        const CynosdbClient*,
+        const OpenSSLRequest&,
+        OpenSSLOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
