@@ -25,6 +25,7 @@
 #include <tencentcloud/cynosdb/v20190107/model/ParamItem.h>
 #include <tencentcloud/cynosdb/v20190107/model/InstanceInitInfo.h>
 #include <tencentcloud/cynosdb/v20190107/model/ProxyConfig.h>
+#include <tencentcloud/cynosdb/v20190107/model/ServerlessQuotaConfig.h>
 
 
 namespace TencentCloud
@@ -992,6 +993,27 @@ namespace TencentCloud
                     bool AutoArchiveDelayHoursHasBeenSet() const;
 
                     /**
+                     * 获取<p>Storage architecture type. </p><p>Valid values:</p><ul><li>1.0: Version 1.0, the default value</li><li>2.0: Version 2.0</li></ul>
+                     * @return StorageVersion <p>Storage architecture type. </p><p>Valid values:</p><ul><li>1.0: Version 1.0, the default value</li><li>2.0: Version 2.0</li></ul>
+                     * 
+                     */
+                    std::string GetStorageVersion() const;
+
+                    /**
+                     * 设置<p>Storage architecture type. </p><p>Valid values:</p><ul><li>1.0: Version 1.0, the default value</li><li>2.0: Version 2.0</li></ul>
+                     * @param _storageVersion <p>Storage architecture type. </p><p>Valid values:</p><ul><li>1.0: Version 1.0, the default value</li><li>2.0: Version 2.0</li></ul>
+                     * 
+                     */
+                    void SetStorageVersion(const std::string& _storageVersion);
+
+                    /**
+                     * 判断参数 StorageVersion 是否已赋值
+                     * @return StorageVersion 是否已赋值
+                     * 
+                     */
+                    bool StorageVersionHasBeenSet() const;
+
+                    /**
                      * 获取<p>Cluster level, nullable. For example, P0, P1. (This field can be ignored.)</p>
                      * @return ClusterLevel <p>Cluster level, nullable. For example, P0, P1. (This field can be ignored.)</p>
                      * 
@@ -1074,6 +1096,27 @@ namespace TencentCloud
                      * 
                      */
                     bool SemiSyncTimeoutHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Serverless elastic configuration of the cluster instance.</p>
+                     * @return ServerlessQuotaConfigs <p>Serverless elastic configuration of the cluster instance.</p>
+                     * 
+                     */
+                    std::vector<ServerlessQuotaConfig> GetServerlessQuotaConfigs() const;
+
+                    /**
+                     * 设置<p>Serverless elastic configuration of the cluster instance.</p>
+                     * @param _serverlessQuotaConfigs <p>Serverless elastic configuration of the cluster instance.</p>
+                     * 
+                     */
+                    void SetServerlessQuotaConfigs(const std::vector<ServerlessQuotaConfig>& _serverlessQuotaConfigs);
+
+                    /**
+                     * 判断参数 ServerlessQuotaConfigs 是否已赋值
+                     * @return ServerlessQuotaConfigs 是否已赋值
+                     * 
+                     */
+                    bool ServerlessQuotaConfigsHasBeenSet() const;
 
                 private:
 
@@ -1348,6 +1391,12 @@ namespace TencentCloud
                     bool m_autoArchiveDelayHoursHasBeenSet;
 
                     /**
+                     * <p>Storage architecture type. </p><p>Valid values:</p><ul><li>1.0: Version 1.0, the default value</li><li>2.0: Version 2.0</li></ul>
+                     */
+                    std::string m_storageVersion;
+                    bool m_storageVersionHasBeenSet;
+
+                    /**
                      * <p>Cluster level, nullable. For example, P0, P1. (This field can be ignored.)</p>
                      */
                     std::string m_clusterLevel;
@@ -1370,6 +1419,12 @@ namespace TencentCloud
                      */
                     int64_t m_semiSyncTimeout;
                     bool m_semiSyncTimeoutHasBeenSet;
+
+                    /**
+                     * <p>Serverless elastic configuration of the cluster instance.</p>
+                     */
+                    std::vector<ServerlessQuotaConfig> m_serverlessQuotaConfigs;
+                    bool m_serverlessQuotaConfigsHasBeenSet;
 
                 };
             }

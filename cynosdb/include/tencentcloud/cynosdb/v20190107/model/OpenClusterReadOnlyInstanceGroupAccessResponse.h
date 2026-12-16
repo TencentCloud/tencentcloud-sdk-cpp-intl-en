@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Process ID for initiation
-                     * @return FlowId Process ID for initiation
+                     * 获取<p>Enablement process ID.</p>
+                     * @return FlowId <p>Enablement process ID.</p>
                      * 
                      */
                     int64_t GetFlowId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Process ID for initiation
+                     * <p>Enablement process ID.</p>
                      */
                     int64_t m_flowId;
                     bool m_flowIdHasBeenSet;

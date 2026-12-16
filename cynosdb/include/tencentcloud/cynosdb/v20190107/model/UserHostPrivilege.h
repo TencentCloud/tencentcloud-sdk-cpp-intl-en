@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Authorized user
-                     * @return DbUserName Authorized user
+                     * 获取<p>Authorized user.</p>
+                     * @return DbUserName <p>Authorized user.</p>
                      * 
                      */
                     std::string GetDbUserName() const;
 
                     /**
-                     * 设置Authorized user
-                     * @param _dbUserName Authorized user
+                     * 设置<p>Authorized user.</p>
+                     * @param _dbUserName <p>Authorized user.</p>
                      * 
                      */
                     void SetDbUserName(const std::string& _dbUserName);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool DbUserNameHasBeenSet() const;
 
                     /**
-                     * 获取Client IP
-                     * @return DbHost Client IP
+                     * 获取<p>Client ip.</p>
+                     * @return DbHost <p>Client ip.</p>
                      * 
                      */
                     std::string GetDbHost() const;
 
                     /**
-                     * 设置Client IP
-                     * @param _dbHost Client IP
+                     * 设置<p>Client ip.</p>
+                     * @param _dbHost <p>Client ip.</p>
                      * 
                      */
                     void SetDbHost(const std::string& _dbHost);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool DbHostHasBeenSet() const;
 
                     /**
-                     * 获取User permission
-                     * @return DbPrivilege User permission
+                     * 获取<p>User permission.</p>
+                     * @return DbPrivilege <p>User permission.</p>
                      * 
                      */
                     std::string GetDbPrivilege() const;
 
                     /**
-                     * 设置User permission
-                     * @param _dbPrivilege User permission
+                     * 设置<p>User permission.</p>
+                     * @param _dbPrivilege <p>User permission.</p>
                      * 
                      */
                     void SetDbPrivilege(const std::string& _dbPrivilege);
@@ -109,25 +109,52 @@ namespace TencentCloud
                      */
                     bool DbPrivilegeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>List of permission details.</p>
+                     * @return PrivilegeList <p>List of permission details.</p>
+                     * 
+                     */
+                    std::vector<std::string> GetPrivilegeList() const;
+
+                    /**
+                     * 设置<p>List of permission details.</p>
+                     * @param _privilegeList <p>List of permission details.</p>
+                     * 
+                     */
+                    void SetPrivilegeList(const std::vector<std::string>& _privilegeList);
+
+                    /**
+                     * 判断参数 PrivilegeList 是否已赋值
+                     * @return PrivilegeList 是否已赋值
+                     * 
+                     */
+                    bool PrivilegeListHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Authorized user
+                     * <p>Authorized user.</p>
                      */
                     std::string m_dbUserName;
                     bool m_dbUserNameHasBeenSet;
 
                     /**
-                     * Client IP
+                     * <p>Client ip.</p>
                      */
                     std::string m_dbHost;
                     bool m_dbHostHasBeenSet;
 
                     /**
-                     * User permission
+                     * <p>User permission.</p>
                      */
                     std::string m_dbPrivilege;
                     bool m_dbPrivilegeHasBeenSet;
+
+                    /**
+                     * <p>List of permission details.</p>
+                     */
+                    std::vector<std::string> m_privilegeList;
+                    bool m_privilegeListHasBeenSet;
 
                 };
             }

@@ -89,6 +89,8 @@
 #include <tencentcloud/cynosdb/v20190107/model/CreateProxyResponse.h>
 #include <tencentcloud/cynosdb/v20190107/model/CreateProxyEndPointRequest.h>
 #include <tencentcloud/cynosdb/v20190107/model/CreateProxyEndPointResponse.h>
+#include <tencentcloud/cynosdb/v20190107/model/CreateProxyEndPointsRequest.h>
+#include <tencentcloud/cynosdb/v20190107/model/CreateProxyEndPointsResponse.h>
 #include <tencentcloud/cynosdb/v20190107/model/CreateResourcePackageRequest.h>
 #include <tencentcloud/cynosdb/v20190107/model/CreateResourcePackageResponse.h>
 #include <tencentcloud/cynosdb/v20190107/model/CreateVaultRequest.h>
@@ -189,6 +191,8 @@
 #include <tencentcloud/cynosdb/v20190107/model/DescribeInstanceErrorLogsResponse.h>
 #include <tencentcloud/cynosdb/v20190107/model/DescribeInstanceParamsRequest.h>
 #include <tencentcloud/cynosdb/v20190107/model/DescribeInstanceParamsResponse.h>
+#include <tencentcloud/cynosdb/v20190107/model/DescribeInstanceServerlessQuotaRequest.h>
+#include <tencentcloud/cynosdb/v20190107/model/DescribeInstanceServerlessQuotaResponse.h>
 #include <tencentcloud/cynosdb/v20190107/model/DescribeInstanceSlowQueriesRequest.h>
 #include <tencentcloud/cynosdb/v20190107/model/DescribeInstanceSlowQueriesResponse.h>
 #include <tencentcloud/cynosdb/v20190107/model/DescribeInstanceSpecsRequest.h>
@@ -453,6 +457,8 @@
 #include <tencentcloud/cynosdb/v20190107/model/SearchClusterDatabasesResponse.h>
 #include <tencentcloud/cynosdb/v20190107/model/SearchClusterTablesRequest.h>
 #include <tencentcloud/cynosdb/v20190107/model/SearchClusterTablesResponse.h>
+#include <tencentcloud/cynosdb/v20190107/model/SetInstanceServerlessQuotaRequest.h>
+#include <tencentcloud/cynosdb/v20190107/model/SetInstanceServerlessQuotaResponse.h>
 #include <tencentcloud/cynosdb/v20190107/model/SetLibraDBClusterRenewFlagRequest.h>
 #include <tencentcloud/cynosdb/v20190107/model/SetLibraDBClusterRenewFlagResponse.h>
 #include <tencentcloud/cynosdb/v20190107/model/SetRenewFlagRequest.h>
@@ -596,6 +602,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateProxyEndPointResponse> CreateProxyEndPointOutcome;
                 typedef std::future<CreateProxyEndPointOutcome> CreateProxyEndPointOutcomeCallable;
                 typedef std::function<void(const CynosdbClient*, const Model::CreateProxyEndPointRequest&, CreateProxyEndPointOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateProxyEndPointAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateProxyEndPointsResponse> CreateProxyEndPointsOutcome;
+                typedef std::future<CreateProxyEndPointsOutcome> CreateProxyEndPointsOutcomeCallable;
+                typedef std::function<void(const CynosdbClient*, const Model::CreateProxyEndPointsRequest&, CreateProxyEndPointsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateProxyEndPointsAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateResourcePackageResponse> CreateResourcePackageOutcome;
                 typedef std::future<CreateResourcePackageOutcome> CreateResourcePackageOutcomeCallable;
                 typedef std::function<void(const CynosdbClient*, const Model::CreateResourcePackageRequest&, CreateResourcePackageOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateResourcePackageAsyncHandler;
@@ -746,6 +755,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeInstanceParamsResponse> DescribeInstanceParamsOutcome;
                 typedef std::future<DescribeInstanceParamsOutcome> DescribeInstanceParamsOutcomeCallable;
                 typedef std::function<void(const CynosdbClient*, const Model::DescribeInstanceParamsRequest&, DescribeInstanceParamsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeInstanceParamsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeInstanceServerlessQuotaResponse> DescribeInstanceServerlessQuotaOutcome;
+                typedef std::future<DescribeInstanceServerlessQuotaOutcome> DescribeInstanceServerlessQuotaOutcomeCallable;
+                typedef std::function<void(const CynosdbClient*, const Model::DescribeInstanceServerlessQuotaRequest&, DescribeInstanceServerlessQuotaOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeInstanceServerlessQuotaAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeInstanceSlowQueriesResponse> DescribeInstanceSlowQueriesOutcome;
                 typedef std::future<DescribeInstanceSlowQueriesOutcome> DescribeInstanceSlowQueriesOutcomeCallable;
                 typedef std::function<void(const CynosdbClient*, const Model::DescribeInstanceSlowQueriesRequest&, DescribeInstanceSlowQueriesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeInstanceSlowQueriesAsyncHandler;
@@ -1142,6 +1154,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::SearchClusterTablesResponse> SearchClusterTablesOutcome;
                 typedef std::future<SearchClusterTablesOutcome> SearchClusterTablesOutcomeCallable;
                 typedef std::function<void(const CynosdbClient*, const Model::SearchClusterTablesRequest&, SearchClusterTablesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> SearchClusterTablesAsyncHandler;
+                typedef Outcome<Core::Error, Model::SetInstanceServerlessQuotaResponse> SetInstanceServerlessQuotaOutcome;
+                typedef std::future<SetInstanceServerlessQuotaOutcome> SetInstanceServerlessQuotaOutcomeCallable;
+                typedef std::function<void(const CynosdbClient*, const Model::SetInstanceServerlessQuotaRequest&, SetInstanceServerlessQuotaOutcome, const std::shared_ptr<const AsyncCallerContext>&)> SetInstanceServerlessQuotaAsyncHandler;
                 typedef Outcome<Core::Error, Model::SetLibraDBClusterRenewFlagResponse> SetLibraDBClusterRenewFlagOutcome;
                 typedef std::future<SetLibraDBClusterRenewFlagOutcome> SetLibraDBClusterRenewFlagOutcomeCallable;
                 typedef std::function<void(const CynosdbClient*, const Model::SetLibraDBClusterRenewFlagRequest&, SetLibraDBClusterRenewFlagOutcome, const std::shared_ptr<const AsyncCallerContext>&)> SetLibraDBClusterRenewFlagAsyncHandler;
@@ -1486,6 +1501,15 @@ namespace TencentCloud
                 CreateProxyEndPointOutcome CreateProxyEndPoint(const Model::CreateProxyEndPointRequest &request);
                 void CreateProxyEndPointAsync(const Model::CreateProxyEndPointRequest& request, const CreateProxyEndPointAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 CreateProxyEndPointOutcomeCallable CreateProxyEndPointCallable(const Model::CreateProxyEndPointRequest& request);
+
+                /**
+                 *This API is used to create database proxy connection points in batches.
+                 * @param req CreateProxyEndPointsRequest
+                 * @return CreateProxyEndPointsOutcome
+                 */
+                CreateProxyEndPointsOutcome CreateProxyEndPoints(const Model::CreateProxyEndPointsRequest &request);
+                void CreateProxyEndPointsAsync(const Model::CreateProxyEndPointsRequest& request, const CreateProxyEndPointsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateProxyEndPointsOutcomeCallable CreateProxyEndPointsCallable(const Model::CreateProxyEndPointsRequest& request);
 
                 /**
                  *This API is used to create a resource package.
@@ -1936,6 +1960,15 @@ namespace TencentCloud
                 DescribeInstanceParamsOutcome DescribeInstanceParams(const Model::DescribeInstanceParamsRequest &request);
                 void DescribeInstanceParamsAsync(const Model::DescribeInstanceParamsRequest& request, const DescribeInstanceParamsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeInstanceParamsOutcomeCallable DescribeInstanceParamsCallable(const Model::DescribeInstanceParamsRequest& request);
+
+                /**
+                 *This API is used to query the serverless elastic configuration of a cluster.
+                 * @param req DescribeInstanceServerlessQuotaRequest
+                 * @return DescribeInstanceServerlessQuotaOutcome
+                 */
+                DescribeInstanceServerlessQuotaOutcome DescribeInstanceServerlessQuota(const Model::DescribeInstanceServerlessQuotaRequest &request);
+                void DescribeInstanceServerlessQuotaAsync(const Model::DescribeInstanceServerlessQuotaRequest& request, const DescribeInstanceServerlessQuotaAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeInstanceServerlessQuotaOutcomeCallable DescribeInstanceServerlessQuotaCallable(const Model::DescribeInstanceServerlessQuotaRequest& request);
 
                 /**
                  *This API is used to query the slow log details of an instance. Subject to platform return size limits, return results may be truncated if they are too large.
@@ -3124,6 +3157,15 @@ namespace TencentCloud
                 SearchClusterTablesOutcome SearchClusterTables(const Model::SearchClusterTablesRequest &request);
                 void SearchClusterTablesAsync(const Model::SearchClusterTablesRequest& request, const SearchClusterTablesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 SearchClusterTablesOutcomeCallable SearchClusterTablesCallable(const Model::SearchClusterTablesRequest& request);
+
+                /**
+                 *This API is used to convert a standard cluster into a Serverless cluster.
+                 * @param req SetInstanceServerlessQuotaRequest
+                 * @return SetInstanceServerlessQuotaOutcome
+                 */
+                SetInstanceServerlessQuotaOutcome SetInstanceServerlessQuota(const Model::SetInstanceServerlessQuotaRequest &request);
+                void SetInstanceServerlessQuotaAsync(const Model::SetInstanceServerlessQuotaRequest& request, const SetInstanceServerlessQuotaAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                SetInstanceServerlessQuotaOutcomeCallable SetInstanceServerlessQuotaCallable(const Model::SetInstanceServerlessQuotaRequest& request);
 
                 /**
                  *Set whether to renew a TDSQL-C analysis cluster

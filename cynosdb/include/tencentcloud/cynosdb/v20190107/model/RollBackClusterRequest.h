@@ -45,15 +45,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Cluster ID
-                     * @return ClusterId Cluster ID
+                     * 获取<p>Cluster ID.</p>
+                     * @return ClusterId <p>Cluster ID.</p>
                      * 
                      */
                     std::string GetClusterId() const;
 
                     /**
-                     * 设置Cluster ID
-                     * @param _clusterId Cluster ID
+                     * 设置<p>Cluster ID.</p>
+                     * @param _clusterId <p>Cluster ID.</p>
                      * 
                      */
                     void SetClusterId(const std::string& _clusterId);
@@ -66,15 +66,15 @@ namespace TencentCloud
                     bool ClusterIdHasBeenSet() const;
 
                     /**
-                     * 获取Rollback policy. timeRollback: rollback by time point. snapRollback: rollback by backup file.
-                     * @return RollbackStrategy Rollback policy. timeRollback: rollback by time point. snapRollback: rollback by backup file.
+                     * 获取<p>Rollback policy. timeRollback: roll back by point in time; snapRollback: roll back by backup file.</p>
+                     * @return RollbackStrategy <p>Rollback policy. timeRollback: roll back by point in time; snapRollback: roll back by backup file.</p>
                      * 
                      */
                     std::string GetRollbackStrategy() const;
 
                     /**
-                     * 设置Rollback policy. timeRollback: rollback by time point. snapRollback: rollback by backup file.
-                     * @param _rollbackStrategy Rollback policy. timeRollback: rollback by time point. snapRollback: rollback by backup file.
+                     * 设置<p>Rollback policy. timeRollback: roll back by point in time; snapRollback: roll back by backup file.</p>
+                     * @param _rollbackStrategy <p>Rollback policy. timeRollback: roll back by point in time; snapRollback: roll back by backup file.</p>
                      * 
                      */
                     void SetRollbackStrategy(const std::string& _rollbackStrategy);
@@ -87,19 +87,15 @@ namespace TencentCloud
                     bool RollbackStrategyHasBeenSet() const;
 
                     /**
-                     * 获取Backup file ID.
-Required when the rollback policy is rollback by backup file.
-                     * @return RollbackId Backup file ID.
-Required when the rollback policy is rollback by backup file.
+                     * 获取<p>Backup file ID.<br>Required when the rollback policy is snapRollback.</p>
+                     * @return RollbackId <p>Backup file ID.<br>Required when the rollback policy is snapRollback.</p>
                      * 
                      */
                     uint64_t GetRollbackId() const;
 
                     /**
-                     * 设置Backup file ID.
-Required when the rollback policy is rollback by backup file.
-                     * @param _rollbackId Backup file ID.
-Required when the rollback policy is rollback by backup file.
+                     * 设置<p>Backup file ID.<br>Required when the rollback policy is snapRollback.</p>
+                     * @param _rollbackId <p>Backup file ID.<br>Required when the rollback policy is snapRollback.</p>
                      * 
                      */
                     void SetRollbackId(const uint64_t& _rollbackId);
@@ -112,19 +108,15 @@ Required when the rollback policy is rollback by backup file.
                     bool RollbackIdHasBeenSet() const;
 
                     /**
-                     * 获取Expected restore time.
-Required if the rollback policy is timeRollback for rollback by time point.
-                     * @return ExpectTime Expected restore time.
-Required if the rollback policy is timeRollback for rollback by time point.
+                     * 获取<p>Expected rollback time.<br>Required when the rollback policy is timeRollback.</p>
+                     * @return ExpectTime <p>Expected rollback time.<br>Required when the rollback policy is timeRollback.</p>
                      * 
                      */
                     std::string GetExpectTime() const;
 
                     /**
-                     * 设置Expected restore time.
-Required if the rollback policy is timeRollback for rollback by time point.
-                     * @param _expectTime Expected restore time.
-Required if the rollback policy is timeRollback for rollback by time point.
+                     * 设置<p>Expected rollback time.<br>Required when the rollback policy is timeRollback.</p>
+                     * @param _expectTime <p>Expected rollback time.<br>Required when the rollback policy is timeRollback.</p>
                      * 
                      */
                     void SetExpectTime(const std::string& _expectTime);
@@ -137,15 +129,15 @@ Required if the rollback policy is timeRollback for rollback by time point.
                     bool ExpectTimeHasBeenSet() const;
 
                     /**
-                     * 获取Expected threshold (abandoned)
-                     * @return ExpectTimeThresh Expected threshold (abandoned)
+                     * 获取<p>Expected threshold (deprecated).</p>
+                     * @return ExpectTimeThresh <p>Expected threshold (deprecated).</p>
                      * 
                      */
                     uint64_t GetExpectTimeThresh() const;
 
                     /**
-                     * 设置Expected threshold (abandoned)
-                     * @param _expectTimeThresh Expected threshold (abandoned)
+                     * 设置<p>Expected threshold (deprecated).</p>
+                     * @param _expectTimeThresh <p>Expected threshold (deprecated).</p>
                      * 
                      */
                     void SetExpectTimeThresh(const uint64_t& _expectTimeThresh);
@@ -158,15 +150,15 @@ Required if the rollback policy is timeRollback for rollback by time point.
                     bool ExpectTimeThreshHasBeenSet() const;
 
                     /**
-                     * 获取Database list for rollback
-                     * @return RollbackDatabases Database list for rollback
+                     * 获取<p>List of databases to roll back</p>
+                     * @return RollbackDatabases <p>List of databases to roll back</p>
                      * 
                      */
                     std::vector<RollbackDatabase> GetRollbackDatabases() const;
 
                     /**
-                     * 设置Database list for rollback
-                     * @param _rollbackDatabases Database list for rollback
+                     * 设置<p>List of databases to roll back</p>
+                     * @param _rollbackDatabases <p>List of databases to roll back</p>
                      * 
                      */
                     void SetRollbackDatabases(const std::vector<RollbackDatabase>& _rollbackDatabases);
@@ -179,15 +171,15 @@ Required if the rollback policy is timeRollback for rollback by time point.
                     bool RollbackDatabasesHasBeenSet() const;
 
                     /**
-                     * 获取List of rollback database tables
-                     * @return RollbackTables List of rollback database tables
+                     * 获取<p>List of database tables to roll back</p>
+                     * @return RollbackTables <p>List of database tables to roll back</p>
                      * 
                      */
                     std::vector<RollbackTable> GetRollbackTables() const;
 
                     /**
-                     * 设置List of rollback database tables
-                     * @param _rollbackTables List of rollback database tables
+                     * 设置<p>List of database tables to roll back</p>
+                     * @param _rollbackTables <p>List of database tables to roll back</p>
                      * 
                      */
                     void SetRollbackTables(const std::vector<RollbackTable>& _rollbackTables);
@@ -200,15 +192,15 @@ Required if the rollback policy is timeRollback for rollback by time point.
                     bool RollbackTablesHasBeenSet() const;
 
                     /**
-                     * 获取Point-in-Time Restore Mode. full: ordinary; db: quick; table: ultra-fast (ordinary is selected by default)
-                     * @return RollbackMode Point-in-Time Restore Mode. full: ordinary; db: quick; table: ultra-fast (ordinary is selected by default)
+                     * 获取<p>Rollback mode by point in time. full: normal; db: fast; table: ultra-fast. Default value: full.</p>
+                     * @return RollbackMode <p>Rollback mode by point in time. full: normal; db: fast; table: ultra-fast. Default value: full.</p>
                      * 
                      */
                     std::string GetRollbackMode() const;
 
                     /**
-                     * 设置Point-in-Time Restore Mode. full: ordinary; db: quick; table: ultra-fast (ordinary is selected by default)
-                     * @param _rollbackMode Point-in-Time Restore Mode. full: ordinary; db: quick; table: ultra-fast (ordinary is selected by default)
+                     * 设置<p>Rollback mode by point in time. full: normal; db: fast; table: ultra-fast. Default value: full.</p>
+                     * @param _rollbackMode <p>Rollback mode by point in time. full: normal; db: fast; table: ultra-fast. Default value: full.</p>
                      * 
                      */
                     void SetRollbackMode(const std::string& _rollbackMode);
@@ -221,15 +213,15 @@ Required if the rollback policy is timeRollback for rollback by time point.
                     bool RollbackModeHasBeenSet() const;
 
                     /**
-                     * 获取Safe id
-                     * @return VaultId Safe id
+                     * 获取<p>Vault id</p>
+                     * @return VaultId <p>Vault id</p>
                      * 
                      */
                     std::string GetVaultId() const;
 
                     /**
-                     * 设置Safe id
-                     * @param _vaultId Safe id
+                     * 设置<p>Vault id</p>
+                     * @param _vaultId <p>Vault id</p>
                      * 
                      */
                     void SetVaultId(const std::string& _vaultId);
@@ -244,57 +236,55 @@ Required if the rollback policy is timeRollback for rollback by time point.
                 private:
 
                     /**
-                     * Cluster ID
+                     * <p>Cluster ID.</p>
                      */
                     std::string m_clusterId;
                     bool m_clusterIdHasBeenSet;
 
                     /**
-                     * Rollback policy. timeRollback: rollback by time point. snapRollback: rollback by backup file.
+                     * <p>Rollback policy. timeRollback: roll back by point in time; snapRollback: roll back by backup file.</p>
                      */
                     std::string m_rollbackStrategy;
                     bool m_rollbackStrategyHasBeenSet;
 
                     /**
-                     * Backup file ID.
-Required when the rollback policy is rollback by backup file.
+                     * <p>Backup file ID.<br>Required when the rollback policy is snapRollback.</p>
                      */
                     uint64_t m_rollbackId;
                     bool m_rollbackIdHasBeenSet;
 
                     /**
-                     * Expected restore time.
-Required if the rollback policy is timeRollback for rollback by time point.
+                     * <p>Expected rollback time.<br>Required when the rollback policy is timeRollback.</p>
                      */
                     std::string m_expectTime;
                     bool m_expectTimeHasBeenSet;
 
                     /**
-                     * Expected threshold (abandoned)
+                     * <p>Expected threshold (deprecated).</p>
                      */
                     uint64_t m_expectTimeThresh;
                     bool m_expectTimeThreshHasBeenSet;
 
                     /**
-                     * Database list for rollback
+                     * <p>List of databases to roll back</p>
                      */
                     std::vector<RollbackDatabase> m_rollbackDatabases;
                     bool m_rollbackDatabasesHasBeenSet;
 
                     /**
-                     * List of rollback database tables
+                     * <p>List of database tables to roll back</p>
                      */
                     std::vector<RollbackTable> m_rollbackTables;
                     bool m_rollbackTablesHasBeenSet;
 
                     /**
-                     * Point-in-Time Restore Mode. full: ordinary; db: quick; table: ultra-fast (ordinary is selected by default)
+                     * <p>Rollback mode by point in time. full: normal; db: fast; table: ultra-fast. Default value: full.</p>
                      */
                     std::string m_rollbackMode;
                     bool m_rollbackModeHasBeenSet;
 
                     /**
-                     * Safe id
+                     * <p>Vault id</p>
                      */
                     std::string m_vaultId;
                     bool m_vaultIdHasBeenSet;

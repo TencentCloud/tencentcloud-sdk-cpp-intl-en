@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Cluster ID
-                     * @return ClusterId Cluster ID
+                     * 获取<p>Cluster ID.</p>
+                     * @return ClusterId <p>Cluster ID.</p>
                      * 
                      */
                     std::string GetClusterId() const;
 
                     /**
-                     * 设置Cluster ID
-                     * @param _clusterId Cluster ID
+                     * 设置<p>Cluster ID.</p>
+                     * @param _clusterId <p>Cluster ID.</p>
                      * 
                      */
                     void SetClusterId(const std::string& _clusterId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ClusterIdHasBeenSet() const;
 
                     /**
-                     * 获取This parameter has been deprecated.
-                     * @return DbType This parameter has been deprecated.
+                     * 获取<p>This parameter is deprecated.</p>
+                     * @return DbType <p>This parameter is deprecated.</p>
                      * 
                      */
                     std::string GetDbType() const;
 
                     /**
-                     * 设置This parameter has been deprecated.
-                     * @param _dbType This parameter has been deprecated.
+                     * 设置<p>This parameter is deprecated.</p>
+                     * @param _dbType <p>This parameter is deprecated.</p>
                      * 
                      */
                     void SetDbType(const std::string& _dbType);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool DbTypeHasBeenSet() const;
 
                     /**
-                     * 获取Reason type for instance return
-                     * @return IsolateReasonTypes Reason type for instance return
+                     * 获取<p>Reason type for instance return.</p>
+                     * @return IsolateReasonTypes <p>Reason type for instance return.</p>
                      * 
                      */
                     std::vector<int64_t> GetIsolateReasonTypes() const;
 
                     /**
-                     * 设置Reason type for instance return
-                     * @param _isolateReasonTypes Reason type for instance return
+                     * 设置<p>Reason type for instance return.</p>
+                     * @param _isolateReasonTypes <p>Reason type for instance return.</p>
                      * 
                      */
                     void SetIsolateReasonTypes(const std::vector<int64_t>& _isolateReasonTypes);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool IsolateReasonTypesHasBeenSet() const;
 
                     /**
-                     * 获取Supplementary reason for instance return
-                     * @return IsolateReason Supplementary reason for instance return
+                     * 获取<p>Additional reasons for instance return.</p>
+                     * @return IsolateReason <p>Additional reasons for instance return.</p>
                      * 
                      */
                     std::string GetIsolateReason() const;
 
                     /**
-                     * 设置Supplementary reason for instance return
-                     * @param _isolateReason Supplementary reason for instance return
+                     * 设置<p>Additional reasons for instance return.</p>
+                     * @param _isolateReason <p>Additional reasons for instance return.</p>
                      * 
                      */
                     void SetIsolateReason(const std::string& _isolateReason);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool IsolateReasonHasBeenSet() const;
 
                     /**
-                     * 获取Retain backup. true: retain (fees will be incurred)
-                     * @return SaveBackup Retain backup. true: retain (fees will be incurred)
+                     * 获取<p>Whether to retain backups. true: retain (fees will be incurred).</p>
+                     * @return SaveBackup <p>Whether to retain backups. true: retain (fees will be incurred).</p>
                      * 
                      */
                     bool GetSaveBackup() const;
 
                     /**
-                     * 设置Retain backup. true: retain (fees will be incurred)
-                     * @param _saveBackup Retain backup. true: retain (fees will be incurred)
+                     * 设置<p>Whether to retain backups. true: retain (fees will be incurred).</p>
+                     * @param _saveBackup <p>Whether to retain backups. true: retain (fees will be incurred).</p>
                      * 
                      */
                     void SetSaveBackup(const bool& _saveBackup);
@@ -147,37 +147,64 @@ namespace TencentCloud
                      */
                     bool SaveBackupHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Immediately and permanently deletes the read-only instance.</p>
+                     * @return ImmediateRecycleRo <p>Immediately and permanently deletes the read-only instance.</p>
+                     * 
+                     */
+                    bool GetImmediateRecycleRo() const;
+
+                    /**
+                     * 设置<p>Immediately and permanently deletes the read-only instance.</p>
+                     * @param _immediateRecycleRo <p>Immediately and permanently deletes the read-only instance.</p>
+                     * 
+                     */
+                    void SetImmediateRecycleRo(const bool& _immediateRecycleRo);
+
+                    /**
+                     * 判断参数 ImmediateRecycleRo 是否已赋值
+                     * @return ImmediateRecycleRo 是否已赋值
+                     * 
+                     */
+                    bool ImmediateRecycleRoHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Cluster ID
+                     * <p>Cluster ID.</p>
                      */
                     std::string m_clusterId;
                     bool m_clusterIdHasBeenSet;
 
                     /**
-                     * This parameter has been deprecated.
+                     * <p>This parameter is deprecated.</p>
                      */
                     std::string m_dbType;
                     bool m_dbTypeHasBeenSet;
 
                     /**
-                     * Reason type for instance return
+                     * <p>Reason type for instance return.</p>
                      */
                     std::vector<int64_t> m_isolateReasonTypes;
                     bool m_isolateReasonTypesHasBeenSet;
 
                     /**
-                     * Supplementary reason for instance return
+                     * <p>Additional reasons for instance return.</p>
                      */
                     std::string m_isolateReason;
                     bool m_isolateReasonHasBeenSet;
 
                     /**
-                     * Retain backup. true: retain (fees will be incurred)
+                     * <p>Whether to retain backups. true: retain (fees will be incurred).</p>
                      */
                     bool m_saveBackup;
                     bool m_saveBackupHasBeenSet;
+
+                    /**
+                     * <p>Immediately and permanently deletes the read-only instance.</p>
+                     */
+                    bool m_immediateRecycleRo;
+                    bool m_immediateRecycleRoHasBeenSet;
 
                 };
             }

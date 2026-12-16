@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Cluster ID.
-                     * @return ClusterId Cluster ID.
+                     * 获取<p>Cluster ID.</p>
+                     * @return ClusterId <p>Cluster ID.</p>
                      * 
                      */
                     std::string GetClusterId() const;
 
                     /**
-                     * 设置Cluster ID.
-                     * @param _clusterId Cluster ID.
+                     * 设置<p>Cluster ID.</p>
+                     * @param _clusterId <p>Cluster ID.</p>
                      * 
                      */
                     void SetClusterId(const std::string& _clusterId);
@@ -64,15 +64,36 @@ namespace TencentCloud
                     bool ClusterIdHasBeenSet() const;
 
                     /**
-                     * 获取Pagination Offset
-                     * @return Offset Pagination Offset
+                     * 获取<p>DB name (fuzzy match supported).</p>
+                     * @return FuzzyDBNames <p>DB name (fuzzy match supported).</p>
+                     * 
+                     */
+                    std::vector<std::string> GetFuzzyDBNames() const;
+
+                    /**
+                     * 设置<p>DB name (fuzzy match supported).</p>
+                     * @param _fuzzyDBNames <p>DB name (fuzzy match supported).</p>
+                     * 
+                     */
+                    void SetFuzzyDBNames(const std::vector<std::string>& _fuzzyDBNames);
+
+                    /**
+                     * 判断参数 FuzzyDBNames 是否已赋值
+                     * @return FuzzyDBNames 是否已赋值
+                     * 
+                     */
+                    bool FuzzyDBNamesHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Pagination offset.</p>
+                     * @return Offset <p>Pagination offset.</p>
                      * 
                      */
                     int64_t GetOffset() const;
 
                     /**
-                     * 设置Pagination Offset
-                     * @param _offset Pagination Offset
+                     * 设置<p>Pagination offset.</p>
+                     * @param _offset <p>Pagination offset.</p>
                      * 
                      */
                     void SetOffset(const int64_t& _offset);
@@ -85,15 +106,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取Page limit
-                     * @return Limit Page limit
+                     * 获取<p>Pagination limit.</p>
+                     * @return Limit <p>Pagination limit.</p>
                      * 
                      */
                     int64_t GetLimit() const;
 
                     /**
-                     * 设置Page limit
-                     * @param _limit Page limit
+                     * 设置<p>Pagination limit.</p>
+                     * @param _limit <p>Pagination limit.</p>
                      * 
                      */
                     void SetLimit(const int64_t& _limit);
@@ -108,19 +129,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Cluster ID.
+                     * <p>Cluster ID.</p>
                      */
                     std::string m_clusterId;
                     bool m_clusterIdHasBeenSet;
 
                     /**
-                     * Pagination Offset
+                     * <p>DB name (fuzzy match supported).</p>
+                     */
+                    std::vector<std::string> m_fuzzyDBNames;
+                    bool m_fuzzyDBNamesHasBeenSet;
+
+                    /**
+                     * <p>Pagination offset.</p>
                      */
                     int64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * Page limit
+                     * <p>Pagination limit.</p>
                      */
                     int64_t m_limit;
                     bool m_limitHasBeenSet;

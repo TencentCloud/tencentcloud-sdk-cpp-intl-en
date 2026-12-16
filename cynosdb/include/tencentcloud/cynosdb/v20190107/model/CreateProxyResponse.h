@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Async process ID
-                     * @return FlowId Async process ID
+                     * 获取<p>Async process ID.</p>
+                     * @return FlowId <p>Async process ID.</p>
                      * 
                      */
                     int64_t GetFlowId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool FlowIdHasBeenSet() const;
 
                     /**
-                     * 获取Asynchronous Task ID
-                     * @return TaskId Asynchronous Task ID
+                     * 获取<p>Async task ID.</p>
+                     * @return TaskId <p>Async task ID.</p>
                      * 
                      */
                     int64_t GetTaskId() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool TaskIdHasBeenSet() const;
 
                     /**
-                     * 获取Database Proxy Group ID
-                     * @return ProxyGroupId Database Proxy Group ID
+                     * 获取<p>Database proxy group ID.</p>
+                     * @return ProxyGroupId <p>Database proxy group ID.</p>
                      * 
                      */
                     std::string GetProxyGroupId() const;
@@ -88,19 +88,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Async process ID
+                     * <p>Async process ID.</p>
                      */
                     int64_t m_flowId;
                     bool m_flowIdHasBeenSet;
 
                     /**
-                     * Asynchronous Task ID
+                     * <p>Async task ID.</p>
                      */
                     int64_t m_taskId;
                     bool m_taskIdHasBeenSet;
 
                     /**
-                     * Database Proxy Group ID
+                     * <p>Database proxy group ID.</p>
                      */
                     std::string m_proxyGroupId;
                     bool m_proxyGroupIdHasBeenSet;

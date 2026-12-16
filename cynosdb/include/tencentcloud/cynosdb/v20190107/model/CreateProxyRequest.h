@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Cluster ID
-                     * @return ClusterId Cluster ID
+                     * 获取<p>Cluster ID.</p>
+                     * @return ClusterId <p>Cluster ID.</p>
                      * 
                      */
                     std::string GetClusterId() const;
 
                     /**
-                     * 设置Cluster ID
-                     * @param _clusterId Cluster ID
+                     * 设置<p>Cluster ID.</p>
+                     * @param _clusterId <p>Cluster ID.</p>
                      * 
                      */
                     void SetClusterId(const std::string& _clusterId);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool ClusterIdHasBeenSet() const;
 
                     /**
-                     * 获取Number of CPU cores
-                     * @return Cpu Number of CPU cores
+                     * 获取<p>Number of cpu cores</p>
+                     * @return Cpu <p>Number of cpu cores</p>
                      * 
                      */
                     int64_t GetCpu() const;
 
                     /**
-                     * 设置Number of CPU cores
-                     * @param _cpu Number of CPU cores
+                     * 设置<p>Number of cpu cores</p>
+                     * @param _cpu <p>Number of cpu cores</p>
                      * 
                      */
                     void SetCpu(const int64_t& _cpu);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool CpuHasBeenSet() const;
 
                     /**
-                     * 获取memory
-                     * @return Mem memory
+                     * 获取<p>Memory</p>
+                     * @return Mem <p>Memory</p>
                      * 
                      */
                     int64_t GetMem() const;
 
                     /**
-                     * 设置memory
-                     * @param _mem memory
+                     * 设置<p>Memory</p>
+                     * @param _mem <p>Memory</p>
                      * 
                      */
                     void SetMem(const int64_t& _mem);
@@ -107,15 +107,36 @@ namespace TencentCloud
                     bool MemHasBeenSet() const;
 
                     /**
-                     * 获取VPC ID. Default value: the VPC ID of the cluster.
-                     * @return UniqueVpcId VPC ID. Default value: the VPC ID of the cluster.
+                     * 获取<p>Proxy kernel version. If not specified, the latest stable version is used by default (for allowlist users, the appoint policy prevails). If explicitly specified, the system checks in real time whether the version is in the set of proxy versions supported by the current cluster. If not, an error is returned. If the cluster has read-only instances with columnar indexes enabled, the selected version must not be lower than the minimum version required for columnar forwarding (for example, 1.4.7).</p>
+                     * @return ProxyVersion <p>Proxy kernel version. If not specified, the latest stable version is used by default (for allowlist users, the appoint policy prevails). If explicitly specified, the system checks in real time whether the version is in the set of proxy versions supported by the current cluster. If not, an error is returned. If the cluster has read-only instances with columnar indexes enabled, the selected version must not be lower than the minimum version required for columnar forwarding (for example, 1.4.7).</p>
+                     * 
+                     */
+                    std::string GetProxyVersion() const;
+
+                    /**
+                     * 设置<p>Proxy kernel version. If not specified, the latest stable version is used by default (for allowlist users, the appoint policy prevails). If explicitly specified, the system checks in real time whether the version is in the set of proxy versions supported by the current cluster. If not, an error is returned. If the cluster has read-only instances with columnar indexes enabled, the selected version must not be lower than the minimum version required for columnar forwarding (for example, 1.4.7).</p>
+                     * @param _proxyVersion <p>Proxy kernel version. If not specified, the latest stable version is used by default (for allowlist users, the appoint policy prevails). If explicitly specified, the system checks in real time whether the version is in the set of proxy versions supported by the current cluster. If not, an error is returned. If the cluster has read-only instances with columnar indexes enabled, the selected version must not be lower than the minimum version required for columnar forwarding (for example, 1.4.7).</p>
+                     * 
+                     */
+                    void SetProxyVersion(const std::string& _proxyVersion);
+
+                    /**
+                     * 判断参数 ProxyVersion 是否已赋值
+                     * @return ProxyVersion 是否已赋值
+                     * 
+                     */
+                    bool ProxyVersionHasBeenSet() const;
+
+                    /**
+                     * 获取<p>VPC ID. By default, it is the same as the cluster VPC ID.</p>
+                     * @return UniqueVpcId <p>VPC ID. By default, it is the same as the cluster VPC ID.</p>
                      * 
                      */
                     std::string GetUniqueVpcId() const;
 
                     /**
-                     * 设置VPC ID. Default value: the VPC ID of the cluster.
-                     * @param _uniqueVpcId VPC ID. Default value: the VPC ID of the cluster.
+                     * 设置<p>VPC ID. By default, it is the same as the cluster VPC ID.</p>
+                     * @param _uniqueVpcId <p>VPC ID. By default, it is the same as the cluster VPC ID.</p>
                      * 
                      */
                     void SetUniqueVpcId(const std::string& _uniqueVpcId);
@@ -128,15 +149,15 @@ namespace TencentCloud
                     bool UniqueVpcIdHasBeenSet() const;
 
                     /**
-                     * 获取VPC subnet ID. Default value: the cluster subnet ID.
-                     * @return UniqueSubnetId VPC subnet ID. Default value: the cluster subnet ID.
+                     * 获取<p>VPC subnet ID. By default, it is the same as the cluster subnet ID.</p>
+                     * @return UniqueSubnetId <p>VPC subnet ID. By default, it is the same as the cluster subnet ID.</p>
                      * 
                      */
                     std::string GetUniqueSubnetId() const;
 
                     /**
-                     * 设置VPC subnet ID. Default value: the cluster subnet ID.
-                     * @param _uniqueSubnetId VPC subnet ID. Default value: the cluster subnet ID.
+                     * 设置<p>VPC subnet ID. By default, it is the same as the cluster subnet ID.</p>
+                     * @param _uniqueSubnetId <p>VPC subnet ID. By default, it is the same as the cluster subnet ID.</p>
                      * 
                      */
                     void SetUniqueSubnetId(const std::string& _uniqueSubnetId);
@@ -149,15 +170,15 @@ namespace TencentCloud
                     bool UniqueSubnetIdHasBeenSet() const;
 
                     /**
-                     * 获取Number of database proxy group nodes (this parameter is no longer recommended. Use ProxyZones instead)
-                     * @return ProxyCount Number of database proxy group nodes (this parameter is no longer recommended. Use ProxyZones instead)
+                     * 获取<p>Number of database proxy group nodes. This parameter is no longer recommended. Use ProxyZones instead.</p>
+                     * @return ProxyCount <p>Number of database proxy group nodes. This parameter is no longer recommended. Use ProxyZones instead.</p>
                      * 
                      */
                     int64_t GetProxyCount() const;
 
                     /**
-                     * 设置Number of database proxy group nodes (this parameter is no longer recommended. Use ProxyZones instead)
-                     * @param _proxyCount Number of database proxy group nodes (this parameter is no longer recommended. Use ProxyZones instead)
+                     * 设置<p>Number of database proxy group nodes. This parameter is no longer recommended. Use ProxyZones instead.</p>
+                     * @param _proxyCount <p>Number of database proxy group nodes. This parameter is no longer recommended. Use ProxyZones instead.</p>
                      * 
                      */
                     void SetProxyCount(const int64_t& _proxyCount);
@@ -170,15 +191,15 @@ namespace TencentCloud
                     bool ProxyCountHasBeenSet() const;
 
                     /**
-                     * 获取Connection pool type: SessionConnectionPool (session-level connection pool)
-                     * @return ConnectionPoolType Connection pool type: SessionConnectionPool (session-level connection pool)
+                     * 获取<p>Connection pool type: SessionConnectionPool (session-level connection pool)</p>
+                     * @return ConnectionPoolType <p>Connection pool type: SessionConnectionPool (session-level connection pool)</p>
                      * 
                      */
                     std::string GetConnectionPoolType() const;
 
                     /**
-                     * 设置Connection pool type: SessionConnectionPool (session-level connection pool)
-                     * @param _connectionPoolType Connection pool type: SessionConnectionPool (session-level connection pool)
+                     * 设置<p>Connection pool type: SessionConnectionPool (session-level connection pool)</p>
+                     * @param _connectionPoolType <p>Connection pool type: SessionConnectionPool (session-level connection pool)</p>
                      * 
                      */
                     void SetConnectionPoolType(const std::string& _connectionPoolType);
@@ -191,15 +212,15 @@ namespace TencentCloud
                     bool ConnectionPoolTypeHasBeenSet() const;
 
                     /**
-                     * 获取Whether connection pool is enabled. yes: enabled; no: not enabled
-                     * @return OpenConnectionPool Whether connection pool is enabled. yes: enabled; no: not enabled
+                     * 获取<p>Whether to enable the connection pool. yes: enable; no: disable.</p>
+                     * @return OpenConnectionPool <p>Whether to enable the connection pool. yes: enable; no: disable.</p>
                      * 
                      */
                     std::string GetOpenConnectionPool() const;
 
                     /**
-                     * 设置Whether connection pool is enabled. yes: enabled; no: not enabled
-                     * @param _openConnectionPool Whether connection pool is enabled. yes: enabled; no: not enabled
+                     * 设置<p>Whether to enable the connection pool. yes: enable; no: disable.</p>
+                     * @param _openConnectionPool <p>Whether to enable the connection pool. yes: enable; no: disable.</p>
                      * 
                      */
                     void SetOpenConnectionPool(const std::string& _openConnectionPool);
@@ -212,15 +233,15 @@ namespace TencentCloud
                     bool OpenConnectionPoolHasBeenSet() const;
 
                     /**
-                     * 获取Connection pool threshold. Unit: second
-                     * @return ConnectionPoolTimeOut Connection pool threshold. Unit: second
+                     * 获取<p>Connection pool threshold, in seconds.</p>
+                     * @return ConnectionPoolTimeOut <p>Connection pool threshold, in seconds.</p>
                      * 
                      */
                     int64_t GetConnectionPoolTimeOut() const;
 
                     /**
-                     * 设置Connection pool threshold. Unit: second
-                     * @param _connectionPoolTimeOut Connection pool threshold. Unit: second
+                     * 设置<p>Connection pool threshold, in seconds.</p>
+                     * @param _connectionPoolTimeOut <p>Connection pool threshold, in seconds.</p>
                      * 
                      */
                     void SetConnectionPoolTimeOut(const int64_t& _connectionPoolTimeOut);
@@ -233,15 +254,15 @@ namespace TencentCloud
                     bool ConnectionPoolTimeOutHasBeenSet() const;
 
                     /**
-                     * 获取Security group ID array
-                     * @return SecurityGroupIds Security group ID array
+                     * 获取<p>Array of security group IDs.</p>
+                     * @return SecurityGroupIds <p>Array of security group IDs.</p>
                      * 
                      */
                     std::vector<std::string> GetSecurityGroupIds() const;
 
                     /**
-                     * 设置Security group ID array
-                     * @param _securityGroupIds Security group ID array
+                     * 设置<p>Array of security group IDs.</p>
+                     * @param _securityGroupIds <p>Array of security group IDs.</p>
                      * 
                      */
                     void SetSecurityGroupIds(const std::vector<std::string>& _securityGroupIds);
@@ -254,15 +275,15 @@ namespace TencentCloud
                     bool SecurityGroupIdsHasBeenSet() const;
 
                     /**
-                     * 获取Description.
-                     * @return Description Description.
+                     * 获取<p>Description.</p>
+                     * @return Description <p>Description.</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置Description.
-                     * @param _description Description.
+                     * 设置<p>Description.</p>
+                     * @param _description <p>Description.</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -275,15 +296,15 @@ namespace TencentCloud
                     bool DescriptionHasBeenSet() const;
 
                     /**
-                     * 获取Database node information (either this parameter or ProxyCount is required)
-                     * @return ProxyZones Database node information (either this parameter or ProxyCount is required)
+                     * 获取<p>Database node information. Either this parameter or ProxyCount must be specified.</p>
+                     * @return ProxyZones <p>Database node information. Either this parameter or ProxyCount must be specified.</p>
                      * 
                      */
                     std::vector<ProxyZone> GetProxyZones() const;
 
                     /**
-                     * 设置Database node information (either this parameter or ProxyCount is required)
-                     * @param _proxyZones Database node information (either this parameter or ProxyCount is required)
+                     * 设置<p>Database node information. Either this parameter or ProxyCount must be specified.</p>
+                     * @param _proxyZones <p>Database node information. Either this parameter or ProxyCount must be specified.</p>
                      * 
                      */
                     void SetProxyZones(const std::vector<ProxyZone>& _proxyZones);
@@ -298,73 +319,79 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Cluster ID
+                     * <p>Cluster ID.</p>
                      */
                     std::string m_clusterId;
                     bool m_clusterIdHasBeenSet;
 
                     /**
-                     * Number of CPU cores
+                     * <p>Number of cpu cores</p>
                      */
                     int64_t m_cpu;
                     bool m_cpuHasBeenSet;
 
                     /**
-                     * memory
+                     * <p>Memory</p>
                      */
                     int64_t m_mem;
                     bool m_memHasBeenSet;
 
                     /**
-                     * VPC ID. Default value: the VPC ID of the cluster.
+                     * <p>Proxy kernel version. If not specified, the latest stable version is used by default (for allowlist users, the appoint policy prevails). If explicitly specified, the system checks in real time whether the version is in the set of proxy versions supported by the current cluster. If not, an error is returned. If the cluster has read-only instances with columnar indexes enabled, the selected version must not be lower than the minimum version required for columnar forwarding (for example, 1.4.7).</p>
+                     */
+                    std::string m_proxyVersion;
+                    bool m_proxyVersionHasBeenSet;
+
+                    /**
+                     * <p>VPC ID. By default, it is the same as the cluster VPC ID.</p>
                      */
                     std::string m_uniqueVpcId;
                     bool m_uniqueVpcIdHasBeenSet;
 
                     /**
-                     * VPC subnet ID. Default value: the cluster subnet ID.
+                     * <p>VPC subnet ID. By default, it is the same as the cluster subnet ID.</p>
                      */
                     std::string m_uniqueSubnetId;
                     bool m_uniqueSubnetIdHasBeenSet;
 
                     /**
-                     * Number of database proxy group nodes (this parameter is no longer recommended. Use ProxyZones instead)
+                     * <p>Number of database proxy group nodes. This parameter is no longer recommended. Use ProxyZones instead.</p>
                      */
                     int64_t m_proxyCount;
                     bool m_proxyCountHasBeenSet;
 
                     /**
-                     * Connection pool type: SessionConnectionPool (session-level connection pool)
+                     * <p>Connection pool type: SessionConnectionPool (session-level connection pool)</p>
                      */
                     std::string m_connectionPoolType;
                     bool m_connectionPoolTypeHasBeenSet;
 
                     /**
-                     * Whether connection pool is enabled. yes: enabled; no: not enabled
+                     * <p>Whether to enable the connection pool. yes: enable; no: disable.</p>
                      */
                     std::string m_openConnectionPool;
                     bool m_openConnectionPoolHasBeenSet;
 
                     /**
-                     * Connection pool threshold. Unit: second
+                     * <p>Connection pool threshold, in seconds.</p>
                      */
                     int64_t m_connectionPoolTimeOut;
                     bool m_connectionPoolTimeOutHasBeenSet;
 
                     /**
-                     * Security group ID array
+                     * <p>Array of security group IDs.</p>
                      */
                     std::vector<std::string> m_securityGroupIds;
                     bool m_securityGroupIdsHasBeenSet;
 
                     /**
-                     * Description.
+                     * <p>Description.</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;
 
                     /**
-                     * Database node information (either this parameter or ProxyCount is required)
+                     * <p>Database node information. Either this parameter or ProxyCount must be specified.</p>
                      */
                     std::vector<ProxyZone> m_proxyZones;
                     bool m_proxyZonesHasBeenSet;

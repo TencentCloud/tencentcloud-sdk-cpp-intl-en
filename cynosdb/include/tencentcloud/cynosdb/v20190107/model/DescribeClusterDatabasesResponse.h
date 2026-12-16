@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Total number of entries.
-                     * @return TotalCount Total number of entries.
+                     * 获取<p>Total quantity.</p>
+                     * @return TotalCount <p>Total quantity.</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取Pagination Offset
-                     * @return Offset Pagination Offset
+                     * 获取<p>Pagination offset.</p>
+                     * @return Offset <p>Pagination offset.</p>
                      * 
                      */
                     int64_t GetOffset() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取Database list.
-                     * @return Databases Database list.
+                     * 获取<p>Database list.</p>
+                     * @return Databases <p>Database list.</p>
                      * 
                      */
                     std::vector<std::string> GetDatabases() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool DatabasesHasBeenSet() const;
 
                     /**
-                     * 获取Pagination limit
-                     * @return Limit Pagination limit
+                     * 获取<p>Pagination limit.</p>
+                     * @return Limit <p>Pagination limit.</p>
                      * 
                      */
                     int64_t GetLimit() const;
@@ -102,25 +102,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Total number of entries.
+                     * <p>Total quantity.</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * Pagination Offset
+                     * <p>Pagination offset.</p>
                      */
                     int64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * Database list.
+                     * <p>Database list.</p>
                      */
                     std::vector<std::string> m_databases;
                     bool m_databasesHasBeenSet;
 
                     /**
-                     * Pagination limit
+                     * <p>Pagination limit.</p>
                      */
                     int64_t m_limit;
                     bool m_limitHasBeenSet;

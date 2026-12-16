@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Async request Id, used for querying results
-                     * @return AsyncRequestId Async request Id, used for querying results
+                     * 获取<p>Async request Id, used to query the result</p>
+                     * @return AsyncRequestId <p>Async request Id, used to query the result</p>
                      * 
                      */
                     std::string GetAsyncRequestId() const;
@@ -57,13 +57,33 @@ namespace TencentCloud
                      */
                     bool AsyncRequestIdHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Task ID</p>
+                     * @return TaskId <p>Task ID</p>
+                     * 
+                     */
+                    int64_t GetTaskId() const;
+
+                    /**
+                     * 判断参数 TaskId 是否已赋值
+                     * @return TaskId 是否已赋值
+                     * 
+                     */
+                    bool TaskIdHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Async request Id, used for querying results
+                     * <p>Async request Id, used to query the result</p>
                      */
                     std::string m_asyncRequestId;
                     bool m_asyncRequestIdHasBeenSet;
+
+                    /**
+                     * <p>Task ID</p>
+                     */
+                    int64_t m_taskId;
+                    bool m_taskIdHasBeenSet;
 
                 };
             }

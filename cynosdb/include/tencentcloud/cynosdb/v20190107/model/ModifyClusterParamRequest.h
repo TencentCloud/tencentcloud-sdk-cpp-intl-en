@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Cluster ID
-                     * @return ClusterId Cluster ID
+                     * 获取<p>Cluster ID.</p>
+                     * @return ClusterId <p>Cluster ID.</p>
                      * 
                      */
                     std::string GetClusterId() const;
 
                     /**
-                     * 设置Cluster ID
-                     * @param _clusterId Cluster ID
+                     * 设置<p>Cluster ID.</p>
+                     * @param _clusterId <p>Cluster ID.</p>
                      * 
                      */
                     void SetClusterId(const std::string& _clusterId);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool ClusterIdHasBeenSet() const;
 
                     /**
-                     * 获取List of parameters to modify. Each element is a combination of ParamName, CurrentValue, and OldValue. ParamName is the parameter name, CurrentValue is the current value, and OldValue is the old value and is not validated.
-                     * @return ParamList List of parameters to modify. Each element is a combination of ParamName, CurrentValue, and OldValue. ParamName is the parameter name, CurrentValue is the current value, and OldValue is the old value and is not validated.
+                     * 获取<p>List of parameters to modify. Each element is a combination of ParamName, CurrentValue, and OldValue. ParamName is the parameter name, CurrentValue is the current value, and OldValue is the previous value and is not verified.</p>
+                     * @return ParamList <p>List of parameters to modify. Each element is a combination of ParamName, CurrentValue, and OldValue. ParamName is the parameter name, CurrentValue is the current value, and OldValue is the previous value and is not verified.</p>
                      * 
                      */
                     std::vector<ParamItem> GetParamList() const;
 
                     /**
-                     * 设置List of parameters to modify. Each element is a combination of ParamName, CurrentValue, and OldValue. ParamName is the parameter name, CurrentValue is the current value, and OldValue is the old value and is not validated.
-                     * @param _paramList List of parameters to modify. Each element is a combination of ParamName, CurrentValue, and OldValue. ParamName is the parameter name, CurrentValue is the current value, and OldValue is the old value and is not validated.
+                     * 设置<p>List of parameters to modify. Each element is a combination of ParamName, CurrentValue, and OldValue. ParamName is the parameter name, CurrentValue is the current value, and OldValue is the previous value and is not verified.</p>
+                     * @param _paramList <p>List of parameters to modify. Each element is a combination of ParamName, CurrentValue, and OldValue. ParamName is the parameter name, CurrentValue is the current value, and OldValue is the previous value and is not verified.</p>
                      * 
                      */
                     void SetParamList(const std::vector<ParamItem>& _paramList);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool ParamListHasBeenSet() const;
 
                     /**
-                     * 获取Execute during the maintenance period - yes, immediate execution - no
-                     * @return IsInMaintainPeriod Execute during the maintenance period - yes, immediate execution - no
+                     * 获取<p>Whether to execute during the maintenance window. yes: execute during the maintenance window; no: execute immediately.</p>
+                     * @return IsInMaintainPeriod <p>Whether to execute during the maintenance window. yes: execute during the maintenance window; no: execute immediately.</p>
                      * 
                      */
                     std::string GetIsInMaintainPeriod() const;
 
                     /**
-                     * 设置Execute during the maintenance period - yes, immediate execution - no
-                     * @param _isInMaintainPeriod Execute during the maintenance period - yes, immediate execution - no
+                     * 设置<p>Whether to execute during the maintenance window. yes: execute during the maintenance window; no: execute immediately.</p>
+                     * @param _isInMaintainPeriod <p>Whether to execute during the maintenance window. yes: execute during the maintenance window; no: execute immediately.</p>
                      * 
                      */
                     void SetIsInMaintainPeriod(const std::string& _isInMaintainPeriod);
@@ -109,19 +109,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Cluster ID
+                     * <p>Cluster ID.</p>
                      */
                     std::string m_clusterId;
                     bool m_clusterIdHasBeenSet;
 
                     /**
-                     * List of parameters to modify. Each element is a combination of ParamName, CurrentValue, and OldValue. ParamName is the parameter name, CurrentValue is the current value, and OldValue is the old value and is not validated.
+                     * <p>List of parameters to modify. Each element is a combination of ParamName, CurrentValue, and OldValue. ParamName is the parameter name, CurrentValue is the current value, and OldValue is the previous value and is not verified.</p>
                      */
                     std::vector<ParamItem> m_paramList;
                     bool m_paramListHasBeenSet;
 
                     /**
-                     * Execute during the maintenance period - yes, immediate execution - no
+                     * <p>Whether to execute during the maintenance window. yes: execute during the maintenance window; no: execute immediately.</p>
                      */
                     std::string m_isInMaintainPeriod;
                     bool m_isInMaintainPeriodHasBeenSet;

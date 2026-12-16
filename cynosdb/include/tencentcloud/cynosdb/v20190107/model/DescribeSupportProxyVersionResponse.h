@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Collection of supported database proxy versions
-                     * @return SupportProxyVersions Collection of supported database proxy versions
+                     * 获取<p>Supported database proxy versions</p>
+                     * @return SupportProxyVersions <p>Supported database proxy versions</p>
                      * 
                      */
                     std::vector<std::string> GetSupportProxyVersions() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool SupportProxyVersionsHasBeenSet() const;
 
                     /**
-                     * 获取Current proxy version number
-                     * @return CurrentProxyVersion Current proxy version number
+                     * 获取<p>Current proxy version</p>
+                     * @return CurrentProxyVersion <p>Current proxy version</p>
                      * 
                      */
                     std::string GetCurrentProxyVersion() const;
@@ -73,8 +73,8 @@ namespace TencentCloud
                     bool CurrentProxyVersionHasBeenSet() const;
 
                     /**
-                     * 获取Proxy version details
-                     * @return SupportProxyVersionDetail Proxy version details
+                     * 获取<p>Proxy version details</p>
+                     * @return SupportProxyVersionDetail <p>Proxy version details</p>
                      * 
                      */
                     std::vector<ProxyVersionInfo> GetSupportProxyVersionDetail() const;
@@ -89,19 +89,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Collection of supported database proxy versions
+                     * <p>Supported database proxy versions</p>
                      */
                     std::vector<std::string> m_supportProxyVersions;
                     bool m_supportProxyVersionsHasBeenSet;
 
                     /**
-                     * Current proxy version number
+                     * <p>Current proxy version</p>
                      */
                     std::string m_currentProxyVersion;
                     bool m_currentProxyVersionHasBeenSet;
 
                     /**
-                     * Proxy version details
+                     * <p>Proxy version details</p>
                      */
                     std::vector<ProxyVersionInfo> m_supportProxyVersionDetail;
                     bool m_supportProxyVersionDetailHasBeenSet;

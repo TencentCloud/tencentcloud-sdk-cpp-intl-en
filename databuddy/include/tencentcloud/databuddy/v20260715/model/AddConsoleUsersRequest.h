@@ -43,15 +43,36 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>List of user UINs. A maximum of 100 UINs can be added at a time.</p>
-                     * @return UserUins <p>List of user UINs. A maximum of 100 UINs can be added at a time.</p>
+                     * 获取<p>List of role IDs, which can be obtained through the ListConsoleRoles API.</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul>
+                     * @return RoleIds <p>List of role IDs, which can be obtained through the ListConsoleRoles API.</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul>
+                     * 
+                     */
+                    std::vector<std::string> GetRoleIds() const;
+
+                    /**
+                     * 设置<p>List of role IDs, which can be obtained through the ListConsoleRoles API.</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul>
+                     * @param _roleIds <p>List of role IDs, which can be obtained through the ListConsoleRoles API.</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul>
+                     * 
+                     */
+                    void SetRoleIds(const std::vector<std::string>& _roleIds);
+
+                    /**
+                     * 判断参数 RoleIds 是否已赋值
+                     * @return RoleIds 是否已赋值
+                     * 
+                     */
+                    bool RoleIdsHasBeenSet() const;
+
+                    /**
+                     * 获取<p>List of user UINs. A maximum of 100 UINs can be passed in at a time. Either this parameter or UserNames must be passed in. If both are passed in or neither is passed in, an error will be returned. Only accounts that already exist in CAM can be added.</p>
+                     * @return UserUins <p>List of user UINs. A maximum of 100 UINs can be passed in at a time. Either this parameter or UserNames must be passed in. If both are passed in or neither is passed in, an error will be returned. Only accounts that already exist in CAM can be added.</p>
                      * 
                      */
                     std::vector<std::string> GetUserUins() const;
 
                     /**
-                     * 设置<p>List of user UINs. A maximum of 100 UINs can be added at a time.</p>
-                     * @param _userUins <p>List of user UINs. A maximum of 100 UINs can be added at a time.</p>
+                     * 设置<p>List of user UINs. A maximum of 100 UINs can be passed in at a time. Either this parameter or UserNames must be passed in. If both are passed in or neither is passed in, an error will be returned. Only accounts that already exist in CAM can be added.</p>
+                     * @param _userUins <p>List of user UINs. A maximum of 100 UINs can be passed in at a time. Either this parameter or UserNames must be passed in. If both are passed in or neither is passed in, an error will be returned. Only accounts that already exist in CAM can be added.</p>
                      * 
                      */
                     void SetUserUins(const std::vector<std::string>& _userUins);
@@ -64,39 +85,72 @@ namespace TencentCloud
                     bool UserUinsHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of role IDs.</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>It can be obtained through the ListConsoleRoles API.</p>
-                     * @return RoleIds <p>List of role IDs.</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>It can be obtained through the ListConsoleRoles API.</p>
+                     * 获取<p>List of SSO account names for the roles to create. Either this parameter or UserUins must be passed in. If both are passed in or neither is passed in, an error will be returned.</p><p>Input limits: Letters, digits, and the characters +=,.@-_. A maximum of 64 characters.</p>
+                     * @return UserNames <p>List of SSO account names for the roles to create. Either this parameter or UserUins must be passed in. If both are passed in or neither is passed in, an error will be returned.</p><p>Input limits: Letters, digits, and the characters +=,.@-_. A maximum of 64 characters.</p>
                      * 
                      */
-                    std::vector<std::string> GetRoleIds() const;
+                    std::vector<std::string> GetUserNames() const;
 
                     /**
-                     * 设置<p>List of role IDs.</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>It can be obtained through the ListConsoleRoles API.</p>
-                     * @param _roleIds <p>List of role IDs.</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>It can be obtained through the ListConsoleRoles API.</p>
+                     * 设置<p>List of SSO account names for the roles to create. Either this parameter or UserUins must be passed in. If both are passed in or neither is passed in, an error will be returned.</p><p>Input limits: Letters, digits, and the characters +=,.@-_. A maximum of 64 characters.</p>
+                     * @param _userNames <p>List of SSO account names for the roles to create. Either this parameter or UserUins must be passed in. If both are passed in or neither is passed in, an error will be returned.</p><p>Input limits: Letters, digits, and the characters +=,.@-_. A maximum of 64 characters.</p>
                      * 
                      */
-                    void SetRoleIds(const std::vector<std::string>& _roleIds);
+                    void SetUserNames(const std::vector<std::string>& _userNames);
 
                     /**
-                     * 判断参数 RoleIds 是否已赋值
-                     * @return RoleIds 是否已赋值
+                     * 判断参数 UserNames 是否已赋值
+                     * @return UserNames 是否已赋值
                      * 
                      */
-                    bool RoleIdsHasBeenSet() const;
+                    bool UserNamesHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Cam role ID</p><p>ID of the role whose identity provider type is SAML and that supports console login. You can call the GetRole API to obtain the Role ID: https://www.tencentcloud.com/document/product/598/36221?from_cn_redirect=1</p>
+                     * @return CamRoleId <p>Cam role ID</p><p>ID of the role whose identity provider type is SAML and that supports console login. You can call the GetRole API to obtain the Role ID: https://www.tencentcloud.com/document/product/598/36221?from_cn_redirect=1</p>
+                     * 
+                     */
+                    std::string GetCamRoleId() const;
+
+                    /**
+                     * 设置<p>Cam role ID</p><p>ID of the role whose identity provider type is SAML and that supports console login. You can call the GetRole API to obtain the Role ID: https://www.tencentcloud.com/document/product/598/36221?from_cn_redirect=1</p>
+                     * @param _camRoleId <p>Cam role ID</p><p>ID of the role whose identity provider type is SAML and that supports console login. You can call the GetRole API to obtain the Role ID: https://www.tencentcloud.com/document/product/598/36221?from_cn_redirect=1</p>
+                     * 
+                     */
+                    void SetCamRoleId(const std::string& _camRoleId);
+
+                    /**
+                     * 判断参数 CamRoleId 是否已赋值
+                     * @return CamRoleId 是否已赋值
+                     * 
+                     */
+                    bool CamRoleIdHasBeenSet() const;
 
                 private:
 
                     /**
-                     * <p>List of user UINs. A maximum of 100 UINs can be added at a time.</p>
+                     * <p>List of role IDs, which can be obtained through the ListConsoleRoles API.</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul>
+                     */
+                    std::vector<std::string> m_roleIds;
+                    bool m_roleIdsHasBeenSet;
+
+                    /**
+                     * <p>List of user UINs. A maximum of 100 UINs can be passed in at a time. Either this parameter or UserNames must be passed in. If both are passed in or neither is passed in, an error will be returned. Only accounts that already exist in CAM can be added.</p>
                      */
                     std::vector<std::string> m_userUins;
                     bool m_userUinsHasBeenSet;
 
                     /**
-                     * <p>List of role IDs.</p><p>Valid values:</p><ul><li>2001: Console administrator</li><li>2002: Console member</li></ul><p>It can be obtained through the ListConsoleRoles API.</p>
+                     * <p>List of SSO account names for the roles to create. Either this parameter or UserUins must be passed in. If both are passed in or neither is passed in, an error will be returned.</p><p>Input limits: Letters, digits, and the characters +=,.@-_. A maximum of 64 characters.</p>
                      */
-                    std::vector<std::string> m_roleIds;
-                    bool m_roleIdsHasBeenSet;
+                    std::vector<std::string> m_userNames;
+                    bool m_userNamesHasBeenSet;
+
+                    /**
+                     * <p>Cam role ID</p><p>ID of the role whose identity provider type is SAML and that supports console login. You can call the GetRole API to obtain the Role ID: https://www.tencentcloud.com/document/product/598/36221?from_cn_redirect=1</p>
+                     */
+                    std::string m_camRoleId;
+                    bool m_camRoleIdHasBeenSet;
 
                 };
             }

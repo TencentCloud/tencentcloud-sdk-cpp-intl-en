@@ -25,6 +25,7 @@
 #include <tencentcloud/core/utils/rapidjson/stringbuffer.h>
 #include <tencentcloud/core/AbstractModel.h>
 #include <tencentcloud/cynosdb/v20190107/model/ObjectTask.h>
+#include <tencentcloud/cynosdb/v20190107/model/InstanceServerlessQuotaInfo.h>
 #include <tencentcloud/cynosdb/v20190107/model/AIOptimizerStatus.h>
 #include <tencentcloud/cynosdb/v20190107/model/InstanceNetInfo.h>
 #include <tencentcloud/cynosdb/v20190107/model/Tag.h>
@@ -659,6 +660,27 @@ namespace TencentCloud
                      * 
                      */
                     bool ServerlessStatusHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Serverless elastic configuration information of the instance.</p>
+                     * @return ServerlessQuotaInfo <p>Serverless elastic configuration information of the instance.</p>
+                     * 
+                     */
+                    InstanceServerlessQuotaInfo GetServerlessQuotaInfo() const;
+
+                    /**
+                     * 设置<p>Serverless elastic configuration information of the instance.</p>
+                     * @param _serverlessQuotaInfo <p>Serverless elastic configuration information of the instance.</p>
+                     * 
+                     */
+                    void SetServerlessQuotaInfo(const InstanceServerlessQuotaInfo& _serverlessQuotaInfo);
+
+                    /**
+                     * 判断参数 ServerlessQuotaInfo 是否已赋值
+                     * @return ServerlessQuotaInfo 是否已赋值
+                     * 
+                     */
+                    bool ServerlessQuotaInfoHasBeenSet() const;
 
                     /**
                      * 获取<p>AI optimizer status</p>
@@ -1549,6 +1571,12 @@ namespace TencentCloud
                      */
                     std::string m_serverlessStatus;
                     bool m_serverlessStatusHasBeenSet;
+
+                    /**
+                     * <p>Serverless elastic configuration information of the instance.</p>
+                     */
+                    InstanceServerlessQuotaInfo m_serverlessQuotaInfo;
+                    bool m_serverlessQuotaInfoHasBeenSet;
 
                     /**
                      * <p>AI optimizer status</p>

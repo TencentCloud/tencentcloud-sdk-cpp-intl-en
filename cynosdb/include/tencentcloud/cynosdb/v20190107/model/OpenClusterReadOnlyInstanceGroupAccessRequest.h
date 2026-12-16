@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Cluster ID
-                     * @return ClusterId Cluster ID
+                     * 获取<p>Cluster ID.</p>
+                     * @return ClusterId <p>Cluster ID.</p>
                      * 
                      */
                     std::string GetClusterId() const;
 
                     /**
-                     * 设置Cluster ID
-                     * @param _clusterId Cluster ID
+                     * 设置<p>Cluster ID.</p>
+                     * @param _clusterId <p>Cluster ID.</p>
                      * 
                      */
                     void SetClusterId(const std::string& _clusterId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ClusterIdHasBeenSet() const;
 
                     /**
-                     * 获取Port.
-                     * @return Port Port.
+                     * 获取<p>Port.</p>
+                     * @return Port <p>Port.</p>
                      * 
                      */
                     std::string GetPort() const;
 
                     /**
-                     * 设置Port.
-                     * @param _port Port.
+                     * 设置<p>Port.</p>
+                     * @param _port <p>Port.</p>
                      * 
                      */
                     void SetPort(const std::string& _port);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool PortHasBeenSet() const;
 
                     /**
-                     * 获取Security group ID
-                     * @return SecurityGroupIds Security group ID
+                     * 获取<p>Security group ID.</p>
+                     * @return SecurityGroupIds <p>Security group ID.</p>
                      * 
                      */
                     std::vector<std::string> GetSecurityGroupIds() const;
 
                     /**
-                     * 设置Security group ID
-                     * @param _securityGroupIds Security group ID
+                     * 设置<p>Security group ID.</p>
+                     * @param _securityGroupIds <p>Security group ID.</p>
                      * 
                      */
                     void SetSecurityGroupIds(const std::vector<std::string>& _securityGroupIds);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Cluster ID
+                     * <p>Cluster ID.</p>
                      */
                     std::string m_clusterId;
                     bool m_clusterIdHasBeenSet;
 
                     /**
-                     * Port.
+                     * <p>Port.</p>
                      */
                     std::string m_port;
                     bool m_portHasBeenSet;
 
                     /**
-                     * Security group ID
+                     * <p>Security group ID.</p>
                      */
                     std::vector<std::string> m_securityGroupIds;
                     bool m_securityGroupIdsHasBeenSet;

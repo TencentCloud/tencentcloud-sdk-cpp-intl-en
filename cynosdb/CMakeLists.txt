@@ -49,7 +49,7 @@ set(cynosdb_public_header_model
   include/tencentcloud/cynosdb/v20190107/model/DescribeVaultBackupClusterInfoResponse.h
   include/tencentcloud/cynosdb/v20190107/model/DescribeSlaveZonesResponse.h
   include/tencentcloud/cynosdb/v20190107/model/DescribeProxiesResponse.h
-  include/tencentcloud/cynosdb/v20190107/model/DescribeClusterDetailDatabasesRequest.h
+  include/tencentcloud/cynosdb/v20190107/model/DescribeInstanceServerlessQuotaRequest.h
   include/tencentcloud/cynosdb/v20190107/model/DescribeLibraDBClustersResponse.h
   include/tencentcloud/cynosdb/v20190107/model/InquirePriceMultiSpecRequest.h
   include/tencentcloud/cynosdb/v20190107/model/RollbackRoGroupInfo.h
@@ -79,6 +79,7 @@ set(cynosdb_public_header_model
   include/tencentcloud/cynosdb/v20190107/model/OpenAIOptimizerRequest.h
   include/tencentcloud/cynosdb/v20190107/model/BackupFileInfo.h
   include/tencentcloud/cynosdb/v20190107/model/UpgradeProxyRequest.h
+  include/tencentcloud/cynosdb/v20190107/model/DescribeClusterDetailDatabasesRequest.h
   include/tencentcloud/cynosdb/v20190107/model/DescribeBinlogDownloadUrlResponse.h
   include/tencentcloud/cynosdb/v20190107/model/DescribeLibraDBInstanceSpecsResponse.h
   include/tencentcloud/cynosdb/v20190107/model/SparseBackupConfig.h
@@ -130,7 +131,7 @@ set(cynosdb_public_header_model
   include/tencentcloud/cynosdb/v20190107/model/DescribeChangedParamsAfterUpgradeResponse.h
   include/tencentcloud/cynosdb/v20190107/model/ModifyServerlessStrategyResponse.h
   include/tencentcloud/cynosdb/v20190107/model/ProxyGroupRwInfo.h
-  include/tencentcloud/cynosdb/v20190107/model/DescribeProxyNodesRequest.h
+  include/tencentcloud/cynosdb/v20190107/model/ClusterServerlessQuotaConfig.h
   include/tencentcloud/cynosdb/v20190107/model/DescribeAuditLogsRequest.h
   include/tencentcloud/cynosdb/v20190107/model/InquirePriceCreateResponse.h
   include/tencentcloud/cynosdb/v20190107/model/DescribeClusterReadOnlyRequest.h
@@ -172,7 +173,7 @@ set(cynosdb_public_header_model
   include/tencentcloud/cynosdb/v20190107/model/DescribeServerlessInstanceSpecsResponse.h
   include/tencentcloud/cynosdb/v20190107/model/ManualBackupData.h
   include/tencentcloud/cynosdb/v20190107/model/DescribeBinlogsRequest.h
-  include/tencentcloud/cynosdb/v20190107/model/InquirePriceModifyResponse.h
+  include/tencentcloud/cynosdb/v20190107/model/DescribeSSLStatusResponse.h
   include/tencentcloud/cynosdb/v20190107/model/InstanceAuditLogFilter.h
   include/tencentcloud/cynosdb/v20190107/model/ModifyLibraDBClusterReplicationObjectResponse.h
   include/tencentcloud/cynosdb/v20190107/model/UpgradeProxyVersionRequest.h
@@ -200,8 +201,10 @@ set(cynosdb_public_header_model
   include/tencentcloud/cynosdb/v20190107/model/DescribeProxySpecsResponse.h
   include/tencentcloud/cynosdb/v20190107/model/BindClusterResourcePackagesRequest.h
   include/tencentcloud/cynosdb/v20190107/model/IsolateInstanceResponse.h
+  include/tencentcloud/cynosdb/v20190107/model/ProxyEndPointItem.h
   include/tencentcloud/cynosdb/v20190107/model/CopyClusterPasswordComplexityResponse.h
   include/tencentcloud/cynosdb/v20190107/model/DescribeClusterTransparentEncryptInfoRequest.h
+  include/tencentcloud/cynosdb/v20190107/model/ServerlessQuotaConfig.h
   include/tencentcloud/cynosdb/v20190107/model/DeleteVaultsResponse.h
   include/tencentcloud/cynosdb/v20190107/model/MigrateOpt.h
   include/tencentcloud/cynosdb/v20190107/model/GoodsSpec.h
@@ -306,11 +309,13 @@ set(cynosdb_public_header_model
   include/tencentcloud/cynosdb/v20190107/model/AutoMapRule.h
   include/tencentcloud/cynosdb/v20190107/model/SwitchProxyVpcRequest.h
   include/tencentcloud/cynosdb/v20190107/model/RestartInstanceResponse.h
+  include/tencentcloud/cynosdb/v20190107/model/DescribeInstanceServerlessQuotaResponse.h
   include/tencentcloud/cynosdb/v20190107/model/DescribeBinlogSaveDaysRequest.h
   include/tencentcloud/cynosdb/v20190107/model/DescribeClusterTransparentEncryptInfoResponse.h
   include/tencentcloud/cynosdb/v20190107/model/ActivateInstanceResponse.h
   include/tencentcloud/cynosdb/v20190107/model/IsolateClusterRequest.h
   include/tencentcloud/cynosdb/v20190107/model/AddInstancesRequest.h
+  include/tencentcloud/cynosdb/v20190107/model/InstanceServerlessQuotaInfo.h
   include/tencentcloud/cynosdb/v20190107/model/ModifyVaultResponse.h
   include/tencentcloud/cynosdb/v20190107/model/CynosdbInstanceDetail.h
   include/tencentcloud/cynosdb/v20190107/model/DescribeBackupDownloadRestrictionRequest.h
@@ -319,6 +324,7 @@ set(cynosdb_public_header_model
   include/tencentcloud/cynosdb/v20190107/model/DescribeInstanceErrorLogsRequest.h
   include/tencentcloud/cynosdb/v20190107/model/DescribeInstanceDetailRequest.h
   include/tencentcloud/cynosdb/v20190107/model/Package.h
+  include/tencentcloud/cynosdb/v20190107/model/InquirePriceModifyResponse.h
   include/tencentcloud/cynosdb/v20190107/model/DeleteAccountsRequest.h
   include/tencentcloud/cynosdb/v20190107/model/OpenClusterTransparentEncryptRequest.h
   include/tencentcloud/cynosdb/v20190107/model/ReloadBalanceProxyNodeRequest.h
@@ -360,6 +366,7 @@ set(cynosdb_public_header_model
   include/tencentcloud/cynosdb/v20190107/model/DescribeClusterPasswordComplexityRequest.h
   include/tencentcloud/cynosdb/v20190107/model/QueryFilter.h
   include/tencentcloud/cynosdb/v20190107/model/CreateAccountsResponse.h
+  include/tencentcloud/cynosdb/v20190107/model/CreateProxyEndPointsRequest.h
   include/tencentcloud/cynosdb/v20190107/model/ModifyClusterGlobalEncryptionResponse.h
   include/tencentcloud/cynosdb/v20190107/model/CheckTransferClusterZoneRequest.h
   include/tencentcloud/cynosdb/v20190107/model/CloseWanResponse.h
@@ -393,12 +400,14 @@ set(cynosdb_public_header_model
   include/tencentcloud/cynosdb/v20190107/model/CreateAccountsRequest.h
   include/tencentcloud/cynosdb/v20190107/model/DeleteAuditRuleTemplatesRequest.h
   include/tencentcloud/cynosdb/v20190107/model/ExportInstanceSlowQueriesResponse.h
+  include/tencentcloud/cynosdb/v20190107/model/SetInstanceServerlessQuotaRequest.h
   include/tencentcloud/cynosdb/v20190107/model/SwitchClusterZoneRequest.h
   include/tencentcloud/cynosdb/v20190107/model/DescribeLibraDBClusterAutoMapRuleResponse.h
   include/tencentcloud/cynosdb/v20190107/model/Ability.h
   include/tencentcloud/cynosdb/v20190107/model/GdnTaskInfo.h
   include/tencentcloud/cynosdb/v20190107/model/InquirePriceModifyRequest.h
   include/tencentcloud/cynosdb/v20190107/model/BizTaskInfo.h
+  include/tencentcloud/cynosdb/v20190107/model/SetInstanceServerlessQuotaResponse.h
   include/tencentcloud/cynosdb/v20190107/model/RemoveClusterSlaveZoneResponse.h
   include/tencentcloud/cynosdb/v20190107/model/RenewClustersRequest.h
   include/tencentcloud/cynosdb/v20190107/model/OpenClusterReadOnlyInstanceGroupAccessResponse.h
@@ -449,13 +458,13 @@ set(cynosdb_public_header_model
   include/tencentcloud/cynosdb/v20190107/model/CreateAuditRuleTemplateRequest.h
   include/tencentcloud/cynosdb/v20190107/model/ModifyClusterLevelResponse.h
   include/tencentcloud/cynosdb/v20190107/model/PauseServerlessRequest.h
+  include/tencentcloud/cynosdb/v20190107/model/DescribeProxyNodesRequest.h
   include/tencentcloud/cynosdb/v20190107/model/DescribeBinlogListByVaultResponse.h
   include/tencentcloud/cynosdb/v20190107/model/CynosdbCluster.h
   include/tencentcloud/cynosdb/v20190107/model/DataSourceItem.h
   include/tencentcloud/cynosdb/v20190107/model/OfflineClusterResponse.h
   include/tencentcloud/cynosdb/v20190107/model/ClusterTaskId.h
   include/tencentcloud/cynosdb/v20190107/model/DeleteLibraDBClusterAccountsResponse.h
-  include/tencentcloud/cynosdb/v20190107/model/DescribeSSLStatusResponse.h
   include/tencentcloud/cynosdb/v20190107/model/ModifyClusterGlobalEncryptionRequest.h
   include/tencentcloud/cynosdb/v20190107/model/ModifyAccountHostRequest.h
   include/tencentcloud/cynosdb/v20190107/model/DescribeFlowRequest.h
@@ -482,6 +491,7 @@ set(cynosdb_public_header_model
   include/tencentcloud/cynosdb/v20190107/model/DeleteClusterDatabaseResponse.h
   include/tencentcloud/cynosdb/v20190107/model/CynosdbClusterDetail.h
   include/tencentcloud/cynosdb/v20190107/model/ActivateLibraDBInstanceResponse.h
+  include/tencentcloud/cynosdb/v20190107/model/CreateProxyEndPointsResponse.h
   include/tencentcloud/cynosdb/v20190107/model/RestartInstanceRequest.h
   include/tencentcloud/cynosdb/v20190107/model/PackageDetail.h
   include/tencentcloud/cynosdb/v20190107/model/BackupLimitVpcItem.h
@@ -692,7 +702,7 @@ set(cynosdb_src
   src/v20190107/model/DescribeVaultBackupClusterInfoResponse.cpp
   src/v20190107/model/DescribeSlaveZonesResponse.cpp
   src/v20190107/model/DescribeProxiesResponse.cpp
-  src/v20190107/model/DescribeClusterDetailDatabasesRequest.cpp
+  src/v20190107/model/DescribeInstanceServerlessQuotaRequest.cpp
   src/v20190107/model/DescribeLibraDBClustersResponse.cpp
   src/v20190107/model/InquirePriceMultiSpecRequest.cpp
   src/v20190107/model/RollbackRoGroupInfo.cpp
@@ -722,6 +732,7 @@ set(cynosdb_src
   src/v20190107/model/OpenAIOptimizerRequest.cpp
   src/v20190107/model/BackupFileInfo.cpp
   src/v20190107/model/UpgradeProxyRequest.cpp
+  src/v20190107/model/DescribeClusterDetailDatabasesRequest.cpp
   src/v20190107/model/DescribeBinlogDownloadUrlResponse.cpp
   src/v20190107/model/DescribeLibraDBInstanceSpecsResponse.cpp
   src/v20190107/model/SparseBackupConfig.cpp
@@ -773,7 +784,7 @@ set(cynosdb_src
   src/v20190107/model/DescribeChangedParamsAfterUpgradeResponse.cpp
   src/v20190107/model/ModifyServerlessStrategyResponse.cpp
   src/v20190107/model/ProxyGroupRwInfo.cpp
-  src/v20190107/model/DescribeProxyNodesRequest.cpp
+  src/v20190107/model/ClusterServerlessQuotaConfig.cpp
   src/v20190107/model/DescribeAuditLogsRequest.cpp
   src/v20190107/model/InquirePriceCreateResponse.cpp
   src/v20190107/model/DescribeClusterReadOnlyRequest.cpp
@@ -815,7 +826,7 @@ set(cynosdb_src
   src/v20190107/model/DescribeServerlessInstanceSpecsResponse.cpp
   src/v20190107/model/ManualBackupData.cpp
   src/v20190107/model/DescribeBinlogsRequest.cpp
-  src/v20190107/model/InquirePriceModifyResponse.cpp
+  src/v20190107/model/DescribeSSLStatusResponse.cpp
   src/v20190107/model/InstanceAuditLogFilter.cpp
   src/v20190107/model/ModifyLibraDBClusterReplicationObjectResponse.cpp
   src/v20190107/model/UpgradeProxyVersionRequest.cpp
@@ -843,8 +854,10 @@ set(cynosdb_src
   src/v20190107/model/DescribeProxySpecsResponse.cpp
   src/v20190107/model/BindClusterResourcePackagesRequest.cpp
   src/v20190107/model/IsolateInstanceResponse.cpp
+  src/v20190107/model/ProxyEndPointItem.cpp
   src/v20190107/model/CopyClusterPasswordComplexityResponse.cpp
   src/v20190107/model/DescribeClusterTransparentEncryptInfoRequest.cpp
+  src/v20190107/model/ServerlessQuotaConfig.cpp
   src/v20190107/model/DeleteVaultsResponse.cpp
   src/v20190107/model/MigrateOpt.cpp
   src/v20190107/model/GoodsSpec.cpp
@@ -949,11 +962,13 @@ set(cynosdb_src
   src/v20190107/model/AutoMapRule.cpp
   src/v20190107/model/SwitchProxyVpcRequest.cpp
   src/v20190107/model/RestartInstanceResponse.cpp
+  src/v20190107/model/DescribeInstanceServerlessQuotaResponse.cpp
   src/v20190107/model/DescribeBinlogSaveDaysRequest.cpp
   src/v20190107/model/DescribeClusterTransparentEncryptInfoResponse.cpp
   src/v20190107/model/ActivateInstanceResponse.cpp
   src/v20190107/model/IsolateClusterRequest.cpp
   src/v20190107/model/AddInstancesRequest.cpp
+  src/v20190107/model/InstanceServerlessQuotaInfo.cpp
   src/v20190107/model/ModifyVaultResponse.cpp
   src/v20190107/model/CynosdbInstanceDetail.cpp
   src/v20190107/model/DescribeBackupDownloadRestrictionRequest.cpp
@@ -962,6 +977,7 @@ set(cynosdb_src
   src/v20190107/model/DescribeInstanceErrorLogsRequest.cpp
   src/v20190107/model/DescribeInstanceDetailRequest.cpp
   src/v20190107/model/Package.cpp
+  src/v20190107/model/InquirePriceModifyResponse.cpp
   src/v20190107/model/DeleteAccountsRequest.cpp
   src/v20190107/model/OpenClusterTransparentEncryptRequest.cpp
   src/v20190107/model/ReloadBalanceProxyNodeRequest.cpp
@@ -1003,6 +1019,7 @@ set(cynosdb_src
   src/v20190107/model/DescribeClusterPasswordComplexityRequest.cpp
   src/v20190107/model/QueryFilter.cpp
   src/v20190107/model/CreateAccountsResponse.cpp
+  src/v20190107/model/CreateProxyEndPointsRequest.cpp
   src/v20190107/model/ModifyClusterGlobalEncryptionResponse.cpp
   src/v20190107/model/CheckTransferClusterZoneRequest.cpp
   src/v20190107/model/CloseWanResponse.cpp
@@ -1036,12 +1053,14 @@ set(cynosdb_src
   src/v20190107/model/CreateAccountsRequest.cpp
   src/v20190107/model/DeleteAuditRuleTemplatesRequest.cpp
   src/v20190107/model/ExportInstanceSlowQueriesResponse.cpp
+  src/v20190107/model/SetInstanceServerlessQuotaRequest.cpp
   src/v20190107/model/SwitchClusterZoneRequest.cpp
   src/v20190107/model/DescribeLibraDBClusterAutoMapRuleResponse.cpp
   src/v20190107/model/Ability.cpp
   src/v20190107/model/GdnTaskInfo.cpp
   src/v20190107/model/InquirePriceModifyRequest.cpp
   src/v20190107/model/BizTaskInfo.cpp
+  src/v20190107/model/SetInstanceServerlessQuotaResponse.cpp
   src/v20190107/model/RemoveClusterSlaveZoneResponse.cpp
   src/v20190107/model/RenewClustersRequest.cpp
   src/v20190107/model/OpenClusterReadOnlyInstanceGroupAccessResponse.cpp
@@ -1092,13 +1111,13 @@ set(cynosdb_src
   src/v20190107/model/CreateAuditRuleTemplateRequest.cpp
   src/v20190107/model/ModifyClusterLevelResponse.cpp
   src/v20190107/model/PauseServerlessRequest.cpp
+  src/v20190107/model/DescribeProxyNodesRequest.cpp
   src/v20190107/model/DescribeBinlogListByVaultResponse.cpp
   src/v20190107/model/CynosdbCluster.cpp
   src/v20190107/model/DataSourceItem.cpp
   src/v20190107/model/OfflineClusterResponse.cpp
   src/v20190107/model/ClusterTaskId.cpp
   src/v20190107/model/DeleteLibraDBClusterAccountsResponse.cpp
-  src/v20190107/model/DescribeSSLStatusResponse.cpp
   src/v20190107/model/ModifyClusterGlobalEncryptionRequest.cpp
   src/v20190107/model/ModifyAccountHostRequest.cpp
   src/v20190107/model/DescribeFlowRequest.cpp
@@ -1125,6 +1144,7 @@ set(cynosdb_src
   src/v20190107/model/DeleteClusterDatabaseResponse.cpp
   src/v20190107/model/CynosdbClusterDetail.cpp
   src/v20190107/model/ActivateLibraDBInstanceResponse.cpp
+  src/v20190107/model/CreateProxyEndPointsResponse.cpp
   src/v20190107/model/RestartInstanceRequest.cpp
   src/v20190107/model/PackageDetail.cpp
   src/v20190107/model/BackupLimitVpcItem.cpp

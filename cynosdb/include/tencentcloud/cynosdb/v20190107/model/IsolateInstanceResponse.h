@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Task flow id.
-                     * @return FlowId Task flow id.
+                     * 获取<p>Task flow id.</p>
+                     * @return FlowId <p>Task flow id.</p>
                      * 
                      */
                     int64_t GetFlowId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool FlowIdHasBeenSet() const;
 
                     /**
-                     * 获取Order ID of the isolated instance (prepaid instance)
-                     * @return DealNames Order ID of the isolated instance (prepaid instance)
+                     * 获取<p>Order id of the isolated instance (prepaid instance).</p>
+                     * @return DealNames <p>Order id of the isolated instance (prepaid instance).</p>
                      * 
                      */
                     std::vector<std::string> GetDealNames() const;
@@ -74,13 +74,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Task flow id.
+                     * <p>Task flow id.</p>
                      */
                     int64_t m_flowId;
                     bool m_flowIdHasBeenSet;
 
                     /**
-                     * Order ID of the isolated instance (prepaid instance)
+                     * <p>Order id of the isolated instance (prepaid instance).</p>
                      */
                     std::vector<std::string> m_dealNames;
                     bool m_dealNamesHasBeenSet;

@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Cluster ID
-                     * @return ClusterId Cluster ID
+                     * 获取<p>Cluster ID.</p>
+                     * @return ClusterId <p>Cluster ID.</p>
                      * 
                      */
                     std::string GetClusterId() const;
 
                     /**
-                     * 设置Cluster ID
-                     * @param _clusterId Cluster ID
+                     * 设置<p>Cluster ID.</p>
+                     * @param _clusterId <p>Cluster ID.</p>
                      * 
                      */
                     void SetClusterId(const std::string& _clusterId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ClusterIdHasBeenSet() const;
 
                     /**
-                     * 获取Instance ID array, for example, ["cynosdbbmysql-ins-asd","cynosdbmysql-ins-zxc"]
-                     * @return InstanceIdList Instance ID array, for example, ["cynosdbbmysql-ins-asd","cynosdbmysql-ins-zxc"]
+                     * 获取<p>Instance ID array, for example, [&quot;cynosdbbmysql-ins-asd&quot;,&quot;cynosdbmysql-ins-zxc&quot;]</p>
+                     * @return InstanceIdList <p>Instance ID array, for example, [&quot;cynosdbbmysql-ins-asd&quot;,&quot;cynosdbmysql-ins-zxc&quot;]</p>
                      * 
                      */
                     std::vector<std::string> GetInstanceIdList() const;
 
                     /**
-                     * 设置Instance ID array, for example, ["cynosdbbmysql-ins-asd","cynosdbmysql-ins-zxc"]
-                     * @param _instanceIdList Instance ID array, for example, ["cynosdbbmysql-ins-asd","cynosdbmysql-ins-zxc"]
+                     * 设置<p>Instance ID array, for example, [&quot;cynosdbbmysql-ins-asd&quot;,&quot;cynosdbmysql-ins-zxc&quot;]</p>
+                     * @param _instanceIdList <p>Instance ID array, for example, [&quot;cynosdbbmysql-ins-asd&quot;,&quot;cynosdbmysql-ins-zxc&quot;]</p>
                      * 
                      */
                     void SetInstanceIdList(const std::vector<std::string>& _instanceIdList);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool InstanceIdListHasBeenSet() const;
 
                     /**
-                     * 获取This parameter has been deprecated.
-                     * @return DbType This parameter has been deprecated.
+                     * 获取<p>This parameter is deprecated.</p>
+                     * @return DbType <p>This parameter is deprecated.</p>
                      * 
                      */
                     std::string GetDbType() const;
 
                     /**
-                     * 设置This parameter has been deprecated.
-                     * @param _dbType This parameter has been deprecated.
+                     * 设置<p>This parameter is deprecated.</p>
+                     * @param _dbType <p>This parameter is deprecated.</p>
                      * 
                      */
                     void SetDbType(const std::string& _dbType);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool DbTypeHasBeenSet() const;
 
                     /**
-                     * 获取Refund reason type of the instance
-                     * @return IsolateReasonTypes Refund reason type of the instance
+                     * 获取<p>Reason type for instance return</p>
+                     * @return IsolateReasonTypes <p>Reason type for instance return</p>
                      * 
                      */
                     std::vector<int64_t> GetIsolateReasonTypes() const;
 
                     /**
-                     * 设置Refund reason type of the instance
-                     * @param _isolateReasonTypes Refund reason type of the instance
+                     * 设置<p>Reason type for instance return</p>
+                     * @param _isolateReasonTypes <p>Reason type for instance return</p>
                      * 
                      */
                     void SetIsolateReasonTypes(const std::vector<int64_t>& _isolateReasonTypes);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool IsolateReasonTypesHasBeenSet() const;
 
                     /**
-                     * 获取Supplementary reason for instance return
-                     * @return IsolateReason Supplementary reason for instance return
+                     * 获取<p>Additional information about the instance return reason</p>
+                     * @return IsolateReason <p>Additional information about the instance return reason</p>
                      * 
                      */
                     std::string GetIsolateReason() const;
 
                     /**
-                     * 设置Supplementary reason for instance return
-                     * @param _isolateReason Supplementary reason for instance return
+                     * 设置<p>Additional information about the instance return reason</p>
+                     * @param _isolateReason <p>Additional information about the instance return reason</p>
                      * 
                      */
                     void SetIsolateReason(const std::string& _isolateReason);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool IsolateReasonHasBeenSet() const;
 
                     /**
-                     * 获取Retain backups
-                     * @return SaveBackup Retain backups
+                     * 获取<p>Retain backups</p>
+                     * @return SaveBackup <p>Retain backups</p>
                      * 
                      */
                     bool GetSaveBackup() const;
 
                     /**
-                     * 设置Retain backups
-                     * @param _saveBackup Retain backups
+                     * 设置<p>Retain backups</p>
+                     * @param _saveBackup <p>Retain backups</p>
                      * 
                      */
                     void SetSaveBackup(const bool& _saveBackup);
@@ -168,43 +168,70 @@ namespace TencentCloud
                      */
                     bool SaveBackupHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Immediately and permanently delete the read-only instance</p>
+                     * @return ImmediateRecycleRo <p>Immediately and permanently delete the read-only instance</p>
+                     * 
+                     */
+                    bool GetImmediateRecycleRo() const;
+
+                    /**
+                     * 设置<p>Immediately and permanently delete the read-only instance</p>
+                     * @param _immediateRecycleRo <p>Immediately and permanently delete the read-only instance</p>
+                     * 
+                     */
+                    void SetImmediateRecycleRo(const bool& _immediateRecycleRo);
+
+                    /**
+                     * 判断参数 ImmediateRecycleRo 是否已赋值
+                     * @return ImmediateRecycleRo 是否已赋值
+                     * 
+                     */
+                    bool ImmediateRecycleRoHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Cluster ID
+                     * <p>Cluster ID.</p>
                      */
                     std::string m_clusterId;
                     bool m_clusterIdHasBeenSet;
 
                     /**
-                     * Instance ID array, for example, ["cynosdbbmysql-ins-asd","cynosdbmysql-ins-zxc"]
+                     * <p>Instance ID array, for example, [&quot;cynosdbbmysql-ins-asd&quot;,&quot;cynosdbmysql-ins-zxc&quot;]</p>
                      */
                     std::vector<std::string> m_instanceIdList;
                     bool m_instanceIdListHasBeenSet;
 
                     /**
-                     * This parameter has been deprecated.
+                     * <p>This parameter is deprecated.</p>
                      */
                     std::string m_dbType;
                     bool m_dbTypeHasBeenSet;
 
                     /**
-                     * Refund reason type of the instance
+                     * <p>Reason type for instance return</p>
                      */
                     std::vector<int64_t> m_isolateReasonTypes;
                     bool m_isolateReasonTypesHasBeenSet;
 
                     /**
-                     * Supplementary reason for instance return
+                     * <p>Additional information about the instance return reason</p>
                      */
                     std::string m_isolateReason;
                     bool m_isolateReasonHasBeenSet;
 
                     /**
-                     * Retain backups
+                     * <p>Retain backups</p>
                      */
                     bool m_saveBackup;
                     bool m_saveBackupHasBeenSet;
+
+                    /**
+                     * <p>Immediately and permanently delete the read-only instance</p>
+                     */
+                    bool m_immediateRecycleRo;
+                    bool m_immediateRecycleRoHasBeenSet;
 
                 };
             }

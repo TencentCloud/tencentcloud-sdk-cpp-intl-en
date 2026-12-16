@@ -68,10 +68,12 @@ CreateClustersRequest::CreateClustersRequest() :
     m_proxyConfigHasBeenSet(false),
     m_autoArchiveHasBeenSet(false),
     m_autoArchiveDelayHoursHasBeenSet(false),
+    m_storageVersionHasBeenSet(false),
     m_clusterLevelHasBeenSet(false),
     m_cynosVersionHasBeenSet(false),
     m_syncWayHasBeenSet(false),
-    m_semiSyncTimeoutHasBeenSet(false)
+    m_semiSyncTimeoutHasBeenSet(false),
+    m_serverlessQuotaConfigsHasBeenSet(false)
 {
 }
 
@@ -474,6 +476,14 @@ string CreateClustersRequest::ToJsonString() const
         d.AddMember(iKey, m_autoArchiveDelayHours, allocator);
     }
 
+    if (m_storageVersionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "StorageVersion";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(m_storageVersion.c_str(), allocator).Move(), allocator);
+    }
+
     if (m_clusterLevelHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -504,6 +514,21 @@ string CreateClustersRequest::ToJsonString() const
         string key = "SemiSyncTimeout";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, m_semiSyncTimeout, allocator);
+    }
+
+    if (m_serverlessQuotaConfigsHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ServerlessQuotaConfigs";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_serverlessQuotaConfigs.begin(); itr != m_serverlessQuotaConfigs.end(); ++itr, ++i)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(d[key.c_str()][i], allocator);
+        }
     }
 
 
@@ -1234,6 +1259,22 @@ bool CreateClustersRequest::AutoArchiveDelayHoursHasBeenSet() const
     return m_autoArchiveDelayHoursHasBeenSet;
 }
 
+string CreateClustersRequest::GetStorageVersion() const
+{
+    return m_storageVersion;
+}
+
+void CreateClustersRequest::SetStorageVersion(const string& _storageVersion)
+{
+    m_storageVersion = _storageVersion;
+    m_storageVersionHasBeenSet = true;
+}
+
+bool CreateClustersRequest::StorageVersionHasBeenSet() const
+{
+    return m_storageVersionHasBeenSet;
+}
+
 string CreateClustersRequest::GetClusterLevel() const
 {
     return m_clusterLevel;
@@ -1296,6 +1337,22 @@ void CreateClustersRequest::SetSemiSyncTimeout(const int64_t& _semiSyncTimeout)
 bool CreateClustersRequest::SemiSyncTimeoutHasBeenSet() const
 {
     return m_semiSyncTimeoutHasBeenSet;
+}
+
+vector<ServerlessQuotaConfig> CreateClustersRequest::GetServerlessQuotaConfigs() const
+{
+    return m_serverlessQuotaConfigs;
+}
+
+void CreateClustersRequest::SetServerlessQuotaConfigs(const vector<ServerlessQuotaConfig>& _serverlessQuotaConfigs)
+{
+    m_serverlessQuotaConfigs = _serverlessQuotaConfigs;
+    m_serverlessQuotaConfigsHasBeenSet = true;
+}
+
+bool CreateClustersRequest::ServerlessQuotaConfigsHasBeenSet() const
+{
+    return m_serverlessQuotaConfigsHasBeenSet;
 }
 
 

@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Response to adding a console user
+                * Response to adding console users
                 */
                 class AddConsoleUsersRsp : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Whether the operation is successful
-                     * @return Status Whether the operation is successful
+                     * 获取<p>Whether the operation is successful</p>
+                     * @return Status <p>Whether the operation is successful</p>
                      * 
                      */
                     bool GetStatus() const;
 
                     /**
-                     * 设置Whether the operation is successful
-                     * @param _status Whether the operation is successful
+                     * 设置<p>Whether the operation is successful</p>
+                     * @param _status <p>Whether the operation is successful</p>
                      * 
                      */
                     void SetStatus(const bool& _status);
@@ -70,7 +70,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Whether the operation is successful
+                     * <p>Whether the operation is successful</p>
                      */
                     bool m_status;
                     bool m_statusHasBeenSet;
