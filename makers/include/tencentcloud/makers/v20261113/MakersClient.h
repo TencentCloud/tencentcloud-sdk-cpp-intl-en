@@ -25,6 +25,8 @@
 #include <tencentcloud/core/AsyncCallerContext.h>
 #include <tencentcloud/makers/v20261113/model/BindDatabaseRequest.h>
 #include <tencentcloud/makers/v20261113/model/BindDatabaseResponse.h>
+#include <tencentcloud/makers/v20261113/model/BindKVNamespaceToProjectRequest.h>
+#include <tencentcloud/makers/v20261113/model/BindKVNamespaceToProjectResponse.h>
 #include <tencentcloud/makers/v20261113/model/BlockProjectRequest.h>
 #include <tencentcloud/makers/v20261113/model/BlockProjectResponse.h>
 #include <tencentcloud/makers/v20261113/model/CancelDeploymentRequest.h>
@@ -37,6 +39,8 @@
 #include <tencentcloud/makers/v20261113/model/CreateEnvironmentResponse.h>
 #include <tencentcloud/makers/v20261113/model/CreateEventSubscriptionsRequest.h>
 #include <tencentcloud/makers/v20261113/model/CreateEventSubscriptionsResponse.h>
+#include <tencentcloud/makers/v20261113/model/CreateKVNamespaceRequest.h>
+#include <tencentcloud/makers/v20261113/model/CreateKVNamespaceResponse.h>
 #include <tencentcloud/makers/v20261113/model/CreateProjectRequest.h>
 #include <tencentcloud/makers/v20261113/model/CreateProjectResponse.h>
 #include <tencentcloud/makers/v20261113/model/CreateTenantTokenRequest.h>
@@ -49,6 +53,10 @@
 #include <tencentcloud/makers/v20261113/model/DeleteEnvironmentResponse.h>
 #include <tencentcloud/makers/v20261113/model/DeleteEventSubscriptionsRequest.h>
 #include <tencentcloud/makers/v20261113/model/DeleteEventSubscriptionsResponse.h>
+#include <tencentcloud/makers/v20261113/model/DeleteKVNamespaceRequest.h>
+#include <tencentcloud/makers/v20261113/model/DeleteKVNamespaceResponse.h>
+#include <tencentcloud/makers/v20261113/model/DeleteKVRecordRequest.h>
+#include <tencentcloud/makers/v20261113/model/DeleteKVRecordResponse.h>
 #include <tencentcloud/makers/v20261113/model/DeleteProjectRequest.h>
 #include <tencentcloud/makers/v20261113/model/DeleteProjectResponse.h>
 #include <tencentcloud/makers/v20261113/model/DeleteProjectCustomDomainsRequest.h>
@@ -85,6 +93,14 @@
 #include <tencentcloud/makers/v20261113/model/DescribeEnvironmentsResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeEventSubscriptionsRequest.h>
 #include <tencentcloud/makers/v20261113/model/DescribeEventSubscriptionsResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeKVBindingsRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeKVBindingsResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeKVKeysRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeKVKeysResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeKVNamespacesRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeKVNamespacesResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribeKVRecordRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribeKVRecordResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeProjectDatabasesRequest.h>
 #include <tencentcloud/makers/v20261113/model/DescribeProjectDatabasesResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeProjectEnvsRequest.h>
@@ -115,6 +131,8 @@
 #include <tencentcloud/makers/v20261113/model/ModifyProjectEnvsResponse.h>
 #include <tencentcloud/makers/v20261113/model/ModifyZoneCustomDomainEnvRequest.h>
 #include <tencentcloud/makers/v20261113/model/ModifyZoneCustomDomainEnvResponse.h>
+#include <tencentcloud/makers/v20261113/model/PutKVRecordRequest.h>
+#include <tencentcloud/makers/v20261113/model/PutKVRecordResponse.h>
 #include <tencentcloud/makers/v20261113/model/RevealDatabaseCredentialRequest.h>
 #include <tencentcloud/makers/v20261113/model/RevealDatabaseCredentialResponse.h>
 #include <tencentcloud/makers/v20261113/model/RevertDeploymentRequest.h>
@@ -123,6 +141,8 @@
 #include <tencentcloud/makers/v20261113/model/RotateDatabaseCredentialResponse.h>
 #include <tencentcloud/makers/v20261113/model/UnbindDatabaseRequest.h>
 #include <tencentcloud/makers/v20261113/model/UnbindDatabaseResponse.h>
+#include <tencentcloud/makers/v20261113/model/UnbindKVNamespaceFromProjectRequest.h>
+#include <tencentcloud/makers/v20261113/model/UnbindKVNamespaceFromProjectResponse.h>
 
 
 namespace TencentCloud
@@ -140,6 +160,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::BindDatabaseResponse> BindDatabaseOutcome;
                 typedef std::future<BindDatabaseOutcome> BindDatabaseOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::BindDatabaseRequest&, BindDatabaseOutcome, const std::shared_ptr<const AsyncCallerContext>&)> BindDatabaseAsyncHandler;
+                typedef Outcome<Core::Error, Model::BindKVNamespaceToProjectResponse> BindKVNamespaceToProjectOutcome;
+                typedef std::future<BindKVNamespaceToProjectOutcome> BindKVNamespaceToProjectOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::BindKVNamespaceToProjectRequest&, BindKVNamespaceToProjectOutcome, const std::shared_ptr<const AsyncCallerContext>&)> BindKVNamespaceToProjectAsyncHandler;
                 typedef Outcome<Core::Error, Model::BlockProjectResponse> BlockProjectOutcome;
                 typedef std::future<BlockProjectOutcome> BlockProjectOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::BlockProjectRequest&, BlockProjectOutcome, const std::shared_ptr<const AsyncCallerContext>&)> BlockProjectAsyncHandler;
@@ -158,6 +181,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateEventSubscriptionsResponse> CreateEventSubscriptionsOutcome;
                 typedef std::future<CreateEventSubscriptionsOutcome> CreateEventSubscriptionsOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::CreateEventSubscriptionsRequest&, CreateEventSubscriptionsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateEventSubscriptionsAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateKVNamespaceResponse> CreateKVNamespaceOutcome;
+                typedef std::future<CreateKVNamespaceOutcome> CreateKVNamespaceOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::CreateKVNamespaceRequest&, CreateKVNamespaceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateKVNamespaceAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateProjectResponse> CreateProjectOutcome;
                 typedef std::future<CreateProjectOutcome> CreateProjectOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::CreateProjectRequest&, CreateProjectOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateProjectAsyncHandler;
@@ -176,6 +202,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteEventSubscriptionsResponse> DeleteEventSubscriptionsOutcome;
                 typedef std::future<DeleteEventSubscriptionsOutcome> DeleteEventSubscriptionsOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DeleteEventSubscriptionsRequest&, DeleteEventSubscriptionsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteEventSubscriptionsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteKVNamespaceResponse> DeleteKVNamespaceOutcome;
+                typedef std::future<DeleteKVNamespaceOutcome> DeleteKVNamespaceOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DeleteKVNamespaceRequest&, DeleteKVNamespaceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteKVNamespaceAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteKVRecordResponse> DeleteKVRecordOutcome;
+                typedef std::future<DeleteKVRecordOutcome> DeleteKVRecordOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DeleteKVRecordRequest&, DeleteKVRecordOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteKVRecordAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteProjectResponse> DeleteProjectOutcome;
                 typedef std::future<DeleteProjectOutcome> DeleteProjectOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DeleteProjectRequest&, DeleteProjectOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteProjectAsyncHandler;
@@ -230,6 +262,18 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeEventSubscriptionsResponse> DescribeEventSubscriptionsOutcome;
                 typedef std::future<DescribeEventSubscriptionsOutcome> DescribeEventSubscriptionsOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DescribeEventSubscriptionsRequest&, DescribeEventSubscriptionsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeEventSubscriptionsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeKVBindingsResponse> DescribeKVBindingsOutcome;
+                typedef std::future<DescribeKVBindingsOutcome> DescribeKVBindingsOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeKVBindingsRequest&, DescribeKVBindingsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeKVBindingsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeKVKeysResponse> DescribeKVKeysOutcome;
+                typedef std::future<DescribeKVKeysOutcome> DescribeKVKeysOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeKVKeysRequest&, DescribeKVKeysOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeKVKeysAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeKVNamespacesResponse> DescribeKVNamespacesOutcome;
+                typedef std::future<DescribeKVNamespacesOutcome> DescribeKVNamespacesOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeKVNamespacesRequest&, DescribeKVNamespacesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeKVNamespacesAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeKVRecordResponse> DescribeKVRecordOutcome;
+                typedef std::future<DescribeKVRecordOutcome> DescribeKVRecordOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribeKVRecordRequest&, DescribeKVRecordOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeKVRecordAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeProjectDatabasesResponse> DescribeProjectDatabasesOutcome;
                 typedef std::future<DescribeProjectDatabasesOutcome> DescribeProjectDatabasesOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DescribeProjectDatabasesRequest&, DescribeProjectDatabasesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeProjectDatabasesAsyncHandler;
@@ -275,6 +319,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyZoneCustomDomainEnvResponse> ModifyZoneCustomDomainEnvOutcome;
                 typedef std::future<ModifyZoneCustomDomainEnvOutcome> ModifyZoneCustomDomainEnvOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::ModifyZoneCustomDomainEnvRequest&, ModifyZoneCustomDomainEnvOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyZoneCustomDomainEnvAsyncHandler;
+                typedef Outcome<Core::Error, Model::PutKVRecordResponse> PutKVRecordOutcome;
+                typedef std::future<PutKVRecordOutcome> PutKVRecordOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::PutKVRecordRequest&, PutKVRecordOutcome, const std::shared_ptr<const AsyncCallerContext>&)> PutKVRecordAsyncHandler;
                 typedef Outcome<Core::Error, Model::RevealDatabaseCredentialResponse> RevealDatabaseCredentialOutcome;
                 typedef std::future<RevealDatabaseCredentialOutcome> RevealDatabaseCredentialOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::RevealDatabaseCredentialRequest&, RevealDatabaseCredentialOutcome, const std::shared_ptr<const AsyncCallerContext>&)> RevealDatabaseCredentialAsyncHandler;
@@ -287,6 +334,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::UnbindDatabaseResponse> UnbindDatabaseOutcome;
                 typedef std::future<UnbindDatabaseOutcome> UnbindDatabaseOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::UnbindDatabaseRequest&, UnbindDatabaseOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UnbindDatabaseAsyncHandler;
+                typedef Outcome<Core::Error, Model::UnbindKVNamespaceFromProjectResponse> UnbindKVNamespaceFromProjectOutcome;
+                typedef std::future<UnbindKVNamespaceFromProjectOutcome> UnbindKVNamespaceFromProjectOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::UnbindKVNamespaceFromProjectRequest&, UnbindKVNamespaceFromProjectOutcome, const std::shared_ptr<const AsyncCallerContext>&)> UnbindKVNamespaceFromProjectAsyncHandler;
 
 
 
@@ -298,6 +348,15 @@ namespace TencentCloud
                 BindDatabaseOutcome BindDatabase(const Model::BindDatabaseRequest &request);
                 void BindDatabaseAsync(const Model::BindDatabaseRequest& request, const BindDatabaseAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 BindDatabaseOutcomeCallable BindDatabaseCallable(const Model::BindDatabaseRequest& request);
+
+                /**
+                 *This API is used to bind the new KV namespaces under the current account and site to live projects in the same site by variable name. Old KV namespaces are not accepted. No business fields are returned upon success.
+                 * @param req BindKVNamespaceToProjectRequest
+                 * @return BindKVNamespaceToProjectOutcome
+                 */
+                BindKVNamespaceToProjectOutcome BindKVNamespaceToProject(const Model::BindKVNamespaceToProjectRequest &request);
+                void BindKVNamespaceToProjectAsync(const Model::BindKVNamespaceToProjectRequest& request, const BindKVNamespaceToProjectAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                BindKVNamespaceToProjectOutcomeCallable BindKVNamespaceToProjectCallable(const Model::BindKVNamespaceToProjectRequest& request);
 
                 /**
                  *This API is used to ban or unban projects and domains under the specified site of the current account. Status supports Ban or Normal.
@@ -354,6 +413,15 @@ namespace TencentCloud
                 CreateEventSubscriptionsOutcomeCallable CreateEventSubscriptionsCallable(const Model::CreateEventSubscriptionsRequest& request);
 
                 /**
+                 *This API is used to create a new KV namespace in an explicitly specified site and return its NamespaceId. NamespaceId cannot be passed in during creation.
+                 * @param req CreateKVNamespaceRequest
+                 * @return CreateKVNamespaceOutcome
+                 */
+                CreateKVNamespaceOutcome CreateKVNamespace(const Model::CreateKVNamespaceRequest &request);
+                void CreateKVNamespaceAsync(const Model::CreateKVNamespaceRequest& request, const CreateKVNamespaceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateKVNamespaceOutcomeCallable CreateKVNamespaceCallable(const Model::CreateKVNamespaceRequest& request);
+
+                /**
                  *This API is used to create a project. When uploading artifacts, pass `Upload` for `Provider` and `Custom` for `Channel`.
                  * @param req CreateProjectRequest
                  * @return CreateProjectOutcome
@@ -406,6 +474,24 @@ namespace TencentCloud
                 DeleteEventSubscriptionsOutcome DeleteEventSubscriptions(const Model::DeleteEventSubscriptionsRequest &request);
                 void DeleteEventSubscriptionsAsync(const Model::DeleteEventSubscriptionsRequest& request, const DeleteEventSubscriptionsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DeleteEventSubscriptionsOutcomeCallable DeleteEventSubscriptionsCallable(const Model::DeleteEventSubscriptionsRequest& request);
+
+                /**
+                 *This API is used to delete a new KV namespace that is not bound to any project in the specified site. If the namespace is still bound to any project, `ResourceInUse.KVNamespaceBound` is returned, and all bindings must be removed first. The `Force` parameter is not supported, and cascading unbinding is not performed. If the namespace does not exist, an error is returned instead of treating the deletion as successful. No business fields are returned upon success.
+                 * @param req DeleteKVNamespaceRequest
+                 * @return DeleteKVNamespaceOutcome
+                 */
+                DeleteKVNamespaceOutcome DeleteKVNamespace(const Model::DeleteKVNamespaceRequest &request);
+                void DeleteKVNamespaceAsync(const Model::DeleteKVNamespaceRequest& request, const DeleteKVNamespaceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteKVNamespaceOutcomeCallable DeleteKVNamespaceCallable(const Model::DeleteKVNamespaceRequest& request);
+
+                /**
+                 *This API is used to delete a single record by its full key name. No business fields are returned upon success. If the key is confirmed to not exist, the deletion is also considered successful. If the namespace does not exist, you do not have the required permissions, or a service error occurs, the deletion is not considered successful.
+                 * @param req DeleteKVRecordRequest
+                 * @return DeleteKVRecordOutcome
+                 */
+                DeleteKVRecordOutcome DeleteKVRecord(const Model::DeleteKVRecordRequest &request);
+                void DeleteKVRecordAsync(const Model::DeleteKVRecordRequest& request, const DeleteKVRecordAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteKVRecordOutcomeCallable DeleteKVRecordCallable(const Model::DeleteKVRecordRequest& request);
 
                 /**
                  *Delete a project. In-progress builds prevent deletion.
@@ -570,6 +656,42 @@ namespace TencentCloud
                 DescribeEventSubscriptionsOutcomeCallable DescribeEventSubscriptionsCallable(const Model::DescribeEventSubscriptionsRequest& request);
 
                 /**
+                 *This API is used to query the new KV project bindings of the current account in the specified site. If all filter conditions are omitted, all new KV bindings in the site are listed. If both `NamespaceId` and `ProjectId` are specified, the intersection is returned. When querying by `ProjectId`, project validation may return `ResourceNotFound`.
+                 * @param req DescribeKVBindingsRequest
+                 * @return DescribeKVBindingsOutcome
+                 */
+                DescribeKVBindingsOutcome DescribeKVBindings(const Model::DescribeKVBindingsRequest &request);
+                void DescribeKVBindingsAsync(const Model::DescribeKVBindingsRequest& request, const DescribeKVBindingsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeKVBindingsOutcomeCallable DescribeKVBindingsCallable(const Model::DescribeKVBindingsRequest& request);
+
+                /**
+                 *This API is used to list key names by page in a specified namespace, with optional prefix filtering. Values are not returned. Stop paging when `NextCursor` is an empty string.
+                 * @param req DescribeKVKeysRequest
+                 * @return DescribeKVKeysOutcome
+                 */
+                DescribeKVKeysOutcome DescribeKVKeys(const Model::DescribeKVKeysRequest &request);
+                void DescribeKVKeysAsync(const Model::DescribeKVKeysRequest& request, const DescribeKVKeysAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeKVKeysOutcomeCallable DescribeKVKeysCallable(const Model::DescribeKVKeysRequest& request);
+
+                /**
+                 *This API is used to query the new KV namespaces of the current account in the specified site. If all filter conditions are omitted, all new KV namespaces in the site are listed. If both NamespaceId and Name are specified, the intersection is returned. Name is matched exactly, and fuzzy matching with LIKE is not supported.
+                 * @param req DescribeKVNamespacesRequest
+                 * @return DescribeKVNamespacesOutcome
+                 */
+                DescribeKVNamespacesOutcome DescribeKVNamespaces(const Model::DescribeKVNamespacesRequest &request);
+                void DescribeKVNamespacesAsync(const Model::DescribeKVNamespacesRequest& request, const DescribeKVNamespacesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeKVNamespacesOutcomeCallable DescribeKVNamespacesCallable(const Model::DescribeKVNamespacesRequest& request);
+
+                /**
+                 *This API is used to read a single record by its full key name. Found=false and Value=null are returned only when the key is confirmed to not exist. Lack of permissions, a nonexistent namespace, or a service error are not considered as a missing key.
+                 * @param req DescribeKVRecordRequest
+                 * @return DescribeKVRecordOutcome
+                 */
+                DescribeKVRecordOutcome DescribeKVRecord(const Model::DescribeKVRecordRequest &request);
+                void DescribeKVRecordAsync(const Model::DescribeKVRecordRequest& request, const DescribeKVRecordAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeKVRecordOutcomeCallable DescribeKVRecordCallable(const Model::DescribeKVRecordRequest& request);
+
+                /**
                  *This API is used to list the databases bound to a project in descending order by binding time. Deleted databases are not displayed.
                  * @param req DescribeProjectDatabasesRequest
                  * @return DescribeProjectDatabasesOutcome
@@ -705,6 +827,15 @@ namespace TencentCloud
                 ModifyZoneCustomDomainEnvOutcomeCallable ModifyZoneCustomDomainEnvCallable(const Model::ModifyZoneCustomDomainEnvRequest& request);
 
                 /**
+                 *This API is used to write a single text record. If the key already exists, its value is overwritten. Setting an expiration time is not supported. Storage capacity limits only prevent writes. If the write operation quota is also reached, LimitExceeded.CreateKvStorageQuotaExceeded is returned first. No business fields are returned upon success.
+                 * @param req PutKVRecordRequest
+                 * @return PutKVRecordOutcome
+                 */
+                PutKVRecordOutcome PutKVRecord(const Model::PutKVRecordRequest &request);
+                void PutKVRecordAsync(const Model::PutKVRecordRequest& request, const PutKVRecordAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                PutKVRecordOutcomeCallable PutKVRecordCallable(const Model::PutKVRecordRequest& request);
+
+                /**
                  *This API is used to deliver the pk_, sk_, and address of the Data API. The database must be READY. Scope only accepts authenticator. The database password is not returned.
                  * @param req RevealDatabaseCredentialRequest
                  * @return RevealDatabaseCredentialOutcome
@@ -739,6 +870,15 @@ namespace TencentCloud
                 UnbindDatabaseOutcome UnbindDatabase(const Model::UnbindDatabaseRequest &request);
                 void UnbindDatabaseAsync(const Model::UnbindDatabaseRequest& request, const UnbindDatabaseAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 UnbindDatabaseOutcomeCallable UnbindDatabaseCallable(const Model::UnbindDatabaseRequest& request);
+
+                /**
+                 *This API is used to unbind a new KV namespace from a project in the specified site. If both the namespace and the project are still valid, repeated unbinding succeeds even if the binding no longer exists. Project validation may return `ResourceNotFound`. Unbinding only modifies the management plane configuration and does not revoke access rights of deployed versions in real time. The change takes effect only after the original deployment is redeployed or the related configuration is refreshed. No business fields are returned upon success.
+                 * @param req UnbindKVNamespaceFromProjectRequest
+                 * @return UnbindKVNamespaceFromProjectOutcome
+                 */
+                UnbindKVNamespaceFromProjectOutcome UnbindKVNamespaceFromProject(const Model::UnbindKVNamespaceFromProjectRequest &request);
+                void UnbindKVNamespaceFromProjectAsync(const Model::UnbindKVNamespaceFromProjectRequest& request, const UnbindKVNamespaceFromProjectAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                UnbindKVNamespaceFromProjectOutcomeCallable UnbindKVNamespaceFromProjectCallable(const Model::UnbindKVNamespaceFromProjectRequest& request);
 
             };
         }
