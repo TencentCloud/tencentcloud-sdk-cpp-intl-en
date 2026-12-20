@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool GlossaryIdHasBeenSet() const;
 
                     /**
-                     * 获取Terminology repository name.
-                     * @return Name Terminology repository name.
+                     * 获取Termbase name.
+                     * @return Name Termbase name.
                      * 
                      */
                     std::string GetName() const;
@@ -94,7 +94,7 @@ namespace TencentCloud
                     bool m_glossaryIdHasBeenSet;
 
                     /**
-                     * Terminology repository name.
+                     * Termbase name.
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;

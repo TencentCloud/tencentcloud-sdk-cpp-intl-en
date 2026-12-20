@@ -46,8 +46,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Item list of successful creation.
-                     * @return Items Item list of successful creation.
+                     * 获取<p>List of successfully created items.</p>
+                     * @return Items <p>List of successfully created items.</p>
                      * 
                      */
                     std::vector<CreateApiKeysResultItem> GetItems() const;
@@ -60,8 +60,8 @@ namespace TencentCloud
                     bool ItemsHasBeenSet() const;
 
                     /**
-                     * 获取Item list that failed to be created.
-                     * @return FailedItems Item list that failed to be created.
+                     * 获取<p>Item list that failed to be created.</p>
+                     * @return FailedItems <p>Item list that failed to be created.</p>
                      * 
                      */
                     std::vector<BatchCreateFailedItem> GetFailedItems() const;
@@ -76,13 +76,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Item list of successful creation.
+                     * <p>List of successfully created items.</p>
                      */
                     std::vector<CreateApiKeysResultItem> m_items;
                     bool m_itemsHasBeenSet;
 
                     /**
-                     * Item list that failed to be created.
+                     * <p>Item list that failed to be created.</p>
                      */
                     std::vector<BatchCreateFailedItem> m_failedItems;
                     bool m_failedItemsHasBeenSet;

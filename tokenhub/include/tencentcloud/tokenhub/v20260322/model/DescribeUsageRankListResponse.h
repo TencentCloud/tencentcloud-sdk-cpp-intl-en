@@ -60,8 +60,8 @@ namespace TencentCloud
                     bool DimensionHasBeenSet() const;
 
                     /**
-                     * 获取<p>Metrics family of the backfill request: tokens / search.</p>
-                     * @return MetricType <p>Metrics family of the backfill request: tokens / search.</p>
+                     * 获取<p>Metrics family of the backfill request: The value is the same as the input parameter MetricType (tokens / search / apikey_usage)</p><p>Enumeration values:</p><ul><li>tokens: tokens</li></ul>
+                     * @return MetricType <p>Metrics family of the backfill request: The value is the same as the input parameter MetricType (tokens / search / apikey_usage)</p><p>Enumeration values:</p><ul><li>tokens: tokens</li></ul>
                      * 
                      */
                     std::string GetMetricType() const;
@@ -74,8 +74,8 @@ namespace TencentCloud
                     bool MetricTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of metric keys actually included in Stats / Series / PageStats / TotalStats in this response, case-sensitive by MetricType: tokens=[Total,Input,Output,Cache], search=[SearchRequestCount,SearchCount]</p>
-                     * @return MetricKeys <p>List of metric keys actually included in Stats / Series / PageStats / TotalStats in this response, case-sensitive by MetricType: tokens=[Total,Input,Output,Cache], search=[SearchRequestCount,SearchCount]</p>
+                     * 获取<p>List of metric keys actually included in Stats / Series / PageStats / TotalStats in this response, case-sensitive by MetricType:<br>tokens=[TotalToken, InputTotalToken, OutputTotalToken, CacheTotalToken]<br>search=[SearchRequestCount,SearchCount]<br>apikey_usage=[TotalToken, InputTotalToken, OutputTotalToken, CacheTotalToken, RequestCount, RequestFailCount]</p>
+                     * @return MetricKeys <p>List of metric keys actually included in Stats / Series / PageStats / TotalStats in this response, case-sensitive by MetricType:<br>tokens=[TotalToken, InputTotalToken, OutputTotalToken, CacheTotalToken]<br>search=[SearchRequestCount,SearchCount]<br>apikey_usage=[TotalToken, InputTotalToken, OutputTotalToken, CacheTotalToken, RequestCount, RequestFailCount]</p>
                      * 
                      */
                     std::vector<std::string> GetMetricKeys() const;
@@ -200,8 +200,8 @@ namespace TencentCloud
                     bool TimestampsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Object ranking list, sorted by <code>MetricKeys[0]</code> in descending order. When ShowAll=false, it is the 10 objects on the current page (including Series); when ShowAll=true, it is all objects (excluding Series, used for CSV export).</p>
-                     * @return TopList <p>Object ranking list, sorted by <code>MetricKeys[0]</code> in descending order. When ShowAll=false, it is the 10 objects on the current page (including Series); when ShowAll=true, it is all objects (excluding Series, used for CSV export).</p>
+                     * 获取<p>Object ranking list, sorted by SortKey in descending order. When ShowAll=false, it shows 10 objects on the current page (including Series); when ShowAll=true, it shows all objects (excluding Series, for CSV export).</p>
+                     * @return TopList <p>Object ranking list, sorted by SortKey in descending order. When ShowAll=false, it shows 10 objects on the current page (including Series); when ShowAll=true, it shows all objects (excluding Series, for CSV export).</p>
                      * 
                      */
                     std::vector<UsageRankItem> GetTopList() const;
@@ -241,6 +241,20 @@ namespace TencentCloud
                      */
                     bool TotalStatsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Sorting index key</p>
+                     * @return SortKey <p>Sorting index key</p>
+                     * 
+                     */
+                    std::string GetSortKey() const;
+
+                    /**
+                     * 判断参数 SortKey 是否已赋值
+                     * @return SortKey 是否已赋值
+                     * 
+                     */
+                    bool SortKeyHasBeenSet() const;
+
                 private:
 
                     /**
@@ -250,13 +264,13 @@ namespace TencentCloud
                     bool m_dimensionHasBeenSet;
 
                     /**
-                     * <p>Metrics family of the backfill request: tokens / search.</p>
+                     * <p>Metrics family of the backfill request: The value is the same as the input parameter MetricType (tokens / search / apikey_usage)</p><p>Enumeration values:</p><ul><li>tokens: tokens</li></ul>
                      */
                     std::string m_metricType;
                     bool m_metricTypeHasBeenSet;
 
                     /**
-                     * <p>List of metric keys actually included in Stats / Series / PageStats / TotalStats in this response, case-sensitive by MetricType: tokens=[Total,Input,Output,Cache], search=[SearchRequestCount,SearchCount]</p>
+                     * <p>List of metric keys actually included in Stats / Series / PageStats / TotalStats in this response, case-sensitive by MetricType:<br>tokens=[TotalToken, InputTotalToken, OutputTotalToken, CacheTotalToken]<br>search=[SearchRequestCount,SearchCount]<br>apikey_usage=[TotalToken, InputTotalToken, OutputTotalToken, CacheTotalToken, RequestCount, RequestFailCount]</p>
                      */
                     std::vector<std::string> m_metricKeys;
                     bool m_metricKeysHasBeenSet;
@@ -310,7 +324,7 @@ namespace TencentCloud
                     bool m_timestampsHasBeenSet;
 
                     /**
-                     * <p>Object ranking list, sorted by <code>MetricKeys[0]</code> in descending order. When ShowAll=false, it is the 10 objects on the current page (including Series); when ShowAll=true, it is all objects (excluding Series, used for CSV export).</p>
+                     * <p>Object ranking list, sorted by SortKey in descending order. When ShowAll=false, it shows 10 objects on the current page (including Series); when ShowAll=true, it shows all objects (excluding Series, for CSV export).</p>
                      */
                     std::vector<UsageRankItem> m_topList;
                     bool m_topListHasBeenSet;
@@ -326,6 +340,12 @@ namespace TencentCloud
                      */
                     UsageStats m_totalStats;
                     bool m_totalStatsHasBeenSet;
+
+                    /**
+                     * <p>Sorting index key</p>
+                     */
+                    std::string m_sortKey;
+                    bool m_sortKeyHasBeenSet;
 
                 };
             }

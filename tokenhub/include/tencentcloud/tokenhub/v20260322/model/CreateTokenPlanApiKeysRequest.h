@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Package ID. You can obtain it through the DescribeTokenPlanList API.
-                     * @return TeamId Package ID. You can obtain it through the DescribeTokenPlanList API.
+                     * 获取<p>Package ID. You can obtain it through the DescribeTokenPlanList API.</p>
+                     * @return TeamId <p>Package ID. You can obtain it through the DescribeTokenPlanList API.</p>
                      * 
                      */
                     std::string GetTeamId() const;
 
                     /**
-                     * 设置Package ID. You can obtain it through the DescribeTokenPlanList API.
-                     * @param _teamId Package ID. You can obtain it through the DescribeTokenPlanList API.
+                     * 设置<p>Package ID. You can obtain it through the DescribeTokenPlanList API.</p>
+                     * @param _teamId <p>Package ID. You can obtain it through the DescribeTokenPlanList API.</p>
                      * 
                      */
                     void SetTeamId(const std::string& _teamId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool TeamIdHasBeenSet() const;
 
                     /**
-                     * 获取API key name, up to 128 characters. If the number of API keys created exceeds 1, the actual name format is {ApiKeyName}-{serial number} (for example, mykey-1, mykey-2).
-                     * @return ApiKeyName API key name, up to 128 characters. If the number of API keys created exceeds 1, the actual name format is {ApiKeyName}-{serial number} (for example, mykey-1, mykey-2).
+                     * 获取<p>API key name, up to 128 characters. If the number of API keys created exceeds 1, the actual name format is {ApiKeyName}-{serial number} (for example, mykey-1, mykey-2).</p>
+                     * @return ApiKeyName <p>API key name, up to 128 characters. If the number of API keys created exceeds 1, the actual name format is {ApiKeyName}-{serial number} (for example, mykey-1, mykey-2).</p>
                      * 
                      */
                     std::string GetApiKeyName() const;
 
                     /**
-                     * 设置API key name, up to 128 characters. If the number of API keys created exceeds 1, the actual name format is {ApiKeyName}-{serial number} (for example, mykey-1, mykey-2).
-                     * @param _apiKeyName API key name, up to 128 characters. If the number of API keys created exceeds 1, the actual name format is {ApiKeyName}-{serial number} (for example, mykey-1, mykey-2).
+                     * 设置<p>API key name, up to 128 characters. If the number of API keys created exceeds 1, the actual name format is {ApiKeyName}-{serial number} (for example, mykey-1, mykey-2).</p>
+                     * @param _apiKeyName <p>API key name, up to 128 characters. If the number of API keys created exceeds 1, the actual name format is {ApiKeyName}-{serial number} (for example, mykey-1, mykey-2).</p>
                      * 
                      */
                     void SetApiKeyName(const std::string& _apiKeyName);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool ApiKeyNameHasBeenSet() const;
 
                     /**
-                     * 获取Number of creations. Value range: 1–10.
-                     * @return Count Number of creations. Value range: 1–10.
+                     * 获取<p>Number of creations. Value range: 1–10.</p>
+                     * @return Count <p>Number of creations. Value range: 1–10.</p>
                      * 
                      */
                     int64_t GetCount() const;
 
                     /**
-                     * 设置Number of creations. Value range: 1–10.
-                     * @param _count Number of creations. Value range: 1–10.
+                     * 设置<p>Number of creations. Value range: 1–10.</p>
+                     * @param _count <p>Number of creations. Value range: 1–10.</p>
                      * 
                      */
                     void SetCount(const int64_t& _count);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool CountHasBeenSet() const;
 
                     /**
-                     * 获取List of available models. If the package type is the enterprise edition professional package, you can specify a model or pass in "all". "all" means all models supported by the package are available for use. To specify specific models, pass in Model IDs. "all" and specific Model IDs cannot be specified at the same time. If not provided, it indicates the API Key does not support any models, thereby impacting normal use of the API Key. If the package type is the enterprise edition lite package, this field will be force overwritten to ["auto"] regardless of whether it is provided and what value is passed in.
-                     * @return AllowedModels List of available models. If the package type is the enterprise edition professional package, you can specify a model or pass in "all". "all" means all models supported by the package are available for use. To specify specific models, pass in Model IDs. "all" and specific Model IDs cannot be specified at the same time. If not provided, it indicates the API Key does not support any models, thereby impacting normal use of the API Key. If the package type is the enterprise edition lite package, this field will be force overwritten to ["auto"] regardless of whether it is provided and what value is passed in.
+                     * 获取<p>List of available models. If the package type is the enterprise edition professional package, this field is required. You can specify a Model or pass in "all". "all" means all models supported by the package are available for use. To specify specific models, pass in Model IDs. "all" and specific Model IDs cannot be specified at the same time. If the package type is the enterprise edition lite package, this field will be force overwritten to ["auto"] regardless of whether it is provided and what value is passed in.</p>
+                     * @return AllowedModels <p>List of available models. If the package type is the enterprise edition professional package, this field is required. You can specify a Model or pass in "all". "all" means all models supported by the package are available for use. To specify specific models, pass in Model IDs. "all" and specific Model IDs cannot be specified at the same time. If the package type is the enterprise edition lite package, this field will be force overwritten to ["auto"] regardless of whether it is provided and what value is passed in.</p>
                      * 
                      */
                     std::vector<std::string> GetAllowedModels() const;
 
                     /**
-                     * 设置List of available models. If the package type is the enterprise edition professional package, you can specify a model or pass in "all". "all" means all models supported by the package are available for use. To specify specific models, pass in Model IDs. "all" and specific Model IDs cannot be specified at the same time. If not provided, it indicates the API Key does not support any models, thereby impacting normal use of the API Key. If the package type is the enterprise edition lite package, this field will be force overwritten to ["auto"] regardless of whether it is provided and what value is passed in.
-                     * @param _allowedModels List of available models. If the package type is the enterprise edition professional package, you can specify a model or pass in "all". "all" means all models supported by the package are available for use. To specify specific models, pass in Model IDs. "all" and specific Model IDs cannot be specified at the same time. If not provided, it indicates the API Key does not support any models, thereby impacting normal use of the API Key. If the package type is the enterprise edition lite package, this field will be force overwritten to ["auto"] regardless of whether it is provided and what value is passed in.
+                     * 设置<p>List of available models. If the package type is the enterprise edition professional package, this field is required. You can specify a Model or pass in "all". "all" means all models supported by the package are available for use. To specify specific models, pass in Model IDs. "all" and specific Model IDs cannot be specified at the same time. If the package type is the enterprise edition lite package, this field will be force overwritten to ["auto"] regardless of whether it is provided and what value is passed in.</p>
+                     * @param _allowedModels <p>List of available models. If the package type is the enterprise edition professional package, this field is required. You can specify a Model or pass in "all". "all" means all models supported by the package are available for use. To specify specific models, pass in Model IDs. "all" and specific Model IDs cannot be specified at the same time. If the package type is the enterprise edition lite package, this field will be force overwritten to ["auto"] regardless of whether it is provided and what value is passed in.</p>
                      * 
                      */
                     void SetAllowedModels(const std::vector<std::string>& _allowedModels);
@@ -127,23 +127,15 @@ namespace TencentCloud
                     bool AllowedModelsHasBeenSet() const;
 
                     /**
-                     * 获取Exclusive reserved quota. If not passed in, the value is `0`, which means no exclusive reserved quota is assigned to the API Key. Measurement units are as follows:
--Package type is professional, unit value is points;
--Package type is lite package, and the measurement unit is token.
-                     * @return ExclusiveQuota Exclusive reserved quota. If not passed in, the value is `0`, which means no exclusive reserved quota is assigned to the API Key. Measurement units are as follows:
--Package type is professional, unit value is points;
--Package type is lite package, and the measurement unit is token.
+                     * 获取<p>Exclusive reserved quota. If not passed in, the value is `0`, which means no exclusive reserved quota is assigned to the API Key. Measurement units are as follows:</p><ul><li>If the package type is professional, the unit is point;</li><li>If the package type is lite, the unit is token.</li></ul>
+                     * @return ExclusiveQuota <p>Exclusive reserved quota. If not passed in, the value is `0`, which means no exclusive reserved quota is assigned to the API Key. Measurement units are as follows:</p><ul><li>If the package type is professional, the unit is point;</li><li>If the package type is lite, the unit is token.</li></ul>
                      * 
                      */
                     int64_t GetExclusiveQuota() const;
 
                     /**
-                     * 设置Exclusive reserved quota. If not passed in, the value is `0`, which means no exclusive reserved quota is assigned to the API Key. Measurement units are as follows:
--Package type is professional, unit value is points;
--Package type is lite package, and the measurement unit is token.
-                     * @param _exclusiveQuota Exclusive reserved quota. If not passed in, the value is `0`, which means no exclusive reserved quota is assigned to the API Key. Measurement units are as follows:
--Package type is professional, unit value is points;
--Package type is lite package, and the measurement unit is token.
+                     * 设置<p>Exclusive reserved quota. If not passed in, the value is `0`, which means no exclusive reserved quota is assigned to the API Key. Measurement units are as follows:</p><ul><li>If the package type is professional, the unit is point;</li><li>If the package type is lite, the unit is token.</li></ul>
+                     * @param _exclusiveQuota <p>Exclusive reserved quota. If not passed in, the value is `0`, which means no exclusive reserved quota is assigned to the API Key. Measurement units are as follows:</p><ul><li>If the package type is professional, the unit is point;</li><li>If the package type is lite, the unit is token.</li></ul>
                      * 
                      */
                     void SetExclusiveQuota(const int64_t& _exclusiveQuota);
@@ -156,23 +148,15 @@ namespace TencentCloud
                     bool ExclusiveQuotaHasBeenSet() const;
 
                     /**
-                     * 获取Total credit limit. -1 means unlimited. It must be -1 or greater than or equal to the current ExclusiveQuota of the API Key. If not passed, no upper limit is set. The units are as follows:
--Package type is professional, unit value is points;
--Package type is lite package, and the measurement unit is token.
-                     * @return TotalQuota Total credit limit. -1 means unlimited. It must be -1 or greater than or equal to the current ExclusiveQuota of the API Key. If not passed, no upper limit is set. The units are as follows:
--Package type is professional, unit value is points;
--Package type is lite package, and the measurement unit is token.
+                     * 获取<p>Total credit limit. -1 means unlimited. It must be -1 or greater than or equal to the current ExclusiveQuota of the API Key. If not passed, no upper limit is set. The units are as follows:</p><ul><li>For the professional package type, the unit is points;</li><li>For the lite package type, the unit is tokens.</li></ul>
+                     * @return TotalQuota <p>Total credit limit. -1 means unlimited. It must be -1 or greater than or equal to the current ExclusiveQuota of the API Key. If not passed, no upper limit is set. The units are as follows:</p><ul><li>For the professional package type, the unit is points;</li><li>For the lite package type, the unit is tokens.</li></ul>
                      * 
                      */
                     int64_t GetTotalQuota() const;
 
                     /**
-                     * 设置Total credit limit. -1 means unlimited. It must be -1 or greater than or equal to the current ExclusiveQuota of the API Key. If not passed, no upper limit is set. The units are as follows:
--Package type is professional, unit value is points;
--Package type is lite package, and the measurement unit is token.
-                     * @param _totalQuota Total credit limit. -1 means unlimited. It must be -1 or greater than or equal to the current ExclusiveQuota of the API Key. If not passed, no upper limit is set. The units are as follows:
--Package type is professional, unit value is points;
--Package type is lite package, and the measurement unit is token.
+                     * 设置<p>Total credit limit. -1 means unlimited. It must be -1 or greater than or equal to the current ExclusiveQuota of the API Key. If not passed, no upper limit is set. The units are as follows:</p><ul><li>For the professional package type, the unit is points;</li><li>For the lite package type, the unit is tokens.</li></ul>
+                     * @param _totalQuota <p>Total credit limit. -1 means unlimited. It must be -1 or greater than or equal to the current ExclusiveQuota of the API Key. If not passed, no upper limit is set. The units are as follows:</p><ul><li>For the professional package type, the unit is points;</li><li>For the lite package type, the unit is tokens.</li></ul>
                      * 
                      */
                     void SetTotalQuota(const int64_t& _totalQuota);
@@ -185,15 +169,15 @@ namespace TencentCloud
                     bool TotalQuotaHasBeenSet() const;
 
                     /**
-                     * 获取TPM (Tokens Per Minute) limit. If not passed, the plan-level TPM is used. Must be >= 0 and <= the package TPM.
-                     * @return TPM TPM (Tokens Per Minute) limit. If not passed, the plan-level TPM is used. Must be >= 0 and <= the package TPM.
+                     * 获取<p>TPM (Tokens Per Minute) limit. If not passed, the plan-level TPM is used. Must be >= 0 and <= the package TPM.</p>
+                     * @return TPM <p>TPM (Tokens Per Minute) limit. If not passed, the plan-level TPM is used. Must be >= 0 and <= the package TPM.</p>
                      * 
                      */
                     int64_t GetTPM() const;
 
                     /**
-                     * 设置TPM (Tokens Per Minute) limit. If not passed, the plan-level TPM is used. Must be >= 0 and <= the package TPM.
-                     * @param _tPM TPM (Tokens Per Minute) limit. If not passed, the plan-level TPM is used. Must be >= 0 and <= the package TPM.
+                     * 设置<p>TPM (Tokens Per Minute) limit. If not passed, the plan-level TPM is used. Must be >= 0 and <= the package TPM.</p>
+                     * @param _tPM <p>TPM (Tokens Per Minute) limit. If not passed, the plan-level TPM is used. Must be >= 0 and <= the package TPM.</p>
                      * 
                      */
                     void SetTPM(const int64_t& _tPM);
@@ -205,53 +189,103 @@ namespace TencentCloud
                      */
                     bool TPMHasBeenSet() const;
 
+                    /**
+                     * 获取<p>IP allowlist. Supports IPv4 single address (for example, 1.2.3.4) and IPv4 CIDR (for example, 10.0.0.0/24) formats. Up to 50 entries, duplicates not allowed; IPv6 and IP range are not supported. If not passed or an empty array is passed, no restriction is applied. During batch creation, all APIKeys share the same allowlist.</p>
+                     * @return IpWhitelist <p>IP allowlist. Supports IPv4 single address (for example, 1.2.3.4) and IPv4 CIDR (for example, 10.0.0.0/24) formats. Up to 50 entries, duplicates not allowed; IPv6 and IP range are not supported. If not passed or an empty array is passed, no restriction is applied. During batch creation, all APIKeys share the same allowlist.</p>
+                     * 
+                     */
+                    std::vector<std::string> GetIpWhitelist() const;
+
+                    /**
+                     * 设置<p>IP allowlist. Supports IPv4 single address (for example, 1.2.3.4) and IPv4 CIDR (for example, 10.0.0.0/24) formats. Up to 50 entries, duplicates not allowed; IPv6 and IP range are not supported. If not passed or an empty array is passed, no restriction is applied. During batch creation, all APIKeys share the same allowlist.</p>
+                     * @param _ipWhitelist <p>IP allowlist. Supports IPv4 single address (for example, 1.2.3.4) and IPv4 CIDR (for example, 10.0.0.0/24) formats. Up to 50 entries, duplicates not allowed; IPv6 and IP range are not supported. If not passed or an empty array is passed, no restriction is applied. During batch creation, all APIKeys share the same allowlist.</p>
+                     * 
+                     */
+                    void SetIpWhitelist(const std::vector<std::string>& _ipWhitelist);
+
+                    /**
+                     * 判断参数 IpWhitelist 是否已赋值
+                     * @return IpWhitelist 是否已赋值
+                     * 
+                     */
+                    bool IpWhitelistHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Whether to enable excess pay-as-you-go billing. The default value is false. Once enabled, if the APIKey usage reaches the total credit limit and the used model has pay-as-you-go billing enabled, it will automatically switch to pay-as-you-go billing mode. This part will be billed additionally based on the pay-as-you-go price of the used model. If not enabled, calls will report an error after the usage reaches the limit.</p>
+                     * @return OverageEnabled <p>Whether to enable excess pay-as-you-go billing. The default value is false. Once enabled, if the APIKey usage reaches the total credit limit and the used model has pay-as-you-go billing enabled, it will automatically switch to pay-as-you-go billing mode. This part will be billed additionally based on the pay-as-you-go price of the used model. If not enabled, calls will report an error after the usage reaches the limit.</p>
+                     * 
+                     */
+                    bool GetOverageEnabled() const;
+
+                    /**
+                     * 设置<p>Whether to enable excess pay-as-you-go billing. The default value is false. Once enabled, if the APIKey usage reaches the total credit limit and the used model has pay-as-you-go billing enabled, it will automatically switch to pay-as-you-go billing mode. This part will be billed additionally based on the pay-as-you-go price of the used model. If not enabled, calls will report an error after the usage reaches the limit.</p>
+                     * @param _overageEnabled <p>Whether to enable excess pay-as-you-go billing. The default value is false. Once enabled, if the APIKey usage reaches the total credit limit and the used model has pay-as-you-go billing enabled, it will automatically switch to pay-as-you-go billing mode. This part will be billed additionally based on the pay-as-you-go price of the used model. If not enabled, calls will report an error after the usage reaches the limit.</p>
+                     * 
+                     */
+                    void SetOverageEnabled(const bool& _overageEnabled);
+
+                    /**
+                     * 判断参数 OverageEnabled 是否已赋值
+                     * @return OverageEnabled 是否已赋值
+                     * 
+                     */
+                    bool OverageEnabledHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Package ID. You can obtain it through the DescribeTokenPlanList API.
+                     * <p>Package ID. You can obtain it through the DescribeTokenPlanList API.</p>
                      */
                     std::string m_teamId;
                     bool m_teamIdHasBeenSet;
 
                     /**
-                     * API key name, up to 128 characters. If the number of API keys created exceeds 1, the actual name format is {ApiKeyName}-{serial number} (for example, mykey-1, mykey-2).
+                     * <p>API key name, up to 128 characters. If the number of API keys created exceeds 1, the actual name format is {ApiKeyName}-{serial number} (for example, mykey-1, mykey-2).</p>
                      */
                     std::string m_apiKeyName;
                     bool m_apiKeyNameHasBeenSet;
 
                     /**
-                     * Number of creations. Value range: 1–10.
+                     * <p>Number of creations. Value range: 1–10.</p>
                      */
                     int64_t m_count;
                     bool m_countHasBeenSet;
 
                     /**
-                     * List of available models. If the package type is the enterprise edition professional package, you can specify a model or pass in "all". "all" means all models supported by the package are available for use. To specify specific models, pass in Model IDs. "all" and specific Model IDs cannot be specified at the same time. If not provided, it indicates the API Key does not support any models, thereby impacting normal use of the API Key. If the package type is the enterprise edition lite package, this field will be force overwritten to ["auto"] regardless of whether it is provided and what value is passed in.
+                     * <p>List of available models. If the package type is the enterprise edition professional package, this field is required. You can specify a Model or pass in "all". "all" means all models supported by the package are available for use. To specify specific models, pass in Model IDs. "all" and specific Model IDs cannot be specified at the same time. If the package type is the enterprise edition lite package, this field will be force overwritten to ["auto"] regardless of whether it is provided and what value is passed in.</p>
                      */
                     std::vector<std::string> m_allowedModels;
                     bool m_allowedModelsHasBeenSet;
 
                     /**
-                     * Exclusive reserved quota. If not passed in, the value is `0`, which means no exclusive reserved quota is assigned to the API Key. Measurement units are as follows:
--Package type is professional, unit value is points;
--Package type is lite package, and the measurement unit is token.
+                     * <p>Exclusive reserved quota. If not passed in, the value is `0`, which means no exclusive reserved quota is assigned to the API Key. Measurement units are as follows:</p><ul><li>If the package type is professional, the unit is point;</li><li>If the package type is lite, the unit is token.</li></ul>
                      */
                     int64_t m_exclusiveQuota;
                     bool m_exclusiveQuotaHasBeenSet;
 
                     /**
-                     * Total credit limit. -1 means unlimited. It must be -1 or greater than or equal to the current ExclusiveQuota of the API Key. If not passed, no upper limit is set. The units are as follows:
--Package type is professional, unit value is points;
--Package type is lite package, and the measurement unit is token.
+                     * <p>Total credit limit. -1 means unlimited. It must be -1 or greater than or equal to the current ExclusiveQuota of the API Key. If not passed, no upper limit is set. The units are as follows:</p><ul><li>For the professional package type, the unit is points;</li><li>For the lite package type, the unit is tokens.</li></ul>
                      */
                     int64_t m_totalQuota;
                     bool m_totalQuotaHasBeenSet;
 
                     /**
-                     * TPM (Tokens Per Minute) limit. If not passed, the plan-level TPM is used. Must be >= 0 and <= the package TPM.
+                     * <p>TPM (Tokens Per Minute) limit. If not passed, the plan-level TPM is used. Must be >= 0 and <= the package TPM.</p>
                      */
                     int64_t m_tPM;
                     bool m_tPMHasBeenSet;
+
+                    /**
+                     * <p>IP allowlist. Supports IPv4 single address (for example, 1.2.3.4) and IPv4 CIDR (for example, 10.0.0.0/24) formats. Up to 50 entries, duplicates not allowed; IPv6 and IP range are not supported. If not passed or an empty array is passed, no restriction is applied. During batch creation, all APIKeys share the same allowlist.</p>
+                     */
+                    std::vector<std::string> m_ipWhitelist;
+                    bool m_ipWhitelistHasBeenSet;
+
+                    /**
+                     * <p>Whether to enable excess pay-as-you-go billing. The default value is false. Once enabled, if the APIKey usage reaches the total credit limit and the used model has pay-as-you-go billing enabled, it will automatically switch to pay-as-you-go billing mode. This part will be billed additionally based on the pay-as-you-go price of the used model. If not enabled, calls will report an error after the usage reaches the limit.</p>
+                     */
+                    bool m_overageEnabled;
+                    bool m_overageEnabledHasBeenSet;
 
                 };
             }

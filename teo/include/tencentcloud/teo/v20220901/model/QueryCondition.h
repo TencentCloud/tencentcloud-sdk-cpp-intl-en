@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * The query condition
+                * Query conditions
                 */
                 class QueryCondition : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取The key of QueryCondition.
-                     * @return Key The key of QueryCondition.
+                     * 获取<p>key of the filter condition.</p>
+                     * @return Key <p>key of the filter condition.</p>
                      * 
                      */
                     std::string GetKey() const;
 
                     /**
-                     * 设置The key of QueryCondition.
-                     * @param _key The key of QueryCondition.
+                     * 设置<p>key of the filter condition.</p>
+                     * @param _key <p>key of the filter condition.</p>
                      * 
                      */
                     void SetKey(const std::string& _key);
@@ -68,47 +68,15 @@ namespace TencentCloud
                     bool KeyHasBeenSet() const;
 
                     /**
-                     * 获取The conditional operator. Values:
-<li>`equals`: Equals</li>
-<li>`notEquals`: Does not equal</li>
-<li>`include`: Contains</li>
-<li>`notInclude`: Does not contain</li>
-<li>`startWith`: Starts with</li>
-<li>`notStartWith`: Does not start with</li>
-<li>`endWith`: Ends with</li>
-<li>`notEndWith`: Does not end with</li>
-                     * @return Operator The conditional operator. Values:
-<li>`equals`: Equals</li>
-<li>`notEquals`: Does not equal</li>
-<li>`include`: Contains</li>
-<li>`notInclude`: Does not contain</li>
-<li>`startWith`: Starts with</li>
-<li>`notStartWith`: Does not start with</li>
-<li>`endWith`: Ends with</li>
-<li>`notEndWith`: Does not end with</li>
+                     * 获取<p>Filter condition operator. Valid operator types:</p><li>equals: equal to</li><li>notEquals: not equal to</li><li>include: includes</li><li>notInclude: does not include</li><li>startWith: starts with the value</li><li>notStartWith: does not start with the value</li><li>endWith: ends with the value</li><li>notEndWith: does not end with the value</li>
+                     * @return Operator <p>Filter condition operator. Valid operator types:</p><li>equals: equal to</li><li>notEquals: not equal to</li><li>include: includes</li><li>notInclude: does not include</li><li>startWith: starts with the value</li><li>notStartWith: does not start with the value</li><li>endWith: ends with the value</li><li>notEndWith: does not end with the value</li>
                      * 
                      */
                     std::string GetOperator() const;
 
                     /**
-                     * 设置The conditional operator. Values:
-<li>`equals`: Equals</li>
-<li>`notEquals`: Does not equal</li>
-<li>`include`: Contains</li>
-<li>`notInclude`: Does not contain</li>
-<li>`startWith`: Starts with</li>
-<li>`notStartWith`: Does not start with</li>
-<li>`endWith`: Ends with</li>
-<li>`notEndWith`: Does not end with</li>
-                     * @param _operator The conditional operator. Values:
-<li>`equals`: Equals</li>
-<li>`notEquals`: Does not equal</li>
-<li>`include`: Contains</li>
-<li>`notInclude`: Does not contain</li>
-<li>`startWith`: Starts with</li>
-<li>`notStartWith`: Does not start with</li>
-<li>`endWith`: Ends with</li>
-<li>`notEndWith`: Does not end with</li>
+                     * 设置<p>Filter condition operator. Valid operator types:</p><li>equals: equal to</li><li>notEquals: not equal to</li><li>include: includes</li><li>notInclude: does not include</li><li>startWith: starts with the value</li><li>notStartWith: does not start with the value</li><li>endWith: ends with the value</li><li>notEndWith: does not end with the value</li>
+                     * @param _operator <p>Filter condition operator. Valid operator types:</p><li>equals: equal to</li><li>notEquals: not equal to</li><li>include: includes</li><li>notInclude: does not include</li><li>startWith: starts with the value</li><li>notStartWith: does not start with the value</li><li>endWith: ends with the value</li><li>notEndWith: does not end with the value</li>
                      * 
                      */
                     void SetOperator(const std::string& _operator);
@@ -121,15 +89,15 @@ namespace TencentCloud
                     bool OperatorHasBeenSet() const;
 
                     /**
-                     * 获取The value of QueryCondition.
-                     * @return Value The value of QueryCondition.
+                     * 获取<p>Value of the filter condition.</p>
+                     * @return Value <p>Value of the filter condition.</p>
                      * 
                      */
                     std::vector<std::string> GetValue() const;
 
                     /**
-                     * 设置The value of QueryCondition.
-                     * @param _value The value of QueryCondition.
+                     * 设置<p>Value of the filter condition.</p>
+                     * @param _value <p>Value of the filter condition.</p>
                      * 
                      */
                     void SetValue(const std::vector<std::string>& _value);
@@ -144,27 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * The key of QueryCondition.
+                     * <p>key of the filter condition.</p>
                      */
                     std::string m_key;
                     bool m_keyHasBeenSet;
 
                     /**
-                     * The conditional operator. Values:
-<li>`equals`: Equals</li>
-<li>`notEquals`: Does not equal</li>
-<li>`include`: Contains</li>
-<li>`notInclude`: Does not contain</li>
-<li>`startWith`: Starts with</li>
-<li>`notStartWith`: Does not start with</li>
-<li>`endWith`: Ends with</li>
-<li>`notEndWith`: Does not end with</li>
+                     * <p>Filter condition operator. Valid operator types:</p><li>equals: equal to</li><li>notEquals: not equal to</li><li>include: includes</li><li>notInclude: does not include</li><li>startWith: starts with the value</li><li>notStartWith: does not start with the value</li><li>endWith: ends with the value</li><li>notEndWith: does not end with the value</li>
                      */
                     std::string m_operator;
                     bool m_operatorHasBeenSet;
 
                     /**
-                     * The value of QueryCondition.
+                     * <p>Value of the filter condition.</p>
                      */
                     std::vector<std::string> m_value;
                     bool m_valueHasBeenSet;

@@ -32,6 +32,7 @@
 #include <tencentcloud/teo/v20220901/model/CustomEndpoint.h>
 #include <tencentcloud/teo/v20220901/model/S3.h>
 #include <tencentcloud/teo/v20220901/model/AWSS3.h>
+#include <tencentcloud/teo/v20220901/model/LogStoreDeliveryInfo.h>
 
 
 namespace TencentCloud
@@ -43,7 +44,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Real-time log delivery task.
+                * Real-time log shipping task.
                 */
                 class RealtimeLogDeliveryTask : public AbstractModel
                 {
@@ -55,15 +56,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>ID of the real-time log delivery task.</p>
-                     * @return TaskId <p>ID of the real-time log delivery task.</p>
+                     * 获取<p>ID of the real-time log shipping task.</p>
+                     * @return TaskId <p>ID of the real-time log shipping task.</p>
                      * 
                      */
                     std::string GetTaskId() const;
 
                     /**
-                     * 设置<p>ID of the real-time log delivery task.</p>
-                     * @param _taskId <p>ID of the real-time log delivery task.</p>
+                     * 设置<p>ID of the real-time log shipping task.</p>
+                     * @param _taskId <p>ID of the real-time log shipping task.</p>
                      * 
                      */
                     void SetTaskId(const std::string& _taskId);
@@ -76,15 +77,15 @@ namespace TencentCloud
                     bool TaskIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Name of the real-time log delivery task.</p>
-                     * @return TaskName <p>Name of the real-time log delivery task.</p>
+                     * 获取<p>Name of the real-time log shipping task.</p>
+                     * @return TaskName <p>Name of the real-time log shipping task.</p>
                      * 
                      */
                     std::string GetTaskName() const;
 
                     /**
-                     * 设置<p>Name of the real-time log delivery task.</p>
-                     * @param _taskName <p>Name of the real-time log delivery task.</p>
+                     * 设置<p>Name of the real-time log shipping task.</p>
+                     * @param _taskName <p>Name of the real-time log shipping task.</p>
                      * 
                      */
                     void SetTaskName(const std::string& _taskName);
@@ -97,15 +98,15 @@ namespace TencentCloud
                     bool TaskNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Status of the real-time log delivery task. Valid values:</p><ul><li>`enabled`: enabled;</li><li>`disabled`: disabled;</li><li>`deleted`: abnormally deleted. Check whether the destination Tencent Cloud CLS log set or log topic has been deleted.</li></ul>
-                     * @return DeliveryStatus <p>Status of the real-time log delivery task. Valid values:</p><ul><li>`enabled`: enabled;</li><li>`disabled`: disabled;</li><li>`deleted`: abnormally deleted. Check whether the destination Tencent Cloud CLS log set or log topic has been deleted.</li></ul>
+                     * 获取<p>Status of the real-time log shipping task. Valid values: <ul><li>enabled: enabled;</li> <li>disabled: disabled;</li><li>deleted: deleted abnormally. Check whether the push destination can still receive logs normally.</li></ul></p>
+                     * @return DeliveryStatus <p>Status of the real-time log shipping task. Valid values: <ul><li>enabled: enabled;</li> <li>disabled: disabled;</li><li>deleted: deleted abnormally. Check whether the push destination can still receive logs normally.</li></ul></p>
                      * 
                      */
                     std::string GetDeliveryStatus() const;
 
                     /**
-                     * 设置<p>Status of the real-time log delivery task. Valid values:</p><ul><li>`enabled`: enabled;</li><li>`disabled`: disabled;</li><li>`deleted`: abnormally deleted. Check whether the destination Tencent Cloud CLS log set or log topic has been deleted.</li></ul>
-                     * @param _deliveryStatus <p>Status of the real-time log delivery task. Valid values:</p><ul><li>`enabled`: enabled;</li><li>`disabled`: disabled;</li><li>`deleted`: abnormally deleted. Check whether the destination Tencent Cloud CLS log set or log topic has been deleted.</li></ul>
+                     * 设置<p>Status of the real-time log shipping task. Valid values: <ul><li>enabled: enabled;</li> <li>disabled: disabled;</li><li>deleted: deleted abnormally. Check whether the push destination can still receive logs normally.</li></ul></p>
+                     * @param _deliveryStatus <p>Status of the real-time log shipping task. Valid values: <ul><li>enabled: enabled;</li> <li>disabled: disabled;</li><li>deleted: deleted abnormally. Check whether the push destination can still receive logs normally.</li></ul></p>
                      * 
                      */
                     void SetDeliveryStatus(const std::string& _deliveryStatus);
@@ -118,15 +119,15 @@ namespace TencentCloud
                     bool DeliveryStatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>Type of the real-time log delivery task. Valid values:</p><ul><li>`cls`: deliver to Tencent Cloud CLS;</li><li>`custom_endpoint`: deliver to a custom HTTP(S) endpoint;</li><li>`s3`: deliver to an S3-compatible (SigV4 authentication algorithm compatible) object storage endpoint;</li><li>`aws_s3`: deliver to an AWS S3 bucket;</li><li>`log_analysis`: deliver to EdgeOne Log Analysis.</li></ul>
-                     * @return TaskType <p>Type of the real-time log delivery task. Valid values:</p><ul><li>`cls`: deliver to Tencent Cloud CLS;</li><li>`custom_endpoint`: deliver to a custom HTTP(S) endpoint;</li><li>`s3`: deliver to an S3-compatible (SigV4 authentication algorithm compatible) object storage endpoint;</li><li>`aws_s3`: deliver to an AWS S3 bucket;</li><li>`log_analysis`: deliver to EdgeOne Log Analysis.</li></ul>
+                     * 获取<p>Type of the real-time log shipping task. Valid values: <ul><li>cls: push to Tencent Cloud CLS;</li> <li>custom_endpoint: push to a custom HTTP(S) address;</li> <li>s3: push to an S3-compatible (compatible with the SigV4 authentication algorithm) object storage address;</li><li>aws_s3: push to an AWS S3 bucket address;</li><li>edgeone_logstore: push to the EdgeOne log store as the data source for <a href="https://www.tencentcloud.com/document/product/1552/124661?from_cn_redirect=1">EdgeOne log analysis</a>.</li><li>log_analysis: push to EdgeOne log analysis.</li></ul></p>
+                     * @return TaskType <p>Type of the real-time log shipping task. Valid values: <ul><li>cls: push to Tencent Cloud CLS;</li> <li>custom_endpoint: push to a custom HTTP(S) address;</li> <li>s3: push to an S3-compatible (compatible with the SigV4 authentication algorithm) object storage address;</li><li>aws_s3: push to an AWS S3 bucket address;</li><li>edgeone_logstore: push to the EdgeOne log store as the data source for <a href="https://www.tencentcloud.com/document/product/1552/124661?from_cn_redirect=1">EdgeOne log analysis</a>.</li><li>log_analysis: push to EdgeOne log analysis.</li></ul></p>
                      * 
                      */
                     std::string GetTaskType() const;
 
                     /**
-                     * 设置<p>Type of the real-time log delivery task. Valid values:</p><ul><li>`cls`: deliver to Tencent Cloud CLS;</li><li>`custom_endpoint`: deliver to a custom HTTP(S) endpoint;</li><li>`s3`: deliver to an S3-compatible (SigV4 authentication algorithm compatible) object storage endpoint;</li><li>`aws_s3`: deliver to an AWS S3 bucket;</li><li>`log_analysis`: deliver to EdgeOne Log Analysis.</li></ul>
-                     * @param _taskType <p>Type of the real-time log delivery task. Valid values:</p><ul><li>`cls`: deliver to Tencent Cloud CLS;</li><li>`custom_endpoint`: deliver to a custom HTTP(S) endpoint;</li><li>`s3`: deliver to an S3-compatible (SigV4 authentication algorithm compatible) object storage endpoint;</li><li>`aws_s3`: deliver to an AWS S3 bucket;</li><li>`log_analysis`: deliver to EdgeOne Log Analysis.</li></ul>
+                     * 设置<p>Type of the real-time log shipping task. Valid values: <ul><li>cls: push to Tencent Cloud CLS;</li> <li>custom_endpoint: push to a custom HTTP(S) address;</li> <li>s3: push to an S3-compatible (compatible with the SigV4 authentication algorithm) object storage address;</li><li>aws_s3: push to an AWS S3 bucket address;</li><li>edgeone_logstore: push to the EdgeOne log store as the data source for <a href="https://www.tencentcloud.com/document/product/1552/124661?from_cn_redirect=1">EdgeOne log analysis</a>.</li><li>log_analysis: push to EdgeOne log analysis.</li></ul></p>
+                     * @param _taskType <p>Type of the real-time log shipping task. Valid values: <ul><li>cls: push to Tencent Cloud CLS;</li> <li>custom_endpoint: push to a custom HTTP(S) address;</li> <li>s3: push to an S3-compatible (compatible with the SigV4 authentication algorithm) object storage address;</li><li>aws_s3: push to an AWS S3 bucket address;</li><li>edgeone_logstore: push to the EdgeOne log store as the data source for <a href="https://www.tencentcloud.com/document/product/1552/124661?from_cn_redirect=1">EdgeOne log analysis</a>.</li><li>log_analysis: push to EdgeOne log analysis.</li></ul></p>
                      * 
                      */
                     void SetTaskType(const std::string& _taskType);
@@ -139,15 +140,15 @@ namespace TencentCloud
                     bool TaskTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of entities that the real-time log delivery task applies to (Layer 7 domain names or Layer 4 proxy instances). Examples:</p><ul><li>Layer 7 domain name: `domain.example.com`;</li><li>Layer 4 proxy instance: `sid-2s69eb5wcms7`.</li></ul>
-                     * @return EntityList <p>List of entities that the real-time log delivery task applies to (Layer 7 domain names or Layer 4 proxy instances). Examples:</p><ul><li>Layer 7 domain name: `domain.example.com`;</li><li>Layer 4 proxy instance: `sid-2s69eb5wcms7`.</li></ul>
+                     * 获取<p>List of entities (L7 domain names or layer-4 proxy instances) corresponding to the real-time log shipping task. Valid value examples: <ul><li>L7 domain name: domain.example.com;</li> <li>Layer-4 proxy instance: sid-2s69eb5wcms7.</li></ul></p>
+                     * @return EntityList <p>List of entities (L7 domain names or layer-4 proxy instances) corresponding to the real-time log shipping task. Valid value examples: <ul><li>L7 domain name: domain.example.com;</li> <li>Layer-4 proxy instance: sid-2s69eb5wcms7.</li></ul></p>
                      * 
                      */
                     std::vector<std::string> GetEntityList() const;
 
                     /**
-                     * 设置<p>List of entities that the real-time log delivery task applies to (Layer 7 domain names or Layer 4 proxy instances). Examples:</p><ul><li>Layer 7 domain name: `domain.example.com`;</li><li>Layer 4 proxy instance: `sid-2s69eb5wcms7`.</li></ul>
-                     * @param _entityList <p>List of entities that the real-time log delivery task applies to (Layer 7 domain names or Layer 4 proxy instances). Examples:</p><ul><li>Layer 7 domain name: `domain.example.com`;</li><li>Layer 4 proxy instance: `sid-2s69eb5wcms7`.</li></ul>
+                     * 设置<p>List of entities (L7 domain names or layer-4 proxy instances) corresponding to the real-time log shipping task. Valid value examples: <ul><li>L7 domain name: domain.example.com;</li> <li>Layer-4 proxy instance: sid-2s69eb5wcms7.</li></ul></p>
+                     * @param _entityList <p>List of entities (L7 domain names or layer-4 proxy instances) corresponding to the real-time log shipping task. Valid value examples: <ul><li>L7 domain name: domain.example.com;</li> <li>Layer-4 proxy instance: sid-2s69eb5wcms7.</li></ul></p>
                      * 
                      */
                     void SetEntityList(const std::vector<std::string>& _entityList);
@@ -160,15 +161,15 @@ namespace TencentCloud
                     bool EntityListHasBeenSet() const;
 
                     /**
-                     * 获取<p>Data delivery type. Valid values:</p><ul><li>`l7-access-logs`: Layer 7 access logs;</li><li>`application`: Layer 4 proxy logs;</li><li>`function`: Edge Function execution logs;</li><li>`web-attack`: managed rule logs;</li><li>`domain`: site acceleration logs;</li><li>`web-rateLiming`: rate limiting and CC attack defense logs;</li><li>`web-rule`: custom rule logs;</li><li>`web-bot`: Bot management logs.</li></ul>
-                     * @return LogType <p>Data delivery type. Valid values:</p><ul><li>`l7-access-logs`: Layer 7 access logs;</li><li>`application`: Layer 4 proxy logs;</li><li>`function`: Edge Function execution logs;</li><li>`web-attack`: managed rule logs;</li><li>`domain`: site acceleration logs;</li><li>`web-rateLiming`: rate limiting and CC attack defense logs;</li><li>`web-rule`: custom rule logs;</li><li>`web-bot`: Bot management logs.</li></ul>
+                     * 获取<p>Data shipping type. Valid values: <ul><li>l7-access-logs: L7 access logs;</li><li>application: Layer-4 proxy logs;</li> <li>function: edge function execution logs;</li> <li>web-attack: managed rule logs;</li> <li>domain: site acceleration logs;</li> <li>web-rateLiming: rate limiting and CC attack defense logs;</li><li>web-rule: custom rule logs;</li> <li>web-bot: Bot management logs.</li></ul></p>
+                     * @return LogType <p>Data shipping type. Valid values: <ul><li>l7-access-logs: L7 access logs;</li><li>application: Layer-4 proxy logs;</li> <li>function: edge function execution logs;</li> <li>web-attack: managed rule logs;</li> <li>domain: site acceleration logs;</li> <li>web-rateLiming: rate limiting and CC attack defense logs;</li><li>web-rule: custom rule logs;</li> <li>web-bot: Bot management logs.</li></ul></p>
                      * 
                      */
                     std::string GetLogType() const;
 
                     /**
-                     * 设置<p>Data delivery type. Valid values:</p><ul><li>`l7-access-logs`: Layer 7 access logs;</li><li>`application`: Layer 4 proxy logs;</li><li>`function`: Edge Function execution logs;</li><li>`web-attack`: managed rule logs;</li><li>`domain`: site acceleration logs;</li><li>`web-rateLiming`: rate limiting and CC attack defense logs;</li><li>`web-rule`: custom rule logs;</li><li>`web-bot`: Bot management logs.</li></ul>
-                     * @param _logType <p>Data delivery type. Valid values:</p><ul><li>`l7-access-logs`: Layer 7 access logs;</li><li>`application`: Layer 4 proxy logs;</li><li>`function`: Edge Function execution logs;</li><li>`web-attack`: managed rule logs;</li><li>`domain`: site acceleration logs;</li><li>`web-rateLiming`: rate limiting and CC attack defense logs;</li><li>`web-rule`: custom rule logs;</li><li>`web-bot`: Bot management logs.</li></ul>
+                     * 设置<p>Data shipping type. Valid values: <ul><li>l7-access-logs: L7 access logs;</li><li>application: Layer-4 proxy logs;</li> <li>function: edge function execution logs;</li> <li>web-attack: managed rule logs;</li> <li>domain: site acceleration logs;</li> <li>web-rateLiming: rate limiting and CC attack defense logs;</li><li>web-rule: custom rule logs;</li> <li>web-bot: Bot management logs.</li></ul></p>
+                     * @param _logType <p>Data shipping type. Valid values: <ul><li>l7-access-logs: L7 access logs;</li><li>application: Layer-4 proxy logs;</li> <li>function: edge function execution logs;</li> <li>web-attack: managed rule logs;</li> <li>domain: site acceleration logs;</li> <li>web-rateLiming: rate limiting and CC attack defense logs;</li><li>web-rule: custom rule logs;</li> <li>web-bot: Bot management logs.</li></ul></p>
                      * 
                      */
                     void SetLogType(const std::string& _logType);
@@ -181,15 +182,15 @@ namespace TencentCloud
                     bool LogTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Data delivery area. Valid values:</p><ul><li>`mainland`: Chinese mainland;</li><li>`overseas`: Global (excluding the Chinese mainland).</li></ul>
-                     * @return Area <p>Data delivery area. Valid values:</p><ul><li>`mainland`: Chinese mainland;</li><li>`overseas`: Global (excluding the Chinese mainland).</li></ul>
+                     * 获取<p>Data shipping region. Valid values: <ul><li>mainland: within the Chinese mainland;</li> <li>overseas: global (excluding the Chinese mainland).</li></ul></p>
+                     * @return Area <p>Data shipping region. Valid values: <ul><li>mainland: within the Chinese mainland;</li> <li>overseas: global (excluding the Chinese mainland).</li></ul></p>
                      * 
                      */
                     std::string GetArea() const;
 
                     /**
-                     * 设置<p>Data delivery area. Valid values:</p><ul><li>`mainland`: Chinese mainland;</li><li>`overseas`: Global (excluding the Chinese mainland).</li></ul>
-                     * @param _area <p>Data delivery area. Valid values:</p><ul><li>`mainland`: Chinese mainland;</li><li>`overseas`: Global (excluding the Chinese mainland).</li></ul>
+                     * 设置<p>Data shipping region. Valid values: <ul><li>mainland: within the Chinese mainland;</li> <li>overseas: global (excluding the Chinese mainland).</li></ul></p>
+                     * @param _area <p>Data shipping region. Valid values: <ul><li>mainland: within the Chinese mainland;</li> <li>overseas: global (excluding the Chinese mainland).</li></ul></p>
                      * 
                      */
                     void SetArea(const std::string& _area);
@@ -202,15 +203,15 @@ namespace TencentCloud
                     bool AreaHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of preset fields to deliver.</p>
-                     * @return Fields <p>List of preset fields to deliver.</p>
+                     * 获取<p>List of preset fields to ship.</p>
+                     * @return Fields <p>List of preset fields to ship.</p>
                      * 
                      */
                     std::vector<std::string> GetFields() const;
 
                     /**
-                     * 设置<p>List of preset fields to deliver.</p>
-                     * @param _fields <p>List of preset fields to deliver.</p>
+                     * 设置<p>List of preset fields to ship.</p>
+                     * @param _fields <p>List of preset fields to ship.</p>
                      * 
                      */
                     void SetFields(const std::vector<std::string>& _fields);
@@ -223,15 +224,15 @@ namespace TencentCloud
                     bool FieldsHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of custom fields to deliver.</p>
-                     * @return CustomFields <p>List of custom fields to deliver.</p>
+                     * 获取<p>List of custom fields to ship.</p>
+                     * @return CustomFields <p>List of custom fields to ship.</p>
                      * 
                      */
                     std::vector<CustomField> GetCustomFields() const;
 
                     /**
-                     * 设置<p>List of custom fields to deliver.</p>
-                     * @param _customFields <p>List of custom fields to deliver.</p>
+                     * 设置<p>List of custom fields to ship.</p>
+                     * @param _customFields <p>List of custom fields to ship.</p>
                      * 
                      */
                     void SetCustomFields(const std::vector<CustomField>& _customFields);
@@ -244,15 +245,15 @@ namespace TencentCloud
                     bool CustomFieldsHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of custom expression fields to deliver.</p>
-                     * @return CustomExpressionFields <p>List of custom expression fields to deliver.</p>
+                     * 获取<p>List of custom expression fields to ship.</p>
+                     * @return CustomExpressionFields <p>List of custom expression fields to ship.</p>
                      * 
                      */
                     std::vector<CustomExpressionField> GetCustomExpressionFields() const;
 
                     /**
-                     * 设置<p>List of custom expression fields to deliver.</p>
-                     * @param _customExpressionFields <p>List of custom expression fields to deliver.</p>
+                     * 设置<p>List of custom expression fields to ship.</p>
+                     * @param _customExpressionFields <p>List of custom expression fields to ship.</p>
                      * 
                      */
                     void SetCustomExpressionFields(const std::vector<CustomExpressionField>& _customExpressionFields);
@@ -265,15 +266,15 @@ namespace TencentCloud
                     bool CustomExpressionFieldsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Filter conditions for log delivery.</p>
-                     * @return DeliveryConditions <p>Filter conditions for log delivery.</p>
+                     * 获取<p>Filter criteria for log shipping.</p>
+                     * @return DeliveryConditions <p>Filter criteria for log shipping.</p>
                      * 
                      */
                     std::vector<DeliveryCondition> GetDeliveryConditions() const;
 
                     /**
-                     * 设置<p>Filter conditions for log delivery.</p>
-                     * @param _deliveryConditions <p>Filter conditions for log delivery.</p>
+                     * 设置<p>Filter criteria for log shipping.</p>
+                     * @param _deliveryConditions <p>Filter criteria for log shipping.</p>
                      * 
                      */
                     void SetDeliveryConditions(const std::vector<DeliveryCondition>& _deliveryConditions);
@@ -286,15 +287,15 @@ namespace TencentCloud
                     bool DeliveryConditionsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Sampling ratio in permille. Value range: 1-1000. For example, 605 indicates a sampling ratio of 60.5%.</p>
-                     * @return Sample <p>Sampling ratio in permille. Value range: 1-1000. For example, 605 indicates a sampling ratio of 60.5%.</p>
+                     * 获取<p>Sampling ratio in per mille. Valid range: 1-1000. For example, 605 indicates a sampling ratio of 60.5%.</p>
+                     * @return Sample <p>Sampling ratio in per mille. Valid range: 1-1000. For example, 605 indicates a sampling ratio of 60.5%.</p>
                      * 
                      */
                     uint64_t GetSample() const;
 
                     /**
-                     * 设置<p>Sampling ratio in permille. Value range: 1-1000. For example, 605 indicates a sampling ratio of 60.5%.</p>
-                     * @param _sample <p>Sampling ratio in permille. Value range: 1-1000. For example, 605 indicates a sampling ratio of 60.5%.</p>
+                     * 设置<p>Sampling ratio in per mille. Valid range: 1-1000. For example, 605 indicates a sampling ratio of 60.5%.</p>
+                     * @param _sample <p>Sampling ratio in per mille. Valid range: 1-1000. For example, 605 indicates a sampling ratio of 60.5%.</p>
                      * 
                      */
                     void SetSample(const uint64_t& _sample);
@@ -307,15 +308,15 @@ namespace TencentCloud
                     bool SampleHasBeenSet() const;
 
                     /**
-                     * 获取<p>Output format for log delivery. A null value indicates the default format. The default format logic is as follows:</p><ul><li>When `TaskType` is `custom_endpoint`, the default format is an array of JSON objects, each JSON object represents a log entry;</li><li>When `TaskType` is `s3`, the default format is JSON Lines.</li></ul>
-                     * @return LogFormat <p>Output format for log delivery. A null value indicates the default format. The default format logic is as follows:</p><ul><li>When `TaskType` is `custom_endpoint`, the default format is an array of JSON objects, each JSON object represents a log entry;</li><li>When `TaskType` is `s3`, the default format is JSON Lines.</li></ul>
+                     * 获取<p>Output format of log shipping. If the output parameter is null, the default format is used. The default format logic is as follows: <ul><li>When TaskType is custom_endpoint, the default format is an array of multiple JSON objects, each of which is a log;</li><li>When TaskType is s3, the default format is JSON Lines.</li></ul></p>
+                     * @return LogFormat <p>Output format of log shipping. If the output parameter is null, the default format is used. The default format logic is as follows: <ul><li>When TaskType is custom_endpoint, the default format is an array of multiple JSON objects, each of which is a log;</li><li>When TaskType is s3, the default format is JSON Lines.</li></ul></p>
                      * 
                      */
                     LogFormat GetLogFormat() const;
 
                     /**
-                     * 设置<p>Output format for log delivery. A null value indicates the default format. The default format logic is as follows:</p><ul><li>When `TaskType` is `custom_endpoint`, the default format is an array of JSON objects, each JSON object represents a log entry;</li><li>When `TaskType` is `s3`, the default format is JSON Lines.</li></ul>
-                     * @param _logFormat <p>Output format for log delivery. A null value indicates the default format. The default format logic is as follows:</p><ul><li>When `TaskType` is `custom_endpoint`, the default format is an array of JSON objects, each JSON object represents a log entry;</li><li>When `TaskType` is `s3`, the default format is JSON Lines.</li></ul>
+                     * 设置<p>Output format of log shipping. If the output parameter is null, the default format is used. The default format logic is as follows: <ul><li>When TaskType is custom_endpoint, the default format is an array of multiple JSON objects, each of which is a log;</li><li>When TaskType is s3, the default format is JSON Lines.</li></ul></p>
+                     * @param _logFormat <p>Output format of log shipping. If the output parameter is null, the default format is used. The default format logic is as follows: <ul><li>When TaskType is custom_endpoint, the default format is an array of multiple JSON objects, each of which is a log;</li><li>When TaskType is s3, the default format is JSON Lines.</li></ul></p>
                      * 
                      */
                     void SetLogFormat(const LogFormat& _logFormat);
@@ -328,15 +329,15 @@ namespace TencentCloud
                     bool LogFormatHasBeenSet() const;
 
                     /**
-                     * 获取<p>Configuration of CLS.</p>
-                     * @return CLS <p>Configuration of CLS.</p>
+                     * 获取<p>CLS configuration information.</p>
+                     * @return CLS <p>CLS configuration information.</p>
                      * 
                      */
                     CLSTopic GetCLS() const;
 
                     /**
-                     * 设置<p>Configuration of CLS.</p>
-                     * @param _cLS <p>Configuration of CLS.</p>
+                     * 设置<p>CLS configuration information.</p>
+                     * @param _cLS <p>CLS configuration information.</p>
                      * 
                      */
                     void SetCLS(const CLSTopic& _cLS);
@@ -349,15 +350,15 @@ namespace TencentCloud
                     bool CLSHasBeenSet() const;
 
                     /**
-                     * 获取<p>Configuration of the custom HTTP service.</p>
-                     * @return CustomEndpoint <p>Configuration of the custom HTTP service.</p>
+                     * 获取<p>Configuration information of the custom HTTP service.</p>
+                     * @return CustomEndpoint <p>Configuration information of the custom HTTP service.</p>
                      * 
                      */
                     CustomEndpoint GetCustomEndpoint() const;
 
                     /**
-                     * 设置<p>Configuration of the custom HTTP service.</p>
-                     * @param _customEndpoint <p>Configuration of the custom HTTP service.</p>
+                     * 设置<p>Configuration information of the custom HTTP service.</p>
+                     * @param _customEndpoint <p>Configuration information of the custom HTTP service.</p>
                      * 
                      */
                     void SetCustomEndpoint(const CustomEndpoint& _customEndpoint);
@@ -370,15 +371,15 @@ namespace TencentCloud
                     bool CustomEndpointHasBeenSet() const;
 
                     /**
-                     * 获取<p>Configuration of the S3-compatible (SigV4 authentication algorithm compatible) object storage.</p>
-                     * @return S3 <p>Configuration of the S3-compatible (SigV4 authentication algorithm compatible) object storage.</p>
+                     * 获取<p>Configuration information of the S3-compatible object storage (compatible with the SigV4 authentication algorithm).</p>
+                     * @return S3 <p>Configuration information of the S3-compatible object storage (compatible with the SigV4 authentication algorithm).</p>
                      * 
                      */
                     S3 GetS3() const;
 
                     /**
-                     * 设置<p>Configuration of the S3-compatible (SigV4 authentication algorithm compatible) object storage.</p>
-                     * @param _s3 <p>Configuration of the S3-compatible (SigV4 authentication algorithm compatible) object storage.</p>
+                     * 设置<p>Configuration information of the S3-compatible object storage (compatible with the SigV4 authentication algorithm).</p>
+                     * @param _s3 <p>Configuration information of the S3-compatible object storage (compatible with the SigV4 authentication algorithm).</p>
                      * 
                      */
                     void SetS3(const S3& _s3);
@@ -391,15 +392,15 @@ namespace TencentCloud
                     bool S3HasBeenSet() const;
 
                     /**
-                     * 获取<p>Configuration of the AWS S3 object storage. It uses IAM role authorization, requires no long-term key, and applies only to AWS native S3.</p>
-                     * @return AWSS3 <p>Configuration of the AWS S3 object storage. It uses IAM role authorization, requires no long-term key, and applies only to AWS native S3.</p>
+                     * 获取<p>Configuration information of AWS S3 object storage. IAM role authorization is used, eliminating the need for long-term keys. This applies only to AWS native S3.</p>
+                     * @return AWSS3 <p>Configuration information of AWS S3 object storage. IAM role authorization is used, eliminating the need for long-term keys. This applies only to AWS native S3.</p>
                      * 
                      */
                     AWSS3 GetAWSS3() const;
 
                     /**
-                     * 设置<p>Configuration of the AWS S3 object storage. It uses IAM role authorization, requires no long-term key, and applies only to AWS native S3.</p>
-                     * @param _aWSS3 <p>Configuration of the AWS S3 object storage. It uses IAM role authorization, requires no long-term key, and applies only to AWS native S3.</p>
+                     * 设置<p>Configuration information of AWS S3 object storage. IAM role authorization is used, eliminating the need for long-term keys. This applies only to AWS native S3.</p>
+                     * @param _aWSS3 <p>Configuration information of AWS S3 object storage. IAM role authorization is used, eliminating the need for long-term keys. This applies only to AWS native S3.</p>
                      * 
                      */
                     void SetAWSS3(const AWSS3& _aWSS3);
@@ -410,6 +411,27 @@ namespace TencentCloud
                      * 
                      */
                     bool AWSS3HasBeenSet() const;
+
+                    /**
+                     * 获取<p>Configuration information for shipping to the EdgeOne log store. Returned only for tasks with TaskType = edgeone_logstore or TaskType = log_analysis.</p>
+                     * @return LogStoreDeliveryInfo <p>Configuration information for shipping to the EdgeOne log store. Returned only for tasks with TaskType = edgeone_logstore or TaskType = log_analysis.</p>
+                     * 
+                     */
+                    LogStoreDeliveryInfo GetLogStoreDeliveryInfo() const;
+
+                    /**
+                     * 设置<p>Configuration information for shipping to the EdgeOne log store. Returned only for tasks with TaskType = edgeone_logstore or TaskType = log_analysis.</p>
+                     * @param _logStoreDeliveryInfo <p>Configuration information for shipping to the EdgeOne log store. Returned only for tasks with TaskType = edgeone_logstore or TaskType = log_analysis.</p>
+                     * 
+                     */
+                    void SetLogStoreDeliveryInfo(const LogStoreDeliveryInfo& _logStoreDeliveryInfo);
+
+                    /**
+                     * 判断参数 LogStoreDeliveryInfo 是否已赋值
+                     * @return LogStoreDeliveryInfo 是否已赋值
+                     * 
+                     */
+                    bool LogStoreDeliveryInfoHasBeenSet() const;
 
                     /**
                      * 获取<p>Creation time.</p>
@@ -456,106 +478,112 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>ID of the real-time log delivery task.</p>
+                     * <p>ID of the real-time log shipping task.</p>
                      */
                     std::string m_taskId;
                     bool m_taskIdHasBeenSet;
 
                     /**
-                     * <p>Name of the real-time log delivery task.</p>
+                     * <p>Name of the real-time log shipping task.</p>
                      */
                     std::string m_taskName;
                     bool m_taskNameHasBeenSet;
 
                     /**
-                     * <p>Status of the real-time log delivery task. Valid values:</p><ul><li>`enabled`: enabled;</li><li>`disabled`: disabled;</li><li>`deleted`: abnormally deleted. Check whether the destination Tencent Cloud CLS log set or log topic has been deleted.</li></ul>
+                     * <p>Status of the real-time log shipping task. Valid values: <ul><li>enabled: enabled;</li> <li>disabled: disabled;</li><li>deleted: deleted abnormally. Check whether the push destination can still receive logs normally.</li></ul></p>
                      */
                     std::string m_deliveryStatus;
                     bool m_deliveryStatusHasBeenSet;
 
                     /**
-                     * <p>Type of the real-time log delivery task. Valid values:</p><ul><li>`cls`: deliver to Tencent Cloud CLS;</li><li>`custom_endpoint`: deliver to a custom HTTP(S) endpoint;</li><li>`s3`: deliver to an S3-compatible (SigV4 authentication algorithm compatible) object storage endpoint;</li><li>`aws_s3`: deliver to an AWS S3 bucket;</li><li>`log_analysis`: deliver to EdgeOne Log Analysis.</li></ul>
+                     * <p>Type of the real-time log shipping task. Valid values: <ul><li>cls: push to Tencent Cloud CLS;</li> <li>custom_endpoint: push to a custom HTTP(S) address;</li> <li>s3: push to an S3-compatible (compatible with the SigV4 authentication algorithm) object storage address;</li><li>aws_s3: push to an AWS S3 bucket address;</li><li>edgeone_logstore: push to the EdgeOne log store as the data source for <a href="https://www.tencentcloud.com/document/product/1552/124661?from_cn_redirect=1">EdgeOne log analysis</a>.</li><li>log_analysis: push to EdgeOne log analysis.</li></ul></p>
                      */
                     std::string m_taskType;
                     bool m_taskTypeHasBeenSet;
 
                     /**
-                     * <p>List of entities that the real-time log delivery task applies to (Layer 7 domain names or Layer 4 proxy instances). Examples:</p><ul><li>Layer 7 domain name: `domain.example.com`;</li><li>Layer 4 proxy instance: `sid-2s69eb5wcms7`.</li></ul>
+                     * <p>List of entities (L7 domain names or layer-4 proxy instances) corresponding to the real-time log shipping task. Valid value examples: <ul><li>L7 domain name: domain.example.com;</li> <li>Layer-4 proxy instance: sid-2s69eb5wcms7.</li></ul></p>
                      */
                     std::vector<std::string> m_entityList;
                     bool m_entityListHasBeenSet;
 
                     /**
-                     * <p>Data delivery type. Valid values:</p><ul><li>`l7-access-logs`: Layer 7 access logs;</li><li>`application`: Layer 4 proxy logs;</li><li>`function`: Edge Function execution logs;</li><li>`web-attack`: managed rule logs;</li><li>`domain`: site acceleration logs;</li><li>`web-rateLiming`: rate limiting and CC attack defense logs;</li><li>`web-rule`: custom rule logs;</li><li>`web-bot`: Bot management logs.</li></ul>
+                     * <p>Data shipping type. Valid values: <ul><li>l7-access-logs: L7 access logs;</li><li>application: Layer-4 proxy logs;</li> <li>function: edge function execution logs;</li> <li>web-attack: managed rule logs;</li> <li>domain: site acceleration logs;</li> <li>web-rateLiming: rate limiting and CC attack defense logs;</li><li>web-rule: custom rule logs;</li> <li>web-bot: Bot management logs.</li></ul></p>
                      */
                     std::string m_logType;
                     bool m_logTypeHasBeenSet;
 
                     /**
-                     * <p>Data delivery area. Valid values:</p><ul><li>`mainland`: Chinese mainland;</li><li>`overseas`: Global (excluding the Chinese mainland).</li></ul>
+                     * <p>Data shipping region. Valid values: <ul><li>mainland: within the Chinese mainland;</li> <li>overseas: global (excluding the Chinese mainland).</li></ul></p>
                      */
                     std::string m_area;
                     bool m_areaHasBeenSet;
 
                     /**
-                     * <p>List of preset fields to deliver.</p>
+                     * <p>List of preset fields to ship.</p>
                      */
                     std::vector<std::string> m_fields;
                     bool m_fieldsHasBeenSet;
 
                     /**
-                     * <p>List of custom fields to deliver.</p>
+                     * <p>List of custom fields to ship.</p>
                      */
                     std::vector<CustomField> m_customFields;
                     bool m_customFieldsHasBeenSet;
 
                     /**
-                     * <p>List of custom expression fields to deliver.</p>
+                     * <p>List of custom expression fields to ship.</p>
                      */
                     std::vector<CustomExpressionField> m_customExpressionFields;
                     bool m_customExpressionFieldsHasBeenSet;
 
                     /**
-                     * <p>Filter conditions for log delivery.</p>
+                     * <p>Filter criteria for log shipping.</p>
                      */
                     std::vector<DeliveryCondition> m_deliveryConditions;
                     bool m_deliveryConditionsHasBeenSet;
 
                     /**
-                     * <p>Sampling ratio in permille. Value range: 1-1000. For example, 605 indicates a sampling ratio of 60.5%.</p>
+                     * <p>Sampling ratio in per mille. Valid range: 1-1000. For example, 605 indicates a sampling ratio of 60.5%.</p>
                      */
                     uint64_t m_sample;
                     bool m_sampleHasBeenSet;
 
                     /**
-                     * <p>Output format for log delivery. A null value indicates the default format. The default format logic is as follows:</p><ul><li>When `TaskType` is `custom_endpoint`, the default format is an array of JSON objects, each JSON object represents a log entry;</li><li>When `TaskType` is `s3`, the default format is JSON Lines.</li></ul>
+                     * <p>Output format of log shipping. If the output parameter is null, the default format is used. The default format logic is as follows: <ul><li>When TaskType is custom_endpoint, the default format is an array of multiple JSON objects, each of which is a log;</li><li>When TaskType is s3, the default format is JSON Lines.</li></ul></p>
                      */
                     LogFormat m_logFormat;
                     bool m_logFormatHasBeenSet;
 
                     /**
-                     * <p>Configuration of CLS.</p>
+                     * <p>CLS configuration information.</p>
                      */
                     CLSTopic m_cLS;
                     bool m_cLSHasBeenSet;
 
                     /**
-                     * <p>Configuration of the custom HTTP service.</p>
+                     * <p>Configuration information of the custom HTTP service.</p>
                      */
                     CustomEndpoint m_customEndpoint;
                     bool m_customEndpointHasBeenSet;
 
                     /**
-                     * <p>Configuration of the S3-compatible (SigV4 authentication algorithm compatible) object storage.</p>
+                     * <p>Configuration information of the S3-compatible object storage (compatible with the SigV4 authentication algorithm).</p>
                      */
                     S3 m_s3;
                     bool m_s3HasBeenSet;
 
                     /**
-                     * <p>Configuration of the AWS S3 object storage. It uses IAM role authorization, requires no long-term key, and applies only to AWS native S3.</p>
+                     * <p>Configuration information of AWS S3 object storage. IAM role authorization is used, eliminating the need for long-term keys. This applies only to AWS native S3.</p>
                      */
                     AWSS3 m_aWSS3;
                     bool m_aWSS3HasBeenSet;
+
+                    /**
+                     * <p>Configuration information for shipping to the EdgeOne log store. Returned only for tasks with TaskType = edgeone_logstore or TaskType = log_analysis.</p>
+                     */
+                    LogStoreDeliveryInfo m_logStoreDeliveryInfo;
+                    bool m_logStoreDeliveryInfoHasBeenSet;
 
                     /**
                      * <p>Creation time.</p>

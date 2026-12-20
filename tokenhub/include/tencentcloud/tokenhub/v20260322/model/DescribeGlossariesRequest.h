@@ -45,15 +45,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Number of returned results. Defaults to 20, maximum value is 100.
-                     * @return Limit Number of returned results. Defaults to 20, maximum value is 100.
+                     * 获取Number of returned results. Default value: 20. Maximum value: 100.
+                     * @return Limit Number of returned results. Default value: 20. Maximum value: 100.
                      * 
                      */
                     int64_t GetLimit() const;
 
                     /**
-                     * 设置Number of returned results. Defaults to 20, maximum value is 100.
-                     * @param _limit Number of returned results. Defaults to 20, maximum value is 100.
+                     * 设置Number of returned results. Default value: 20. Maximum value: 100.
+                     * @param _limit Number of returned results. Default value: 20. Maximum value: 100.
                      * 
                      */
                     void SetLimit(const int64_t& _limit);
@@ -87,15 +87,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取Filter condition list. Supported filter fields: GlossaryId (Termbase ID), Name, Source (source language code), Target (target language code).
-                     * @return Filters Filter condition list. Supported filter fields: GlossaryId (Termbase ID), Name, Source (source language code), Target (target language code).
+                     * 获取Filter criteria list. Supported filter fields: GlossaryId (Termbase ID), Name (name), Source (source language code), Target (target language code).
+                     * @return Filters Filter criteria list. Supported filter fields: GlossaryId (Termbase ID), Name (name), Source (source language code), Target (target language code).
                      * 
                      */
                     std::vector<RequestFilter> GetFilters() const;
 
                     /**
-                     * 设置Filter condition list. Supported filter fields: GlossaryId (Termbase ID), Name, Source (source language code), Target (target language code).
-                     * @param _filters Filter condition list. Supported filter fields: GlossaryId (Termbase ID), Name, Source (source language code), Target (target language code).
+                     * 设置Filter criteria list. Supported filter fields: GlossaryId (Termbase ID), Name (name), Source (source language code), Target (target language code).
+                     * @param _filters Filter criteria list. Supported filter fields: GlossaryId (Termbase ID), Name (name), Source (source language code), Target (target language code).
                      * 
                      */
                     void SetFilters(const std::vector<RequestFilter>& _filters);
@@ -108,15 +108,15 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取Sorting condition list. Supported sorting fields: CreatedTime (creation time), UpdatedTime (last update time).
-                     * @return Sorts Sorting condition list. Supported sorting fields: CreatedTime (creation time), UpdatedTime (last update time).
+                     * 获取List of sorting criteria. Supported sorting fields: CreatedTime (creation time) and UpdatedTime (update time).
+                     * @return Sorts List of sorting criteria. Supported sorting fields: CreatedTime (creation time) and UpdatedTime (update time).
                      * 
                      */
                     std::vector<RequestSort> GetSorts() const;
 
                     /**
-                     * 设置Sorting condition list. Supported sorting fields: CreatedTime (creation time), UpdatedTime (last update time).
-                     * @param _sorts Sorting condition list. Supported sorting fields: CreatedTime (creation time), UpdatedTime (last update time).
+                     * 设置List of sorting criteria. Supported sorting fields: CreatedTime (creation time) and UpdatedTime (update time).
+                     * @param _sorts List of sorting criteria. Supported sorting fields: CreatedTime (creation time) and UpdatedTime (update time).
                      * 
                      */
                     void SetSorts(const std::vector<RequestSort>& _sorts);
@@ -131,7 +131,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Number of returned results. Defaults to 20, maximum value is 100.
+                     * Number of returned results. Default value: 20. Maximum value: 100.
                      */
                     int64_t m_limit;
                     bool m_limitHasBeenSet;
@@ -143,13 +143,13 @@ namespace TencentCloud
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * Filter condition list. Supported filter fields: GlossaryId (Termbase ID), Name, Source (source language code), Target (target language code).
+                     * Filter criteria list. Supported filter fields: GlossaryId (Termbase ID), Name (name), Source (source language code), Target (target language code).
                      */
                     std::vector<RequestFilter> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * Sorting condition list. Supported sorting fields: CreatedTime (creation time), UpdatedTime (last update time).
+                     * List of sorting criteria. Supported sorting fields: CreatedTime (creation time) and UpdatedTime (update time).
                      */
                     std::vector<RequestSort> m_sorts;
                     bool m_sortsHasBeenSet;

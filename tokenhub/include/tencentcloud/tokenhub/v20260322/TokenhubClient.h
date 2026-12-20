@@ -35,6 +35,8 @@
 #include <tencentcloud/tokenhub/v20260322/model/CreateTokenPlanTeamOrderAndBuyResponse.h>
 #include <tencentcloud/tokenhub/v20260322/model/DeleteApiKeyRequest.h>
 #include <tencentcloud/tokenhub/v20260322/model/DeleteApiKeyResponse.h>
+#include <tencentcloud/tokenhub/v20260322/model/DeleteEndpointRequest.h>
+#include <tencentcloud/tokenhub/v20260322/model/DeleteEndpointResponse.h>
 #include <tencentcloud/tokenhub/v20260322/model/DeleteGlossaryRequest.h>
 #include <tencentcloud/tokenhub/v20260322/model/DeleteGlossaryResponse.h>
 #include <tencentcloud/tokenhub/v20260322/model/DeleteGlossaryEntriesRequest.h>
@@ -45,10 +47,20 @@
 #include <tencentcloud/tokenhub/v20260322/model/DescribeApiKeyResponse.h>
 #include <tencentcloud/tokenhub/v20260322/model/DescribeApiKeyListRequest.h>
 #include <tencentcloud/tokenhub/v20260322/model/DescribeApiKeyListResponse.h>
+#include <tencentcloud/tokenhub/v20260322/model/DescribeEndpointRequest.h>
+#include <tencentcloud/tokenhub/v20260322/model/DescribeEndpointResponse.h>
 #include <tencentcloud/tokenhub/v20260322/model/DescribeGlossariesRequest.h>
 #include <tencentcloud/tokenhub/v20260322/model/DescribeGlossariesResponse.h>
 #include <tencentcloud/tokenhub/v20260322/model/DescribeGlossaryEntriesRequest.h>
 #include <tencentcloud/tokenhub/v20260322/model/DescribeGlossaryEntriesResponse.h>
+#include <tencentcloud/tokenhub/v20260322/model/DescribeModelCapabilityListRequest.h>
+#include <tencentcloud/tokenhub/v20260322/model/DescribeModelCapabilityListResponse.h>
+#include <tencentcloud/tokenhub/v20260322/model/DescribeModelEndpointListRequest.h>
+#include <tencentcloud/tokenhub/v20260322/model/DescribeModelEndpointListResponse.h>
+#include <tencentcloud/tokenhub/v20260322/model/DescribeModelListRequest.h>
+#include <tencentcloud/tokenhub/v20260322/model/DescribeModelListResponse.h>
+#include <tencentcloud/tokenhub/v20260322/model/DescribeModelQuotaRequest.h>
+#include <tencentcloud/tokenhub/v20260322/model/DescribeModelQuotaResponse.h>
 #include <tencentcloud/tokenhub/v20260322/model/DescribeTokenPlanRequest.h>
 #include <tencentcloud/tokenhub/v20260322/model/DescribeTokenPlanResponse.h>
 #include <tencentcloud/tokenhub/v20260322/model/DescribeTokenPlanApiKeyRequest.h>
@@ -61,8 +73,12 @@
 #include <tencentcloud/tokenhub/v20260322/model/DescribeTokenPlanApiKeyUsageDetailResponse.h>
 #include <tencentcloud/tokenhub/v20260322/model/DescribeTokenPlanListRequest.h>
 #include <tencentcloud/tokenhub/v20260322/model/DescribeTokenPlanListResponse.h>
+#include <tencentcloud/tokenhub/v20260322/model/DescribeTokenPlanPersonalPackageRequest.h>
+#include <tencentcloud/tokenhub/v20260322/model/DescribeTokenPlanPersonalPackageResponse.h>
 #include <tencentcloud/tokenhub/v20260322/model/DescribeUsageRankListRequest.h>
 #include <tencentcloud/tokenhub/v20260322/model/DescribeUsageRankListResponse.h>
+#include <tencentcloud/tokenhub/v20260322/model/ModifyApiKeyBindingsRequest.h>
+#include <tencentcloud/tokenhub/v20260322/model/ModifyApiKeyBindingsResponse.h>
 #include <tencentcloud/tokenhub/v20260322/model/ModifyApiKeyInfoRequest.h>
 #include <tencentcloud/tokenhub/v20260322/model/ModifyApiKeyInfoResponse.h>
 #include <tencentcloud/tokenhub/v20260322/model/ModifyApiKeyStatusRequest.h>
@@ -109,6 +125,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteApiKeyResponse> DeleteApiKeyOutcome;
                 typedef std::future<DeleteApiKeyOutcome> DeleteApiKeyOutcomeCallable;
                 typedef std::function<void(const TokenhubClient*, const Model::DeleteApiKeyRequest&, DeleteApiKeyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteApiKeyAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteEndpointResponse> DeleteEndpointOutcome;
+                typedef std::future<DeleteEndpointOutcome> DeleteEndpointOutcomeCallable;
+                typedef std::function<void(const TokenhubClient*, const Model::DeleteEndpointRequest&, DeleteEndpointOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteEndpointAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteGlossaryResponse> DeleteGlossaryOutcome;
                 typedef std::future<DeleteGlossaryOutcome> DeleteGlossaryOutcomeCallable;
                 typedef std::function<void(const TokenhubClient*, const Model::DeleteGlossaryRequest&, DeleteGlossaryOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteGlossaryAsyncHandler;
@@ -124,12 +143,27 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeApiKeyListResponse> DescribeApiKeyListOutcome;
                 typedef std::future<DescribeApiKeyListOutcome> DescribeApiKeyListOutcomeCallable;
                 typedef std::function<void(const TokenhubClient*, const Model::DescribeApiKeyListRequest&, DescribeApiKeyListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeApiKeyListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeEndpointResponse> DescribeEndpointOutcome;
+                typedef std::future<DescribeEndpointOutcome> DescribeEndpointOutcomeCallable;
+                typedef std::function<void(const TokenhubClient*, const Model::DescribeEndpointRequest&, DescribeEndpointOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeEndpointAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeGlossariesResponse> DescribeGlossariesOutcome;
                 typedef std::future<DescribeGlossariesOutcome> DescribeGlossariesOutcomeCallable;
                 typedef std::function<void(const TokenhubClient*, const Model::DescribeGlossariesRequest&, DescribeGlossariesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeGlossariesAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeGlossaryEntriesResponse> DescribeGlossaryEntriesOutcome;
                 typedef std::future<DescribeGlossaryEntriesOutcome> DescribeGlossaryEntriesOutcomeCallable;
                 typedef std::function<void(const TokenhubClient*, const Model::DescribeGlossaryEntriesRequest&, DescribeGlossaryEntriesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeGlossaryEntriesAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeModelCapabilityListResponse> DescribeModelCapabilityListOutcome;
+                typedef std::future<DescribeModelCapabilityListOutcome> DescribeModelCapabilityListOutcomeCallable;
+                typedef std::function<void(const TokenhubClient*, const Model::DescribeModelCapabilityListRequest&, DescribeModelCapabilityListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeModelCapabilityListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeModelEndpointListResponse> DescribeModelEndpointListOutcome;
+                typedef std::future<DescribeModelEndpointListOutcome> DescribeModelEndpointListOutcomeCallable;
+                typedef std::function<void(const TokenhubClient*, const Model::DescribeModelEndpointListRequest&, DescribeModelEndpointListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeModelEndpointListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeModelListResponse> DescribeModelListOutcome;
+                typedef std::future<DescribeModelListOutcome> DescribeModelListOutcomeCallable;
+                typedef std::function<void(const TokenhubClient*, const Model::DescribeModelListRequest&, DescribeModelListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeModelListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeModelQuotaResponse> DescribeModelQuotaOutcome;
+                typedef std::future<DescribeModelQuotaOutcome> DescribeModelQuotaOutcomeCallable;
+                typedef std::function<void(const TokenhubClient*, const Model::DescribeModelQuotaRequest&, DescribeModelQuotaOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeModelQuotaAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeTokenPlanResponse> DescribeTokenPlanOutcome;
                 typedef std::future<DescribeTokenPlanOutcome> DescribeTokenPlanOutcomeCallable;
                 typedef std::function<void(const TokenhubClient*, const Model::DescribeTokenPlanRequest&, DescribeTokenPlanOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeTokenPlanAsyncHandler;
@@ -148,9 +182,15 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeTokenPlanListResponse> DescribeTokenPlanListOutcome;
                 typedef std::future<DescribeTokenPlanListOutcome> DescribeTokenPlanListOutcomeCallable;
                 typedef std::function<void(const TokenhubClient*, const Model::DescribeTokenPlanListRequest&, DescribeTokenPlanListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeTokenPlanListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeTokenPlanPersonalPackageResponse> DescribeTokenPlanPersonalPackageOutcome;
+                typedef std::future<DescribeTokenPlanPersonalPackageOutcome> DescribeTokenPlanPersonalPackageOutcomeCallable;
+                typedef std::function<void(const TokenhubClient*, const Model::DescribeTokenPlanPersonalPackageRequest&, DescribeTokenPlanPersonalPackageOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeTokenPlanPersonalPackageAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeUsageRankListResponse> DescribeUsageRankListOutcome;
                 typedef std::future<DescribeUsageRankListOutcome> DescribeUsageRankListOutcomeCallable;
                 typedef std::function<void(const TokenhubClient*, const Model::DescribeUsageRankListRequest&, DescribeUsageRankListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeUsageRankListAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyApiKeyBindingsResponse> ModifyApiKeyBindingsOutcome;
+                typedef std::future<ModifyApiKeyBindingsOutcome> ModifyApiKeyBindingsOutcomeCallable;
+                typedef std::function<void(const TokenhubClient*, const Model::ModifyApiKeyBindingsRequest&, ModifyApiKeyBindingsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyApiKeyBindingsAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyApiKeyInfoResponse> ModifyApiKeyInfoOutcome;
                 typedef std::future<ModifyApiKeyInfoOutcome> ModifyApiKeyInfoOutcomeCallable;
                 typedef std::function<void(const TokenhubClient*, const Model::ModifyApiKeyInfoRequest&, ModifyApiKeyInfoOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyApiKeyInfoAsyncHandler;
@@ -178,7 +218,7 @@ namespace TencentCloud
                 /**
                  *Create an API key.
 
-Create a new API key. Upon successful creation, return the API Key ID. Specify the platform kind, binding method, and initial state.
+Create an API key. The API Key ID will be returned upon success. Specify the platform type, binding method, and initial status.
                  * @param req CreateApiKeyRequest
                  * @return CreateApiKeyOutcome
                  */
@@ -187,9 +227,9 @@ Create a new API key. Upon successful creation, return the API Key ID. Specify t
                 CreateApiKeyOutcomeCallable CreateApiKeyCallable(const Model::CreateApiKeyRequest& request);
 
                 /**
-                 *Create a Termbase.
+                 *This API is used to create a termbase. A single user can create up to 50 termbases by default.
 
-Create a new Termbase in this application for custom definition source to target language terminology mapping. Return the Termbase ID upon success, which can be used to carry out other management operations on terminology entries.
+Create a new translation termbase in this application to map terms from a custom source language to a target language. Return the termbase ID upon success. You can use this ID to carry out other management operations on terminology entries.
                  * @param req CreateGlossaryRequest
                  * @return CreateGlossaryOutcome
                  */
@@ -198,9 +238,10 @@ Create a new Termbase in this application for custom definition source to target
                 CreateGlossaryOutcomeCallable CreateGlossaryCallable(const Model::CreateGlossaryRequest& request);
 
                 /**
-                 *Create terminology entries in batches.
+                 *Batch create terminology entries.
 
-Create terminology entries in batches under the designated Termbase. You can create up to 100 entries at a time.
+Batch create terminology entries in a specified termbase. Up to 100 entries can be created at a time.
+A termbase can contain up to 10,000 term pairs by default.
                  * @param req CreateGlossaryEntriesRequest
                  * @return CreateGlossaryEntriesOutcome
                  */
@@ -209,7 +250,7 @@ Create terminology entries in batches under the designated Termbase. You can cre
                 CreateGlossaryEntriesOutcomeCallable CreateGlossaryEntriesCallable(const Model::CreateGlossaryEntriesRequest& request);
 
                 /**
-                 *Batch create TokenPlan API Keys.
+                 *This API is used to create TokenPlan API keys in batches.
 
 Import a name prefix and quantity to automatically generate names in the `{Api Key Name}-{serial number}` format (for example, aaa-1, aaa-2). Duplicate names are allowed. Partial success is supported for up to 100 entries.
                  * @param req CreateTokenPlanApiKeysRequest
@@ -220,7 +261,7 @@ Import a name prefix and quantity to automatically generate names in the `{Api K
                 CreateTokenPlanApiKeysOutcomeCallable CreateTokenPlanApiKeysCallable(const Model::CreateTokenPlanApiKeysRequest& request);
 
                 /**
-                 *Purchase a package (This API is also used to reactivate and renew expired packages. The teamId of the expired package is required. After the renewal is successful, the total cycle count of the package will include historical cycles. The actual effective cycle of the package is determined by the effective time and expiration time.)
+                 *Purchase a package (reactivating an expired package renewal is also implemented through this API, and the expired package teamId is required. Note: after the renewal is successful, the total cycle count (TotalCycles) of the package will include historical cycles. The actual effective cycle of the package is based on the effective time (StartTime) and expiration time (ExpireTime)).
 
 Initiate an order for a TokenPlan package and complete payment. Return the order ID and associated sub-orders and resource information upon success.
                  * @param req CreateTokenPlanTeamOrderAndBuyRequest
@@ -231,7 +272,7 @@ Initiate an order for a TokenPlan package and complete payment. Return the order
                 CreateTokenPlanTeamOrderAndBuyOutcomeCallable CreateTokenPlanTeamOrderAndBuyCallable(const Model::CreateTokenPlanTeamOrderAndBuyRequest& request);
 
                 /**
-                 *This API is used to delete specified api keys and clean up associated model binding relationships.
+                 *Delete the specified API key and clean up associated model binding relationships.
                  * @param req DeleteApiKeyRequest
                  * @return DeleteApiKeyOutcome
                  */
@@ -240,9 +281,20 @@ Initiate an order for a TokenPlan package and complete payment. Return the order
                 DeleteApiKeyOutcomeCallable DeleteApiKeyCallable(const Model::DeleteApiKeyRequest& request);
 
                 /**
+                 *This API is used to delete an inference service.
+
+This API is used to delete a specified reasoning server endpoint. This operation is irreversible. After calling the API, if the corresponding endpoint cannot be queried through the DescribeEndpoint API, it indicates successful deletion.
+                 * @param req DeleteEndpointRequest
+                 * @return DeleteEndpointOutcome
+                 */
+                DeleteEndpointOutcome DeleteEndpoint(const Model::DeleteEndpointRequest &request);
+                void DeleteEndpointAsync(const Model::DeleteEndpointRequest& request, const DeleteEndpointAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteEndpointOutcomeCallable DeleteEndpointCallable(const Model::DeleteEndpointRequest& request);
+
+                /**
                  *Delete a termbase.
 
-This API is used to delete specified Termbase and ALL terminology entries under it. The deletion is idempotent and returns a successful result for non-existing Termbase. After calling the API, if the corresponding Termbase cannot be found via DescribeGlossaries, it indicates successful deletion.
+Deletes a specified Termbase and all its terminology entries. The deletion is idempotent and returns success for a non-existing Termbase. After calling the API, if the corresponding Termbase cannot be queried through the DescribeGlossaries API, it indicates successful deletion.
                  * @param req DeleteGlossaryRequest
                  * @return DeleteGlossaryOutcome
                  */
@@ -253,7 +305,7 @@ This API is used to delete specified Termbase and ALL terminology entries under 
                 /**
                  *Delete terminology entries in batches.
 
-Delete terminology entries in batches under the specified Termbase. You can delete up to 200 entries at a time. If the Termbase is nonexistent or NOT_IN this application, it returns a ResourceNotFound error.
+Delete terminology entries in batches under a specified termbase. Delete up to 200 entries at a time. If the termbase does not exist or is not within this application, a ResourceNotFound error is returned.
                  * @param req DeleteGlossaryEntriesRequest
                  * @return DeleteGlossaryEntriesOutcome
                  */
@@ -262,7 +314,7 @@ Delete terminology entries in batches under the specified Termbase. You can dele
                 DeleteGlossaryEntriesOutcomeCallable DeleteGlossaryEntriesCallable(const Model::DeleteGlossaryEntriesRequest& request);
 
                 /**
-                 *Delete the Token Plan API key.
+                 *Delete the TokenPlan API key.
 
 Simultaneously delete the limit center sub-limit package and notify the Notification Gateway to purge cache.
                  * @param req DeleteTokenPlanApiKeyRequest
@@ -273,7 +325,7 @@ Simultaneously delete the limit center sub-limit package and notify the Notifica
                 DeleteTokenPlanApiKeyOutcomeCallable DeleteTokenPlanApiKeyCallable(const Model::DeleteTokenPlanApiKeyRequest& request);
 
                 /**
-                 *This API is used to query API Key details based on API Key ID or key value, and return the plaintext key. At least one of ApiKeyId and ApiKey must be input, with priority given to ApiKeyId.
+                 *This API is used to query the details of an API key by API Key ID or key value and return the plaintext key. You need to import at least one of ApiKeyId and ApiKey, preferentially use ApiKeyId.
                  * @param req DescribeApiKeyRequest
                  * @return DescribeApiKeyOutcome
                  */
@@ -282,9 +334,9 @@ Simultaneously delete the limit center sub-limit package and notify the Notifica
                 DescribeApiKeyOutcomeCallable DescribeApiKeyCallable(const Model::DescribeApiKeyRequest& request);
 
                 /**
-                 *Query API key list.
+                 *Query the API key list.
 
-Query the API key list of the current user with key values in masking display. Support pagination, filtering, and sorting.
+This API is used to check the current user's API key list with masking display of key values. Pagination, filtering, and sorting are supported.
                  * @param req DescribeApiKeyListRequest
                  * @return DescribeApiKeyListOutcome
                  */
@@ -293,9 +345,20 @@ Query the API key list of the current user with key values in masking display. S
                 DescribeApiKeyListOutcomeCallable DescribeApiKeyListCallable(const Model::DescribeApiKeyListRequest& request);
 
                 /**
+                 *Query inference service details.
+
+This API is used to query detailed information of an inference service by its ID, including billing information, free quota, and API call address.
+                 * @param req DescribeEndpointRequest
+                 * @return DescribeEndpointOutcome
+                 */
+                DescribeEndpointOutcome DescribeEndpoint(const Model::DescribeEndpointRequest &request);
+                void DescribeEndpointAsync(const Model::DescribeEndpointRequest& request, const DescribeEndpointAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeEndpointOutcomeCallable DescribeEndpointCallable(const Model::DescribeEndpointRequest& request);
+
+                /**
                  *Query the terminology repository list.
 
-Query the Termbase list under this application. Support paginate, filter, and sort.
+Query the termbase list under this application. Pagination, filtering, and sorting are supported.
                  * @param req DescribeGlossariesRequest
                  * @return DescribeGlossariesOutcome
                  */
@@ -306,13 +369,55 @@ Query the Termbase list under this application. Support paginate, filter, and so
                 /**
                  *Query the terminology entry list.
 
-Query specified entries in a Termbase. Support pagination.
+Query specified terminology entries in a termbase. Pagination is supported.
                  * @param req DescribeGlossaryEntriesRequest
                  * @return DescribeGlossaryEntriesOutcome
                  */
                 DescribeGlossaryEntriesOutcome DescribeGlossaryEntries(const Model::DescribeGlossaryEntriesRequest &request);
                 void DescribeGlossaryEntriesAsync(const Model::DescribeGlossaryEntriesRequest& request, const DescribeGlossaryEntriesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeGlossaryEntriesOutcomeCallable DescribeGlossaryEntriesCallable(const Model::DescribeGlossaryEntriesRequest& request);
+
+                /**
+                 *Queries the model capability list.
+
+This API is used to query the ability list of all models or a specified model with pagination.
+                 * @param req DescribeModelCapabilityListRequest
+                 * @return DescribeModelCapabilityListOutcome
+                 */
+                DescribeModelCapabilityListOutcome DescribeModelCapabilityList(const Model::DescribeModelCapabilityListRequest &request);
+                void DescribeModelCapabilityListAsync(const Model::DescribeModelCapabilityListRequest& request, const DescribeModelCapabilityListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeModelCapabilityListOutcomeCallable DescribeModelCapabilityListCallable(const Model::DescribeModelCapabilityListRequest& request);
+
+                /**
+                 *This API is used to query the model access point list.
+
+Display an overview of access points for all online text type models based on the model, support conditional filtering by status, billing mode, and Create Source, and use Offset/Limit for pagination.
+                 * @param req DescribeModelEndpointListRequest
+                 * @return DescribeModelEndpointListOutcome
+                 */
+                DescribeModelEndpointListOutcome DescribeModelEndpointList(const Model::DescribeModelEndpointListRequest &request);
+                void DescribeModelEndpointListAsync(const Model::DescribeModelEndpointListRequest& request, const DescribeModelEndpointListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeModelEndpointListOutcomeCallable DescribeModelEndpointListCallable(const Model::DescribeModelEndpointListRequest& request);
+
+                /**
+                 *Queries the model list.
+
+Support filtering by model ID, model name, and other conditions, with pagination and sorting.
+                 * @param req DescribeModelListRequest
+                 * @return DescribeModelListOutcome
+                 */
+                DescribeModelListOutcome DescribeModelList(const Model::DescribeModelListRequest &request);
+                void DescribeModelListAsync(const Model::DescribeModelListRequest& request, const DescribeModelListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeModelListOutcomeCallable DescribeModelListCallable(const Model::DescribeModelListRequest& request);
+
+                /**
+                 *Query the TPM and QPM quota upper limits of a specified model.
+                 * @param req DescribeModelQuotaRequest
+                 * @return DescribeModelQuotaOutcome
+                 */
+                DescribeModelQuotaOutcome DescribeModelQuota(const Model::DescribeModelQuotaRequest &request);
+                void DescribeModelQuotaAsync(const Model::DescribeModelQuotaRequest& request, const DescribeModelQuotaAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeModelQuotaOutcomeCallable DescribeModelQuotaCallable(const Model::DescribeModelQuotaRequest& request);
 
                 /**
                  *Query the TokenPlan package details.
@@ -359,7 +464,7 @@ Return the plaintext key value of the designated APIKey. Keep it safe.
                 DescribeTokenPlanApiKeySecretOutcomeCallable DescribeTokenPlanApiKeySecretCallable(const Model::DescribeTokenPlanApiKeySecretRequest& request);
 
                 /**
-                 *Query the Token Plan APIKey call detail.
+                 *Query the API call details of TokenPlan APIKey.
 
 This API is used to query call details under a package from CLS log service, filter by team_id, and support cursor-based pagination.
                  * @param req DescribeTokenPlanApiKeyUsageDetailRequest
@@ -370,7 +475,7 @@ This API is used to query call details under a package from CLS log service, fil
                 DescribeTokenPlanApiKeyUsageDetailOutcomeCallable DescribeTokenPlanApiKeyUsageDetailCallable(const Model::DescribeTokenPlanApiKeyUsageDetailRequest& request);
 
                 /**
-                 *Query the list of Token Plan package options.
+                 *Query the list of TokenPlan package options.
 
 Supports pagination, filtering, and sorting. Root accounts can view all packages, while sub-accounts can only view packages created by themselves. Returned results include the main limit package details associated with each package in the limit center.
                  * @param req DescribeTokenPlanListRequest
@@ -381,19 +486,32 @@ Supports pagination, filtering, and sorting. Root accounts can view all packages
                 DescribeTokenPlanListOutcomeCallable DescribeTokenPlanListCallable(const Model::DescribeTokenPlanListRequest& request);
 
                 /**
+                 *Query the details of a personal edition plan.
+
+Queries the status, limit, and renewal information of the personal edition Token Plan package for a specified product type.
+                 * @param req DescribeTokenPlanPersonalPackageRequest
+                 * @return DescribeTokenPlanPersonalPackageOutcome
+                 */
+                DescribeTokenPlanPersonalPackageOutcome DescribeTokenPlanPersonalPackage(const Model::DescribeTokenPlanPersonalPackageRequest &request);
+                void DescribeTokenPlanPersonalPackageAsync(const Model::DescribeTokenPlanPersonalPackageRequest& request, const DescribeTokenPlanPersonalPackageAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeTokenPlanPersonalPackageOutcomeCallable DescribeTokenPlanPersonalPackageCallable(const Model::DescribeTokenPlanPersonalPackageRequest& request);
+
+                /**
                  *Query the usage ranking list.
 
-Metric family (MetricType)
+Metric type
 - `tokens` (default): Token usage statistics. Supports Dimension = apikey / endpoint / model.
-Metrics returned: TotalToken (total) / InputTotalToken (input) / OutputTotalToken (output) / CacheTotalToken (read cache).
-- `search`: [To be launched] Online search usage statistics. Supports Dimension = apikey / endpoint / model.
-Returns metrics: SearchRequestCount (search request count)/SearchCount (search engine call count).
+Returned metrics: TotalToken (total) / InputTotalToken (input) / OutputTotalToken (output) / CacheTotalToken (read cache).
+- `search`: Online search usage statistics. Supports Dimension = apikey / endpoint / model.
+Returns metrics: SearchRequestCount (search request count) / SearchCount (search engine call count).
+- `apikey_usage`: APIKey anchored usage statistics (unfolded by model or access point under an APIKey). Supports Dimension = endpoint / model.
+Returned metrics: TotalToken (total tokens) / InputTotalToken (input tokens) / OutputTotalToken (output tokens) / CacheTotalToken (read cache) / RequestCount (request count) / SuccessCount (number of successes).
 
 content
--The MetricType field is used to switch metric families. The response echoes back MetricType and MetricKeys.
--TotalStats: The aggregated value of all objects over the entire time window.
--PageStats: The aggregated value of objects on the current page.
-- TopList: A list of objects sorted by MetricKeys[0] in descending order, including the aggregated value over the entire period and point-in-time curves.
+-The MetricType field is used to switch metric families, and the response echoes back MetricType and MetricKeys.
+-TotalStats: The aggregated value of all objects within the time window.
+-PageStats: The aggregated value of the entire segment of objects on the current page.
+- TopList: A list of objects sorted by MetricKeys[0] in descending order, including the aggregated value for the entire period and the curve at each time point.
                  * @param req DescribeUsageRankListRequest
                  * @return DescribeUsageRankListOutcome
                  */
@@ -402,9 +520,20 @@ content
                 DescribeUsageRankListOutcomeCallable DescribeUsageRankListCallable(const Model::DescribeUsageRankListRequest& request);
 
                 /**
-                 *Refresh API key information.
+                 *Update API key binding.
 
-This API is used to update the remark information, IP allowlist and Token quota of an API key (recommended to use QuotaDesired parameter for quota modification). Passing no optional parameters means no modification.
+Update the binding relationship and binding type of an API key. When BindType is all, Bindings must be empty. When BindType includes custom, Bindings is the bound list.
+                 * @param req ModifyApiKeyBindingsRequest
+                 * @return ModifyApiKeyBindingsOutcome
+                 */
+                ModifyApiKeyBindingsOutcome ModifyApiKeyBindings(const Model::ModifyApiKeyBindingsRequest &request);
+                void ModifyApiKeyBindingsAsync(const Model::ModifyApiKeyBindingsRequest& request, const ModifyApiKeyBindingsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyApiKeyBindingsOutcomeCallable ModifyApiKeyBindingsCallable(const Model::ModifyApiKeyBindingsRequest& request);
+
+                /**
+                 *Update API key information.
+
+This API is used to update the remark information, IP allowlist, and Token quota of an API key. To modify the quota, the QuotaDesired parameter is recommended. If all optional parameters are not passed, no modification is made.
                  * @param req ModifyApiKeyInfoRequest
                  * @return ModifyApiKeyInfoOutcome
                  */
@@ -413,7 +542,7 @@ This API is used to update the remark information, IP allowlist and Token quota 
                 ModifyApiKeyInfoOutcomeCallable ModifyApiKeyInfoCallable(const Model::ModifyApiKeyInfoRequest& request);
 
                 /**
-                 *This API is used to enable or disable the status of an api key.
+                 *Update the enable or disable status of an API key.
                  * @param req ModifyApiKeyStatusRequest
                  * @return ModifyApiKeyStatusOutcome
                  */
@@ -424,7 +553,7 @@ This API is used to update the remark information, IP allowlist and Token quota 
                 /**
                  *Batch modify terminology entries.
 
-This API is used to batch modify terminology entries in a designated Termbase. You can modify up to 200 entries at a time.
+Batch modify terminology entries in a specified termbase. Up to 200 entries can be modified at a time.
                  * @param req ModifyGlossaryEntriesRequest
                  * @return ModifyGlossaryEntriesOutcome
                  */
@@ -433,7 +562,7 @@ This API is used to batch modify terminology entries in a designated Termbase. Y
                 ModifyGlossaryEntriesOutcomeCallable ModifyGlossaryEntriesCallable(const Model::ModifyGlossaryEntriesRequest& request);
 
                 /**
-                 *Modify the Token Plan APIKey configuration (field that the gateway focuses on).
+                 *Modify the TokenPlan APIKey configuration (gateway focus field).
 
 After modification, automatically notify the gateway to update the cache and sync the limit center.
                  * @param req ModifyTokenPlanApiKeyRequest
@@ -444,7 +573,7 @@ After modification, automatically notify the gateway to update the cache and syn
                 ModifyTokenPlanApiKeyOutcomeCallable ModifyTokenPlanApiKeyCallable(const Model::ModifyTokenPlanApiKeyRequest& request);
 
                 /**
-                 *Reset the TokenPlan API Key.
+                 *Reset the TokenPlan APIKey.
 
 Regenerate the key value. The key version increments and the old key expires immediately. The API Key ID remains unchanged. After resetting, the new key can be queried through DescribeTokenPlanApiKeySecret.
                  * @param req ModifyTokenPlanApiKeySecretRequest

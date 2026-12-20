@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Create terminology entry
+                * Create a terminology entry
                 */
                 class GlossaryEntryInput : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Source language terminology. Maximum 1000 characters.
-                     * @return SourceTerm Source language terminology. Maximum 1000 characters.
+                     * 获取Terminology of the source language. Maximum length: 1000 characters.
+                     * @return SourceTerm Terminology of the source language. Maximum length: 1000 characters.
                      * 
                      */
                     std::string GetSourceTerm() const;
 
                     /**
-                     * 设置Source language terminology. Maximum 1000 characters.
-                     * @param _sourceTerm Source language terminology. Maximum 1000 characters.
+                     * 设置Terminology of the source language. Maximum length: 1000 characters.
+                     * @param _sourceTerm Terminology of the source language. Maximum length: 1000 characters.
                      * 
                      */
                     void SetSourceTerm(const std::string& _sourceTerm);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool SourceTermHasBeenSet() const;
 
                     /**
-                     * 获取Target language terminology. Maximum 1000 characters.
-                     * @return TargetTerm Target language terminology. Maximum 1000 characters.
+                     * 获取Terminology of the target language. Maximum length: 1000 characters.
+                     * @return TargetTerm Terminology of the target language. Maximum length: 1000 characters.
                      * 
                      */
                     std::string GetTargetTerm() const;
 
                     /**
-                     * 设置Target language terminology. Maximum 1000 characters.
-                     * @param _targetTerm Target language terminology. Maximum 1000 characters.
+                     * 设置Terminology of the target language. Maximum length: 1000 characters.
+                     * @param _targetTerm Terminology of the target language. Maximum length: 1000 characters.
                      * 
                      */
                     void SetTargetTerm(const std::string& _targetTerm);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Source language terminology. Maximum 1000 characters.
+                     * Terminology of the source language. Maximum length: 1000 characters.
                      */
                     std::string m_sourceTerm;
                     bool m_sourceTermHasBeenSet;
 
                     /**
-                     * Target language terminology. Maximum 1000 characters.
+                     * Terminology of the target language. Maximum length: 1000 characters.
                      */
                     std::string m_targetTerm;
                     bool m_targetTermHasBeenSet;

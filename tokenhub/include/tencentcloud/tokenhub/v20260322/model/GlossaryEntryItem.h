@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Terminology entry detail
+                * Terminology entry details
                 */
                 class GlossaryEntryItem : public AbstractModel
                 {
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool EntryIdHasBeenSet() const;
 
                     /**
-                     * 获取Source language terminology.
-                     * @return SourceTerm Source language terminology.
+                     * 获取Terminology in the source language.
+                     * @return SourceTerm Terminology in the source language.
                      * 
                      */
                     std::string GetSourceTerm() const;
 
                     /**
-                     * 设置Source language terminology.
-                     * @param _sourceTerm Source language terminology.
+                     * 设置Terminology in the source language.
+                     * @param _sourceTerm Terminology in the source language.
                      * 
                      */
                     void SetSourceTerm(const std::string& _sourceTerm);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool SourceTermHasBeenSet() const;
 
                     /**
-                     * 获取Target language terminology.
-                     * @return TargetTerm Target language terminology.
+                     * 获取Terminology in the target language.
+                     * @return TargetTerm Terminology in the target language.
                      * 
                      */
                     std::string GetTargetTerm() const;
 
                     /**
-                     * 设置Target language terminology.
-                     * @param _targetTerm Target language terminology.
+                     * 设置Terminology in the target language.
+                     * @param _targetTerm Terminology in the target language.
                      * 
                      */
                     void SetTargetTerm(const std::string& _targetTerm);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool TargetTermHasBeenSet() const;
 
                     /**
-                     * 获取Last update time. Unix timestamp (ms).
-                     * @return UpdatedAt Last update time. Unix timestamp (ms).
+                     * 获取Update time. Unix timestamp (ms).
+                     * @return UpdatedAt Update time. Unix timestamp (ms).
                      * 
                      */
                     int64_t GetUpdatedAt() const;
 
                     /**
-                     * 设置Last update time. Unix timestamp (ms).
-                     * @param _updatedAt Last update time. Unix timestamp (ms).
+                     * 设置Update time. Unix timestamp (ms).
+                     * @param _updatedAt Update time. Unix timestamp (ms).
                      * 
                      */
                     void SetUpdatedAt(const int64_t& _updatedAt);
@@ -139,19 +139,19 @@ namespace TencentCloud
                     bool m_entryIdHasBeenSet;
 
                     /**
-                     * Source language terminology.
+                     * Terminology in the source language.
                      */
                     std::string m_sourceTerm;
                     bool m_sourceTermHasBeenSet;
 
                     /**
-                     * Target language terminology.
+                     * Terminology in the target language.
                      */
                     std::string m_targetTerm;
                     bool m_targetTermHasBeenSet;
 
                     /**
-                     * Last update time. Unix timestamp (ms).
+                     * Update time. Unix timestamp (ms).
                      */
                     int64_t m_updatedAt;
                     bool m_updatedAtHasBeenSet;

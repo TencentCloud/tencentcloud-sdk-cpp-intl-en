@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * The configuration information of real-time log delivery to an AWS S3 compatible bucket
+                * Configuration information for shipping real-time logs to an AWS S3-compatible bucket.
                 */
                 class S3 : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取The URL without bucket name or path, for example: `https://storage.googleapis.com`, `https://s3.ap-northeast-2.amazonaws.com`, and `https://cos.ap-nanjing.myqcloud.com`.
-                     * @return Endpoint The URL without bucket name or path, for example: `https://storage.googleapis.com`, `https://s3.ap-northeast-2.amazonaws.com`, and `https://cos.ap-nanjing.myqcloud.com`.
+                     * 获取URL that does not include the bucket name or path, for example: `https://storage.googleapis.com`, `https://s3.ap-northeast-2.amazonaws.com`, `https://cos.ap-nanjing.myqcloud.com`.
+                     * @return Endpoint URL that does not include the bucket name or path, for example: `https://storage.googleapis.com`, `https://s3.ap-northeast-2.amazonaws.com`, `https://cos.ap-nanjing.myqcloud.com`.
                      * 
                      */
                     std::string GetEndpoint() const;
 
                     /**
-                     * 设置The URL without bucket name or path, for example: `https://storage.googleapis.com`, `https://s3.ap-northeast-2.amazonaws.com`, and `https://cos.ap-nanjing.myqcloud.com`.
-                     * @param _endpoint The URL without bucket name or path, for example: `https://storage.googleapis.com`, `https://s3.ap-northeast-2.amazonaws.com`, and `https://cos.ap-nanjing.myqcloud.com`.
+                     * 设置URL that does not include the bucket name or path, for example: `https://storage.googleapis.com`, `https://s3.ap-northeast-2.amazonaws.com`, `https://cos.ap-nanjing.myqcloud.com`.
+                     * @param _endpoint URL that does not include the bucket name or path, for example: `https://storage.googleapis.com`, `https://s3.ap-northeast-2.amazonaws.com`, `https://cos.ap-nanjing.myqcloud.com`.
                      * 
                      */
                     void SetEndpoint(const std::string& _endpoint);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool EndpointHasBeenSet() const;
 
                     /**
-                     * 获取The region where the bucket is located, for example: `ap-northeast-2`.
-                     * @return Region The region where the bucket is located, for example: `ap-northeast-2`.
+                     * 获取Region where the bucket resides, for example: `ap-northeast-2`.
+                     * @return Region Region where the bucket resides, for example: `ap-northeast-2`.
                      * 
                      */
                     std::string GetRegion() const;
 
                     /**
-                     * 设置The region where the bucket is located, for example: `ap-northeast-2`.
-                     * @param _region The region where the bucket is located, for example: `ap-northeast-2`.
+                     * 设置Region where the bucket resides, for example: `ap-northeast-2`.
+                     * @param _region Region where the bucket resides, for example: `ap-northeast-2`.
                      * 
                      */
                     void SetRegion(const std::string& _region);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool RegionHasBeenSet() const;
 
                     /**
-                     * 获取The bucket name and log storage directory, for example: `your_bucket_name/EO-logs/`. If the directory does not exist in the bucket, it will be created automatically.
-                     * @return Bucket The bucket name and log storage directory, for example: `your_bucket_name/EO-logs/`. If the directory does not exist in the bucket, it will be created automatically.
+                     * 获取Bucket name and log storage directory, for example: `your_bucket_name/EO-logs/`. If the directory does not exist in the bucket, it will be created automatically.
+                     * @return Bucket Bucket name and log storage directory, for example: `your_bucket_name/EO-logs/`. If the directory does not exist in the bucket, it will be created automatically.
                      * 
                      */
                     std::string GetBucket() const;
 
                     /**
-                     * 设置The bucket name and log storage directory, for example: `your_bucket_name/EO-logs/`. If the directory does not exist in the bucket, it will be created automatically.
-                     * @param _bucket The bucket name and log storage directory, for example: `your_bucket_name/EO-logs/`. If the directory does not exist in the bucket, it will be created automatically.
+                     * 设置Bucket name and log storage directory, for example: `your_bucket_name/EO-logs/`. If the directory does not exist in the bucket, it will be created automatically.
+                     * @param _bucket Bucket name and log storage directory, for example: `your_bucket_name/EO-logs/`. If the directory does not exist in the bucket, it will be created automatically.
                      * 
                      */
                     void SetBucket(const std::string& _bucket);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool BucketHasBeenSet() const;
 
                     /**
-                     * 获取The Access Key ID used to access the bucket.
-                     * @return AccessId The Access Key ID used to access the bucket.
+                     * 获取Access Key ID used to access the bucket.
+                     * @return AccessId Access Key ID used to access the bucket.
                      * 
                      */
                     std::string GetAccessId() const;
 
                     /**
-                     * 设置The Access Key ID used to access the bucket.
-                     * @param _accessId The Access Key ID used to access the bucket.
+                     * 设置Access Key ID used to access the bucket.
+                     * @param _accessId Access Key ID used to access the bucket.
                      * 
                      */
                     void SetAccessId(const std::string& _accessId);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool AccessIdHasBeenSet() const;
 
                     /**
-                     * 获取The secret key used to access the bucket.
-                     * @return AccessKey The secret key used to access the bucket.
+                     * 获取secret key used to access the bucket.
+                     * @return AccessKey secret key used to access the bucket.
                      * 
                      */
                     std::string GetAccessKey() const;
 
                     /**
-                     * 设置The secret key used to access the bucket.
-                     * @param _accessKey The secret key used to access the bucket.
+                     * 设置secret key used to access the bucket.
+                     * @param _accessKey secret key used to access the bucket.
                      * 
                      */
                     void SetAccessKey(const std::string& _accessKey);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool AccessKeyHasBeenSet() const;
 
                     /**
-                     * 获取The data compress type. Valid values:<li>gzip: gzip compression.</li>If this field is not filled in, compression is disabled.
-                     * @return CompressType The data compress type. Valid values:<li>gzip: gzip compression.</li>If this field is not filled in, compression is disabled.
+                     * 获取Data compression type. Valid values: <li> gzip: gzip compression.</li>If this parameter is not specified, compression is not enabled.
+                     * @return CompressType Data compression type. Valid values: <li> gzip: gzip compression.</li>If this parameter is not specified, compression is not enabled.
                      * 
                      */
                     std::string GetCompressType() const;
 
                     /**
-                     * 设置The data compress type. Valid values:<li>gzip: gzip compression.</li>If this field is not filled in, compression is disabled.
-                     * @param _compressType The data compress type. Valid values:<li>gzip: gzip compression.</li>If this field is not filled in, compression is disabled.
+                     * 设置Data compression type. Valid values: <li> gzip: gzip compression.</li>If this parameter is not specified, compression is not enabled.
+                     * @param _compressType Data compression type. Valid values: <li> gzip: gzip compression.</li>If this parameter is not specified, compression is not enabled.
                      * 
                      */
                     void SetCompressType(const std::string& _compressType);
@@ -175,37 +175,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * The URL without bucket name or path, for example: `https://storage.googleapis.com`, `https://s3.ap-northeast-2.amazonaws.com`, and `https://cos.ap-nanjing.myqcloud.com`.
+                     * URL that does not include the bucket name or path, for example: `https://storage.googleapis.com`, `https://s3.ap-northeast-2.amazonaws.com`, `https://cos.ap-nanjing.myqcloud.com`.
                      */
                     std::string m_endpoint;
                     bool m_endpointHasBeenSet;
 
                     /**
-                     * The region where the bucket is located, for example: `ap-northeast-2`.
+                     * Region where the bucket resides, for example: `ap-northeast-2`.
                      */
                     std::string m_region;
                     bool m_regionHasBeenSet;
 
                     /**
-                     * The bucket name and log storage directory, for example: `your_bucket_name/EO-logs/`. If the directory does not exist in the bucket, it will be created automatically.
+                     * Bucket name and log storage directory, for example: `your_bucket_name/EO-logs/`. If the directory does not exist in the bucket, it will be created automatically.
                      */
                     std::string m_bucket;
                     bool m_bucketHasBeenSet;
 
                     /**
-                     * The Access Key ID used to access the bucket.
+                     * Access Key ID used to access the bucket.
                      */
                     std::string m_accessId;
                     bool m_accessIdHasBeenSet;
 
                     /**
-                     * The secret key used to access the bucket.
+                     * secret key used to access the bucket.
                      */
                     std::string m_accessKey;
                     bool m_accessKeyHasBeenSet;
 
                     /**
-                     * The data compress type. Valid values:<li>gzip: gzip compression.</li>If this field is not filled in, compression is disabled.
+                     * Data compression type. Valid values: <li> gzip: gzip compression.</li>If this parameter is not specified, compression is not enabled.
                      */
                     std::string m_compressType;
                     bool m_compressTypeHasBeenSet;

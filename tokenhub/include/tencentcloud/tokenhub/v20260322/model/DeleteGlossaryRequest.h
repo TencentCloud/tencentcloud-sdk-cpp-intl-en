@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Termbase ID. Obtain through the API DescribeGlossaries.
-                     * @return GlossaryId Termbase ID. Obtain through the API DescribeGlossaries.
+                     * 获取Termbase ID. You can obtain it through the DescribeGlossaries API.
+                     * @return GlossaryId Termbase ID. You can obtain it through the DescribeGlossaries API.
                      * 
                      */
                     std::string GetGlossaryId() const;
 
                     /**
-                     * 设置Termbase ID. Obtain through the API DescribeGlossaries.
-                     * @param _glossaryId Termbase ID. Obtain through the API DescribeGlossaries.
+                     * 设置Termbase ID. You can obtain it through the DescribeGlossaries API.
+                     * @param _glossaryId Termbase ID. You can obtain it through the DescribeGlossaries API.
                      * 
                      */
                     void SetGlossaryId(const std::string& _glossaryId);
@@ -66,7 +66,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Termbase ID. Obtain through the API DescribeGlossaries.
+                     * Termbase ID. You can obtain it through the DescribeGlossaries API.
                      */
                     std::string m_glossaryId;
                     bool m_glossaryIdHasBeenSet;

@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Custom log field in a real-time log delivery task. You can define a custom field name and configure a value expression for it. For details, see [Custom Log Field Expressions](https://www.tencentcloud.com/document/product/1145/61302).
+                * Custom log fields in a real-time log shipping task. Fields support custom naming and value expression configuration. For details, see [Custom log field expressions]().
                 */
                 class CustomExpressionField : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Custom log field name. Enter 1-100 characters. Allowed characters are letters, digits, and _. It must start with a letter. This name must be unique.</p>
-                     * @return Name <p>Custom log field name. Enter 1-100 characters. Allowed characters are letters, digits, and _. It must start with a letter. This name must be unique.</p>
+                     * 获取<p>Custom log field name. It can contain 1 to 100 characters, including letters, digits, and underscores (_), and must start with a letter. The name must be unique.</p>
+                     * @return Name <p>Custom log field name. It can contain 1 to 100 characters, including letters, digits, and underscores (_), and must start with a letter. The name must be unique.</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置<p>Custom log field name. Enter 1-100 characters. Allowed characters are letters, digits, and _. It must start with a letter. This name must be unique.</p>
-                     * @param _name <p>Custom log field name. Enter 1-100 characters. Allowed characters are letters, digits, and _. It must start with a letter. This name must be unique.</p>
+                     * 设置<p>Custom log field name. It can contain 1 to 100 characters, including letters, digits, and underscores (_), and must start with a letter. The name must be unique.</p>
+                     * @param _name <p>Custom log field name. It can contain 1 to 100 characters, including letters, digits, and underscores (_), and must start with a letter. The name must be unique.</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取<p>The value expression of a custom log field. The maximum length of the expression is 4KB. For syntax details, see <a href="https://www.tencentcloud.com/document/product/1145/61302">Custom Log Field Expression</a>.</p>
-                     * @return Expression <p>The value expression of a custom log field. The maximum length of the expression is 4KB. For syntax details, see <a href="https://www.tencentcloud.com/document/product/1145/61302">Custom Log Field Expression</a>.</p>
+                     * 获取<p>Value expression of the custom log field. The expression can contain up to 4 KB of characters. For syntax details, see <a href="">Custom log field expressions</a>.</p>
+                     * @return Expression <p>Value expression of the custom log field. The expression can contain up to 4 KB of characters. For syntax details, see <a href="">Custom log field expressions</a>.</p>
                      * 
                      */
                     std::string GetExpression() const;
 
                     /**
-                     * 设置<p>The value expression of a custom log field. The maximum length of the expression is 4KB. For syntax details, see <a href="https://www.tencentcloud.com/document/product/1145/61302">Custom Log Field Expression</a>.</p>
-                     * @param _expression <p>The value expression of a custom log field. The maximum length of the expression is 4KB. For syntax details, see <a href="https://www.tencentcloud.com/document/product/1145/61302">Custom Log Field Expression</a>.</p>
+                     * 设置<p>Value expression of the custom log field. The expression can contain up to 4 KB of characters. For syntax details, see <a href="">Custom log field expressions</a>.</p>
+                     * @param _expression <p>Value expression of the custom log field. The expression can contain up to 4 KB of characters. For syntax details, see <a href="">Custom log field expressions</a>.</p>
                      * 
                      */
                     void SetExpression(const std::string& _expression);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ExpressionHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether to deliver this field. If left blank, it means not to deliver this field.</p>
-                     * @return Enabled <p>Whether to deliver this field. If left blank, it means not to deliver this field.</p>
+                     * 获取<p>Whether to ship this field. If this parameter is not specified, the field is not shipped.</p>
+                     * @return Enabled <p>Whether to ship this field. If this parameter is not specified, the field is not shipped.</p>
                      * 
                      */
                     bool GetEnabled() const;
 
                     /**
-                     * 设置<p>Whether to deliver this field. If left blank, it means not to deliver this field.</p>
-                     * @param _enabled <p>Whether to deliver this field. If left blank, it means not to deliver this field.</p>
+                     * 设置<p>Whether to ship this field. If this parameter is not specified, the field is not shipped.</p>
+                     * @param _enabled <p>Whether to ship this field. If this parameter is not specified, the field is not shipped.</p>
                      * 
                      */
                     void SetEnabled(const bool& _enabled);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Custom log field name. Enter 1-100 characters. Allowed characters are letters, digits, and _. It must start with a letter. This name must be unique.</p>
+                     * <p>Custom log field name. It can contain 1 to 100 characters, including letters, digits, and underscores (_), and must start with a letter. The name must be unique.</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * <p>The value expression of a custom log field. The maximum length of the expression is 4KB. For syntax details, see <a href="https://www.tencentcloud.com/document/product/1145/61302">Custom Log Field Expression</a>.</p>
+                     * <p>Value expression of the custom log field. The expression can contain up to 4 KB of characters. For syntax details, see <a href="">Custom log field expressions</a>.</p>
                      */
                     std::string m_expression;
                     bool m_expressionHasBeenSet;
 
                     /**
-                     * <p>Whether to deliver this field. If left blank, it means not to deliver this field.</p>
+                     * <p>Whether to ship this field. If this parameter is not specified, the field is not shipped.</p>
                      */
                     bool m_enabled;
                     bool m_enabledHasBeenSet;

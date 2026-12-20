@@ -47,23 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Dedicated limit. Units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
-                     * @return ExclusiveQuota Dedicated limit. Units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
+                     * 获取<p>Exclusive limit. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
+                     * @return ExclusiveQuota <p>Exclusive limit. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
                      * 
                      */
                     std::string GetExclusiveQuota() const;
 
                     /**
-                     * 设置Dedicated limit. Units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
-                     * @param _exclusiveQuota Dedicated limit. Units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
+                     * 设置<p>Exclusive limit. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
+                     * @param _exclusiveQuota <p>Exclusive limit. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
                      * 
                      */
                     void SetExclusiveQuota(const std::string& _exclusiveQuota);
@@ -76,23 +68,15 @@ namespace TencentCloud
                     bool ExclusiveQuotaHasBeenSet() const;
 
                     /**
-                     * 获取Used amount of the dedicated limit. The measurement units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
-                     * @return ExclusiveUsed Used amount of the dedicated limit. The measurement units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
+                     * 获取<p>Used amount of the dedicated limit. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
+                     * @return ExclusiveUsed <p>Used amount of the dedicated limit. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
                      * 
                      */
                     std::string GetExclusiveUsed() const;
 
                     /**
-                     * 设置Used amount of the dedicated limit. The measurement units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
-                     * @param _exclusiveUsed Used amount of the dedicated limit. The measurement units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
+                     * 设置<p>Used amount of the dedicated limit. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
+                     * @param _exclusiveUsed <p>Used amount of the dedicated limit. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
                      * 
                      */
                     void SetExclusiveUsed(const std::string& _exclusiveUsed);
@@ -105,23 +89,15 @@ namespace TencentCloud
                     bool ExclusiveUsedHasBeenSet() const;
 
                     /**
-                     * 获取Remaining exclusive quota. Units are as follows:
--Package type: professional. Measurement unit: point.
--Package type: lite package. Measurement unit: token.
-                     * @return ExclusiveRemain Remaining exclusive quota. Units are as follows:
--Package type: professional. Measurement unit: point.
--Package type: lite package. Measurement unit: token.
+                     * 获取<p>Remaining exclusive quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
+                     * @return ExclusiveRemain <p>Remaining exclusive quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
                      * 
                      */
                     std::string GetExclusiveRemain() const;
 
                     /**
-                     * 设置Remaining exclusive quota. Units are as follows:
--Package type: professional. Measurement unit: point.
--Package type: lite package. Measurement unit: token.
-                     * @param _exclusiveRemain Remaining exclusive quota. Units are as follows:
--Package type: professional. Measurement unit: point.
--Package type: lite package. Measurement unit: token.
+                     * 设置<p>Remaining exclusive quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
+                     * @param _exclusiveRemain <p>Remaining exclusive quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
                      * 
                      */
                     void SetExclusiveRemain(const std::string& _exclusiveRemain);
@@ -134,23 +110,15 @@ namespace TencentCloud
                     bool ExclusiveRemainHasBeenSet() const;
 
                     /**
-                     * 获取Shared credit limit. -1 means unlimited. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
-                     * @return SharedQuota Shared credit limit. -1 means unlimited. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
+                     * 获取<p>Shared quota limit. -1 means unlimited. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
+                     * @return SharedQuota <p>Shared quota limit. -1 means unlimited. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
                      * 
                      */
                     std::string GetSharedQuota() const;
 
                     /**
-                     * 设置Shared credit limit. -1 means unlimited. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
-                     * @param _sharedQuota Shared credit limit. -1 means unlimited. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
+                     * 设置<p>Shared quota limit. -1 means unlimited. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
+                     * @param _sharedQuota <p>Shared quota limit. -1 means unlimited. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
                      * 
                      */
                     void SetSharedQuota(const std::string& _sharedQuota);
@@ -163,23 +131,15 @@ namespace TencentCloud
                     bool SharedQuotaHasBeenSet() const;
 
                     /**
-                     * 获取Used amount of the shared quota. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
-                     * @return SharedUsed Used amount of the shared quota. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
+                     * 获取<p>Used amount of the shared quota. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
+                     * @return SharedUsed <p>Used amount of the shared quota. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
                      * 
                      */
                     std::string GetSharedUsed() const;
 
                     /**
-                     * 设置Used amount of the shared quota. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
-                     * @param _sharedUsed Used amount of the shared quota. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
+                     * 设置<p>Used amount of the shared quota. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
+                     * @param _sharedUsed <p>Used amount of the shared quota. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
                      * 
                      */
                     void SetSharedUsed(const std::string& _sharedUsed);
@@ -192,23 +152,15 @@ namespace TencentCloud
                     bool SharedUsedHasBeenSet() const;
 
                     /**
-                     * 获取Remaining shared quota. Units are described as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
-                     * @return SharedRemain Remaining shared quota. Units are described as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
+                     * 获取<p>Remaining shared quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
+                     * @return SharedRemain <p>Remaining shared quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
                      * 
                      */
                     std::string GetSharedRemain() const;
 
                     /**
-                     * 设置Remaining shared quota. Units are described as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
-                     * @param _sharedRemain Remaining shared quota. Units are described as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
+                     * 设置<p>Remaining shared quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
+                     * @param _sharedRemain <p>Remaining shared quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
                      * 
                      */
                     void SetSharedRemain(const std::string& _sharedRemain);
@@ -221,15 +173,36 @@ namespace TencentCloud
                     bool SharedRemainHasBeenSet() const;
 
                     /**
-                     * 获取API Key package status. Valid values: 0 (normal), 1 (exhausted).
-                     * @return Status API Key package status. Valid values: 0 (normal), 1 (exhausted).
+                     * 获取<p>Total used capacity in the current cycle: exclusive_used + shared_used + overflow_used</p>
+                     * @return TotalUsed <p>Total used capacity in the current cycle: exclusive_used + shared_used + overflow_used</p>
+                     * 
+                     */
+                    std::string GetTotalUsed() const;
+
+                    /**
+                     * 设置<p>Total used capacity in the current cycle: exclusive_used + shared_used + overflow_used</p>
+                     * @param _totalUsed <p>Total used capacity in the current cycle: exclusive_used + shared_used + overflow_used</p>
+                     * 
+                     */
+                    void SetTotalUsed(const std::string& _totalUsed);
+
+                    /**
+                     * 判断参数 TotalUsed 是否已赋值
+                     * @return TotalUsed 是否已赋值
+                     * 
+                     */
+                    bool TotalUsedHasBeenSet() const;
+
+                    /**
+                     * 获取<p>API Key quota package status. Value: 0 (normal), 1 (exhausted).</p>
+                     * @return Status <p>API Key quota package status. Value: 0 (normal), 1 (exhausted).</p>
                      * 
                      */
                     int64_t GetStatus() const;
 
                     /**
-                     * 设置API Key package status. Valid values: 0 (normal), 1 (exhausted).
-                     * @param _status API Key package status. Valid values: 0 (normal), 1 (exhausted).
+                     * 设置<p>API Key quota package status. Value: 0 (normal), 1 (exhausted).</p>
+                     * @param _status <p>API Key quota package status. Value: 0 (normal), 1 (exhausted).</p>
                      * 
                      */
                     void SetStatus(const int64_t& _status);
@@ -244,55 +217,49 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Dedicated limit. Units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
+                     * <p>Exclusive limit. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
                      */
                     std::string m_exclusiveQuota;
                     bool m_exclusiveQuotaHasBeenSet;
 
                     /**
-                     * Used amount of the dedicated limit. The measurement units are as follows:
--Package type: professional. Measurement unit: point.
-- Package type is lite package, and the measurement unit is token.
+                     * <p>Used amount of the dedicated limit. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
                      */
                     std::string m_exclusiveUsed;
                     bool m_exclusiveUsedHasBeenSet;
 
                     /**
-                     * Remaining exclusive quota. Units are as follows:
--Package type: professional. Measurement unit: point.
--Package type: lite package. Measurement unit: token.
+                     * <p>Remaining exclusive quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
                      */
                     std::string m_exclusiveRemain;
                     bool m_exclusiveRemainHasBeenSet;
 
                     /**
-                     * Shared credit limit. -1 means unlimited. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
+                     * <p>Shared quota limit. -1 means unlimited. Measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is enterprise-auto, the measurement unit is token.</li></ul>
                      */
                     std::string m_sharedQuota;
                     bool m_sharedQuotaHasBeenSet;
 
                     /**
-                     * Used amount of the shared quota. Measurement units are as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
+                     * <p>Used amount of the shared quota. The measurement units are as follows:</p><ul><li>If the package type is professional, the measurement unit is point;</li><li>If the package type is lite, the measurement unit is token.</li></ul>
                      */
                     std::string m_sharedUsed;
                     bool m_sharedUsedHasBeenSet;
 
                     /**
-                     * Remaining shared quota. Units are described as follows:
--Package type is professional package, measurement unit value is point;
--Package type: lite package. Measurement unit: token.
+                     * <p>Remaining shared quota. Units are as follows:</p><ul><li>For the Professional package type, the unit is points;</li><li>For the Light package type, the unit is tokens.</li></ul>
                      */
                     std::string m_sharedRemain;
                     bool m_sharedRemainHasBeenSet;
 
                     /**
-                     * API Key package status. Valid values: 0 (normal), 1 (exhausted).
+                     * <p>Total used capacity in the current cycle: exclusive_used + shared_used + overflow_used</p>
+                     */
+                    std::string m_totalUsed;
+                    bool m_totalUsedHasBeenSet;
+
+                    /**
+                     * <p>API Key quota package status. Value: 0 (normal), 1 (exhausted).</p>
                      */
                     int64_t m_status;
                     bool m_statusHasBeenSet;

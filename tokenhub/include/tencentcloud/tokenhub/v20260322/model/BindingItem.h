@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Bind Resource
+                * Bind a resource item
                 */
                 class BindingItem : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Resource ID (model ID or service ID).
-                     * @return ResourceId Resource ID (model ID or service ID).
+                     * 获取<p>Resource ID (model ID or service ID).</p>
+                     * @return ResourceId <p>Resource ID (model ID or service ID).</p>
                      * 
                      */
                     std::string GetResourceId() const;
 
                     /**
-                     * 设置Resource ID (model ID or service ID).
-                     * @param _resourceId Resource ID (model ID or service ID).
+                     * 设置<p>Resource ID (model ID or service ID).</p>
+                     * @param _resourceId <p>Resource ID (model ID or service ID).</p>
                      * 
                      */
                     void SetResourceId(const std::string& _resourceId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool ResourceIdHasBeenSet() const;
 
                     /**
-                     * 获取Resource type. Value: endpoint (service), model (model).
-                     * @return ResourceType Resource type. Value: endpoint (service), model (model).
+                     * 获取<p>Resource type. Value: endpoint (inference service), model. It is recommended to bind endpoint. Binding model is about to go offline. API keys already bound to model are still usable, but the console will not show the model bound list.</p><p>Enumeration values:</p><ul><li>endpoint: bind to endpoint (default inference service or custom inference service)</li></ul>
+                     * @return ResourceType <p>Resource type. Value: endpoint (inference service), model. It is recommended to bind endpoint. Binding model is about to go offline. API keys already bound to model are still usable, but the console will not show the model bound list.</p><p>Enumeration values:</p><ul><li>endpoint: bind to endpoint (default inference service or custom inference service)</li></ul>
                      * 
                      */
                     std::string GetResourceType() const;
 
                     /**
-                     * 设置Resource type. Value: endpoint (service), model (model).
-                     * @param _resourceType Resource type. Value: endpoint (service), model (model).
+                     * 设置<p>Resource type. Value: endpoint (inference service), model. It is recommended to bind endpoint. Binding model is about to go offline. API keys already bound to model are still usable, but the console will not show the model bound list.</p><p>Enumeration values:</p><ul><li>endpoint: bind to endpoint (default inference service or custom inference service)</li></ul>
+                     * @param _resourceType <p>Resource type. Value: endpoint (inference service), model. It is recommended to bind endpoint. Binding model is about to go offline. API keys already bound to model are still usable, but the console will not show the model bound list.</p><p>Enumeration values:</p><ul><li>endpoint: bind to endpoint (default inference service or custom inference service)</li></ul>
                      * 
                      */
                     void SetResourceType(const std::string& _resourceType);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ResourceTypeHasBeenSet() const;
 
                     /**
-                     * 获取Resource status
-                     * @return Status Resource status
+                     * 获取<p>Resource status</p>
+                     * @return Status <p>Resource status</p>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置Resource status
-                     * @param _status Resource status
+                     * 设置<p>Resource status</p>
+                     * @param _status <p>Resource status</p>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Resource ID (model ID or service ID).
+                     * <p>Resource ID (model ID or service ID).</p>
                      */
                     std::string m_resourceId;
                     bool m_resourceIdHasBeenSet;
 
                     /**
-                     * Resource type. Value: endpoint (service), model (model).
+                     * <p>Resource type. Value: endpoint (inference service), model. It is recommended to bind endpoint. Binding model is about to go offline. API keys already bound to model are still usable, but the console will not show the model bound list.</p><p>Enumeration values:</p><ul><li>endpoint: bind to endpoint (default inference service or custom inference service)</li></ul>
                      */
                     std::string m_resourceType;
                     bool m_resourceTypeHasBeenSet;
 
                     /**
-                     * Resource status
+                     * <p>Resource status</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;

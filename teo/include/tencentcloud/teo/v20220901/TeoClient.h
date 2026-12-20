@@ -85,6 +85,8 @@
 #include <tencentcloud/teo/v20220901/model/CreateLoadBalancerResponse.h>
 #include <tencentcloud/teo/v20220901/model/CreateLogAnalysisDownloadTaskRequest.h>
 #include <tencentcloud/teo/v20220901/model/CreateLogAnalysisDownloadTaskResponse.h>
+#include <tencentcloud/teo/v20220901/model/CreateLogStoreRequest.h>
+#include <tencentcloud/teo/v20220901/model/CreateLogStoreResponse.h>
 #include <tencentcloud/teo/v20220901/model/CreateMultiPathGatewayRequest.h>
 #include <tencentcloud/teo/v20220901/model/CreateMultiPathGatewayResponse.h>
 #include <tencentcloud/teo/v20220901/model/CreateMultiPathGatewayLineRequest.h>
@@ -157,6 +159,8 @@
 #include <tencentcloud/teo/v20220901/model/DeleteL7AccRulesResponse.h>
 #include <tencentcloud/teo/v20220901/model/DeleteLoadBalancerRequest.h>
 #include <tencentcloud/teo/v20220901/model/DeleteLoadBalancerResponse.h>
+#include <tencentcloud/teo/v20220901/model/DeleteLogStoreRequest.h>
+#include <tencentcloud/teo/v20220901/model/DeleteLogStoreResponse.h>
 #include <tencentcloud/teo/v20220901/model/DeleteMultiPathGatewayRequest.h>
 #include <tencentcloud/teo/v20220901/model/DeleteMultiPathGatewayResponse.h>
 #include <tencentcloud/teo/v20220901/model/DeleteMultiPathGatewayLineRequest.h>
@@ -283,6 +287,8 @@
 #include <tencentcloud/teo/v20220901/model/DescribeLogAnalysisDownloadTasksResponse.h>
 #include <tencentcloud/teo/v20220901/model/DescribeLogAnalysisStatisticsRequest.h>
 #include <tencentcloud/teo/v20220901/model/DescribeLogAnalysisStatisticsResponse.h>
+#include <tencentcloud/teo/v20220901/model/DescribeLogStoresRequest.h>
+#include <tencentcloud/teo/v20220901/model/DescribeLogStoresResponse.h>
 #include <tencentcloud/teo/v20220901/model/DescribeMultiPathGatewayRequest.h>
 #include <tencentcloud/teo/v20220901/model/DescribeMultiPathGatewayResponse.h>
 #include <tencentcloud/teo/v20220901/model/DescribeMultiPathGatewayLineRequest.h>
@@ -457,6 +463,8 @@
 #include <tencentcloud/teo/v20220901/model/ModifyL7AccSettingResponse.h>
 #include <tencentcloud/teo/v20220901/model/ModifyLoadBalancerRequest.h>
 #include <tencentcloud/teo/v20220901/model/ModifyLoadBalancerResponse.h>
+#include <tencentcloud/teo/v20220901/model/ModifyLogStoreRequest.h>
+#include <tencentcloud/teo/v20220901/model/ModifyLogStoreResponse.h>
 #include <tencentcloud/teo/v20220901/model/ModifyMultiPathGatewayRequest.h>
 #include <tencentcloud/teo/v20220901/model/ModifyMultiPathGatewayResponse.h>
 #include <tencentcloud/teo/v20220901/model/ModifyMultiPathGatewayLineRequest.h>
@@ -622,6 +630,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateLogAnalysisDownloadTaskResponse> CreateLogAnalysisDownloadTaskOutcome;
                 typedef std::future<CreateLogAnalysisDownloadTaskOutcome> CreateLogAnalysisDownloadTaskOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::CreateLogAnalysisDownloadTaskRequest&, CreateLogAnalysisDownloadTaskOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLogAnalysisDownloadTaskAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLogStoreResponse> CreateLogStoreOutcome;
+                typedef std::future<CreateLogStoreOutcome> CreateLogStoreOutcomeCallable;
+                typedef std::function<void(const TeoClient*, const Model::CreateLogStoreRequest&, CreateLogStoreOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLogStoreAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateMultiPathGatewayResponse> CreateMultiPathGatewayOutcome;
                 typedef std::future<CreateMultiPathGatewayOutcome> CreateMultiPathGatewayOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::CreateMultiPathGatewayRequest&, CreateMultiPathGatewayOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateMultiPathGatewayAsyncHandler;
@@ -730,6 +741,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteLoadBalancerResponse> DeleteLoadBalancerOutcome;
                 typedef std::future<DeleteLoadBalancerOutcome> DeleteLoadBalancerOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::DeleteLoadBalancerRequest&, DeleteLoadBalancerOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteLoadBalancerAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteLogStoreResponse> DeleteLogStoreOutcome;
+                typedef std::future<DeleteLogStoreOutcome> DeleteLogStoreOutcomeCallable;
+                typedef std::function<void(const TeoClient*, const Model::DeleteLogStoreRequest&, DeleteLogStoreOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteLogStoreAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteMultiPathGatewayResponse> DeleteMultiPathGatewayOutcome;
                 typedef std::future<DeleteMultiPathGatewayOutcome> DeleteMultiPathGatewayOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::DeleteMultiPathGatewayRequest&, DeleteMultiPathGatewayOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteMultiPathGatewayAsyncHandler;
@@ -919,6 +933,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeLogAnalysisStatisticsResponse> DescribeLogAnalysisStatisticsOutcome;
                 typedef std::future<DescribeLogAnalysisStatisticsOutcome> DescribeLogAnalysisStatisticsOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::DescribeLogAnalysisStatisticsRequest&, DescribeLogAnalysisStatisticsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisStatisticsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLogStoresResponse> DescribeLogStoresOutcome;
+                typedef std::future<DescribeLogStoresOutcome> DescribeLogStoresOutcomeCallable;
+                typedef std::function<void(const TeoClient*, const Model::DescribeLogStoresRequest&, DescribeLogStoresOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogStoresAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeMultiPathGatewayResponse> DescribeMultiPathGatewayOutcome;
                 typedef std::future<DescribeMultiPathGatewayOutcome> DescribeMultiPathGatewayOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::DescribeMultiPathGatewayRequest&, DescribeMultiPathGatewayOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeMultiPathGatewayAsyncHandler;
@@ -1180,6 +1197,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyLoadBalancerResponse> ModifyLoadBalancerOutcome;
                 typedef std::future<ModifyLoadBalancerOutcome> ModifyLoadBalancerOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::ModifyLoadBalancerRequest&, ModifyLoadBalancerOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLoadBalancerAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyLogStoreResponse> ModifyLogStoreOutcome;
+                typedef std::future<ModifyLogStoreOutcome> ModifyLogStoreOutcomeCallable;
+                typedef std::function<void(const TeoClient*, const Model::ModifyLogStoreRequest&, ModifyLogStoreOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogStoreAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyMultiPathGatewayResponse> ModifyMultiPathGatewayOutcome;
                 typedef std::future<ModifyMultiPathGatewayOutcome> ModifyMultiPathGatewayOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::ModifyMultiPathGatewayRequest&, ModifyMultiPathGatewayOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyMultiPathGatewayAsyncHandler;
@@ -1576,6 +1596,16 @@ Note:
                 CreateLogAnalysisDownloadTaskOutcomeCallable CreateLogAnalysisDownloadTaskCallable(const Model::CreateLogAnalysisDownloadTaskRequest& request);
 
                 /**
+                 *This API is used to create an EdgeOne log store. When creating, you need to specify the site (`ZoneId`), data region (`Area`), log type (`LogType`), and log retention period (`RetentionDays`). If the creation succeeds, the log set ID (`LogStoreId`) is returned.
+Only one log store can be created under the same `ZoneId` and the same `LogType` + `Area` combination.
+                 * @param req CreateLogStoreRequest
+                 * @return CreateLogStoreOutcome
+                 */
+                CreateLogStoreOutcome CreateLogStore(const Model::CreateLogStoreRequest &request);
+                void CreateLogStoreAsync(const Model::CreateLogStoreRequest& request, const CreateLogStoreAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLogStoreOutcomeCallable CreateLogStoreCallable(const Model::CreateLogStoreRequest& request);
+
+                /**
                  *This API is used to create a multi-channel security acceleration gateway, including Cloud Gateway and Private Gateway. Use the DescribeMultiPathGateway interface to query the status. If the status is online, the creation succeeded.
                  * @param req CreateMultiPathGatewayRequest
                  * @return CreateMultiPathGatewayOutcome
@@ -1653,22 +1683,20 @@ For details on purging cache tasks, see [Purge Cache](https://www.tencentcloud.c
                 /**
                  *This API is used to create a real-time log delivery task.
 
-**Restrictions**
+**Limits**
 
-An entity (a Layer 7 domain name, a Layer 4 proxy instance, or an Edge Function instance) under the same combination of `LogType` and `Area` can only have one task created for each `TaskType`. The mutual exclusion rules for different `LogType` values are as follows:
+For the same entity (L7 domain name, layer-4 proxy instance, or edge function instance), only one task of each `TaskType` can be created under the same `LogType` + `Area` combination. The mutual exclusion rules for different `LogType` values are as follows:
 
-| LogType | Conflicting TaskType |
-|---|---|
-| Layer 4 proxy logs, Edge Function execution logs | Choose one of `custom_endpoint`, `s3`, and `aws_s3` |
+| LogType | Mutually exclusive TaskType |
+| --- | --- |
+| Layer-4 proxy logs, edge function runtime logs | Choose one of `custom_endpoint`, `s3`, and `aws_s3` |
 
-When `TaskType` is `log_analysis`:
+When `TaskType` is `log_analysis` or `edgeone_logstore`:
 
-<ul>
-<li>Only `LogType` = `l7-access-logs` or `web-attack` is supported.</li>
-<li>Under the same combination of `ZoneId` and `Area`, only one task can be created for each `LogType`.</li>
-</ul>
+- Only `LogType` of `l7-access-logs` or `web-attack` is supported.
+- Under the same `ZoneId` + `Area`, only one task can be created for each `LogType`, and `log_analysis` and `edgeone_logstore` are mutually exclusive.
 
-**Recommendation**: Before creating a task, call the [DescribeRealtimeLogDeliveryTasks](https://www.tencentcloud.com/document/product/1145/59503) API to query existing tasks and avoid duplicate additions.
+**Suggestion**: Before creating a task, call [DescribeRealtimeLogDeliveryTasks](https://www.tencentcloud.com/document/product/1552/104110?from_cn_redirect=1) to query existing tasks to avoid duplicate additions.
                  * @param req CreateRealtimeLogDeliveryTaskRequest
                  * @return CreateRealtimeLogDeliveryTaskOutcome
                  */
@@ -1923,6 +1951,17 @@ This feature is only supported in the enterprise plan and is currently in beta t
                 DeleteLoadBalancerOutcome DeleteLoadBalancer(const Model::DeleteLoadBalancerRequest &request);
                 void DeleteLoadBalancerAsync(const Model::DeleteLoadBalancerRequest& request, const DeleteLoadBalancerAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DeleteLoadBalancerOutcomeCallable DeleteLoadBalancerCallable(const Model::DeleteLoadBalancerRequest& request);
+
+                /**
+                 *This API is used to delete an EdgeOne log store. Specify `ZoneId + LogStoreId` to delete a log store.
+When deleting a log store, the system checks whether data sources still exist in `LogStore.DataSources`. If so, the deletion is rejected and `ResourceInUse.LogStoreInUse` is returned.
+If you need to delete a log store that has data sources, you must first clean up the data sources. Based on the information in `LogStore.DataSources`, you can use the `DescribeRealtimeLogDeliveryTasks` API to find the corresponding real-time log delivery tasks, and then delete the delivery tasks or modify the delivery task destinations.
+                 * @param req DeleteLogStoreRequest
+                 * @return DeleteLogStoreOutcome
+                 */
+                DeleteLogStoreOutcome DeleteLogStore(const Model::DeleteLogStoreRequest &request);
+                void DeleteLogStoreAsync(const Model::DeleteLogStoreRequest& request, const DeleteLogStoreAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteLogStoreOutcomeCallable DeleteLogStoreCallable(const Model::DeleteLogStoreRequest& request);
 
                 /**
                  *This API is used to delete multi-channel security acceleration gateways, including private gateways and Cloud Gateways.
@@ -2509,6 +2548,15 @@ Abbreviation description:
                 DescribeLogAnalysisStatisticsOutcome DescribeLogAnalysisStatistics(const Model::DescribeLogAnalysisStatisticsRequest &request);
                 void DescribeLogAnalysisStatisticsAsync(const Model::DescribeLogAnalysisStatisticsRequest& request, const DescribeLogAnalysisStatisticsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeLogAnalysisStatisticsOutcomeCallable DescribeLogAnalysisStatisticsCallable(const Model::DescribeLogAnalysisStatisticsRequest& request);
+
+                /**
+                 *This API is used to query the EdgeOne log store list. You can filter data by multiple query conditions such as log store ID (`log-store-id`), log type (`log-type`), and data area (`area`). Pagination is supported for queries.
+                 * @param req DescribeLogStoresRequest
+                 * @return DescribeLogStoresOutcome
+                 */
+                DescribeLogStoresOutcome DescribeLogStores(const Model::DescribeLogStoresRequest &request);
+                void DescribeLogStoresAsync(const Model::DescribeLogStoresRequest& request, const DescribeLogStoresAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLogStoresOutcomeCallable DescribeLogStoresCallable(const Model::DescribeLogStoresRequest& request);
 
                 /**
                  *This API is used to query details of a multi-channel security acceleration gateway, such as name, Gateway ID, IP, port, and type.
@@ -3337,6 +3385,17 @@ If you need to configure a self-owned certificate, upload the certificate to the
                 ModifyLoadBalancerOutcomeCallable ModifyLoadBalancerCallable(const Model::ModifyLoadBalancerRequest& request);
 
                 /**
+                 *This API is used to modify a log repository.
+This API is used to modify the configuration of a log repository by specifying the site ID (ZoneId) and log repository ID (LogStoreId). The ID of the log repository to be modified can be queried through the `DescribeLogStores` API.
+Currently, the retention period of logs in a log repository (RetentionDays) can be modified.
+                 * @param req ModifyLogStoreRequest
+                 * @return ModifyLogStoreOutcome
+                 */
+                ModifyLogStoreOutcome ModifyLogStore(const Model::ModifyLogStoreRequest &request);
+                void ModifyLogStoreAsync(const Model::ModifyLogStoreRequest& request, const ModifyLogStoreAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyLogStoreOutcomeCallable ModifyLogStoreCallable(const Model::ModifyLogStoreRequest& request);
+
+                /**
                  *This API is used to modify multi-channel security acceleration gateway information, such as name, gateway ID, IP, and port.
                  * @param req ModifyMultiPathGatewayRequest
                  * @return ModifyMultiPathGatewayOutcome
@@ -3414,13 +3473,7 @@ This API is used to create, modify, and delete preheated origin-pull rate limits
                 ModifyPrefetchOriginLimitOutcomeCallable ModifyPrefetchOriginLimitCallable(const Model::ModifyPrefetchOriginLimitRequest& request);
 
                 /**
-                 *This API is used to modify the configuration of a real-time log delivery task. It has the following limits:
-<ul>
-<li>The destination type (`TaskType`) of a real-time log delivery task cannot be modified;</li>
-<li>The data delivery type (`LogType`) cannot be modified;</li>
-<li>The data delivery region (`Area`) cannot be modified;</li>
-<li>When the destination of the original real-time log delivery task is Tencent Cloud CLS, the destination details such as the log set and log topic cannot be modified.</li>
-</ul>
+                 *This API is used to modify the configuration of a real-time log shipping task. The following limits apply: <li>Modifying the destination type (TaskType) of a real-time log shipping task is not supported.</li><li>Modifying the data shipping type (LogType) is not supported.</li><li>Modifying the data shipping region (Area) is not supported.</li><li>When the destination of the original real-time log shipping task is Tencent Cloud CLS, modifying the detailed destination configuration, such as the logset or log topic, is not supported.</li>
                  * @param req ModifyRealtimeLogDeliveryTaskRequest
                  * @return ModifyRealtimeLogDeliveryTaskOutcome
                  */

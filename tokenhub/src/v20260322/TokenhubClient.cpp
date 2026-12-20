@@ -340,6 +340,56 @@ TokenhubClient::DeleteApiKeyOutcomeCallable TokenhubClient::DeleteApiKeyCallable
     return prom->get_future();
 }
 
+TokenhubClient::DeleteEndpointOutcome TokenhubClient::DeleteEndpoint(const DeleteEndpointRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteEndpoint");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteEndpointResponse rsp = DeleteEndpointResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteEndpointOutcome(rsp);
+        else
+            return DeleteEndpointOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteEndpointOutcome(outcome.GetError());
+    }
+}
+
+void TokenhubClient::DeleteEndpointAsync(const DeleteEndpointRequest& request, const DeleteEndpointAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteEndpointRequest&;
+    using Resp = DeleteEndpointResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteEndpoint", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TokenhubClient::DeleteEndpointOutcomeCallable TokenhubClient::DeleteEndpointCallable(const DeleteEndpointRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteEndpointOutcome>>();
+    DeleteEndpointAsync(
+    request,
+    [prom](
+        const TokenhubClient*,
+        const DeleteEndpointRequest&,
+        DeleteEndpointOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TokenhubClient::DeleteGlossaryOutcome TokenhubClient::DeleteGlossary(const DeleteGlossaryRequest &request)
 {
     auto outcome = MakeRequest(request, "DeleteGlossary");
@@ -590,6 +640,56 @@ TokenhubClient::DescribeApiKeyListOutcomeCallable TokenhubClient::DescribeApiKey
     return prom->get_future();
 }
 
+TokenhubClient::DescribeEndpointOutcome TokenhubClient::DescribeEndpoint(const DescribeEndpointRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeEndpoint");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeEndpointResponse rsp = DescribeEndpointResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeEndpointOutcome(rsp);
+        else
+            return DescribeEndpointOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeEndpointOutcome(outcome.GetError());
+    }
+}
+
+void TokenhubClient::DescribeEndpointAsync(const DescribeEndpointRequest& request, const DescribeEndpointAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeEndpointRequest&;
+    using Resp = DescribeEndpointResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeEndpoint", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TokenhubClient::DescribeEndpointOutcomeCallable TokenhubClient::DescribeEndpointCallable(const DescribeEndpointRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeEndpointOutcome>>();
+    DescribeEndpointAsync(
+    request,
+    [prom](
+        const TokenhubClient*,
+        const DescribeEndpointRequest&,
+        DescribeEndpointOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TokenhubClient::DescribeGlossariesOutcome TokenhubClient::DescribeGlossaries(const DescribeGlossariesRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeGlossaries");
@@ -682,6 +782,206 @@ TokenhubClient::DescribeGlossaryEntriesOutcomeCallable TokenhubClient::DescribeG
         const TokenhubClient*,
         const DescribeGlossaryEntriesRequest&,
         DescribeGlossaryEntriesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TokenhubClient::DescribeModelCapabilityListOutcome TokenhubClient::DescribeModelCapabilityList(const DescribeModelCapabilityListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeModelCapabilityList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeModelCapabilityListResponse rsp = DescribeModelCapabilityListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeModelCapabilityListOutcome(rsp);
+        else
+            return DescribeModelCapabilityListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeModelCapabilityListOutcome(outcome.GetError());
+    }
+}
+
+void TokenhubClient::DescribeModelCapabilityListAsync(const DescribeModelCapabilityListRequest& request, const DescribeModelCapabilityListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeModelCapabilityListRequest&;
+    using Resp = DescribeModelCapabilityListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeModelCapabilityList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TokenhubClient::DescribeModelCapabilityListOutcomeCallable TokenhubClient::DescribeModelCapabilityListCallable(const DescribeModelCapabilityListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeModelCapabilityListOutcome>>();
+    DescribeModelCapabilityListAsync(
+    request,
+    [prom](
+        const TokenhubClient*,
+        const DescribeModelCapabilityListRequest&,
+        DescribeModelCapabilityListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TokenhubClient::DescribeModelEndpointListOutcome TokenhubClient::DescribeModelEndpointList(const DescribeModelEndpointListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeModelEndpointList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeModelEndpointListResponse rsp = DescribeModelEndpointListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeModelEndpointListOutcome(rsp);
+        else
+            return DescribeModelEndpointListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeModelEndpointListOutcome(outcome.GetError());
+    }
+}
+
+void TokenhubClient::DescribeModelEndpointListAsync(const DescribeModelEndpointListRequest& request, const DescribeModelEndpointListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeModelEndpointListRequest&;
+    using Resp = DescribeModelEndpointListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeModelEndpointList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TokenhubClient::DescribeModelEndpointListOutcomeCallable TokenhubClient::DescribeModelEndpointListCallable(const DescribeModelEndpointListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeModelEndpointListOutcome>>();
+    DescribeModelEndpointListAsync(
+    request,
+    [prom](
+        const TokenhubClient*,
+        const DescribeModelEndpointListRequest&,
+        DescribeModelEndpointListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TokenhubClient::DescribeModelListOutcome TokenhubClient::DescribeModelList(const DescribeModelListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeModelList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeModelListResponse rsp = DescribeModelListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeModelListOutcome(rsp);
+        else
+            return DescribeModelListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeModelListOutcome(outcome.GetError());
+    }
+}
+
+void TokenhubClient::DescribeModelListAsync(const DescribeModelListRequest& request, const DescribeModelListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeModelListRequest&;
+    using Resp = DescribeModelListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeModelList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TokenhubClient::DescribeModelListOutcomeCallable TokenhubClient::DescribeModelListCallable(const DescribeModelListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeModelListOutcome>>();
+    DescribeModelListAsync(
+    request,
+    [prom](
+        const TokenhubClient*,
+        const DescribeModelListRequest&,
+        DescribeModelListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TokenhubClient::DescribeModelQuotaOutcome TokenhubClient::DescribeModelQuota(const DescribeModelQuotaRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeModelQuota");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeModelQuotaResponse rsp = DescribeModelQuotaResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeModelQuotaOutcome(rsp);
+        else
+            return DescribeModelQuotaOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeModelQuotaOutcome(outcome.GetError());
+    }
+}
+
+void TokenhubClient::DescribeModelQuotaAsync(const DescribeModelQuotaRequest& request, const DescribeModelQuotaAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeModelQuotaRequest&;
+    using Resp = DescribeModelQuotaResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeModelQuota", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TokenhubClient::DescribeModelQuotaOutcomeCallable TokenhubClient::DescribeModelQuotaCallable(const DescribeModelQuotaRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeModelQuotaOutcome>>();
+    DescribeModelQuotaAsync(
+    request,
+    [prom](
+        const TokenhubClient*,
+        const DescribeModelQuotaRequest&,
+        DescribeModelQuotaOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -990,6 +1290,56 @@ TokenhubClient::DescribeTokenPlanListOutcomeCallable TokenhubClient::DescribeTok
     return prom->get_future();
 }
 
+TokenhubClient::DescribeTokenPlanPersonalPackageOutcome TokenhubClient::DescribeTokenPlanPersonalPackage(const DescribeTokenPlanPersonalPackageRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeTokenPlanPersonalPackage");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeTokenPlanPersonalPackageResponse rsp = DescribeTokenPlanPersonalPackageResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeTokenPlanPersonalPackageOutcome(rsp);
+        else
+            return DescribeTokenPlanPersonalPackageOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeTokenPlanPersonalPackageOutcome(outcome.GetError());
+    }
+}
+
+void TokenhubClient::DescribeTokenPlanPersonalPackageAsync(const DescribeTokenPlanPersonalPackageRequest& request, const DescribeTokenPlanPersonalPackageAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeTokenPlanPersonalPackageRequest&;
+    using Resp = DescribeTokenPlanPersonalPackageResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeTokenPlanPersonalPackage", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TokenhubClient::DescribeTokenPlanPersonalPackageOutcomeCallable TokenhubClient::DescribeTokenPlanPersonalPackageCallable(const DescribeTokenPlanPersonalPackageRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeTokenPlanPersonalPackageOutcome>>();
+    DescribeTokenPlanPersonalPackageAsync(
+    request,
+    [prom](
+        const TokenhubClient*,
+        const DescribeTokenPlanPersonalPackageRequest&,
+        DescribeTokenPlanPersonalPackageOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TokenhubClient::DescribeUsageRankListOutcome TokenhubClient::DescribeUsageRankList(const DescribeUsageRankListRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeUsageRankList");
@@ -1032,6 +1382,56 @@ TokenhubClient::DescribeUsageRankListOutcomeCallable TokenhubClient::DescribeUsa
         const TokenhubClient*,
         const DescribeUsageRankListRequest&,
         DescribeUsageRankListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+TokenhubClient::ModifyApiKeyBindingsOutcome TokenhubClient::ModifyApiKeyBindings(const ModifyApiKeyBindingsRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyApiKeyBindings");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyApiKeyBindingsResponse rsp = ModifyApiKeyBindingsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyApiKeyBindingsOutcome(rsp);
+        else
+            return ModifyApiKeyBindingsOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyApiKeyBindingsOutcome(outcome.GetError());
+    }
+}
+
+void TokenhubClient::ModifyApiKeyBindingsAsync(const ModifyApiKeyBindingsRequest& request, const ModifyApiKeyBindingsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyApiKeyBindingsRequest&;
+    using Resp = ModifyApiKeyBindingsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyApiKeyBindings", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TokenhubClient::ModifyApiKeyBindingsOutcomeCallable TokenhubClient::ModifyApiKeyBindingsCallable(const ModifyApiKeyBindingsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyApiKeyBindingsOutcome>>();
+    ModifyApiKeyBindingsAsync(
+    request,
+    [prom](
+        const TokenhubClient*,
+        const ModifyApiKeyBindingsRequest&,
+        ModifyApiKeyBindingsOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

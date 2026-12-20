@@ -37,7 +37,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Details of the specified API key
+                * API key details
                 */
                 class ApiKeyDetail : public AbstractModel
                 {
@@ -91,15 +91,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取API key value. The API response contains the masking value.
-                     * @return ApiKey API key value. The API response contains the masking value.
+                     * 获取API key value. The API returns a masked value.
+                     * @return ApiKey API key value. The API returns a masked value.
                      * 
                      */
                     std::string GetApiKey() const;
 
                     /**
-                     * 设置API key value. The API response contains the masking value.
-                     * @param _apiKey API key value. The API response contains the masking value.
+                     * 设置API key value. The API returns a masked value.
+                     * @param _apiKey API key value. The API returns a masked value.
                      * 
                      */
                     void SetApiKey(const std::string& _apiKey);
@@ -133,15 +133,15 @@ namespace TencentCloud
                     bool RemarkHasBeenSet() const;
 
                     /**
-                     * 获取Platform type. Currently supported values: maas.
-                     * @return Platform Platform type. Currently supported values: maas.
+                     * 获取Platform type. Currently supported value: maas
+                     * @return Platform Platform type. Currently supported value: maas
                      * 
                      */
                     std::string GetPlatform() const;
 
                     /**
-                     * 设置Platform type. Currently supported values: maas.
-                     * @param _platform Platform type. Currently supported values: maas.
+                     * 设置Platform type. Currently supported value: maas
+                     * @param _platform Platform type. Currently supported value: maas
                      * 
                      */
                     void SetPlatform(const std::string& _platform);
@@ -217,15 +217,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取Binding type. Value: all (all models and services), model_all_endpoint_custom (all models + custom service), model_custom_endpoint_all (custom model + all services), model_custom_endpoint_custom (custom model + custom service).
-                     * @return BindType Binding type. Value: all (all models and services), model_all_endpoint_custom (all models + custom service), model_custom_endpoint_all (custom model + all services), model_custom_endpoint_custom (custom model + custom service).
+                     * 获取Binding type. Valid values: all (all models and services), model_all_endpoint_custom (all models + custom services), model_custom_endpoint_all (custom models + all services), model_custom_endpoint_custom (custom models + custom services).
+                     * @return BindType Binding type. Valid values: all (all models and services), model_all_endpoint_custom (all models + custom services), model_custom_endpoint_all (custom models + all services), model_custom_endpoint_custom (custom models + custom services).
                      * 
                      */
                     std::string GetBindType() const;
 
                     /**
-                     * 设置Binding type. Value: all (all models and services), model_all_endpoint_custom (all models + custom service), model_custom_endpoint_all (custom model + all services), model_custom_endpoint_custom (custom model + custom service).
-                     * @param _bindType Binding type. Value: all (all models and services), model_all_endpoint_custom (all models + custom service), model_custom_endpoint_all (custom model + all services), model_custom_endpoint_custom (custom model + custom service).
+                     * 设置Binding type. Valid values: all (all models and services), model_all_endpoint_custom (all models + custom services), model_custom_endpoint_all (custom models + all services), model_custom_endpoint_custom (custom models + custom services).
+                     * @param _bindType Binding type. Valid values: all (all models and services), model_all_endpoint_custom (all models + custom services), model_custom_endpoint_all (custom models + all services), model_custom_endpoint_custom (custom models + custom services).
                      * 
                      */
                     void SetBindType(const std::string& _bindType);
@@ -259,15 +259,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取Last update time. Format: YYYY-MM-DD HH:mm:ss.
-                     * @return UpdateTime Last update time. Format: YYYY-MM-DD HH:mm:ss.
+                     * 获取Update time. Format: YYYY-MM-DD HH:mm:ss.
+                     * @return UpdateTime Update time. Format: YYYY-MM-DD HH:mm:ss.
                      * 
                      */
                     std::string GetUpdateTime() const;
 
                     /**
-                     * 设置Last update time. Format: YYYY-MM-DD HH:mm:ss.
-                     * @param _updateTime Last update time. Format: YYYY-MM-DD HH:mm:ss.
+                     * 设置Update time. Format: YYYY-MM-DD HH:mm:ss.
+                     * @param _updateTime Update time. Format: YYYY-MM-DD HH:mm:ss.
                      * 
                      */
                     void SetUpdateTime(const std::string& _updateTime);
@@ -280,15 +280,15 @@ namespace TencentCloud
                     bool UpdateTimeHasBeenSet() const;
 
                     /**
-                     * 获取App ID.
-                     * @return AppId App ID.
+                     * 获取Application ID.
+                     * @return AppId Application ID.
                      * 
                      */
                     std::string GetAppId() const;
 
                     /**
-                     * 设置App ID.
-                     * @param _appId App ID.
+                     * 设置Application ID.
+                     * @param _appId Application ID.
                      * 
                      */
                     void SetAppId(const std::string& _appId);
@@ -322,15 +322,15 @@ namespace TencentCloud
                     bool EditableHasBeenSet() const;
 
                     /**
-                     * 获取List of bound resources, case-sensitive for endpoint and model kind.
-                     * @return BindingItems List of bound resources, case-sensitive for endpoint and model kind.
+                     * 获取List of bound resources. Distinguishes between endpoint and model types.
+                     * @return BindingItems List of bound resources. Distinguishes between endpoint and model types.
                      * 
                      */
                     std::vector<BindingItem> GetBindingItems() const;
 
                     /**
-                     * 设置List of bound resources, case-sensitive for endpoint and model kind.
-                     * @param _bindingItems List of bound resources, case-sensitive for endpoint and model kind.
+                     * 设置List of bound resources. Distinguishes between endpoint and model types.
+                     * @param _bindingItems List of bound resources. Distinguishes between endpoint and model types.
                      * 
                      */
                     void SetBindingItems(const std::vector<BindingItem>& _bindingItems);
@@ -343,15 +343,15 @@ namespace TencentCloud
                     bool BindingItemsHasBeenSet() const;
 
                     /**
-                     * 获取IP allowlist. Supports IPv4 and CIDR format. Empty array indicates no restriction.
-                     * @return IpWhitelist IP allowlist. Supports IPv4 and CIDR format. Empty array indicates no restriction.
+                     * 获取IP allowlist. IPv4 and CIDR formats are supported. An empty array indicates no IP restriction.
+                     * @return IpWhitelist IP allowlist. IPv4 and CIDR formats are supported. An empty array indicates no IP restriction.
                      * 
                      */
                     std::vector<std::string> GetIpWhitelist() const;
 
                     /**
-                     * 设置IP allowlist. Supports IPv4 and CIDR format. Empty array indicates no restriction.
-                     * @param _ipWhitelist IP allowlist. Supports IPv4 and CIDR format. Empty array indicates no restriction.
+                     * 设置IP allowlist. IPv4 and CIDR formats are supported. An empty array indicates no IP restriction.
+                     * @param _ipWhitelist IP allowlist. IPv4 and CIDR formats are supported. An empty array indicates no IP restriction.
                      * 
                      */
                     void SetIpWhitelist(const std::vector<std::string>& _ipWhitelist);
@@ -364,15 +364,15 @@ namespace TencentCloud
                     bool IpWhitelistHasBeenSet() const;
 
                     /**
-                     * 获取This field is empty when Platform is maas.
-                     * @return Creator This field is empty when Platform is maas.
+                     * 获取When Platform is maas, this field is empty.
+                     * @return Creator When Platform is maas, this field is empty.
                      * 
                      */
                     std::string GetCreator() const;
 
                     /**
-                     * 设置This field is empty when Platform is maas.
-                     * @param _creator This field is empty when Platform is maas.
+                     * 设置When Platform is maas, this field is empty.
+                     * @param _creator When Platform is maas, this field is empty.
                      * 
                      */
                     void SetCreator(const std::string& _creator);
@@ -385,15 +385,15 @@ namespace TencentCloud
                     bool CreatorHasBeenSet() const;
 
                     /**
-                     * 获取Multi-dimensional list of Token quota information. This field is not returned when unconfigured.
-                     * @return QuotaSet Multi-dimensional list of Token quota information. This field is not returned when unconfigured.
+                     * 获取Token quota information in multiple dimensions. This field is not returned if no quota is configured.
+                     * @return QuotaSet Token quota information in multiple dimensions. This field is not returned if no quota is configured.
                      * 
                      */
                     std::vector<QuotaInfo> GetQuotaSet() const;
 
                     /**
-                     * 设置Multi-dimensional list of Token quota information. This field is not returned when unconfigured.
-                     * @param _quotaSet Multi-dimensional list of Token quota information. This field is not returned when unconfigured.
+                     * 设置Token quota information in multiple dimensions. This field is not returned if no quota is configured.
+                     * @param _quotaSet Token quota information in multiple dimensions. This field is not returned if no quota is configured.
                      * 
                      */
                     void SetQuotaSet(const std::vector<QuotaInfo>& _quotaSet);
@@ -406,15 +406,15 @@ namespace TencentCloud
                     bool QuotaSetHasBeenSet() const;
 
                     /**
-                     * 获取Token quota status. An empty string means no configuration. active means configured with current availability. inactive means configured but quota exhausted.
-                     * @return QuotaStatus Token quota status. An empty string means no configuration. active means configured with current availability. inactive means configured but quota exhausted.
+                     * 获取Token quota status. An empty string means no quota package is configured. `active` means configured and currently available. `inactive` means configured but quota exhausted.
+                     * @return QuotaStatus Token quota status. An empty string means no quota package is configured. `active` means configured and currently available. `inactive` means configured but quota exhausted.
                      * 
                      */
                     std::string GetQuotaStatus() const;
 
                     /**
-                     * 设置Token quota status. An empty string means no configuration. active means configured with current availability. inactive means configured but quota exhausted.
-                     * @param _quotaStatus Token quota status. An empty string means no configuration. active means configured with current availability. inactive means configured but quota exhausted.
+                     * 设置Token quota status. An empty string means no quota package is configured. `active` means configured and currently available. `inactive` means configured but quota exhausted.
+                     * @param _quotaStatus Token quota status. An empty string means no quota package is configured. `active` means configured and currently available. `inactive` means configured but quota exhausted.
                      * 
                      */
                     void SetQuotaStatus(const std::string& _quotaStatus);
@@ -441,7 +441,7 @@ namespace TencentCloud
                     bool m_nameHasBeenSet;
 
                     /**
-                     * API key value. The API response contains the masking value.
+                     * API key value. The API returns a masked value.
                      */
                     std::string m_apiKey;
                     bool m_apiKeyHasBeenSet;
@@ -453,7 +453,7 @@ namespace TencentCloud
                     bool m_remarkHasBeenSet;
 
                     /**
-                     * Platform type. Currently supported values: maas.
+                     * Platform type. Currently supported value: maas
                      */
                     std::string m_platform;
                     bool m_platformHasBeenSet;
@@ -477,7 +477,7 @@ namespace TencentCloud
                     bool m_statusHasBeenSet;
 
                     /**
-                     * Binding type. Value: all (all models and services), model_all_endpoint_custom (all models + custom service), model_custom_endpoint_all (custom model + all services), model_custom_endpoint_custom (custom model + custom service).
+                     * Binding type. Valid values: all (all models and services), model_all_endpoint_custom (all models + custom services), model_custom_endpoint_all (custom models + all services), model_custom_endpoint_custom (custom models + custom services).
                      */
                     std::string m_bindType;
                     bool m_bindTypeHasBeenSet;
@@ -489,13 +489,13 @@ namespace TencentCloud
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * Last update time. Format: YYYY-MM-DD HH:mm:ss.
+                     * Update time. Format: YYYY-MM-DD HH:mm:ss.
                      */
                     std::string m_updateTime;
                     bool m_updateTimeHasBeenSet;
 
                     /**
-                     * App ID.
+                     * Application ID.
                      */
                     std::string m_appId;
                     bool m_appIdHasBeenSet;
@@ -507,31 +507,31 @@ namespace TencentCloud
                     bool m_editableHasBeenSet;
 
                     /**
-                     * List of bound resources, case-sensitive for endpoint and model kind.
+                     * List of bound resources. Distinguishes between endpoint and model types.
                      */
                     std::vector<BindingItem> m_bindingItems;
                     bool m_bindingItemsHasBeenSet;
 
                     /**
-                     * IP allowlist. Supports IPv4 and CIDR format. Empty array indicates no restriction.
+                     * IP allowlist. IPv4 and CIDR formats are supported. An empty array indicates no IP restriction.
                      */
                     std::vector<std::string> m_ipWhitelist;
                     bool m_ipWhitelistHasBeenSet;
 
                     /**
-                     * This field is empty when Platform is maas.
+                     * When Platform is maas, this field is empty.
                      */
                     std::string m_creator;
                     bool m_creatorHasBeenSet;
 
                     /**
-                     * Multi-dimensional list of Token quota information. This field is not returned when unconfigured.
+                     * Token quota information in multiple dimensions. This field is not returned if no quota is configured.
                      */
                     std::vector<QuotaInfo> m_quotaSet;
                     bool m_quotaSetHasBeenSet;
 
                     /**
-                     * Token quota status. An empty string means no configuration. active means configured with current availability. inactive means configured but quota exhausted.
+                     * Token quota status. An empty string means no quota package is configured. `active` means configured and currently available. `inactive` means configured but quota exhausted.
                      */
                     std::string m_quotaStatus;
                     bool m_quotaStatusHasBeenSet;

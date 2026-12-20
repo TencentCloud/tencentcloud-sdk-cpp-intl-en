@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>ID of the successfully created task.</p>
-                     * @return TaskId <p>ID of the successfully created task.</p>
+                     * 获取<p>ID of the created task.</p>
+                     * @return TaskId <p>ID of the created task.</p>
                      * 
                      */
                     std::string GetTaskId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>ID of the successfully created task.</p>
+                     * <p>ID of the created task.</p>
                      */
                     std::string m_taskId;
                     bool m_taskIdHasBeenSet;

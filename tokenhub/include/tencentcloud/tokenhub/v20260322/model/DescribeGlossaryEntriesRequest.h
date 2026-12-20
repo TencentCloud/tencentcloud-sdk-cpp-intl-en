@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Termbase ID. Obtain through the API DescribeGlossaries.
-                     * @return GlossaryId Termbase ID. Obtain through the API DescribeGlossaries.
+                     * 获取Termbase ID. You can obtain it through the DescribeGlossaries API.
+                     * @return GlossaryId Termbase ID. You can obtain it through the DescribeGlossaries API.
                      * 
                      */
                     std::string GetGlossaryId() const;
 
                     /**
-                     * 设置Termbase ID. Obtain through the API DescribeGlossaries.
-                     * @param _glossaryId Termbase ID. Obtain through the API DescribeGlossaries.
+                     * 设置Termbase ID. You can obtain it through the DescribeGlossaries API.
+                     * @param _glossaryId Termbase ID. You can obtain it through the DescribeGlossaries API.
                      * 
                      */
                     void SetGlossaryId(const std::string& _glossaryId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool GlossaryIdHasBeenSet() const;
 
                     /**
-                     * 获取Page number. Default is 1.
-                     * @return Page Page number. Default is 1.
+                     * 获取Page number. Default value: 1.
+                     * @return Page Page number. Default value: 1.
                      * 
                      */
                     int64_t GetPage() const;
 
                     /**
-                     * 设置Page number. Default is 1.
-                     * @param _page Page number. Default is 1.
+                     * 设置Page number. Default value: 1.
+                     * @param _page Page number. Default value: 1.
                      * 
                      */
                     void SetPage(const int64_t& _page);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool PageHasBeenSet() const;
 
                     /**
-                     * 获取Size per page. The default value is 20, and the maximum value is 200.
-                     * @return PageSize Size per page. The default value is 20, and the maximum value is 200.
+                     * 获取Size per page. Default value: 20. Maximum value: 200.
+                     * @return PageSize Size per page. Default value: 20. Maximum value: 200.
                      * 
                      */
                     int64_t GetPageSize() const;
 
                     /**
-                     * 设置Size per page. The default value is 20, and the maximum value is 200.
-                     * @param _pageSize Size per page. The default value is 20, and the maximum value is 200.
+                     * 设置Size per page. Default value: 20. Maximum value: 200.
+                     * @param _pageSize Size per page. Default value: 20. Maximum value: 200.
                      * 
                      */
                     void SetPageSize(const int64_t& _pageSize);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Termbase ID. Obtain through the API DescribeGlossaries.
+                     * Termbase ID. You can obtain it through the DescribeGlossaries API.
                      */
                     std::string m_glossaryId;
                     bool m_glossaryIdHasBeenSet;
 
                     /**
-                     * Page number. Default is 1.
+                     * Page number. Default value: 1.
                      */
                     int64_t m_page;
                     bool m_pageHasBeenSet;
 
                     /**
-                     * Size per page. The default value is 20, and the maximum value is 200.
+                     * Size per page. Default value: 20. Maximum value: 200.
                      */
                     int64_t m_pageSize;
                     bool m_pageSizeHasBeenSet;

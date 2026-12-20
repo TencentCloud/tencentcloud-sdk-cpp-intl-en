@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool OpHasBeenSet() const;
 
                     /**
-                     * 获取Filter value list. Supports up to 10.
-                     * @return Values Filter value list. Supports up to 10.
+                     * 获取Filter value list. A maximum of 10 supported.
+                     * @return Values Filter value list. A maximum of 10 supported.
                      * 
                      */
                     std::vector<std::string> GetValues() const;
 
                     /**
-                     * 设置Filter value list. Supports up to 10.
-                     * @param _values Filter value list. Supports up to 10.
+                     * 设置Filter value list. A maximum of 10 supported.
+                     * @param _values Filter value list. A maximum of 10 supported.
                      * 
                      */
                     void SetValues(const std::vector<std::string>& _values);
@@ -124,7 +124,7 @@ namespace TencentCloud
                     bool m_opHasBeenSet;
 
                     /**
-                     * Filter value list. Supports up to 10.
+                     * Filter value list. A maximum of 10 supported.
                      */
                     std::vector<std::string> m_values;
                     bool m_valuesHasBeenSet;

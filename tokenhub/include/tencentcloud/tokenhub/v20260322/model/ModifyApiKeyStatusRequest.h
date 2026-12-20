@@ -42,7 +42,88 @@ namespace TencentCloud
                     std::string ToJsonString() const;
 
 
+                    /**
+                     * 获取<p>API Key ID.</p>
+                     * @return ApiKeyId <p>API Key ID.</p>
+                     * 
+                     */
+                    std::string GetApiKeyId() const;
+
+                    /**
+                     * 设置<p>API Key ID.</p>
+                     * @param _apiKeyId <p>API Key ID.</p>
+                     * 
+                     */
+                    void SetApiKeyId(const std::string& _apiKeyId);
+
+                    /**
+                     * 判断参数 ApiKeyId 是否已赋值
+                     * @return ApiKeyId 是否已赋值
+                     * 
+                     */
+                    bool ApiKeyIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Platform type. Value: maas.</p>
+                     * @return Platform <p>Platform type. Value: maas.</p>
+                     * 
+                     */
+                    std::string GetPlatform() const;
+
+                    /**
+                     * 设置<p>Platform type. Value: maas.</p>
+                     * @param _platform <p>Platform type. Value: maas.</p>
+                     * 
+                     */
+                    void SetPlatform(const std::string& _platform);
+
+                    /**
+                     * 判断参数 Platform 是否已赋值
+                     * @return Platform 是否已赋值
+                     * 
+                     */
+                    bool PlatformHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Status. Valid values: enable, disable.</p>
+                     * @return Status <p>Status. Valid values: enable, disable.</p>
+                     * 
+                     */
+                    std::string GetStatus() const;
+
+                    /**
+                     * 设置<p>Status. Valid values: enable, disable.</p>
+                     * @param _status <p>Status. Valid values: enable, disable.</p>
+                     * 
+                     */
+                    void SetStatus(const std::string& _status);
+
+                    /**
+                     * 判断参数 Status 是否已赋值
+                     * @return Status 是否已赋值
+                     * 
+                     */
+                    bool StatusHasBeenSet() const;
+
                 private:
+
+                    /**
+                     * <p>API Key ID.</p>
+                     */
+                    std::string m_apiKeyId;
+                    bool m_apiKeyIdHasBeenSet;
+
+                    /**
+                     * <p>Platform type. Value: maas.</p>
+                     */
+                    std::string m_platform;
+                    bool m_platformHasBeenSet;
+
+                    /**
+                     * <p>Status. Valid values: enable, disable.</p>
+                     */
+                    std::string m_status;
+                    bool m_statusHasBeenSet;
 
                 };
             }

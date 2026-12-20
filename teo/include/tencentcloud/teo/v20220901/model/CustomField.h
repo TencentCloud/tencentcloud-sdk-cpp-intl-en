@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * The custom log field in a real-time log delivery task.
+                * Custom log fields in a real-time log shipping task.
                 */
                 class CustomField : public AbstractModel
                 {
@@ -47,31 +47,31 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Type of the custom log field, which indicates extracting data from specified positions in HTTP requests and responses. Valid values:
-<li>ReqHeader: extract the value of a specified field from an HTTP request header;</li>
-<li>RspHeader: extracts the value of a specified field from an HTTP response header.</li>
-<li>Cookie: extract the specified field value from a cookie;</li>
-<li>ReqBody: extract specified content from an HTTP request body using a Google RE2 regular expression.</li>
-                     * @return Name Type of the custom log field, which indicates extracting data from specified positions in HTTP requests and responses. Valid values:
-<li>ReqHeader: extract the value of a specified field from an HTTP request header;</li>
-<li>RspHeader: extracts the value of a specified field from an HTTP response header.</li>
-<li>Cookie: extract the specified field value from a cookie;</li>
-<li>ReqBody: extract specified content from an HTTP request body using a Google RE2 regular expression.</li>
+                     * 获取Type of the custom log field. Data is extracted from the specified position in HTTP requests and responses. Valid values:
+<li>ReqHeader: extracts the value of the specified field from the HTTP request header.</li>
+<li>RspHeader: extracts the value of the specified field from the HTTP response header.</li>
+<li>Cookie: extracts the value of the specified field from the Cookie.</li>
+<li>ReqBody: extracts the specified content from the HTTP request body through Google RE2 regular expression.</li>
+                     * @return Name Type of the custom log field. Data is extracted from the specified position in HTTP requests and responses. Valid values:
+<li>ReqHeader: extracts the value of the specified field from the HTTP request header.</li>
+<li>RspHeader: extracts the value of the specified field from the HTTP response header.</li>
+<li>Cookie: extracts the value of the specified field from the Cookie.</li>
+<li>ReqBody: extracts the specified content from the HTTP request body through Google RE2 regular expression.</li>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置Type of the custom log field, which indicates extracting data from specified positions in HTTP requests and responses. Valid values:
-<li>ReqHeader: extract the value of a specified field from an HTTP request header;</li>
-<li>RspHeader: extracts the value of a specified field from an HTTP response header.</li>
-<li>Cookie: extract the specified field value from a cookie;</li>
-<li>ReqBody: extract specified content from an HTTP request body using a Google RE2 regular expression.</li>
-                     * @param _name Type of the custom log field, which indicates extracting data from specified positions in HTTP requests and responses. Valid values:
-<li>ReqHeader: extract the value of a specified field from an HTTP request header;</li>
-<li>RspHeader: extracts the value of a specified field from an HTTP response header.</li>
-<li>Cookie: extract the specified field value from a cookie;</li>
-<li>ReqBody: extract specified content from an HTTP request body using a Google RE2 regular expression.</li>
+                     * 设置Type of the custom log field. Data is extracted from the specified position in HTTP requests and responses. Valid values:
+<li>ReqHeader: extracts the value of the specified field from the HTTP request header.</li>
+<li>RspHeader: extracts the value of the specified field from the HTTP response header.</li>
+<li>Cookie: extracts the value of the specified field from the Cookie.</li>
+<li>ReqBody: extracts the specified content from the HTTP request body through Google RE2 regular expression.</li>
+                     * @param _name Type of the custom log field. Data is extracted from the specified position in HTTP requests and responses. Valid values:
+<li>ReqHeader: extracts the value of the specified field from the HTTP request header.</li>
+<li>RspHeader: extracts the value of the specified field from the HTTP response header.</li>
+<li>Cookie: extracts the value of the specified field from the Cookie.</li>
+<li>ReqBody: extracts the specified content from the HTTP request body through Google RE2 regular expression.</li>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -84,23 +84,23 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取Enter the field value definition based on the field type (`Name`). This parameter is case-sensitive.
-<li>When the field type is `ReqHeader`, `RspHeader`, or `Cookie`, enter the parameter name for value extraction, such as `Accept-Language`. You can enter 1-100 characters. the name must start with a letter, contain letters, digits, or hyphens (-) in the middle, and end with a letter or digit.</li>
-<li>When the field type is `ReqBody`, enter the Google RE2 regular expression. The maximum length of the regular expression is 4 KB.</li>
-                     * @return Value Enter the field value definition based on the field type (`Name`). This parameter is case-sensitive.
-<li>When the field type is `ReqHeader`, `RspHeader`, or `Cookie`, enter the parameter name for value extraction, such as `Accept-Language`. You can enter 1-100 characters. the name must start with a letter, contain letters, digits, or hyphens (-) in the middle, and end with a letter or digit.</li>
-<li>When the field type is `ReqBody`, enter the Google RE2 regular expression. The maximum length of the regular expression is 4 KB.</li>
+                     * 获取Definition of the field value based on the field type (Name). Case-sensitive.
+<li>When the field type is ReqHeader, RspHeader, or Cookie, enter the name of the parameter whose value is to be extracted, for example, Accept-Language. You can enter 1 to 100 characters. The value must start with a letter, contain only letters, digits, and hyphens (-), and end with a letter or digit.</li>
+<li>When the field type is ReqBody, enter the Google RE2 regular expression. The maximum length of the regular expression is 4 KB.</li>
+                     * @return Value Definition of the field value based on the field type (Name). Case-sensitive.
+<li>When the field type is ReqHeader, RspHeader, or Cookie, enter the name of the parameter whose value is to be extracted, for example, Accept-Language. You can enter 1 to 100 characters. The value must start with a letter, contain only letters, digits, and hyphens (-), and end with a letter or digit.</li>
+<li>When the field type is ReqBody, enter the Google RE2 regular expression. The maximum length of the regular expression is 4 KB.</li>
                      * 
                      */
                     std::string GetValue() const;
 
                     /**
-                     * 设置Enter the field value definition based on the field type (`Name`). This parameter is case-sensitive.
-<li>When the field type is `ReqHeader`, `RspHeader`, or `Cookie`, enter the parameter name for value extraction, such as `Accept-Language`. You can enter 1-100 characters. the name must start with a letter, contain letters, digits, or hyphens (-) in the middle, and end with a letter or digit.</li>
-<li>When the field type is `ReqBody`, enter the Google RE2 regular expression. The maximum length of the regular expression is 4 KB.</li>
-                     * @param _value Enter the field value definition based on the field type (`Name`). This parameter is case-sensitive.
-<li>When the field type is `ReqHeader`, `RspHeader`, or `Cookie`, enter the parameter name for value extraction, such as `Accept-Language`. You can enter 1-100 characters. the name must start with a letter, contain letters, digits, or hyphens (-) in the middle, and end with a letter or digit.</li>
-<li>When the field type is `ReqBody`, enter the Google RE2 regular expression. The maximum length of the regular expression is 4 KB.</li>
+                     * 设置Definition of the field value based on the field type (Name). Case-sensitive.
+<li>When the field type is ReqHeader, RspHeader, or Cookie, enter the name of the parameter whose value is to be extracted, for example, Accept-Language. You can enter 1 to 100 characters. The value must start with a letter, contain only letters, digits, and hyphens (-), and end with a letter or digit.</li>
+<li>When the field type is ReqBody, enter the Google RE2 regular expression. The maximum length of the regular expression is 4 KB.</li>
+                     * @param _value Definition of the field value based on the field type (Name). Case-sensitive.
+<li>When the field type is ReqHeader, RspHeader, or Cookie, enter the name of the parameter whose value is to be extracted, for example, Accept-Language. You can enter 1 to 100 characters. The value must start with a letter, contain only letters, digits, and hyphens (-), and end with a letter or digit.</li>
+<li>When the field type is ReqBody, enter the Google RE2 regular expression. The maximum length of the regular expression is 4 KB.</li>
                      * 
                      */
                     void SetValue(const std::string& _value);
@@ -113,15 +113,15 @@ namespace TencentCloud
                     bool ValueHasBeenSet() const;
 
                     /**
-                     * 获取Whether to deliver this field. Leave blank to skip delivery.
-                     * @return Enabled Whether to deliver this field. Leave blank to skip delivery.
+                     * 获取Indicates whether to ship this field. If not specified, this field will not be shipped.
+                     * @return Enabled Indicates whether to ship this field. If not specified, this field will not be shipped.
                      * 
                      */
                     bool GetEnabled() const;
 
                     /**
-                     * 设置Whether to deliver this field. Leave blank to skip delivery.
-                     * @param _enabled Whether to deliver this field. Leave blank to skip delivery.
+                     * 设置Indicates whether to ship this field. If not specified, this field will not be shipped.
+                     * @param _enabled Indicates whether to ship this field. If not specified, this field will not be shipped.
                      * 
                      */
                     void SetEnabled(const bool& _enabled);
@@ -136,25 +136,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Type of the custom log field, which indicates extracting data from specified positions in HTTP requests and responses. Valid values:
-<li>ReqHeader: extract the value of a specified field from an HTTP request header;</li>
-<li>RspHeader: extracts the value of a specified field from an HTTP response header.</li>
-<li>Cookie: extract the specified field value from a cookie;</li>
-<li>ReqBody: extract specified content from an HTTP request body using a Google RE2 regular expression.</li>
+                     * Type of the custom log field. Data is extracted from the specified position in HTTP requests and responses. Valid values:
+<li>ReqHeader: extracts the value of the specified field from the HTTP request header.</li>
+<li>RspHeader: extracts the value of the specified field from the HTTP response header.</li>
+<li>Cookie: extracts the value of the specified field from the Cookie.</li>
+<li>ReqBody: extracts the specified content from the HTTP request body through Google RE2 regular expression.</li>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * Enter the field value definition based on the field type (`Name`). This parameter is case-sensitive.
-<li>When the field type is `ReqHeader`, `RspHeader`, or `Cookie`, enter the parameter name for value extraction, such as `Accept-Language`. You can enter 1-100 characters. the name must start with a letter, contain letters, digits, or hyphens (-) in the middle, and end with a letter or digit.</li>
-<li>When the field type is `ReqBody`, enter the Google RE2 regular expression. The maximum length of the regular expression is 4 KB.</li>
+                     * Definition of the field value based on the field type (Name). Case-sensitive.
+<li>When the field type is ReqHeader, RspHeader, or Cookie, enter the name of the parameter whose value is to be extracted, for example, Accept-Language. You can enter 1 to 100 characters. The value must start with a letter, contain only letters, digits, and hyphens (-), and end with a letter or digit.</li>
+<li>When the field type is ReqBody, enter the Google RE2 regular expression. The maximum length of the regular expression is 4 KB.</li>
                      */
                     std::string m_value;
                     bool m_valueHasBeenSet;
 
                     /**
-                     * Whether to deliver this field. Leave blank to skip delivery.
+                     * Indicates whether to ship this field. If not specified, this field will not be shipped.
                      */
                     bool m_enabled;
                     bool m_enabledHasBeenSet;

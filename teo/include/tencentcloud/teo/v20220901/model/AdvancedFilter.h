@@ -35,8 +35,8 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Description key-value pair filter, which is used for conditional filtering queries and supports fuzzy query. For example, filter by ID, name, and status.
-If there are multiple Filters, the logical relationship between them is AND.
+                * Describes key-value pair filters used for conditional filtering queries and supports fuzzy queries, such as filtering by ID, name, and status.
+If there are multiple Filters, the logical relationship between the Filters is AND.
 If there are multiple Values in the same Filter, the logical relationship between the Values under the same Filter is OR.
                 */
                 class AdvancedFilter : public AbstractModel
@@ -91,15 +91,15 @@ If there are multiple Values in the same Filter, the logical relationship betwee
                     bool ValuesHasBeenSet() const;
 
                     /**
-                     * 获取Whether to enable fuzzy query.
-                     * @return Fuzzy Whether to enable fuzzy query.
+                     * 获取Indicates whether fuzzy query is enabled.
+                     * @return Fuzzy Indicates whether fuzzy query is enabled.
                      * 
                      */
                     bool GetFuzzy() const;
 
                     /**
-                     * 设置Whether to enable fuzzy query.
-                     * @param _fuzzy Whether to enable fuzzy query.
+                     * 设置Indicates whether fuzzy query is enabled.
+                     * @param _fuzzy Indicates whether fuzzy query is enabled.
                      * 
                      */
                     void SetFuzzy(const bool& _fuzzy);
@@ -126,7 +126,7 @@ If there are multiple Values in the same Filter, the logical relationship betwee
                     bool m_valuesHasBeenSet;
 
                     /**
-                     * Whether to enable fuzzy query.
+                     * Indicates whether fuzzy query is enabled.
                      */
                     bool m_fuzzy;
                     bool m_fuzzyHasBeenSet;

@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取Source language code. Maximum 16 characters, such as zh (Chinese), en (English).
-                     * @return Source Source language code. Maximum 16 characters, such as zh (Chinese), en (English).
+                     * 获取Source language code. Maximum 16 characters. For example: zh (Chinese), en (English).
+                     * @return Source Source language code. Maximum 16 characters. For example: zh (Chinese), en (English).
                      * 
                      */
                     std::string GetSource() const;
 
                     /**
-                     * 设置Source language code. Maximum 16 characters, such as zh (Chinese), en (English).
-                     * @param _source Source language code. Maximum 16 characters, such as zh (Chinese), en (English).
+                     * 设置Source language code. Maximum 16 characters. For example: zh (Chinese), en (English).
+                     * @param _source Source language code. Maximum 16 characters. For example: zh (Chinese), en (English).
                      * 
                      */
                     void SetSource(const std::string& _source);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool SourceHasBeenSet() const;
 
                     /**
-                     * 获取Target language code. Maximum 16 characters, such as zh (Chinese), en (English).
-                     * @return Target Target language code. Maximum 16 characters, such as zh (Chinese), en (English).
+                     * 获取Code of the target language. Maximum 16 characters. For example: zh (Chinese), en (English).
+                     * @return Target Code of the target language. Maximum 16 characters. For example: zh (Chinese), en (English).
                      * 
                      */
                     std::string GetTarget() const;
 
                     /**
-                     * 设置Target language code. Maximum 16 characters, such as zh (Chinese), en (English).
-                     * @param _target Target language code. Maximum 16 characters, such as zh (Chinese), en (English).
+                     * 设置Code of the target language. Maximum 16 characters. For example: zh (Chinese), en (English).
+                     * @param _target Code of the target language. Maximum 16 characters. For example: zh (Chinese), en (English).
                      * 
                      */
                     void SetTarget(const std::string& _target);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool TargetHasBeenSet() const;
 
                     /**
-                     * 获取Termbase description. Maximum 255 characters.
-                     * @return Description Termbase description. Maximum 255 characters.
+                     * 获取Terminology repository description. Maximum length: 255 characters.
+                     * @return Description Terminology repository description. Maximum length: 255 characters.
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置Termbase description. Maximum 255 characters.
-                     * @param _description Termbase description. Maximum 255 characters.
+                     * 设置Terminology repository description. Maximum length: 255 characters.
+                     * @param _description Terminology repository description. Maximum length: 255 characters.
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -135,19 +135,19 @@ namespace TencentCloud
                     bool m_nameHasBeenSet;
 
                     /**
-                     * Source language code. Maximum 16 characters, such as zh (Chinese), en (English).
+                     * Source language code. Maximum 16 characters. For example: zh (Chinese), en (English).
                      */
                     std::string m_source;
                     bool m_sourceHasBeenSet;
 
                     /**
-                     * Target language code. Maximum 16 characters, such as zh (Chinese), en (English).
+                     * Code of the target language. Maximum 16 characters. For example: zh (Chinese), en (English).
                      */
                     std::string m_target;
                     bool m_targetHasBeenSet;
 
                     /**
-                     * Termbase description. Maximum 255 characters.
+                     * Terminology repository description. Maximum length: 255 characters.
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;

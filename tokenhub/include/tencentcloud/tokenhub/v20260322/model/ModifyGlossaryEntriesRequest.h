@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Termbase ID. Obtain through the API DescribeGlossaries.
-                     * @return GlossaryId Termbase ID. Obtain through the API DescribeGlossaries.
+                     * 获取Termbase ID. You can obtain it through the DescribeGlossaries API.
+                     * @return GlossaryId Termbase ID. You can obtain it through the DescribeGlossaries API.
                      * 
                      */
                     std::string GetGlossaryId() const;
 
                     /**
-                     * 设置Termbase ID. Obtain through the API DescribeGlossaries.
-                     * @param _glossaryId Termbase ID. Obtain through the API DescribeGlossaries.
+                     * 设置Termbase ID. You can obtain it through the DescribeGlossaries API.
+                     * @param _glossaryId Termbase ID. You can obtain it through the DescribeGlossaries API.
                      * 
                      */
                     void SetGlossaryId(const std::string& _glossaryId);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool GlossaryIdHasBeenSet() const;
 
                     /**
-                     * 获取Terminology entry list. At a time 200.
-                     * @return Entries Terminology entry list. At a time 200.
+                     * 获取Terminology entry list. Up to 200 at a time.
+                     * @return Entries Terminology entry list. Up to 200 at a time.
                      * 
                      */
                     std::vector<ModifyGlossaryEntryInput> GetEntries() const;
 
                     /**
-                     * 设置Terminology entry list. At a time 200.
-                     * @param _entries Terminology entry list. At a time 200.
+                     * 设置Terminology entry list. Up to 200 at a time.
+                     * @param _entries Terminology entry list. Up to 200 at a time.
                      * 
                      */
                     void SetEntries(const std::vector<ModifyGlossaryEntryInput>& _entries);
@@ -88,13 +88,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Termbase ID. Obtain through the API DescribeGlossaries.
+                     * Termbase ID. You can obtain it through the DescribeGlossaries API.
                      */
                     std::string m_glossaryId;
                     bool m_glossaryIdHasBeenSet;
 
                     /**
-                     * Terminology entry list. At a time 200.
+                     * Terminology entry list. Up to 200 at a time.
                      */
                     std::vector<ModifyGlossaryEntryInput> m_entries;
                     bool m_entriesHasBeenSet;

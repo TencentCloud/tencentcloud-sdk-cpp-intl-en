@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Total quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
-                     * @return TotalQuota Total quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
+                     * 获取Total quota. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
+                     * @return TotalQuota Total quota. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
                      * 
                      */
                     std::string GetTotalQuota() const;
 
                     /**
-                     * 设置Total quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
-                     * @param _totalQuota Total quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
+                     * 设置Total quota. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
+                     * @param _totalQuota Total quota. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
                      * 
                      */
                     void SetTotalQuota(const std::string& _totalQuota);
@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool SharedUsedHasBeenSet() const;
 
                     /**
-                     * 获取Current period limit. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
-                     * @return CycleQuota Current period limit. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
+                     * 获取Current quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
+                     * @return CycleQuota Current quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
                      * 
                      */
                     std::string GetCycleQuota() const;
 
                     /**
-                     * 设置Current period limit. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
-                     * @param _cycleQuota Current period limit. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
+                     * 设置Current quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
+                     * @param _cycleQuota Current quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
                      * 
                      */
                     void SetCycleQuota(const std::string& _cycleQuota);
@@ -322,7 +322,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Total quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
+                     * Total quota. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
                      */
                     std::string m_totalQuota;
                     bool m_totalQuotaHasBeenSet;
@@ -382,7 +382,7 @@ namespace TencentCloud
                     bool m_sharedUsedHasBeenSet;
 
                     /**
-                     * Current period limit. The unit varies by package type: credits (Enterprise Edition Professional), tokens (Enterprise Edition auto).
+                     * Current quota. The unit is determined by the package type: credits for the Enterprise Professional package and tokens for the Enterprise auto package.
                      */
                     std::string m_cycleQuota;
                     bool m_cycleQuotaHasBeenSet;

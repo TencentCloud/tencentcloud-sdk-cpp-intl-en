@@ -349,6 +349,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/ModifyEdgeKVNamespaceRequest.h
   include/tencentcloud/teo/v20220901/model/PrepaidPlanParam.h
   include/tencentcloud/teo/v20220901/model/MinimalRequestBodyTransferRate.h
+  include/tencentcloud/teo/v20220901/model/ManagedRuleAction.h
   include/tencentcloud/teo/v20220901/model/AccessURLRedirectQueryString.h
   include/tencentcloud/teo/v20220901/model/BrowserImpersonationDetectionRule.h
   include/tencentcloud/teo/v20220901/model/DescribeInferenceAPITokensRequest.h
@@ -407,7 +408,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/IdentifyZoneResponse.h
   include/tencentcloud/teo/v20220901/model/DescribeSecurityAPIServiceRequest.h
   include/tencentcloud/teo/v20220901/model/UpstreamRequestQueryString.h
-  include/tencentcloud/teo/v20220901/model/FloatTimingDataItem.h
+  include/tencentcloud/teo/v20220901/model/CreateLogStoreResponse.h
   include/tencentcloud/teo/v20220901/model/DeleteJustInTimeTranscodeTemplatesRequest.h
   include/tencentcloud/teo/v20220901/model/ConfigGroupFunctionRegionSelection.h
   include/tencentcloud/teo/v20220901/model/ModifyLoadBalancerResponse.h
@@ -455,6 +456,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/OriginGroupReference.h
   include/tencentcloud/teo/v20220901/model/DeleteLoadBalancerRequest.h
   include/tencentcloud/teo/v20220901/model/CacheKeyCookie.h
+  include/tencentcloud/teo/v20220901/model/ModifyLogStoreRequest.h
   include/tencentcloud/teo/v20220901/model/DescribeInferenceServicesResponse.h
   include/tencentcloud/teo/v20220901/model/ExceptUserRule.h
   include/tencentcloud/teo/v20220901/model/SecEntry.h
@@ -462,6 +464,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/ModifySecurityAPIServiceRequest.h
   include/tencentcloud/teo/v20220901/model/CreateInferenceAPITokenResponse.h
   include/tencentcloud/teo/v20220901/model/InferenceServiceDeploymentLogInfo.h
+  include/tencentcloud/teo/v20220901/model/LogStoreDeliveryInfo.h
   include/tencentcloud/teo/v20220901/model/StandardDebugParameters.h
   include/tencentcloud/teo/v20220901/model/ConfigGroupVersionInfo.h
   include/tencentcloud/teo/v20220901/model/VerifyOwnershipResponse.h
@@ -489,6 +492,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/DeleteCustomErrorPageRequest.h
   include/tencentcloud/teo/v20220901/model/CustomField.h
   include/tencentcloud/teo/v20220901/model/RangeOriginPullParameters.h
+  include/tencentcloud/teo/v20220901/model/ModifyCustomGroupResponse.h
   include/tencentcloud/teo/v20220901/model/ApplyFreeCertificateResponse.h
   include/tencentcloud/teo/v20220901/model/FloatTimingTypeValue.h
   include/tencentcloud/teo/v20220901/model/BrowserImpersonationDetectionAction.h
@@ -588,6 +592,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/Task.h
   include/tencentcloud/teo/v20220901/model/CreateZoneRequest.h
   include/tencentcloud/teo/v20220901/model/CreateInferenceAPITokenRequest.h
+  include/tencentcloud/teo/v20220901/model/LogStoreDataSource.h
   include/tencentcloud/teo/v20220901/model/DescribeSecurityIPGroupRequest.h
   include/tencentcloud/teo/v20220901/model/ZoneConfig.h
   include/tencentcloud/teo/v20220901/model/DescribeTimingL7OriginPullDataRequest.h
@@ -693,6 +698,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/RuleCondition.h
   include/tencentcloud/teo/v20220901/model/DescribeOverviewL7DataResponse.h
   include/tencentcloud/teo/v20220901/model/DescribeSecurityPolicyRequest.h
+  include/tencentcloud/teo/v20220901/model/OriginGroup.h
   include/tencentcloud/teo/v20220901/model/DescribeTimingFunctionAnalysisDataRequest.h
   include/tencentcloud/teo/v20220901/model/DescribeEnvironmentsResponse.h
   include/tencentcloud/teo/v20220901/model/CacheParameters.h
@@ -805,10 +811,10 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/FailReason.h
   include/tencentcloud/teo/v20220901/model/ConfigGroupFunctionTrigger.h
   include/tencentcloud/teo/v20220901/model/ModifyHostsCertificateRequest.h
-  include/tencentcloud/teo/v20220901/model/ModifyCustomGroupResponse.h
+  include/tencentcloud/teo/v20220901/model/DescribeLogStoresRequest.h
   include/tencentcloud/teo/v20220901/model/ModifyOriginGroupResponse.h
   include/tencentcloud/teo/v20220901/model/DeleteAccelerationDomainsRequest.h
-  include/tencentcloud/teo/v20220901/model/ManagedRuleAction.h
+  include/tencentcloud/teo/v20220901/model/DescribeLogStoresResponse.h
   include/tencentcloud/teo/v20220901/model/RenewPlanResponse.h
   include/tencentcloud/teo/v20220901/model/CustomErrorPage.h
   include/tencentcloud/teo/v20220901/model/DescribeDeployHistoryRequest.h
@@ -833,6 +839,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/DescribeL7AccSettingResponse.h
   include/tencentcloud/teo/v20220901/model/UpstreamHTTP2Parameters.h
   include/tencentcloud/teo/v20220901/model/ModifyAliasDomainRequest.h
+  include/tencentcloud/teo/v20220901/model/LogStore.h
   include/tencentcloud/teo/v20220901/model/OriginInfo.h
   include/tencentcloud/teo/v20220901/model/CreateDnsRecordRequest.h
   include/tencentcloud/teo/v20220901/model/ModifyCustomGroupRequest.h
@@ -869,7 +876,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/CustomVariableOperationRuleAction.h
   include/tencentcloud/teo/v20220901/model/FileAscriptionInfo.h
   include/tencentcloud/teo/v20220901/model/CreateRealtimeLogDeliveryTaskResponse.h
-  include/tencentcloud/teo/v20220901/model/SessionIdAffinityConfig.h
+  include/tencentcloud/teo/v20220901/model/FloatTimingDataItem.h
   include/tencentcloud/teo/v20220901/model/DescribeTopL7CacheDataResponse.h
   include/tencentcloud/teo/v20220901/model/DescribeFunctionRuntimeEnvironmentResponse.h
   include/tencentcloud/teo/v20220901/model/DescribeInferenceServiceDeploymentLogsRequest.h
@@ -940,6 +947,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/ModifyApplicationProxyResponse.h
   include/tencentcloud/teo/v20220901/model/ModifySecurityIPGroupResponse.h
   include/tencentcloud/teo/v20220901/model/SecurityType.h
+  include/tencentcloud/teo/v20220901/model/DeleteLogStoreResponse.h
   include/tencentcloud/teo/v20220901/model/ZoneSetting.h
   include/tencentcloud/teo/v20220901/model/ModifyL4ProxyRequest.h
   include/tencentcloud/teo/v20220901/model/DescribeSecurityJSInjectionRuleRequest.h
@@ -961,6 +969,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/DescribeMultiPathGatewayResponse.h
   include/tencentcloud/teo/v20220901/model/IPRegionInfo.h
   include/tencentcloud/teo/v20220901/model/CustomGroupReference.h
+  include/tencentcloud/teo/v20220901/model/DeleteLogStoreRequest.h
   include/tencentcloud/teo/v20220901/model/DestroyPlanResponse.h
   include/tencentcloud/teo/v20220901/model/CreateSecurityAPIResourceRequest.h
   include/tencentcloud/teo/v20220901/model/TLSConfigParameters.h
@@ -985,8 +994,9 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/DescribeOriginProtectionRequest.h
   include/tencentcloud/teo/v20220901/model/DeleteContentIdentifierResponse.h
   include/tencentcloud/teo/v20220901/model/DescribeHostsSettingRequest.h
+  include/tencentcloud/teo/v20220901/model/CreateLogStoreRequest.h
   include/tencentcloud/teo/v20220901/model/DescribeDDoSAttackEventRequest.h
-  include/tencentcloud/teo/v20220901/model/OriginGroup.h
+  include/tencentcloud/teo/v20220901/model/ModifyLogStoreResponse.h
   include/tencentcloud/teo/v20220901/model/ModifySecurityIPGroupRequest.h
   include/tencentcloud/teo/v20220901/model/DescribeFunctionReplicasRequest.h
   include/tencentcloud/teo/v20220901/model/ZoneFullConfig.h
@@ -1135,6 +1145,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/ModifyApplicationProxyStatusResponse.h
   include/tencentcloud/teo/v20220901/model/DescribeInferenceHardwareSpecificationsRequest.h
   include/tencentcloud/teo/v20220901/model/DescribeMultiPathGatewayLineResponse.h
+  include/tencentcloud/teo/v20220901/model/SessionIdAffinityConfig.h
   include/tencentcloud/teo/v20220901/model/OriginGroupInLoadBalancer.h
   include/tencentcloud/teo/v20220901/model/FunctionRuleCondition.h
   include/tencentcloud/teo/v20220901/model/HTTPResponseParameters.h
@@ -1570,6 +1581,7 @@ set(teo_src
   src/v20220901/model/ModifyEdgeKVNamespaceRequest.cpp
   src/v20220901/model/PrepaidPlanParam.cpp
   src/v20220901/model/MinimalRequestBodyTransferRate.cpp
+  src/v20220901/model/ManagedRuleAction.cpp
   src/v20220901/model/AccessURLRedirectQueryString.cpp
   src/v20220901/model/BrowserImpersonationDetectionRule.cpp
   src/v20220901/model/DescribeInferenceAPITokensRequest.cpp
@@ -1628,7 +1640,7 @@ set(teo_src
   src/v20220901/model/IdentifyZoneResponse.cpp
   src/v20220901/model/DescribeSecurityAPIServiceRequest.cpp
   src/v20220901/model/UpstreamRequestQueryString.cpp
-  src/v20220901/model/FloatTimingDataItem.cpp
+  src/v20220901/model/CreateLogStoreResponse.cpp
   src/v20220901/model/DeleteJustInTimeTranscodeTemplatesRequest.cpp
   src/v20220901/model/ConfigGroupFunctionRegionSelection.cpp
   src/v20220901/model/ModifyLoadBalancerResponse.cpp
@@ -1676,6 +1688,7 @@ set(teo_src
   src/v20220901/model/OriginGroupReference.cpp
   src/v20220901/model/DeleteLoadBalancerRequest.cpp
   src/v20220901/model/CacheKeyCookie.cpp
+  src/v20220901/model/ModifyLogStoreRequest.cpp
   src/v20220901/model/DescribeInferenceServicesResponse.cpp
   src/v20220901/model/ExceptUserRule.cpp
   src/v20220901/model/SecEntry.cpp
@@ -1683,6 +1696,7 @@ set(teo_src
   src/v20220901/model/ModifySecurityAPIServiceRequest.cpp
   src/v20220901/model/CreateInferenceAPITokenResponse.cpp
   src/v20220901/model/InferenceServiceDeploymentLogInfo.cpp
+  src/v20220901/model/LogStoreDeliveryInfo.cpp
   src/v20220901/model/StandardDebugParameters.cpp
   src/v20220901/model/ConfigGroupVersionInfo.cpp
   src/v20220901/model/VerifyOwnershipResponse.cpp
@@ -1710,6 +1724,7 @@ set(teo_src
   src/v20220901/model/DeleteCustomErrorPageRequest.cpp
   src/v20220901/model/CustomField.cpp
   src/v20220901/model/RangeOriginPullParameters.cpp
+  src/v20220901/model/ModifyCustomGroupResponse.cpp
   src/v20220901/model/ApplyFreeCertificateResponse.cpp
   src/v20220901/model/FloatTimingTypeValue.cpp
   src/v20220901/model/BrowserImpersonationDetectionAction.cpp
@@ -1809,6 +1824,7 @@ set(teo_src
   src/v20220901/model/Task.cpp
   src/v20220901/model/CreateZoneRequest.cpp
   src/v20220901/model/CreateInferenceAPITokenRequest.cpp
+  src/v20220901/model/LogStoreDataSource.cpp
   src/v20220901/model/DescribeSecurityIPGroupRequest.cpp
   src/v20220901/model/ZoneConfig.cpp
   src/v20220901/model/DescribeTimingL7OriginPullDataRequest.cpp
@@ -1914,6 +1930,7 @@ set(teo_src
   src/v20220901/model/RuleCondition.cpp
   src/v20220901/model/DescribeOverviewL7DataResponse.cpp
   src/v20220901/model/DescribeSecurityPolicyRequest.cpp
+  src/v20220901/model/OriginGroup.cpp
   src/v20220901/model/DescribeTimingFunctionAnalysisDataRequest.cpp
   src/v20220901/model/DescribeEnvironmentsResponse.cpp
   src/v20220901/model/CacheParameters.cpp
@@ -2026,10 +2043,10 @@ set(teo_src
   src/v20220901/model/FailReason.cpp
   src/v20220901/model/ConfigGroupFunctionTrigger.cpp
   src/v20220901/model/ModifyHostsCertificateRequest.cpp
-  src/v20220901/model/ModifyCustomGroupResponse.cpp
+  src/v20220901/model/DescribeLogStoresRequest.cpp
   src/v20220901/model/ModifyOriginGroupResponse.cpp
   src/v20220901/model/DeleteAccelerationDomainsRequest.cpp
-  src/v20220901/model/ManagedRuleAction.cpp
+  src/v20220901/model/DescribeLogStoresResponse.cpp
   src/v20220901/model/RenewPlanResponse.cpp
   src/v20220901/model/CustomErrorPage.cpp
   src/v20220901/model/DescribeDeployHistoryRequest.cpp
@@ -2054,6 +2071,7 @@ set(teo_src
   src/v20220901/model/DescribeL7AccSettingResponse.cpp
   src/v20220901/model/UpstreamHTTP2Parameters.cpp
   src/v20220901/model/ModifyAliasDomainRequest.cpp
+  src/v20220901/model/LogStore.cpp
   src/v20220901/model/OriginInfo.cpp
   src/v20220901/model/CreateDnsRecordRequest.cpp
   src/v20220901/model/ModifyCustomGroupRequest.cpp
@@ -2090,7 +2108,7 @@ set(teo_src
   src/v20220901/model/CustomVariableOperationRuleAction.cpp
   src/v20220901/model/FileAscriptionInfo.cpp
   src/v20220901/model/CreateRealtimeLogDeliveryTaskResponse.cpp
-  src/v20220901/model/SessionIdAffinityConfig.cpp
+  src/v20220901/model/FloatTimingDataItem.cpp
   src/v20220901/model/DescribeTopL7CacheDataResponse.cpp
   src/v20220901/model/DescribeFunctionRuntimeEnvironmentResponse.cpp
   src/v20220901/model/DescribeInferenceServiceDeploymentLogsRequest.cpp
@@ -2161,6 +2179,7 @@ set(teo_src
   src/v20220901/model/ModifyApplicationProxyResponse.cpp
   src/v20220901/model/ModifySecurityIPGroupResponse.cpp
   src/v20220901/model/SecurityType.cpp
+  src/v20220901/model/DeleteLogStoreResponse.cpp
   src/v20220901/model/ZoneSetting.cpp
   src/v20220901/model/ModifyL4ProxyRequest.cpp
   src/v20220901/model/DescribeSecurityJSInjectionRuleRequest.cpp
@@ -2182,6 +2201,7 @@ set(teo_src
   src/v20220901/model/DescribeMultiPathGatewayResponse.cpp
   src/v20220901/model/IPRegionInfo.cpp
   src/v20220901/model/CustomGroupReference.cpp
+  src/v20220901/model/DeleteLogStoreRequest.cpp
   src/v20220901/model/DestroyPlanResponse.cpp
   src/v20220901/model/CreateSecurityAPIResourceRequest.cpp
   src/v20220901/model/TLSConfigParameters.cpp
@@ -2206,8 +2226,9 @@ set(teo_src
   src/v20220901/model/DescribeOriginProtectionRequest.cpp
   src/v20220901/model/DeleteContentIdentifierResponse.cpp
   src/v20220901/model/DescribeHostsSettingRequest.cpp
+  src/v20220901/model/CreateLogStoreRequest.cpp
   src/v20220901/model/DescribeDDoSAttackEventRequest.cpp
-  src/v20220901/model/OriginGroup.cpp
+  src/v20220901/model/ModifyLogStoreResponse.cpp
   src/v20220901/model/ModifySecurityIPGroupRequest.cpp
   src/v20220901/model/DescribeFunctionReplicasRequest.cpp
   src/v20220901/model/ZoneFullConfig.cpp
@@ -2356,6 +2377,7 @@ set(teo_src
   src/v20220901/model/ModifyApplicationProxyStatusResponse.cpp
   src/v20220901/model/DescribeInferenceHardwareSpecificationsRequest.cpp
   src/v20220901/model/DescribeMultiPathGatewayLineResponse.cpp
+  src/v20220901/model/SessionIdAffinityConfig.cpp
   src/v20220901/model/OriginGroupInLoadBalancer.cpp
   src/v20220901/model/FunctionRuleCondition.cpp
   src/v20220901/model/HTTPResponseParameters.cpp

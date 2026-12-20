@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Termbase detail
+                * Termbase description
                 */
                 class GlossaryItem : public AbstractModel
                 {
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool GlossaryIdHasBeenSet() const;
 
                     /**
-                     * 获取Terminology repository name.
-                     * @return Name Terminology repository name.
+                     * 获取Termbase name.
+                     * @return Name Termbase name.
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置Terminology repository name.
-                     * @param _name Terminology repository name.
+                     * 设置Termbase name.
+                     * @param _name Termbase name.
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取Repository description.
-                     * @return Description Repository description.
+                     * 获取Terminology repository description.
+                     * @return Description Terminology repository description.
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置Repository description.
-                     * @param _description Repository description.
+                     * 设置Terminology repository description.
+                     * @param _description Terminology repository description.
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -202,13 +202,13 @@ namespace TencentCloud
                     bool m_glossaryIdHasBeenSet;
 
                     /**
-                     * Terminology repository name.
+                     * Termbase name.
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * Repository description.
+                     * Terminology repository description.
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;

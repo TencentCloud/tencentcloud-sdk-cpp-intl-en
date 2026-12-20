@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Modify terminology entry
+                * Modify a terminology entry
                 */
                 class ModifyGlossaryEntryInput : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
-                     * @return EntryId Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
+                     * 获取Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
+                     * @return EntryId Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
                      * 
                      */
                     std::string GetEntryId() const;
 
                     /**
-                     * 设置Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
-                     * @param _entryId Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
+                     * 设置Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
+                     * @param _entryId Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
                      * 
                      */
                     void SetEntryId(const std::string& _entryId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool EntryIdHasBeenSet() const;
 
                     /**
-                     * 获取Source language terminology. Maximum 1000 characters. If not passed, remain unchanged.
-                     * @return SourceTerm Source language terminology. Maximum 1000 characters. If not passed, remain unchanged.
+                     * 获取Terminology of the source language. Maximum length: 1000 characters. If not specified, it remains unchanged.
+                     * @return SourceTerm Terminology of the source language. Maximum length: 1000 characters. If not specified, it remains unchanged.
                      * 
                      */
                     std::string GetSourceTerm() const;
 
                     /**
-                     * 设置Source language terminology. Maximum 1000 characters. If not passed, remain unchanged.
-                     * @param _sourceTerm Source language terminology. Maximum 1000 characters. If not passed, remain unchanged.
+                     * 设置Terminology of the source language. Maximum length: 1000 characters. If not specified, it remains unchanged.
+                     * @param _sourceTerm Terminology of the source language. Maximum length: 1000 characters. If not specified, it remains unchanged.
                      * 
                      */
                     void SetSourceTerm(const std::string& _sourceTerm);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool SourceTermHasBeenSet() const;
 
                     /**
-                     * 获取Target language terminology. Maximum 1000 characters. Remain unchanged if not passed.
-                     * @return TargetTerm Target language terminology. Maximum 1000 characters. Remain unchanged if not passed.
+                     * 获取Terminology of the target language. Maximum length: 1000 characters. If not passed, it remains unchanged.
+                     * @return TargetTerm Terminology of the target language. Maximum length: 1000 characters. If not passed, it remains unchanged.
                      * 
                      */
                     std::string GetTargetTerm() const;
 
                     /**
-                     * 设置Target language terminology. Maximum 1000 characters. Remain unchanged if not passed.
-                     * @param _targetTerm Target language terminology. Maximum 1000 characters. Remain unchanged if not passed.
+                     * 设置Terminology of the target language. Maximum length: 1000 characters. If not passed, it remains unchanged.
+                     * @param _targetTerm Terminology of the target language. Maximum length: 1000 characters. If not passed, it remains unchanged.
                      * 
                      */
                     void SetTargetTerm(const std::string& _targetTerm);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
+                     * Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
                      */
                     std::string m_entryId;
                     bool m_entryIdHasBeenSet;
 
                     /**
-                     * Source language terminology. Maximum 1000 characters. If not passed, remain unchanged.
+                     * Terminology of the source language. Maximum length: 1000 characters. If not specified, it remains unchanged.
                      */
                     std::string m_sourceTerm;
                     bool m_sourceTermHasBeenSet;
 
                     /**
-                     * Target language terminology. Maximum 1000 characters. Remain unchanged if not passed.
+                     * Terminology of the target language. Maximum length: 1000 characters. If not passed, it remains unchanged.
                      */
                     std::string m_targetTerm;
                     bool m_targetTermHasBeenSet;

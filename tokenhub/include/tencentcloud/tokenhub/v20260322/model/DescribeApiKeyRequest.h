@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Platform type. Currently supported values: maas.
-                     * @return Platform Platform type. Currently supported values: maas.
+                     * 获取Platform type. Currently supported value: maas
+                     * @return Platform Platform type. Currently supported value: maas
                      * 
                      */
                     std::string GetPlatform() const;
 
                     /**
-                     * 设置Platform type. Currently supported values: maas.
-                     * @param _platform Platform type. Currently supported values: maas.
+                     * 设置Platform type. Currently supported value: maas
+                     * @param _platform Platform type. Currently supported value: maas
                      * 
                      */
                     void SetPlatform(const std::string& _platform);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool PlatformHasBeenSet() const;
 
                     /**
-                     * 获取API Key ID. At least one of this or ApiKey is required. Prioritize ApiKeyId.
-                     * @return ApiKeyId API Key ID. At least one of this or ApiKey is required. Prioritize ApiKeyId.
+                     * 获取API Key ID. Either this or ApiKey must be imported, with ApiKeyId prioritized.
+                     * @return ApiKeyId API Key ID. Either this or ApiKey must be imported, with ApiKeyId prioritized.
                      * 
                      */
                     std::string GetApiKeyId() const;
 
                     /**
-                     * 设置API Key ID. At least one of this or ApiKey is required. Prioritize ApiKeyId.
-                     * @param _apiKeyId API Key ID. At least one of this or ApiKey is required. Prioritize ApiKeyId.
+                     * 设置API Key ID. Either this or ApiKey must be imported, with ApiKeyId prioritized.
+                     * @param _apiKeyId API Key ID. Either this or ApiKey must be imported, with ApiKeyId prioritized.
                      * 
                      */
                     void SetApiKeyId(const std::string& _apiKeyId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool ApiKeyIdHasBeenSet() const;
 
                     /**
-                     * 获取API key plaintext. At least one of it and ApiKeyId must be imported.
-                     * @return ApiKey API key plaintext. At least one of it and ApiKeyId must be imported.
+                     * 获取API key plaintext. Either this parameter or ApiKeyId must be passed in.
+                     * @return ApiKey API key plaintext. Either this parameter or ApiKeyId must be passed in.
                      * 
                      */
                     std::string GetApiKey() const;
 
                     /**
-                     * 设置API key plaintext. At least one of it and ApiKeyId must be imported.
-                     * @param _apiKey API key plaintext. At least one of it and ApiKeyId must be imported.
+                     * 设置API key plaintext. Either this parameter or ApiKeyId must be passed in.
+                     * @param _apiKey API key plaintext. Either this parameter or ApiKeyId must be passed in.
                      * 
                      */
                     void SetApiKey(const std::string& _apiKey);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Platform type. Currently supported values: maas.
+                     * Platform type. Currently supported value: maas
                      */
                     std::string m_platform;
                     bool m_platformHasBeenSet;
 
                     /**
-                     * API Key ID. At least one of this or ApiKey is required. Prioritize ApiKeyId.
+                     * API Key ID. Either this or ApiKey must be imported, with ApiKeyId prioritized.
                      */
                     std::string m_apiKeyId;
                     bool m_apiKeyIdHasBeenSet;
 
                     /**
-                     * API key plaintext. At least one of it and ApiKeyId must be imported.
+                     * API key plaintext. Either this parameter or ApiKeyId must be passed in.
                      */
                     std::string m_apiKey;
                     bool m_apiKeyHasBeenSet;

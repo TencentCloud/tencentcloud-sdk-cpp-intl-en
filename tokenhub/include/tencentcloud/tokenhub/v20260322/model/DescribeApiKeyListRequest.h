@@ -45,15 +45,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Platform type. Currently supported values: maas.
-                     * @return Platform Platform type. Currently supported values: maas.
+                     * 获取Platform type. Currently supported value: maas.
+                     * @return Platform Platform type. Currently supported value: maas.
                      * 
                      */
                     std::string GetPlatform() const;
 
                     /**
-                     * 设置Platform type. Currently supported values: maas.
-                     * @param _platform Platform type. Currently supported values: maas.
+                     * 设置Platform type. Currently supported value: maas.
+                     * @param _platform Platform type. Currently supported value: maas.
                      * 
                      */
                     void SetPlatform(const std::string& _platform);
@@ -66,15 +66,15 @@ namespace TencentCloud
                     bool PlatformHasBeenSet() const;
 
                     /**
-                     * 获取Number of returned results, defaults to 20, maximum value 100.
-                     * @return Limit Number of returned results, defaults to 20, maximum value 100.
+                     * 获取Number of returned results. Default value: 20. Maximum value: 100.
+                     * @return Limit Number of returned results. Default value: 20. Maximum value: 100.
                      * 
                      */
                     int64_t GetLimit() const;
 
                     /**
-                     * 设置Number of returned results, defaults to 20, maximum value 100.
-                     * @param _limit Number of returned results, defaults to 20, maximum value 100.
+                     * 设置Number of returned results. Default value: 20. Maximum value: 100.
+                     * @param _limit Number of returned results. Default value: 20. Maximum value: 100.
                      * 
                      */
                     void SetLimit(const int64_t& _limit);
@@ -108,15 +108,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取Filter condition list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
-                     * @return Filters Filter condition list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
+                     * 获取Filter criteria list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
+                     * @return Filters Filter criteria list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
                      * 
                      */
                     std::vector<RequestFilter> GetFilters() const;
 
                     /**
-                     * 设置Filter condition list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
-                     * @param _filters Filter condition list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
+                     * 设置Filter criteria list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
+                     * @param _filters Filter criteria list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
                      * 
                      */
                     void SetFilters(const std::vector<RequestFilter>& _filters);
@@ -129,15 +129,15 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取Sorting condition list. Supported sorting field: apiKeyName
-                     * @return Sorts Sorting condition list. Supported sorting field: apiKeyName
+                     * 获取List of sorting conditions. Supported sorting fields: apiKeyName.
+                     * @return Sorts List of sorting conditions. Supported sorting fields: apiKeyName.
                      * 
                      */
                     std::vector<RequestSort> GetSorts() const;
 
                     /**
-                     * 设置Sorting condition list. Supported sorting field: apiKeyName
-                     * @param _sorts Sorting condition list. Supported sorting field: apiKeyName
+                     * 设置List of sorting conditions. Supported sorting fields: apiKeyName.
+                     * @param _sorts List of sorting conditions. Supported sorting fields: apiKeyName.
                      * 
                      */
                     void SetSorts(const std::vector<RequestSort>& _sorts);
@@ -152,13 +152,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Platform type. Currently supported values: maas.
+                     * Platform type. Currently supported value: maas.
                      */
                     std::string m_platform;
                     bool m_platformHasBeenSet;
 
                     /**
-                     * Number of returned results, defaults to 20, maximum value 100.
+                     * Number of returned results. Default value: 20. Maximum value: 100.
                      */
                     int64_t m_limit;
                     bool m_limitHasBeenSet;
@@ -170,13 +170,13 @@ namespace TencentCloud
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * Filter condition list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
+                     * Filter criteria list. Supported filter fields: apikeyId (API Key ID), apiKeyName (name), platform (platform type), status (status), bindType (binding type).
                      */
                     std::vector<RequestFilter> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * Sorting condition list. Supported sorting field: apiKeyName
+                     * List of sorting conditions. Supported sorting fields: apiKeyName.
                      */
                     std::vector<RequestSort> m_sorts;
                     bool m_sortsHasBeenSet;

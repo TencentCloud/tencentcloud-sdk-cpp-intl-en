@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool ItemsHasBeenSet() const;
 
                     /**
-                     * 获取Total number of eligible terminology repositories.
-                     * @return TotalCount Total number of eligible terminology repositories.
+                     * 获取Total number of eligible terminology databases.
+                     * @return TotalCount Total number of eligible terminology databases.
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -87,8 +87,8 @@ namespace TencentCloud
                     bool CurrentHasBeenSet() const;
 
                     /**
-                     * 获取Size per page
-                     * @return PageSize Size per page
+                     * 获取Size per page.
+                     * @return PageSize Size per page.
                      * 
                      */
                     int64_t GetPageSize() const;
@@ -109,7 +109,7 @@ namespace TencentCloud
                     bool m_itemsHasBeenSet;
 
                     /**
-                     * Total number of eligible terminology repositories.
+                     * Total number of eligible terminology databases.
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
@@ -121,7 +121,7 @@ namespace TencentCloud
                     bool m_currentHasBeenSet;
 
                     /**
-                     * Size per page
+                     * Size per page.
                      */
                     int64_t m_pageSize;
                     bool m_pageSizeHasBeenSet;

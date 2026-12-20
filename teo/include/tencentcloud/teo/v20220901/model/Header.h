@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * HTTP header, used as input for the CreatePrefetchTask API
+                * Header information attached to purge and prefetch
                 */
                 class Header : public AbstractModel
                 {
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取HTTP header value
-                     * @return Value HTTP header value
+                     * 获取HTTP header value.
+                     * @return Value HTTP header value.
                      * 
                      */
                     std::string GetValue() const;
 
                     /**
-                     * 设置HTTP header value
-                     * @param _value HTTP header value
+                     * 设置HTTP header value.
+                     * @param _value HTTP header value.
                      * 
                      */
                     void SetValue(const std::string& _value);
@@ -97,7 +97,7 @@ namespace TencentCloud
                     bool m_nameHasBeenSet;
 
                     /**
-                     * HTTP header value
+                     * HTTP header value.
                      */
                     std::string m_value;
                     bool m_valueHasBeenSet;

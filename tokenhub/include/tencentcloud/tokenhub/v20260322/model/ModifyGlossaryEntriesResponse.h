@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Terminology entry list after modification.
-                     * @return Entries Terminology entry list after modification.
+                     * 获取List of terminology entries after modification.
+                     * @return Entries List of terminology entries after modification.
                      * 
                      */
                     std::vector<GlossaryEntryItem> GetEntries() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Terminology entry list after modification.
+                     * List of terminology entries after modification.
                      */
                     std::vector<GlossaryEntryItem> m_entries;
                     bool m_entriesHasBeenSet;

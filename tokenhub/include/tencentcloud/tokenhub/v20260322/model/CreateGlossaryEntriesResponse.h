@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取List of successfully created terminology entries.
-                     * @return Entries List of successfully created terminology entries.
+                     * 获取Entry list of successfully created terminology.
+                     * @return Entries Entry list of successfully created terminology.
                      * 
                      */
                     std::vector<GlossaryEntryItem> GetEntries() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * List of successfully created terminology entries.
+                     * Entry list of successfully created terminology.
                      */
                     std::vector<GlossaryEntryItem> m_entries;
                     bool m_entriesHasBeenSet;

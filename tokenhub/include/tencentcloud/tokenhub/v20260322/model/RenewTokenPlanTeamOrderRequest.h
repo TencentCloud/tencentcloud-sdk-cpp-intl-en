@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Package ID, which can be obtained through the DescribeTokenPlanList API.
-                     * @return TeamId Package ID, which can be obtained through the DescribeTokenPlanList API.
+                     * 获取Package ID. You can obtain it through the DescribeTokenPlanList API.
+                     * @return TeamId Package ID. You can obtain it through the DescribeTokenPlanList API.
                      * 
                      */
                     std::string GetTeamId() const;
 
                     /**
-                     * 设置Package ID, which can be obtained through the DescribeTokenPlanList API.
-                     * @param _teamId Package ID, which can be obtained through the DescribeTokenPlanList API.
+                     * 设置Package ID. You can obtain it through the DescribeTokenPlanList API.
+                     * @param _teamId Package ID. You can obtain it through the DescribeTokenPlanList API.
                      * 
                      */
                     void SetTeamId(const std::string& _teamId);
@@ -87,7 +87,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Package ID, which can be obtained through the DescribeTokenPlanList API.
+                     * Package ID. You can obtain it through the DescribeTokenPlanList API.
                      */
                     std::string m_teamId;
                     bool m_teamIdHasBeenSet;

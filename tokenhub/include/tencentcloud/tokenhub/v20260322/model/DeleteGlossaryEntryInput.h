@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Delete terminology entry
+                * Delete a terminology entry
                 */
                 class DeleteGlossaryEntryInput : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
-                     * @return EntryId Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
+                     * 获取Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
+                     * @return EntryId Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
                      * 
                      */
                     std::string GetEntryId() const;
 
                     /**
-                     * 设置Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
-                     * @param _entryId Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
+                     * 设置Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
+                     * @param _entryId Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
                      * 
                      */
                     void SetEntryId(const std::string& _entryId);
@@ -70,7 +70,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Terminology entry ID. Obtain through the API DescribeGlossaryEntries.
+                     * Term entry ID. You can obtain it through the DescribeGlossaryEntries API.
                      */
                     std::string m_entryId;
                     bool m_entryIdHasBeenSet;

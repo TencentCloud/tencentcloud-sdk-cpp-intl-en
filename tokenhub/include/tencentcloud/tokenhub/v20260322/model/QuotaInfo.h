@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool PkgIdHasBeenSet() const;
 
                     /**
-                     * 获取Package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
-                     * @return Status Package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
+                     * 获取Quota package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
+                     * @return Status Quota package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
                      * 
                      */
                     int64_t GetStatus() const;
 
                     /**
-                     * 设置Package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
-                     * @param _status Package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
+                     * 设置Quota package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
+                     * @param _status Quota package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
                      * 
                      */
                     void SetStatus(const int64_t& _status);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取Quota period. Value: d (by day), m (monthly), lifetime (total quota, no reset).
-                     * @return CycleUnit Quota period. Value: d (by day), m (monthly), lifetime (total quota, no reset).
+                     * 获取Quota cycle. Value: d (by day), m (by month), lifetime (total quota, no reset).
+                     * @return CycleUnit Quota cycle. Value: d (by day), m (by month), lifetime (total quota, no reset).
                      * 
                      */
                     std::string GetCycleUnit() const;
 
                     /**
-                     * 设置Quota period. Value: d (by day), m (monthly), lifetime (total quota, no reset).
-                     * @param _cycleUnit Quota period. Value: d (by day), m (monthly), lifetime (total quota, no reset).
+                     * 设置Quota cycle. Value: d (by day), m (by month), lifetime (total quota, no reset).
+                     * @param _cycleUnit Quota cycle. Value: d (by day), m (by month), lifetime (total quota, no reset).
                      * 
                      */
                     void SetCycleUnit(const std::string& _cycleUnit);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool CycleUnitHasBeenSet() const;
 
                     /**
-                     * 获取Dimensional quota total amount (number of tokens). Use string to avoid precision loss.
-                     * @return CycleCredits Dimensional quota total amount (number of tokens). Use string to avoid precision loss.
+                     * 获取Dimensional quota for the current period (total number of tokens). Use a string to avoid precision loss for large numbers.
+                     * @return CycleCredits Dimensional quota for the current period (total number of tokens). Use a string to avoid precision loss for large numbers.
                      * 
                      */
                     std::string GetCycleCredits() const;
 
                     /**
-                     * 设置Dimensional quota total amount (number of tokens). Use string to avoid precision loss.
-                     * @param _cycleCredits Dimensional quota total amount (number of tokens). Use string to avoid precision loss.
+                     * 设置Dimensional quota for the current period (total number of tokens). Use a string to avoid precision loss for large numbers.
+                     * @param _cycleCredits Dimensional quota for the current period (total number of tokens). Use a string to avoid precision loss for large numbers.
                      * 
                      */
                     void SetCycleCredits(const std::string& _cycleCredits);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool CycleCreditsHasBeenSet() const;
 
                     /**
-                     * 获取Dimensional used amount (number of tokens). Use string literal to avoid precision loss.
-                     * @return CycleUsed Dimensional used amount (number of tokens). Use string literal to avoid precision loss.
+                     * 获取Used amount in the current period for the dimension (number of tokens). Use a string to avoid precision loss for large numbers.
+                     * @return CycleUsed Used amount in the current period for the dimension (number of tokens). Use a string to avoid precision loss for large numbers.
                      * 
                      */
                     std::string GetCycleUsed() const;
 
                     /**
-                     * 设置Dimensional used amount (number of tokens). Use string literal to avoid precision loss.
-                     * @param _cycleUsed Dimensional used amount (number of tokens). Use string literal to avoid precision loss.
+                     * 设置Used amount in the current period for the dimension (number of tokens). Use a string to avoid precision loss for large numbers.
+                     * @param _cycleUsed Used amount in the current period for the dimension (number of tokens). Use a string to avoid precision loss for large numbers.
                      * 
                      */
                     void SetCycleUsed(const std::string& _cycleUsed);
@@ -202,25 +202,25 @@ namespace TencentCloud
                     bool m_pkgIdHasBeenSet;
 
                     /**
-                     * Package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
+                     * Quota package status. Value: 1 (normal), 3 (exhausted), 4 (terminated).
                      */
                     int64_t m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * Quota period. Value: d (by day), m (monthly), lifetime (total quota, no reset).
+                     * Quota cycle. Value: d (by day), m (by month), lifetime (total quota, no reset).
                      */
                     std::string m_cycleUnit;
                     bool m_cycleUnitHasBeenSet;
 
                     /**
-                     * Dimensional quota total amount (number of tokens). Use string to avoid precision loss.
+                     * Dimensional quota for the current period (total number of tokens). Use a string to avoid precision loss for large numbers.
                      */
                     std::string m_cycleCredits;
                     bool m_cycleCreditsHasBeenSet;
 
                     /**
-                     * Dimensional used amount (number of tokens). Use string literal to avoid precision loss.
+                     * Used amount in the current period for the dimension (number of tokens). Use a string to avoid precision loss for large numbers.
                      */
                     std::string m_cycleUsed;
                     bool m_cycleUsedHasBeenSet;

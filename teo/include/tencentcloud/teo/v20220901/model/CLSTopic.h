@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Configuration information of real-time log delivery to Tencent Cloud CLS.
+                * Configuration information for real-time log shipping to Tencent Cloud CLS.
                 */
                 class CLSTopic : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Tencent Cloud CLS log set ID.	
-                     * @return LogSetId Tencent Cloud CLS log set ID.	
+                     * 获取ID of the Tencent Cloud CLS logset.	
+                     * @return LogSetId ID of the Tencent Cloud CLS logset.	
                      * 
                      */
                     std::string GetLogSetId() const;
 
                     /**
-                     * 设置Tencent Cloud CLS log set ID.	
-                     * @param _logSetId Tencent Cloud CLS log set ID.	
+                     * 设置ID of the Tencent Cloud CLS logset.	
+                     * @param _logSetId ID of the Tencent Cloud CLS logset.	
                      * 
                      */
                     void SetLogSetId(const std::string& _logSetId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool LogSetIdHasBeenSet() const;
 
                     /**
-                     * 获取Tencent Cloud CLS log topic ID.
-                     * @return TopicId Tencent Cloud CLS log topic ID.
+                     * 获取ID of the Tencent Cloud CLS log topic.
+                     * @return TopicId ID of the Tencent Cloud CLS log topic.
                      * 
                      */
                     std::string GetTopicId() const;
 
                     /**
-                     * 设置Tencent Cloud CLS log topic ID.
-                     * @param _topicId Tencent Cloud CLS log topic ID.
+                     * 设置ID of the Tencent Cloud CLS log topic.
+                     * @param _topicId ID of the Tencent Cloud CLS log topic.
                      * 
                      */
                     void SetTopicId(const std::string& _topicId);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool TopicIdHasBeenSet() const;
 
                     /**
-                     * 获取Region of the Tencent Cloud CLS log set.
-                     * @return LogSetRegion Region of the Tencent Cloud CLS log set.
+                     * 获取Region where the Tencent Cloud CLS logset resides.
+                     * @return LogSetRegion Region where the Tencent Cloud CLS logset resides.
                      * 
                      */
                     std::string GetLogSetRegion() const;
 
                     /**
-                     * 设置Region of the Tencent Cloud CLS log set.
-                     * @param _logSetRegion Region of the Tencent Cloud CLS log set.
+                     * 设置Region where the Tencent Cloud CLS logset resides.
+                     * @param _logSetRegion Region where the Tencent Cloud CLS logset resides.
                      * 
                      */
                     void SetLogSetRegion(const std::string& _logSetRegion);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Tencent Cloud CLS log set ID.	
+                     * ID of the Tencent Cloud CLS logset.	
                      */
                     std::string m_logSetId;
                     bool m_logSetIdHasBeenSet;
 
                     /**
-                     * Tencent Cloud CLS log topic ID.
+                     * ID of the Tencent Cloud CLS log topic.
                      */
                     std::string m_topicId;
                     bool m_topicIdHasBeenSet;
 
                     /**
-                     * Region of the Tencent Cloud CLS log set.
+                     * Region where the Tencent Cloud CLS logset resides.
                      */
                     std::string m_logSetRegion;
                     bool m_logSetRegionHasBeenSet;

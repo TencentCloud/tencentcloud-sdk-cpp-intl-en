@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取Sorting order. Value: ASC (ascending), DESC (descending).
-                     * @return Order Sorting order. Value: ASC (ascending), DESC (descending).
+                     * 获取Sorting order. Value: `ASC` (ascending) or `DESC` (descending).
+                     * @return Order Sorting order. Value: `ASC` (ascending) or `DESC` (descending).
                      * 
                      */
                     std::string GetOrder() const;
 
                     /**
-                     * 设置Sorting order. Value: ASC (ascending), DESC (descending).
-                     * @param _order Sorting order. Value: ASC (ascending), DESC (descending).
+                     * 设置Sorting order. Value: `ASC` (ascending) or `DESC` (descending).
+                     * @param _order Sorting order. Value: `ASC` (ascending) or `DESC` (descending).
                      * 
                      */
                     void SetOrder(const std::string& _order);
@@ -97,7 +97,7 @@ namespace TencentCloud
                     bool m_nameHasBeenSet;
 
                     /**
-                     * Sorting order. Value: ASC (ascending), DESC (descending).
+                     * Sorting order. Value: `ASC` (ascending) or `DESC` (descending).
                      */
                     std::string m_order;
                     bool m_orderHasBeenSet;

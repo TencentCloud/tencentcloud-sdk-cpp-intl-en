@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * The configuration information of real-time log delivery to a custom HTTP(S) interface
+                * Configuration information for real-time log shipping to a custom HTTP(S) API.
                 */
                 class CustomEndpoint : public AbstractModel
                 {
@@ -132,23 +132,23 @@ namespace TencentCloud
                     bool CompressTypeHasBeenSet() const;
 
                     /**
-                     * 获取Type of the application layer protocol used in POST requests for log shipping. Valid values: 
-<li>http: HTTP protocol;</li>
-<li>https: HTTPS protocol.</li>If this parameter is not input, the protocol type is parsed from the URL field.	
-                     * @return Protocol Type of the application layer protocol used in POST requests for log shipping. Valid values: 
-<li>http: HTTP protocol;</li>
-<li>https: HTTPS protocol.</li>If this parameter is not input, the protocol type is parsed from the URL field.	
+                     * 获取Application-layer protocol type used when shipping logs via POST requests. Valid values: 
+<li>http: HTTP protocol</li>
+<li>https: HTTPS protocol</li>If this parameter is not input, the protocol type is parsed from the URL address you input by default.	
+                     * @return Protocol Application-layer protocol type used when shipping logs via POST requests. Valid values: 
+<li>http: HTTP protocol</li>
+<li>https: HTTPS protocol</li>If this parameter is not input, the protocol type is parsed from the URL address you input by default.	
                      * 
                      */
                     std::string GetProtocol() const;
 
                     /**
-                     * 设置Type of the application layer protocol used in POST requests for log shipping. Valid values: 
-<li>http: HTTP protocol;</li>
-<li>https: HTTPS protocol.</li>If this parameter is not input, the protocol type is parsed from the URL field.	
-                     * @param _protocol Type of the application layer protocol used in POST requests for log shipping. Valid values: 
-<li>http: HTTP protocol;</li>
-<li>https: HTTPS protocol.</li>If this parameter is not input, the protocol type is parsed from the URL field.	
+                     * 设置Application-layer protocol type used when shipping logs via POST requests. Valid values: 
+<li>http: HTTP protocol</li>
+<li>https: HTTPS protocol</li>If this parameter is not input, the protocol type is parsed from the URL address you input by default.	
+                     * @param _protocol Application-layer protocol type used when shipping logs via POST requests. Valid values: 
+<li>http: HTTP protocol</li>
+<li>https: HTTPS protocol</li>If this parameter is not input, the protocol type is parsed from the URL address you input by default.	
                      * 
                      */
                     void SetProtocol(const std::string& _protocol);
@@ -208,9 +208,9 @@ namespace TencentCloud
                     bool m_compressTypeHasBeenSet;
 
                     /**
-                     * Type of the application layer protocol used in POST requests for log shipping. Valid values: 
-<li>http: HTTP protocol;</li>
-<li>https: HTTPS protocol.</li>If this parameter is not input, the protocol type is parsed from the URL field.	
+                     * Application-layer protocol type used when shipping logs via POST requests. Valid values: 
+<li>http: HTTP protocol</li>
+<li>https: HTTPS protocol</li>If this parameter is not input, the protocol type is parsed from the URL address you input by default.	
                      */
                     std::string m_protocol;
                     bool m_protocolHasBeenSet;

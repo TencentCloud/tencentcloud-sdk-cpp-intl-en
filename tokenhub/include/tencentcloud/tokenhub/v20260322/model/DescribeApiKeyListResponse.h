@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取API Key List.
-                     * @return ApiKeySet API Key List.
+                     * 获取API key list.
+                     * @return ApiKeySet API key list.
                      * 
                      */
                     std::vector<ApiKeyDetail> GetApiKeySet() const;
@@ -75,7 +75,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * API Key List.
+                     * API key list.
                      */
                     std::vector<ApiKeyDetail> m_apiKeySet;
                     bool m_apiKeySetHasBeenSet;

@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Statistical aggregate values within a time period (indexed by metric key). Declares that both the tokens and search field families are in this schema, with values obtained based on the actual MetricKeys returned. See the top-level `MetricKeys` field in the response.
+                * Statistics aggregated value within a time period. The actual return value is based on `MetricKeys`. See the top-level `MetricKeys` field in the response.
                 */
                 class UsageStats : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Total tokens accumulated within a time period.</p>
-                     * @return TotalToken <p>Total tokens accumulated within a time period.</p>
+                     * 获取<p>[tokens / apikey_usage family] Total tokens within a time period.</p>
+                     * @return TotalToken <p>[tokens / apikey_usage family] Total tokens within a time period.</p>
                      * 
                      */
                     int64_t GetTotalToken() const;
 
                     /**
-                     * 设置<p>Total tokens accumulated within a time period.</p>
-                     * @param _totalToken <p>Total tokens accumulated within a time period.</p>
+                     * 设置<p>[tokens / apikey_usage family] Total tokens within a time period.</p>
+                     * @param _totalToken <p>[tokens / apikey_usage family] Total tokens within a time period.</p>
                      * 
                      */
                     void SetTotalToken(const int64_t& _totalToken);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool TotalTokenHasBeenSet() const;
 
                     /**
-                     * 获取<p>[tokens family] Total input tokens within a time period.</p>
-                     * @return InputTotalToken <p>[tokens family] Total input tokens within a time period.</p>
+                     * 获取<p>[tokens / apikey_usage family] Total input tokens within a time period.</p>
+                     * @return InputTotalToken <p>[tokens / apikey_usage family] Total input tokens within a time period.</p>
                      * 
                      */
                     int64_t GetInputTotalToken() const;
 
                     /**
-                     * 设置<p>[tokens family] Total input tokens within a time period.</p>
-                     * @param _inputTotalToken <p>[tokens family] Total input tokens within a time period.</p>
+                     * 设置<p>[tokens / apikey_usage family] Total input tokens within a time period.</p>
+                     * @param _inputTotalToken <p>[tokens / apikey_usage family] Total input tokens within a time period.</p>
                      * 
                      */
                     void SetInputTotalToken(const int64_t& _inputTotalToken);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool InputTotalTokenHasBeenSet() const;
 
                     /**
-                     * 获取<p>[tokens family] Total output tokens within a time period.</p>
-                     * @return OutputTotalToken <p>[tokens family] Total output tokens within a time period.</p>
+                     * 获取<p>[tokens / apikey_usage family] Total output tokens within a time period.</p>
+                     * @return OutputTotalToken <p>[tokens / apikey_usage family] Total output tokens within a time period.</p>
                      * 
                      */
                     int64_t GetOutputTotalToken() const;
 
                     /**
-                     * 设置<p>[tokens family] Total output tokens within a time period.</p>
-                     * @param _outputTotalToken <p>[tokens family] Total output tokens within a time period.</p>
+                     * 设置<p>[tokens / apikey_usage family] Total output tokens within a time period.</p>
+                     * @param _outputTotalToken <p>[tokens / apikey_usage family] Total output tokens within a time period.</p>
                      * 
                      */
                     void SetOutputTotalToken(const int64_t& _outputTotalToken);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool OutputTotalTokenHasBeenSet() const;
 
                     /**
-                     * 获取<p>[token family] Cumulative number of tokens read from the cache within a time period (cache hit part)</p>
-                     * @return CacheTotalToken <p>[token family] Cumulative number of tokens read from the cache within a time period (cache hit part)</p>
+                     * 获取<p>[tokens / apikey_usage family] Cumulative read cache tokens within a time period (cache hit part). Note: CacheTotalToken is a subset of InputTotalToken (included).</p>
+                     * @return CacheTotalToken <p>[tokens / apikey_usage family] Cumulative read cache tokens within a time period (cache hit part). Note: CacheTotalToken is a subset of InputTotalToken (included).</p>
                      * 
                      */
                     int64_t GetCacheTotalToken() const;
 
                     /**
-                     * 设置<p>[token family] Cumulative number of tokens read from the cache within a time period (cache hit part)</p>
-                     * @param _cacheTotalToken <p>[token family] Cumulative number of tokens read from the cache within a time period (cache hit part)</p>
+                     * 设置<p>[tokens / apikey_usage family] Cumulative read cache tokens within a time period (cache hit part). Note: CacheTotalToken is a subset of InputTotalToken (included).</p>
+                     * @param _cacheTotalToken <p>[tokens / apikey_usage family] Cumulative read cache tokens within a time period (cache hit part). Note: CacheTotalToken is a subset of InputTotalToken (included).</p>
                      * 
                      */
                     void SetCacheTotalToken(const int64_t& _cacheTotalToken);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool CacheTotalTokenHasBeenSet() const;
 
                     /**
-                     * 获取<p>Total online search requests in the [search group]</p>
-                     * @return SearchRequestCount <p>Total online search requests in the [search group]</p>
+                     * 获取<p>Cumulative online search requests within a time period [search family]</p>
+                     * @return SearchRequestCount <p>Cumulative online search requests within a time period [search family]</p>
                      * 
                      */
                     int64_t GetSearchRequestCount() const;
 
                     /**
-                     * 设置<p>Total online search requests in the [search group]</p>
-                     * @param _searchRequestCount <p>Total online search requests in the [search group]</p>
+                     * 设置<p>Cumulative online search requests within a time period [search family]</p>
+                     * @param _searchRequestCount <p>Cumulative online search requests within a time period [search family]</p>
                      * 
                      */
                     void SetSearchRequestCount(const int64_t& _searchRequestCount);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool SearchRequestCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>[search family] Total search engine calls</p>
-                     * @return SearchCount <p>[search family] Total search engine calls</p>
+                     * 获取<p>Cumulative search engine call count within a time period</p>
+                     * @return SearchCount <p>Cumulative search engine call count within a time period</p>
                      * 
                      */
                     int64_t GetSearchCount() const;
 
                     /**
-                     * 设置<p>[search family] Total search engine calls</p>
-                     * @param _searchCount <p>[search family] Total search engine calls</p>
+                     * 设置<p>Cumulative search engine call count within a time period</p>
+                     * @param _searchCount <p>Cumulative search engine call count within a time period</p>
                      * 
                      */
                     void SetSearchCount(const int64_t& _searchCount);
@@ -172,43 +172,97 @@ namespace TencentCloud
                      */
                     bool SearchCountHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Cumulative request count within a time period [apikey_usage family]</p>
+                     * @return RequestCount <p>Cumulative request count within a time period [apikey_usage family]</p>
+                     * 
+                     */
+                    int64_t GetRequestCount() const;
+
+                    /**
+                     * 设置<p>Cumulative request count within a time period [apikey_usage family]</p>
+                     * @param _requestCount <p>Cumulative request count within a time period [apikey_usage family]</p>
+                     * 
+                     */
+                    void SetRequestCount(const int64_t& _requestCount);
+
+                    /**
+                     * 判断参数 RequestCount 是否已赋值
+                     * @return RequestCount 是否已赋值
+                     * 
+                     */
+                    bool RequestCountHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Cumulative failed requests within a time period [apikey_usage family]</p>
+                     * @return RequestFailCount <p>Cumulative failed requests within a time period [apikey_usage family]</p>
+                     * 
+                     */
+                    int64_t GetRequestFailCount() const;
+
+                    /**
+                     * 设置<p>Cumulative failed requests within a time period [apikey_usage family]</p>
+                     * @param _requestFailCount <p>Cumulative failed requests within a time period [apikey_usage family]</p>
+                     * 
+                     */
+                    void SetRequestFailCount(const int64_t& _requestFailCount);
+
+                    /**
+                     * 判断参数 RequestFailCount 是否已赋值
+                     * @return RequestFailCount 是否已赋值
+                     * 
+                     */
+                    bool RequestFailCountHasBeenSet() const;
+
                 private:
 
                     /**
-                     * <p>Total tokens accumulated within a time period.</p>
+                     * <p>[tokens / apikey_usage family] Total tokens within a time period.</p>
                      */
                     int64_t m_totalToken;
                     bool m_totalTokenHasBeenSet;
 
                     /**
-                     * <p>[tokens family] Total input tokens within a time period.</p>
+                     * <p>[tokens / apikey_usage family] Total input tokens within a time period.</p>
                      */
                     int64_t m_inputTotalToken;
                     bool m_inputTotalTokenHasBeenSet;
 
                     /**
-                     * <p>[tokens family] Total output tokens within a time period.</p>
+                     * <p>[tokens / apikey_usage family] Total output tokens within a time period.</p>
                      */
                     int64_t m_outputTotalToken;
                     bool m_outputTotalTokenHasBeenSet;
 
                     /**
-                     * <p>[token family] Cumulative number of tokens read from the cache within a time period (cache hit part)</p>
+                     * <p>[tokens / apikey_usage family] Cumulative read cache tokens within a time period (cache hit part). Note: CacheTotalToken is a subset of InputTotalToken (included).</p>
                      */
                     int64_t m_cacheTotalToken;
                     bool m_cacheTotalTokenHasBeenSet;
 
                     /**
-                     * <p>Total online search requests in the [search group]</p>
+                     * <p>Cumulative online search requests within a time period [search family]</p>
                      */
                     int64_t m_searchRequestCount;
                     bool m_searchRequestCountHasBeenSet;
 
                     /**
-                     * <p>[search family] Total search engine calls</p>
+                     * <p>Cumulative search engine call count within a time period</p>
                      */
                     int64_t m_searchCount;
                     bool m_searchCountHasBeenSet;
+
+                    /**
+                     * <p>Cumulative request count within a time period [apikey_usage family]</p>
+                     */
+                    int64_t m_requestCount;
+                    bool m_requestCountHasBeenSet;
+
+                    /**
+                     * <p>Cumulative failed requests within a time period [apikey_usage family]</p>
+                     */
+                    int64_t m_requestFailCount;
+                    bool m_requestFailCountHasBeenSet;
 
                 };
             }
