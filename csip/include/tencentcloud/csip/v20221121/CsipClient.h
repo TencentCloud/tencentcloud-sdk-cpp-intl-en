@@ -995,6 +995,8 @@
 #include <tencentcloud/csip/v20221121/model/DescribeLighthouseFirewallRulesResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeListenerListRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeListenerListResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisAccessConfigRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisAccessConfigResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeLoginTypeGlobalConfRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeLoginTypeGlobalConfResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeLoginTypeHostRequest.h>
@@ -1435,8 +1437,12 @@
 #include <tencentcloud/csip/v20221121/model/ModifyImageVirusWhitelistResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyImageVulWhitelistRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyImageVulWhitelistResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisAccessConfigRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisAccessConfigResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisCLSDeliveryDetailRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisCLSDeliveryDetailResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisStoreRegionRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisStoreRegionResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLoginWhiteCustomEDRRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLoginWhiteCustomEDRResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLoginWhiteLearnEDRRequest.h>
@@ -3069,6 +3075,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeListenerListResponse> DescribeListenerListOutcome;
                 typedef std::future<DescribeListenerListOutcome> DescribeListenerListOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeListenerListRequest&, DescribeListenerListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeListenerListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLogAnalysisAccessConfigResponse> DescribeLogAnalysisAccessConfigOutcome;
+                typedef std::future<DescribeLogAnalysisAccessConfigOutcome> DescribeLogAnalysisAccessConfigOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisAccessConfigRequest&, DescribeLogAnalysisAccessConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisAccessConfigAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeLoginTypeGlobalConfResponse> DescribeLoginTypeGlobalConfOutcome;
                 typedef std::future<DescribeLoginTypeGlobalConfOutcome> DescribeLoginTypeGlobalConfOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeLoginTypeGlobalConfRequest&, DescribeLoginTypeGlobalConfOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLoginTypeGlobalConfAsyncHandler;
@@ -3729,9 +3738,15 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyImageVulWhitelistResponse> ModifyImageVulWhitelistOutcome;
                 typedef std::future<ModifyImageVulWhitelistOutcome> ModifyImageVulWhitelistOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyImageVulWhitelistRequest&, ModifyImageVulWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyImageVulWhitelistAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyLogAnalysisAccessConfigResponse> ModifyLogAnalysisAccessConfigOutcome;
+                typedef std::future<ModifyLogAnalysisAccessConfigOutcome> ModifyLogAnalysisAccessConfigOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyLogAnalysisAccessConfigRequest&, ModifyLogAnalysisAccessConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogAnalysisAccessConfigAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyLogAnalysisCLSDeliveryDetailResponse> ModifyLogAnalysisCLSDeliveryDetailOutcome;
                 typedef std::future<ModifyLogAnalysisCLSDeliveryDetailOutcome> ModifyLogAnalysisCLSDeliveryDetailOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyLogAnalysisCLSDeliveryDetailRequest&, ModifyLogAnalysisCLSDeliveryDetailOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogAnalysisCLSDeliveryDetailAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyLogAnalysisStoreRegionResponse> ModifyLogAnalysisStoreRegionOutcome;
+                typedef std::future<ModifyLogAnalysisStoreRegionOutcome> ModifyLogAnalysisStoreRegionOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyLogAnalysisStoreRegionRequest&, ModifyLogAnalysisStoreRegionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogAnalysisStoreRegionAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyLoginWhiteCustomEDRResponse> ModifyLoginWhiteCustomEDROutcome;
                 typedef std::future<ModifyLoginWhiteCustomEDROutcome> ModifyLoginWhiteCustomEDROutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyLoginWhiteCustomEDRRequest&, ModifyLoginWhiteCustomEDROutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLoginWhiteCustomEDRAsyncHandler;
@@ -8367,6 +8382,15 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeListenerListOutcomeCallable DescribeListenerListCallable(const Model::DescribeListenerListRequest& request);
 
                 /**
+                 *This API is used to query the list of log ingestion overview information. It returns the current version configuration, the V1 column on the search page, and the list of configurable products used on the storage and delivery pages.
+                 * @param req DescribeLogAnalysisAccessConfigRequest
+                 * @return DescribeLogAnalysisAccessConfigOutcome
+                 */
+                DescribeLogAnalysisAccessConfigOutcome DescribeLogAnalysisAccessConfig(const Model::DescribeLogAnalysisAccessConfigRequest &request);
+                void DescribeLogAnalysisAccessConfigAsync(const Model::DescribeLogAnalysisAccessConfigRequest& request, const DescribeLogAnalysisAccessConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLogAnalysisAccessConfigOutcomeCallable DescribeLogAnalysisAccessConfigCallable(const Model::DescribeLogAnalysisAccessConfigRequest& request);
+
+                /**
                  *This API is used to obtain the global configuration for anti-uninstallation.
                  * @param req DescribeLoginTypeGlobalConfRequest
                  * @return DescribeLoginTypeGlobalConfOutcome
@@ -10359,6 +10383,15 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
                 ModifyImageVulWhitelistOutcomeCallable ModifyImageVulWhitelistCallable(const Model::ModifyImageVulWhitelistRequest& request);
 
                 /**
+                 *This API is used to modify the log ingestion overview information.
+                 * @param req ModifyLogAnalysisAccessConfigRequest
+                 * @return ModifyLogAnalysisAccessConfigOutcome
+                 */
+                ModifyLogAnalysisAccessConfigOutcome ModifyLogAnalysisAccessConfig(const Model::ModifyLogAnalysisAccessConfigRequest &request);
+                void ModifyLogAnalysisAccessConfigAsync(const Model::ModifyLogAnalysisAccessConfigRequest& request, const ModifyLogAnalysisAccessConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyLogAnalysisAccessConfigOutcomeCallable ModifyLogAnalysisAccessConfigCallable(const Model::ModifyLogAnalysisAccessConfigRequest& request);
+
+                /**
                  *This API is used to save a CLS shipping rule.
                  * @param req ModifyLogAnalysisCLSDeliveryDetailRequest
                  * @return ModifyLogAnalysisCLSDeliveryDetailOutcome
@@ -10366,6 +10399,15 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
                 ModifyLogAnalysisCLSDeliveryDetailOutcome ModifyLogAnalysisCLSDeliveryDetail(const Model::ModifyLogAnalysisCLSDeliveryDetailRequest &request);
                 void ModifyLogAnalysisCLSDeliveryDetailAsync(const Model::ModifyLogAnalysisCLSDeliveryDetailRequest& request, const ModifyLogAnalysisCLSDeliveryDetailAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyLogAnalysisCLSDeliveryDetailOutcomeCallable ModifyLogAnalysisCLSDeliveryDetailCallable(const Model::ModifyLogAnalysisCLSDeliveryDetailRequest& request);
+
+                /**
+                 *This API is used to save the user storage region.
+                 * @param req ModifyLogAnalysisStoreRegionRequest
+                 * @return ModifyLogAnalysisStoreRegionOutcome
+                 */
+                ModifyLogAnalysisStoreRegionOutcome ModifyLogAnalysisStoreRegion(const Model::ModifyLogAnalysisStoreRegionRequest &request);
+                void ModifyLogAnalysisStoreRegionAsync(const Model::ModifyLogAnalysisStoreRegionRequest& request, const ModifyLogAnalysisStoreRegionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyLogAnalysisStoreRegionOutcomeCallable ModifyLogAnalysisStoreRegionCallable(const Model::ModifyLogAnalysisStoreRegionRequest& request);
 
                 /**
                  *Modify the CSC abnormal login custom allowlist with full coverage saving (fields not passed are deemed as cleared). This API does not trigger historical alarm rescanning. Exclude itself during deduplication. If the rule does not exist, return ResourceNotFound.

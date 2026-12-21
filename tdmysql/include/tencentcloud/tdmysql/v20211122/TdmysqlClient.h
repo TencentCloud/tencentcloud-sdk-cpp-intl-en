@@ -123,6 +123,8 @@
 #include <tencentcloud/tdmysql/v20211122/model/ModifyInstanceSSLStatusResponse.h>
 #include <tencentcloud/tdmysql/v20211122/model/ModifyMaintenanceWindowRequest.h>
 #include <tencentcloud/tdmysql/v20211122/model/ModifyMaintenanceWindowResponse.h>
+#include <tencentcloud/tdmysql/v20211122/model/ModifyPasswordComplexityRequest.h>
+#include <tencentcloud/tdmysql/v20211122/model/ModifyPasswordComplexityResponse.h>
 #include <tencentcloud/tdmysql/v20211122/model/ModifyUserPrivilegesRequest.h>
 #include <tencentcloud/tdmysql/v20211122/model/ModifyUserPrivilegesResponse.h>
 #include <tencentcloud/tdmysql/v20211122/model/ResetDbaAdminPrivilegesRequest.h>
@@ -297,6 +299,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyMaintenanceWindowResponse> ModifyMaintenanceWindowOutcome;
                 typedef std::future<ModifyMaintenanceWindowOutcome> ModifyMaintenanceWindowOutcomeCallable;
                 typedef std::function<void(const TdmysqlClient*, const Model::ModifyMaintenanceWindowRequest&, ModifyMaintenanceWindowOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyMaintenanceWindowAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyPasswordComplexityResponse> ModifyPasswordComplexityOutcome;
+                typedef std::future<ModifyPasswordComplexityOutcome> ModifyPasswordComplexityOutcomeCallable;
+                typedef std::function<void(const TdmysqlClient*, const Model::ModifyPasswordComplexityRequest&, ModifyPasswordComplexityOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyPasswordComplexityAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyUserPrivilegesResponse> ModifyUserPrivilegesOutcome;
                 typedef std::future<ModifyUserPrivilegesOutcome> ModifyUserPrivilegesOutcomeCallable;
                 typedef std::function<void(const TdmysqlClient*, const Model::ModifyUserPrivilegesRequest&, ModifyUserPrivilegesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyUserPrivilegesAsyncHandler;
@@ -764,6 +769,15 @@ namespace TencentCloud
                 ModifyMaintenanceWindowOutcome ModifyMaintenanceWindow(const Model::ModifyMaintenanceWindowRequest &request);
                 void ModifyMaintenanceWindowAsync(const Model::ModifyMaintenanceWindowRequest& request, const ModifyMaintenanceWindowAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyMaintenanceWindowOutcomeCallable ModifyMaintenanceWindowCallable(const Model::ModifyMaintenanceWindowRequest& request);
+
+                /**
+                 *This API is used to modify password complexity.
+                 * @param req ModifyPasswordComplexityRequest
+                 * @return ModifyPasswordComplexityOutcome
+                 */
+                ModifyPasswordComplexityOutcome ModifyPasswordComplexity(const Model::ModifyPasswordComplexityRequest &request);
+                void ModifyPasswordComplexityAsync(const Model::ModifyPasswordComplexityRequest& request, const ModifyPasswordComplexityAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyPasswordComplexityOutcomeCallable ModifyPasswordComplexityCallable(const Model::ModifyPasswordComplexityRequest& request);
 
                 /**
                  *This API is used to modify user permissions.

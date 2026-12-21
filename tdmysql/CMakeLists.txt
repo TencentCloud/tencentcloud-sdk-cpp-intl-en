@@ -33,6 +33,7 @@ set(tdmysql_public_header_model
   include/tencentcloud/tdmysql/v20211122/model/DescribeDBEnginesRequest.h
   include/tencentcloud/tdmysql/v20211122/model/RestartDBInstancesResponse.h
   include/tencentcloud/tdmysql/v20211122/model/DescribeSlowLogsRequest.h
+  include/tencentcloud/tdmysql/v20211122/model/ModifyPasswordComplexityRequest.h
   include/tencentcloud/tdmysql/v20211122/model/ModifyInstanceNameRequest.h
   include/tencentcloud/tdmysql/v20211122/model/DescribeUserPrivilegesResponse.h
   include/tencentcloud/tdmysql/v20211122/model/DescribeDBSecurityGroupsResponse.h
@@ -122,6 +123,7 @@ set(tdmysql_public_header_model
   include/tencentcloud/tdmysql/v20211122/model/BackupTypeStatisticsModel.h
   include/tencentcloud/tdmysql/v20211122/model/DescribeDBSCloneInstancesResponse.h
   include/tencentcloud/tdmysql/v20211122/model/InstanceInfo.h
+  include/tencentcloud/tdmysql/v20211122/model/ModifyPasswordComplexityResponse.h
   include/tencentcloud/tdmysql/v20211122/model/User.h
   include/tencentcloud/tdmysql/v20211122/model/DescribeDBSBackupSetsRequest.h
   include/tencentcloud/tdmysql/v20211122/model/AnalysisInstanceInfo.h
@@ -199,6 +201,7 @@ set(tdmysql_src
   src/v20211122/model/DescribeDBEnginesRequest.cpp
   src/v20211122/model/RestartDBInstancesResponse.cpp
   src/v20211122/model/DescribeSlowLogsRequest.cpp
+  src/v20211122/model/ModifyPasswordComplexityRequest.cpp
   src/v20211122/model/ModifyInstanceNameRequest.cpp
   src/v20211122/model/DescribeUserPrivilegesResponse.cpp
   src/v20211122/model/DescribeDBSecurityGroupsResponse.cpp
@@ -288,6 +291,7 @@ set(tdmysql_src
   src/v20211122/model/BackupTypeStatisticsModel.cpp
   src/v20211122/model/DescribeDBSCloneInstancesResponse.cpp
   src/v20211122/model/InstanceInfo.cpp
+  src/v20211122/model/ModifyPasswordComplexityResponse.cpp
   src/v20211122/model/User.cpp
   src/v20211122/model/DescribeDBSBackupSetsRequest.cpp
   src/v20211122/model/AnalysisInstanceInfo.cpp
