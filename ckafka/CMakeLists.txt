@@ -35,7 +35,7 @@ set(ckafka_public_header_model
   include/tencentcloud/ckafka/v20190819/model/ConsumerGroup.h
   include/tencentcloud/ckafka/v20190819/model/Assignment.h
   include/tencentcloud/ckafka/v20190819/model/ModifyAclRuleRequest.h
-  include/tencentcloud/ckafka/v20190819/model/DescribeAclRuleResponse.h
+  include/tencentcloud/ckafka/v20190819/model/DescribeAccessPolicyRequest.h
   include/tencentcloud/ckafka/v20190819/model/GroupOffsetPartition.h
   include/tencentcloud/ckafka/v20190819/model/DescribeConsumerGroupResponse.h
   include/tencentcloud/ckafka/v20190819/model/InquiryDetailPrice.h
@@ -68,7 +68,7 @@ set(ckafka_public_header_model
   include/tencentcloud/ckafka/v20190819/model/DescribeTopicSubscribeGroupResponse.h
   include/tencentcloud/ckafka/v20190819/model/DescribeCkafkaZoneRequest.h
   include/tencentcloud/ckafka/v20190819/model/SaleInfo.h
-  include/tencentcloud/ckafka/v20190819/model/Topic.h
+  include/tencentcloud/ckafka/v20190819/model/CreateSystemMaintenanceTimeRequest.h
   include/tencentcloud/ckafka/v20190819/model/DescribeTypeInstancesResponse.h
   include/tencentcloud/ckafka/v20190819/model/Tag.h
   include/tencentcloud/ckafka/v20190819/model/ModifyAclRuleResponse.h
@@ -81,24 +81,26 @@ set(ckafka_public_header_model
   include/tencentcloud/ckafka/v20190819/model/CreateInstancePostResp.h
   include/tencentcloud/ckafka/v20190819/model/ModifyGroupOffsetsRequest.h
   include/tencentcloud/ckafka/v20190819/model/DescribeDatahubTopicResponse.h
-  include/tencentcloud/ckafka/v20190819/model/DescribeConsumerGroupRequest.h
+  include/tencentcloud/ckafka/v20190819/model/DeleteAclRuleRequest.h
   include/tencentcloud/ckafka/v20190819/model/DescribeCvmInfoRequest.h
   include/tencentcloud/ckafka/v20190819/model/CreateConsumerResponse.h
   include/tencentcloud/ckafka/v20190819/model/CreatePostPaidInstanceRequest.h
   include/tencentcloud/ckafka/v20190819/model/RouteResponse.h
   include/tencentcloud/ckafka/v20190819/model/DescribeGroupResponse.h
-  include/tencentcloud/ckafka/v20190819/model/DeleteAclRuleRequest.h
   include/tencentcloud/ckafka/v20190819/model/ModifyInstanceAttributesConfig.h
   include/tencentcloud/ckafka/v20190819/model/DescribeTaskStatusResponse.h
   include/tencentcloud/ckafka/v20190819/model/DescribeModifyTypeRequest.h
   include/tencentcloud/ckafka/v20190819/model/OperateResponseData.h
+  include/tencentcloud/ckafka/v20190819/model/DescribeInstancesDetailRequest.h
   include/tencentcloud/ckafka/v20190819/model/CreateUserResponse.h
   include/tencentcloud/ckafka/v20190819/model/DescribeRouteRequest.h
   include/tencentcloud/ckafka/v20190819/model/CreatePartitionResponse.h
+  include/tencentcloud/ckafka/v20190819/model/Topic.h
   include/tencentcloud/ckafka/v20190819/model/TopicAttributesResponse.h
   include/tencentcloud/ckafka/v20190819/model/TopicSubscribeGroup.h
   include/tencentcloud/ckafka/v20190819/model/ClusterInfo.h
   include/tencentcloud/ckafka/v20190819/model/DeleteGroupRequest.h
+  include/tencentcloud/ckafka/v20190819/model/DescribeConsumerGroupRequest.h
   include/tencentcloud/ckafka/v20190819/model/DeleteInstancePostRequest.h
   include/tencentcloud/ckafka/v20190819/model/DeleteUserResponse.h
   include/tencentcloud/ckafka/v20190819/model/DescribeTopicProduceConnectionRequest.h
@@ -157,7 +159,7 @@ set(ckafka_public_header_model
   include/tencentcloud/ckafka/v20190819/model/Config.h
   include/tencentcloud/ckafka/v20190819/model/ModifyPasswordRequest.h
   include/tencentcloud/ckafka/v20190819/model/ModifyInstanceAttributesRequest.h
-  include/tencentcloud/ckafka/v20190819/model/DescribeAccessPolicyRequest.h
+  include/tencentcloud/ckafka/v20190819/model/DescribeAclRuleResponse.h
   include/tencentcloud/ckafka/v20190819/model/DescribeRegionResponse.h
   include/tencentcloud/ckafka/v20190819/model/CreateTopicResponse.h
   include/tencentcloud/ckafka/v20190819/model/VipEntity.h
@@ -168,7 +170,7 @@ set(ckafka_public_header_model
   include/tencentcloud/ckafka/v20190819/model/CreateAclRuleResponse.h
   include/tencentcloud/ckafka/v20190819/model/DescribeTopicAttributesResponse.h
   include/tencentcloud/ckafka/v20190819/model/UpgradeBrokerVersionResponse.h
-  include/tencentcloud/ckafka/v20190819/model/CreateInstancePostData.h
+  include/tencentcloud/ckafka/v20190819/model/CreateSystemMaintenanceTimeResponse.h
   include/tencentcloud/ckafka/v20190819/model/DescribeGroupOffsetsRequest.h
   include/tencentcloud/ckafka/v20190819/model/DescModifyType.h
   include/tencentcloud/ckafka/v20190819/model/ExternalAccessInfoWrapper.h
@@ -187,7 +189,7 @@ set(ckafka_public_header_model
   include/tencentcloud/ckafka/v20190819/model/InstanceChargeParam.h
   include/tencentcloud/ckafka/v20190819/model/CreateInstancePreResponse.h
   include/tencentcloud/ckafka/v20190819/model/CvmAndIpInfo.h
-  include/tencentcloud/ckafka/v20190819/model/DescribeInstancesDetailRequest.h
+  include/tencentcloud/ckafka/v20190819/model/CreateInstancePostData.h
   include/tencentcloud/ckafka/v20190819/model/Region.h
   include/tencentcloud/ckafka/v20190819/model/InstanceScalingDownResponse.h
   include/tencentcloud/ckafka/v20190819/model/CreateConsumerRequest.h
@@ -272,7 +274,7 @@ set(ckafka_src
   src/v20190819/model/ConsumerGroup.cpp
   src/v20190819/model/Assignment.cpp
   src/v20190819/model/ModifyAclRuleRequest.cpp
-  src/v20190819/model/DescribeAclRuleResponse.cpp
+  src/v20190819/model/DescribeAccessPolicyRequest.cpp
   src/v20190819/model/GroupOffsetPartition.cpp
   src/v20190819/model/DescribeConsumerGroupResponse.cpp
   src/v20190819/model/InquiryDetailPrice.cpp
@@ -305,7 +307,7 @@ set(ckafka_src
   src/v20190819/model/DescribeTopicSubscribeGroupResponse.cpp
   src/v20190819/model/DescribeCkafkaZoneRequest.cpp
   src/v20190819/model/SaleInfo.cpp
-  src/v20190819/model/Topic.cpp
+  src/v20190819/model/CreateSystemMaintenanceTimeRequest.cpp
   src/v20190819/model/DescribeTypeInstancesResponse.cpp
   src/v20190819/model/Tag.cpp
   src/v20190819/model/ModifyAclRuleResponse.cpp
@@ -318,24 +320,26 @@ set(ckafka_src
   src/v20190819/model/CreateInstancePostResp.cpp
   src/v20190819/model/ModifyGroupOffsetsRequest.cpp
   src/v20190819/model/DescribeDatahubTopicResponse.cpp
-  src/v20190819/model/DescribeConsumerGroupRequest.cpp
+  src/v20190819/model/DeleteAclRuleRequest.cpp
   src/v20190819/model/DescribeCvmInfoRequest.cpp
   src/v20190819/model/CreateConsumerResponse.cpp
   src/v20190819/model/CreatePostPaidInstanceRequest.cpp
   src/v20190819/model/RouteResponse.cpp
   src/v20190819/model/DescribeGroupResponse.cpp
-  src/v20190819/model/DeleteAclRuleRequest.cpp
   src/v20190819/model/ModifyInstanceAttributesConfig.cpp
   src/v20190819/model/DescribeTaskStatusResponse.cpp
   src/v20190819/model/DescribeModifyTypeRequest.cpp
   src/v20190819/model/OperateResponseData.cpp
+  src/v20190819/model/DescribeInstancesDetailRequest.cpp
   src/v20190819/model/CreateUserResponse.cpp
   src/v20190819/model/DescribeRouteRequest.cpp
   src/v20190819/model/CreatePartitionResponse.cpp
+  src/v20190819/model/Topic.cpp
   src/v20190819/model/TopicAttributesResponse.cpp
   src/v20190819/model/TopicSubscribeGroup.cpp
   src/v20190819/model/ClusterInfo.cpp
   src/v20190819/model/DeleteGroupRequest.cpp
+  src/v20190819/model/DescribeConsumerGroupRequest.cpp
   src/v20190819/model/DeleteInstancePostRequest.cpp
   src/v20190819/model/DeleteUserResponse.cpp
   src/v20190819/model/DescribeTopicProduceConnectionRequest.cpp
@@ -394,7 +398,7 @@ set(ckafka_src
   src/v20190819/model/Config.cpp
   src/v20190819/model/ModifyPasswordRequest.cpp
   src/v20190819/model/ModifyInstanceAttributesRequest.cpp
-  src/v20190819/model/DescribeAccessPolicyRequest.cpp
+  src/v20190819/model/DescribeAclRuleResponse.cpp
   src/v20190819/model/DescribeRegionResponse.cpp
   src/v20190819/model/CreateTopicResponse.cpp
   src/v20190819/model/VipEntity.cpp
@@ -405,7 +409,7 @@ set(ckafka_src
   src/v20190819/model/CreateAclRuleResponse.cpp
   src/v20190819/model/DescribeTopicAttributesResponse.cpp
   src/v20190819/model/UpgradeBrokerVersionResponse.cpp
-  src/v20190819/model/CreateInstancePostData.cpp
+  src/v20190819/model/CreateSystemMaintenanceTimeResponse.cpp
   src/v20190819/model/DescribeGroupOffsetsRequest.cpp
   src/v20190819/model/DescModifyType.cpp
   src/v20190819/model/ExternalAccessInfoWrapper.cpp
@@ -424,7 +428,7 @@ set(ckafka_src
   src/v20190819/model/InstanceChargeParam.cpp
   src/v20190819/model/CreateInstancePreResponse.cpp
   src/v20190819/model/CvmAndIpInfo.cpp
-  src/v20190819/model/DescribeInstancesDetailRequest.cpp
+  src/v20190819/model/CreateInstancePostData.cpp
   src/v20190819/model/Region.cpp
   src/v20190819/model/InstanceScalingDownResponse.cpp
   src/v20190819/model/CreateConsumerRequest.cpp

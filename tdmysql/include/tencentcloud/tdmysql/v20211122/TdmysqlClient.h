@@ -81,6 +81,8 @@
 #include <tencentcloud/tdmysql/v20211122/model/DescribeInstanceSSLStatusResponse.h>
 #include <tencentcloud/tdmysql/v20211122/model/DescribeMaintenanceWindowRequest.h>
 #include <tencentcloud/tdmysql/v20211122/model/DescribeMaintenanceWindowResponse.h>
+#include <tencentcloud/tdmysql/v20211122/model/DescribePasswordComplexityRequest.h>
+#include <tencentcloud/tdmysql/v20211122/model/DescribePasswordComplexityResponse.h>
 #include <tencentcloud/tdmysql/v20211122/model/DescribeSaleInfoRequest.h>
 #include <tencentcloud/tdmysql/v20211122/model/DescribeSaleInfoResponse.h>
 #include <tencentcloud/tdmysql/v20211122/model/DescribeSlowLogsRequest.h>
@@ -236,6 +238,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeMaintenanceWindowResponse> DescribeMaintenanceWindowOutcome;
                 typedef std::future<DescribeMaintenanceWindowOutcome> DescribeMaintenanceWindowOutcomeCallable;
                 typedef std::function<void(const TdmysqlClient*, const Model::DescribeMaintenanceWindowRequest&, DescribeMaintenanceWindowOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeMaintenanceWindowAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribePasswordComplexityResponse> DescribePasswordComplexityOutcome;
+                typedef std::future<DescribePasswordComplexityOutcome> DescribePasswordComplexityOutcomeCallable;
+                typedef std::function<void(const TdmysqlClient*, const Model::DescribePasswordComplexityRequest&, DescribePasswordComplexityOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribePasswordComplexityAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeSaleInfoResponse> DescribeSaleInfoOutcome;
                 typedef std::future<DescribeSaleInfoOutcome> DescribeSaleInfoOutcomeCallable;
                 typedef std::function<void(const TdmysqlClient*, const Model::DescribeSaleInfoRequest&, DescribeSaleInfoOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeSaleInfoAsyncHandler;
@@ -580,6 +585,15 @@ namespace TencentCloud
                 DescribeMaintenanceWindowOutcome DescribeMaintenanceWindow(const Model::DescribeMaintenanceWindowRequest &request);
                 void DescribeMaintenanceWindowAsync(const Model::DescribeMaintenanceWindowRequest& request, const DescribeMaintenanceWindowAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeMaintenanceWindowOutcomeCallable DescribeMaintenanceWindowCallable(const Model::DescribeMaintenanceWindowRequest& request);
+
+                /**
+                 *This API is used to query the password complexity of an instance.
+                 * @param req DescribePasswordComplexityRequest
+                 * @return DescribePasswordComplexityOutcome
+                 */
+                DescribePasswordComplexityOutcome DescribePasswordComplexity(const Model::DescribePasswordComplexityRequest &request);
+                void DescribePasswordComplexityAsync(const Model::DescribePasswordComplexityRequest& request, const DescribePasswordComplexityAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribePasswordComplexityOutcomeCallable DescribePasswordComplexityCallable(const Model::DescribePasswordComplexityRequest& request);
 
                 /**
                  *This API is used to query available regions.

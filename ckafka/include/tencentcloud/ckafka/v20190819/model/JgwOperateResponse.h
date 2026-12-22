@@ -90,19 +90,15 @@ namespace TencentCloud
                     bool ReturnMessageHasBeenSet() const;
 
                     /**
-                     * 获取<p>The Data returned by the operation may include flowId.</p>
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @return Data <p>The Data returned by the operation may include flowId.</p>
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 获取<p>Data returned by the operation, which may contain flowId and other fields</p>
+                     * @return Data <p>Data returned by the operation, which may contain flowId and other fields</p>
                      * 
                      */
                     OperateResponseData GetData() const;
 
                     /**
-                     * 设置<p>The Data returned by the operation may include flowId.</p>
-Note: This field may return null, indicating that no valid values can be obtained.
-                     * @param _data <p>The Data returned by the operation may include flowId.</p>
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * 设置<p>Data returned by the operation, which may contain flowId and other fields</p>
+                     * @param _data <p>Data returned by the operation, which may contain flowId and other fields</p>
                      * 
                      */
                     void SetData(const OperateResponseData& _data);
@@ -129,8 +125,7 @@ Note: This field may return null, indicating that no valid values can be obtaine
                     bool m_returnMessageHasBeenSet;
 
                     /**
-                     * <p>The Data returned by the operation may include flowId.</p>
-Note: This field may return null, indicating that no valid values can be obtained.
+                     * <p>Data returned by the operation, which may contain flowId and other fields</p>
                      */
                     OperateResponseData m_data;
                     bool m_dataHasBeenSet;

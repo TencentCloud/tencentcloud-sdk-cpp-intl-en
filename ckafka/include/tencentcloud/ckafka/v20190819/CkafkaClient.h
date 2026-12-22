@@ -45,6 +45,8 @@
 #include <tencentcloud/ckafka/v20190819/model/CreatePostPaidInstanceResponse.h>
 #include <tencentcloud/ckafka/v20190819/model/CreateRouteRequest.h>
 #include <tencentcloud/ckafka/v20190819/model/CreateRouteResponse.h>
+#include <tencentcloud/ckafka/v20190819/model/CreateSystemMaintenanceTimeRequest.h>
+#include <tencentcloud/ckafka/v20190819/model/CreateSystemMaintenanceTimeResponse.h>
 #include <tencentcloud/ckafka/v20190819/model/CreateTopicRequest.h>
 #include <tencentcloud/ckafka/v20190819/model/CreateTopicResponse.h>
 #include <tencentcloud/ckafka/v20190819/model/CreateTopicIpWhiteListRequest.h>
@@ -208,6 +210,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateRouteResponse> CreateRouteOutcome;
                 typedef std::future<CreateRouteOutcome> CreateRouteOutcomeCallable;
                 typedef std::function<void(const CkafkaClient*, const Model::CreateRouteRequest&, CreateRouteOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateRouteAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateSystemMaintenanceTimeResponse> CreateSystemMaintenanceTimeOutcome;
+                typedef std::future<CreateSystemMaintenanceTimeOutcome> CreateSystemMaintenanceTimeOutcomeCallable;
+                typedef std::function<void(const CkafkaClient*, const Model::CreateSystemMaintenanceTimeRequest&, CreateSystemMaintenanceTimeOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateSystemMaintenanceTimeAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateTopicResponse> CreateTopicOutcome;
                 typedef std::future<CreateTopicOutcome> CreateTopicOutcomeCallable;
                 typedef std::function<void(const CkafkaClient*, const Model::CreateTopicRequest&, CreateTopicOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateTopicAsyncHandler;
@@ -483,6 +488,15 @@ namespace TencentCloud
                 CreateRouteOutcome CreateRoute(const Model::CreateRouteRequest &request);
                 void CreateRouteAsync(const Model::CreateRouteRequest& request, const CreateRouteAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 CreateRouteOutcomeCallable CreateRouteCallable(const Model::CreateRouteRequest& request);
+
+                /**
+                 *This API is used to create or change the system maintenance window.
+                 * @param req CreateSystemMaintenanceTimeRequest
+                 * @return CreateSystemMaintenanceTimeOutcome
+                 */
+                CreateSystemMaintenanceTimeOutcome CreateSystemMaintenanceTime(const Model::CreateSystemMaintenanceTimeRequest &request);
+                void CreateSystemMaintenanceTimeAsync(const Model::CreateSystemMaintenanceTimeRequest& request, const CreateSystemMaintenanceTimeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateSystemMaintenanceTimeOutcomeCallable CreateSystemMaintenanceTimeCallable(const Model::CreateSystemMaintenanceTimeRequest& request);
 
                 /**
                  *This API is used to create a CKafka topic.

@@ -1490,6 +1490,56 @@ TdmysqlClient::DescribeMaintenanceWindowOutcomeCallable TdmysqlClient::DescribeM
     return prom->get_future();
 }
 
+TdmysqlClient::DescribePasswordComplexityOutcome TdmysqlClient::DescribePasswordComplexity(const DescribePasswordComplexityRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribePasswordComplexity");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribePasswordComplexityResponse rsp = DescribePasswordComplexityResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribePasswordComplexityOutcome(rsp);
+        else
+            return DescribePasswordComplexityOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribePasswordComplexityOutcome(outcome.GetError());
+    }
+}
+
+void TdmysqlClient::DescribePasswordComplexityAsync(const DescribePasswordComplexityRequest& request, const DescribePasswordComplexityAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribePasswordComplexityRequest&;
+    using Resp = DescribePasswordComplexityResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribePasswordComplexity", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TdmysqlClient::DescribePasswordComplexityOutcomeCallable TdmysqlClient::DescribePasswordComplexityCallable(const DescribePasswordComplexityRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribePasswordComplexityOutcome>>();
+    DescribePasswordComplexityAsync(
+    request,
+    [prom](
+        const TdmysqlClient*,
+        const DescribePasswordComplexityRequest&,
+        DescribePasswordComplexityOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TdmysqlClient::DescribeSaleInfoOutcome TdmysqlClient::DescribeSaleInfo(const DescribeSaleInfoRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeSaleInfo");

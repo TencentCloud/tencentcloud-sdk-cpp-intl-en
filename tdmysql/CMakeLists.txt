@@ -55,6 +55,7 @@ set(tdmysql_public_header_model
   include/tencentcloud/tdmysql/v20211122/model/DescribeInstanceSSLStatusResponse.h
   include/tencentcloud/tdmysql/v20211122/model/DeleteDBSBackupSetsResponse.h
   include/tencentcloud/tdmysql/v20211122/model/DescribeFlowResponse.h
+  include/tencentcloud/tdmysql/v20211122/model/DescribePasswordComplexityResponse.h
   include/tencentcloud/tdmysql/v20211122/model/MaintenanceWindowInfo.h
   include/tencentcloud/tdmysql/v20211122/model/DescribeStandbyDBInstanceRelationDetailRequest.h
   include/tencentcloud/tdmysql/v20211122/model/DescribeDBSBackupStatisticsDetailResponse.h
@@ -165,6 +166,7 @@ set(tdmysql_public_header_model
   include/tencentcloud/tdmysql/v20211122/model/BackupPolicyModelInput.h
   include/tencentcloud/tdmysql/v20211122/model/DescribeDBInstancesResponse.h
   include/tencentcloud/tdmysql/v20211122/model/ConstraintRange.h
+  include/tencentcloud/tdmysql/v20211122/model/DescribePasswordComplexityRequest.h
   include/tencentcloud/tdmysql/v20211122/model/BreakStandbyDBInstanceRelationRequest.h
   include/tencentcloud/tdmysql/v20211122/model/CreateStandbyDBInstanceRequest.h
   include/tencentcloud/tdmysql/v20211122/model/RestartDBInstancesRequest.h
@@ -223,6 +225,7 @@ set(tdmysql_src
   src/v20211122/model/DescribeInstanceSSLStatusResponse.cpp
   src/v20211122/model/DeleteDBSBackupSetsResponse.cpp
   src/v20211122/model/DescribeFlowResponse.cpp
+  src/v20211122/model/DescribePasswordComplexityResponse.cpp
   src/v20211122/model/MaintenanceWindowInfo.cpp
   src/v20211122/model/DescribeStandbyDBInstanceRelationDetailRequest.cpp
   src/v20211122/model/DescribeDBSBackupStatisticsDetailResponse.cpp
@@ -333,6 +336,7 @@ set(tdmysql_src
   src/v20211122/model/BackupPolicyModelInput.cpp
   src/v20211122/model/DescribeDBInstancesResponse.cpp
   src/v20211122/model/ConstraintRange.cpp
+  src/v20211122/model/DescribePasswordComplexityRequest.cpp
   src/v20211122/model/BreakStandbyDBInstanceRelationRequest.cpp
   src/v20211122/model/CreateStandbyDBInstanceRequest.cpp
   src/v20211122/model/RestartDBInstancesRequest.cpp

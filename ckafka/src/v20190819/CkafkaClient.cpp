@@ -590,6 +590,56 @@ CkafkaClient::CreateRouteOutcomeCallable CkafkaClient::CreateRouteCallable(const
     return prom->get_future();
 }
 
+CkafkaClient::CreateSystemMaintenanceTimeOutcome CkafkaClient::CreateSystemMaintenanceTime(const CreateSystemMaintenanceTimeRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateSystemMaintenanceTime");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateSystemMaintenanceTimeResponse rsp = CreateSystemMaintenanceTimeResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateSystemMaintenanceTimeOutcome(rsp);
+        else
+            return CreateSystemMaintenanceTimeOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateSystemMaintenanceTimeOutcome(outcome.GetError());
+    }
+}
+
+void CkafkaClient::CreateSystemMaintenanceTimeAsync(const CreateSystemMaintenanceTimeRequest& request, const CreateSystemMaintenanceTimeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateSystemMaintenanceTimeRequest&;
+    using Resp = CreateSystemMaintenanceTimeResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateSystemMaintenanceTime", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CkafkaClient::CreateSystemMaintenanceTimeOutcomeCallable CkafkaClient::CreateSystemMaintenanceTimeCallable(const CreateSystemMaintenanceTimeRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateSystemMaintenanceTimeOutcome>>();
+    CreateSystemMaintenanceTimeAsync(
+    request,
+    [prom](
+        const CkafkaClient*,
+        const CreateSystemMaintenanceTimeRequest&,
+        CreateSystemMaintenanceTimeOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CkafkaClient::CreateTopicOutcome CkafkaClient::CreateTopic(const CreateTopicRequest &request)
 {
     auto outcome = MakeRequest(request, "CreateTopic");
