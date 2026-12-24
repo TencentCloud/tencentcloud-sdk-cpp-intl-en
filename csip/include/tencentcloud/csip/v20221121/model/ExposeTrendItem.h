@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Quantity trend periodic statistical information of exposure
+                * Exposure trend statistics by period.
                 */
                 class ExposeTrendItem : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Number of fully open ports
-                     * @return OpenCount Number of fully open ports
+                     * 获取Number of fully exposed services.
+                     * @return OpenCount Number of fully exposed services.
                      * 
                      */
                     uint64_t GetOpenCount() const;
 
                     /**
-                     * 设置Number of fully open ports
-                     * @param _openCount Number of fully open ports
+                     * 设置Number of fully exposed services.
+                     * @param _openCount Number of fully exposed services.
                      * 
                      */
                     void SetOpenCount(const uint64_t& _openCount);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool OpenCountHasBeenSet() const;
 
                     /**
-                     * 获取Number of restricted accesses
-                     * @return AclCount Number of restricted accesses
+                     * 获取Number of services with restricted access.
+                     * @return AclCount Number of services with restricted access.
                      * 
                      */
                     uint64_t GetAclCount() const;
 
                     /**
-                     * 设置Number of restricted accesses
-                     * @param _aclCount Number of restricted accesses
+                     * 设置Number of services with restricted access.
+                     * @param _aclCount Number of services with restricted access.
                      * 
                      */
                     void SetAclCount(const uint64_t& _aclCount);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool AclCountHasBeenSet() const;
 
                     /**
-                     * 获取Number of inaccessible instances
-                     * @return CloseCount Number of inaccessible instances
+                     * 获取Number of inaccessible services.
+                     * @return CloseCount Number of inaccessible services.
                      * 
                      */
                     uint64_t GetCloseCount() const;
 
                     /**
-                     * 设置Number of inaccessible instances
-                     * @param _closeCount Number of inaccessible instances
+                     * 设置Number of inaccessible services.
+                     * @param _closeCount Number of inaccessible services.
                      * 
                      */
                     void SetCloseCount(const uint64_t& _closeCount);
@@ -133,19 +133,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Number of fully open ports
+                     * Number of fully exposed services.
                      */
                     uint64_t m_openCount;
                     bool m_openCountHasBeenSet;
 
                     /**
-                     * Number of restricted accesses
+                     * Number of services with restricted access.
                      */
                     uint64_t m_aclCount;
                     bool m_aclCountHasBeenSet;
 
                     /**
-                     * Number of inaccessible instances
+                     * Number of inaccessible services.
                      */
                     uint64_t m_closeCount;
                     bool m_closeCountHasBeenSet;

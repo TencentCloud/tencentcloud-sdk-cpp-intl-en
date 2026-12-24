@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Number of alarms corresponding to the major category of EDR alarms
+                * Number of alarms corresponding to the EDR alarm category.
                 */
                 class EdrAlertCategoryCount : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Major category of alarm</p>
-                     * @return AlertCategory <p>Major category of alarm</p>
+                     * 获取<p>Alarm category (English enums: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API/CONTAINER_ESCAPE).</p>
+                     * @return AlertCategory <p>Alarm category (English enums: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API/CONTAINER_ESCAPE).</p>
                      * 
                      */
                     std::string GetAlertCategory() const;
 
                     /**
-                     * 设置<p>Major category of alarm</p>
-                     * @param _alertCategory <p>Major category of alarm</p>
+                     * 设置<p>Alarm category (English enums: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API/CONTAINER_ESCAPE).</p>
+                     * @param _alertCategory <p>Alarm category (English enums: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API/CONTAINER_ESCAPE).</p>
                      * 
                      */
                     void SetAlertCategory(const std::string& _alertCategory);
@@ -91,7 +91,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Major category of alarm</p>
+                     * <p>Alarm category (English enums: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API/CONTAINER_ESCAPE).</p>
                      */
                     std::string m_alertCategory;
                     bool m_alertCategoryHasBeenSet;

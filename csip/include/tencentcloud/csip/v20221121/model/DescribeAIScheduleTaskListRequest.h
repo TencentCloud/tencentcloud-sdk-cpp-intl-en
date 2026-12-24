@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>AI scheduled task ID for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
-                     * @return ScheduleId <p>AI scheduled task ID for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
+                     * 获取<p>AI scheduled task ID, used for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
+                     * @return ScheduleId <p>AI scheduled task ID, used for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
                      * 
                      */
                     std::string GetScheduleId() const;
 
                     /**
-                     * 设置<p>AI scheduled task ID for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
-                     * @param _scheduleId <p>AI scheduled task ID for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
+                     * 设置<p>AI scheduled task ID, used for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
+                     * @param _scheduleId <p>AI scheduled task ID, used for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
                      * 
                      */
                     void SetScheduleId(const std::string& _scheduleId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ScheduleIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Pagination offset. Default: 0.</p>
-                     * @return Offset <p>Pagination offset. Default: 0.</p>
+                     * 获取<p>Pagination offset. Default value: 0.</p>
+                     * @return Offset <p>Pagination offset. Default value: 0.</p>
                      * 
                      */
                     int64_t GetOffset() const;
 
                     /**
-                     * 设置<p>Pagination offset. Default: 0.</p>
-                     * @param _offset <p>Pagination offset. Default: 0.</p>
+                     * 设置<p>Pagination offset. Default value: 0.</p>
+                     * @param _offset <p>Pagination offset. Default value: 0.</p>
                      * 
                      */
                     void SetOffset(const int64_t& _offset);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取<p>Page size. Default: 20. Maximum: 100.</p>
-                     * @return Limit <p>Page size. Default: 20. Maximum: 100.</p>
+                     * 获取<p>Pagination size. Default value: 20. Maximum value: 100.</p>
+                     * @return Limit <p>Pagination size. Default value: 20. Maximum value: 100.</p>
                      * 
                      */
                     int64_t GetLimit() const;
 
                     /**
-                     * 设置<p>Page size. Default: 20. Maximum: 100.</p>
-                     * @param _limit <p>Page size. Default: 20. Maximum: 100.</p>
+                     * 设置<p>Pagination size. Default value: 20. Maximum value: 100.</p>
+                     * @param _limit <p>Pagination size. Default value: 20. Maximum value: 100.</p>
                      * 
                      */
                     void SetLimit(const int64_t& _limit);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>AI scheduled task ID for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
+                     * <p>AI scheduled task ID, used for filtering. You can obtain it through the DescribeAIScheduleList API.</p>
                      */
                     std::string m_scheduleId;
                     bool m_scheduleIdHasBeenSet;
 
                     /**
-                     * <p>Pagination offset. Default: 0.</p>
+                     * <p>Pagination offset. Default value: 0.</p>
                      */
                     int64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * <p>Page size. Default: 20. Maximum: 100.</p>
+                     * <p>Pagination size. Default value: 20. Maximum value: 100.</p>
                      */
                     int64_t m_limit;
                     bool m_limitHasBeenSet;

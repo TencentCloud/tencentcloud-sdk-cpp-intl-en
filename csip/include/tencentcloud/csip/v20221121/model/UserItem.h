@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Login user appid</p>
-                     * @return AppID <p>Login user appid</p>
+                     * 获取<p>appid of the logged-in user.</p>
+                     * @return AppID <p>appid of the logged-in user.</p>
                      * 
                      */
                     uint64_t GetAppID() const;
 
                     /**
-                     * 设置<p>Login user appid</p>
-                     * @param _appID <p>Login user appid</p>
+                     * 设置<p>appid of the logged-in user.</p>
+                     * @param _appID <p>appid of the logged-in user.</p>
                      * 
                      */
                     void SetAppID(const uint64_t& _appID);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool AppIDHasBeenSet() const;
 
                     /**
-                     * 获取<p>Type of user</p>
-                     * @return AccountType <p>Type of user</p>
+                     * 获取<p>User type.</p>
+                     * @return AccountType <p>User type.</p>
                      * 
                      */
                     uint64_t GetAccountType() const;
 
                     /**
-                     * 设置<p>Type of user</p>
-                     * @param _accountType <p>Type of user</p>
+                     * 设置<p>User type.</p>
+                     * @param _accountType <p>User type.</p>
                      * 
                      */
                     void SetAccountType(const uint64_t& _accountType);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool AccountTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>User payment mode</p>
-                     * @return PayType <p>User payment mode</p>
+                     * 获取<p>User payment type.</p>
+                     * @return PayType <p>User payment type.</p>
                      * 
                      */
                     uint64_t GetPayType() const;
 
                     /**
-                     * 设置<p>User payment mode</p>
-                     * @param _payType <p>User payment mode</p>
+                     * 设置<p>User payment type.</p>
+                     * @param _payType <p>User payment type.</p>
                      * 
                      */
                     void SetPayType(const uint64_t& _payType);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool PayTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Total quota count</p>
-                     * @return TotalQuota <p>Total quota count</p>
+                     * 获取<p>Total quota.</p>
+                     * @return TotalQuota <p>Total quota.</p>
                      * 
                      */
                     uint64_t GetTotalQuota() const;
 
                     /**
-                     * 设置<p>Total quota count</p>
-                     * @param _totalQuota <p>Total quota count</p>
+                     * 设置<p>Total quota.</p>
+                     * @param _totalQuota <p>Total quota.</p>
                      * 
                      */
                     void SetTotalQuota(const uint64_t& _totalQuota);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool TotalQuotaHasBeenSet() const;
 
                     /**
-                     * 获取<p>Consumed quota count</p>
-                     * @return CostQuota <p>Consumed quota count</p>
+                     * 获取<p>Consumed quota.</p>
+                     * @return CostQuota <p>Consumed quota.</p>
                      * 
                      */
                     uint64_t GetCostQuota() const;
 
                     /**
-                     * 设置<p>Consumed quota count</p>
-                     * @param _costQuota <p>Consumed quota count</p>
+                     * 设置<p>Consumed quota.</p>
+                     * @param _costQuota <p>Consumed quota.</p>
                      * 
                      */
                     void SetCostQuota(const uint64_t& _costQuota);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool CostQuotaHasBeenSet() const;
 
                     /**
-                     * 获取<p>Cloud vendor information</p>
-                     * @return Providers <p>Cloud vendor information</p>
+                     * 获取<p>Cloud vendor information.</p>
+                     * @return Providers <p>Cloud vendor information.</p>
                      * 
                      */
                     std::vector<std::string> GetProviders() const;
 
                     /**
-                     * 设置<p>Cloud vendor information</p>
-                     * @param _providers <p>Cloud vendor information</p>
+                     * 设置<p>Cloud vendor information.</p>
+                     * @param _providers <p>Cloud vendor information.</p>
                      * 
                      */
                     void SetProviders(const std::vector<std::string>& _providers);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool ProvidersHasBeenSet() const;
 
                     /**
-                     * 获取<p>refresh: update next time; expire: no longer update next time</p>
-                     * @return QuotaFlushType <p>refresh: update next time; expire: no longer update next time</p>
+                     * 获取<p>refresh: refreshed next time; expire: not refreshed next time.</p>
+                     * @return QuotaFlushType <p>refresh: refreshed next time; expire: not refreshed next time.</p>
                      * 
                      */
                     std::string GetQuotaFlushType() const;
 
                     /**
-                     * 设置<p>refresh: update next time; expire: no longer update next time</p>
-                     * @param _quotaFlushType <p>refresh: update next time; expire: no longer update next time</p>
+                     * 设置<p>refresh: refreshed next time; expire: not refreshed next time.</p>
+                     * @param _quotaFlushType <p>refresh: refreshed next time; expire: not refreshed next time.</p>
                      * 
                      */
                     void SetQuotaFlushType(const std::string& _quotaFlushType);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool QuotaFlushTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Next quota refresh time</p>
-                     * @return QuotaFlushTime <p>Next quota refresh time</p>
+                     * 获取<p>Next quota refresh time.</p>
+                     * @return QuotaFlushTime <p>Next quota refresh time.</p>
                      * 
                      */
                     std::string GetQuotaFlushTime() const;
 
                     /**
-                     * 设置<p>Next quota refresh time</p>
-                     * @param _quotaFlushTime <p>Next quota refresh time</p>
+                     * 设置<p>Next quota refresh time.</p>
+                     * @param _quotaFlushTime <p>Next quota refresh time.</p>
                      * 
                      */
                     void SetQuotaFlushTime(const std::string& _quotaFlushTime);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool QuotaFlushTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Purchase type</p>
-                     * @return QuotaSource <p>Purchase type</p>
+                     * 获取<p>Purchase type.</p>
+                     * @return QuotaSource <p>Purchase type.</p>
                      * 
                      */
                     uint64_t GetQuotaSource() const;
 
                     /**
-                     * 设置<p>Purchase type</p>
-                     * @param _quotaSource <p>Purchase type</p>
+                     * 设置<p>Purchase type.</p>
+                     * @param _quotaSource <p>Purchase type.</p>
                      * 
                      */
                     void SetQuotaSource(const uint64_t& _quotaSource);
@@ -236,15 +236,15 @@ namespace TencentCloud
                     bool QuotaSourceHasBeenSet() const;
 
                     /**
-                     * 获取<p>The appid of the sharing party when shared, or 0 when purchased or out of quota</p>
-                     * @return ShareFromAppID <p>The appid of the sharing party when shared, or 0 when purchased or out of quota</p>
+                     * 获取<p>appid of the sharing party if shared, or 0 if self-purchased or no quota.</p>
+                     * @return ShareFromAppID <p>appid of the sharing party if shared, or 0 if self-purchased or no quota.</p>
                      * 
                      */
                     uint64_t GetShareFromAppID() const;
 
                     /**
-                     * 设置<p>The appid of the sharing party when shared, or 0 when purchased or out of quota</p>
-                     * @param _shareFromAppID <p>The appid of the sharing party when shared, or 0 when purchased or out of quota</p>
+                     * 设置<p>appid of the sharing party if shared, or 0 if self-purchased or no quota.</p>
+                     * @param _shareFromAppID <p>appid of the sharing party if shared, or 0 if self-purchased or no quota.</p>
                      * 
                      */
                     void SetShareFromAppID(const uint64_t& _shareFromAppID);
@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool ShareFromAppIDHasBeenSet() const;
 
                     /**
-                     * 获取<p>Quota sharing party account</p>
-                     * @return ShareFromUser <p>Quota sharing party account</p>
+                     * 获取<p>Account of the quota sharing party.</p>
+                     * @return ShareFromUser <p>Account of the quota sharing party.</p>
                      * 
                      */
                     std::string GetShareFromUser() const;
 
                     /**
-                     * 设置<p>Quota sharing party account</p>
-                     * @param _shareFromUser <p>Quota sharing party account</p>
+                     * 设置<p>Account of the quota sharing party.</p>
+                     * @param _shareFromUser <p>Account of the quota sharing party.</p>
                      * 
                      */
                     void SetShareFromUser(const std::string& _shareFromUser);
@@ -277,73 +277,100 @@ namespace TencentCloud
                      */
                     bool ShareFromUserHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Whether it is a trial order.</p>
+                     * @return IsTrialOrder <p>Whether it is a trial order.</p>
+                     * 
+                     */
+                    uint64_t GetIsTrialOrder() const;
+
+                    /**
+                     * 设置<p>Whether it is a trial order.</p>
+                     * @param _isTrialOrder <p>Whether it is a trial order.</p>
+                     * 
+                     */
+                    void SetIsTrialOrder(const uint64_t& _isTrialOrder);
+
+                    /**
+                     * 判断参数 IsTrialOrder 是否已赋值
+                     * @return IsTrialOrder 是否已赋值
+                     * 
+                     */
+                    bool IsTrialOrderHasBeenSet() const;
+
                 private:
 
                     /**
-                     * <p>Login user appid</p>
+                     * <p>appid of the logged-in user.</p>
                      */
                     uint64_t m_appID;
                     bool m_appIDHasBeenSet;
 
                     /**
-                     * <p>Type of user</p>
+                     * <p>User type.</p>
                      */
                     uint64_t m_accountType;
                     bool m_accountTypeHasBeenSet;
 
                     /**
-                     * <p>User payment mode</p>
+                     * <p>User payment type.</p>
                      */
                     uint64_t m_payType;
                     bool m_payTypeHasBeenSet;
 
                     /**
-                     * <p>Total quota count</p>
+                     * <p>Total quota.</p>
                      */
                     uint64_t m_totalQuota;
                     bool m_totalQuotaHasBeenSet;
 
                     /**
-                     * <p>Consumed quota count</p>
+                     * <p>Consumed quota.</p>
                      */
                     uint64_t m_costQuota;
                     bool m_costQuotaHasBeenSet;
 
                     /**
-                     * <p>Cloud vendor information</p>
+                     * <p>Cloud vendor information.</p>
                      */
                     std::vector<std::string> m_providers;
                     bool m_providersHasBeenSet;
 
                     /**
-                     * <p>refresh: update next time; expire: no longer update next time</p>
+                     * <p>refresh: refreshed next time; expire: not refreshed next time.</p>
                      */
                     std::string m_quotaFlushType;
                     bool m_quotaFlushTypeHasBeenSet;
 
                     /**
-                     * <p>Next quota refresh time</p>
+                     * <p>Next quota refresh time.</p>
                      */
                     std::string m_quotaFlushTime;
                     bool m_quotaFlushTimeHasBeenSet;
 
                     /**
-                     * <p>Purchase type</p>
+                     * <p>Purchase type.</p>
                      */
                     uint64_t m_quotaSource;
                     bool m_quotaSourceHasBeenSet;
 
                     /**
-                     * <p>The appid of the sharing party when shared, or 0 when purchased or out of quota</p>
+                     * <p>appid of the sharing party if shared, or 0 if self-purchased or no quota.</p>
                      */
                     uint64_t m_shareFromAppID;
                     bool m_shareFromAppIDHasBeenSet;
 
                     /**
-                     * <p>Quota sharing party account</p>
+                     * <p>Account of the quota sharing party.</p>
                      */
                     std::string m_shareFromUser;
                     bool m_shareFromUserHasBeenSet;
+
+                    /**
+                     * <p>Whether it is a trial order.</p>
+                     */
+                    uint64_t m_isTrialOrder;
+                    bool m_isTrialOrderHasBeenSet;
 
                 };
             }

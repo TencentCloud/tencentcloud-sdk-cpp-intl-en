@@ -486,7 +486,7 @@ In addition, the interface provides additional features for various scenarios, s
                 RecognizePhilippinesDrivingLicenseOCROutcomeCallable RecognizePhilippinesDrivingLicenseOCRCallable(const Model::RecognizePhilippinesDrivingLicenseOCRRequest& request);
 
                 /**
-                 *This API is used to recognize a Philippine SSSID/UMID card.
+                 *This API is used to recognize a Philippine SSSID card.
                  * @param req RecognizePhilippinesSssIDOCRRequest
                  * @return RecognizePhilippinesSssIDOCROutcome
                  */

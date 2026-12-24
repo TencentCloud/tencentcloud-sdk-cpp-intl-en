@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Vulnerability repair item. Specify a vulnerability/KB patch and its target host for repair.
+                * Vulnerability fix item, specifying a vulnerability or KB patch and its target hosts.
                 */
                 class VulFixItem : public AbstractModel
                 {
@@ -47,15 +47,19 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Instance ID list of hosts requiring fixing<br>Input limit: up to 1000 instance IDs per single item</p>
-                     * @return InstanceIds <p>Instance ID list of hosts requiring fixing<br>Input limit: up to 1000 instance IDs per single item</p>
+                     * 获取List of host instance IDs to fix.
+Input parameter limit: Up to 3,000 instance IDs per item.
+                     * @return InstanceIds List of host instance IDs to fix.
+Input parameter limit: Up to 3,000 instance IDs per item.
                      * 
                      */
                     std::vector<std::string> GetInstanceIds() const;
 
                     /**
-                     * 设置<p>Instance ID list of hosts requiring fixing<br>Input limit: up to 1000 instance IDs per single item</p>
-                     * @param _instanceIds <p>Instance ID list of hosts requiring fixing<br>Input limit: up to 1000 instance IDs per single item</p>
+                     * 设置List of host instance IDs to fix.
+Input parameter limit: Up to 3,000 instance IDs per item.
+                     * @param _instanceIds List of host instance IDs to fix.
+Input parameter limit: Up to 3,000 instance IDs per item.
                      * 
                      */
                     void SetInstanceIds(const std::vector<std::string>& _instanceIds);
@@ -68,15 +72,15 @@ namespace TencentCloud
                     bool InstanceIdsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Vulnerability ID. Choose either VulId or KBId</p>
-                     * @return VulId <p>Vulnerability ID. Choose either VulId or KBId</p>
+                     * 获取Vulnerability ID. Either this parameter or KBId must be specified.
+                     * @return VulId Vulnerability ID. Either this parameter or KBId must be specified.
                      * 
                      */
                     int64_t GetVulId() const;
 
                     /**
-                     * 设置<p>Vulnerability ID. Choose either VulId or KBId</p>
-                     * @param _vulId <p>Vulnerability ID. Choose either VulId or KBId</p>
+                     * 设置Vulnerability ID. Either this parameter or KBId must be specified.
+                     * @param _vulId Vulnerability ID. Either this parameter or KBId must be specified.
                      * 
                      */
                     void SetVulId(const int64_t& _vulId);
@@ -89,15 +93,15 @@ namespace TencentCloud
                     bool VulIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>KB patch ID. Either VulId or KBId is required.</p>
-                     * @return KBId <p>KB patch ID. Either VulId or KBId is required.</p>
+                     * 获取KB patch ID. Either this parameter or VulId must be specified.
+                     * @return KBId KB patch ID. Either this parameter or VulId must be specified.
                      * 
                      */
                     int64_t GetKBId() const;
 
                     /**
-                     * 设置<p>KB patch ID. Either VulId or KBId is required.</p>
-                     * @param _kBId <p>KB patch ID. Either VulId or KBId is required.</p>
+                     * 设置KB patch ID. Either this parameter or VulId must be specified.
+                     * @param _kBId KB patch ID. Either this parameter or VulId must be specified.
                      * 
                      */
                     void SetKBId(const int64_t& _kBId);
@@ -112,19 +116,20 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Instance ID list of hosts requiring fixing<br>Input limit: up to 1000 instance IDs per single item</p>
+                     * List of host instance IDs to fix.
+Input parameter limit: Up to 3,000 instance IDs per item.
                      */
                     std::vector<std::string> m_instanceIds;
                     bool m_instanceIdsHasBeenSet;
 
                     /**
-                     * <p>Vulnerability ID. Choose either VulId or KBId</p>
+                     * Vulnerability ID. Either this parameter or KBId must be specified.
                      */
                     int64_t m_vulId;
                     bool m_vulIdHasBeenSet;
 
                     /**
-                     * <p>KB patch ID. Either VulId or KBId is required.</p>
+                     * KB patch ID. Either this parameter or VulId must be specified.
                      */
                     int64_t m_kBId;
                     bool m_kBIdHasBeenSet;

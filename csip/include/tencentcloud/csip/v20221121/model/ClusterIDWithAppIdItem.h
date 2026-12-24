@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Cluster location information
+                * Cluster location information.
                 */
                 class ClusterIDWithAppIdItem : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Cluster ID
-                     * @return ClusterID Cluster ID
+                     * 获取Cluster ID.
+                     * @return ClusterID Cluster ID.
                      * 
                      */
                     std::string GetClusterID() const;
 
                     /**
-                     * 设置Cluster ID
-                     * @param _clusterID Cluster ID
+                     * 设置Cluster ID.
+                     * @param _clusterID Cluster ID.
                      * 
                      */
                     void SetClusterID(const std::string& _clusterID);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool ClusterIDHasBeenSet() const;
 
                     /**
-                     * 获取AppId of the cluster
-                     * @return AppId AppId of the cluster
+                     * 获取AppId of the cluster.
+                     * @return AppId AppId of the cluster.
                      * 
                      */
                     uint64_t GetAppId() const;
 
                     /**
-                     * 设置AppId of the cluster
-                     * @param _appId AppId of the cluster
+                     * 设置AppId of the cluster.
+                     * @param _appId AppId of the cluster.
                      * 
                      */
                     void SetAppId(const uint64_t& _appId);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Cluster ID
+                     * Cluster ID.
                      */
                     std::string m_clusterID;
                     bool m_clusterIDHasBeenSet;
 
                     /**
-                     * AppId of the cluster
+                     * AppId of the cluster.
                      */
                     uint64_t m_appId;
                     bool m_appIdHasBeenSet;

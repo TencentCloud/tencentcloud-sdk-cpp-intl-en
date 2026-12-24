@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Member id of the organization account</p>
-                     * @return MemberId <p>Member id of the organization account</p>
+                     * 获取<p>Member id of the group account</p>
+                     * @return MemberId <p>Member id of the group account</p>
                      * 
                      */
                     std::vector<std::string> GetMemberId() const;
 
                     /**
-                     * 设置<p>Member id of the organization account</p>
-                     * @param _memberId <p>Member id of the organization account</p>
+                     * 设置<p>Member id of the group account</p>
+                     * @param _memberId <p>Member id of the group account</p>
                      * 
                      */
                     void SetMemberId(const std::vector<std::string>& _memberId);
@@ -88,7 +88,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Member id of the organization account</p>
+                     * <p>Member id of the group account</p>
                      */
                     std::vector<std::string> m_memberId;
                     bool m_memberIdHasBeenSet;

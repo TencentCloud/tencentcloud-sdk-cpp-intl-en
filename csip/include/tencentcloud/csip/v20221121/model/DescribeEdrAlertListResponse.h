@@ -61,8 +61,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>List</p>
-                     * @return List <p>List</p>
+                     * 获取<p>List.</p>
+                     * @return List <p>List.</p>
                      * 
                      */
                     std::vector<EdrAlertItem> GetList() const;
@@ -75,8 +75,8 @@ namespace TencentCloud
                     bool ListHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of policies in the attack phase</p>
-                     * @return AttackStageCounts <p>Number of policies in the attack phase</p>
+                     * 获取<p>Number of policies corresponding to the attack phase.</p>
+                     * @return AttackStageCounts <p>Number of policies corresponding to the attack phase.</p>
                      * 
                      */
                     std::vector<AttackStageCount> GetAttackStageCounts() const;
@@ -89,8 +89,8 @@ namespace TencentCloud
                     bool AttackStageCountsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Statistics by major category of alarm (adjust with filter criteria, excluding AlertCategory filter)</p>
-                     * @return AlertCategoryCounts <p>Statistics by major category of alarm (adjust with filter criteria, excluding AlertCategory filter)</p>
+                     * 获取<p>Alert category statistics (changes with filters, excluding the AlertCategory filter).</p>
+                     * @return AlertCategoryCounts <p>Alert category statistics (changes with filters, excluding the AlertCategory filter).</p>
                      * 
                      */
                     std::vector<EdrAlertCategoryCount> GetAlertCategoryCounts() const;
@@ -111,19 +111,19 @@ namespace TencentCloud
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * <p>List</p>
+                     * <p>List.</p>
                      */
                     std::vector<EdrAlertItem> m_list;
                     bool m_listHasBeenSet;
 
                     /**
-                     * <p>Number of policies in the attack phase</p>
+                     * <p>Number of policies corresponding to the attack phase.</p>
                      */
                     std::vector<AttackStageCount> m_attackStageCounts;
                     bool m_attackStageCountsHasBeenSet;
 
                     /**
-                     * <p>Statistics by major category of alarm (adjust with filter criteria, excluding AlertCategory filter)</p>
+                     * <p>Alert category statistics (changes with filters, excluding the AlertCategory filter).</p>
                      */
                     std::vector<EdrAlertCategoryCount> m_alertCategoryCounts;
                     bool m_alertCategoryCountsHasBeenSet;

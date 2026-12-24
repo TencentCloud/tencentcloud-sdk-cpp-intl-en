@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Risk operation return information
-                     * @return Message Risk operation return information
+                     * 获取<p>Risk operation response information.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
+                     * @return Message <p>Risk operation response information.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
                      * 
                      */
                     std::string GetMessage() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Risk operation return information
+                     * <p>Risk operation response information.</p><p>Valid values:</p><ul><li>Success: The operation succeeded.</li><li>Failed: The operation failed.</li></ul>
                      */
                     std::string m_message;
                     bool m_messageHasBeenSet;

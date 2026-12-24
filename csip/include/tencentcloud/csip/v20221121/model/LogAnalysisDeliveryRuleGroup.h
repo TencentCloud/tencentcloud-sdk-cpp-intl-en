@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Log subcategories delivered by this group.</p>
-                     * @return LogSubCategory <p>Log subcategories delivered by this group.</p>
+                     * 获取<p>Log subcategories delivered by this group</p>
+                     * @return LogSubCategory <p>Log subcategories delivered by this group</p>
                      * 
                      */
                     std::vector<std::string> GetLogSubCategory() const;
 
                     /**
-                     * 设置<p>Log subcategories delivered by this group.</p>
-                     * @param _logSubCategory <p>Log subcategories delivered by this group.</p>
+                     * 设置<p>Log subcategories delivered by this group</p>
+                     * @param _logSubCategory <p>Log subcategories delivered by this group</p>
                      * 
                      */
                     void SetLogSubCategory(const std::vector<std::string>& _logSubCategory);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool LogSubCategoryHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether to deliver all subcategories under this category. 0: No; 1: Yes.</p>
-                     * @return IsAllSubCategory <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes.</p>
+                     * 获取<p>Whether to deliver all subcategories under this category. 0: No; 1: Yes</p>
+                     * @return IsAllSubCategory <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes</p>
                      * 
                      */
                     int64_t GetIsAllSubCategory() const;
 
                     /**
-                     * 设置<p>Whether to deliver all subcategories under this category. 0: No; 1: Yes.</p>
-                     * @param _isAllSubCategory <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes.</p>
+                     * 设置<p>Whether to deliver all subcategories under this category. 0: No; 1: Yes</p>
+                     * @param _isAllSubCategory <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes</p>
                      * 
                      */
                     void SetIsAllSubCategory(const int64_t& _isAllSubCategory);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool IsAllSubCategoryHasBeenSet() const;
 
                     /**
-                     * 获取<p>Target region.</p>
-                     * @return Region <p>Target region.</p>
+                     * 获取<p>Target region</p>
+                     * @return Region <p>Target region</p>
                      * 
                      */
                     std::string GetRegion() const;
 
                     /**
-                     * 设置<p>Target region.</p>
-                     * @param _region <p>Target region.</p>
+                     * 设置<p>Target region</p>
+                     * @param _region <p>Target region</p>
                      * 
                      */
                     void SetRegion(const std::string& _region);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool RegionHasBeenSet() const;
 
                     /**
-                     * 获取<p>Logset ID.</p>
-                     * @return LogsetId <p>Logset ID.</p>
+                     * 获取<p>Logset ID</p>
+                     * @return LogsetId <p>Logset ID</p>
                      * 
                      */
                     std::string GetLogsetId() const;
 
                     /**
-                     * 设置<p>Logset ID.</p>
-                     * @param _logsetId <p>Logset ID.</p>
+                     * 设置<p>Logset ID</p>
+                     * @param _logsetId <p>Logset ID</p>
                      * 
                      */
                     void SetLogsetId(const std::string& _logsetId);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool LogsetIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Logset name.</p>
-                     * @return LogsetName <p>Logset name.</p>
+                     * 获取<p>Logset name</p>
+                     * @return LogsetName <p>Logset name</p>
                      * 
                      */
                     std::string GetLogsetName() const;
 
                     /**
-                     * 设置<p>Logset name.</p>
-                     * @param _logsetName <p>Logset name.</p>
+                     * 设置<p>Logset name</p>
+                     * @param _logsetName <p>Logset name</p>
                      * 
                      */
                     void SetLogsetName(const std::string& _logsetName);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool TopicNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>CLS delivery task ID. Read-only field, ignored when writing.</p>
-                     * @return InstanceId <p>CLS delivery task ID. Read-only field, ignored when writing.</p>
+                     * 获取<p>CLS delivery task ID. Read-only field, ignored when writing</p>
+                     * @return InstanceId <p>CLS delivery task ID. Read-only field, ignored when writing</p>
                      * 
                      */
                     std::string GetInstanceId() const;
 
                     /**
-                     * 设置<p>CLS delivery task ID. Read-only field, ignored when writing.</p>
-                     * @param _instanceId <p>CLS delivery task ID. Read-only field, ignored when writing.</p>
+                     * 设置<p>CLS delivery task ID. Read-only field, ignored when writing</p>
+                     * @param _instanceId <p>CLS delivery task ID. Read-only field, ignored when writing</p>
                      * 
                      */
                     void SetInstanceId(const std::string& _instanceId);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Delivery status of this rule group. Read-only field, ignored when writing.</p>
-                     * @return DeliveryStatus <p>Delivery status of this rule group. Read-only field, ignored when writing.</p>
+                     * 获取<p>Delivery status of this rule group. Read-only field, ignored when writing</p>
+                     * @return DeliveryStatus <p>Delivery status of this rule group. Read-only field, ignored when writing</p>
                      * 
                      */
                     int64_t GetDeliveryStatus() const;
 
                     /**
-                     * 设置<p>Delivery status of this rule group. Read-only field, ignored when writing.</p>
-                     * @param _deliveryStatus <p>Delivery status of this rule group. Read-only field, ignored when writing.</p>
+                     * 设置<p>Delivery status of this rule group. Read-only field, ignored when writing</p>
+                     * @param _deliveryStatus <p>Delivery status of this rule group. Read-only field, ignored when writing</p>
                      * 
                      */
                     void SetDeliveryStatus(const int64_t& _deliveryStatus);
@@ -236,15 +236,15 @@ namespace TencentCloud
                     bool DeliveryStatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>Error message of this rule group. Read-only field, ignored when writing.</p>
-                     * @return ErrorInfo <p>Error message of this rule group. Read-only field, ignored when writing.</p>
+                     * 获取<p>Error message of this rule group. Read-only field, ignored when writing</p>
+                     * @return ErrorInfo <p>Error message of this rule group. Read-only field, ignored when writing</p>
                      * 
                      */
                     std::string GetErrorInfo() const;
 
                     /**
-                     * 设置<p>Error message of this rule group. Read-only field, ignored when writing.</p>
-                     * @param _errorInfo <p>Error message of this rule group. Read-only field, ignored when writing.</p>
+                     * 设置<p>Error message of this rule group. Read-only field, ignored when writing</p>
+                     * @param _errorInfo <p>Error message of this rule group. Read-only field, ignored when writing</p>
                      * 
                      */
                     void SetErrorInfo(const std::string& _errorInfo);
@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool ErrorInfoHasBeenSet() const;
 
                     /**
-                     * 获取<p>Last updated time. Read-only field, ignored when writing.</p>
-                     * @return UpdateTime <p>Last updated time. Read-only field, ignored when writing.</p>
+                     * 获取<p>Last updated time. Read-only field, ignored when writing</p>
+                     * @return UpdateTime <p>Last updated time. Read-only field, ignored when writing</p>
                      * 
                      */
                     std::string GetUpdateTime() const;
 
                     /**
-                     * 设置<p>Last updated time. Read-only field, ignored when writing.</p>
-                     * @param _updateTime <p>Last updated time. Read-only field, ignored when writing.</p>
+                     * 设置<p>Last updated time. Read-only field, ignored when writing</p>
+                     * @param _updateTime <p>Last updated time. Read-only field, ignored when writing</p>
                      * 
                      */
                     void SetUpdateTime(const std::string& _updateTime);
@@ -280,31 +280,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Log subcategories delivered by this group.</p>
+                     * <p>Log subcategories delivered by this group</p>
                      */
                     std::vector<std::string> m_logSubCategory;
                     bool m_logSubCategoryHasBeenSet;
 
                     /**
-                     * <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes.</p>
+                     * <p>Whether to deliver all subcategories under this category. 0: No; 1: Yes</p>
                      */
                     int64_t m_isAllSubCategory;
                     bool m_isAllSubCategoryHasBeenSet;
 
                     /**
-                     * <p>Target region.</p>
+                     * <p>Target region</p>
                      */
                     std::string m_region;
                     bool m_regionHasBeenSet;
 
                     /**
-                     * <p>Logset ID.</p>
+                     * <p>Logset ID</p>
                      */
                     std::string m_logsetId;
                     bool m_logsetIdHasBeenSet;
 
                     /**
-                     * <p>Logset name.</p>
+                     * <p>Logset name</p>
                      */
                     std::string m_logsetName;
                     bool m_logsetNameHasBeenSet;
@@ -322,25 +322,25 @@ namespace TencentCloud
                     bool m_topicNameHasBeenSet;
 
                     /**
-                     * <p>CLS delivery task ID. Read-only field, ignored when writing.</p>
+                     * <p>CLS delivery task ID. Read-only field, ignored when writing</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * <p>Delivery status of this rule group. Read-only field, ignored when writing.</p>
+                     * <p>Delivery status of this rule group. Read-only field, ignored when writing</p>
                      */
                     int64_t m_deliveryStatus;
                     bool m_deliveryStatusHasBeenSet;
 
                     /**
-                     * <p>Error message of this rule group. Read-only field, ignored when writing.</p>
+                     * <p>Error message of this rule group. Read-only field, ignored when writing</p>
                      */
                     std::string m_errorInfo;
                     bool m_errorInfoHasBeenSet;
 
                     /**
-                     * <p>Last updated time. Read-only field, ignored when writing.</p>
+                     * <p>Last updated time. Read-only field, ignored when writing</p>
                      */
                     std::string m_updateTime;
                     bool m_updateTimeHasBeenSet;

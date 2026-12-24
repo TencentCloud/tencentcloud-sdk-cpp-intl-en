@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Attack phase</p>
-                     * @return AttackStage <p>Attack phase</p>
+                     * 获取<p>Attack phase.</p>
+                     * @return AttackStage <p>Attack phase.</p>
                      * 
                      */
                     std::string GetAttackStage() const;
 
                     /**
-                     * 设置<p>Attack phase</p>
-                     * @param _attackStage <p>Attack phase</p>
+                     * 设置<p>Attack phase.</p>
+                     * @param _attackStage <p>Attack phase.</p>
                      * 
                      */
                     void SetAttackStage(const std::string& _attackStage);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool AttackStageHasBeenSet() const;
 
                     /**
-                     * 获取<p>Policy count</p>
-                     * @return Count <p>Policy count</p>
+                     * 获取<p>Number of policies.</p>
+                     * @return Count <p>Number of policies.</p>
                      * 
                      */
                     int64_t GetCount() const;
 
                     /**
-                     * 设置<p>Policy count</p>
-                     * @param _count <p>Policy count</p>
+                     * 设置<p>Number of policies.</p>
+                     * @param _count <p>Number of policies.</p>
                      * 
                      */
                     void SetCount(const int64_t& _count);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Attack phase</p>
+                     * <p>Attack phase.</p>
                      */
                     std::string m_attackStage;
                     bool m_attackStageHasBeenSet;
 
                     /**
-                     * <p>Policy count</p>
+                     * <p>Number of policies.</p>
                      */
                     int64_t m_count;
                     bool m_countHasBeenSet;

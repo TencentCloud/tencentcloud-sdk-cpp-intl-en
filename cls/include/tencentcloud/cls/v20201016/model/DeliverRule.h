@@ -67,6 +67,48 @@ namespace TencentCloud
                      */
                     bool DataScopeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Start time</p><p>Measurement unit: unix second-level timestamp</p><p>Required when DataScope=2</p>
+                     * @return StartTime <p>Start time</p><p>Measurement unit: unix second-level timestamp</p><p>Required when DataScope=2</p>
+                     * 
+                     */
+                    uint64_t GetStartTime() const;
+
+                    /**
+                     * 设置<p>Start time</p><p>Measurement unit: unix second-level timestamp</p><p>Required when DataScope=2</p>
+                     * @param _startTime <p>Start time</p><p>Measurement unit: unix second-level timestamp</p><p>Required when DataScope=2</p>
+                     * 
+                     */
+                    void SetStartTime(const uint64_t& _startTime);
+
+                    /**
+                     * 判断参数 StartTime 是否已赋值
+                     * @return StartTime 是否已赋值
+                     * 
+                     */
+                    bool StartTimeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>End time. If not specified, continuous delivery applies.</p><p>Unit: unix second-level timestamp</p>
+                     * @return EndTime <p>End time. If not specified, continuous delivery applies.</p><p>Unit: unix second-level timestamp</p>
+                     * 
+                     */
+                    uint64_t GetEndTime() const;
+
+                    /**
+                     * 设置<p>End time. If not specified, continuous delivery applies.</p><p>Unit: unix second-level timestamp</p>
+                     * @param _endTime <p>End time. If not specified, continuous delivery applies.</p><p>Unit: unix second-level timestamp</p>
+                     * 
+                     */
+                    void SetEndTime(const uint64_t& _endTime);
+
+                    /**
+                     * 判断参数 EndTime 是否已赋值
+                     * @return EndTime 是否已赋值
+                     * 
+                     */
+                    bool EndTimeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -74,6 +116,18 @@ namespace TencentCloud
                      */
                     uint64_t m_dataScope;
                     bool m_dataScopeHasBeenSet;
+
+                    /**
+                     * <p>Start time</p><p>Measurement unit: unix second-level timestamp</p><p>Required when DataScope=2</p>
+                     */
+                    uint64_t m_startTime;
+                    bool m_startTimeHasBeenSet;
+
+                    /**
+                     * <p>End time. If not specified, continuous delivery applies.</p><p>Unit: unix second-level timestamp</p>
+                     */
+                    uint64_t m_endTime;
+                    bool m_endTimeHasBeenSet;
 
                 };
             }

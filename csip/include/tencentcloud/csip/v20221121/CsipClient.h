@@ -363,6 +363,10 @@
 #include <tencentcloud/csip/v20221121/model/DescribeAIAgentCredentialListResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeAIAgentCredentialLocationListRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeAIAgentCredentialLocationListResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeAIAgentHostListRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeAIAgentHostListResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeAIAgentOverviewRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeAIAgentOverviewResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeAIAgentSkillListRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeAIAgentSkillListResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeAIAnalysisFileDownloadURLRequest.h>
@@ -413,8 +417,12 @@
 #include <tencentcloud/csip/v20221121/model/DescribeAgentConfigSettingResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeAgentRunModeRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeAgentRunModeResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeAgentRunModePolicyRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeAgentRunModePolicyResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeAgentRunPolicyRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeAgentRunPolicyResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeAgentSecurityConfigRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeAgentSecurityConfigResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeAlertListRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeAlertListResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeAssetBaselineRiskListRequest.h>
@@ -501,6 +509,8 @@
 #include <tencentcloud/csip/v20221121/model/DescribeBruteAttackRulesResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeBucketInvokeIpListRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeBucketInvokeIpListResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCFGRiskClassifyTrendRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCFGRiskClassifyTrendResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCFGRiskReportStatisticsRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCFGRiskReportStatisticsResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCFGRiskStatisticsRequest.h>
@@ -995,8 +1005,30 @@
 #include <tencentcloud/csip/v20221121/model/DescribeLighthouseFirewallRulesResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeListenerListRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeListenerListResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisAccessAutoSyncConfigRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisAccessAutoSyncConfigResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisAccessConfigRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisAccessConfigResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisAccessOrganizationRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisAccessOrganizationResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisAccessSyncListRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisAccessSyncListResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisAccessSyncTaskRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisAccessSyncTaskResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisCLSDeliveryRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisCLSDeliveryResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisCategoryTreeRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisCategoryTreeResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisKafkaDeliveryRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisKafkaDeliveryResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisPayInfoRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisPayInfoResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisSplunkDeliveryRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisSplunkDeliveryResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisStorageLanguageRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisStorageLanguageResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisStoreRegionRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisStoreRegionResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeLoginTypeGlobalConfRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeLoginTypeGlobalConfResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeLoginTypeHostRequest.h>
@@ -1033,6 +1065,10 @@
 #include <tencentcloud/csip/v20221121/model/DescribeNatRulesResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeNetAttackSettingRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeNetAttackSettingResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeNetScanQuotaInfoRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeNetScanQuotaInfoResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeNetScanVulRiskDetailRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeNetScanVulRiskDetailResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeNotifyAgentOfflineDurationRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeNotifyAgentOfflineDurationResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeNotifyAssetConfigRequest.h>
@@ -1043,6 +1079,8 @@
 #include <tencentcloud/csip/v20221121/model/DescribeNotifySettingAkResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeNotifySettingAlertRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeNotifySettingAlertResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeOrganizationAutoShareConfigRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeOrganizationAutoShareConfigResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeOrganizationInfoRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeOrganizationInfoResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeOrganizationUserInfoRequest.h>
@@ -1109,6 +1147,8 @@
 #include <tencentcloud/csip/v20221121/model/DescribeRiskItemListResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeRiskRuleDetailRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeRiskRuleDetailResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeRiskRuleParamsRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeRiskRuleParamsResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeRiskRulesRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeRiskRulesResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeRiskScanCronConfigRequest.h>
@@ -1151,10 +1191,14 @@
 #include <tencentcloud/csip/v20221121/model/DescribeScanTaskListResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeScanTaskRecordListRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeScanTaskRecordListResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeScanTaskStatusRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeScanTaskStatusResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeScfCustomDomainEndpointsRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeScfCustomDomainEndpointsResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeSearchBugInfoRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeSearchBugInfoResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeSecurityGroupBindCVMsRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeSecurityGroupBindCVMsResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeSecurityGroupPolicyRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeSecurityGroupPolicyResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeSecurityRiskTrendRequest.h>
@@ -1207,6 +1251,8 @@
 #include <tencentcloud/csip/v20221121/model/DescribeUserDspmInfoListResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeUserInfoRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeUserInfoResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeUserSecurityLakeInfoListRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeUserSecurityLakeInfoListResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeVULListRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeVULListResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeVULRiskAdvanceCFGListRequest.h>
@@ -1223,6 +1269,8 @@
 #include <tencentcloud/csip/v20221121/model/DescribeVulComponentRelateHostResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeVulFixRecommendListRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeVulFixRecommendListResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeVulFixSnapshotPreCheckRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeVulFixSnapshotPreCheckResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeVulFixTaskDetailRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeVulFixTaskDetailResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeVulFixTaskListRequest.h>
@@ -1287,8 +1335,12 @@
 #include <tencentcloud/csip/v20221121/model/ModifyAgentConfigSettingResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyAgentRunModeRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyAgentRunModeResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyAgentRunModePolicyRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyAgentRunModePolicyResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyAgentRunPolicyRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyAgentRunPolicyResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyAgentSecurityConfigRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyAgentSecurityConfigResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyAlarmRiskStatusRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyAlarmRiskStatusResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyAssetCoreAttributeRequest.h>
@@ -1437,10 +1489,22 @@
 #include <tencentcloud/csip/v20221121/model/ModifyImageVirusWhitelistResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyImageVulWhitelistRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyImageVulWhitelistResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisAccessAutoSyncConfigRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisAccessAutoSyncConfigResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisAccessConfigRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisAccessConfigResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisCLSDeliveryConfigRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisCLSDeliveryConfigResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisCLSDeliveryDetailRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisCLSDeliveryDetailResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisKafkaDeliveryConfigRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisKafkaDeliveryConfigResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisKafkaDeliveryDetailRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisKafkaDeliveryDetailResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisSplunkDeliveryConfigRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisSplunkDeliveryConfigResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisStorageLanguageRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisStorageLanguageResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisStoreRegionRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisStoreRegionResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLoginWhiteCustomEDRRequest.h>
@@ -1477,6 +1541,8 @@
 #include <tencentcloud/csip/v20221121/model/ModifyNotifySettingAlertResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyOrganizationAccountStatusRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyOrganizationAccountStatusResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyOrganizationAutoShareConfigRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyOrganizationAutoShareConfigResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyPayConfigRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyPayConfigResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyPolicyStatusRequest.h>
@@ -1491,6 +1557,8 @@
 #include <tencentcloud/csip/v20221121/model/ModifyRiskCenterRiskStatusResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyRiskCenterScanTaskRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyRiskCenterScanTaskResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyRiskRuleParamsRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyRiskRuleParamsResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyRiskScanCronConfigRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyRiskScanCronConfigResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifySandboxACLRuleRequest.h>
@@ -1499,6 +1567,8 @@
 #include <tencentcloud/csip/v20221121/model/ModifySandboxACLRuleStatusResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifySandboxAlertStatusRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifySandboxAlertStatusResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifySandboxAutoHookSwitchRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifySandboxAutoHookSwitchResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifySandboxDLPRuleRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifySandboxDLPRuleResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifySandboxDLPRuleStatusRequest.h>
@@ -1587,6 +1657,8 @@
 #include <tencentcloud/csip/v20221121/model/SyncDspmUsersResponse.h>
 #include <tencentcloud/csip/v20221121/model/SyncImageRegistryRequest.h>
 #include <tencentcloud/csip/v20221121/model/SyncImageRegistryResponse.h>
+#include <tencentcloud/csip/v20221121/model/SyncLogAnalysisAccessConfigRequest.h>
+#include <tencentcloud/csip/v20221121/model/SyncLogAnalysisAccessConfigResponse.h>
 #include <tencentcloud/csip/v20221121/model/TestWebhookReceiverRequest.h>
 #include <tencentcloud/csip/v20221121/model/TestWebhookReceiverResponse.h>
 #include <tencentcloud/csip/v20221121/model/UninstallClusterAgentRequest.h>
@@ -2127,6 +2199,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeAIAgentCredentialLocationListResponse> DescribeAIAgentCredentialLocationListOutcome;
                 typedef std::future<DescribeAIAgentCredentialLocationListOutcome> DescribeAIAgentCredentialLocationListOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeAIAgentCredentialLocationListRequest&, DescribeAIAgentCredentialLocationListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAIAgentCredentialLocationListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAIAgentHostListResponse> DescribeAIAgentHostListOutcome;
+                typedef std::future<DescribeAIAgentHostListOutcome> DescribeAIAgentHostListOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeAIAgentHostListRequest&, DescribeAIAgentHostListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAIAgentHostListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAIAgentOverviewResponse> DescribeAIAgentOverviewOutcome;
+                typedef std::future<DescribeAIAgentOverviewOutcome> DescribeAIAgentOverviewOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeAIAgentOverviewRequest&, DescribeAIAgentOverviewOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAIAgentOverviewAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeAIAgentSkillListResponse> DescribeAIAgentSkillListOutcome;
                 typedef std::future<DescribeAIAgentSkillListOutcome> DescribeAIAgentSkillListOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeAIAgentSkillListRequest&, DescribeAIAgentSkillListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAIAgentSkillListAsyncHandler;
@@ -2202,9 +2280,15 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeAgentRunModeResponse> DescribeAgentRunModeOutcome;
                 typedef std::future<DescribeAgentRunModeOutcome> DescribeAgentRunModeOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeAgentRunModeRequest&, DescribeAgentRunModeOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAgentRunModeAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAgentRunModePolicyResponse> DescribeAgentRunModePolicyOutcome;
+                typedef std::future<DescribeAgentRunModePolicyOutcome> DescribeAgentRunModePolicyOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeAgentRunModePolicyRequest&, DescribeAgentRunModePolicyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAgentRunModePolicyAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeAgentRunPolicyResponse> DescribeAgentRunPolicyOutcome;
                 typedef std::future<DescribeAgentRunPolicyOutcome> DescribeAgentRunPolicyOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeAgentRunPolicyRequest&, DescribeAgentRunPolicyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAgentRunPolicyAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeAgentSecurityConfigResponse> DescribeAgentSecurityConfigOutcome;
+                typedef std::future<DescribeAgentSecurityConfigOutcome> DescribeAgentSecurityConfigOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeAgentSecurityConfigRequest&, DescribeAgentSecurityConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAgentSecurityConfigAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeAlertListResponse> DescribeAlertListOutcome;
                 typedef std::future<DescribeAlertListOutcome> DescribeAlertListOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeAlertListRequest&, DescribeAlertListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeAlertListAsyncHandler;
@@ -2334,6 +2418,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeBucketInvokeIpListResponse> DescribeBucketInvokeIpListOutcome;
                 typedef std::future<DescribeBucketInvokeIpListOutcome> DescribeBucketInvokeIpListOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeBucketInvokeIpListRequest&, DescribeBucketInvokeIpListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeBucketInvokeIpListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCFGRiskClassifyTrendResponse> DescribeCFGRiskClassifyTrendOutcome;
+                typedef std::future<DescribeCFGRiskClassifyTrendOutcome> DescribeCFGRiskClassifyTrendOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeCFGRiskClassifyTrendRequest&, DescribeCFGRiskClassifyTrendOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCFGRiskClassifyTrendAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeCFGRiskReportStatisticsResponse> DescribeCFGRiskReportStatisticsOutcome;
                 typedef std::future<DescribeCFGRiskReportStatisticsOutcome> DescribeCFGRiskReportStatisticsOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeCFGRiskReportStatisticsRequest&, DescribeCFGRiskReportStatisticsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCFGRiskReportStatisticsAsyncHandler;
@@ -3075,9 +3162,42 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeListenerListResponse> DescribeListenerListOutcome;
                 typedef std::future<DescribeListenerListOutcome> DescribeListenerListOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeListenerListRequest&, DescribeListenerListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeListenerListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLogAnalysisAccessAutoSyncConfigResponse> DescribeLogAnalysisAccessAutoSyncConfigOutcome;
+                typedef std::future<DescribeLogAnalysisAccessAutoSyncConfigOutcome> DescribeLogAnalysisAccessAutoSyncConfigOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisAccessAutoSyncConfigRequest&, DescribeLogAnalysisAccessAutoSyncConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisAccessAutoSyncConfigAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeLogAnalysisAccessConfigResponse> DescribeLogAnalysisAccessConfigOutcome;
                 typedef std::future<DescribeLogAnalysisAccessConfigOutcome> DescribeLogAnalysisAccessConfigOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisAccessConfigRequest&, DescribeLogAnalysisAccessConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisAccessConfigAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLogAnalysisAccessOrganizationResponse> DescribeLogAnalysisAccessOrganizationOutcome;
+                typedef std::future<DescribeLogAnalysisAccessOrganizationOutcome> DescribeLogAnalysisAccessOrganizationOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisAccessOrganizationRequest&, DescribeLogAnalysisAccessOrganizationOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisAccessOrganizationAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLogAnalysisAccessSyncListResponse> DescribeLogAnalysisAccessSyncListOutcome;
+                typedef std::future<DescribeLogAnalysisAccessSyncListOutcome> DescribeLogAnalysisAccessSyncListOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisAccessSyncListRequest&, DescribeLogAnalysisAccessSyncListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisAccessSyncListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLogAnalysisAccessSyncTaskResponse> DescribeLogAnalysisAccessSyncTaskOutcome;
+                typedef std::future<DescribeLogAnalysisAccessSyncTaskOutcome> DescribeLogAnalysisAccessSyncTaskOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisAccessSyncTaskRequest&, DescribeLogAnalysisAccessSyncTaskOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisAccessSyncTaskAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLogAnalysisCLSDeliveryResponse> DescribeLogAnalysisCLSDeliveryOutcome;
+                typedef std::future<DescribeLogAnalysisCLSDeliveryOutcome> DescribeLogAnalysisCLSDeliveryOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisCLSDeliveryRequest&, DescribeLogAnalysisCLSDeliveryOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisCLSDeliveryAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLogAnalysisCategoryTreeResponse> DescribeLogAnalysisCategoryTreeOutcome;
+                typedef std::future<DescribeLogAnalysisCategoryTreeOutcome> DescribeLogAnalysisCategoryTreeOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisCategoryTreeRequest&, DescribeLogAnalysisCategoryTreeOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisCategoryTreeAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLogAnalysisKafkaDeliveryResponse> DescribeLogAnalysisKafkaDeliveryOutcome;
+                typedef std::future<DescribeLogAnalysisKafkaDeliveryOutcome> DescribeLogAnalysisKafkaDeliveryOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisKafkaDeliveryRequest&, DescribeLogAnalysisKafkaDeliveryOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisKafkaDeliveryAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLogAnalysisPayInfoResponse> DescribeLogAnalysisPayInfoOutcome;
+                typedef std::future<DescribeLogAnalysisPayInfoOutcome> DescribeLogAnalysisPayInfoOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisPayInfoRequest&, DescribeLogAnalysisPayInfoOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisPayInfoAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLogAnalysisSplunkDeliveryResponse> DescribeLogAnalysisSplunkDeliveryOutcome;
+                typedef std::future<DescribeLogAnalysisSplunkDeliveryOutcome> DescribeLogAnalysisSplunkDeliveryOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisSplunkDeliveryRequest&, DescribeLogAnalysisSplunkDeliveryOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisSplunkDeliveryAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLogAnalysisStorageLanguageResponse> DescribeLogAnalysisStorageLanguageOutcome;
+                typedef std::future<DescribeLogAnalysisStorageLanguageOutcome> DescribeLogAnalysisStorageLanguageOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisStorageLanguageRequest&, DescribeLogAnalysisStorageLanguageOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisStorageLanguageAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLogAnalysisStoreRegionResponse> DescribeLogAnalysisStoreRegionOutcome;
+                typedef std::future<DescribeLogAnalysisStoreRegionOutcome> DescribeLogAnalysisStoreRegionOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisStoreRegionRequest&, DescribeLogAnalysisStoreRegionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisStoreRegionAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeLoginTypeGlobalConfResponse> DescribeLoginTypeGlobalConfOutcome;
                 typedef std::future<DescribeLoginTypeGlobalConfOutcome> DescribeLoginTypeGlobalConfOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeLoginTypeGlobalConfRequest&, DescribeLoginTypeGlobalConfOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLoginTypeGlobalConfAsyncHandler;
@@ -3132,6 +3252,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeNetAttackSettingResponse> DescribeNetAttackSettingOutcome;
                 typedef std::future<DescribeNetAttackSettingOutcome> DescribeNetAttackSettingOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeNetAttackSettingRequest&, DescribeNetAttackSettingOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeNetAttackSettingAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeNetScanQuotaInfoResponse> DescribeNetScanQuotaInfoOutcome;
+                typedef std::future<DescribeNetScanQuotaInfoOutcome> DescribeNetScanQuotaInfoOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeNetScanQuotaInfoRequest&, DescribeNetScanQuotaInfoOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeNetScanQuotaInfoAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeNetScanVulRiskDetailResponse> DescribeNetScanVulRiskDetailOutcome;
+                typedef std::future<DescribeNetScanVulRiskDetailOutcome> DescribeNetScanVulRiskDetailOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeNetScanVulRiskDetailRequest&, DescribeNetScanVulRiskDetailOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeNetScanVulRiskDetailAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeNotifyAgentOfflineDurationResponse> DescribeNotifyAgentOfflineDurationOutcome;
                 typedef std::future<DescribeNotifyAgentOfflineDurationOutcome> DescribeNotifyAgentOfflineDurationOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeNotifyAgentOfflineDurationRequest&, DescribeNotifyAgentOfflineDurationOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeNotifyAgentOfflineDurationAsyncHandler;
@@ -3147,6 +3273,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeNotifySettingAlertResponse> DescribeNotifySettingAlertOutcome;
                 typedef std::future<DescribeNotifySettingAlertOutcome> DescribeNotifySettingAlertOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeNotifySettingAlertRequest&, DescribeNotifySettingAlertOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeNotifySettingAlertAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeOrganizationAutoShareConfigResponse> DescribeOrganizationAutoShareConfigOutcome;
+                typedef std::future<DescribeOrganizationAutoShareConfigOutcome> DescribeOrganizationAutoShareConfigOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeOrganizationAutoShareConfigRequest&, DescribeOrganizationAutoShareConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeOrganizationAutoShareConfigAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeOrganizationInfoResponse> DescribeOrganizationInfoOutcome;
                 typedef std::future<DescribeOrganizationInfoOutcome> DescribeOrganizationInfoOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeOrganizationInfoRequest&, DescribeOrganizationInfoOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeOrganizationInfoAsyncHandler;
@@ -3246,6 +3375,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeRiskRuleDetailResponse> DescribeRiskRuleDetailOutcome;
                 typedef std::future<DescribeRiskRuleDetailOutcome> DescribeRiskRuleDetailOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeRiskRuleDetailRequest&, DescribeRiskRuleDetailOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeRiskRuleDetailAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeRiskRuleParamsResponse> DescribeRiskRuleParamsOutcome;
+                typedef std::future<DescribeRiskRuleParamsOutcome> DescribeRiskRuleParamsOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeRiskRuleParamsRequest&, DescribeRiskRuleParamsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeRiskRuleParamsAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeRiskRulesResponse> DescribeRiskRulesOutcome;
                 typedef std::future<DescribeRiskRulesOutcome> DescribeRiskRulesOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeRiskRulesRequest&, DescribeRiskRulesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeRiskRulesAsyncHandler;
@@ -3309,12 +3441,18 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeScanTaskRecordListResponse> DescribeScanTaskRecordListOutcome;
                 typedef std::future<DescribeScanTaskRecordListOutcome> DescribeScanTaskRecordListOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeScanTaskRecordListRequest&, DescribeScanTaskRecordListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeScanTaskRecordListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeScanTaskStatusResponse> DescribeScanTaskStatusOutcome;
+                typedef std::future<DescribeScanTaskStatusOutcome> DescribeScanTaskStatusOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeScanTaskStatusRequest&, DescribeScanTaskStatusOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeScanTaskStatusAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeScfCustomDomainEndpointsResponse> DescribeScfCustomDomainEndpointsOutcome;
                 typedef std::future<DescribeScfCustomDomainEndpointsOutcome> DescribeScfCustomDomainEndpointsOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeScfCustomDomainEndpointsRequest&, DescribeScfCustomDomainEndpointsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeScfCustomDomainEndpointsAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeSearchBugInfoResponse> DescribeSearchBugInfoOutcome;
                 typedef std::future<DescribeSearchBugInfoOutcome> DescribeSearchBugInfoOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeSearchBugInfoRequest&, DescribeSearchBugInfoOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeSearchBugInfoAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeSecurityGroupBindCVMsResponse> DescribeSecurityGroupBindCVMsOutcome;
+                typedef std::future<DescribeSecurityGroupBindCVMsOutcome> DescribeSecurityGroupBindCVMsOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeSecurityGroupBindCVMsRequest&, DescribeSecurityGroupBindCVMsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeSecurityGroupBindCVMsAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeSecurityGroupPolicyResponse> DescribeSecurityGroupPolicyOutcome;
                 typedef std::future<DescribeSecurityGroupPolicyOutcome> DescribeSecurityGroupPolicyOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeSecurityGroupPolicyRequest&, DescribeSecurityGroupPolicyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeSecurityGroupPolicyAsyncHandler;
@@ -3393,6 +3531,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeUserInfoResponse> DescribeUserInfoOutcome;
                 typedef std::future<DescribeUserInfoOutcome> DescribeUserInfoOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeUserInfoRequest&, DescribeUserInfoOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeUserInfoAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeUserSecurityLakeInfoListResponse> DescribeUserSecurityLakeInfoListOutcome;
+                typedef std::future<DescribeUserSecurityLakeInfoListOutcome> DescribeUserSecurityLakeInfoListOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeUserSecurityLakeInfoListRequest&, DescribeUserSecurityLakeInfoListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeUserSecurityLakeInfoListAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeVULListResponse> DescribeVULListOutcome;
                 typedef std::future<DescribeVULListOutcome> DescribeVULListOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeVULListRequest&, DescribeVULListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeVULListAsyncHandler;
@@ -3417,6 +3558,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeVulFixRecommendListResponse> DescribeVulFixRecommendListOutcome;
                 typedef std::future<DescribeVulFixRecommendListOutcome> DescribeVulFixRecommendListOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeVulFixRecommendListRequest&, DescribeVulFixRecommendListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeVulFixRecommendListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeVulFixSnapshotPreCheckResponse> DescribeVulFixSnapshotPreCheckOutcome;
+                typedef std::future<DescribeVulFixSnapshotPreCheckOutcome> DescribeVulFixSnapshotPreCheckOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeVulFixSnapshotPreCheckRequest&, DescribeVulFixSnapshotPreCheckOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeVulFixSnapshotPreCheckAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeVulFixTaskDetailResponse> DescribeVulFixTaskDetailOutcome;
                 typedef std::future<DescribeVulFixTaskDetailOutcome> DescribeVulFixTaskDetailOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeVulFixTaskDetailRequest&, DescribeVulFixTaskDetailOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeVulFixTaskDetailAsyncHandler;
@@ -3513,9 +3657,15 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyAgentRunModeResponse> ModifyAgentRunModeOutcome;
                 typedef std::future<ModifyAgentRunModeOutcome> ModifyAgentRunModeOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyAgentRunModeRequest&, ModifyAgentRunModeOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyAgentRunModeAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyAgentRunModePolicyResponse> ModifyAgentRunModePolicyOutcome;
+                typedef std::future<ModifyAgentRunModePolicyOutcome> ModifyAgentRunModePolicyOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyAgentRunModePolicyRequest&, ModifyAgentRunModePolicyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyAgentRunModePolicyAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyAgentRunPolicyResponse> ModifyAgentRunPolicyOutcome;
                 typedef std::future<ModifyAgentRunPolicyOutcome> ModifyAgentRunPolicyOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyAgentRunPolicyRequest&, ModifyAgentRunPolicyOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyAgentRunPolicyAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyAgentSecurityConfigResponse> ModifyAgentSecurityConfigOutcome;
+                typedef std::future<ModifyAgentSecurityConfigOutcome> ModifyAgentSecurityConfigOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyAgentSecurityConfigRequest&, ModifyAgentSecurityConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyAgentSecurityConfigAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyAlarmRiskStatusResponse> ModifyAlarmRiskStatusOutcome;
                 typedef std::future<ModifyAlarmRiskStatusOutcome> ModifyAlarmRiskStatusOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyAlarmRiskStatusRequest&, ModifyAlarmRiskStatusOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyAlarmRiskStatusAsyncHandler;
@@ -3738,12 +3888,30 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyImageVulWhitelistResponse> ModifyImageVulWhitelistOutcome;
                 typedef std::future<ModifyImageVulWhitelistOutcome> ModifyImageVulWhitelistOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyImageVulWhitelistRequest&, ModifyImageVulWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyImageVulWhitelistAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyLogAnalysisAccessAutoSyncConfigResponse> ModifyLogAnalysisAccessAutoSyncConfigOutcome;
+                typedef std::future<ModifyLogAnalysisAccessAutoSyncConfigOutcome> ModifyLogAnalysisAccessAutoSyncConfigOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyLogAnalysisAccessAutoSyncConfigRequest&, ModifyLogAnalysisAccessAutoSyncConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogAnalysisAccessAutoSyncConfigAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyLogAnalysisAccessConfigResponse> ModifyLogAnalysisAccessConfigOutcome;
                 typedef std::future<ModifyLogAnalysisAccessConfigOutcome> ModifyLogAnalysisAccessConfigOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyLogAnalysisAccessConfigRequest&, ModifyLogAnalysisAccessConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogAnalysisAccessConfigAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyLogAnalysisCLSDeliveryConfigResponse> ModifyLogAnalysisCLSDeliveryConfigOutcome;
+                typedef std::future<ModifyLogAnalysisCLSDeliveryConfigOutcome> ModifyLogAnalysisCLSDeliveryConfigOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyLogAnalysisCLSDeliveryConfigRequest&, ModifyLogAnalysisCLSDeliveryConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogAnalysisCLSDeliveryConfigAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyLogAnalysisCLSDeliveryDetailResponse> ModifyLogAnalysisCLSDeliveryDetailOutcome;
                 typedef std::future<ModifyLogAnalysisCLSDeliveryDetailOutcome> ModifyLogAnalysisCLSDeliveryDetailOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyLogAnalysisCLSDeliveryDetailRequest&, ModifyLogAnalysisCLSDeliveryDetailOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogAnalysisCLSDeliveryDetailAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyLogAnalysisKafkaDeliveryConfigResponse> ModifyLogAnalysisKafkaDeliveryConfigOutcome;
+                typedef std::future<ModifyLogAnalysisKafkaDeliveryConfigOutcome> ModifyLogAnalysisKafkaDeliveryConfigOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyLogAnalysisKafkaDeliveryConfigRequest&, ModifyLogAnalysisKafkaDeliveryConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogAnalysisKafkaDeliveryConfigAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyLogAnalysisKafkaDeliveryDetailResponse> ModifyLogAnalysisKafkaDeliveryDetailOutcome;
+                typedef std::future<ModifyLogAnalysisKafkaDeliveryDetailOutcome> ModifyLogAnalysisKafkaDeliveryDetailOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyLogAnalysisKafkaDeliveryDetailRequest&, ModifyLogAnalysisKafkaDeliveryDetailOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogAnalysisKafkaDeliveryDetailAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyLogAnalysisSplunkDeliveryConfigResponse> ModifyLogAnalysisSplunkDeliveryConfigOutcome;
+                typedef std::future<ModifyLogAnalysisSplunkDeliveryConfigOutcome> ModifyLogAnalysisSplunkDeliveryConfigOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyLogAnalysisSplunkDeliveryConfigRequest&, ModifyLogAnalysisSplunkDeliveryConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogAnalysisSplunkDeliveryConfigAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyLogAnalysisStorageLanguageResponse> ModifyLogAnalysisStorageLanguageOutcome;
+                typedef std::future<ModifyLogAnalysisStorageLanguageOutcome> ModifyLogAnalysisStorageLanguageOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyLogAnalysisStorageLanguageRequest&, ModifyLogAnalysisStorageLanguageOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogAnalysisStorageLanguageAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyLogAnalysisStoreRegionResponse> ModifyLogAnalysisStoreRegionOutcome;
                 typedef std::future<ModifyLogAnalysisStoreRegionOutcome> ModifyLogAnalysisStoreRegionOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyLogAnalysisStoreRegionRequest&, ModifyLogAnalysisStoreRegionOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogAnalysisStoreRegionAsyncHandler;
@@ -3798,6 +3966,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyOrganizationAccountStatusResponse> ModifyOrganizationAccountStatusOutcome;
                 typedef std::future<ModifyOrganizationAccountStatusOutcome> ModifyOrganizationAccountStatusOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyOrganizationAccountStatusRequest&, ModifyOrganizationAccountStatusOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyOrganizationAccountStatusAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyOrganizationAutoShareConfigResponse> ModifyOrganizationAutoShareConfigOutcome;
+                typedef std::future<ModifyOrganizationAutoShareConfigOutcome> ModifyOrganizationAutoShareConfigOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyOrganizationAutoShareConfigRequest&, ModifyOrganizationAutoShareConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyOrganizationAutoShareConfigAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyPayConfigResponse> ModifyPayConfigOutcome;
                 typedef std::future<ModifyPayConfigOutcome> ModifyPayConfigOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyPayConfigRequest&, ModifyPayConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyPayConfigAsyncHandler;
@@ -3819,6 +3990,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyRiskCenterScanTaskResponse> ModifyRiskCenterScanTaskOutcome;
                 typedef std::future<ModifyRiskCenterScanTaskOutcome> ModifyRiskCenterScanTaskOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyRiskCenterScanTaskRequest&, ModifyRiskCenterScanTaskOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyRiskCenterScanTaskAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyRiskRuleParamsResponse> ModifyRiskRuleParamsOutcome;
+                typedef std::future<ModifyRiskRuleParamsOutcome> ModifyRiskRuleParamsOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyRiskRuleParamsRequest&, ModifyRiskRuleParamsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyRiskRuleParamsAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyRiskScanCronConfigResponse> ModifyRiskScanCronConfigOutcome;
                 typedef std::future<ModifyRiskScanCronConfigOutcome> ModifyRiskScanCronConfigOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyRiskScanCronConfigRequest&, ModifyRiskScanCronConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyRiskScanCronConfigAsyncHandler;
@@ -3831,6 +4005,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifySandboxAlertStatusResponse> ModifySandboxAlertStatusOutcome;
                 typedef std::future<ModifySandboxAlertStatusOutcome> ModifySandboxAlertStatusOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifySandboxAlertStatusRequest&, ModifySandboxAlertStatusOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifySandboxAlertStatusAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifySandboxAutoHookSwitchResponse> ModifySandboxAutoHookSwitchOutcome;
+                typedef std::future<ModifySandboxAutoHookSwitchOutcome> ModifySandboxAutoHookSwitchOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifySandboxAutoHookSwitchRequest&, ModifySandboxAutoHookSwitchOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifySandboxAutoHookSwitchAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifySandboxDLPRuleResponse> ModifySandboxDLPRuleOutcome;
                 typedef std::future<ModifySandboxDLPRuleOutcome> ModifySandboxDLPRuleOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifySandboxDLPRuleRequest&, ModifySandboxDLPRuleOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifySandboxDLPRuleAsyncHandler;
@@ -3963,6 +4140,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::SyncImageRegistryResponse> SyncImageRegistryOutcome;
                 typedef std::future<SyncImageRegistryOutcome> SyncImageRegistryOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::SyncImageRegistryRequest&, SyncImageRegistryOutcome, const std::shared_ptr<const AsyncCallerContext>&)> SyncImageRegistryAsyncHandler;
+                typedef Outcome<Core::Error, Model::SyncLogAnalysisAccessConfigResponse> SyncLogAnalysisAccessConfigOutcome;
+                typedef std::future<SyncLogAnalysisAccessConfigOutcome> SyncLogAnalysisAccessConfigOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::SyncLogAnalysisAccessConfigRequest&, SyncLogAnalysisAccessConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> SyncLogAnalysisAccessConfigAsyncHandler;
                 typedef Outcome<Core::Error, Model::TestWebhookReceiverResponse> TestWebhookReceiverOutcome;
                 typedef std::future<TestWebhookReceiverOutcome> TestWebhookReceiverOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::TestWebhookReceiverRequest&, TestWebhookReceiverOutcome, const std::shared_ptr<const AsyncCallerContext>&)> TestWebhookReceiverAsyncHandler;
@@ -4983,7 +5163,7 @@ Create an AI scheduled task by entering the task name, prompt content, and trigg
                 CreateVulFixRetryTaskOutcomeCallable CreateVulFixRetryTaskCallable(const Model::CreateVulFixRetryTaskRequest& request);
 
                 /**
-                 *This API is used to manually submit vulnerability repair tasks, specify the vulnerabilities to fix and the target hosts, create fixing tasks, and dispatch execution. It supports options such as specifying the timeout period and whether to create a snapshot. The FixItems array is used to precisely control which hosts each vulnerability or KB patch repairs.
+                 *This API is used to manually submit a vulnerability fix task, specify the vulnerabilities to fix and target hosts, and the system creates the fix task and dispatches it for execution. Options such as the fix timeout period and whether to create snapshots are supported. The FixItems array is used to precisely control which hosts are fixed for each vulnerability/KB patch.
                  * @param req CreateVulFixTaskRequest
                  * @return CreateVulFixTaskOutcome
                  */
@@ -5525,6 +5705,24 @@ This API is used to delete a scheduled task based on the specified AI scheduled 
                 DescribeAIAgentCredentialLocationListOutcomeCallable DescribeAIAgentCredentialLocationListCallable(const Model::DescribeAIAgentCredentialLocationListRequest& request);
 
                 /**
+                 *This API is used to obtain the AI Agent host list, including host IDs, basic host information (machine type, public/private IP, tags, unique cloud host ID, and region), the Agent list on the host (name/model), metadata risks, identification time and identification method, sandbox information (plugin status, rule activation status/rule count/unhandled alert count for each module), unhandled alert count from skill scanning, and paid edition. Supported filters: InstanceID/InstanceId (exact match), InstanceName (fuzzy match, search by asset name), AgentName (exact match, multiple values with OR), Quuid (unique cloud host ID, multiple values with OR), MachineType (machine type, multiple values with OR), Region (region, exact match), TagList (asset tag name, multiple values with OR; the output parameter is a structured tag list named TagItems), PayStatus (paid edition, multiple values with OR; valid values are the same as the output parameter enumeration: BASIC/PRO/ULTIMATE/CHEAP_PRO). Multiple filters are combined with AND.
+                 * @param req DescribeAIAgentHostListRequest
+                 * @return DescribeAIAgentHostListOutcome
+                 */
+                DescribeAIAgentHostListOutcome DescribeAIAgentHostList(const Model::DescribeAIAgentHostListRequest &request);
+                void DescribeAIAgentHostListAsync(const Model::DescribeAIAgentHostListRequest& request, const DescribeAIAgentHostListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAIAgentHostListOutcomeCallable DescribeAIAgentHostListCallable(const Model::DescribeAIAgentHostListRequest& request);
+
+                /**
+                 *This API is used to obtain AI Agent overview statistics, including AI Agent asset statistics, sandbox module rule activation/effective coverage and alert statistics, skill scanning alert statistics, and asset credential statistics.
+                 * @param req DescribeAIAgentOverviewRequest
+                 * @return DescribeAIAgentOverviewOutcome
+                 */
+                DescribeAIAgentOverviewOutcome DescribeAIAgentOverview(const Model::DescribeAIAgentOverviewRequest &request);
+                void DescribeAIAgentOverviewAsync(const Model::DescribeAIAgentOverviewRequest& request, const DescribeAIAgentOverviewAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAIAgentOverviewOutcomeCallable DescribeAIAgentOverviewCallable(const Model::DescribeAIAgentOverviewRequest& request);
+
+                /**
                  *Search the skill list of an AI Agent
                  * @param req DescribeAIAgentSkillListRequest
                  * @return DescribeAIAgentSkillListOutcome
@@ -5634,9 +5832,9 @@ This API is used to query the detailed information of a specified task execution
                 DescribeAIScheduleTaskDetailOutcomeCallable DescribeAIScheduleTaskDetailCallable(const Model::DescribeAIScheduleTaskDetailRequest& request);
 
                 /**
-                 *This API is used to query the scheduled AI task execution list.
+                 *This API is used to query the execution list of AI scheduled tasks.
 
-Queries the historical execution records of AI scheduled tasks. Supports pagination and filtering by scheduled task ID.
+This API is used to query the historical execution records of AI scheduled tasks. Pagination and filtering by scheduled task ID are supported.
                  * @param req DescribeAIScheduleTaskListRequest
                  * @return DescribeAIScheduleTaskListOutcome
                  */
@@ -5762,6 +5960,15 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
                 DescribeAgentRunModeOutcomeCallable DescribeAgentRunModeCallable(const Model::DescribeAgentRunModeRequest& request);
 
                 /**
+                 *This API is used to return the client's custom runtime parameters and separate paginated lists for three host groups: business-first, security-first, and custom.
+                 * @param req DescribeAgentRunModePolicyRequest
+                 * @return DescribeAgentRunModePolicyOutcome
+                 */
+                DescribeAgentRunModePolicyOutcome DescribeAgentRunModePolicy(const Model::DescribeAgentRunModePolicyRequest &request);
+                void DescribeAgentRunModePolicyAsync(const Model::DescribeAgentRunModePolicyRequest& request, const DescribeAgentRunModePolicyAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAgentRunModePolicyOutcomeCallable DescribeAgentRunModePolicyCallable(const Model::DescribeAgentRunModePolicyRequest& request);
+
+                /**
                  *Query client running policies (policy groups). This is a standalone API split from DescribeAgentRunMode.
                  * @param req DescribeAgentRunPolicyRequest
                  * @return DescribeAgentRunPolicyOutcome
@@ -5769,6 +5976,15 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
                 DescribeAgentRunPolicyOutcome DescribeAgentRunPolicy(const Model::DescribeAgentRunPolicyRequest &request);
                 void DescribeAgentRunPolicyAsync(const Model::DescribeAgentRunPolicyRequest& request, const DescribeAgentRunPolicyAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeAgentRunPolicyOutcomeCallable DescribeAgentRunPolicyCallable(const Model::DescribeAgentRunPolicyRequest& request);
+
+                /**
+                 *This API is used to query the CSC standalone client configuration and the asset scope for log collection. It is used together with ModifyAgentSecurityConfig.
+                 * @param req DescribeAgentSecurityConfigRequest
+                 * @return DescribeAgentSecurityConfigOutcome
+                 */
+                DescribeAgentSecurityConfigOutcome DescribeAgentSecurityConfig(const Model::DescribeAgentSecurityConfigRequest &request);
+                void DescribeAgentSecurityConfigAsync(const Model::DescribeAgentSecurityConfigRequest& request, const DescribeAgentSecurityConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeAgentSecurityConfigOutcomeCallable DescribeAgentSecurityConfigCallable(const Model::DescribeAgentSecurityConfigRequest& request);
 
                 /**
                  *Alarm Center full alarm list API
@@ -6156,6 +6372,15 @@ Queries the historical execution records of AI scheduled tasks. Supports paginat
                 DescribeBucketInvokeIpListOutcome DescribeBucketInvokeIpList(const Model::DescribeBucketInvokeIpListRequest &request);
                 void DescribeBucketInvokeIpListAsync(const Model::DescribeBucketInvokeIpListRequest& request, const DescribeBucketInvokeIpListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeBucketInvokeIpListOutcomeCallable DescribeBucketInvokeIpListCallable(const Model::DescribeBucketInvokeIpListRequest& request);
+
+                /**
+                 *This API is used to collect statistics on the trend of cloud resource configuration risks by handling category.
+                 * @param req DescribeCFGRiskClassifyTrendRequest
+                 * @return DescribeCFGRiskClassifyTrendOutcome
+                 */
+                DescribeCFGRiskClassifyTrendOutcome DescribeCFGRiskClassifyTrend(const Model::DescribeCFGRiskClassifyTrendRequest &request);
+                void DescribeCFGRiskClassifyTrendAsync(const Model::DescribeCFGRiskClassifyTrendRequest& request, const DescribeCFGRiskClassifyTrendAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCFGRiskClassifyTrendOutcomeCallable DescribeCFGRiskClassifyTrendCallable(const Model::DescribeCFGRiskClassifyTrendRequest& request);
 
                 /**
                  *Risk statistics for cloud resource configuration check reports
@@ -7779,7 +8004,7 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeEdrAlertInfoOutcomeCallable DescribeEdrAlertInfoCallable(const Model::DescribeEdrAlertInfoRequest& request);
 
                 /**
-                 *Query the EDR alarm list.
+                 *This API is used to obtain the EDR alert list.
                  * @param req DescribeEdrAlertListRequest
                  * @return DescribeEdrAlertListOutcome
                  */
@@ -7941,7 +8166,7 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeExposureAutoTagRulesOutcomeCallable DescribeExposureAutoTagRulesCallable(const Model::DescribeExposureAutoTagRulesRequest& request);
 
                 /**
-                 *Query Internet exposure cycle count trend statistics.
+                 *This API is used to query the trend statistics of internet-exposed assets by cycle.
                  * @param req DescribeExposureTrendRequest
                  * @return DescribeExposureTrendOutcome
                  */
@@ -8148,7 +8373,7 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeImageLayerVulListOutcomeCallable DescribeImageLayerVulListCallable(const Model::DescribeImageLayerVulListRequest& request);
 
                 /**
-                 *Query the repository asset overview of images
+                 *This API is used to query the overview of image repository assets.
                  * @param req DescribeImageRegistryAssetOverviewRequest
                  * @return DescribeImageRegistryAssetOverviewOutcome
                  */
@@ -8382,13 +8607,112 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeListenerListOutcomeCallable DescribeListenerListCallable(const Model::DescribeListenerListRequest& request);
 
                 /**
-                 *This API is used to query the list of log ingestion overview information. It returns the current version configuration, the V1 column on the search page, and the list of configurable products used on the storage and delivery pages.
+                 *This API is used to query the automatic synchronization policy for the log storage configuration of the current group. After this feature is enabled, the log ingestion and storage configurations of the source account are automatically synchronized to existing and newly managed group member accounts.
+                 * @param req DescribeLogAnalysisAccessAutoSyncConfigRequest
+                 * @return DescribeLogAnalysisAccessAutoSyncConfigOutcome
+                 */
+                DescribeLogAnalysisAccessAutoSyncConfigOutcome DescribeLogAnalysisAccessAutoSyncConfig(const Model::DescribeLogAnalysisAccessAutoSyncConfigRequest &request);
+                void DescribeLogAnalysisAccessAutoSyncConfigAsync(const Model::DescribeLogAnalysisAccessAutoSyncConfigRequest& request, const DescribeLogAnalysisAccessAutoSyncConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLogAnalysisAccessAutoSyncConfigOutcomeCallable DescribeLogAnalysisAccessAutoSyncConfigCallable(const Model::DescribeLogAnalysisAccessAutoSyncConfigRequest& request);
+
+                /**
+                 *This API is used to query the list of log access overview information. It returns the current version configuration, the V1 column on the search page, and the list of configurable products used on the storage and delivery pages.
                  * @param req DescribeLogAnalysisAccessConfigRequest
                  * @return DescribeLogAnalysisAccessConfigOutcome
                  */
                 DescribeLogAnalysisAccessConfigOutcome DescribeLogAnalysisAccessConfig(const Model::DescribeLogAnalysisAccessConfigRequest &request);
                 void DescribeLogAnalysisAccessConfigAsync(const Model::DescribeLogAnalysisAccessConfigRequest& request, const DescribeLogAnalysisAccessConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeLogAnalysisAccessConfigOutcomeCallable DescribeLogAnalysisAccessConfigCallable(const Model::DescribeLogAnalysisAccessConfigRequest& request);
+
+                /**
+                 *This API is used to query the log access configurations of group members managed by an administrator. A group administrator can view the entire group, while a delegated administrator can only view the accounts under their management. Only administrators or delegated administrators can call this API; otherwise, UnauthorizedOperation is returned.
+                 * @param req DescribeLogAnalysisAccessOrganizationRequest
+                 * @return DescribeLogAnalysisAccessOrganizationOutcome
+                 */
+                DescribeLogAnalysisAccessOrganizationOutcome DescribeLogAnalysisAccessOrganization(const Model::DescribeLogAnalysisAccessOrganizationRequest &request);
+                void DescribeLogAnalysisAccessOrganizationAsync(const Model::DescribeLogAnalysisAccessOrganizationRequest& request, const DescribeLogAnalysisAccessOrganizationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLogAnalysisAccessOrganizationOutcomeCallable DescribeLogAnalysisAccessOrganizationCallable(const Model::DescribeLogAnalysisAccessOrganizationRequest& request);
+
+                /**
+                 *This API is used to query the managed accounts whose log ingestion configurations can be synchronized, excluding the first account in the public parameter MemberAppIDs. Group admins can view the entire group, while delegated admins can only view their managed accounts. Only the admin or delegated admin can call this API. Otherwise, UnauthorizedOperation is returned.
+                 * @param req DescribeLogAnalysisAccessSyncListRequest
+                 * @return DescribeLogAnalysisAccessSyncListOutcome
+                 */
+                DescribeLogAnalysisAccessSyncListOutcome DescribeLogAnalysisAccessSyncList(const Model::DescribeLogAnalysisAccessSyncListRequest &request);
+                void DescribeLogAnalysisAccessSyncListAsync(const Model::DescribeLogAnalysisAccessSyncListRequest& request, const DescribeLogAnalysisAccessSyncListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLogAnalysisAccessSyncListOutcomeCallable DescribeLogAnalysisAccessSyncListCallable(const Model::DescribeLogAnalysisAccessSyncListRequest& request);
+
+                /**
+                 *This API is used to query the running log ingestion configuration synchronization tasks. Only the admin or delegated admin can call this API. Otherwise, UnauthorizedOperation is returned. If no task is running, an empty result is returned.
+                 * @param req DescribeLogAnalysisAccessSyncTaskRequest
+                 * @return DescribeLogAnalysisAccessSyncTaskOutcome
+                 */
+                DescribeLogAnalysisAccessSyncTaskOutcome DescribeLogAnalysisAccessSyncTask(const Model::DescribeLogAnalysisAccessSyncTaskRequest &request);
+                void DescribeLogAnalysisAccessSyncTaskAsync(const Model::DescribeLogAnalysisAccessSyncTaskRequest& request, const DescribeLogAnalysisAccessSyncTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLogAnalysisAccessSyncTaskOutcomeCallable DescribeLogAnalysisAccessSyncTaskCallable(const Model::DescribeLogAnalysisAccessSyncTaskRequest& request);
+
+                /**
+                 *Queries CLS log delivery configurations, aggregates them by log category, with rule groups nested under categories.
+                 * @param req DescribeLogAnalysisCLSDeliveryRequest
+                 * @return DescribeLogAnalysisCLSDeliveryOutcome
+                 */
+                DescribeLogAnalysisCLSDeliveryOutcome DescribeLogAnalysisCLSDelivery(const Model::DescribeLogAnalysisCLSDeliveryRequest &request);
+                void DescribeLogAnalysisCLSDeliveryAsync(const Model::DescribeLogAnalysisCLSDeliveryRequest& request, const DescribeLogAnalysisCLSDeliveryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLogAnalysisCLSDeliveryOutcomeCallable DescribeLogAnalysisCLSDeliveryCallable(const Model::DescribeLogAnalysisCLSDeliveryRequest& request);
+
+                /**
+                 *Query log type.
+                 * @param req DescribeLogAnalysisCategoryTreeRequest
+                 * @return DescribeLogAnalysisCategoryTreeOutcome
+                 */
+                DescribeLogAnalysisCategoryTreeOutcome DescribeLogAnalysisCategoryTree(const Model::DescribeLogAnalysisCategoryTreeRequest &request);
+                void DescribeLogAnalysisCategoryTreeAsync(const Model::DescribeLogAnalysisCategoryTreeRequest& request, const DescribeLogAnalysisCategoryTreeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLogAnalysisCategoryTreeOutcomeCallable DescribeLogAnalysisCategoryTreeCallable(const Model::DescribeLogAnalysisCategoryTreeRequest& request);
+
+                /**
+                 *This API is used to query Kafka log delivery configurations.
+                 * @param req DescribeLogAnalysisKafkaDeliveryRequest
+                 * @return DescribeLogAnalysisKafkaDeliveryOutcome
+                 */
+                DescribeLogAnalysisKafkaDeliveryOutcome DescribeLogAnalysisKafkaDelivery(const Model::DescribeLogAnalysisKafkaDeliveryRequest &request);
+                void DescribeLogAnalysisKafkaDeliveryAsync(const Model::DescribeLogAnalysisKafkaDeliveryRequest& request, const DescribeLogAnalysisKafkaDeliveryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLogAnalysisKafkaDeliveryOutcomeCallable DescribeLogAnalysisKafkaDeliveryCallable(const Model::DescribeLogAnalysisKafkaDeliveryRequest& request);
+
+                /**
+                 *This API is used to query the overall entitlement information of log analysis.
+                 * @param req DescribeLogAnalysisPayInfoRequest
+                 * @return DescribeLogAnalysisPayInfoOutcome
+                 */
+                DescribeLogAnalysisPayInfoOutcome DescribeLogAnalysisPayInfo(const Model::DescribeLogAnalysisPayInfoRequest &request);
+                void DescribeLogAnalysisPayInfoAsync(const Model::DescribeLogAnalysisPayInfoRequest& request, const DescribeLogAnalysisPayInfoAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLogAnalysisPayInfoOutcomeCallable DescribeLogAnalysisPayInfoCallable(const Model::DescribeLogAnalysisPayInfoRequest& request);
+
+                /**
+                 *This API is used to get the SPLUNK delivery configuration (only target address configurations) of the current account and the log type switches for delivery.
+                 * @param req DescribeLogAnalysisSplunkDeliveryRequest
+                 * @return DescribeLogAnalysisSplunkDeliveryOutcome
+                 */
+                DescribeLogAnalysisSplunkDeliveryOutcome DescribeLogAnalysisSplunkDelivery(const Model::DescribeLogAnalysisSplunkDeliveryRequest &request);
+                void DescribeLogAnalysisSplunkDeliveryAsync(const Model::DescribeLogAnalysisSplunkDeliveryRequest& request, const DescribeLogAnalysisSplunkDeliveryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLogAnalysisSplunkDeliveryOutcomeCallable DescribeLogAnalysisSplunkDeliveryCallable(const Model::DescribeLogAnalysisSplunkDeliveryRequest& request);
+
+                /**
+                 *This API is used to query the list of log center storage language configurations.
+                 * @param req DescribeLogAnalysisStorageLanguageRequest
+                 * @return DescribeLogAnalysisStorageLanguageOutcome
+                 */
+                DescribeLogAnalysisStorageLanguageOutcome DescribeLogAnalysisStorageLanguage(const Model::DescribeLogAnalysisStorageLanguageRequest &request);
+                void DescribeLogAnalysisStorageLanguageAsync(const Model::DescribeLogAnalysisStorageLanguageRequest& request, const DescribeLogAnalysisStorageLanguageAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLogAnalysisStorageLanguageOutcomeCallable DescribeLogAnalysisStorageLanguageCallable(const Model::DescribeLogAnalysisStorageLanguageRequest& request);
+
+                /**
+                 *This API is used to get the region where user logs are stored.
+                 * @param req DescribeLogAnalysisStoreRegionRequest
+                 * @return DescribeLogAnalysisStoreRegionOutcome
+                 */
+                DescribeLogAnalysisStoreRegionOutcome DescribeLogAnalysisStoreRegion(const Model::DescribeLogAnalysisStoreRegionRequest &request);
+                void DescribeLogAnalysisStoreRegionAsync(const Model::DescribeLogAnalysisStoreRegionRequest& request, const DescribeLogAnalysisStoreRegionAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLogAnalysisStoreRegionOutcomeCallable DescribeLogAnalysisStoreRegionCallable(const Model::DescribeLogAnalysisStoreRegionRequest& request);
 
                 /**
                  *This API is used to obtain the global configuration for anti-uninstallation.
@@ -8553,6 +8877,24 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeNetAttackSettingOutcomeCallable DescribeNetAttackSettingCallable(const Model::DescribeNetAttackSettingRequest& request);
 
                 /**
+                 *This API is used to query the user quota information for network scanning.
+                 * @param req DescribeNetScanQuotaInfoRequest
+                 * @return DescribeNetScanQuotaInfoOutcome
+                 */
+                DescribeNetScanQuotaInfoOutcome DescribeNetScanQuotaInfo(const Model::DescribeNetScanQuotaInfoRequest &request);
+                void DescribeNetScanQuotaInfoAsync(const Model::DescribeNetScanQuotaInfoRequest& request, const DescribeNetScanQuotaInfoAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeNetScanQuotaInfoOutcomeCallable DescribeNetScanQuotaInfoCallable(const Model::DescribeNetScanQuotaInfoRequest& request);
+
+                /**
+                 *This API is used to query the details of a single vulnerability risk.
+                 * @param req DescribeNetScanVulRiskDetailRequest
+                 * @return DescribeNetScanVulRiskDetailOutcome
+                 */
+                DescribeNetScanVulRiskDetailOutcome DescribeNetScanVulRiskDetail(const Model::DescribeNetScanVulRiskDetailRequest &request);
+                void DescribeNetScanVulRiskDetailAsync(const Model::DescribeNetScanVulRiskDetailRequest& request, const DescribeNetScanVulRiskDetailAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeNetScanVulRiskDetailOutcomeCallable DescribeNetScanVulRiskDetailCallable(const Model::DescribeNetScanVulRiskDetailRequest& request);
+
+                /**
                  *Query client offline duration
                  * @param req DescribeNotifyAgentOfflineDurationRequest
                  * @return DescribeNotifyAgentOfflineDurationOutcome
@@ -8596,6 +8938,23 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeNotifySettingAlertOutcome DescribeNotifySettingAlert(const Model::DescribeNotifySettingAlertRequest &request);
                 void DescribeNotifySettingAlertAsync(const Model::DescribeNotifySettingAlertRequest& request, const DescribeNotifySettingAlertAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeNotifySettingAlertOutcomeCallable DescribeNotifySettingAlertCallable(const Model::DescribeNotifySettingAlertRequest& request);
+
+                /**
+                 *This API is used to query the automatic sharing configuration of the group to which the current account belongs. It is used to display the "Group Auto Sharing" configuration dialog.
+
+This API is used to return the auto sharing switch, the order account used as the sharing source, the shared account scope, and the enabling status of the unified sharing module and the list of optional order accounts. To query the quota value and sharing relationships of shared quotas, call DescribeShareQuotaInfo.
+
+Additional notes:
+1. Only administrators or delegated administrators can call this API. If a regular member calls this API, a permission error is returned. If the current account has not joined any group, a parameter error is returned.
+2. The group to which the configuration belongs is located by the currently logged-in account, so there is no need to pass in a member.
+3. If no configuration has been saved, no error is reported. The disabled status and the default configuration with the current account as the order account are returned. The query does not create a configuration record.
+4. If the saved order account leaves the group or is no longer an administrator, OwnerInvalidReason returns the reason for the invalidity. Auto sharing is suspended, and the original configuration is still displayed. You need to select an order account again and save the configuration.
+                 * @param req DescribeOrganizationAutoShareConfigRequest
+                 * @return DescribeOrganizationAutoShareConfigOutcome
+                 */
+                DescribeOrganizationAutoShareConfigOutcome DescribeOrganizationAutoShareConfig(const Model::DescribeOrganizationAutoShareConfigRequest &request);
+                void DescribeOrganizationAutoShareConfigAsync(const Model::DescribeOrganizationAutoShareConfigRequest& request, const DescribeOrganizationAutoShareConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeOrganizationAutoShareConfigOutcomeCallable DescribeOrganizationAutoShareConfigCallable(const Model::DescribeOrganizationAutoShareConfigRequest& request);
 
                 /**
                  *Query Group Account Details
@@ -8895,6 +9254,15 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeRiskRuleDetailOutcomeCallable DescribeRiskRuleDetailCallable(const Model::DescribeRiskRuleDetailRequest& request);
 
                 /**
+                 *This API is used to query the custom threshold form of risk rules and the current configuration of the selected account.
+                 * @param req DescribeRiskRuleParamsRequest
+                 * @return DescribeRiskRuleParamsOutcome
+                 */
+                DescribeRiskRuleParamsOutcome DescribeRiskRuleParams(const Model::DescribeRiskRuleParamsRequest &request);
+                void DescribeRiskRuleParamsAsync(const Model::DescribeRiskRuleParamsRequest& request, const DescribeRiskRuleParamsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeRiskRuleParamsOutcomeCallable DescribeRiskRuleParamsCallable(const Model::DescribeRiskRuleParamsRequest& request);
+
+                /**
                  *Illustrative example of the advanced configuration risk rule list
                  * @param req DescribeRiskRulesRequest
                  * @return DescribeRiskRulesOutcome
@@ -9084,6 +9452,15 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeScanTaskRecordListOutcomeCallable DescribeScanTaskRecordListCallable(const Model::DescribeScanTaskRecordListRequest& request);
 
                 /**
+                 *This API is used to obtain the information of a task with a specified scan task ID.
+                 * @param req DescribeScanTaskStatusRequest
+                 * @return DescribeScanTaskStatusOutcome
+                 */
+                DescribeScanTaskStatusOutcome DescribeScanTaskStatus(const Model::DescribeScanTaskStatusRequest &request);
+                void DescribeScanTaskStatusAsync(const Model::DescribeScanTaskStatusRequest& request, const DescribeScanTaskStatusAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeScanTaskStatusOutcomeCallable DescribeScanTaskStatusCallable(const Model::DescribeScanTaskStatusRequest& request);
+
+                /**
                  *Query the list of custom domain name endpoints for Tencent Cloud SCF
                  * @param req DescribeScfCustomDomainEndpointsRequest
                  * @return DescribeScfCustomDomainEndpointsOutcome
@@ -9100,6 +9477,15 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeSearchBugInfoOutcome DescribeSearchBugInfo(const Model::DescribeSearchBugInfoRequest &request);
                 void DescribeSearchBugInfoAsync(const Model::DescribeSearchBugInfoRequest& request, const DescribeSearchBugInfoAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeSearchBugInfoOutcomeCallable DescribeSearchBugInfoCallable(const Model::DescribeSearchBugInfoRequest& request);
+
+                /**
+                 *This API is used to query the list of CVM instance IDs bound to a security group by security group ID. It is used for the "Associated Instances" scenario in security group details. Only Tencent Cloud is supported. The results are filtered by the visible scope of the current account (including group account members), and a maximum of 2,000 instance IDs can be returned at a time.
+                 * @param req DescribeSecurityGroupBindCVMsRequest
+                 * @return DescribeSecurityGroupBindCVMsOutcome
+                 */
+                DescribeSecurityGroupBindCVMsOutcome DescribeSecurityGroupBindCVMs(const Model::DescribeSecurityGroupBindCVMsRequest &request);
+                void DescribeSecurityGroupBindCVMsAsync(const Model::DescribeSecurityGroupBindCVMsRequest& request, const DescribeSecurityGroupBindCVMsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeSecurityGroupBindCVMsOutcomeCallable DescribeSecurityGroupBindCVMsCallable(const Model::DescribeSecurityGroupBindCVMsRequest& request);
 
                 /**
                  *Query the security group rules correspond to the specified security group ID.
@@ -9336,6 +9722,15 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeUserInfoOutcomeCallable DescribeUserInfoCallable(const Model::DescribeUserInfoRequest& request);
 
                 /**
+                 *This API is used to get account security lake information.
+                 * @param req DescribeUserSecurityLakeInfoListRequest
+                 * @return DescribeUserSecurityLakeInfoListOutcome
+                 */
+                DescribeUserSecurityLakeInfoListOutcome DescribeUserSecurityLakeInfoList(const Model::DescribeUserSecurityLakeInfoListRequest &request);
+                void DescribeUserSecurityLakeInfoListAsync(const Model::DescribeUserSecurityLakeInfoListRequest& request, const DescribeUserSecurityLakeInfoListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeUserSecurityLakeInfoListOutcomeCallable DescribeUserSecurityLakeInfoListCallable(const Model::DescribeUserSecurityLakeInfoListRequest& request);
+
+                /**
                  *Vulnerability list in the risk center of the new security center
                  * @param req DescribeVULListRequest
                  * @return DescribeVULListOutcome
@@ -9406,6 +9801,15 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeVulFixRecommendListOutcome DescribeVulFixRecommendList(const Model::DescribeVulFixRecommendListRequest &request);
                 void DescribeVulFixRecommendListAsync(const Model::DescribeVulFixRecommendListRequest& request, const DescribeVulFixRecommendListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeVulFixRecommendListOutcomeCallable DescribeVulFixRecommendListCallable(const Model::DescribeVulFixRecommendListRequest& request);
+
+                /**
+                 *This API is used to check the snapshot package capability of the selected LH instances, the shared snapshot quota of the primary account, and recently reusable snapshots before submitting a vulnerability fix task. Snapshot quantity quota check is not performed for CVM.
+                 * @param req DescribeVulFixSnapshotPreCheckRequest
+                 * @return DescribeVulFixSnapshotPreCheckOutcome
+                 */
+                DescribeVulFixSnapshotPreCheckOutcome DescribeVulFixSnapshotPreCheck(const Model::DescribeVulFixSnapshotPreCheckRequest &request);
+                void DescribeVulFixSnapshotPreCheckAsync(const Model::DescribeVulFixSnapshotPreCheckRequest& request, const DescribeVulFixSnapshotPreCheckAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeVulFixSnapshotPreCheckOutcomeCallable DescribeVulFixSnapshotPreCheckCallable(const Model::DescribeVulFixSnapshotPreCheckRequest& request);
 
                 /**
                  *This API is used to query details of a specified vulnerability repair task, including remediation status and snapshot status of each host, and supports pagination and filtering.
@@ -9516,7 +9920,7 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeVulRiskRelateHostOutcomeCallable DescribeVulRiskRelateHostCallable(const Model::DescribeVulRiskRelateHostRequest& request);
 
                 /**
-                 *This API is used to query vulnerability scan settings.
+                 *This API is used to obtain vulnerability scans (periodic scan).
                  * @param req DescribeVulScanPeriodicRequest
                  * @return DescribeVulScanPeriodicOutcome
                  */
@@ -9708,6 +10112,15 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
                 ModifyAgentRunModeOutcomeCallable ModifyAgentRunModeCallable(const Model::ModifyAgentRunModeRequest& request);
 
                 /**
+                 *This API is used to modify custom parameters and machine ownership in two modes as needed. A maximum of 3,000 instances are allowed after deduplication of the four groups of instance IDs.
+                 * @param req ModifyAgentRunModePolicyRequest
+                 * @return ModifyAgentRunModePolicyOutcome
+                 */
+                ModifyAgentRunModePolicyOutcome ModifyAgentRunModePolicy(const Model::ModifyAgentRunModePolicyRequest &request);
+                void ModifyAgentRunModePolicyAsync(const Model::ModifyAgentRunModePolicyRequest& request, const ModifyAgentRunModePolicyAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyAgentRunModePolicyOutcomeCallable ModifyAgentRunModePolicyCallable(const Model::ModifyAgentRunModePolicyRequest& request);
+
+                /**
                  *Modify the client running policy group. This API is used to set custom policies and associate machine lists.
                  * @param req ModifyAgentRunPolicyRequest
                  * @return ModifyAgentRunPolicyOutcome
@@ -9715,6 +10128,15 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
                 ModifyAgentRunPolicyOutcome ModifyAgentRunPolicy(const Model::ModifyAgentRunPolicyRequest &request);
                 void ModifyAgentRunPolicyAsync(const Model::ModifyAgentRunPolicyRequest& request, const ModifyAgentRunPolicyAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyAgentRunPolicyOutcomeCallable ModifyAgentRunPolicyCallable(const Model::ModifyAgentRunPolicyRequest& request);
+
+                /**
+                 *This API is used to modify the CSC standalone client configuration and log collection asset scope as needed. It is used together with DescribeAgentSecurityConfig.
+                 * @param req ModifyAgentSecurityConfigRequest
+                 * @return ModifyAgentSecurityConfigOutcome
+                 */
+                ModifyAgentSecurityConfigOutcome ModifyAgentSecurityConfig(const Model::ModifyAgentSecurityConfigRequest &request);
+                void ModifyAgentSecurityConfigAsync(const Model::ModifyAgentSecurityConfigRequest& request, const ModifyAgentSecurityConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyAgentSecurityConfigOutcomeCallable ModifyAgentSecurityConfigCallable(const Model::ModifyAgentSecurityConfigRequest& request);
 
                 /**
                  *Modify or change the handling status.
@@ -10383,13 +10805,31 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
                 ModifyImageVulWhitelistOutcomeCallable ModifyImageVulWhitelistCallable(const Model::ModifyImageVulWhitelistRequest& request);
 
                 /**
-                 *This API is used to modify the log ingestion overview information.
+                 *This API is used to enable, modify, or disable the automatic synchronization policy for the current group's log storage configuration. After it is enabled, in addition to synchronizing the current eligible member accounts, the configuration of the source account will also be automatically synchronized by scheduled background tasks for accounts newly added to the group. To disable it, you only need to pass in Enabled=false.
+                 * @param req ModifyLogAnalysisAccessAutoSyncConfigRequest
+                 * @return ModifyLogAnalysisAccessAutoSyncConfigOutcome
+                 */
+                ModifyLogAnalysisAccessAutoSyncConfigOutcome ModifyLogAnalysisAccessAutoSyncConfig(const Model::ModifyLogAnalysisAccessAutoSyncConfigRequest &request);
+                void ModifyLogAnalysisAccessAutoSyncConfigAsync(const Model::ModifyLogAnalysisAccessAutoSyncConfigRequest& request, const ModifyLogAnalysisAccessAutoSyncConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyLogAnalysisAccessAutoSyncConfigOutcomeCallable ModifyLogAnalysisAccessAutoSyncConfigCallable(const Model::ModifyLogAnalysisAccessAutoSyncConfigRequest& request);
+
+                /**
+                 *This API is used to modify log access overview information.
                  * @param req ModifyLogAnalysisAccessConfigRequest
                  * @return ModifyLogAnalysisAccessConfigOutcome
                  */
                 ModifyLogAnalysisAccessConfigOutcome ModifyLogAnalysisAccessConfig(const Model::ModifyLogAnalysisAccessConfigRequest &request);
                 void ModifyLogAnalysisAccessConfigAsync(const Model::ModifyLogAnalysisAccessConfigRequest& request, const ModifyLogAnalysisAccessConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyLogAnalysisAccessConfigOutcomeCallable ModifyLogAnalysisAccessConfigCallable(const Model::ModifyLogAnalysisAccessConfigRequest& request);
+
+                /**
+                 *This API is used to save CLS access configurations and only writes the access account. If not accessed, an access configuration is created for the current user (first-time access). If already accessed, member_appids is updated.
+                 * @param req ModifyLogAnalysisCLSDeliveryConfigRequest
+                 * @return ModifyLogAnalysisCLSDeliveryConfigOutcome
+                 */
+                ModifyLogAnalysisCLSDeliveryConfigOutcome ModifyLogAnalysisCLSDeliveryConfig(const Model::ModifyLogAnalysisCLSDeliveryConfigRequest &request);
+                void ModifyLogAnalysisCLSDeliveryConfigAsync(const Model::ModifyLogAnalysisCLSDeliveryConfigRequest& request, const ModifyLogAnalysisCLSDeliveryConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyLogAnalysisCLSDeliveryConfigOutcomeCallable ModifyLogAnalysisCLSDeliveryConfigCallable(const Model::ModifyLogAnalysisCLSDeliveryConfigRequest& request);
 
                 /**
                  *This API is used to save a CLS shipping rule.
@@ -10399,6 +10839,42 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
                 ModifyLogAnalysisCLSDeliveryDetailOutcome ModifyLogAnalysisCLSDeliveryDetail(const Model::ModifyLogAnalysisCLSDeliveryDetailRequest &request);
                 void ModifyLogAnalysisCLSDeliveryDetailAsync(const Model::ModifyLogAnalysisCLSDeliveryDetailRequest& request, const ModifyLogAnalysisCLSDeliveryDetailAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyLogAnalysisCLSDeliveryDetailOutcomeCallable ModifyLogAnalysisCLSDeliveryDetailCallable(const Model::ModifyLogAnalysisCLSDeliveryDetailRequest& request);
+
+                /**
+                 *This API is used to save Kafka access configurations and delivery rules.
+                 * @param req ModifyLogAnalysisKafkaDeliveryConfigRequest
+                 * @return ModifyLogAnalysisKafkaDeliveryConfigOutcome
+                 */
+                ModifyLogAnalysisKafkaDeliveryConfigOutcome ModifyLogAnalysisKafkaDeliveryConfig(const Model::ModifyLogAnalysisKafkaDeliveryConfigRequest &request);
+                void ModifyLogAnalysisKafkaDeliveryConfigAsync(const Model::ModifyLogAnalysisKafkaDeliveryConfigRequest& request, const ModifyLogAnalysisKafkaDeliveryConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyLogAnalysisKafkaDeliveryConfigOutcomeCallable ModifyLogAnalysisKafkaDeliveryConfigCallable(const Model::ModifyLogAnalysisKafkaDeliveryConfigRequest& request);
+
+                /**
+                 *This API is used to save Kafka delivery rules.
+                 * @param req ModifyLogAnalysisKafkaDeliveryDetailRequest
+                 * @return ModifyLogAnalysisKafkaDeliveryDetailOutcome
+                 */
+                ModifyLogAnalysisKafkaDeliveryDetailOutcome ModifyLogAnalysisKafkaDeliveryDetail(const Model::ModifyLogAnalysisKafkaDeliveryDetailRequest &request);
+                void ModifyLogAnalysisKafkaDeliveryDetailAsync(const Model::ModifyLogAnalysisKafkaDeliveryDetailRequest& request, const ModifyLogAnalysisKafkaDeliveryDetailAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyLogAnalysisKafkaDeliveryDetailOutcomeCallable ModifyLogAnalysisKafkaDeliveryDetailCallable(const Model::ModifyLogAnalysisKafkaDeliveryDetailRequest& request);
+
+                /**
+                 *This API is used to save the SPLUNK delivery configuration.
+                 * @param req ModifyLogAnalysisSplunkDeliveryConfigRequest
+                 * @return ModifyLogAnalysisSplunkDeliveryConfigOutcome
+                 */
+                ModifyLogAnalysisSplunkDeliveryConfigOutcome ModifyLogAnalysisSplunkDeliveryConfig(const Model::ModifyLogAnalysisSplunkDeliveryConfigRequest &request);
+                void ModifyLogAnalysisSplunkDeliveryConfigAsync(const Model::ModifyLogAnalysisSplunkDeliveryConfigRequest& request, const ModifyLogAnalysisSplunkDeliveryConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyLogAnalysisSplunkDeliveryConfigOutcomeCallable ModifyLogAnalysisSplunkDeliveryConfigCallable(const Model::ModifyLogAnalysisSplunkDeliveryConfigRequest& request);
+
+                /**
+                 *This API is used to modify the storage language configuration of the log center.
+                 * @param req ModifyLogAnalysisStorageLanguageRequest
+                 * @return ModifyLogAnalysisStorageLanguageOutcome
+                 */
+                ModifyLogAnalysisStorageLanguageOutcome ModifyLogAnalysisStorageLanguage(const Model::ModifyLogAnalysisStorageLanguageRequest &request);
+                void ModifyLogAnalysisStorageLanguageAsync(const Model::ModifyLogAnalysisStorageLanguageRequest& request, const ModifyLogAnalysisStorageLanguageAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyLogAnalysisStorageLanguageOutcomeCallable ModifyLogAnalysisStorageLanguageCallable(const Model::ModifyLogAnalysisStorageLanguageRequest& request);
 
                 /**
                  *This API is used to save the user storage region.
@@ -10563,6 +11039,27 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
                 ModifyOrganizationAccountStatusOutcomeCallable ModifyOrganizationAccountStatusCallable(const Model::ModifyOrganizationAccountStatusRequest& request);
 
                 /**
+                 *This API is used to save the auto-sharing configuration of the group to which the current account belongs. It is used to submit the "Group Auto-Sharing" configuration dialog.
+
+After it is enabled or modified, the backend automatically shares the module quota of the specified order account with group member accounts within the scope based on the configuration. Disabling it only stops subsequent auto-sharing and does not revoke the sharing that has already been generated.
+
+Additional notes:
+1. Only administrators or delegated administrators can call this API. If a regular member calls this API, an operation permission error is returned. If the current account has not joined any group, a parameter error is returned.
+2. The group to which the configuration belongs is located by the currently logged-in account, and no member needs to be passed in.
+3. When disabling, only pass in Enabled=false. The saved sharing scope and module configuration are retained. Repeated disabling returns success.
+4. When enabling or modifying, OwnerAppID must be the administrator or delegated administrator account of the current group and must be able to manage all group members. A delegated administrator who can only manage some members will receive an operation permission error. When AccountScope is ALL, it is shared with all group accounts. When AccountScope is ADMIN, it is shared only with administrators and delegated administrators.
+5. If the submitted configuration is exactly the same as the saved configuration, it is not saved again and success is returned directly. Modified configurations take effect as a whole based on the submitted content and do not retroactively process sharing that has already been generated.
+6. If the configuration of the same group is modified by multiple administrators at the same time, a request submitted later may fail because the configuration has already been modified by another administrator. Query the configuration again before resubmitting.
+7. A successful save only indicates that the configuration has been saved. Auto-sharing is executed step by step based on the configuration. Call DescribeOrganizationAutoShareConfig again to confirm the latest configuration.
+8. Only the unified sharing modules mentioned above are supported. COS_AUDIT is not supported. If the request contains unsupported modules, a parameter error is returned for the entire request and no configuration is saved. To share COS audit, use the ModifyCosAuditMonitorAccount API.
+                 * @param req ModifyOrganizationAutoShareConfigRequest
+                 * @return ModifyOrganizationAutoShareConfigOutcome
+                 */
+                ModifyOrganizationAutoShareConfigOutcome ModifyOrganizationAutoShareConfig(const Model::ModifyOrganizationAutoShareConfigRequest &request);
+                void ModifyOrganizationAutoShareConfigAsync(const Model::ModifyOrganizationAutoShareConfigRequest& request, const ModifyOrganizationAutoShareConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyOrganizationAutoShareConfigOutcomeCallable ModifyOrganizationAutoShareConfigCallable(const Model::ModifyOrganizationAutoShareConfigRequest& request);
+
+                /**
                  *Modify the auto-scaling configuration (multi-module and expandable; only the CWP module is available in the current period).
 
 Auto-scaling is an external user-oriented concept equivalent to automatic purchase (auto_repurchase) at the underlying layer: when an account has new assets, the desired authorization is automatically purchased.
@@ -10635,6 +11132,15 @@ Supplemental description:
                 ModifyRiskCenterScanTaskOutcomeCallable ModifyRiskCenterScanTaskCallable(const Model::ModifyRiskCenterScanTaskRequest& request);
 
                 /**
+                 *This API is used to modify custom thresholds for risk rules.
+                 * @param req ModifyRiskRuleParamsRequest
+                 * @return ModifyRiskRuleParamsOutcome
+                 */
+                ModifyRiskRuleParamsOutcome ModifyRiskRuleParams(const Model::ModifyRiskRuleParamsRequest &request);
+                void ModifyRiskRuleParamsAsync(const Model::ModifyRiskRuleParamsRequest& request, const ModifyRiskRuleParamsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyRiskRuleParamsOutcomeCallable ModifyRiskRuleParamsCallable(const Model::ModifyRiskRuleParamsRequest& request);
+
+                /**
                  *Update the periodic scanning plan
                  * @param req ModifyRiskScanCronConfigRequest
                  * @return ModifyRiskScanCronConfigOutcome
@@ -10669,6 +11175,15 @@ Supplemental description:
                 ModifySandboxAlertStatusOutcome ModifySandboxAlertStatus(const Model::ModifySandboxAlertStatusRequest &request);
                 void ModifySandboxAlertStatusAsync(const Model::ModifySandboxAlertStatusRequest& request, const ModifySandboxAlertStatusAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifySandboxAlertStatusOutcomeCallable ModifySandboxAlertStatusCallable(const Model::ModifySandboxAlertStatusRequest& request);
+
+                /**
+                 *This API is used to batch set the sandbox hook auto-injection switch for host AI Agents, controlling whether the policy delivers the configuration for enabling hooks.
+                 * @param req ModifySandboxAutoHookSwitchRequest
+                 * @return ModifySandboxAutoHookSwitchOutcome
+                 */
+                ModifySandboxAutoHookSwitchOutcome ModifySandboxAutoHookSwitch(const Model::ModifySandboxAutoHookSwitchRequest &request);
+                void ModifySandboxAutoHookSwitchAsync(const Model::ModifySandboxAutoHookSwitchRequest& request, const ModifySandboxAutoHookSwitchAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifySandboxAutoHookSwitchOutcomeCallable ModifySandboxAutoHookSwitchCallable(const Model::ModifySandboxAutoHookSwitchRequest& request);
 
                 /**
                  *Modify an existing DLP user rule. Fields not passed retain their original values, and partial field update is supported. BelongAssetType cannot be modified.
@@ -10779,7 +11294,7 @@ Supplemental description:
                 ModifyUebaRuleSwitchOutcomeCallable ModifyUebaRuleSwitchCallable(const Model::ModifyUebaRuleSwitchRequest& request);
 
                 /**
-                 *This API is used to modify vulnerability scanning (period scanning).
+                 *This API is used to modify vulnerability scanning (periodic scan).
                  * @param req ModifyVulScanPeriodicRequest
                  * @return ModifyVulScanPeriodicOutcome
                  */
@@ -11065,6 +11580,15 @@ Supplemental description:
                 SyncImageRegistryOutcome SyncImageRegistry(const Model::SyncImageRegistryRequest &request);
                 void SyncImageRegistryAsync(const Model::SyncImageRegistryRequest& request, const SyncImageRegistryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 SyncImageRegistryOutcomeCallable SyncImageRegistryCallable(const Model::SyncImageRegistryRequest& request);
+
+                /**
+                 *This API is used to synchronize log ingestion configurations.
+                 * @param req SyncLogAnalysisAccessConfigRequest
+                 * @return SyncLogAnalysisAccessConfigOutcome
+                 */
+                SyncLogAnalysisAccessConfigOutcome SyncLogAnalysisAccessConfig(const Model::SyncLogAnalysisAccessConfigRequest &request);
+                void SyncLogAnalysisAccessConfigAsync(const Model::SyncLogAnalysisAccessConfigRequest& request, const SyncLogAnalysisAccessConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                SyncLogAnalysisAccessConfigOutcomeCallable SyncLogAnalysisAccessConfigCallable(const Model::SyncLogAnalysisAccessConfigRequest& request);
 
                 /**
                  *Send a test message to the designated receiving robot to verify reachability and configuration. Use the "Test" button in the corresponding table row.

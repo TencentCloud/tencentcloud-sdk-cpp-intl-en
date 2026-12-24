@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Repair item list. Each item specifies a vulnerability/KB patch and its hosts requiring fixing<br>Input limit: up to 100 items, and the total number of instances cannot exceed 5000</p>
-                     * @return FixItems <p>Repair item list. Each item specifies a vulnerability/KB patch and its hosts requiring fixing<br>Input limit: up to 100 items, and the total number of instances cannot exceed 5000</p>
+                     * 获取<p>List of fix items. Each item specifies a vulnerability or KB patch and the hosts to fix.<br>Input parameter limit: Up to 100 items, with a total of no more than 5,000 instances.</p>
+                     * @return FixItems <p>List of fix items. Each item specifies a vulnerability or KB patch and the hosts to fix.<br>Input parameter limit: Up to 100 items, with a total of no more than 5,000 instances.</p>
                      * 
                      */
                     std::vector<VulFixItem> GetFixItems() const;
 
                     /**
-                     * 设置<p>Repair item list. Each item specifies a vulnerability/KB patch and its hosts requiring fixing<br>Input limit: up to 100 items, and the total number of instances cannot exceed 5000</p>
-                     * @param _fixItems <p>Repair item list. Each item specifies a vulnerability/KB patch and its hosts requiring fixing<br>Input limit: up to 100 items, and the total number of instances cannot exceed 5000</p>
+                     * 设置<p>List of fix items. Each item specifies a vulnerability or KB patch and the hosts to fix.<br>Input parameter limit: Up to 100 items, with a total of no more than 5,000 instances.</p>
+                     * @param _fixItems <p>List of fix items. Each item specifies a vulnerability or KB patch and the hosts to fix.<br>Input parameter limit: Up to 100 items, with a total of no more than 5,000 instances.</p>
                      * 
                      */
                     void SetFixItems(const std::vector<VulFixItem>& _fixItems);
@@ -65,15 +65,36 @@ namespace TencentCloud
                     bool FixItemsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Maximum repair time<br>Unit: second<br>Default value: 3600</p>
-                     * @return Timeout <p>Maximum repair time<br>Unit: second<br>Default value: 3600</p>
+                     * 获取<p>Member id of the organization account.</p>
+                     * @return MemberId <p>Member id of the organization account.</p>
+                     * 
+                     */
+                    std::vector<std::string> GetMemberId() const;
+
+                    /**
+                     * 设置<p>Member id of the organization account.</p>
+                     * @param _memberId <p>Member id of the organization account.</p>
+                     * 
+                     */
+                    void SetMemberId(const std::vector<std::string>& _memberId);
+
+                    /**
+                     * 判断参数 MemberId 是否已赋值
+                     * @return MemberId 是否已赋值
+                     * 
+                     */
+                    bool MemberIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Maximum fix time.<br>Unit: second.<br>Default value: 3600.</p>
+                     * @return Timeout <p>Maximum fix time.<br>Unit: second.<br>Default value: 3600.</p>
                      * 
                      */
                     int64_t GetTimeout() const;
 
                     /**
-                     * 设置<p>Maximum repair time<br>Unit: second<br>Default value: 3600</p>
-                     * @param _timeout <p>Maximum repair time<br>Unit: second<br>Default value: 3600</p>
+                     * 设置<p>Maximum fix time.<br>Unit: second.<br>Default value: 3600.</p>
+                     * @param _timeout <p>Maximum fix time.<br>Unit: second.<br>Default value: 3600.</p>
                      * 
                      */
                     void SetTimeout(const int64_t& _timeout);
@@ -86,15 +107,15 @@ namespace TencentCloud
                     bool TimeoutHasBeenSet() const;
 
                     /**
-                     * 获取<p>Create a disk snapshot before repair<br>Default value: false</p>
-                     * @return CreateSnapshot <p>Create a disk snapshot before repair<br>Default value: false</p>
+                     * 获取<p>Whether to create a disk snapshot before the fix.<br>Default value: false.</p>
+                     * @return CreateSnapshot <p>Whether to create a disk snapshot before the fix.<br>Default value: false.</p>
                      * 
                      */
                     bool GetCreateSnapshot() const;
 
                     /**
-                     * 设置<p>Create a disk snapshot before repair<br>Default value: false</p>
-                     * @param _createSnapshot <p>Create a disk snapshot before repair<br>Default value: false</p>
+                     * 设置<p>Whether to create a disk snapshot before the fix.<br>Default value: false.</p>
+                     * @param _createSnapshot <p>Whether to create a disk snapshot before the fix.<br>Default value: false.</p>
                      * 
                      */
                     void SetCreateSnapshot(const bool& _createSnapshot);
@@ -107,15 +128,15 @@ namespace TencentCloud
                     bool CreateSnapshotHasBeenSet() const;
 
                     /**
-                     * 获取<p>Snapshot name. Valid when CreateSnapshot is true. Input limits: up to 60 characters, with automatic truncation for overly long ones.</p>
-                     * @return SnapshotName <p>Snapshot name. Valid when CreateSnapshot is true. Input limits: up to 60 characters, with automatic truncation for overly long ones.</p>
+                     * 获取<p>Snapshot name. This parameter is valid only when CreateSnapshot is true. Input parameter limit: Up to 60 characters. If the name exceeds this limit, it will be automatically truncated.</p>
+                     * @return SnapshotName <p>Snapshot name. This parameter is valid only when CreateSnapshot is true. Input parameter limit: Up to 60 characters. If the name exceeds this limit, it will be automatically truncated.</p>
                      * 
                      */
                     std::string GetSnapshotName() const;
 
                     /**
-                     * 设置<p>Snapshot name. Valid when CreateSnapshot is true. Input limits: up to 60 characters, with automatic truncation for overly long ones.</p>
-                     * @param _snapshotName <p>Snapshot name. Valid when CreateSnapshot is true. Input limits: up to 60 characters, with automatic truncation for overly long ones.</p>
+                     * 设置<p>Snapshot name. This parameter is valid only when CreateSnapshot is true. Input parameter limit: Up to 60 characters. If the name exceeds this limit, it will be automatically truncated.</p>
+                     * @param _snapshotName <p>Snapshot name. This parameter is valid only when CreateSnapshot is true. Input parameter limit: Up to 60 characters. If the name exceeds this limit, it will be automatically truncated.</p>
                      * 
                      */
                     void SetSnapshotName(const std::string& _snapshotName);
@@ -128,15 +149,15 @@ namespace TencentCloud
                     bool SnapshotNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Snapshot retention days. Valid when CreateSnapshot is true</p>
-                     * @return SaveDays <p>Snapshot retention days. Valid when CreateSnapshot is true</p>
+                     * 获取<p>Number of days to retain the snapshot. This parameter is valid only when CreateSnapshot is true.</p>
+                     * @return SaveDays <p>Number of days to retain the snapshot. This parameter is valid only when CreateSnapshot is true.</p>
                      * 
                      */
                     int64_t GetSaveDays() const;
 
                     /**
-                     * 设置<p>Snapshot retention days. Valid when CreateSnapshot is true</p>
-                     * @param _saveDays <p>Snapshot retention days. Valid when CreateSnapshot is true</p>
+                     * 设置<p>Number of days to retain the snapshot. This parameter is valid only when CreateSnapshot is true.</p>
+                     * @param _saveDays <p>Number of days to retain the snapshot. This parameter is valid only when CreateSnapshot is true.</p>
                      * 
                      */
                     void SetSaveDays(const int64_t& _saveDays);
@@ -149,63 +170,69 @@ namespace TencentCloud
                     bool SaveDaysHasBeenSet() const;
 
                     /**
-                     * 获取Group Account Member ID
-                     * @return MemberId Group Account Member ID
+                     * 获取<p>ID of the instance for which no snapshot is created.</p>
+                     * @return SkipSnapshotInstanceIds <p>ID of the instance for which no snapshot is created.</p>
                      * 
                      */
-                    std::vector<std::string> GetMemberId() const;
+                    std::vector<std::string> GetSkipSnapshotInstanceIds() const;
 
                     /**
-                     * 设置Group Account Member ID
-                     * @param _memberId Group Account Member ID
+                     * 设置<p>ID of the instance for which no snapshot is created.</p>
+                     * @param _skipSnapshotInstanceIds <p>ID of the instance for which no snapshot is created.</p>
                      * 
                      */
-                    void SetMemberId(const std::vector<std::string>& _memberId);
+                    void SetSkipSnapshotInstanceIds(const std::vector<std::string>& _skipSnapshotInstanceIds);
 
                     /**
-                     * 判断参数 MemberId 是否已赋值
-                     * @return MemberId 是否已赋值
+                     * 判断参数 SkipSnapshotInstanceIds 是否已赋值
+                     * @return SkipSnapshotInstanceIds 是否已赋值
                      * 
                      */
-                    bool MemberIdHasBeenSet() const;
+                    bool SkipSnapshotInstanceIdsHasBeenSet() const;
 
                 private:
 
                     /**
-                     * <p>Repair item list. Each item specifies a vulnerability/KB patch and its hosts requiring fixing<br>Input limit: up to 100 items, and the total number of instances cannot exceed 5000</p>
+                     * <p>List of fix items. Each item specifies a vulnerability or KB patch and the hosts to fix.<br>Input parameter limit: Up to 100 items, with a total of no more than 5,000 instances.</p>
                      */
                     std::vector<VulFixItem> m_fixItems;
                     bool m_fixItemsHasBeenSet;
 
                     /**
-                     * <p>Maximum repair time<br>Unit: second<br>Default value: 3600</p>
+                     * <p>Member id of the organization account.</p>
+                     */
+                    std::vector<std::string> m_memberId;
+                    bool m_memberIdHasBeenSet;
+
+                    /**
+                     * <p>Maximum fix time.<br>Unit: second.<br>Default value: 3600.</p>
                      */
                     int64_t m_timeout;
                     bool m_timeoutHasBeenSet;
 
                     /**
-                     * <p>Create a disk snapshot before repair<br>Default value: false</p>
+                     * <p>Whether to create a disk snapshot before the fix.<br>Default value: false.</p>
                      */
                     bool m_createSnapshot;
                     bool m_createSnapshotHasBeenSet;
 
                     /**
-                     * <p>Snapshot name. Valid when CreateSnapshot is true. Input limits: up to 60 characters, with automatic truncation for overly long ones.</p>
+                     * <p>Snapshot name. This parameter is valid only when CreateSnapshot is true. Input parameter limit: Up to 60 characters. If the name exceeds this limit, it will be automatically truncated.</p>
                      */
                     std::string m_snapshotName;
                     bool m_snapshotNameHasBeenSet;
 
                     /**
-                     * <p>Snapshot retention days. Valid when CreateSnapshot is true</p>
+                     * <p>Number of days to retain the snapshot. This parameter is valid only when CreateSnapshot is true.</p>
                      */
                     int64_t m_saveDays;
                     bool m_saveDaysHasBeenSet;
 
                     /**
-                     * Group Account Member ID
+                     * <p>ID of the instance for which no snapshot is created.</p>
                      */
-                    std::vector<std::string> m_memberId;
-                    bool m_memberIdHasBeenSet;
+                    std::vector<std::string> m_skipSnapshotInstanceIds;
+                    bool m_skipSnapshotInstanceIdsHasBeenSet;
 
                 };
             }

@@ -23,7 +23,9 @@ using TencentCloud::CoreInternalOutcome;
 using namespace TencentCloud::Csip::V20221121::Model;
 using namespace std;
 
-DescribeLogAnalysisAccessConfigResponse::DescribeLogAnalysisAccessConfigResponse()
+DescribeLogAnalysisAccessConfigResponse::DescribeLogAnalysisAccessConfigResponse() :
+    m_activeVersionHasBeenSet(false),
+    m_configLogAccessListHasBeenSet(false)
 {
 }
 
@@ -61,6 +63,36 @@ CoreInternalOutcome DescribeLogAnalysisAccessConfigResponse::Deserialize(const s
     }
 
 
+    if (rsp.HasMember("ActiveVersion") && !rsp["ActiveVersion"].IsNull())
+    {
+        if (!rsp["ActiveVersion"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `ActiveVersion` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_activeVersion = rsp["ActiveVersion"].GetInt64();
+        m_activeVersionHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("ConfigLogAccessList") && !rsp["ConfigLogAccessList"].IsNull())
+    {
+        if (!rsp["ConfigLogAccessList"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `ConfigLogAccessList` is not array type"));
+
+        const rapidjson::Value &tmpValue = rsp["ConfigLogAccessList"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            LogAccessSourceEntry item;
+            CoreInternalOutcome outcome = item.Deserialize(*itr);
+            if (!outcome.IsSuccess())
+            {
+                outcome.GetError().SetRequestId(requestId);
+                return outcome;
+            }
+            m_configLogAccessList.push_back(item);
+        }
+        m_configLogAccessListHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -70,6 +102,29 @@ string DescribeLogAnalysisAccessConfigResponse::ToJsonString() const
     rapidjson::Document value;
     value.SetObject();
     rapidjson::Document::AllocatorType& allocator = value.GetAllocator();
+
+    if (m_activeVersionHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ActiveVersion";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_activeVersion, allocator);
+    }
+
+    if (m_configLogAccessListHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ConfigLogAccessList";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        int i=0;
+        for (auto itr = m_configLogAccessList.begin(); itr != m_configLogAccessList.end(); ++itr, ++i)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
+            (*itr).ToJsonObject(value[key.c_str()][i], allocator);
+        }
+    }
 
     rapidjson::Value iKey(rapidjson::kStringType);
     string key = "RequestId";
@@ -82,5 +137,25 @@ string DescribeLogAnalysisAccessConfigResponse::ToJsonString() const
     return buffer.GetString();
 }
 
+
+int64_t DescribeLogAnalysisAccessConfigResponse::GetActiveVersion() const
+{
+    return m_activeVersion;
+}
+
+bool DescribeLogAnalysisAccessConfigResponse::ActiveVersionHasBeenSet() const
+{
+    return m_activeVersionHasBeenSet;
+}
+
+vector<LogAccessSourceEntry> DescribeLogAnalysisAccessConfigResponse::GetConfigLogAccessList() const
+{
+    return m_configLogAccessList;
+}
+
+bool DescribeLogAnalysisAccessConfigResponse::ConfigLogAccessListHasBeenSet() const
+{
+    return m_configLogAccessListHasBeenSet;
+}
 
 

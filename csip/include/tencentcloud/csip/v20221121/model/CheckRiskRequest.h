@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Risk ID
-                     * @return RiskDetailId Risk ID
+                     * 获取<p>Risk ID</p>
+                     * @return RiskDetailId <p>Risk ID</p>
                      * 
                      */
                     uint64_t GetRiskDetailId() const;
 
                     /**
-                     * 设置Risk ID
-                     * @param _riskDetailId Risk ID
+                     * 设置<p>Risk ID</p>
+                     * @param _riskDetailId <p>Risk ID</p>
                      * 
                      */
                     void SetRiskDetailId(const uint64_t& _riskDetailId);
@@ -87,7 +87,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Risk ID
+                     * <p>Risk ID</p>
                      */
                     uint64_t m_riskDetailId;
                     bool m_riskDetailIdHasBeenSet;

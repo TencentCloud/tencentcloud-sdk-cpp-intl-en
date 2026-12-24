@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Delivery configuration of a log category
+                * Delivery configuration of a log category.
                 */
                 class LogAnalysisDeliveryCategory : public AbstractModel
                 {
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool LogCategoryHasBeenSet() const;
 
                     /**
-                     * 获取<p>Category-level shipping switch. 0: Disabled; 1: Enabled.</p>
-                     * @return Switch <p>Category-level shipping switch. 0: Disabled; 1: Enabled.</p>
+                     * 获取<p>Category-level delivery switch. 0: off; 1: on.</p>
+                     * @return Switch <p>Category-level delivery switch. 0: off; 1: on.</p>
                      * 
                      */
                     int64_t GetSwitch() const;
 
                     /**
-                     * 设置<p>Category-level shipping switch. 0: Disabled; 1: Enabled.</p>
-                     * @param _switch <p>Category-level shipping switch. 0: Disabled; 1: Enabled.</p>
+                     * 设置<p>Category-level delivery switch. 0: off; 1: on.</p>
+                     * @param _switch <p>Category-level delivery switch. 0: off; 1: on.</p>
                      * 
                      */
                     void SetSwitch(const int64_t& _switch);
@@ -111,15 +111,15 @@ namespace TencentCloud
                     bool SwitchHasBeenSet() const;
 
                     /**
-                     * 获取<p>Category-level aggregation shipping status. Read-only field, ignored when writing. 0: Not configured; 1: Normal; 2: Abnormal; 4: Disabled.</p>
-                     * @return DeliveryStatus <p>Category-level aggregation shipping status. Read-only field, ignored when writing. 0: Not configured; 1: Normal; 2: Abnormal; 4: Disabled.</p>
+                     * 获取<p>Category-level aggregated delivery status. Read-only field, ignored when writing. 0: not configured; 1: normal; 2: abnormal; 4: closed.</p>
+                     * @return DeliveryStatus <p>Category-level aggregated delivery status. Read-only field, ignored when writing. 0: not configured; 1: normal; 2: abnormal; 4: closed.</p>
                      * 
                      */
                     int64_t GetDeliveryStatus() const;
 
                     /**
-                     * 设置<p>Category-level aggregation shipping status. Read-only field, ignored when writing. 0: Not configured; 1: Normal; 2: Abnormal; 4: Disabled.</p>
-                     * @param _deliveryStatus <p>Category-level aggregation shipping status. Read-only field, ignored when writing. 0: Not configured; 1: Normal; 2: Abnormal; 4: Disabled.</p>
+                     * 设置<p>Category-level aggregated delivery status. Read-only field, ignored when writing. 0: not configured; 1: normal; 2: abnormal; 4: closed.</p>
+                     * @param _deliveryStatus <p>Category-level aggregated delivery status. Read-only field, ignored when writing. 0: not configured; 1: normal; 2: abnormal; 4: closed.</p>
                      * 
                      */
                     void SetDeliveryStatus(const int64_t& _deliveryStatus);
@@ -132,15 +132,15 @@ namespace TencentCloud
                     bool DeliveryStatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>All shipping rule groups under this category. The request is the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
-                     * @return RuleGroups <p>All shipping rule groups under this category. The request is the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
+                     * 获取<p>All delivery rule groups under this category. The request represents the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
+                     * @return RuleGroups <p>All delivery rule groups under this category. The request represents the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
                      * 
                      */
                     std::vector<LogAnalysisDeliveryRuleGroup> GetRuleGroups() const;
 
                     /**
-                     * 设置<p>All shipping rule groups under this category. The request is the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
-                     * @param _ruleGroups <p>All shipping rule groups under this category. The request is the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
+                     * 设置<p>All delivery rule groups under this category. The request represents the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
+                     * @param _ruleGroups <p>All delivery rule groups under this category. The request represents the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
                      * 
                      */
                     void SetRuleGroups(const std::vector<LogAnalysisDeliveryRuleGroup>& _ruleGroups);
@@ -167,19 +167,19 @@ namespace TencentCloud
                     bool m_logCategoryHasBeenSet;
 
                     /**
-                     * <p>Category-level shipping switch. 0: Disabled; 1: Enabled.</p>
+                     * <p>Category-level delivery switch. 0: off; 1: on.</p>
                      */
                     int64_t m_switch;
                     bool m_switchHasBeenSet;
 
                     /**
-                     * <p>Category-level aggregation shipping status. Read-only field, ignored when writing. 0: Not configured; 1: Normal; 2: Abnormal; 4: Disabled.</p>
+                     * <p>Category-level aggregated delivery status. Read-only field, ignored when writing. 0: not configured; 1: normal; 2: abnormal; 4: closed.</p>
                      */
                     int64_t m_deliveryStatus;
                     bool m_deliveryStatusHasBeenSet;
 
                     /**
-                     * <p>All shipping rule groups under this category. The request is the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
+                     * <p>All delivery rule groups under this category. The request represents the complete set: Rule groups that exist in the database but are not submitted this time will be deleted.</p>
                      */
                     std::vector<LogAnalysisDeliveryRuleGroup> m_ruleGroups;
                     bool m_ruleGroupsHasBeenSet;

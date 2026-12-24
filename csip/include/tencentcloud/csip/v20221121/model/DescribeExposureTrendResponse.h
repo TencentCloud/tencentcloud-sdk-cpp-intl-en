@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Expose periodic trend count statistics.
-                     * @return ExposeTrendList Expose periodic trend count statistics.
+                     * 获取<p>Exposure period trend statistics.</p>
+                     * @return ExposeTrendList <p>Exposure period trend statistics.</p>
                      * 
                      */
                     std::vector<ExposeTrendItem> GetExposeTrendList() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool ExposeTrendListHasBeenSet() const;
 
                     /**
-                     * 获取Statistics of newly-added exposure cycles
-                     * @return ExposeIncrement Statistics of newly-added exposure cycles
+                     * 获取<p>Statistics on new exposures during the exposure period.</p>
+                     * @return ExposeIncrement <p>Statistics on new exposures during the exposure period.</p>
                      * 
                      */
                     uint64_t GetExposeIncrement() const;
@@ -73,8 +73,8 @@ namespace TencentCloud
                     bool ExposeIncrementHasBeenSet() const;
 
                     /**
-                     * 获取Number of fully open instances in the last 24 hours.
-                     * @return OpenCount Number of fully open instances in the last 24 hours.
+                     * 获取<p>Number of fully open exposures in the last 24 hours.</p>
+                     * @return OpenCount <p>Number of fully open exposures in the last 24 hours.</p>
                      * 
                      */
                     uint64_t GetOpenCount() const;
@@ -87,8 +87,8 @@ namespace TencentCloud
                     bool OpenCountHasBeenSet() const;
 
                     /**
-                     * 获取Number of restricted accesses in the last 24 hours
-                     * @return AclCount Number of restricted accesses in the last 24 hours
+                     * 获取<p>Number of restricted accesses in the last 24 hours.</p>
+                     * @return AclCount <p>Number of restricted accesses in the last 24 hours.</p>
                      * 
                      */
                     uint64_t GetAclCount() const;
@@ -101,8 +101,8 @@ namespace TencentCloud
                     bool AclCountHasBeenSet() const;
 
                     /**
-                     * 获取Number of failures to access in the last 1 day (24h)
-                     * @return CloseCount Number of failures to access in the last 1 day (24h)
+                     * 获取<p>Number of inaccessible exposures in the last 24 hours.</p>
+                     * @return CloseCount <p>Number of inaccessible exposures in the last 24 hours.</p>
                      * 
                      */
                     uint64_t GetCloseCount() const;
@@ -114,37 +114,77 @@ namespace TencentCloud
                      */
                     bool CloseCountHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Total number of internet boundaries.</p>
+                     * @return ExposeTotalCount <p>Total number of internet boundaries.</p>
+                     * 
+                     */
+                    uint64_t GetExposeTotalCount() const;
+
+                    /**
+                     * 判断参数 ExposeTotalCount 是否已赋值
+                     * @return ExposeTotalCount 是否已赋值
+                     * 
+                     */
+                    bool ExposeTotalCountHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Number of pending boundaries.</p>
+                     * @return ToGovernRiskCount <p>Number of pending boundaries.</p>
+                     * 
+                     */
+                    uint64_t GetToGovernRiskCount() const;
+
+                    /**
+                     * 判断参数 ToGovernRiskCount 是否已赋值
+                     * @return ToGovernRiskCount 是否已赋值
+                     * 
+                     */
+                    bool ToGovernRiskCountHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Expose periodic trend count statistics.
+                     * <p>Exposure period trend statistics.</p>
                      */
                     std::vector<ExposeTrendItem> m_exposeTrendList;
                     bool m_exposeTrendListHasBeenSet;
 
                     /**
-                     * Statistics of newly-added exposure cycles
+                     * <p>Statistics on new exposures during the exposure period.</p>
                      */
                     uint64_t m_exposeIncrement;
                     bool m_exposeIncrementHasBeenSet;
 
                     /**
-                     * Number of fully open instances in the last 24 hours.
+                     * <p>Number of fully open exposures in the last 24 hours.</p>
                      */
                     uint64_t m_openCount;
                     bool m_openCountHasBeenSet;
 
                     /**
-                     * Number of restricted accesses in the last 24 hours
+                     * <p>Number of restricted accesses in the last 24 hours.</p>
                      */
                     uint64_t m_aclCount;
                     bool m_aclCountHasBeenSet;
 
                     /**
-                     * Number of failures to access in the last 1 day (24h)
+                     * <p>Number of inaccessible exposures in the last 24 hours.</p>
                      */
                     uint64_t m_closeCount;
                     bool m_closeCountHasBeenSet;
+
+                    /**
+                     * <p>Total number of internet boundaries.</p>
+                     */
+                    uint64_t m_exposeTotalCount;
+                    bool m_exposeTotalCountHasBeenSet;
+
+                    /**
+                     * <p>Number of pending boundaries.</p>
+                     */
+                    uint64_t m_toGovernRiskCount;
+                    bool m_toGovernRiskCountHasBeenSet;
 
                 };
             }

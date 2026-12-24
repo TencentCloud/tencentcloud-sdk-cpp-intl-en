@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Task execution log
+                * Execution task record.
                 */
                 class AiScheduleTaskInfo : public AbstractModel
                 {
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool TaskIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>ID of the AI scheduled task it belongs to.</p>
-                     * @return ScheduleId <p>ID of the AI scheduled task it belongs to.</p>
+                     * 获取<p>ID of the associated AI scheduled task.</p>
+                     * @return ScheduleId <p>ID of the associated AI scheduled task.</p>
                      * 
                      */
                     std::string GetScheduleId() const;
 
                     /**
-                     * 设置<p>ID of the AI scheduled task it belongs to.</p>
-                     * @param _scheduleId <p>ID of the AI scheduled task it belongs to.</p>
+                     * 设置<p>ID of the associated AI scheduled task.</p>
+                     * @param _scheduleId <p>ID of the associated AI scheduled task.</p>
                      * 
                      */
                     void SetScheduleId(const std::string& _scheduleId);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ScheduleIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>ID of the trigger that triggers the task.</p>
-                     * @return TriggerId <p>ID of the trigger that triggers the task.</p>
+                     * 获取<p>ID of the trigger that triggered this task.</p>
+                     * @return TriggerId <p>ID of the trigger that triggered this task.</p>
                      * 
                      */
                     std::string GetTriggerId() const;
 
                     /**
-                     * 设置<p>ID of the trigger that triggers the task.</p>
-                     * @param _triggerId <p>ID of the trigger that triggers the task.</p>
+                     * 设置<p>ID of the trigger that triggered this task.</p>
+                     * @param _triggerId <p>ID of the trigger that triggered this task.</p>
                      * 
                      */
                     void SetTriggerId(const std::string& _triggerId);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool TriggerIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Unique conversation ID of the Agent call.</p>
-                     * @return SessionId <p>Unique conversation ID of the Agent call.</p>
+                     * 获取<p>Unique session ID for the Agent call.</p>
+                     * @return SessionId <p>Unique session ID for the Agent call.</p>
                      * 
                      */
                     std::string GetSessionId() const;
 
                     /**
-                     * 设置<p>Unique conversation ID of the Agent call.</p>
-                     * @param _sessionId <p>Unique conversation ID of the Agent call.</p>
+                     * 设置<p>Unique session ID for the Agent call.</p>
+                     * @param _sessionId <p>Unique session ID for the Agent call.</p>
                      * 
                      */
                     void SetSessionId(const std::string& _sessionId);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>Agent output result or error detail.</p>
-                     * @return Result <p>Agent output result or error detail.</p>
+                     * 获取<p>Agent output or error details.</p>
+                     * @return Result <p>Agent output or error details.</p>
                      * 
                      */
                     std::string GetResult() const;
 
                     /**
-                     * 设置<p>Agent output result or error detail.</p>
-                     * @param _result <p>Agent output result or error detail.</p>
+                     * 设置<p>Agent output or error details.</p>
+                     * @param _result <p>Agent output or error details.</p>
                      * 
                      */
                     void SetResult(const std::string& _result);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool ResultHasBeenSet() const;
 
                     /**
-                     * 获取<p>Planned trigger time, Unix millisecond timestamp.</p>
-                     * @return ScheduledTime <p>Planned trigger time, Unix millisecond timestamp.</p>
+                     * 获取<p>Scheduled trigger time, Unix timestamp in milliseconds.</p>
+                     * @return ScheduledTime <p>Scheduled trigger time, Unix timestamp in milliseconds.</p>
                      * 
                      */
                     int64_t GetScheduledTime() const;
 
                     /**
-                     * 设置<p>Planned trigger time, Unix millisecond timestamp.</p>
-                     * @param _scheduledTime <p>Planned trigger time, Unix millisecond timestamp.</p>
+                     * 设置<p>Scheduled trigger time, Unix timestamp in milliseconds.</p>
+                     * @param _scheduledTime <p>Scheduled trigger time, Unix timestamp in milliseconds.</p>
                      * 
                      */
                     void SetScheduledTime(const int64_t& _scheduledTime);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool ScheduledTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Actual start execution time, Unix millisecond timestamp.</p>
-                     * @return StartTime <p>Actual start execution time, Unix millisecond timestamp.</p>
+                     * 获取<p>Actual start time, Unix timestamp in milliseconds.</p>
+                     * @return StartTime <p>Actual start time, Unix timestamp in milliseconds.</p>
                      * 
                      */
                     int64_t GetStartTime() const;
 
                     /**
-                     * 设置<p>Actual start execution time, Unix millisecond timestamp.</p>
-                     * @param _startTime <p>Actual start execution time, Unix millisecond timestamp.</p>
+                     * 设置<p>Actual start time, Unix timestamp in milliseconds.</p>
+                     * @param _startTime <p>Actual start time, Unix timestamp in milliseconds.</p>
                      * 
                      */
                     void SetStartTime(const int64_t& _startTime);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool StartTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Execution completion time, Unix millisecond timestamp.</p>
-                     * @return EndTime <p>Execution completion time, Unix millisecond timestamp.</p>
+                     * 获取<p>Completion time, Unix timestamp in milliseconds.</p>
+                     * @return EndTime <p>Completion time, Unix timestamp in milliseconds.</p>
                      * 
                      */
                     int64_t GetEndTime() const;
 
                     /**
-                     * 设置<p>Execution completion time, Unix millisecond timestamp.</p>
-                     * @param _endTime <p>Execution completion time, Unix millisecond timestamp.</p>
+                     * 设置<p>Completion time, Unix timestamp in milliseconds.</p>
+                     * @param _endTime <p>Completion time, Unix timestamp in milliseconds.</p>
                      * 
                      */
                     void SetEndTime(const int64_t& _endTime);
@@ -236,15 +236,15 @@ namespace TencentCloud
                     bool EndTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Creation time, Unix millisecond timestamp.</p>
-                     * @return CreateTime <p>Creation time, Unix millisecond timestamp.</p>
+                     * 获取<p>Creation time, Unix timestamp in milliseconds.</p>
+                     * @return CreateTime <p>Creation time, Unix timestamp in milliseconds.</p>
                      * 
                      */
                     int64_t GetCreateTime() const;
 
                     /**
-                     * 设置<p>Creation time, Unix millisecond timestamp.</p>
-                     * @param _createTime <p>Creation time, Unix millisecond timestamp.</p>
+                     * 设置<p>Creation time, Unix timestamp in milliseconds.</p>
+                     * @param _createTime <p>Creation time, Unix timestamp in milliseconds.</p>
                      * 
                      */
                     void SetCreateTime(const int64_t& _createTime);
@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Update time, Unix millisecond timestamp.</p>
-                     * @return UpdateTime <p>Update time, Unix millisecond timestamp.</p>
+                     * 获取<p>Update time, Unix timestamp in milliseconds.</p>
+                     * @return UpdateTime <p>Update time, Unix timestamp in milliseconds.</p>
                      * 
                      */
                     int64_t GetUpdateTime() const;
 
                     /**
-                     * 设置<p>Update time, Unix millisecond timestamp.</p>
-                     * @param _updateTime <p>Update time, Unix millisecond timestamp.</p>
+                     * 设置<p>Update time, Unix timestamp in milliseconds.</p>
+                     * @param _updateTime <p>Update time, Unix timestamp in milliseconds.</p>
                      * 
                      */
                     void SetUpdateTime(const int64_t& _updateTime);
@@ -319,6 +319,27 @@ namespace TencentCloud
                      */
                     bool PromptsHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Task type</p><p>Enum values:</p><ul><li>HUNT: Hunting analysis scheduled task</li><li>SELFDEF: Custom scheduled task</li></ul>
+                     * @return ScheduleType <p>Task type</p><p>Enum values:</p><ul><li>HUNT: Hunting analysis scheduled task</li><li>SELFDEF: Custom scheduled task</li></ul>
+                     * 
+                     */
+                    std::string GetScheduleType() const;
+
+                    /**
+                     * 设置<p>Task type</p><p>Enum values:</p><ul><li>HUNT: Hunting analysis scheduled task</li><li>SELFDEF: Custom scheduled task</li></ul>
+                     * @param _scheduleType <p>Task type</p><p>Enum values:</p><ul><li>HUNT: Hunting analysis scheduled task</li><li>SELFDEF: Custom scheduled task</li></ul>
+                     * 
+                     */
+                    void SetScheduleType(const std::string& _scheduleType);
+
+                    /**
+                     * 判断参数 ScheduleType 是否已赋值
+                     * @return ScheduleType 是否已赋值
+                     * 
+                     */
+                    bool ScheduleTypeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -328,19 +349,19 @@ namespace TencentCloud
                     bool m_taskIdHasBeenSet;
 
                     /**
-                     * <p>ID of the AI scheduled task it belongs to.</p>
+                     * <p>ID of the associated AI scheduled task.</p>
                      */
                     std::string m_scheduleId;
                     bool m_scheduleIdHasBeenSet;
 
                     /**
-                     * <p>ID of the trigger that triggers the task.</p>
+                     * <p>ID of the trigger that triggered this task.</p>
                      */
                     std::string m_triggerId;
                     bool m_triggerIdHasBeenSet;
 
                     /**
-                     * <p>Unique conversation ID of the Agent call.</p>
+                     * <p>Unique session ID for the Agent call.</p>
                      */
                     std::string m_sessionId;
                     bool m_sessionIdHasBeenSet;
@@ -352,37 +373,37 @@ namespace TencentCloud
                     bool m_statusHasBeenSet;
 
                     /**
-                     * <p>Agent output result or error detail.</p>
+                     * <p>Agent output or error details.</p>
                      */
                     std::string m_result;
                     bool m_resultHasBeenSet;
 
                     /**
-                     * <p>Planned trigger time, Unix millisecond timestamp.</p>
+                     * <p>Scheduled trigger time, Unix timestamp in milliseconds.</p>
                      */
                     int64_t m_scheduledTime;
                     bool m_scheduledTimeHasBeenSet;
 
                     /**
-                     * <p>Actual start execution time, Unix millisecond timestamp.</p>
+                     * <p>Actual start time, Unix timestamp in milliseconds.</p>
                      */
                     int64_t m_startTime;
                     bool m_startTimeHasBeenSet;
 
                     /**
-                     * <p>Execution completion time, Unix millisecond timestamp.</p>
+                     * <p>Completion time, Unix timestamp in milliseconds.</p>
                      */
                     int64_t m_endTime;
                     bool m_endTimeHasBeenSet;
 
                     /**
-                     * <p>Creation time, Unix millisecond timestamp.</p>
+                     * <p>Creation time, Unix timestamp in milliseconds.</p>
                      */
                     int64_t m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * <p>Update time, Unix millisecond timestamp.</p>
+                     * <p>Update time, Unix timestamp in milliseconds.</p>
                      */
                     int64_t m_updateTime;
                     bool m_updateTimeHasBeenSet;
@@ -398,6 +419,12 @@ namespace TencentCloud
                      */
                     std::string m_prompts;
                     bool m_promptsHasBeenSet;
+
+                    /**
+                     * <p>Task type</p><p>Enum values:</p><ul><li>HUNT: Hunting analysis scheduled task</li><li>SELFDEF: Custom scheduled task</li></ul>
+                     */
+                    std::string m_scheduleType;
+                    bool m_scheduleTypeHasBeenSet;
 
                 };
             }

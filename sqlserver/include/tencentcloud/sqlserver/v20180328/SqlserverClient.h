@@ -277,6 +277,8 @@
 #include <tencentcloud/sqlserver/v20180328/model/ModifyReadOnlyGroupDetailsResponse.h>
 #include <tencentcloud/sqlserver/v20180328/model/OpenInterCommunicationRequest.h>
 #include <tencentcloud/sqlserver/v20180328/model/OpenInterCommunicationResponse.h>
+#include <tencentcloud/sqlserver/v20180328/model/PauseDBInstanceRequest.h>
+#include <tencentcloud/sqlserver/v20180328/model/PauseDBInstanceResponse.h>
 #include <tencentcloud/sqlserver/v20180328/model/QueryMigrationCheckProcessRequest.h>
 #include <tencentcloud/sqlserver/v20180328/model/QueryMigrationCheckProcessResponse.h>
 #include <tencentcloud/sqlserver/v20180328/model/RecycleDBInstanceRequest.h>
@@ -301,6 +303,8 @@
 #include <tencentcloud/sqlserver/v20180328/model/RunMigrationResponse.h>
 #include <tencentcloud/sqlserver/v20180328/model/StartBackupMigrationRequest.h>
 #include <tencentcloud/sqlserver/v20180328/model/StartBackupMigrationResponse.h>
+#include <tencentcloud/sqlserver/v20180328/model/StartDBInstanceRequest.h>
+#include <tencentcloud/sqlserver/v20180328/model/StartDBInstanceResponse.h>
 #include <tencentcloud/sqlserver/v20180328/model/StartIncrementalMigrationRequest.h>
 #include <tencentcloud/sqlserver/v20180328/model/StartIncrementalMigrationResponse.h>
 #include <tencentcloud/sqlserver/v20180328/model/StartInstanceXEventRequest.h>
@@ -710,6 +714,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::OpenInterCommunicationResponse> OpenInterCommunicationOutcome;
                 typedef std::future<OpenInterCommunicationOutcome> OpenInterCommunicationOutcomeCallable;
                 typedef std::function<void(const SqlserverClient*, const Model::OpenInterCommunicationRequest&, OpenInterCommunicationOutcome, const std::shared_ptr<const AsyncCallerContext>&)> OpenInterCommunicationAsyncHandler;
+                typedef Outcome<Core::Error, Model::PauseDBInstanceResponse> PauseDBInstanceOutcome;
+                typedef std::future<PauseDBInstanceOutcome> PauseDBInstanceOutcomeCallable;
+                typedef std::function<void(const SqlserverClient*, const Model::PauseDBInstanceRequest&, PauseDBInstanceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> PauseDBInstanceAsyncHandler;
                 typedef Outcome<Core::Error, Model::QueryMigrationCheckProcessResponse> QueryMigrationCheckProcessOutcome;
                 typedef std::future<QueryMigrationCheckProcessOutcome> QueryMigrationCheckProcessOutcomeCallable;
                 typedef std::function<void(const SqlserverClient*, const Model::QueryMigrationCheckProcessRequest&, QueryMigrationCheckProcessOutcome, const std::shared_ptr<const AsyncCallerContext>&)> QueryMigrationCheckProcessAsyncHandler;
@@ -746,6 +753,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::StartBackupMigrationResponse> StartBackupMigrationOutcome;
                 typedef std::future<StartBackupMigrationOutcome> StartBackupMigrationOutcomeCallable;
                 typedef std::function<void(const SqlserverClient*, const Model::StartBackupMigrationRequest&, StartBackupMigrationOutcome, const std::shared_ptr<const AsyncCallerContext>&)> StartBackupMigrationAsyncHandler;
+                typedef Outcome<Core::Error, Model::StartDBInstanceResponse> StartDBInstanceOutcome;
+                typedef std::future<StartDBInstanceOutcome> StartDBInstanceOutcomeCallable;
+                typedef std::function<void(const SqlserverClient*, const Model::StartDBInstanceRequest&, StartDBInstanceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> StartDBInstanceAsyncHandler;
                 typedef Outcome<Core::Error, Model::StartIncrementalMigrationResponse> StartIncrementalMigrationOutcome;
                 typedef std::future<StartIncrementalMigrationOutcome> StartIncrementalMigrationOutcomeCallable;
                 typedef std::function<void(const SqlserverClient*, const Model::StartIncrementalMigrationRequest&, StartIncrementalMigrationOutcome, const std::shared_ptr<const AsyncCallerContext>&)> StartIncrementalMigrationAsyncHandler;
@@ -1917,6 +1927,15 @@ Before you modify a parameter, you can use the `DescribeInstanceParams` API to q
                 OpenInterCommunicationOutcomeCallable OpenInterCommunicationCallable(const Model::OpenInterCommunicationRequest& request);
 
                 /**
+                 *This API is used to pause instances (single/batch combined, pause billing + disconnect traffic + shut down CVM + HA exclusion).
+                 * @param req PauseDBInstanceRequest
+                 * @return PauseDBInstanceOutcome
+                 */
+                PauseDBInstanceOutcome PauseDBInstance(const Model::PauseDBInstanceRequest &request);
+                void PauseDBInstanceAsync(const Model::PauseDBInstanceRequest& request, const PauseDBInstanceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                PauseDBInstanceOutcomeCallable PauseDBInstanceCallable(const Model::PauseDBInstanceRequest& request);
+
+                /**
                  *This API is used to query the progress of the migration verification task, inquiry of migration check task progress, applicable to the migration method where the migration source type is TencentDB for SQL Server.
                  * @param req QueryMigrationCheckProcessRequest
                  * @return QueryMigrationCheckProcessOutcome
@@ -2023,6 +2042,15 @@ Before you modify a parameter, you can use the `DescribeInstanceParams` API to q
                 StartBackupMigrationOutcome StartBackupMigration(const Model::StartBackupMigrationRequest &request);
                 void StartBackupMigrationAsync(const Model::StartBackupMigrationRequest& request, const StartBackupMigrationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 StartBackupMigrationOutcomeCallable StartBackupMigrationCallable(const Model::StartBackupMigrationRequest& request);
+
+                /**
+                 *This API is used to start an instance (single instance, resume billing + resume traffic + power on CVM + resume HA probing).
+                 * @param req StartDBInstanceRequest
+                 * @return StartDBInstanceOutcome
+                 */
+                StartDBInstanceOutcome StartDBInstance(const Model::StartDBInstanceRequest &request);
+                void StartDBInstanceAsync(const Model::StartDBInstanceRequest& request, const StartDBInstanceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                StartDBInstanceOutcomeCallable StartDBInstanceCallable(const Model::StartDBInstanceRequest& request);
 
                 /**
                  *This API is used to start an incremental backup import task.

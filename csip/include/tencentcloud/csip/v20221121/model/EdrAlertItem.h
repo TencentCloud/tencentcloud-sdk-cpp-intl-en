@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Alarm table id</p>
-                     * @return Id <p>Alarm table id</p>
+                     * 获取<p>Alarm table id.</p>
+                     * @return Id <p>Alarm table id.</p>
                      * 
                      */
                     int64_t GetId() const;
 
                     /**
-                     * 设置<p>Alarm table id</p>
-                     * @param _id <p>Alarm table id</p>
+                     * 设置<p>Alarm table id.</p>
+                     * @param _id <p>Alarm table id.</p>
                      * 
                      */
                     void SetId(const int64_t& _id);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool AppIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Alarm ID</p>
-                     * @return AlertId <p>Alarm ID</p>
+                     * 获取<p>Alarm ID.</p>
+                     * @return AlertId <p>Alarm ID.</p>
                      * 
                      */
                     std::string GetAlertId() const;
 
                     /**
-                     * 设置<p>Alarm ID</p>
-                     * @param _alertId <p>Alarm ID</p>
+                     * 设置<p>Alarm ID.</p>
+                     * @param _alertId <p>Alarm ID.</p>
                      * 
                      */
                     void SetAlertId(const std::string& _alertId);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool AlertIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Major category of alarm</p>
-                     * @return AlertCategory <p>Major category of alarm</p>
+                     * 获取<p>Alarm category.</p>
+                     * @return AlertCategory <p>Alarm category.</p>
                      * 
                      */
                     std::string GetAlertCategory() const;
 
                     /**
-                     * 设置<p>Major category of alarm</p>
-                     * @param _alertCategory <p>Major category of alarm</p>
+                     * 设置<p>Alarm category.</p>
+                     * @param _alertCategory <p>Alarm category.</p>
                      * 
                      */
                     void SetAlertCategory(const std::string& _alertCategory);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool AlertCategoryHasBeenSet() const;
 
                     /**
-                     * 获取<p>Alarm subcategory</p>
-                     * @return AlertSubType <p>Alarm subcategory</p>
+                     * 获取<p>Alarm subcategory.</p>
+                     * @return AlertSubType <p>Alarm subcategory.</p>
                      * 
                      */
                     std::string GetAlertSubType() const;
 
                     /**
-                     * 设置<p>Alarm subcategory</p>
-                     * @param _alertSubType <p>Alarm subcategory</p>
+                     * 设置<p>Alarm subcategory.</p>
+                     * @param _alertSubType <p>Alarm subcategory.</p>
                      * 
                      */
                     void SetAlertSubType(const std::string& _alertSubType);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool RuleIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Policy type</p>
-                     * @return RuleType <p>Policy type</p>
+                     * 获取<p>Policy type.</p>
+                     * @return RuleType <p>Policy type.</p>
                      * 
                      */
                     int64_t GetRuleType() const;
 
                     /**
-                     * 设置<p>Policy type</p>
-                     * @param _ruleType <p>Policy type</p>
+                     * 设置<p>Policy type.</p>
+                     * @param _ruleType <p>Policy type.</p>
                      * 
                      */
                     void SetRuleType(const int64_t& _ruleType);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool LevelHasBeenSet() const;
 
                     /**
-                     * 获取<p>Alarm status</p>
-                     * @return Status <p>Alarm status</p>
+                     * 获取<p>Alarm status.</p>
+                     * @return Status <p>Alarm status.</p>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置<p>Alarm status</p>
-                     * @param _status <p>Alarm status</p>
+                     * 设置<p>Alarm status.</p>
+                     * @param _status <p>Alarm status.</p>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -236,15 +236,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>Attack phase</p>
-                     * @return AttackStage <p>Attack phase</p>
+                     * 获取<p>Attack phase.</p>
+                     * @return AttackStage <p>Attack phase.</p>
                      * 
                      */
                     std::string GetAttackStage() const;
 
                     /**
-                     * 设置<p>Attack phase</p>
-                     * @param _attackStage <p>Attack phase</p>
+                     * 设置<p>Attack phase.</p>
+                     * @param _attackStage <p>Attack phase.</p>
                      * 
                      */
                     void SetAttackStage(const std::string& _attackStage);
@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool AttackStageHasBeenSet() const;
 
                     /**
-                     * 获取<p>Detection mode</p>
-                     * @return DetectMode <p>Detection mode</p>
+                     * 获取<p>Detection mode.</p>
+                     * @return DetectMode <p>Detection mode.</p>
                      * 
                      */
                     std::string GetDetectMode() const;
 
                     /**
-                     * 设置<p>Detection mode</p>
-                     * @param _detectMode <p>Detection mode</p>
+                     * 设置<p>Detection mode.</p>
+                     * @param _detectMode <p>Detection mode.</p>
                      * 
                      */
                     void SetDetectMode(const std::string& _detectMode);
@@ -320,15 +320,15 @@ namespace TencentCloud
                     bool QuuidHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether to pay</p>
-                     * @return IsProVersion <p>Whether to pay</p>
+                     * 获取<p>Whether it is paid.</p>
+                     * @return IsProVersion <p>Whether it is paid.</p>
                      * 
                      */
                     int64_t GetIsProVersion() const;
 
                     /**
-                     * 设置<p>Whether to pay</p>
-                     * @param _isProVersion <p>Whether to pay</p>
+                     * 设置<p>Whether it is paid.</p>
+                     * @param _isProVersion <p>Whether it is paid.</p>
                      * 
                      */
                     void SetIsProVersion(const int64_t& _isProVersion);
@@ -341,15 +341,15 @@ namespace TencentCloud
                     bool IsProVersionHasBeenSet() const;
 
                     /**
-                     * 获取<p>Alarm source</p>
-                     * @return AlertSource <p>Alarm source</p>
+                     * 获取<p>Alarm source.</p>
+                     * @return AlertSource <p>Alarm source.</p>
                      * 
                      */
                     std::string GetAlertSource() const;
 
                     /**
-                     * 设置<p>Alarm source</p>
-                     * @param _alertSource <p>Alarm source</p>
+                     * 设置<p>Alarm source.</p>
+                     * @param _alertSource <p>Alarm source.</p>
                      * 
                      */
                     void SetAlertSource(const std::string& _alertSource);
@@ -362,15 +362,15 @@ namespace TencentCloud
                     bool AlertSourceHasBeenSet() const;
 
                     /**
-                     * 获取<p>Machine type (specific to the list API; not limited to container alerts, and the same is returned for host alerts). Enriched from machines.machine_type by Quuid. The original enumeration value is passed through as-is without i18n translation, and the frontend performs row mapping for display. Parameter values include CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it is downgraded to an empty string "" (consistent with the downgrade action for asset enrichment fields such as InstanceName / PublicIp / PrivateIp). This field will not be returned by the alert details API (DescribeEdrAlertInfo)</p>
-                     * @return MachineType <p>Machine type (specific to the list API; not limited to container alerts, and the same is returned for host alerts). Enriched from machines.machine_type by Quuid. The original enumeration value is passed through as-is without i18n translation, and the frontend performs row mapping for display. Parameter values include CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it is downgraded to an empty string "" (consistent with the downgrade action for asset enrichment fields such as InstanceName / PublicIp / PrivateIp). This field will not be returned by the alert details API (DescribeEdrAlertInfo)</p>
+                     * 获取<p>Machine type (specific to the list API; not limited to container alarms, but also returned for host alarms). Enriched from machines.machine_type by Quuid. The original enum values are passed through as-is without i18n translation, and the frontend maps and displays them. Example values: CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it degrades to an empty string "" (consistent with the degradation behavior of asset enrichment fields such as InstanceName / PublicIp / PrivateIp). The alarm details API (DescribeEdrAlertInfo) does not return this field.</p>
+                     * @return MachineType <p>Machine type (specific to the list API; not limited to container alarms, but also returned for host alarms). Enriched from machines.machine_type by Quuid. The original enum values are passed through as-is without i18n translation, and the frontend maps and displays them. Example values: CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it degrades to an empty string "" (consistent with the degradation behavior of asset enrichment fields such as InstanceName / PublicIp / PrivateIp). The alarm details API (DescribeEdrAlertInfo) does not return this field.</p>
                      * 
                      */
                     std::string GetMachineType() const;
 
                     /**
-                     * 设置<p>Machine type (specific to the list API; not limited to container alerts, and the same is returned for host alerts). Enriched from machines.machine_type by Quuid. The original enumeration value is passed through as-is without i18n translation, and the frontend performs row mapping for display. Parameter values include CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it is downgraded to an empty string "" (consistent with the downgrade action for asset enrichment fields such as InstanceName / PublicIp / PrivateIp). This field will not be returned by the alert details API (DescribeEdrAlertInfo)</p>
-                     * @param _machineType <p>Machine type (specific to the list API; not limited to container alerts, and the same is returned for host alerts). Enriched from machines.machine_type by Quuid. The original enumeration value is passed through as-is without i18n translation, and the frontend performs row mapping for display. Parameter values include CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it is downgraded to an empty string "" (consistent with the downgrade action for asset enrichment fields such as InstanceName / PublicIp / PrivateIp). This field will not be returned by the alert details API (DescribeEdrAlertInfo)</p>
+                     * 设置<p>Machine type (specific to the list API; not limited to container alarms, but also returned for host alarms). Enriched from machines.machine_type by Quuid. The original enum values are passed through as-is without i18n translation, and the frontend maps and displays them. Example values: CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it degrades to an empty string "" (consistent with the degradation behavior of asset enrichment fields such as InstanceName / PublicIp / PrivateIp). The alarm details API (DescribeEdrAlertInfo) does not return this field.</p>
+                     * @param _machineType <p>Machine type (specific to the list API; not limited to container alarms, but also returned for host alarms). Enriched from machines.machine_type by Quuid. The original enum values are passed through as-is without i18n translation, and the frontend maps and displays them. Example values: CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it degrades to an empty string "" (consistent with the degradation behavior of asset enrichment fields such as InstanceName / PublicIp / PrivateIp). The alarm details API (DescribeEdrAlertInfo) does not return this field.</p>
                      * 
                      */
                     void SetMachineType(const std::string& _machineType);
@@ -467,15 +467,15 @@ namespace TencentCloud
                     bool EventCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>Initial discovery time</p>
-                     * @return FirstDetectTime <p>Initial discovery time</p>
+                     * 获取<p>Initial discovery time.</p>
+                     * @return FirstDetectTime <p>Initial discovery time.</p>
                      * 
                      */
                     std::string GetFirstDetectTime() const;
 
                     /**
-                     * 设置<p>Initial discovery time</p>
-                     * @param _firstDetectTime <p>Initial discovery time</p>
+                     * 设置<p>Initial discovery time.</p>
+                     * @param _firstDetectTime <p>Initial discovery time.</p>
                      * 
                      */
                     void SetFirstDetectTime(const std::string& _firstDetectTime);
@@ -488,15 +488,15 @@ namespace TencentCloud
                     bool FirstDetectTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Most recent discovery time</p>
-                     * @return LatestDetectTime <p>Most recent discovery time</p>
+                     * 获取<p>Latest discovery time.</p>
+                     * @return LatestDetectTime <p>Latest discovery time.</p>
                      * 
                      */
                     std::string GetLatestDetectTime() const;
 
                     /**
-                     * 设置<p>Most recent discovery time</p>
-                     * @param _latestDetectTime <p>Most recent discovery time</p>
+                     * 设置<p>Latest discovery time.</p>
+                     * @param _latestDetectTime <p>Latest discovery time.</p>
                      * 
                      */
                     void SetLatestDetectTime(const std::string& _latestDetectTime);
@@ -530,15 +530,15 @@ namespace TencentCloud
                     bool RuleNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Policy type</p>
-                     * @return ContentType <p>Policy type</p>
+                     * 获取<p>Policy type.</p>
+                     * @return ContentType <p>Policy type.</p>
                      * 
                      */
                     std::string GetContentType() const;
 
                     /**
-                     * 设置<p>Policy type</p>
-                     * @param _contentType <p>Policy type</p>
+                     * 设置<p>Policy type.</p>
+                     * @param _contentType <p>Policy type.</p>
                      * 
                      */
                     void SetContentType(const std::string& _contentType);
@@ -551,15 +551,15 @@ namespace TencentCloud
                     bool ContentTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Instance name</p>
-                     * @return InstanceName <p>Instance name</p>
+                     * 获取<p>Instance name.</p>
+                     * @return InstanceName <p>Instance name.</p>
                      * 
                      */
                     std::string GetInstanceName() const;
 
                     /**
-                     * 设置<p>Instance name</p>
-                     * @param _instanceName <p>Instance name</p>
+                     * 设置<p>Instance name.</p>
+                     * @param _instanceName <p>Instance name.</p>
                      * 
                      */
                     void SetInstanceName(const std::string& _instanceName);
@@ -572,15 +572,15 @@ namespace TencentCloud
                     bool InstanceNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Public IP</p>
-                     * @return PublicIp <p>Public IP</p>
+                     * 获取<p>Public IP address.</p>
+                     * @return PublicIp <p>Public IP address.</p>
                      * 
                      */
                     std::string GetPublicIp() const;
 
                     /**
-                     * 设置<p>Public IP</p>
-                     * @param _publicIp <p>Public IP</p>
+                     * 设置<p>Public IP address.</p>
+                     * @param _publicIp <p>Public IP address.</p>
                      * 
                      */
                     void SetPublicIp(const std::string& _publicIp);
@@ -614,15 +614,15 @@ namespace TencentCloud
                     bool PrivateIpHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether application protection is enabled for this machine</p>
-                     * @return RaspOpen <p>Whether application protection is enabled for this machine</p>
+                     * 获取<p>Indicates whether application protection is enabled for this machine.</p>
+                     * @return RaspOpen <p>Indicates whether application protection is enabled for this machine.</p>
                      * 
                      */
                     bool GetRaspOpen() const;
 
                     /**
-                     * 设置<p>Whether application protection is enabled for this machine</p>
-                     * @param _raspOpen <p>Whether application protection is enabled for this machine</p>
+                     * 设置<p>Indicates whether application protection is enabled for this machine.</p>
+                     * @param _raspOpen <p>Indicates whether application protection is enabled for this machine.</p>
                      * 
                      */
                     void SetRaspOpen(const bool& _raspOpen);
@@ -656,15 +656,15 @@ namespace TencentCloud
                     bool ContainerNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Container image name</p>
-                     * @return ImageName <p>Container image name</p>
+                     * 获取<p>Container image name.</p>
+                     * @return ImageName <p>Container image name.</p>
                      * 
                      */
                     std::string GetImageName() const;
 
                     /**
-                     * 设置<p>Container image name</p>
-                     * @param _imageName <p>Container image name</p>
+                     * 设置<p>Container image name.</p>
+                     * @param _imageName <p>Container image name.</p>
                      * 
                      */
                     void SetImageName(const std::string& _imageName);
@@ -700,7 +700,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Alarm table id</p>
+                     * <p>Alarm table id.</p>
                      */
                     int64_t m_id;
                     bool m_idHasBeenSet;
@@ -712,19 +712,19 @@ namespace TencentCloud
                     bool m_appIdHasBeenSet;
 
                     /**
-                     * <p>Alarm ID</p>
+                     * <p>Alarm ID.</p>
                      */
                     std::string m_alertId;
                     bool m_alertIdHasBeenSet;
 
                     /**
-                     * <p>Major category of alarm</p>
+                     * <p>Alarm category.</p>
                      */
                     std::string m_alertCategory;
                     bool m_alertCategoryHasBeenSet;
 
                     /**
-                     * <p>Alarm subcategory</p>
+                     * <p>Alarm subcategory.</p>
                      */
                     std::string m_alertSubType;
                     bool m_alertSubTypeHasBeenSet;
@@ -736,7 +736,7 @@ namespace TencentCloud
                     bool m_ruleIdHasBeenSet;
 
                     /**
-                     * <p>Policy type</p>
+                     * <p>Policy type.</p>
                      */
                     int64_t m_ruleType;
                     bool m_ruleTypeHasBeenSet;
@@ -748,19 +748,19 @@ namespace TencentCloud
                     bool m_levelHasBeenSet;
 
                     /**
-                     * <p>Alarm status</p>
+                     * <p>Alarm status.</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * <p>Attack phase</p>
+                     * <p>Attack phase.</p>
                      */
                     std::string m_attackStage;
                     bool m_attackStageHasBeenSet;
 
                     /**
-                     * <p>Detection mode</p>
+                     * <p>Detection mode.</p>
                      */
                     std::string m_detectMode;
                     bool m_detectModeHasBeenSet;
@@ -778,19 +778,19 @@ namespace TencentCloud
                     bool m_quuidHasBeenSet;
 
                     /**
-                     * <p>Whether to pay</p>
+                     * <p>Whether it is paid.</p>
                      */
                     int64_t m_isProVersion;
                     bool m_isProVersionHasBeenSet;
 
                     /**
-                     * <p>Alarm source</p>
+                     * <p>Alarm source.</p>
                      */
                     std::string m_alertSource;
                     bool m_alertSourceHasBeenSet;
 
                     /**
-                     * <p>Machine type (specific to the list API; not limited to container alerts, and the same is returned for host alerts). Enriched from machines.machine_type by Quuid. The original enumeration value is passed through as-is without i18n translation, and the frontend performs row mapping for display. Parameter values include CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it is downgraded to an empty string "" (consistent with the downgrade action for asset enrichment fields such as InstanceName / PublicIp / PrivateIp). This field will not be returned by the alert details API (DescribeEdrAlertInfo)</p>
+                     * <p>Machine type (specific to the list API; not limited to container alarms, but also returned for host alarms). Enriched from machines.machine_type by Quuid. The original enum values are passed through as-is without i18n translation, and the frontend maps and displays them. Example values: CVM / LH / Other / EKS-NATIVE. If no corresponding machine information is found, it degrades to an empty string "" (consistent with the degradation behavior of asset enrichment fields such as InstanceName / PublicIp / PrivateIp). The alarm details API (DescribeEdrAlertInfo) does not return this field.</p>
                      */
                     std::string m_machineType;
                     bool m_machineTypeHasBeenSet;
@@ -820,13 +820,13 @@ namespace TencentCloud
                     bool m_eventCountHasBeenSet;
 
                     /**
-                     * <p>Initial discovery time</p>
+                     * <p>Initial discovery time.</p>
                      */
                     std::string m_firstDetectTime;
                     bool m_firstDetectTimeHasBeenSet;
 
                     /**
-                     * <p>Most recent discovery time</p>
+                     * <p>Latest discovery time.</p>
                      */
                     std::string m_latestDetectTime;
                     bool m_latestDetectTimeHasBeenSet;
@@ -838,19 +838,19 @@ namespace TencentCloud
                     bool m_ruleNameHasBeenSet;
 
                     /**
-                     * <p>Policy type</p>
+                     * <p>Policy type.</p>
                      */
                     std::string m_contentType;
                     bool m_contentTypeHasBeenSet;
 
                     /**
-                     * <p>Instance name</p>
+                     * <p>Instance name.</p>
                      */
                     std::string m_instanceName;
                     bool m_instanceNameHasBeenSet;
 
                     /**
-                     * <p>Public IP</p>
+                     * <p>Public IP address.</p>
                      */
                     std::string m_publicIp;
                     bool m_publicIpHasBeenSet;
@@ -862,7 +862,7 @@ namespace TencentCloud
                     bool m_privateIpHasBeenSet;
 
                     /**
-                     * <p>Whether application protection is enabled for this machine</p>
+                     * <p>Indicates whether application protection is enabled for this machine.</p>
                      */
                     bool m_raspOpen;
                     bool m_raspOpenHasBeenSet;
@@ -874,7 +874,7 @@ namespace TencentCloud
                     bool m_containerNameHasBeenSet;
 
                     /**
-                     * <p>Container image name</p>
+                     * <p>Container image name.</p>
                      */
                     std::string m_imageName;
                     bool m_imageNameHasBeenSet;

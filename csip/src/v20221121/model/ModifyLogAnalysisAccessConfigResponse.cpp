@@ -24,6 +24,7 @@ using namespace TencentCloud::Csip::V20221121::Model;
 using namespace std;
 
 ModifyLogAnalysisAccessConfigResponse::ModifyLogAnalysisAccessConfigResponse() :
+    m_returnCodeHasBeenSet(false),
     m_returnMessageHasBeenSet(false)
 {
 }
@@ -62,6 +63,16 @@ CoreInternalOutcome ModifyLogAnalysisAccessConfigResponse::Deserialize(const str
     }
 
 
+    if (rsp.HasMember("ReturnCode") && !rsp["ReturnCode"].IsNull())
+    {
+        if (!rsp["ReturnCode"].IsInt64())
+        {
+            return CoreInternalOutcome(Core::Error("response `ReturnCode` IsInt64=false incorrectly").SetRequestId(requestId));
+        }
+        m_returnCode = rsp["ReturnCode"].GetInt64();
+        m_returnCodeHasBeenSet = true;
+    }
+
     if (rsp.HasMember("ReturnMessage") && !rsp["ReturnMessage"].IsNull())
     {
         if (!rsp["ReturnMessage"].IsString())
@@ -82,6 +93,14 @@ string ModifyLogAnalysisAccessConfigResponse::ToJsonString() const
     value.SetObject();
     rapidjson::Document::AllocatorType& allocator = value.GetAllocator();
 
+    if (m_returnCodeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ReturnCode";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_returnCode, allocator);
+    }
+
     if (m_returnMessageHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -101,6 +120,16 @@ string ModifyLogAnalysisAccessConfigResponse::ToJsonString() const
     return buffer.GetString();
 }
 
+
+int64_t ModifyLogAnalysisAccessConfigResponse::GetReturnCode() const
+{
+    return m_returnCode;
+}
+
+bool ModifyLogAnalysisAccessConfigResponse::ReturnCodeHasBeenSet() const
+{
+    return m_returnCodeHasBeenSet;
+}
 
 string ModifyLogAnalysisAccessConfigResponse::GetReturnMessage() const
 {

@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TaskSetHasBeenSet() const;
 
                     /**
-                     * 获取<p>Total quantity.</p>
-                     * @return TotalCount <p>Total quantity.</p>
+                     * 获取<p>Total count.</p>
+                     * @return TotalCount <p>Total count.</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -81,7 +81,7 @@ namespace TencentCloud
                     bool m_taskSetHasBeenSet;
 
                     /**
-                     * <p>Total quantity.</p>
+                     * <p>Total count.</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;

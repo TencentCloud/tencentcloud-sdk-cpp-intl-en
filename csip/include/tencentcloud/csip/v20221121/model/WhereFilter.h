@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Filter criteria
+                * Filter criteria.
                 */
                 class WhereFilter : public AbstractModel
                 {
@@ -89,26 +89,26 @@ namespace TencentCloud
                     bool ValuesHasBeenSet() const;
 
                     /**
-                     * 获取Central platform definition:
-1 equal 2 greater than 3 less than 4 greater than or equal to 5 less than or equal to 6 not equal to 9 fuzzy matching 13 exact matching 14 bitwise AND
-Enter 7 for exact match and 9 for fuzzy matching. 
+                     * 获取Defined in the middle platform:
+1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
+Enter 7 for exact match and 9 for fuzzy match. 
 
-                     * @return OperatorType Central platform definition:
-1 equal 2 greater than 3 less than 4 greater than or equal to 5 less than or equal to 6 not equal to 9 fuzzy matching 13 exact matching 14 bitwise AND
-Enter 7 for exact match and 9 for fuzzy matching. 
+                     * @return OperatorType Defined in the middle platform:
+1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
+Enter 7 for exact match and 9 for fuzzy match. 
 
                      * 
                      */
                     int64_t GetOperatorType() const;
 
                     /**
-                     * 设置Central platform definition:
-1 equal 2 greater than 3 less than 4 greater than or equal to 5 less than or equal to 6 not equal to 9 fuzzy matching 13 exact matching 14 bitwise AND
-Enter 7 for exact match and 9 for fuzzy matching. 
+                     * 设置Defined in the middle platform:
+1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
+Enter 7 for exact match and 9 for fuzzy match. 
 
-                     * @param _operatorType Central platform definition:
-1 equal 2 greater than 3 less than 4 greater than or equal to 5 less than or equal to 6 not equal to 9 fuzzy matching 13 exact matching 14 bitwise AND
-Enter 7 for exact match and 9 for fuzzy matching. 
+                     * @param _operatorType Defined in the middle platform:
+1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
+Enter 7 for exact match and 9 for fuzzy match. 
 
                      * 
                      */
@@ -136,9 +136,9 @@ Enter 7 for exact match and 9 for fuzzy matching.
                     bool m_valuesHasBeenSet;
 
                     /**
-                     * Central platform definition:
-1 equal 2 greater than 3 less than 4 greater than or equal to 5 less than or equal to 6 not equal to 9 fuzzy matching 13 exact matching 14 bitwise AND
-Enter 7 for exact match and 9 for fuzzy matching. 
+                     * Defined in the middle platform:
+1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
+Enter 7 for exact match and 9 for fuzzy match. 
 
                      */
                     int64_t m_operatorType;

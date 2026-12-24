@@ -67,7 +67,7 @@ set(sqlserver_public_header_model
   include/tencentcloud/sqlserver/v20180328/model/AccountPassword.h
   include/tencentcloud/sqlserver/v20180328/model/DeleteAccountRequest.h
   include/tencentcloud/sqlserver/v20180328/model/DescribeDBCharsetsRequest.h
-  include/tencentcloud/sqlserver/v20180328/model/StartIncrementalMigrationResponse.h
+  include/tencentcloud/sqlserver/v20180328/model/StartDBInstanceRequest.h
   include/tencentcloud/sqlserver/v20180328/model/ModifyDBInstanceNetworkResponse.h
   include/tencentcloud/sqlserver/v20180328/model/AssociateSecurityGroupsResponse.h
   include/tencentcloud/sqlserver/v20180328/model/ModifyDatabaseMdfResponse.h
@@ -89,6 +89,7 @@ set(sqlserver_public_header_model
   include/tencentcloud/sqlserver/v20180328/model/DBPrivilege.h
   include/tencentcloud/sqlserver/v20180328/model/DescribeReadOnlyGroupDetailsResponse.h
   include/tencentcloud/sqlserver/v20180328/model/ResourceTag.h
+  include/tencentcloud/sqlserver/v20180328/model/StartDBInstanceResponse.h
   include/tencentcloud/sqlserver/v20180328/model/InquiryPriceRenewDBInstanceRequest.h
   include/tencentcloud/sqlserver/v20180328/model/DeleteBackupMigrationResponse.h
   include/tencentcloud/sqlserver/v20180328/model/DescribePublishSubscribeRequest.h
@@ -216,6 +217,7 @@ set(sqlserver_public_header_model
   include/tencentcloud/sqlserver/v20180328/model/DeletePublishSubscribeRequest.h
   include/tencentcloud/sqlserver/v20180328/model/StartBackupMigrationResponse.h
   include/tencentcloud/sqlserver/v20180328/model/ModifyOpenWanIpResponse.h
+  include/tencentcloud/sqlserver/v20180328/model/DescribeBackupCommandRequest.h
   include/tencentcloud/sqlserver/v20180328/model/RunMigrationResponse.h
   include/tencentcloud/sqlserver/v20180328/model/DescribeProductConfigRequest.h
   include/tencentcloud/sqlserver/v20180328/model/CreateAccountRequest.h
@@ -277,6 +279,7 @@ set(sqlserver_public_header_model
   include/tencentcloud/sqlserver/v20180328/model/MigrationStep.h
   include/tencentcloud/sqlserver/v20180328/model/RenewPostpaidDBInstanceRequest.h
   include/tencentcloud/sqlserver/v20180328/model/DescribeMigrationDetailRequest.h
+  include/tencentcloud/sqlserver/v20180328/model/PauseDBInstanceRequest.h
   include/tencentcloud/sqlserver/v20180328/model/DescribeReadOnlyGroupDetailsRequest.h
   include/tencentcloud/sqlserver/v20180328/model/CreateDBInstancesRequest.h
   include/tencentcloud/sqlserver/v20180328/model/ModifyCrossBackupStrategyRequest.h
@@ -341,6 +344,7 @@ set(sqlserver_public_header_model
   include/tencentcloud/sqlserver/v20180328/model/DescribeBackupMonitorRequest.h
   include/tencentcloud/sqlserver/v20180328/model/RemoveBackupsResponse.h
   include/tencentcloud/sqlserver/v20180328/model/ModifyCloseWanIpResponse.h
+  include/tencentcloud/sqlserver/v20180328/model/StartIncrementalMigrationResponse.h
   include/tencentcloud/sqlserver/v20180328/model/ModifyDBInstanceSecurityGroupsResponse.h
   include/tencentcloud/sqlserver/v20180328/model/SecurityGroup.h
   include/tencentcloud/sqlserver/v20180328/model/ReadOnlyInstance.h
@@ -359,7 +363,7 @@ set(sqlserver_public_header_model
   include/tencentcloud/sqlserver/v20180328/model/DescribeUploadBackupInfoResponse.h
   include/tencentcloud/sqlserver/v20180328/model/OldVip.h
   include/tencentcloud/sqlserver/v20180328/model/StartMigrationCheckRequest.h
-  include/tencentcloud/sqlserver/v20180328/model/DescribeBackupCommandRequest.h
+  include/tencentcloud/sqlserver/v20180328/model/PauseDBInstanceResponse.h
   include/tencentcloud/sqlserver/v20180328/model/CrossSummaryDetailRes.h
   include/tencentcloud/sqlserver/v20180328/model/DescribeInstanceParamRecordsResponse.h
   include/tencentcloud/sqlserver/v20180328/model/DescribeBackupSummaryRequest.h
@@ -439,7 +443,7 @@ set(sqlserver_src
   src/v20180328/model/AccountPassword.cpp
   src/v20180328/model/DeleteAccountRequest.cpp
   src/v20180328/model/DescribeDBCharsetsRequest.cpp
-  src/v20180328/model/StartIncrementalMigrationResponse.cpp
+  src/v20180328/model/StartDBInstanceRequest.cpp
   src/v20180328/model/ModifyDBInstanceNetworkResponse.cpp
   src/v20180328/model/AssociateSecurityGroupsResponse.cpp
   src/v20180328/model/ModifyDatabaseMdfResponse.cpp
@@ -461,6 +465,7 @@ set(sqlserver_src
   src/v20180328/model/DBPrivilege.cpp
   src/v20180328/model/DescribeReadOnlyGroupDetailsResponse.cpp
   src/v20180328/model/ResourceTag.cpp
+  src/v20180328/model/StartDBInstanceResponse.cpp
   src/v20180328/model/InquiryPriceRenewDBInstanceRequest.cpp
   src/v20180328/model/DeleteBackupMigrationResponse.cpp
   src/v20180328/model/DescribePublishSubscribeRequest.cpp
@@ -588,6 +593,7 @@ set(sqlserver_src
   src/v20180328/model/DeletePublishSubscribeRequest.cpp
   src/v20180328/model/StartBackupMigrationResponse.cpp
   src/v20180328/model/ModifyOpenWanIpResponse.cpp
+  src/v20180328/model/DescribeBackupCommandRequest.cpp
   src/v20180328/model/RunMigrationResponse.cpp
   src/v20180328/model/DescribeProductConfigRequest.cpp
   src/v20180328/model/CreateAccountRequest.cpp
@@ -649,6 +655,7 @@ set(sqlserver_src
   src/v20180328/model/MigrationStep.cpp
   src/v20180328/model/RenewPostpaidDBInstanceRequest.cpp
   src/v20180328/model/DescribeMigrationDetailRequest.cpp
+  src/v20180328/model/PauseDBInstanceRequest.cpp
   src/v20180328/model/DescribeReadOnlyGroupDetailsRequest.cpp
   src/v20180328/model/CreateDBInstancesRequest.cpp
   src/v20180328/model/ModifyCrossBackupStrategyRequest.cpp
@@ -713,6 +720,7 @@ set(sqlserver_src
   src/v20180328/model/DescribeBackupMonitorRequest.cpp
   src/v20180328/model/RemoveBackupsResponse.cpp
   src/v20180328/model/ModifyCloseWanIpResponse.cpp
+  src/v20180328/model/StartIncrementalMigrationResponse.cpp
   src/v20180328/model/ModifyDBInstanceSecurityGroupsResponse.cpp
   src/v20180328/model/SecurityGroup.cpp
   src/v20180328/model/ReadOnlyInstance.cpp
@@ -731,7 +739,7 @@ set(sqlserver_src
   src/v20180328/model/DescribeUploadBackupInfoResponse.cpp
   src/v20180328/model/OldVip.cpp
   src/v20180328/model/StartMigrationCheckRequest.cpp
-  src/v20180328/model/DescribeBackupCommandRequest.cpp
+  src/v20180328/model/PauseDBInstanceResponse.cpp
   src/v20180328/model/CrossSummaryDetailRes.cpp
   src/v20180328/model/DescribeInstanceParamRecordsResponse.cpp
   src/v20180328/model/DescribeBackupSummaryRequest.cpp

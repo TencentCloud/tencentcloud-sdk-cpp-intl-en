@@ -35,13 +35,13 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Description key-value pair filter, which is used for conditional filtering queries. For example, filter by ID, name, and status.
+                * Describes key-value pair filters used for conditional filtering queries, such as filtering by ID, name, status, etc.
 
-If there are multiple Filters, the logical relationship between them is AND.
-If there are multiple Values in the same Filter, the logical relationship between the Values under the same Filter is OR.
+If multiple filters exist, the relationship between them is logical AND.
+If the same Filter has multiple Values, the relationship between the Values under the same Filter is logical OR.
 
-* A maximum of 5 Filters are allowed.
-* If multiple Values exist for the same Filter, the number of Values cannot exceed 5.
+* A maximum of 5 Filters is allowed.
+* If the same Filter has multiple Values, the number of Values cannot exceed 5.
 
                 */
                 class EDRFilter : public AbstractModel
@@ -54,15 +54,15 @@ If there are multiple Values in the same Filter, the logical relationship betwee
 
 
                     /**
-                     * 获取<p>Name of filter key.</p>
-                     * @return Name <p>Name of filter key.</p>
+                     * 获取<p>Name of the filter key.</p>
+                     * @return Name <p>Name of the filter key.</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置<p>Name of filter key.</p>
-                     * @param _name <p>Name of filter key.</p>
+                     * 设置<p>Name of the filter key.</p>
+                     * @param _name <p>Name of the filter key.</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -119,7 +119,7 @@ If there are multiple Values in the same Filter, the logical relationship betwee
                 private:
 
                     /**
-                     * <p>Name of filter key.</p>
+                     * <p>Name of the filter key.</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;

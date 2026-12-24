@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Query Quantity Limit
-                     * @return Limit Query Quantity Limit
+                     * 获取<p>Maximum number of results to return.</p>
+                     * @return Limit <p>Maximum number of results to return.</p>
                      * 
                      */
                     int64_t GetLimit() const;
 
                     /**
-                     * 设置Query Quantity Limit
-                     * @param _limit Query Quantity Limit
+                     * 设置<p>Maximum number of results to return.</p>
+                     * @param _limit <p>Maximum number of results to return.</p>
                      * 
                      */
                     void SetLimit(const int64_t& _limit);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取Query Offset Position
-                     * @return Offset Query Offset Position
+                     * 获取<p>Query offset.</p>
+                     * @return Offset <p>Query offset.</p>
                      * 
                      */
                     int64_t GetOffset() const;
 
                     /**
-                     * 设置Query Offset Position
-                     * @param _offset Query Offset Position
+                     * 设置<p>Query offset.</p>
+                     * @param _offset <p>Query offset.</p>
                      * 
                      */
                     void SetOffset(const int64_t& _offset);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取Sort by Ascending or Descending Order. Ascending: asc, Descending: desc.
-                     * @return Order Sort by Ascending or Descending Order. Ascending: asc, Descending: desc.
+                     * 获取<p>Whether to sort in ascending or descending order. asc: ascending, desc: descending.</p>
+                     * @return Order <p>Whether to sort in ascending or descending order. asc: ascending, desc: descending.</p>
                      * 
                      */
                     std::string GetOrder() const;
 
                     /**
-                     * 设置Sort by Ascending or Descending Order. Ascending: asc, Descending: desc.
-                     * @param _order Sort by Ascending or Descending Order. Ascending: asc, Descending: desc.
+                     * 设置<p>Whether to sort in ascending or descending order. asc: ascending, desc: descending.</p>
+                     * @param _order <p>Whether to sort in ascending or descending order. asc: ascending, desc: descending.</p>
                      * 
                      */
                     void SetOrder(const std::string& _order);
@@ -111,15 +111,15 @@ namespace TencentCloud
                     bool OrderHasBeenSet() const;
 
                     /**
-                     * 获取Fields to Sort
-                     * @return By Fields to Sort
+                     * 获取<p>Field to sort by.</p>
+                     * @return By <p>Field to sort by.</p>
                      * 
                      */
                     std::string GetBy() const;
 
                     /**
-                     * 设置Fields to Sort
-                     * @param _by Fields to Sort
+                     * 设置<p>Field to sort by.</p>
+                     * @param _by <p>Field to sort by.</p>
                      * 
                      */
                     void SetBy(const std::string& _by);
@@ -132,15 +132,15 @@ namespace TencentCloud
                     bool ByHasBeenSet() const;
 
                     /**
-                     * 获取Filtered Columns and Content
-                     * @return Filters Filtered Columns and Content
+                     * 获取<p>Columns and content to filter.</p>
+                     * @return Filters <p>Columns and content to filter.</p>
                      * 
                      */
                     std::vector<WhereFilter> GetFilters() const;
 
                     /**
-                     * 设置Filtered Columns and Content
-                     * @param _filters Filtered Columns and Content
+                     * 设置<p>Columns and content to filter.</p>
+                     * @param _filters <p>Columns and content to filter.</p>
                      * 
                      */
                     void SetFilters(const std::vector<WhereFilter>& _filters);
@@ -153,15 +153,15 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取Can be left blank. Log usage query time.
-                     * @return StartTime Can be left blank. Log usage query time.
+                     * 获取<p>Can be left empty. The log query time is used.</p>
+                     * @return StartTime <p>Can be left empty. The log query time is used.</p>
                      * 
                      */
                     std::string GetStartTime() const;
 
                     /**
-                     * 设置Can be left blank. Log usage query time.
-                     * @param _startTime Can be left blank. Log usage query time.
+                     * 设置<p>Can be left empty. The log query time is used.</p>
+                     * @param _startTime <p>Can be left empty. The log query time is used.</p>
                      * 
                      */
                     void SetStartTime(const std::string& _startTime);
@@ -174,15 +174,15 @@ namespace TencentCloud
                     bool StartTimeHasBeenSet() const;
 
                     /**
-                     * 获取Can be left blank. Log usage query time.
-                     * @return EndTime Can be left blank. Log usage query time.
+                     * 获取<p>Can be left empty. The log query time is used.</p>
+                     * @return EndTime <p>Can be left empty. The log query time is used.</p>
                      * 
                      */
                     std::string GetEndTime() const;
 
                     /**
-                     * 设置Can be left blank. Log usage query time.
-                     * @param _endTime Can be left blank. Log usage query time.
+                     * 设置<p>Can be left empty. The log query time is used.</p>
+                     * @param _endTime <p>Can be left empty. The log query time is used.</p>
                      * 
                      */
                     void SetEndTime(const std::string& _endTime);
@@ -197,43 +197,43 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Query Quantity Limit
+                     * <p>Maximum number of results to return.</p>
                      */
                     int64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * Query Offset Position
+                     * <p>Query offset.</p>
                      */
                     int64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * Sort by Ascending or Descending Order. Ascending: asc, Descending: desc.
+                     * <p>Whether to sort in ascending or descending order. asc: ascending, desc: descending.</p>
                      */
                     std::string m_order;
                     bool m_orderHasBeenSet;
 
                     /**
-                     * Fields to Sort
+                     * <p>Field to sort by.</p>
                      */
                     std::string m_by;
                     bool m_byHasBeenSet;
 
                     /**
-                     * Filtered Columns and Content
+                     * <p>Columns and content to filter.</p>
                      */
                     std::vector<WhereFilter> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * Can be left blank. Log usage query time.
+                     * <p>Can be left empty. The log query time is used.</p>
                      */
                     std::string m_startTime;
                     bool m_startTimeHasBeenSet;
 
                     /**
-                     * Can be left blank. Log usage query time.
+                     * <p>Can be left empty. The log query time is used.</p>
                      */
                     std::string m_endTime;
                     bool m_endTimeHasBeenSet;

@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Brief asset tag element for internal CSIP use.
+                * Brief asset tag element, used internally by CSIP.
                 */
                 class MiniTagItem : public AbstractModel
                 {

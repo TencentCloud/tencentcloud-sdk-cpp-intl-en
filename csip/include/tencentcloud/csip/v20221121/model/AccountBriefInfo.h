@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Brief account information
+                * Account brief information.
                 */
                 class AccountBriefInfo : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Account AppID</p>
-                     * @return AppID <p>Account AppID</p>
+                     * 获取<p>Account AppID.</p>
+                     * @return AppID <p>Account AppID.</p>
                      * 
                      */
                     uint64_t GetAppID() const;
 
                     /**
-                     * 设置<p>Account AppID</p>
-                     * @param _appID <p>Account AppID</p>
+                     * 设置<p>Account AppID.</p>
+                     * @param _appID <p>Account AppID.</p>
                      * 
                      */
                     void SetAppID(const uint64_t& _appID);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool AppIDHasBeenSet() const;
 
                     /**
-                     * 获取<p>Account nickname</p>
-                     * @return Nick <p>Account nickname</p>
+                     * 获取<p>Account nickname.</p>
+                     * @return Nick <p>Account nickname.</p>
                      * 
                      */
                     std::string GetNick() const;
 
                     /**
-                     * 设置<p>Account nickname</p>
-                     * @param _nick <p>Account nickname</p>
+                     * 设置<p>Account nickname.</p>
+                     * @param _nick <p>Account nickname.</p>
                      * 
                      */
                     void SetNick(const std::string& _nick);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool NickHasBeenSet() const;
 
                     /**
-                     * 获取<p>Account Uin</p>
-                     * @return Uin <p>Account Uin</p>
+                     * 获取<p>Account Uin.</p>
+                     * @return Uin <p>Account Uin.</p>
                      * 
                      */
                     std::string GetUin() const;
 
                     /**
-                     * 设置<p>Account Uin</p>
-                     * @param _uin <p>Account Uin</p>
+                     * 设置<p>Account Uin.</p>
+                     * @param _uin <p>Account Uin.</p>
                      * 
                      */
                     void SetUin(const std::string& _uin);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Account AppID</p>
+                     * <p>Account AppID.</p>
                      */
                     uint64_t m_appID;
                     bool m_appIDHasBeenSet;
 
                     /**
-                     * <p>Account nickname</p>
+                     * <p>Account nickname.</p>
                      */
                     std::string m_nick;
                     bool m_nickHasBeenSet;
 
                     /**
-                     * <p>Account Uin</p>
+                     * <p>Account Uin.</p>
                      */
                     std::string m_uin;
                     bool m_uinHasBeenSet;

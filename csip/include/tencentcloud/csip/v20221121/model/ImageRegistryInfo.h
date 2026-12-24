@@ -468,6 +468,27 @@ namespace TencentCloud
                      */
                     bool UserNameHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Connection status</p><p>Enumeration values:</p><ul><li>status_connected: Connection successful</li><li>status_connecting: Connecting</li><li>status_connect_failed: Connection failure</li><li>status_partial_failed: Partial connection failure</li></ul>
+                     * @return ConnStatus <p>Connection status</p><p>Enumeration values:</p><ul><li>status_connected: Connection successful</li><li>status_connecting: Connecting</li><li>status_connect_failed: Connection failure</li><li>status_partial_failed: Partial connection failure</li></ul>
+                     * 
+                     */
+                    std::string GetConnStatus() const;
+
+                    /**
+                     * 设置<p>Connection status</p><p>Enumeration values:</p><ul><li>status_connected: Connection successful</li><li>status_connecting: Connecting</li><li>status_connect_failed: Connection failure</li><li>status_partial_failed: Partial connection failure</li></ul>
+                     * @param _connStatus <p>Connection status</p><p>Enumeration values:</p><ul><li>status_connected: Connection successful</li><li>status_connecting: Connecting</li><li>status_connect_failed: Connection failure</li><li>status_partial_failed: Partial connection failure</li></ul>
+                     * 
+                     */
+                    void SetConnStatus(const std::string& _connStatus);
+
+                    /**
+                     * 判断参数 ConnStatus 是否已赋值
+                     * @return ConnStatus 是否已赋值
+                     * 
+                     */
+                    bool ConnStatusHasBeenSet() const;
+
                 private:
 
                     /**
@@ -589,6 +610,12 @@ namespace TencentCloud
                      */
                     std::string m_userName;
                     bool m_userNameHasBeenSet;
+
+                    /**
+                     * <p>Connection status</p><p>Enumeration values:</p><ul><li>status_connected: Connection successful</li><li>status_connecting: Connecting</li><li>status_connect_failed: Connection failure</li><li>status_partial_failed: Partial connection failure</li></ul>
+                     */
+                    std::string m_connStatus;
+                    bool m_connStatusHasBeenSet;
 
                 };
             }

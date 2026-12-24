@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Log ingestion source information
+                * Log access source information
                 */
                 class LogAccessSourceEntry : public AbstractModel
                 {

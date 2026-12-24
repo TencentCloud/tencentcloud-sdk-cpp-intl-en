@@ -24,11 +24,12 @@ using namespace std;
 
 CreateVulFixTaskRequest::CreateVulFixTaskRequest() :
     m_fixItemsHasBeenSet(false),
+    m_memberIdHasBeenSet(false),
     m_timeoutHasBeenSet(false),
     m_createSnapshotHasBeenSet(false),
     m_snapshotNameHasBeenSet(false),
     m_saveDaysHasBeenSet(false),
-    m_memberIdHasBeenSet(false)
+    m_skipSnapshotInstanceIdsHasBeenSet(false)
 {
 }
 
@@ -51,6 +52,19 @@ string CreateVulFixTaskRequest::ToJsonString() const
         {
             d[key.c_str()].PushBack(rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
             (*itr).ToJsonObject(d[key.c_str()][i], allocator);
+        }
+    }
+
+    if (m_memberIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "MemberId";
+        iKey.SetString(key.c_str(), allocator);
+        d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_memberId.begin(); itr != m_memberId.end(); ++itr)
+        {
+            d[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
         }
     }
 
@@ -86,14 +100,14 @@ string CreateVulFixTaskRequest::ToJsonString() const
         d.AddMember(iKey, m_saveDays, allocator);
     }
 
-    if (m_memberIdHasBeenSet)
+    if (m_skipSnapshotInstanceIdsHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
-        string key = "MemberId";
+        string key = "SkipSnapshotInstanceIds";
         iKey.SetString(key.c_str(), allocator);
         d.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
 
-        for (auto itr = m_memberId.begin(); itr != m_memberId.end(); ++itr)
+        for (auto itr = m_skipSnapshotInstanceIds.begin(); itr != m_skipSnapshotInstanceIds.end(); ++itr)
         {
             d[key.c_str()].PushBack(rapidjson::Value().SetString((*itr).c_str(), allocator), allocator);
         }
@@ -121,6 +135,22 @@ void CreateVulFixTaskRequest::SetFixItems(const vector<VulFixItem>& _fixItems)
 bool CreateVulFixTaskRequest::FixItemsHasBeenSet() const
 {
     return m_fixItemsHasBeenSet;
+}
+
+vector<string> CreateVulFixTaskRequest::GetMemberId() const
+{
+    return m_memberId;
+}
+
+void CreateVulFixTaskRequest::SetMemberId(const vector<string>& _memberId)
+{
+    m_memberId = _memberId;
+    m_memberIdHasBeenSet = true;
+}
+
+bool CreateVulFixTaskRequest::MemberIdHasBeenSet() const
+{
+    return m_memberIdHasBeenSet;
 }
 
 int64_t CreateVulFixTaskRequest::GetTimeout() const
@@ -187,20 +217,20 @@ bool CreateVulFixTaskRequest::SaveDaysHasBeenSet() const
     return m_saveDaysHasBeenSet;
 }
 
-vector<string> CreateVulFixTaskRequest::GetMemberId() const
+vector<string> CreateVulFixTaskRequest::GetSkipSnapshotInstanceIds() const
 {
-    return m_memberId;
+    return m_skipSnapshotInstanceIds;
 }
 
-void CreateVulFixTaskRequest::SetMemberId(const vector<string>& _memberId)
+void CreateVulFixTaskRequest::SetSkipSnapshotInstanceIds(const vector<string>& _skipSnapshotInstanceIds)
 {
-    m_memberId = _memberId;
-    m_memberIdHasBeenSet = true;
+    m_skipSnapshotInstanceIds = _skipSnapshotInstanceIds;
+    m_skipSnapshotInstanceIdsHasBeenSet = true;
 }
 
-bool CreateVulFixTaskRequest::MemberIdHasBeenSet() const
+bool CreateVulFixTaskRequest::SkipSnapshotInstanceIdsHasBeenSet() const
 {
-    return m_memberIdHasBeenSet;
+    return m_skipSnapshotInstanceIdsHasBeenSet;
 }
 
 

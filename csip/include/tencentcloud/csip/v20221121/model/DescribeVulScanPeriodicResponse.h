@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Periodic scan switch (0-Disable, 1-Enable)</p>
-                     * @return Status <p>Periodic scan switch (0-Disable, 1-Enable)</p>
+                     * 获取<p>Periodic scan switch (0-off, 1-on).</p>
+                     * @return Status <p>Periodic scan switch (0-off, 1-on).</p>
                      * 
                      */
                     int64_t GetStatus() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>Vulnerability type</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
-                     * @return VulCategory <p>Vulnerability type</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+                     * 获取<p>Vulnerability type.</p><p>Valid values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+                     * @return VulCategory <p>Vulnerability type.</p><p>Valid values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
                      * 
                      */
                     std::vector<std::string> GetVulCategory() const;
@@ -73,8 +73,8 @@ namespace TencentCloud
                     bool VulCategoryHasBeenSet() const;
 
                     /**
-                     * 获取<p>Vulnerability level (INVALID: invalid, INFO: notification, LOW: low risk, MEDIUM: medium risk, HIGH: high risk, CRITICAL: critical)</p>
-                     * @return Level <p>Vulnerability level (INVALID: invalid, INFO: notification, LOW: low risk, MEDIUM: medium risk, HIGH: high risk, CRITICAL: critical)</p>
+                     * 获取<p>Vulnerability severity (INVALID: invalid, INFO: informational, LOW: low, MEDIUM: medium, HIGH: high, CRITICAL: critical).</p>
+                     * @return Level <p>Vulnerability severity (INVALID: invalid, INFO: informational, LOW: low, MEDIUM: medium, HIGH: high, CRITICAL: critical).</p>
                      * 
                      */
                     std::vector<std::string> GetLevel() const;
@@ -87,8 +87,8 @@ namespace TencentCloud
                     bool LevelHasBeenSet() const;
 
                     /**
-                     * 获取<p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
-                     * @return Method <p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
+                     * 获取<p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection).</p>
+                     * @return Method <p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection).</p>
                      * 
                      */
                     std::string GetMethod() const;
@@ -101,8 +101,8 @@ namespace TencentCloud
                     bool MethodHasBeenSet() const;
 
                     /**
-                     * 获取<p>Periodic scan type</p><p>Enumeration values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Per month</li></ul>
-                     * @return CycleType <p>Periodic scan type</p><p>Enumeration values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Per month</li></ul>
+                     * 获取<p>Periodic scan type.</p><p>Valid values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Monthly</li></ul>
+                     * @return CycleType <p>Periodic scan type.</p><p>Valid values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Monthly</li></ul>
                      * 
                      */
                     uint64_t GetCycleType() const;
@@ -115,8 +115,8 @@ namespace TencentCloud
                     bool CycleTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Start time (09:00:00)</p>
-                     * @return StartTime <p>Start time (09:00:00)</p>
+                     * 获取<p>Start time (09:00:00).</p>
+                     * @return StartTime <p>Start time (09:00:00).</p>
                      * 
                      */
                     std::string GetStartTime() const;
@@ -129,8 +129,8 @@ namespace TencentCloud
                     bool StartTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>End time (18:00:00)</p>
-                     * @return EndTime <p>End time (18:00:00)</p>
+                     * 获取<p>End time (18:00:00).</p>
+                     * @return EndTime <p>End time (18:00:00).</p>
                      * 
                      */
                     std::string GetEndTime() const;
@@ -143,8 +143,8 @@ namespace TencentCloud
                     bool EndTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Asset scope (0 - all assets, 1 - custom asset, 2 - remove asset)</p>
-                     * @return AssetRange <p>Asset scope (0 - all assets, 1 - custom asset, 2 - remove asset)</p>
+                     * 获取<p>Asset scope (0-all assets, 1-selected assets, 2-excluded assets).</p>
+                     * @return AssetRange <p>Asset scope (0-all assets, 1-selected assets, 2-excluded assets).</p>
                      * 
                      */
                     int64_t GetAssetRange() const;
@@ -157,8 +157,8 @@ namespace TencentCloud
                     bool AssetRangeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Asset list (instance_id list)</p>
-                     * @return AssetList <p>Asset list (instance_id list)</p>
+                     * 获取<p>Asset list (list of instance_id).</p>
+                     * @return AssetList <p>Asset list (list of instance_id).</p>
                      * 
                      */
                     std::vector<std::string> GetAssetList() const;
@@ -171,8 +171,8 @@ namespace TencentCloud
                     bool AssetListHasBeenSet() const;
 
                     /**
-                     * 获取<p>Cycle value</p><p>Unit: day of the week or day per month</p>
-                     * @return CycleValue <p>Cycle value</p><p>Unit: day of the week or day per month</p>
+                     * 获取<p>Periodic value.</p><p>Unit: Day of the week or day of the month</p>
+                     * @return CycleValue <p>Periodic value.</p><p>Unit: Day of the week or day of the month</p>
                      * 
                      */
                     std::vector<uint64_t> GetCycleValue() const;
@@ -185,8 +185,8 @@ namespace TencentCloud
                     bool CycleValueHasBeenSet() const;
 
                     /**
-                     * 获取<p>Timeout duration</p><p>Unit: seconds</p>
-                     * @return Timeout <p>Timeout duration</p><p>Unit: seconds</p>
+                     * 获取<p>Timeout period.</p><p>Unit: Second</p>
+                     * @return Timeout <p>Timeout period.</p><p>Unit: Second</p>
                      * 
                      */
                     uint64_t GetTimeout() const;
@@ -199,8 +199,8 @@ namespace TencentCloud
                     bool TimeoutHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether to run the synchronized configuration. 0: not allowed, 1: allowed</p>
-                     * @return AllowSync <p>Whether to run the synchronized configuration. 0: not allowed, 1: allowed</p>
+                     * 获取<p>Whether to run the synchronized configuration. 0-Not allowed, 1-Allowed</p>
+                     * @return AllowSync <p>Whether to run the synchronized configuration. 0-Not allowed, 1-Allowed</p>
                      * 
                      */
                     uint64_t GetAllowSync() const;
@@ -213,8 +213,8 @@ namespace TencentCloud
                     bool AllowSyncHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether automatic synchronization is enabled for the admin account. 0: disabled, 1: enabled</p>
-                     * @return EnableSync <p>Whether automatic synchronization is enabled for the admin account. 0: disabled, 1: enabled</p>
+                     * 获取<p>Whether the auto-sync configuration switch is enabled for the admin account. 0-Disabled, 1-Enabled</p>
+                     * @return EnableSync <p>Whether the auto-sync configuration switch is enabled for the admin account. 0-Disabled, 1-Enabled</p>
                      * 
                      */
                     uint64_t GetEnableSync() const;
@@ -227,8 +227,8 @@ namespace TencentCloud
                     bool EnableSyncHasBeenSet() const;
 
                     /**
-                     * 获取<p>Which account the configuration message comes from. Being empty indicates it is set by oneself.</p>
-                     * @return AdminInfo <p>Which account the configuration message comes from. Being empty indicates it is set by oneself.</p>
+                     * 获取<p>Account from which the configuration information comes. Empty indicates self-configuration.</p>
+                     * @return AdminInfo <p>Account from which the configuration information comes. Empty indicates self-configuration.</p>
                      * 
                      */
                     AccountBriefInfo GetAdminInfo() const;
@@ -255,8 +255,8 @@ namespace TencentCloud
                     bool TagIdsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether to prefer Tencent Cloud software sources</p>
-                     * @return PreferCloudSource <p>Whether to prefer Tencent Cloud software sources</p>
+                     * 获取<p>Prioritize Tencent Cloud software sources</p>
+                     * @return PreferCloudSource <p>Prioritize Tencent Cloud software sources</p>
                      * 
                      */
                     bool GetPreferCloudSource() const;
@@ -271,85 +271,85 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Periodic scan switch (0-Disable, 1-Enable)</p>
+                     * <p>Periodic scan switch (0-off, 1-on).</p>
                      */
                     int64_t m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * <p>Vulnerability type</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+                     * <p>Vulnerability type.</p><p>Valid values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
                      */
                     std::vector<std::string> m_vulCategory;
                     bool m_vulCategoryHasBeenSet;
 
                     /**
-                     * <p>Vulnerability level (INVALID: invalid, INFO: notification, LOW: low risk, MEDIUM: medium risk, HIGH: high risk, CRITICAL: critical)</p>
+                     * <p>Vulnerability severity (INVALID: invalid, INFO: informational, LOW: low, MEDIUM: medium, HIGH: high, CRITICAL: critical).</p>
                      */
                     std::vector<std::string> m_level;
                     bool m_levelHasBeenSet;
 
                     /**
-                     * <p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
+                     * <p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection).</p>
                      */
                     std::string m_method;
                     bool m_methodHasBeenSet;
 
                     /**
-                     * <p>Periodic scan type</p><p>Enumeration values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Per month</li></ul>
+                     * <p>Periodic scan type.</p><p>Valid values:</p><ul><li>1: Daily</li><li>2: Weekly</li><li>3: Monthly</li></ul>
                      */
                     uint64_t m_cycleType;
                     bool m_cycleTypeHasBeenSet;
 
                     /**
-                     * <p>Start time (09:00:00)</p>
+                     * <p>Start time (09:00:00).</p>
                      */
                     std::string m_startTime;
                     bool m_startTimeHasBeenSet;
 
                     /**
-                     * <p>End time (18:00:00)</p>
+                     * <p>End time (18:00:00).</p>
                      */
                     std::string m_endTime;
                     bool m_endTimeHasBeenSet;
 
                     /**
-                     * <p>Asset scope (0 - all assets, 1 - custom asset, 2 - remove asset)</p>
+                     * <p>Asset scope (0-all assets, 1-selected assets, 2-excluded assets).</p>
                      */
                     int64_t m_assetRange;
                     bool m_assetRangeHasBeenSet;
 
                     /**
-                     * <p>Asset list (instance_id list)</p>
+                     * <p>Asset list (list of instance_id).</p>
                      */
                     std::vector<std::string> m_assetList;
                     bool m_assetListHasBeenSet;
 
                     /**
-                     * <p>Cycle value</p><p>Unit: day of the week or day per month</p>
+                     * <p>Periodic value.</p><p>Unit: Day of the week or day of the month</p>
                      */
                     std::vector<uint64_t> m_cycleValue;
                     bool m_cycleValueHasBeenSet;
 
                     /**
-                     * <p>Timeout duration</p><p>Unit: seconds</p>
+                     * <p>Timeout period.</p><p>Unit: Second</p>
                      */
                     uint64_t m_timeout;
                     bool m_timeoutHasBeenSet;
 
                     /**
-                     * <p>Whether to run the synchronized configuration. 0: not allowed, 1: allowed</p>
+                     * <p>Whether to run the synchronized configuration. 0-Not allowed, 1-Allowed</p>
                      */
                     uint64_t m_allowSync;
                     bool m_allowSyncHasBeenSet;
 
                     /**
-                     * <p>Whether automatic synchronization is enabled for the admin account. 0: disabled, 1: enabled</p>
+                     * <p>Whether the auto-sync configuration switch is enabled for the admin account. 0-Disabled, 1-Enabled</p>
                      */
                     uint64_t m_enableSync;
                     bool m_enableSyncHasBeenSet;
 
                     /**
-                     * <p>Which account the configuration message comes from. Being empty indicates it is set by oneself.</p>
+                     * <p>Account from which the configuration information comes. Empty indicates self-configuration.</p>
                      */
                     AccountBriefInfo m_adminInfo;
                     bool m_adminInfoHasBeenSet;
@@ -361,7 +361,7 @@ namespace TencentCloud
                     bool m_tagIdsHasBeenSet;
 
                     /**
-                     * <p>Whether to prefer Tencent Cloud software sources</p>
+                     * <p>Prioritize Tencent Cloud software sources</p>
                      */
                     bool m_preferCloudSource;
                     bool m_preferCloudSourceHasBeenSet;

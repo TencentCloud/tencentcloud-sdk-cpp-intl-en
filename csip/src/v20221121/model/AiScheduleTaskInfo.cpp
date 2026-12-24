@@ -33,7 +33,8 @@ AiScheduleTaskInfo::AiScheduleTaskInfo() :
     m_createTimeHasBeenSet(false),
     m_updateTimeHasBeenSet(false),
     m_taskNameHasBeenSet(false),
-    m_promptsHasBeenSet(false)
+    m_promptsHasBeenSet(false),
+    m_scheduleTypeHasBeenSet(false)
 {
 }
 
@@ -172,6 +173,16 @@ CoreInternalOutcome AiScheduleTaskInfo::Deserialize(const rapidjson::Value &valu
         m_promptsHasBeenSet = true;
     }
 
+    if (value.HasMember("ScheduleType") && !value["ScheduleType"].IsNull())
+    {
+        if (!value["ScheduleType"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AiScheduleTaskInfo.ScheduleType` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_scheduleType = string(value["ScheduleType"].GetString());
+        m_scheduleTypeHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -281,6 +292,14 @@ void AiScheduleTaskInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Docume
         string key = "Prompts";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_prompts.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_scheduleTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ScheduleType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_scheduleType.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -492,5 +511,21 @@ void AiScheduleTaskInfo::SetPrompts(const string& _prompts)
 bool AiScheduleTaskInfo::PromptsHasBeenSet() const
 {
     return m_promptsHasBeenSet;
+}
+
+string AiScheduleTaskInfo::GetScheduleType() const
+{
+    return m_scheduleType;
+}
+
+void AiScheduleTaskInfo::SetScheduleType(const string& _scheduleType)
+{
+    m_scheduleType = _scheduleType;
+    m_scheduleTypeHasBeenSet = true;
+}
+
+bool AiScheduleTaskInfo::ScheduleTypeHasBeenSet() const
+{
+    return m_scheduleTypeHasBeenSet;
 }
 

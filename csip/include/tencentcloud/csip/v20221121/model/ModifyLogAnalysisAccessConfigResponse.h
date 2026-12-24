@@ -44,8 +44,22 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Modification result information</p>
-                     * @return ReturnMessage <p>Modification result information</p>
+                     * 获取<p>Modification result code.</p>
+                     * @return ReturnCode <p>Modification result code.</p>
+                     * 
+                     */
+                    int64_t GetReturnCode() const;
+
+                    /**
+                     * 判断参数 ReturnCode 是否已赋值
+                     * @return ReturnCode 是否已赋值
+                     * 
+                     */
+                    bool ReturnCodeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Modification result information.</p>
+                     * @return ReturnMessage <p>Modification result information.</p>
                      * 
                      */
                     std::string GetReturnMessage() const;
@@ -60,7 +74,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Modification result information</p>
+                     * <p>Modification result code.</p>
+                     */
+                    int64_t m_returnCode;
+                    bool m_returnCodeHasBeenSet;
+
+                    /**
+                     * <p>Modification result information.</p>
                      */
                     std::string m_returnMessage;
                     bool m_returnMessageHasBeenSet;

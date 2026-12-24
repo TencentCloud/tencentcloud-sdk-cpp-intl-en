@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Total number of images</p>
-                     * @return ImageCnt <p>Total number of images</p>
+                     * 获取<p>Total number of images.</p>
+                     * @return ImageCnt <p>Total number of images.</p>
                      * 
                      */
                     uint64_t GetImageCnt() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool ImageCntHasBeenSet() const;
 
                     /**
-                     * 获取<p>Scanned image count</p>
-                     * @return ImageScannedCnt <p>Scanned image count</p>
+                     * 获取<p>Number of scanned images.</p>
+                     * @return ImageScannedCnt <p>Number of scanned images.</p>
                      * 
                      */
                     uint64_t GetImageScannedCnt() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool ImageScannedCntHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of components</p>
-                     * @return ComponentCnt <p>Number of components</p>
+                     * 获取<p>Number of components.</p>
+                     * @return ComponentCnt <p>Number of components.</p>
                      * 
                      */
                     uint64_t GetComponentCnt() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool ComponentCntHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of vulnerabilities</p>
-                     * @return VulCnt <p>Number of vulnerabilities</p>
+                     * 获取<p>Number of vulnerabilities.</p>
+                     * @return VulCnt <p>Number of vulnerabilities.</p>
                      * 
                      */
                     uint64_t GetVulCnt() const;
@@ -100,8 +100,8 @@ namespace TencentCloud
                     bool VulCntHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of trojans</p>
-                     * @return VirusCnt <p>Number of trojans</p>
+                     * 获取<p>Number of trojans.</p>
+                     * @return VirusCnt <p>Number of trojans.</p>
                      * 
                      */
                     uint64_t GetVirusCnt() const;
@@ -128,8 +128,8 @@ namespace TencentCloud
                     bool SensitiveCntHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of scheduled scan configurations</p>
-                     * @return TimedScanTaskConfigCnt <p>Number of scheduled scan configurations</p>
+                     * 获取<p>Number of scheduled scan configurations.</p>
+                     * @return TimedScanTaskConfigCnt <p>Number of scheduled scan configurations.</p>
                      * 
                      */
                     uint64_t GetTimedScanTaskConfigCnt() const;
@@ -142,8 +142,8 @@ namespace TencentCloud
                     bool TimedScanTaskConfigCntHasBeenSet() const;
 
                     /**
-                     * 获取<p>Total quota</p>
-                     * @return TotalQuota <p>Total quota</p>
+                     * 获取<p>Total quota.</p>
+                     * @return TotalQuota <p>Total quota.</p>
                      * 
                      */
                     uint64_t GetTotalQuota() const;
@@ -156,8 +156,8 @@ namespace TencentCloud
                     bool TotalQuotaHasBeenSet() const;
 
                     /**
-                     * 获取<p>Used quota</p>
-                     * @return UsedQuota <p>Used quota</p>
+                     * 获取<p>Used quota.</p>
+                     * @return UsedQuota <p>Used quota.</p>
                      * 
                      */
                     uint64_t GetUsedQuota() const;
@@ -170,8 +170,8 @@ namespace TencentCloud
                     bool UsedQuotaHasBeenSet() const;
 
                     /**
-                     * 获取<p>Remaining quota</p>
-                     * @return RemainingQuota <p>Remaining quota</p>
+                     * 获取<p>Remaining quota.</p>
+                     * @return RemainingQuota <p>Remaining quota.</p>
                      * 
                      */
                     uint64_t GetRemainingQuota() const;
@@ -184,8 +184,8 @@ namespace TencentCloud
                     bool RemainingQuotaHasBeenSet() const;
 
                     /**
-                     * 获取<p>Trial use quota</p>
-                     * @return TrialQuota <p>Trial use quota</p>
+                     * 获取<p>Trial quota.</p>
+                     * @return TrialQuota <p>Trial quota.</p>
                      * 
                      */
                     uint64_t GetTrialQuota() const;
@@ -198,8 +198,8 @@ namespace TencentCloud
                     bool TrialQuotaHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of risky images</p>
-                     * @return RiskImageCnt <p>Number of risky images</p>
+                     * 获取<p>Number of images at risk.</p>
+                     * @return RiskImageCnt <p>Number of images at risk.</p>
                      * 
                      */
                     uint64_t GetRiskImageCnt() const;
@@ -212,8 +212,8 @@ namespace TencentCloud
                     bool RiskImageCntHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of CICD images</p>
-                     * @return CICDImageCnt <p>Number of CICD images</p>
+                     * 获取<p>Number of CICD images.</p>
+                     * @return CICDImageCnt <p>Number of CICD images.</p>
                      * 
                      */
                     uint64_t GetCICDImageCnt() const;
@@ -226,8 +226,8 @@ namespace TencentCloud
                     bool CICDImageCntHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of scanned CICD images</p>
-                     * @return CICDImageScannedCnt <p>Number of scanned CICD images</p>
+                     * 获取<p>Number of scanned CICD images.</p>
+                     * @return CICDImageScannedCnt <p>Number of scanned CICD images.</p>
                      * 
                      */
                     uint64_t GetCICDImageScannedCnt() const;
@@ -240,8 +240,8 @@ namespace TencentCloud
                     bool CICDImageScannedCntHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of risky CICD images</p>
-                     * @return RiskCICDImageCnt <p>Number of risky CICD images</p>
+                     * 获取<p>Number of CICD images at risk.</p>
+                     * @return RiskCICDImageCnt <p>Number of CICD images at risk.</p>
                      * 
                      */
                     uint64_t GetRiskCICDImageCnt() const;
@@ -254,8 +254,8 @@ namespace TencentCloud
                     bool RiskCICDImageCntHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of sensitive files</p>
-                     * @return SecretFileCnt <p>Number of sensitive files</p>
+                     * 获取<p>Number of sensitive files.</p>
+                     * @return SecretFileCnt <p>Number of sensitive files.</p>
                      * 
                      */
                     uint64_t GetSecretFileCnt() const;
@@ -268,8 +268,8 @@ namespace TencentCloud
                     bool SecretFileCntHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of build risks</p>
-                     * @return BuildRiskCnt <p>Number of build risks</p>
+                     * 获取<p>Number of build risks.</p>
+                     * @return BuildRiskCnt <p>Number of build risks.</p>
                      * 
                      */
                     uint64_t GetBuildRiskCnt() const;
@@ -284,31 +284,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Total number of images</p>
+                     * <p>Total number of images.</p>
                      */
                     uint64_t m_imageCnt;
                     bool m_imageCntHasBeenSet;
 
                     /**
-                     * <p>Scanned image count</p>
+                     * <p>Number of scanned images.</p>
                      */
                     uint64_t m_imageScannedCnt;
                     bool m_imageScannedCntHasBeenSet;
 
                     /**
-                     * <p>Number of components</p>
+                     * <p>Number of components.</p>
                      */
                     uint64_t m_componentCnt;
                     bool m_componentCntHasBeenSet;
 
                     /**
-                     * <p>Number of vulnerabilities</p>
+                     * <p>Number of vulnerabilities.</p>
                      */
                     uint64_t m_vulCnt;
                     bool m_vulCntHasBeenSet;
 
                     /**
-                     * <p>Number of trojans</p>
+                     * <p>Number of trojans.</p>
                      */
                     uint64_t m_virusCnt;
                     bool m_virusCntHasBeenSet;
@@ -320,67 +320,67 @@ namespace TencentCloud
                     bool m_sensitiveCntHasBeenSet;
 
                     /**
-                     * <p>Number of scheduled scan configurations</p>
+                     * <p>Number of scheduled scan configurations.</p>
                      */
                     uint64_t m_timedScanTaskConfigCnt;
                     bool m_timedScanTaskConfigCntHasBeenSet;
 
                     /**
-                     * <p>Total quota</p>
+                     * <p>Total quota.</p>
                      */
                     uint64_t m_totalQuota;
                     bool m_totalQuotaHasBeenSet;
 
                     /**
-                     * <p>Used quota</p>
+                     * <p>Used quota.</p>
                      */
                     uint64_t m_usedQuota;
                     bool m_usedQuotaHasBeenSet;
 
                     /**
-                     * <p>Remaining quota</p>
+                     * <p>Remaining quota.</p>
                      */
                     uint64_t m_remainingQuota;
                     bool m_remainingQuotaHasBeenSet;
 
                     /**
-                     * <p>Trial use quota</p>
+                     * <p>Trial quota.</p>
                      */
                     uint64_t m_trialQuota;
                     bool m_trialQuotaHasBeenSet;
 
                     /**
-                     * <p>Number of risky images</p>
+                     * <p>Number of images at risk.</p>
                      */
                     uint64_t m_riskImageCnt;
                     bool m_riskImageCntHasBeenSet;
 
                     /**
-                     * <p>Number of CICD images</p>
+                     * <p>Number of CICD images.</p>
                      */
                     uint64_t m_cICDImageCnt;
                     bool m_cICDImageCntHasBeenSet;
 
                     /**
-                     * <p>Number of scanned CICD images</p>
+                     * <p>Number of scanned CICD images.</p>
                      */
                     uint64_t m_cICDImageScannedCnt;
                     bool m_cICDImageScannedCntHasBeenSet;
 
                     /**
-                     * <p>Number of risky CICD images</p>
+                     * <p>Number of CICD images at risk.</p>
                      */
                     uint64_t m_riskCICDImageCnt;
                     bool m_riskCICDImageCntHasBeenSet;
 
                     /**
-                     * <p>Number of sensitive files</p>
+                     * <p>Number of sensitive files.</p>
                      */
                     uint64_t m_secretFileCnt;
                     bool m_secretFileCntHasBeenSet;
 
                     /**
-                     * <p>Number of build risks</p>
+                     * <p>Number of build risks.</p>
                      */
                     uint64_t m_buildRiskCnt;
                     bool m_buildRiskCntHasBeenSet;

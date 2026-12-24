@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * 
+                * Back side fields of Mainland Travel Permits for Hong Kong, Macao and Taiwan Residents
                 */
                 class MainlandTravelPermitBackInfos : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取
-                     * @return Type 
+                     * 获取String ID Type, e.g., Mainland Travel Permit for Taiwan Residents, Mainland Travel Permit for Hong Kong and Macao Residents
+                     * @return Type String ID Type, e.g., Mainland Travel Permit for Taiwan Residents, Mainland Travel Permit for Hong Kong and Macao Residents
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置
-                     * @param _type 
+                     * 设置String ID Type, e.g., Mainland Travel Permit for Taiwan Residents, Mainland Travel Permit for Hong Kong and Macao Residents
+                     * @param _type String ID Type, e.g., Mainland Travel Permit for Taiwan Residents, Mainland Travel Permit for Hong Kong and Macao Residents
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取
-                     * @return Name 
+                     * 获取Chinese Name on the back side of the card
+                     * @return Name Chinese Name on the back side of the card
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置
-                     * @param _name 
+                     * 设置Chinese Name on the back side of the card
+                     * @param _name Chinese Name on the back side of the card
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取
-                     * @return IDNumber 
+                     * 获取ID Number on the back side of the card
+                     * @return IDNumber ID Number on the back side of the card
                      * 
                      */
                     std::string GetIDNumber() const;
 
                     /**
-                     * 设置
-                     * @param _iDNumber 
+                     * 设置ID Number on the back side of the card
+                     * @param _iDNumber ID Number on the back side of the card
                      * 
                      */
                     void SetIDNumber(const std::string& _iDNumber);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool IDNumberHasBeenSet() const;
 
                     /**
-                     * 获取
-                     * @return HistoryNumber 
+                     * 获取Previous Permit Number
+                     * @return HistoryNumber Previous Permit Number
                      * 
                      */
                     std::string GetHistoryNumber() const;
 
                     /**
-                     * 设置
-                     * @param _historyNumber 
+                     * 设置Previous Permit Number
+                     * @param _historyNumber Previous Permit Number
                      * 
                      */
                     void SetHistoryNumber(const std::string& _historyNumber);
@@ -133,25 +133,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 
+                     * String ID Type, e.g., Mainland Travel Permit for Taiwan Residents, Mainland Travel Permit for Hong Kong and Macao Residents
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * 
+                     * Chinese Name on the back side of the card
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * 
+                     * ID Number on the back side of the card
                      */
                     std::string m_iDNumber;
                     bool m_iDNumberHasBeenSet;
 
                     /**
-                     * 
+                     * Previous Permit Number
                      */
                     std::string m_historyNumber;
                     bool m_historyNumberHasBeenSet;

@@ -26,6 +26,7 @@ using namespace std;
 GetCardVerificationExternalResultResponse::GetCardVerificationExternalResultResponse() :
     m_statusHasBeenSet(false),
     m_warnInfoHasBeenSet(false),
+    m_warnCardInfosHasBeenSet(false),
     m_nationalityHasBeenSet(false),
     m_cardInfoHasBeenSet(false),
     m_backCardInfoHasBeenSet(false),
@@ -89,6 +90,19 @@ CoreInternalOutcome GetCardVerificationExternalResultResponse::Deserialize(const
             m_warnInfo.push_back((*itr).GetString());
         }
         m_warnInfoHasBeenSet = true;
+    }
+
+    if (rsp.HasMember("WarnCardInfos") && !rsp["WarnCardInfos"].IsNull())
+    {
+        if (!rsp["WarnCardInfos"].IsArray())
+            return CoreInternalOutcome(Core::Error("response `WarnCardInfos` is not array type"));
+
+        const rapidjson::Value &tmpValue = rsp["WarnCardInfos"];
+        for (rapidjson::Value::ConstValueIterator itr = tmpValue.Begin(); itr != tmpValue.End(); ++itr)
+        {
+            m_warnCardInfos.push_back((*itr).GetInt64());
+        }
+        m_warnCardInfosHasBeenSet = true;
     }
 
     if (rsp.HasMember("Nationality") && !rsp["Nationality"].IsNull())
@@ -186,6 +200,19 @@ string GetCardVerificationExternalResultResponse::ToJsonString() const
         }
     }
 
+    if (m_warnCardInfosHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "WarnCardInfos";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(rapidjson::kArrayType).Move(), allocator);
+
+        for (auto itr = m_warnCardInfos.begin(); itr != m_warnCardInfos.end(); ++itr)
+        {
+            value[key.c_str()].PushBack(rapidjson::Value().SetInt64(*itr), allocator);
+        }
+    }
+
     if (m_nationalityHasBeenSet)
     {
         rapidjson::Value iKey(rapidjson::kStringType);
@@ -258,6 +285,16 @@ vector<string> GetCardVerificationExternalResultResponse::GetWarnInfo() const
 bool GetCardVerificationExternalResultResponse::WarnInfoHasBeenSet() const
 {
     return m_warnInfoHasBeenSet;
+}
+
+vector<int64_t> GetCardVerificationExternalResultResponse::GetWarnCardInfos() const
+{
+    return m_warnCardInfos;
+}
+
+bool GetCardVerificationExternalResultResponse::WarnCardInfosHasBeenSet() const
+{
+    return m_warnCardInfosHasBeenSet;
 }
 
 string GetCardVerificationExternalResultResponse::GetNationality() const
