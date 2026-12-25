@@ -38,7 +38,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Host brief information
+                * Brief host information
                 */
                 class HostBriefInfo : public AbstractModel
                 {
@@ -75,15 +75,15 @@ Parameter format: such as ins-instance
                     bool InstanceIDHasBeenSet() const;
 
                     /**
-                     * 获取Host QUUID (CWP internal unique identifier)
-                     * @return QUUID Host QUUID (CWP internal unique identifier)
+                     * 获取Host QUUID (unique ID of CWP)
+                     * @return QUUID Host QUUID (unique ID of CWP)
                      * 
                      */
                     std::string GetQUUID() const;
 
                     /**
-                     * 设置Host QUUID (CWP internal unique identifier)
-                     * @param _qUUID Host QUUID (CWP internal unique identifier)
+                     * 设置Host QUUID (unique ID of CWP)
+                     * @param _qUUID Host QUUID (unique ID of CWP)
                      * 
                      */
                     void SetQUUID(const std::string& _qUUID);
@@ -161,14 +161,14 @@ Parameter format: such as ins-instance
                     /**
                      * 获取CWP Agent status
 Enumeration value:
-ONLINE: Online
-OFFLINE: Offline
-UNINSTALLED: Not installed
+ONLINE: online
+OFFLINE: offline
+UNINSTALLED: not installed
                      * @return AgentStatus CWP Agent status
 Enumeration value:
-ONLINE: Online
-OFFLINE: Offline
-UNINSTALLED: Not installed
+ONLINE: online
+OFFLINE: offline
+UNINSTALLED: not installed
                      * 
                      */
                     std::string GetAgentStatus() const;
@@ -176,14 +176,14 @@ UNINSTALLED: Not installed
                     /**
                      * 设置CWP Agent status
 Enumeration value:
-ONLINE: Online
-OFFLINE: Offline
-UNINSTALLED: Not installed
+ONLINE: online
+OFFLINE: offline
+UNINSTALLED: not installed
                      * @param _agentStatus CWP Agent status
 Enumeration value:
-ONLINE: Online
-OFFLINE: Offline
-UNINSTALLED: Not installed
+ONLINE: online
+OFFLINE: offline
+UNINSTALLED: not installed
                      * 
                      */
                     void SetAgentStatus(const std::string& _agentStatus);
@@ -199,12 +199,12 @@ UNINSTALLED: Not installed
                      * 获取CVM instance status
 Enumeration value:
 RUNNING: running.
-STOPPED: Stopped
+STOPPED: stopped
 UNKNOWN: unknown
                      * @return InstanceStatus CVM instance status
 Enumeration value:
 RUNNING: running.
-STOPPED: Stopped
+STOPPED: stopped
 UNKNOWN: unknown
                      * 
                      */
@@ -214,12 +214,12 @@ UNKNOWN: unknown
                      * 设置CVM instance status
 Enumeration value:
 RUNNING: running.
-STOPPED: Stopped
+STOPPED: stopped
 UNKNOWN: unknown
                      * @param _instanceStatus CVM instance status
 Enumeration value:
 RUNNING: running.
-STOPPED: Stopped
+STOPPED: stopped
 UNKNOWN: unknown
                      * 
                      */
@@ -254,15 +254,15 @@ UNKNOWN: unknown
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取Account information belonging to
-                     * @return Account Account information belonging to
+                     * 获取Account information
+                     * @return Account Account information
                      * 
                      */
                     AccountBriefInfo GetAccount() const;
 
                     /**
-                     * 设置Account information belonging to
-                     * @param _account Account information belonging to
+                     * 设置Account information
+                     * @param _account Account information
                      * 
                      */
                     void SetAccount(const AccountBriefInfo& _account);
@@ -275,15 +275,15 @@ UNKNOWN: unknown
                     bool AccountHasBeenSet() const;
 
                     /**
-                     * 获取Asset tag list (CSIP internal assets)
-                     * @return TagItem Asset tag list (CSIP internal assets)
+                     * 获取List of asset tags (internal CSIP asset tags)
+                     * @return TagItem List of asset tags (internal CSIP asset tags)
                      * 
                      */
                     std::vector<MiniTagItem> GetTagItem() const;
 
                     /**
-                     * 设置Asset tag list (CSIP internal assets)
-                     * @param _tagItem Asset tag list (CSIP internal assets)
+                     * 设置List of asset tags (internal CSIP asset tags)
+                     * @param _tagItem List of asset tags (internal CSIP asset tags)
                      * 
                      */
                     void SetTagItem(const std::vector<MiniTagItem>& _tagItem);
@@ -296,15 +296,15 @@ UNKNOWN: unknown
                     bool TagItemHasBeenSet() const;
 
                     /**
-                     * 获取Tag list on cloud (Tag on cloud asset)
-                     * @return CloudTag Tag list on cloud (Tag on cloud asset)
+                     * 获取Tag list on the cloud (cloud asset tag)
+                     * @return CloudTag Tag list on the cloud (cloud asset tag)
                      * 
                      */
                     std::vector<Tag> GetCloudTag() const;
 
                     /**
-                     * 设置Tag list on cloud (Tag on cloud asset)
-                     * @param _cloudTag Tag list on cloud (Tag on cloud asset)
+                     * 设置Tag list on the cloud (cloud asset tag)
+                     * @param _cloudTag Tag list on the cloud (cloud asset tag)
                      * 
                      */
                     void SetCloudTag(const std::vector<Tag>& _cloudTag);
@@ -326,7 +326,7 @@ Parameter format: such as ins-instance
                     bool m_instanceIDHasBeenSet;
 
                     /**
-                     * Host QUUID (CWP internal unique identifier)
+                     * Host QUUID (unique ID of CWP)
                      */
                     std::string m_qUUID;
                     bool m_qUUIDHasBeenSet;
@@ -352,9 +352,9 @@ Parameter format: such as ins-instance
                     /**
                      * CWP Agent status
 Enumeration value:
-ONLINE: Online
-OFFLINE: Offline
-UNINSTALLED: Not installed
+ONLINE: online
+OFFLINE: offline
+UNINSTALLED: not installed
                      */
                     std::string m_agentStatus;
                     bool m_agentStatusHasBeenSet;
@@ -363,7 +363,7 @@ UNINSTALLED: Not installed
                      * CVM instance status
 Enumeration value:
 RUNNING: running.
-STOPPED: Stopped
+STOPPED: stopped
 UNKNOWN: unknown
                      */
                     std::string m_instanceStatus;
@@ -376,19 +376,19 @@ UNKNOWN: unknown
                     bool m_nameHasBeenSet;
 
                     /**
-                     * Account information belonging to
+                     * Account information
                      */
                     AccountBriefInfo m_account;
                     bool m_accountHasBeenSet;
 
                     /**
-                     * Asset tag list (CSIP internal assets)
+                     * List of asset tags (internal CSIP asset tags)
                      */
                     std::vector<MiniTagItem> m_tagItem;
                     bool m_tagItemHasBeenSet;
 
                     /**
-                     * Tag list on cloud (Tag on cloud asset)
+                     * Tag list on the cloud (cloud asset tag)
                      */
                     std::vector<Tag> m_cloudTag;
                     bool m_cloudTagHasBeenSet;

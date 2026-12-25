@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Host vulnerability component
+                * Vulnerable components on a host
                 */
                 class HostVulComponent : public AbstractModel
                 {
@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Host brief information</p>
-                     * @return HostInfo <p>Host brief information</p>
+                     * 获取<p>Brief host information</p>
+                     * @return HostInfo <p>Brief host information</p>
                      * 
                      */
                     HostBriefInfo GetHostInfo() const;
 
                     /**
-                     * 设置<p>Host brief information</p>
-                     * @param _hostInfo <p>Host brief information</p>
+                     * 设置<p>Brief host information</p>
+                     * @param _hostInfo <p>Brief host information</p>
                      * 
                      */
                     void SetHostInfo(const HostBriefInfo& _hostInfo);
@@ -132,15 +132,15 @@ namespace TencentCloud
                     bool ProcessIDHasBeenSet() const;
 
                     /**
-                     * 获取<p>Fix Command (only display)</p>
-                     * @return FixCommand <p>Fix Command (only display)</p>
+                     * 获取<p>Fix command (only display)</p>
+                     * @return FixCommand <p>Fix command (only display)</p>
                      * 
                      */
                     std::string GetFixCommand() const;
 
                     /**
-                     * 设置<p>Fix Command (only display)</p>
-                     * @param _fixCommand <p>Fix Command (only display)</p>
+                     * 设置<p>Fix command (only display)</p>
+                     * @param _fixCommand <p>Fix command (only display)</p>
                      * 
                      */
                     void SetFixCommand(const std::string& _fixCommand);
@@ -153,15 +153,15 @@ namespace TencentCloud
                     bool FixCommandHasBeenSet() const;
 
                     /**
-                     * 获取<p>Component name.</p>
-                     * @return Name <p>Component name.</p>
+                     * 获取<p>Component name</p>
+                     * @return Name <p>Component name</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置<p>Component name.</p>
-                     * @param _name <p>Component name.</p>
+                     * 设置<p>Component name</p>
+                     * @param _name <p>Component name</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -176,7 +176,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Host brief information</p>
+                     * <p>Brief host information</p>
                      */
                     HostBriefInfo m_hostInfo;
                     bool m_hostInfoHasBeenSet;
@@ -200,13 +200,13 @@ namespace TencentCloud
                     bool m_processIDHasBeenSet;
 
                     /**
-                     * <p>Fix Command (only display)</p>
+                     * <p>Fix command (only display)</p>
                      */
                     std::string m_fixCommand;
                     bool m_fixCommandHasBeenSet;
 
                     /**
-                     * <p>Component name.</p>
+                     * <p>Component name</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;

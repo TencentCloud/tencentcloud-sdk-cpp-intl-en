@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Reverse-check domain information
+                * Reverse domain lookup information.
                 */
                 class DomainInfo : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Domain name</p>
-                     * @return Domain <p>Domain name</p>
+                     * 获取<p>Domain.</p>
+                     * @return Domain <p>Domain.</p>
                      * 
                      */
                     std::string GetDomain() const;
 
                     /**
-                     * 设置<p>Domain name</p>
-                     * @param _domain <p>Domain name</p>
+                     * 设置<p>Domain.</p>
+                     * @param _domain <p>Domain.</p>
                      * 
                      */
                     void SetDomain(const std::string& _domain);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool DomainHasBeenSet() const;
 
                     /**
-                     * 获取<p>Analysis time</p>
-                     * @return AnalysisTime <p>Analysis time</p>
+                     * 获取<p>Analysis time.</p>
+                     * @return AnalysisTime <p>Analysis time.</p>
                      * 
                      */
                     std::string GetAnalysisTime() const;
 
                     /**
-                     * 设置<p>Analysis time</p>
-                     * @param _analysisTime <p>Analysis time</p>
+                     * 设置<p>Analysis time.</p>
+                     * @param _analysisTime <p>Analysis time.</p>
                      * 
                      */
                     void SetAnalysisTime(const std::string& _analysisTime);
@@ -112,13 +112,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Domain name</p>
+                     * <p>Domain.</p>
                      */
                     std::string m_domain;
                     bool m_domainHasBeenSet;
 
                     /**
-                     * <p>Analysis time</p>
+                     * <p>Analysis time.</p>
                      */
                     std::string m_analysisTime;
                     bool m_analysisTimeHasBeenSet;

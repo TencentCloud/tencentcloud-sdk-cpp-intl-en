@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Alarm location information (including cross-account AppID)</p>
-                     * @return Target <p>Alarm location information (including cross-account AppID)</p>
+                     * 获取<p>Alert locating information (including cross-account AppID).</p>
+                     * @return Target <p>Alert locating information (including cross-account AppID).</p>
                      * 
                      */
                     EdrAlertTarget GetTarget() const;
 
                     /**
-                     * 设置<p>Alarm location information (including cross-account AppID)</p>
-                     * @param _target <p>Alarm location information (including cross-account AppID)</p>
+                     * 设置<p>Alert locating information (including cross-account AppID).</p>
+                     * @param _target <p>Alert locating information (including cross-account AppID).</p>
                      * 
                      */
                     void SetTarget(const EdrAlertTarget& _target);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool TargetHasBeenSet() const;
 
                     /**
-                     * 获取<p>Group account member id</p>
-                     * @return MemberId <p>Group account member id</p>
+                     * 获取<p>Member id of the organization account.</p>
+                     * @return MemberId <p>Member id of the organization account.</p>
                      * 
                      */
                     std::vector<std::string> GetMemberId() const;
 
                     /**
-                     * 设置<p>Group account member id</p>
-                     * @param _memberId <p>Group account member id</p>
+                     * 设置<p>Member id of the organization account.</p>
+                     * @param _memberId <p>Member id of the organization account.</p>
                      * 
                      */
                     void SetMemberId(const std::vector<std::string>& _memberId);
@@ -88,13 +88,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Alarm location information (including cross-account AppID)</p>
+                     * <p>Alert locating information (including cross-account AppID).</p>
                      */
                     EdrAlertTarget m_target;
                     bool m_targetHasBeenSet;
 
                     /**
-                     * <p>Group account member id</p>
+                     * <p>Member id of the organization account.</p>
                      */
                     std::vector<std::string> m_memberId;
                     bool m_memberIdHasBeenSet;

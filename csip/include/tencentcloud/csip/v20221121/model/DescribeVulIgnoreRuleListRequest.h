@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool MemberIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Filter criteria support the following Name:</p><li>Keyword - Vulnerability name/remark, fuzzy matching</li><li>Switch - Switch status, filter value: 0 (off) / 1 (on)</li>
-                     * @return Filters <p>Filter criteria support the following Name:</p><li>Keyword - Vulnerability name/remark, fuzzy matching</li><li>Switch - Switch status, filter value: 0 (off) / 1 (on)</li>
+                     * 获取<p>Filter criteria. The following Name is supported:</p><li>Keyword - vulnerability name/remark, fuzzy matching</li><li>Switch - switch state. Filter value: 0 (off)/1 (on)</li>
+                     * @return Filters <p>Filter criteria. The following Name is supported:</p><li>Keyword - vulnerability name/remark, fuzzy matching</li><li>Switch - switch state. Filter value: 0 (off)/1 (on)</li>
                      * 
                      */
                     std::vector<Filters> GetFilters() const;
 
                     /**
-                     * 设置<p>Filter criteria support the following Name:</p><li>Keyword - Vulnerability name/remark, fuzzy matching</li><li>Switch - Switch status, filter value: 0 (off) / 1 (on)</li>
-                     * @param _filters <p>Filter criteria support the following Name:</p><li>Keyword - Vulnerability name/remark, fuzzy matching</li><li>Switch - Switch status, filter value: 0 (off) / 1 (on)</li>
+                     * 设置<p>Filter criteria. The following Name is supported:</p><li>Keyword - vulnerability name/remark, fuzzy matching</li><li>Switch - switch state. Filter value: 0 (off)/1 (on)</li>
+                     * @param _filters <p>Filter criteria. The following Name is supported:</p><li>Keyword - vulnerability name/remark, fuzzy matching</li><li>Switch - switch state. Filter value: 0 (off)/1 (on)</li>
                      * 
                      */
                     void SetFilters(const std::vector<Filters>& _filters);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取<p>Page size, default 10, maximum 100</p>
-                     * @return Limit <p>Page size, default 10, maximum 100</p>
+                     * 获取<p>Pagination size. Default: 10. Maximum: 100</p>
+                     * @return Limit <p>Pagination size. Default: 10. Maximum: 100</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置<p>Page size, default 10, maximum 100</p>
-                     * @param _limit <p>Page size, default 10, maximum 100</p>
+                     * 设置<p>Pagination size. Default: 10. Maximum: 100</p>
+                     * @param _limit <p>Pagination size. Default: 10. Maximum: 100</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取<p>Pagination offset, starting from 0.</p>
-                     * @return Offset <p>Pagination offset, starting from 0.</p>
+                     * 获取<p>Pagination offset, starts from 0</p>
+                     * @return Offset <p>Pagination offset, starts from 0</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置<p>Pagination offset, starting from 0.</p>
-                     * @param _offset <p>Pagination offset, starting from 0.</p>
+                     * 设置<p>Pagination offset, starts from 0</p>
+                     * @param _offset <p>Pagination offset, starts from 0</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取<p>Sorting order: asc (ascending)/ desc (descending order), default desc</p>
-                     * @return Order <p>Sorting order: asc (ascending)/ desc (descending order), default desc</p>
+                     * 获取<p>Sorting order: asc (in ascending order) / desc (in descending order). Default value: desc</p>
+                     * @return Order <p>Sorting order: asc (in ascending order) / desc (in descending order). Default value: desc</p>
                      * 
                      */
                     std::string GetOrder() const;
 
                     /**
-                     * 设置<p>Sorting order: asc (ascending)/ desc (descending order), default desc</p>
-                     * @param _order <p>Sorting order: asc (ascending)/ desc (descending order), default desc</p>
+                     * 设置<p>Sorting order: asc (in ascending order) / desc (in descending order). Default value: desc</p>
+                     * @param _order <p>Sorting order: asc (in ascending order) / desc (in descending order). Default value: desc</p>
                      * 
                      */
                     void SetOrder(const std::string& _order);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool OrderHasBeenSet() const;
 
                     /**
-                     * 获取<p>Sorting field. Default sorting order is by last update time (UpdateTime).</p>
-                     * @return By <p>Sorting field. Default sorting order is by last update time (UpdateTime).</p>
+                     * 获取<p>Sorting field. By default, items are sorted by update time (UpdateTime)</p>
+                     * @return By <p>Sorting field. By default, items are sorted by update time (UpdateTime)</p>
                      * 
                      */
                     std::string GetBy() const;
 
                     /**
-                     * 设置<p>Sorting field. Default sorting order is by last update time (UpdateTime).</p>
-                     * @param _by <p>Sorting field. Default sorting order is by last update time (UpdateTime).</p>
+                     * 设置<p>Sorting field. By default, items are sorted by update time (UpdateTime)</p>
+                     * @param _by <p>Sorting field. By default, items are sorted by update time (UpdateTime)</p>
                      * 
                      */
                     void SetBy(const std::string& _by);
@@ -178,31 +178,31 @@ namespace TencentCloud
                     bool m_memberIdHasBeenSet;
 
                     /**
-                     * <p>Filter criteria support the following Name:</p><li>Keyword - Vulnerability name/remark, fuzzy matching</li><li>Switch - Switch status, filter value: 0 (off) / 1 (on)</li>
+                     * <p>Filter criteria. The following Name is supported:</p><li>Keyword - vulnerability name/remark, fuzzy matching</li><li>Switch - switch state. Filter value: 0 (off)/1 (on)</li>
                      */
                     std::vector<Filters> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * <p>Page size, default 10, maximum 100</p>
+                     * <p>Pagination size. Default: 10. Maximum: 100</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * <p>Pagination offset, starting from 0.</p>
+                     * <p>Pagination offset, starts from 0</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * <p>Sorting order: asc (ascending)/ desc (descending order), default desc</p>
+                     * <p>Sorting order: asc (in ascending order) / desc (in descending order). Default value: desc</p>
                      */
                     std::string m_order;
                     bool m_orderHasBeenSet;
 
                     /**
-                     * <p>Sorting field. Default sorting order is by last update time (UpdateTime).</p>
+                     * <p>Sorting field. By default, items are sorted by update time (UpdateTime)</p>
                      */
                     std::string m_by;
                     bool m_byHasBeenSet;

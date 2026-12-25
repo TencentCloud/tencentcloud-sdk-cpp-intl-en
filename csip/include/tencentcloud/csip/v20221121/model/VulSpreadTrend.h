@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool DateHasBeenSet() const;
 
                     /**
-                     * 获取<p>Propagation trend numeric value of the date</p>
-                     * @return Trend <p>Propagation trend numeric value of the date</p>
+                     * 获取<p>Propagation trend value on this date</p>
+                     * @return Trend <p>Propagation trend value on this date</p>
                      * 
                      */
                     double GetTrend() const;
 
                     /**
-                     * 设置<p>Propagation trend numeric value of the date</p>
-                     * @param _trend <p>Propagation trend numeric value of the date</p>
+                     * 设置<p>Propagation trend value on this date</p>
+                     * @param _trend <p>Propagation trend value on this date</p>
                      * 
                      */
                     void SetTrend(const double& _trend);
@@ -97,7 +97,7 @@ namespace TencentCloud
                     bool m_dateHasBeenSet;
 
                     /**
-                     * <p>Propagation trend numeric value of the date</p>
+                     * <p>Propagation trend value on this date</p>
                      */
                     double m_trend;
                     bool m_trendHasBeenSet;

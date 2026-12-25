@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool ListHasBeenSet() const;
 
                     /**
-                     * 获取<p>Total number of secrets.</p>
-                     * @return TotalCount <p>Total number of secrets.</p>
+                     * 获取<p>Total number of secrets</p>
+                     * @return TotalCount <p>Total number of secrets</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -81,7 +81,7 @@ namespace TencentCloud
                     bool m_listHasBeenSet;
 
                     /**
-                     * <p>Total number of secrets.</p>
+                     * <p>Total number of secrets</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;

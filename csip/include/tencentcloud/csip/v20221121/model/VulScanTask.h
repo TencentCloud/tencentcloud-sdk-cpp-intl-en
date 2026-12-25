@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool JobIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Associated user appid of the task</p>
-                     * @return AppId <p>Associated user appid of the task</p>
+                     * 获取<p>appid of the task's associated user</p>
+                     * @return AppId <p>appid of the task's associated user</p>
                      * 
                      */
                     uint64_t GetAppId() const;
 
                     /**
-                     * 设置<p>Associated user appid of the task</p>
-                     * @param _appId <p>Associated user appid of the task</p>
+                     * 设置<p>appid of the task's associated user</p>
+                     * @param _appId <p>appid of the task's associated user</p>
                      * 
                      */
                     void SetAppId(const uint64_t& _appId);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool AppIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Task type</p><p>Enumeration value:</p><ul><li>0: One-click scan</li><li>1: Period scanning</li></ul>
-                     * @return TaskType <p>Task type</p><p>Enumeration value:</p><ul><li>0: One-click scan</li><li>1: Period scanning</li></ul>
+                     * 获取<p>Task type</p><p>Enumeration values:</p><ul><li>0: One-click scan</li><li>1: Period scanning</li></ul>
+                     * @return TaskType <p>Task type</p><p>Enumeration values:</p><ul><li>0: One-click scan</li><li>1: Period scanning</li></ul>
                      * 
                      */
                     uint64_t GetTaskType() const;
 
                     /**
-                     * 设置<p>Task type</p><p>Enumeration value:</p><ul><li>0: One-click scan</li><li>1: Period scanning</li></ul>
-                     * @param _taskType <p>Task type</p><p>Enumeration value:</p><ul><li>0: One-click scan</li><li>1: Period scanning</li></ul>
+                     * 设置<p>Task type</p><p>Enumeration values:</p><ul><li>0: One-click scan</li><li>1: Period scanning</li></ul>
+                     * @param _taskType <p>Task type</p><p>Enumeration values:</p><ul><li>0: One-click scan</li><li>1: Period scanning</li></ul>
                      * 
                      */
                     void SetTaskType(const uint64_t& _taskType);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool TaskTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Vulnerability type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
-                     * @return VulCategory <p>Vulnerability type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+                     * 获取<p>Vulnerability classification</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+                     * @return VulCategory <p>Vulnerability classification</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
                      * 
                      */
                     std::vector<std::string> GetVulCategory() const;
 
                     /**
-                     * 设置<p>Vulnerability type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
-                     * @param _vulCategory <p>Vulnerability type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+                     * 设置<p>Vulnerability classification</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+                     * @param _vulCategory <p>Vulnerability classification</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
                      * 
                      */
                     void SetVulCategory(const std::vector<std::string>& _vulCategory);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool VulNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>kb name.</p>
-                     * @return KbName <p>kb name.</p>
+                     * 获取<p>kb name</p>
+                     * @return KbName <p>kb name</p>
                      * 
                      */
                     std::vector<std::string> GetKbName() const;
 
                     /**
-                     * 设置<p>kb name.</p>
-                     * @param _kbName <p>kb name.</p>
+                     * 设置<p>kb name</p>
+                     * @param _kbName <p>kb name</p>
                      * 
                      */
                     void SetKbName(const std::vector<std::string>& _kbName);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool KbNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether an emergency vulnerability</p><p>Enumeration value:</p><ul><li>0: No</li><li>1: Yes</li></ul>
-                     * @return Emergency <p>Whether an emergency vulnerability</p><p>Enumeration value:</p><ul><li>0: No</li><li>1: Yes</li></ul>
+                     * 获取<p>Whether it is an urgent vulnerability</p><p>Enumeration values:</p><ul><li>0: no</li><li>1: yes</li></ul>
+                     * @return Emergency <p>Whether it is an urgent vulnerability</p><p>Enumeration values:</p><ul><li>0: no</li><li>1: yes</li></ul>
                      * 
                      */
                     uint64_t GetEmergency() const;
 
                     /**
-                     * 设置<p>Whether an emergency vulnerability</p><p>Enumeration value:</p><ul><li>0: No</li><li>1: Yes</li></ul>
-                     * @param _emergency <p>Whether an emergency vulnerability</p><p>Enumeration value:</p><ul><li>0: No</li><li>1: Yes</li></ul>
+                     * 设置<p>Whether it is an urgent vulnerability</p><p>Enumeration values:</p><ul><li>0: no</li><li>1: yes</li></ul>
+                     * @param _emergency <p>Whether it is an urgent vulnerability</p><p>Enumeration values:</p><ul><li>0: no</li><li>1: yes</li></ul>
                      * 
                      */
                     void SetEmergency(const uint64_t& _emergency);
@@ -278,15 +278,15 @@ namespace TencentCloud
                     bool EndTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Scan status (INITIALIZING: Initialization, SCANNING: Scanning, SUCCESS: Scan successful, TOTAL_FAIL: Total scan failure)</p><p>Enumeration value:</p><ul><li>STOPPED: Stopped</li></ul>
-                     * @return Status <p>Scan status (INITIALIZING: Initialization, SCANNING: Scanning, SUCCESS: Scan successful, TOTAL_FAIL: Total scan failure)</p><p>Enumeration value:</p><ul><li>STOPPED: Stopped</li></ul>
+                     * 获取<p>Scan status (INITIALIZING: initialization, SCANNING: scanning, SUCCESS: scan successful, TOTAL_FAIL: total scan failure)</p><p>Enumeration values:</p><ul><li>STOPPED: stopped</li></ul>
+                     * @return Status <p>Scan status (INITIALIZING: initialization, SCANNING: scanning, SUCCESS: scan successful, TOTAL_FAIL: total scan failure)</p><p>Enumeration values:</p><ul><li>STOPPED: stopped</li></ul>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置<p>Scan status (INITIALIZING: Initialization, SCANNING: Scanning, SUCCESS: Scan successful, TOTAL_FAIL: Total scan failure)</p><p>Enumeration value:</p><ul><li>STOPPED: Stopped</li></ul>
-                     * @param _status <p>Scan status (INITIALIZING: Initialization, SCANNING: Scanning, SUCCESS: Scan successful, TOTAL_FAIL: Total scan failure)</p><p>Enumeration value:</p><ul><li>STOPPED: Stopped</li></ul>
+                     * 设置<p>Scan status (INITIALIZING: initialization, SCANNING: scanning, SUCCESS: scan successful, TOTAL_FAIL: total scan failure)</p><p>Enumeration values:</p><ul><li>STOPPED: stopped</li></ul>
+                     * @param _status <p>Scan status (INITIALIZING: initialization, SCANNING: scanning, SUCCESS: scan successful, TOTAL_FAIL: total scan failure)</p><p>Enumeration values:</p><ul><li>STOPPED: stopped</li></ul>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -299,15 +299,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>Vulnerability threat level</p><p>Enumeration value:</p><ul><li>LOW: Low risk</li><li>MEDIUM: Medium risk</li><li>HIGH: High risk</li><li>CRITICAL: Critical</li></ul>
-                     * @return Level <p>Vulnerability threat level</p><p>Enumeration value:</p><ul><li>LOW: Low risk</li><li>MEDIUM: Medium risk</li><li>HIGH: High risk</li><li>CRITICAL: Critical</li></ul>
+                     * 获取<p>Vulnerability threat level</p><p>Enumeration values:</p><ul><li>LOW: low risk</li><li>MEDIUM: medium risk</li><li>HIGH: high risk</li><li>CRITICAL: critical</li></ul>
+                     * @return Level <p>Vulnerability threat level</p><p>Enumeration values:</p><ul><li>LOW: low risk</li><li>MEDIUM: medium risk</li><li>HIGH: high risk</li><li>CRITICAL: critical</li></ul>
                      * 
                      */
                     std::vector<std::string> GetLevel() const;
 
                     /**
-                     * 设置<p>Vulnerability threat level</p><p>Enumeration value:</p><ul><li>LOW: Low risk</li><li>MEDIUM: Medium risk</li><li>HIGH: High risk</li><li>CRITICAL: Critical</li></ul>
-                     * @param _level <p>Vulnerability threat level</p><p>Enumeration value:</p><ul><li>LOW: Low risk</li><li>MEDIUM: Medium risk</li><li>HIGH: High risk</li><li>CRITICAL: Critical</li></ul>
+                     * 设置<p>Vulnerability threat level</p><p>Enumeration values:</p><ul><li>LOW: low risk</li><li>MEDIUM: medium risk</li><li>HIGH: high risk</li><li>CRITICAL: critical</li></ul>
+                     * @param _level <p>Vulnerability threat level</p><p>Enumeration values:</p><ul><li>LOW: low risk</li><li>MEDIUM: medium risk</li><li>HIGH: high risk</li><li>CRITICAL: critical</li></ul>
                      * 
                      */
                     void SetLevel(const std::vector<std::string>& _level);
@@ -320,15 +320,15 @@ namespace TencentCloud
                     bool LevelHasBeenSet() const;
 
                     /**
-                     * 获取<p>Scanning method</p><p>Enumeration value:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li><li>VersionComparePOC: version comparison+POC detection</li></ul>
-                     * @return Method <p>Scanning method</p><p>Enumeration value:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li><li>VersionComparePOC: version comparison+POC detection</li></ul>
+                     * 获取<p>Scan mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li><li>VersionComparePOC: version comparison + POC detection</li></ul>
+                     * @return Method <p>Scan mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li><li>VersionComparePOC: version comparison + POC detection</li></ul>
                      * 
                      */
                     std::vector<std::string> GetMethod() const;
 
                     /**
-                     * 设置<p>Scanning method</p><p>Enumeration value:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li><li>VersionComparePOC: version comparison+POC detection</li></ul>
-                     * @param _method <p>Scanning method</p><p>Enumeration value:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li><li>VersionComparePOC: version comparison+POC detection</li></ul>
+                     * 设置<p>Scan mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li><li>VersionComparePOC: version comparison + POC detection</li></ul>
+                     * @param _method <p>Scan mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li><li>VersionComparePOC: version comparison + POC detection</li></ul>
                      * 
                      */
                     void SetMethod(const std::vector<std::string>& _method);
@@ -362,15 +362,15 @@ namespace TencentCloud
                     bool AssetListHasBeenSet() const;
 
                     /**
-                     * 获取<p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Selected excluded assets</li></ul>
-                     * @return AssetRange <p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Selected excluded assets</li></ul>
+                     * 获取<p>Asset scope</p><p>Enumeration values:</p><ul><li>0: ALL</li><li>1: Custom assets</li><li>2: Custom Excluded</li></ul>
+                     * @return AssetRange <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: ALL</li><li>1: Custom assets</li><li>2: Custom Excluded</li></ul>
                      * 
                      */
                     uint64_t GetAssetRange() const;
 
                     /**
-                     * 设置<p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Selected excluded assets</li></ul>
-                     * @param _assetRange <p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Selected excluded assets</li></ul>
+                     * 设置<p>Asset scope</p><p>Enumeration values:</p><ul><li>0: ALL</li><li>1: Custom assets</li><li>2: Custom Excluded</li></ul>
+                     * @param _assetRange <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: ALL</li><li>1: Custom assets</li><li>2: Custom Excluded</li></ul>
                      * 
                      */
                     void SetAssetRange(const uint64_t& _assetRange);
@@ -397,19 +397,19 @@ namespace TencentCloud
                     bool m_jobIdHasBeenSet;
 
                     /**
-                     * <p>Associated user appid of the task</p>
+                     * <p>appid of the task's associated user</p>
                      */
                     uint64_t m_appId;
                     bool m_appIdHasBeenSet;
 
                     /**
-                     * <p>Task type</p><p>Enumeration value:</p><ul><li>0: One-click scan</li><li>1: Period scanning</li></ul>
+                     * <p>Task type</p><p>Enumeration values:</p><ul><li>0: One-click scan</li><li>1: Period scanning</li></ul>
                      */
                     uint64_t m_taskType;
                     bool m_taskTypeHasBeenSet;
 
                     /**
-                     * <p>Vulnerability type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+                     * <p>Vulnerability classification</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
                      */
                     std::vector<std::string> m_vulCategory;
                     bool m_vulCategoryHasBeenSet;
@@ -421,13 +421,13 @@ namespace TencentCloud
                     bool m_vulNameHasBeenSet;
 
                     /**
-                     * <p>kb name.</p>
+                     * <p>kb name</p>
                      */
                     std::vector<std::string> m_kbName;
                     bool m_kbNameHasBeenSet;
 
                     /**
-                     * <p>Whether an emergency vulnerability</p><p>Enumeration value:</p><ul><li>0: No</li><li>1: Yes</li></ul>
+                     * <p>Whether it is an urgent vulnerability</p><p>Enumeration values:</p><ul><li>0: no</li><li>1: yes</li></ul>
                      */
                     uint64_t m_emergency;
                     bool m_emergencyHasBeenSet;
@@ -451,19 +451,19 @@ namespace TencentCloud
                     bool m_endTimeHasBeenSet;
 
                     /**
-                     * <p>Scan status (INITIALIZING: Initialization, SCANNING: Scanning, SUCCESS: Scan successful, TOTAL_FAIL: Total scan failure)</p><p>Enumeration value:</p><ul><li>STOPPED: Stopped</li></ul>
+                     * <p>Scan status (INITIALIZING: initialization, SCANNING: scanning, SUCCESS: scan successful, TOTAL_FAIL: total scan failure)</p><p>Enumeration values:</p><ul><li>STOPPED: stopped</li></ul>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * <p>Vulnerability threat level</p><p>Enumeration value:</p><ul><li>LOW: Low risk</li><li>MEDIUM: Medium risk</li><li>HIGH: High risk</li><li>CRITICAL: Critical</li></ul>
+                     * <p>Vulnerability threat level</p><p>Enumeration values:</p><ul><li>LOW: low risk</li><li>MEDIUM: medium risk</li><li>HIGH: high risk</li><li>CRITICAL: critical</li></ul>
                      */
                     std::vector<std::string> m_level;
                     bool m_levelHasBeenSet;
 
                     /**
-                     * <p>Scanning method</p><p>Enumeration value:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li><li>VersionComparePOC: version comparison+POC detection</li></ul>
+                     * <p>Scan mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li><li>VersionComparePOC: version comparison + POC detection</li></ul>
                      */
                     std::vector<std::string> m_method;
                     bool m_methodHasBeenSet;
@@ -475,7 +475,7 @@ namespace TencentCloud
                     bool m_assetListHasBeenSet;
 
                     /**
-                     * <p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Selected excluded assets</li></ul>
+                     * <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: ALL</li><li>1: Custom assets</li><li>2: Custom Excluded</li></ul>
                      */
                     uint64_t m_assetRange;
                     bool m_assetRangeHasBeenSet;

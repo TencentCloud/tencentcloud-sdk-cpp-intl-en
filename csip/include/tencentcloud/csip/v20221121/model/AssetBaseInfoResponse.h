@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool VpcNameHasBeenSet() const;
 
                     /**
-                     * 获取Asset name
-                     * @return AssetName Asset name
+                     * 获取Asset name.
+                     * @return AssetName Asset name.
                      * 
                      */
                     std::string GetAssetName() const;
 
                     /**
-                     * 设置Asset name
-                     * @param _assetName Asset name
+                     * 设置Asset name.
+                     * @param _assetName Asset name.
                      * 
                      */
                     void SetAssetName(const std::string& _assetName);
@@ -195,15 +195,15 @@ namespace TencentCloud
                     bool RegionHasBeenSet() const;
 
                     /**
-                     * 获取Asset type
-                     * @return AssetType Asset type
+                     * 获取Asset type.
+                     * @return AssetType Asset type.
                      * 
                      */
                     std::string GetAssetType() const;
 
                     /**
-                     * 设置Asset type
-                     * @param _assetType Asset type
+                     * 设置Asset type.
+                     * @param _assetType Asset type.
                      * 
                      */
                     void SetAssetType(const std::string& _assetType);
@@ -671,7 +671,7 @@ namespace TencentCloud
                     bool m_vpcNameHasBeenSet;
 
                     /**
-                     * Asset name
+                     * Asset name.
                      */
                     std::string m_assetName;
                     bool m_assetNameHasBeenSet;
@@ -701,7 +701,7 @@ namespace TencentCloud
                     bool m_regionHasBeenSet;
 
                     /**
-                     * Asset type
+                     * Asset type.
                      */
                     std::string m_assetType;
                     bool m_assetTypeHasBeenSet;

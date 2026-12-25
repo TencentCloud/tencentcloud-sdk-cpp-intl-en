@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool TimeoutHasBeenSet() const;
 
                     /**
-                     * 获取<p>Asset scope (0-all assets, 1-Custom assets, 2-remove asset, 3-automatic asset match)</p>
-                     * @return AssetRange <p>Asset scope (0-all assets, 1-Custom assets, 2-remove asset, 3-automatic asset match)</p>
+                     * 获取<p>Asset scope (0 - all assets, 1 - custom asset, 2 - remove asset, 3 - automatic asset match)</p>
+                     * @return AssetRange <p>Asset scope (0 - all assets, 1 - custom asset, 2 - remove asset, 3 - automatic asset match)</p>
                      * 
                      */
                     int64_t GetAssetRange() const;
 
                     /**
-                     * 设置<p>Asset scope (0-all assets, 1-Custom assets, 2-remove asset, 3-automatic asset match)</p>
-                     * @param _assetRange <p>Asset scope (0-all assets, 1-Custom assets, 2-remove asset, 3-automatic asset match)</p>
+                     * 设置<p>Asset scope (0 - all assets, 1 - custom asset, 2 - remove asset, 3 - automatic asset match)</p>
+                     * @param _assetRange <p>Asset scope (0 - all assets, 1 - custom asset, 2 - remove asset, 3 - automatic asset match)</p>
                      * 
                      */
                     void SetAssetRange(const int64_t& _assetRange);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool AssetRangeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Scanning method (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
-                     * @return Method <p>Scanning method (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
+                     * 获取<p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
+                     * @return Method <p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
                      * 
                      */
                     std::vector<std::string> GetMethod() const;
 
                     /**
-                     * 设置<p>Scanning method (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
-                     * @param _method <p>Scanning method (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
+                     * 设置<p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
+                     * @param _method <p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
                      * 
                      */
                     void SetMethod(const std::vector<std::string>& _method);
@@ -169,15 +169,15 @@ namespace TencentCloud
                     bool KbNoHasBeenSet() const;
 
                     /**
-                     * 获取<p>Vulnerability scan type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
-                     * @return VulCategory <p>Vulnerability scan type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+                     * 获取<p>Vulnerability scan type</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+                     * @return VulCategory <p>Vulnerability scan type</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
                      * 
                      */
                     std::vector<std::string> GetVulCategory() const;
 
                     /**
-                     * 设置<p>Vulnerability scan type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
-                     * @param _vulCategory <p>Vulnerability scan type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+                     * 设置<p>Vulnerability scan type</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+                     * @param _vulCategory <p>Vulnerability scan type</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
                      * 
                      */
                     void SetVulCategory(const std::vector<std::string>& _vulCategory);
@@ -190,15 +190,15 @@ namespace TencentCloud
                     bool VulCategoryHasBeenSet() const;
 
                     /**
-                     * 获取<p>Vulnerability level (INVALID: Invalid, INFO: Notification, LOW: Low risk, MEDIUM: Medium risk, HIGH: High risk, CRITICAL: Critical)</p>
-                     * @return Level <p>Vulnerability level (INVALID: Invalid, INFO: Notification, LOW: Low risk, MEDIUM: Medium risk, HIGH: High risk, CRITICAL: Critical)</p>
+                     * 获取<p>Vulnerability level (INVALID: invalid, INFO: notification, LOW: low risk, MEDIUM: medium risk, HIGH: high risk, CRITICAL: critical)</p>
+                     * @return Level <p>Vulnerability level (INVALID: invalid, INFO: notification, LOW: low risk, MEDIUM: medium risk, HIGH: high risk, CRITICAL: critical)</p>
                      * 
                      */
                     std::vector<std::string> GetLevel() const;
 
                     /**
-                     * 设置<p>Vulnerability level (INVALID: Invalid, INFO: Notification, LOW: Low risk, MEDIUM: Medium risk, HIGH: High risk, CRITICAL: Critical)</p>
-                     * @param _level <p>Vulnerability level (INVALID: Invalid, INFO: Notification, LOW: Low risk, MEDIUM: Medium risk, HIGH: High risk, CRITICAL: Critical)</p>
+                     * 设置<p>Vulnerability level (INVALID: invalid, INFO: notification, LOW: low risk, MEDIUM: medium risk, HIGH: high risk, CRITICAL: critical)</p>
+                     * @param _level <p>Vulnerability level (INVALID: invalid, INFO: notification, LOW: low risk, MEDIUM: medium risk, HIGH: high risk, CRITICAL: critical)</p>
                      * 
                      */
                     void SetLevel(const std::vector<std::string>& _level);
@@ -211,15 +211,15 @@ namespace TencentCloud
                     bool LevelHasBeenSet() const;
 
                     /**
-                     * 获取<p>Asset list (UUID list)</p>
-                     * @return AssetList <p>Asset list (UUID list)</p>
+                     * 获取<p>Asset list (Quuid list)</p>
+                     * @return AssetList <p>Asset list (Quuid list)</p>
                      * 
                      */
                     std::vector<std::string> GetAssetList() const;
 
                     /**
-                     * 设置<p>Asset list (UUID list)</p>
-                     * @param _assetList <p>Asset list (UUID list)</p>
+                     * 设置<p>Asset list (Quuid list)</p>
+                     * @param _assetList <p>Asset list (Quuid list)</p>
                      * 
                      */
                     void SetAssetList(const std::vector<std::string>& _assetList);
@@ -261,13 +261,13 @@ namespace TencentCloud
                     bool m_timeoutHasBeenSet;
 
                     /**
-                     * <p>Asset scope (0-all assets, 1-Custom assets, 2-remove asset, 3-automatic asset match)</p>
+                     * <p>Asset scope (0 - all assets, 1 - custom asset, 2 - remove asset, 3 - automatic asset match)</p>
                      */
                     int64_t m_assetRange;
                     bool m_assetRangeHasBeenSet;
 
                     /**
-                     * <p>Scanning method (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
+                     * <p>Scan mode (VersionCompare: version comparison, POC: POC detection, VersionComparePOC: version comparison + POC detection)</p>
                      */
                     std::vector<std::string> m_method;
                     bool m_methodHasBeenSet;
@@ -291,19 +291,19 @@ namespace TencentCloud
                     bool m_kbNoHasBeenSet;
 
                     /**
-                     * <p>Vulnerability scan type</p><p>Enumeration value:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
+                     * <p>Vulnerability scan type</p><p>Enumeration values:</p><ul><li>LINUX: Linux software vulnerability</li><li>WINDOWS: Windows system patch</li><li>WEB_CMS: Web-CMS vulnerability</li><li>APPLICATION: Application vulnerability</li><li>EMERGENCY: Emergency vulnerability</li></ul>
                      */
                     std::vector<std::string> m_vulCategory;
                     bool m_vulCategoryHasBeenSet;
 
                     /**
-                     * <p>Vulnerability level (INVALID: Invalid, INFO: Notification, LOW: Low risk, MEDIUM: Medium risk, HIGH: High risk, CRITICAL: Critical)</p>
+                     * <p>Vulnerability level (INVALID: invalid, INFO: notification, LOW: low risk, MEDIUM: medium risk, HIGH: high risk, CRITICAL: critical)</p>
                      */
                     std::vector<std::string> m_level;
                     bool m_levelHasBeenSet;
 
                     /**
-                     * <p>Asset list (UUID list)</p>
+                     * <p>Asset list (Quuid list)</p>
                      */
                     std::vector<std::string> m_assetList;
                     bool m_assetListHasBeenSet;

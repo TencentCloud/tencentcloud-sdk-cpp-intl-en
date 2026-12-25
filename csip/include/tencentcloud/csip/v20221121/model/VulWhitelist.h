@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool RemarkHasBeenSet() const;
 
                     /**
-                     * 获取<p>Account</p>
-                     * @return AppId <p>Account</p>
+                     * 获取<p>Associated account</p>
+                     * @return AppId <p>Associated account</p>
                      * 
                      */
                     uint64_t GetAppId() const;
 
                     /**
-                     * 设置<p>Account</p>
-                     * @param _appId <p>Account</p>
+                     * 设置<p>Associated account</p>
+                     * @param _appId <p>Associated account</p>
                      * 
                      */
                     void SetAppId(const uint64_t& _appId);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool UpdateTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Policy switch (0-off, 1-on)</p>
-                     * @return Switch <p>Policy switch (0-off, 1-on)</p>
+                     * 获取<p>Policy switch (0: off, 1: on)</p>
+                     * @return Switch <p>Policy switch (0: off, 1: on)</p>
                      * 
                      */
                     int64_t GetSwitch() const;
 
                     /**
-                     * 设置<p>Policy switch (0-off, 1-on)</p>
-                     * @param _switch <p>Policy switch (0-off, 1-on)</p>
+                     * 设置<p>Policy switch (0: off, 1: on)</p>
+                     * @param _switch <p>Policy switch (0: off, 1: on)</p>
                      * 
                      */
                     void SetSwitch(const int64_t& _switch);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool SwitchHasBeenSet() const;
 
                     /**
-                     * 获取<p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Self-selected Assets</li><li>2: Select all excluded asset</li></ul>
-                     * @return AssetRange <p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Self-selected Assets</li><li>2: Select all excluded asset</li></ul>
+                     * 获取<p>Asset scope</p><p>Enumeration values:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Select all excluded assets</li></ul>
+                     * @return AssetRange <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Select all excluded assets</li></ul>
                      * 
                      */
                     uint64_t GetAssetRange() const;
 
                     /**
-                     * 设置<p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Self-selected Assets</li><li>2: Select all excluded asset</li></ul>
-                     * @param _assetRange <p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Self-selected Assets</li><li>2: Select all excluded asset</li></ul>
+                     * 设置<p>Asset scope</p><p>Enumeration values:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Select all excluded assets</li></ul>
+                     * @param _assetRange <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Select all excluded assets</li></ul>
                      * 
                      */
                     void SetAssetRange(const uint64_t& _assetRange);
@@ -236,15 +236,15 @@ namespace TencentCloud
                     bool KBIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Vulnerability Id</p>
-                     * @return VulId <p>Vulnerability Id</p>
+                     * 获取<p>vulnerability Id</p>
+                     * @return VulId <p>vulnerability Id</p>
                      * 
                      */
                     uint64_t GetVulId() const;
 
                     /**
-                     * 设置<p>Vulnerability Id</p>
-                     * @param _vulId <p>Vulnerability Id</p>
+                     * 设置<p>vulnerability Id</p>
+                     * @param _vulId <p>vulnerability Id</p>
                      * 
                      */
                     void SetVulId(const uint64_t& _vulId);
@@ -277,7 +277,7 @@ namespace TencentCloud
                     bool m_remarkHasBeenSet;
 
                     /**
-                     * <p>Account</p>
+                     * <p>Associated account</p>
                      */
                     uint64_t m_appId;
                     bool m_appIdHasBeenSet;
@@ -295,13 +295,13 @@ namespace TencentCloud
                     bool m_updateTimeHasBeenSet;
 
                     /**
-                     * <p>Policy switch (0-off, 1-on)</p>
+                     * <p>Policy switch (0: off, 1: on)</p>
                      */
                     int64_t m_switch;
                     bool m_switchHasBeenSet;
 
                     /**
-                     * <p>Asset scope</p><p>Enumeration value:</p><ul><li>0: All assets</li><li>1: Self-selected Assets</li><li>2: Select all excluded asset</li></ul>
+                     * <p>Asset scope</p><p>Enumeration values:</p><ul><li>0: All assets</li><li>1: Custom assets</li><li>2: Select all excluded assets</li></ul>
                      */
                     uint64_t m_assetRange;
                     bool m_assetRangeHasBeenSet;
@@ -313,7 +313,7 @@ namespace TencentCloud
                     bool m_kBIdHasBeenSet;
 
                     /**
-                     * <p>Vulnerability Id</p>
+                     * <p>vulnerability Id</p>
                      */
                     uint64_t m_vulId;
                     bool m_vulIdHasBeenSet;

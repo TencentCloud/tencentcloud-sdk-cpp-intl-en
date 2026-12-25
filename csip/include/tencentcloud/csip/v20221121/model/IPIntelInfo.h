@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * IP threat intelligence information (obtained through the TIX IPAnalysis API)
+                * IP threat intelligence information (obtained through the TIX IPAnalysis API).
                 */
                 class IPIntelInfo : public AbstractModel
                 {
@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Intelligence tag (such as Common Trojan, vulnerability software, Stealer Trojan)</p>
-                     * @return Tags <p>Intelligence tag (such as Common Trojan, vulnerability software, Stealer Trojan)</p>
+                     * 获取<p>Threat intelligence tags (such as common trojan, vulnerable software, and password-stealing trojan).</p>
+                     * @return Tags <p>Threat intelligence tags (such as common trojan, vulnerable software, and password-stealing trojan).</p>
                      * 
                      */
                     std::vector<std::string> GetTags() const;
 
                     /**
-                     * 设置<p>Intelligence tag (such as Common Trojan, vulnerability software, Stealer Trojan)</p>
-                     * @param _tags <p>Intelligence tag (such as Common Trojan, vulnerability software, Stealer Trojan)</p>
+                     * 设置<p>Threat intelligence tags (such as common trojan, vulnerable software, and password-stealing trojan).</p>
+                     * @param _tags <p>Threat intelligence tags (such as common trojan, vulnerable software, and password-stealing trojan).</p>
                      * 
                      */
                     void SetTags(const std::vector<std::string>& _tags);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool TagsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Analysis basis</p>
-                     * @return Basis <p>Analysis basis</p>
+                     * 获取<p>Analysis basis.</p>
+                     * @return Basis <p>Analysis basis.</p>
                      * 
                      */
                     std::string GetBasis() const;
 
                     /**
-                     * 设置<p>Analysis basis</p>
-                     * @param _basis <p>Analysis basis</p>
+                     * 设置<p>Analysis basis.</p>
+                     * @param _basis <p>Analysis basis.</p>
                      * 
                      */
                     void SetBasis(const std::string& _basis);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool BasisHasBeenSet() const;
 
                     /**
-                     * 获取<p>Associated operator</p>
-                     * @return ISP <p>Associated operator</p>
+                     * 获取<p>ISP.</p>
+                     * @return ISP <p>ISP.</p>
                      * 
                      */
                     std::string GetISP() const;
 
                     /**
-                     * 设置<p>Associated operator</p>
-                     * @param _iSP <p>Associated operator</p>
+                     * 设置<p>ISP.</p>
+                     * @param _iSP <p>ISP.</p>
                      * 
                      */
                     void SetISP(const std::string& _iSP);
@@ -111,15 +111,15 @@ namespace TencentCloud
                     bool ISPHasBeenSet() const;
 
                     /**
-                     * 获取<p>Location</p>
-                     * @return Location <p>Location</p>
+                     * 获取<p>Geolocation.</p>
+                     * @return Location <p>Geolocation.</p>
                      * 
                      */
                     std::string GetLocation() const;
 
                     /**
-                     * 设置<p>Location</p>
-                     * @param _location <p>Location</p>
+                     * 设置<p>Geolocation.</p>
+                     * @param _location <p>Geolocation.</p>
                      * 
                      */
                     void SetLocation(const std::string& _location);
@@ -132,15 +132,15 @@ namespace TencentCloud
                     bool LocationHasBeenSet() const;
 
                     /**
-                     * 获取<p>Family gang</p>
-                     * @return Characteristic <p>Family gang</p>
+                     * 获取<p>Family or gang.</p>
+                     * @return Characteristic <p>Family or gang.</p>
                      * 
                      */
                     std::string GetCharacteristic() const;
 
                     /**
-                     * 设置<p>Family gang</p>
-                     * @param _characteristic <p>Family gang</p>
+                     * 设置<p>Family or gang.</p>
+                     * @param _characteristic <p>Family or gang.</p>
                      * 
                      */
                     void SetCharacteristic(const std::string& _characteristic);
@@ -153,15 +153,15 @@ namespace TencentCloud
                     bool CharacteristicHasBeenSet() const;
 
                     /**
-                     * 获取<p>IP profiling</p>
-                     * @return Purpose <p>IP profiling</p>
+                     * 获取<p>IP profile.</p>
+                     * @return Purpose <p>IP profile.</p>
                      * 
                      */
                     std::string GetPurpose() const;
 
                     /**
-                     * 设置<p>IP profiling</p>
-                     * @param _purpose <p>IP profiling</p>
+                     * 设置<p>IP profile.</p>
+                     * @param _purpose <p>IP profile.</p>
                      * 
                      */
                     void SetPurpose(const std::string& _purpose);
@@ -174,15 +174,15 @@ namespace TencentCloud
                     bool PurposeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Reverse-check domain name list</p>
-                     * @return Referer <p>Reverse-check domain name list</p>
+                     * 获取<p>List of reverse-resolved domain names.</p>
+                     * @return Referer <p>List of reverse-resolved domain names.</p>
                      * 
                      */
                     std::vector<DomainInfo> GetReferer() const;
 
                     /**
-                     * 设置<p>Reverse-check domain name list</p>
-                     * @param _referer <p>Reverse-check domain name list</p>
+                     * 设置<p>List of reverse-resolved domain names.</p>
+                     * @param _referer <p>List of reverse-resolved domain names.</p>
                      * 
                      */
                     void SetReferer(const std::vector<DomainInfo>& _referer);
@@ -197,43 +197,43 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Intelligence tag (such as Common Trojan, vulnerability software, Stealer Trojan)</p>
+                     * <p>Threat intelligence tags (such as common trojan, vulnerable software, and password-stealing trojan).</p>
                      */
                     std::vector<std::string> m_tags;
                     bool m_tagsHasBeenSet;
 
                     /**
-                     * <p>Analysis basis</p>
+                     * <p>Analysis basis.</p>
                      */
                     std::string m_basis;
                     bool m_basisHasBeenSet;
 
                     /**
-                     * <p>Associated operator</p>
+                     * <p>ISP.</p>
                      */
                     std::string m_iSP;
                     bool m_iSPHasBeenSet;
 
                     /**
-                     * <p>Location</p>
+                     * <p>Geolocation.</p>
                      */
                     std::string m_location;
                     bool m_locationHasBeenSet;
 
                     /**
-                     * <p>Family gang</p>
+                     * <p>Family or gang.</p>
                      */
                     std::string m_characteristic;
                     bool m_characteristicHasBeenSet;
 
                     /**
-                     * <p>IP profiling</p>
+                     * <p>IP profile.</p>
                      */
                     std::string m_purpose;
                     bool m_purposeHasBeenSet;
 
                     /**
-                     * <p>Reverse-check domain name list</p>
+                     * <p>List of reverse-resolved domain names.</p>
                      */
                     std::vector<DomainInfo> m_referer;
                     bool m_refererHasBeenSet;

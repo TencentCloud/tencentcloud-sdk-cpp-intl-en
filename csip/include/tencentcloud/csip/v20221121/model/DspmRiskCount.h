@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Number of Pending Risks
-                     * @return UnprocessedRisk Number of Pending Risks
+                     * 获取<p>Number of pending risks</p>
+                     * @return UnprocessedRisk <p>Number of pending risks</p>
                      * 
                      */
                     int64_t GetUnprocessedRisk() const;
 
                     /**
-                     * 设置Number of Pending Risks
-                     * @param _unprocessedRisk Number of Pending Risks
+                     * 设置<p>Number of pending risks</p>
+                     * @param _unprocessedRisk <p>Number of pending risks</p>
                      * 
                      */
                     void SetUnprocessedRisk(const int64_t& _unprocessedRisk);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool UnprocessedRiskHasBeenSet() const;
 
                     /**
-                     * 获取Configuration risk count
-                     * @return ConfigurationRisk Configuration risk count
+                     * 获取<p>Number of configuration risks</p>
+                     * @return ConfigurationRisk <p>Number of configuration risks</p>
                      * @deprecated
                      */
                     int64_t GetConfigurationRisk() const;
 
                     /**
-                     * 设置Configuration risk count
-                     * @param _configurationRisk Configuration risk count
+                     * 设置<p>Number of configuration risks</p>
+                     * @param _configurationRisk <p>Number of configuration risks</p>
                      * @deprecated
                      */
                     void SetConfigurationRisk(const int64_t& _configurationRisk);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ConfigurationRiskHasBeenSet() const;
 
                     /**
-                     * 获取Baseline risk count
-                     * @return BaselineDeviation Baseline risk count
+                     * 获取<p>Baseline risk count</p>
+                     * @return BaselineDeviation <p>Baseline risk count</p>
                      * @deprecated
                      */
                     int64_t GetBaselineDeviation() const;
 
                     /**
-                     * 设置Baseline risk count
-                     * @param _baselineDeviation Baseline risk count
+                     * 设置<p>Baseline risk count</p>
+                     * @param _baselineDeviation <p>Baseline risk count</p>
                      * @deprecated
                      */
                     void SetBaselineDeviation(const int64_t& _baselineDeviation);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool BaselineDeviationHasBeenSet() const;
 
                     /**
-                     * 获取Number of leakage risks
-                     * @return LeakDetection Number of leakage risks
+                     * 获取<p>Number of leakage risks</p>
+                     * @return LeakDetection <p>Number of leakage risks</p>
                      * @deprecated
                      */
                     int64_t GetLeakDetection() const;
 
                     /**
-                     * 设置Number of leakage risks
-                     * @param _leakDetection Number of leakage risks
+                     * 设置<p>Number of leakage risks</p>
+                     * @param _leakDetection <p>Number of leakage risks</p>
                      * @deprecated
                      */
                     void SetLeakDetection(const int64_t& _leakDetection);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool LeakDetectionHasBeenSet() const;
 
                     /**
-                     * 获取Number of SQL abnormal behavior risks
-                     * @return SQLBehaviorAnomaly Number of SQL abnormal behavior risks
+                     * 获取<p>Number of SQL abnormal behavior risks</p>
+                     * @return SQLBehaviorAnomaly <p>Number of SQL abnormal behavior risks</p>
                      * 
                      */
                     int64_t GetSQLBehaviorAnomaly() const;
 
                     /**
-                     * 设置Number of SQL abnormal behavior risks
-                     * @param _sQLBehaviorAnomaly Number of SQL abnormal behavior risks
+                     * 设置<p>Number of SQL abnormal behavior risks</p>
+                     * @param _sQLBehaviorAnomaly <p>Number of SQL abnormal behavior risks</p>
                      * 
                      */
                     void SetSQLBehaviorAnomaly(const int64_t& _sQLBehaviorAnomaly);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool SQLBehaviorAnomalyHasBeenSet() const;
 
                     /**
-                     * 获取Number of permission exception risks
-                     * @return PermissionAnomaly Number of permission exception risks
+                     * 获取<p>Number of permission exception risks</p>
+                     * @return PermissionAnomaly <p>Number of permission exception risks</p>
                      * 
                      */
                     int64_t GetPermissionAnomaly() const;
 
                     /**
-                     * 设置Number of permission exception risks
-                     * @param _permissionAnomaly Number of permission exception risks
+                     * 设置<p>Number of permission exception risks</p>
+                     * @param _permissionAnomaly <p>Number of permission exception risks</p>
                      * 
                      */
                     void SetPermissionAnomaly(const int64_t& _permissionAnomaly);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool PermissionAnomalyHasBeenSet() const;
 
                     /**
-                     * 获取Number of login behavior anomaly risks
-                     * @return LoginBehaviorAnomaly Number of login behavior anomaly risks
+                     * 获取<p>Number of login behavior anomaly risks</p>
+                     * @return LoginBehaviorAnomaly <p>Number of login behavior anomaly risks</p>
                      * 
                      */
                     int64_t GetLoginBehaviorAnomaly() const;
 
                     /**
-                     * 设置Number of login behavior anomaly risks
-                     * @param _loginBehaviorAnomaly Number of login behavior anomaly risks
+                     * 设置<p>Number of login behavior anomaly risks</p>
+                     * @param _loginBehaviorAnomaly <p>Number of login behavior anomaly risks</p>
                      * 
                      */
                     void SetLoginBehaviorAnomaly(const int64_t& _loginBehaviorAnomaly);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool LoginBehaviorAnomalyHasBeenSet() const;
 
                     /**
-                     * 获取Number of attack surface risks
-                     * @return AttackSurfaceRisk Number of attack surface risks
+                     * 获取<p>Number of attack surface risks</p>
+                     * @return AttackSurfaceRisk <p>Number of attack surface risks</p>
                      * 
                      */
                     int64_t GetAttackSurfaceRisk() const;
 
                     /**
-                     * 设置Number of attack surface risks
-                     * @param _attackSurfaceRisk Number of attack surface risks
+                     * 设置<p>Number of attack surface risks</p>
+                     * @param _attackSurfaceRisk <p>Number of attack surface risks</p>
                      * 
                      */
                     void SetAttackSurfaceRisk(const int64_t& _attackSurfaceRisk);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool AttackSurfaceRiskHasBeenSet() const;
 
                     /**
-                     * 获取Number of sensitive operations on the account
-                     * @return AccountSensitiveOperation Number of sensitive operations on the account
+                     * 获取<p>Count of sensitive operations on the account</p>
+                     * @return AccountSensitiveOperation <p>Count of sensitive operations on the account</p>
                      * 
                      */
                     int64_t GetAccountSensitiveOperation() const;
 
                     /**
-                     * 设置Number of sensitive operations on the account
-                     * @param _accountSensitiveOperation Number of sensitive operations on the account
+                     * 设置<p>Count of sensitive operations on the account</p>
+                     * @param _accountSensitiveOperation <p>Count of sensitive operations on the account</p>
                      * 
                      */
                     void SetAccountSensitiveOperation(const int64_t& _accountSensitiveOperation);
@@ -236,15 +236,15 @@ namespace TencentCloud
                     bool AccountSensitiveOperationHasBeenSet() const;
 
                     /**
-                     * 获取Pending alarm count
-                     * @return UnprocessedAlarm Pending alarm count
+                     * 获取<p>Number of pending alarms</p>
+                     * @return UnprocessedAlarm <p>Number of pending alarms</p>
                      * 
                      */
                     int64_t GetUnprocessedAlarm() const;
 
                     /**
-                     * 设置Pending alarm count
-                     * @param _unprocessedAlarm Pending alarm count
+                     * 设置<p>Number of pending alarms</p>
+                     * @param _unprocessedAlarm <p>Number of pending alarms</p>
                      * 
                      */
                     void SetUnprocessedAlarm(const int64_t& _unprocessedAlarm);
@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool UnprocessedAlarmHasBeenSet() const;
 
                     /**
-                     * 获取Newly-added event alarm
-                     * @return NumOfNewAlarmEvent Newly-added event alarm
+                     * 获取<p>Add new event alarm</p>
+                     * @return NumOfNewAlarmEvent <p>Add new event alarm</p>
                      * 
                      */
                     int64_t GetNumOfNewAlarmEvent() const;
 
                     /**
-                     * 设置Newly-added event alarm
-                     * @param _numOfNewAlarmEvent Newly-added event alarm
+                     * 设置<p>Add new event alarm</p>
+                     * @param _numOfNewAlarmEvent <p>Add new event alarm</p>
                      * 
                      */
                     void SetNumOfNewAlarmEvent(const int64_t& _numOfNewAlarmEvent);
@@ -278,15 +278,15 @@ namespace TencentCloud
                     bool NumOfNewAlarmEventHasBeenSet() const;
 
                     /**
-                     * 获取Newly-added configuration risk
-                     * @return NumOfNewConfigRisk Newly-added configuration risk
+                     * 获取<p>New configuration risk</p>
+                     * @return NumOfNewConfigRisk <p>New configuration risk</p>
                      * 
                      */
                     int64_t GetNumOfNewConfigRisk() const;
 
                     /**
-                     * 设置Newly-added configuration risk
-                     * @param _numOfNewConfigRisk Newly-added configuration risk
+                     * 设置<p>New configuration risk</p>
+                     * @param _numOfNewConfigRisk <p>New configuration risk</p>
                      * 
                      */
                     void SetNumOfNewConfigRisk(const int64_t& _numOfNewConfigRisk);
@@ -298,79 +298,133 @@ namespace TencentCloud
                      */
                     bool NumOfNewConfigRiskHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Number of account risk entries</p>
+                     * @return AccountRisk <p>Number of account risk entries</p>
+                     * 
+                     */
+                    int64_t GetAccountRisk() const;
+
+                    /**
+                     * 设置<p>Number of account risk entries</p>
+                     * @param _accountRisk <p>Number of account risk entries</p>
+                     * 
+                     */
+                    void SetAccountRisk(const int64_t& _accountRisk);
+
+                    /**
+                     * 判断参数 AccountRisk 是否已赋值
+                     * @return AccountRisk 是否已赋值
+                     * 
+                     */
+                    bool AccountRiskHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Number of configuration risk entries</p>
+                     * @return ConfigRisk <p>Number of configuration risk entries</p>
+                     * 
+                     */
+                    int64_t GetConfigRisk() const;
+
+                    /**
+                     * 设置<p>Number of configuration risk entries</p>
+                     * @param _configRisk <p>Number of configuration risk entries</p>
+                     * 
+                     */
+                    void SetConfigRisk(const int64_t& _configRisk);
+
+                    /**
+                     * 判断参数 ConfigRisk 是否已赋值
+                     * @return ConfigRisk 是否已赋值
+                     * 
+                     */
+                    bool ConfigRiskHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Number of Pending Risks
+                     * <p>Number of pending risks</p>
                      */
                     int64_t m_unprocessedRisk;
                     bool m_unprocessedRiskHasBeenSet;
 
                     /**
-                     * Configuration risk count
+                     * <p>Number of configuration risks</p>
                      */
                     int64_t m_configurationRisk;
                     bool m_configurationRiskHasBeenSet;
 
                     /**
-                     * Baseline risk count
+                     * <p>Baseline risk count</p>
                      */
                     int64_t m_baselineDeviation;
                     bool m_baselineDeviationHasBeenSet;
 
                     /**
-                     * Number of leakage risks
+                     * <p>Number of leakage risks</p>
                      */
                     int64_t m_leakDetection;
                     bool m_leakDetectionHasBeenSet;
 
                     /**
-                     * Number of SQL abnormal behavior risks
+                     * <p>Number of SQL abnormal behavior risks</p>
                      */
                     int64_t m_sQLBehaviorAnomaly;
                     bool m_sQLBehaviorAnomalyHasBeenSet;
 
                     /**
-                     * Number of permission exception risks
+                     * <p>Number of permission exception risks</p>
                      */
                     int64_t m_permissionAnomaly;
                     bool m_permissionAnomalyHasBeenSet;
 
                     /**
-                     * Number of login behavior anomaly risks
+                     * <p>Number of login behavior anomaly risks</p>
                      */
                     int64_t m_loginBehaviorAnomaly;
                     bool m_loginBehaviorAnomalyHasBeenSet;
 
                     /**
-                     * Number of attack surface risks
+                     * <p>Number of attack surface risks</p>
                      */
                     int64_t m_attackSurfaceRisk;
                     bool m_attackSurfaceRiskHasBeenSet;
 
                     /**
-                     * Number of sensitive operations on the account
+                     * <p>Count of sensitive operations on the account</p>
                      */
                     int64_t m_accountSensitiveOperation;
                     bool m_accountSensitiveOperationHasBeenSet;
 
                     /**
-                     * Pending alarm count
+                     * <p>Number of pending alarms</p>
                      */
                     int64_t m_unprocessedAlarm;
                     bool m_unprocessedAlarmHasBeenSet;
 
                     /**
-                     * Newly-added event alarm
+                     * <p>Add new event alarm</p>
                      */
                     int64_t m_numOfNewAlarmEvent;
                     bool m_numOfNewAlarmEventHasBeenSet;
 
                     /**
-                     * Newly-added configuration risk
+                     * <p>New configuration risk</p>
                      */
                     int64_t m_numOfNewConfigRisk;
                     bool m_numOfNewConfigRiskHasBeenSet;
+
+                    /**
+                     * <p>Number of account risk entries</p>
+                     */
+                    int64_t m_accountRisk;
+                    bool m_accountRiskHasBeenSet;
+
+                    /**
+                     * <p>Number of configuration risk entries</p>
+                     */
+                    int64_t m_configRisk;
+                    bool m_configRiskHasBeenSet;
 
                 };
             }

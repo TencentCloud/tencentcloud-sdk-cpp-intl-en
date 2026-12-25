@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool VulIDHasBeenSet() const;
 
                     /**
-                     * 获取<p>Component name.</p>
-                     * @return Name <p>Component name.</p>
+                     * 获取<p>Component name</p>
+                     * @return Name <p>Component name</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置<p>Component name.</p>
-                     * @param _name <p>Component name.</p>
+                     * 设置<p>Component name</p>
+                     * @param _name <p>Component name</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool MemberIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Filter conditions array, multi-condition with each other are AND relationship<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching for host name/IP/InstanceID)</p>
-                     * @return Filters <p>Filter conditions array, multi-condition with each other are AND relationship<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching for host name/IP/InstanceID)</p>
+                     * 获取<p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching for host name/IP/InstanceID)</p>
+                     * @return Filters <p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching for host name/IP/InstanceID)</p>
                      * 
                      */
                     std::vector<Filters> GetFilters() const;
 
                     /**
-                     * 设置<p>Filter conditions array, multi-condition with each other are AND relationship<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching for host name/IP/InstanceID)</p>
-                     * @param _filters <p>Filter conditions array, multi-condition with each other are AND relationship<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching for host name/IP/InstanceID)</p>
+                     * 设置<p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching for host name/IP/InstanceID)</p>
+                     * @param _filters <p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching for host name/IP/InstanceID)</p>
                      * 
                      */
                     void SetFilters(const std::vector<Filters>& _filters);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
-                     * @return Limit <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
+                     * 获取<p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
+                     * @return Limit <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置<p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
-                     * @param _limit <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
+                     * 设置<p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
+                     * @param _limit <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取<p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
-                     * @return Offset <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
+                     * 获取<p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
+                     * @return Offset <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置<p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
-                     * @param _offset <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
+                     * 设置<p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
+                     * @param _offset <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -178,7 +178,7 @@ namespace TencentCloud
                     bool m_vulIDHasBeenSet;
 
                     /**
-                     * <p>Component name.</p>
+                     * <p>Component name</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
@@ -190,19 +190,19 @@ namespace TencentCloud
                     bool m_memberIdHasBeenSet;
 
                     /**
-                     * <p>Filter conditions array, multi-condition with each other are AND relationship<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching for host name/IP/InstanceID)</p>
+                     * <p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching for host name/IP/InstanceID)</p>
                      */
                     std::vector<Filters> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
+                     * <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
+                     * <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;

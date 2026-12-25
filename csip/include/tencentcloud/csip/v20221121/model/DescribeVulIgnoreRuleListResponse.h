@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Allowlist</p>
-                     * @return List <p>Allowlist</p>
+                     * 获取<p>allowlist</p>
+                     * @return List <p>allowlist</p>
                      * 
                      */
                     std::vector<VulWhitelist> GetList() const;
@@ -75,7 +75,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Allowlist</p>
+                     * <p>allowlist</p>
                      */
                     std::vector<VulWhitelist> m_list;
                     bool m_listHasBeenSet;

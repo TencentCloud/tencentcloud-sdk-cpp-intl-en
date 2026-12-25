@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool MemberIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Filter condition array. Multi-condition with each other is AND relationship<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filter<br>Keyword: Keyword fuzzy search (multiple words use | to separate, fuzzy matching for vulnerability name/CVEID)<br>Category: Vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: Remediation status<br>Label: VPR risk tag<br>InstanceID: Instance ID<br>CheckMethod: Detection method</p>
-                     * @return Filters <p>Filter condition array. Multi-condition with each other is AND relationship<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filter<br>Keyword: Keyword fuzzy search (multiple words use | to separate, fuzzy matching for vulnerability name/CVEID)<br>Category: Vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: Remediation status<br>Label: VPR risk tag<br>InstanceID: Instance ID<br>CheckMethod: Detection method</p>
+                     * 获取<p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filtering<br>Keyword: keyword fuzzy search (use | to separate multiple words, fuzzy matching for vulnerability name/CVEID)<br>Category: vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: remediation status<br>Label: VPR risk tag<br>InstanceID: instance ID<br>CheckMethod: detection method</p>
+                     * @return Filters <p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filtering<br>Keyword: keyword fuzzy search (use | to separate multiple words, fuzzy matching for vulnerability name/CVEID)<br>Category: vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: remediation status<br>Label: VPR risk tag<br>InstanceID: instance ID<br>CheckMethod: detection method</p>
                      * 
                      */
                     std::vector<Filters> GetFilters() const;
 
                     /**
-                     * 设置<p>Filter condition array. Multi-condition with each other is AND relationship<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filter<br>Keyword: Keyword fuzzy search (multiple words use | to separate, fuzzy matching for vulnerability name/CVEID)<br>Category: Vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: Remediation status<br>Label: VPR risk tag<br>InstanceID: Instance ID<br>CheckMethod: Detection method</p>
-                     * @param _filters <p>Filter condition array. Multi-condition with each other is AND relationship<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filter<br>Keyword: Keyword fuzzy search (multiple words use | to separate, fuzzy matching for vulnerability name/CVEID)<br>Category: Vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: Remediation status<br>Label: VPR risk tag<br>InstanceID: Instance ID<br>CheckMethod: Detection method</p>
+                     * 设置<p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filtering<br>Keyword: keyword fuzzy search (use | to separate multiple words, fuzzy matching for vulnerability name/CVEID)<br>Category: vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: remediation status<br>Label: VPR risk tag<br>InstanceID: instance ID<br>CheckMethod: detection method</p>
+                     * @param _filters <p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filtering<br>Keyword: keyword fuzzy search (use | to separate multiple words, fuzzy matching for vulnerability name/CVEID)<br>Category: vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: remediation status<br>Label: VPR risk tag<br>InstanceID: instance ID<br>CheckMethod: detection method</p>
                      * 
                      */
                     void SetFilters(const std::vector<Filters>& _filters);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
-                     * @return Limit <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
+                     * 获取<p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
+                     * @return Limit <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置<p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
-                     * @param _limit <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
+                     * 设置<p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
+                     * @param _limit <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取<p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
-                     * @return Offset <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
+                     * 获取<p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
+                     * @return Offset <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置<p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
-                     * @param _offset <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
+                     * 设置<p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
+                     * @param _offset <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取<p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
-                     * @return Order <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
+                     * 获取<p>Sorting order<br>Enumeration values:<br>ASC: ascending<br>DESC: descending<br>Default value: DESC</p>
+                     * @return Order <p>Sorting order<br>Enumeration values:<br>ASC: ascending<br>DESC: descending<br>Default value: DESC</p>
                      * 
                      */
                     std::string GetOrder() const;
 
                     /**
-                     * 设置<p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
-                     * @param _order <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
+                     * 设置<p>Sorting order<br>Enumeration values:<br>ASC: ascending<br>DESC: descending<br>Default value: DESC</p>
+                     * @param _order <p>Sorting order<br>Enumeration values:<br>ASC: ascending<br>DESC: descending<br>Default value: DESC</p>
                      * 
                      */
                     void SetOrder(const std::string& _order);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool OrderHasBeenSet() const;
 
                     /**
-                     * 获取<p>Sorting field<br>Enumeration value:<br>LatestScanTime: latest scan time<br>Default value: LatestScanTime</p>
-                     * @return By <p>Sorting field<br>Enumeration value:<br>LatestScanTime: latest scan time<br>Default value: LatestScanTime</p>
+                     * 获取<p>Sorting field<br>Enumeration values:<br>LatestScanTime: Latest scan time<br>Default value: LatestScanTime</p>
+                     * @return By <p>Sorting field<br>Enumeration values:<br>LatestScanTime: Latest scan time<br>Default value: LatestScanTime</p>
                      * 
                      */
                     std::string GetBy() const;
 
                     /**
-                     * 设置<p>Sorting field<br>Enumeration value:<br>LatestScanTime: latest scan time<br>Default value: LatestScanTime</p>
-                     * @param _by <p>Sorting field<br>Enumeration value:<br>LatestScanTime: latest scan time<br>Default value: LatestScanTime</p>
+                     * 设置<p>Sorting field<br>Enumeration values:<br>LatestScanTime: Latest scan time<br>Default value: LatestScanTime</p>
+                     * @param _by <p>Sorting field<br>Enumeration values:<br>LatestScanTime: Latest scan time<br>Default value: LatestScanTime</p>
                      * 
                      */
                     void SetBy(const std::string& _by);
@@ -178,31 +178,31 @@ namespace TencentCloud
                     bool m_memberIdHasBeenSet;
 
                     /**
-                     * <p>Filter condition array. Multi-condition with each other is AND relationship<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filter<br>Keyword: Keyword fuzzy search (multiple words use | to separate, fuzzy matching for vulnerability name/CVEID)<br>Category: Vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: Remediation status<br>Label: VPR risk tag<br>InstanceID: Instance ID<br>CheckMethod: Detection method</p>
+                     * <p>Criteria array, multi-condition uses AND relationship with each other<br>Supported Filter.Name:<br>CVSSLevel: CVSS level filtering<br>Keyword: keyword fuzzy search (use | to separate multiple words, fuzzy matching for vulnerability name/CVEID)<br>Category: vulnerability category (LINUX/WEB_CMS/APPLICATION/EMERGENCY)<br>VPRLevel: VPR rating<br>RiskStatus: remediation status<br>Label: VPR risk tag<br>InstanceID: instance ID<br>CheckMethod: detection method</p>
                      */
                     std::vector<Filters> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
+                     * <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
+                     * <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
+                     * <p>Sorting order<br>Enumeration values:<br>ASC: ascending<br>DESC: descending<br>Default value: DESC</p>
                      */
                     std::string m_order;
                     bool m_orderHasBeenSet;
 
                     /**
-                     * <p>Sorting field<br>Enumeration value:<br>LatestScanTime: latest scan time<br>Default value: LatestScanTime</p>
+                     * <p>Sorting field<br>Enumeration values:<br>LatestScanTime: Latest scan time<br>Default value: LatestScanTime</p>
                      */
                     std::string m_by;
                     bool m_byHasBeenSet;

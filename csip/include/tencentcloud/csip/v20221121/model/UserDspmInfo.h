@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取APPID
-                     * @return AppID APPID
+                     * 获取<p>APPID</p>
+                     * @return AppID <p>APPID</p>
                      * 
                      */
                     int64_t GetAppID() const;
 
                     /**
-                     * 设置APPID
-                     * @param _appID APPID
+                     * 设置<p>APPID</p>
+                     * @param _appID <p>APPID</p>
                      * 
                      */
                     void SetAppID(const int64_t& _appID);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool AppIDHasBeenSet() const;
 
                     /**
-                     * 获取UIN
-                     * @return Uin UIN
+                     * 获取<p>UIN</p>
+                     * @return Uin <p>UIN</p>
                      * 
                      */
                     std::string GetUin() const;
 
                     /**
-                     * 设置UIN
-                     * @param _uin UIN
+                     * 设置<p>UIN</p>
+                     * @param _uin <p>UIN</p>
                      * 
                      */
                     void SetUin(const std::string& _uin);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool UinHasBeenSet() const;
 
                     /**
-                     * 获取Account nickname
-                     * @return NickName Account nickname
+                     * 获取<p>Account nickname.</p>
+                     * @return NickName <p>Account nickname.</p>
                      * 
                      */
                     std::string GetNickName() const;
 
                     /**
-                     * 设置Account nickname
-                     * @param _nickName Account nickname
+                     * 设置<p>Account nickname.</p>
+                     * @param _nickName <p>Account nickname.</p>
                      * 
                      */
                     void SetNickName(const std::string& _nickName);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool NickNameHasBeenSet() const;
 
                     /**
-                     * 获取Number of database assets under the account
-                     * @return AssetNum Number of database assets under the account
+                     * 获取<p>Number of database assets under the account</p>
+                     * @return AssetNum <p>Number of database assets under the account</p>
                      * 
                      */
                     int64_t GetAssetNum() const;
 
                     /**
-                     * 设置Number of database assets under the account
-                     * @param _assetNum Number of database assets under the account
+                     * 设置<p>Number of database assets under the account</p>
+                     * @param _assetNum <p>Number of database assets under the account</p>
                      * 
                      */
                     void SetAssetNum(const int64_t& _assetNum);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool AssetNumHasBeenSet() const;
 
                     /**
-                     * 获取Number of security analysis database assets enabled under the account
-                     * @return UsedAssetNum Number of security analysis database assets enabled under the account
+                     * 获取<p>Number of security analysis database assets enabled under the account</p>
+                     * @return UsedAssetNum <p>Number of security analysis database assets enabled under the account</p>
                      * 
                      */
                     int64_t GetUsedAssetNum() const;
 
                     /**
-                     * 设置Number of security analysis database assets enabled under the account
-                     * @param _usedAssetNum Number of security analysis database assets enabled under the account
+                     * 设置<p>Number of security analysis database assets enabled under the account</p>
+                     * @param _usedAssetNum <p>Number of security analysis database assets enabled under the account</p>
                      * 
                      */
                     void SetUsedAssetNum(const int64_t& _usedAssetNum);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool UsedAssetNumHasBeenSet() const;
 
                     /**
-                     * 获取Whether it is shared. 1: shared; 2: not shared
-                     * @return IsShared Whether it is shared. 1: shared; 2: not shared
+                     * 获取<p>Whether it is shared. 1: shared. 2: not shared.</p>
+                     * @return IsShared <p>Whether it is shared. 1: shared. 2: not shared.</p>
                      * 
                      */
                     int64_t GetIsShared() const;
 
                     /**
-                     * 设置Whether it is shared. 1: shared; 2: not shared
-                     * @param _isShared Whether it is shared. 1: shared; 2: not shared
+                     * 设置<p>Whether it is shared. 1: shared. 2: not shared.</p>
+                     * @param _isShared <p>Whether it is shared. 1: shared. 2: not shared.</p>
                      * 
                      */
                     void SetIsShared(const int64_t& _isShared);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool IsSharedHasBeenSet() const;
 
                     /**
-                     * 获取Whether to purchase separately. 1: separate purchase; 2: not purchased separately
-                     * @return IsSelfBuy Whether to purchase separately. 1: separate purchase; 2: not purchased separately
+                     * 获取<p>Whether to purchase separately. 1: purchased separately; 2: not purchased separately</p>
+                     * @return IsSelfBuy <p>Whether to purchase separately. 1: purchased separately; 2: not purchased separately</p>
                      * 
                      */
                     int64_t GetIsSelfBuy() const;
 
                     /**
-                     * 设置Whether to purchase separately. 1: separate purchase; 2: not purchased separately
-                     * @param _isSelfBuy Whether to purchase separately. 1: separate purchase; 2: not purchased separately
+                     * 设置<p>Whether to purchase separately. 1: purchased separately; 2: not purchased separately</p>
+                     * @param _isSelfBuy <p>Whether to purchase separately. 1: purchased separately; 2: not purchased separately</p>
                      * 
                      */
                     void SetIsSelfBuy(const int64_t& _isSelfBuy);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool IsSelfBuyHasBeenSet() const;
 
                     /**
-                     * 获取Quota source account
-                     * @return ShareFromAppID Quota source account
+                     * 获取<p>Quota source account</p>
+                     * @return ShareFromAppID <p>Quota source account</p>
                      * 
                      */
                     int64_t GetShareFromAppID() const;
 
                     /**
-                     * 设置Quota source account
-                     * @param _shareFromAppID Quota source account
+                     * 设置<p>Quota source account</p>
+                     * @param _shareFromAppID <p>Quota source account</p>
                      * 
                      */
                     void SetShareFromAppID(const int64_t& _shareFromAppID);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool ShareFromAppIDHasBeenSet() const;
 
                     /**
-                     * 获取Cloud type (0: Tencent Cloud; 1: Amazon Web Services; 2: Microsoft Azure; 3: Google Cloud; 4: Alibaba Cloud; 5: Huawei Cloud)
-                     * @return CloudType Cloud type (0: Tencent Cloud; 1: Amazon Web Services; 2: Microsoft Azure; 3: Google Cloud; 4: Alibaba Cloud; 5: Huawei Cloud)
+                     * 获取<p>Cloud type (0: Tencent Cloud 1: Amazon Web Services 2: Microsoft Azure 3: Google Cloud 4: Alibaba Cloud 5: Huawei Cloud)</p>
+                     * @return CloudType <p>Cloud type (0: Tencent Cloud 1: Amazon Web Services 2: Microsoft Azure 3: Google Cloud 4: Alibaba Cloud 5: Huawei Cloud)</p>
                      * 
                      */
                     int64_t GetCloudType() const;
 
                     /**
-                     * 设置Cloud type (0: Tencent Cloud; 1: Amazon Web Services; 2: Microsoft Azure; 3: Google Cloud; 4: Alibaba Cloud; 5: Huawei Cloud)
-                     * @param _cloudType Cloud type (0: Tencent Cloud; 1: Amazon Web Services; 2: Microsoft Azure; 3: Google Cloud; 4: Alibaba Cloud; 5: Huawei Cloud)
+                     * 设置<p>Cloud type (0: Tencent Cloud 1: Amazon Web Services 2: Microsoft Azure 3: Google Cloud 4: Alibaba Cloud 5: Huawei Cloud)</p>
+                     * @param _cloudType <p>Cloud type (0: Tencent Cloud 1: Amazon Web Services 2: Microsoft Azure 3: Google Cloud 4: Alibaba Cloud 5: Huawei Cloud)</p>
                      * 
                      */
                     void SetCloudType(const int64_t& _cloudType);
@@ -236,15 +236,15 @@ namespace TencentCloud
                     bool CloudTypeHasBeenSet() const;
 
                     /**
-                     * 获取Whether the account is isolated
-                     * @return IsIsolating Whether the account is isolated
+                     * 获取<p>Whether the account is isolated</p>
+                     * @return IsIsolating <p>Whether the account is isolated</p>
                      * 
                      */
                     bool GetIsIsolating() const;
 
                     /**
-                     * 设置Whether the account is isolated
-                     * @param _isIsolating Whether the account is isolated
+                     * 设置<p>Whether the account is isolated</p>
+                     * @param _isIsolating <p>Whether the account is isolated</p>
                      * 
                      */
                     void SetIsIsolating(const bool& _isIsolating);
@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool IsIsolatingHasBeenSet() const;
 
                     /**
-                     * 获取Whether data clearing is underway
-                     * @return IsDataCleaning Whether data clearing is underway
+                     * 获取<p>Whether data clearing is underway</p>
+                     * @return IsDataCleaning <p>Whether data clearing is underway</p>
                      * 
                      */
                     bool GetIsDataCleaning() const;
 
                     /**
-                     * 设置Whether data clearing is underway
-                     * @param _isDataCleaning Whether data clearing is underway
+                     * 设置<p>Whether data clearing is underway</p>
+                     * @param _isDataCleaning <p>Whether data clearing is underway</p>
                      * 
                      */
                     void SetIsDataCleaning(const bool& _isDataCleaning);
@@ -277,73 +277,127 @@ namespace TencentCloud
                      */
                     bool IsDataCleaningHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Group account role (member-ordinary member/admin-admin/delegatedAdmin-delegated admin). It is empty for non-group accounts.</p>
+                     * @return Role <p>Group account role (member-ordinary member/admin-admin/delegatedAdmin-delegated admin). It is empty for non-group accounts.</p>
+                     * 
+                     */
+                    std::string GetRole() const;
+
+                    /**
+                     * 设置<p>Group account role (member-ordinary member/admin-admin/delegatedAdmin-delegated admin). It is empty for non-group accounts.</p>
+                     * @param _role <p>Group account role (member-ordinary member/admin-admin/delegatedAdmin-delegated admin). It is empty for non-group accounts.</p>
+                     * 
+                     */
+                    void SetRole(const std::string& _role);
+
+                    /**
+                     * 判断参数 Role 是否已赋值
+                     * @return Role 是否已赋值
+                     * 
+                     */
+                    bool RoleHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Department name, empty for unassigned departments or non-group accounts</p>
+                     * @return NodeName <p>Department name, empty for unassigned departments or non-group accounts</p>
+                     * 
+                     */
+                    std::string GetNodeName() const;
+
+                    /**
+                     * 设置<p>Department name, empty for unassigned departments or non-group accounts</p>
+                     * @param _nodeName <p>Department name, empty for unassigned departments or non-group accounts</p>
+                     * 
+                     */
+                    void SetNodeName(const std::string& _nodeName);
+
+                    /**
+                     * 判断参数 NodeName 是否已赋值
+                     * @return NodeName 是否已赋值
+                     * 
+                     */
+                    bool NodeNameHasBeenSet() const;
+
                 private:
 
                     /**
-                     * APPID
+                     * <p>APPID</p>
                      */
                     int64_t m_appID;
                     bool m_appIDHasBeenSet;
 
                     /**
-                     * UIN
+                     * <p>UIN</p>
                      */
                     std::string m_uin;
                     bool m_uinHasBeenSet;
 
                     /**
-                     * Account nickname
+                     * <p>Account nickname.</p>
                      */
                     std::string m_nickName;
                     bool m_nickNameHasBeenSet;
 
                     /**
-                     * Number of database assets under the account
+                     * <p>Number of database assets under the account</p>
                      */
                     int64_t m_assetNum;
                     bool m_assetNumHasBeenSet;
 
                     /**
-                     * Number of security analysis database assets enabled under the account
+                     * <p>Number of security analysis database assets enabled under the account</p>
                      */
                     int64_t m_usedAssetNum;
                     bool m_usedAssetNumHasBeenSet;
 
                     /**
-                     * Whether it is shared. 1: shared; 2: not shared
+                     * <p>Whether it is shared. 1: shared. 2: not shared.</p>
                      */
                     int64_t m_isShared;
                     bool m_isSharedHasBeenSet;
 
                     /**
-                     * Whether to purchase separately. 1: separate purchase; 2: not purchased separately
+                     * <p>Whether to purchase separately. 1: purchased separately; 2: not purchased separately</p>
                      */
                     int64_t m_isSelfBuy;
                     bool m_isSelfBuyHasBeenSet;
 
                     /**
-                     * Quota source account
+                     * <p>Quota source account</p>
                      */
                     int64_t m_shareFromAppID;
                     bool m_shareFromAppIDHasBeenSet;
 
                     /**
-                     * Cloud type (0: Tencent Cloud; 1: Amazon Web Services; 2: Microsoft Azure; 3: Google Cloud; 4: Alibaba Cloud; 5: Huawei Cloud)
+                     * <p>Cloud type (0: Tencent Cloud 1: Amazon Web Services 2: Microsoft Azure 3: Google Cloud 4: Alibaba Cloud 5: Huawei Cloud)</p>
                      */
                     int64_t m_cloudType;
                     bool m_cloudTypeHasBeenSet;
 
                     /**
-                     * Whether the account is isolated
+                     * <p>Whether the account is isolated</p>
                      */
                     bool m_isIsolating;
                     bool m_isIsolatingHasBeenSet;
 
                     /**
-                     * Whether data clearing is underway
+                     * <p>Whether data clearing is underway</p>
                      */
                     bool m_isDataCleaning;
                     bool m_isDataCleaningHasBeenSet;
+
+                    /**
+                     * <p>Group account role (member-ordinary member/admin-admin/delegatedAdmin-delegated admin). It is empty for non-group accounts.</p>
+                     */
+                    std::string m_role;
+                    bool m_roleHasBeenSet;
+
+                    /**
+                     * <p>Department name, empty for unassigned departments or non-group accounts</p>
+                     */
+                    std::string m_nodeName;
+                    bool m_nodeNameHasBeenSet;
 
                 };
             }

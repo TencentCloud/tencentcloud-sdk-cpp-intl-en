@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Pagination offset. Default: 0.</p>
-                     * @return Offset <p>Pagination offset. Default: 0.</p>
+                     * 获取<p>Pagination offset. Default value: 0.</p>
+                     * @return Offset <p>Pagination offset. Default value: 0.</p>
                      * 
                      */
                     int64_t GetOffset() const;
 
                     /**
-                     * 设置<p>Pagination offset. Default: 0.</p>
-                     * @param _offset <p>Pagination offset. Default: 0.</p>
+                     * 设置<p>Pagination offset. Default value: 0.</p>
+                     * @param _offset <p>Pagination offset. Default value: 0.</p>
                      * 
                      */
                     void SetOffset(const int64_t& _offset);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取<p>Pagination size. Default: 20. Maximum: 100.</p>
-                     * @return Limit <p>Pagination size. Default: 20. Maximum: 100.</p>
+                     * 获取<p>Pagination size. Default value: 20. Maximum value: 100.</p>
+                     * @return Limit <p>Pagination size. Default value: 20. Maximum value: 100.</p>
                      * 
                      */
                     int64_t GetLimit() const;
 
                     /**
-                     * 设置<p>Pagination size. Default: 20. Maximum: 100.</p>
-                     * @param _limit <p>Pagination size. Default: 20. Maximum: 100.</p>
+                     * 设置<p>Pagination size. Default value: 20. Maximum value: 100.</p>
+                     * @param _limit <p>Pagination size. Default value: 20. Maximum value: 100.</p>
                      * 
                      */
                     void SetLimit(const int64_t& _limit);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取<p>Status filtering. Value: 0 (all), 1 (enabled), 2 (disabled). Default: 0.</p>
-                     * @return Status <p>Status filtering. Value: 0 (all), 1 (enabled), 2 (disabled). Default: 0.</p>
+                     * 获取<p>Status filter. Valid values: 0 (all), 1 (enabled), and 2 (disabled). Default value: 0.</p>
+                     * @return Status <p>Status filter. Valid values: 0 (all), 1 (enabled), and 2 (disabled). Default value: 0.</p>
                      * 
                      */
                     int64_t GetStatus() const;
 
                     /**
-                     * 设置<p>Status filtering. Value: 0 (all), 1 (enabled), 2 (disabled). Default: 0.</p>
-                     * @param _status <p>Status filtering. Value: 0 (all), 1 (enabled), 2 (disabled). Default: 0.</p>
+                     * 设置<p>Status filter. Valid values: 0 (all), 1 (enabled), and 2 (disabled). Default value: 0.</p>
+                     * @param _status <p>Status filter. Valid values: 0 (all), 1 (enabled), and 2 (disabled). Default value: 0.</p>
                      * 
                      */
                     void SetStatus(const int64_t& _status);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>Scheduled task ID. It is optional. If it is empty, a full query is performed.</p>
-                     * @return ScheduleId <p>Scheduled task ID. It is optional. If it is empty, a full query is performed.</p>
+                     * 获取<p>Scheduled task ID. This parameter is optional. If it is empty, all tasks are queried.</p>
+                     * @return ScheduleId <p>Scheduled task ID. This parameter is optional. If it is empty, all tasks are queried.</p>
                      * 
                      */
                     std::string GetScheduleId() const;
 
                     /**
-                     * 设置<p>Scheduled task ID. It is optional. If it is empty, a full query is performed.</p>
-                     * @param _scheduleId <p>Scheduled task ID. It is optional. If it is empty, a full query is performed.</p>
+                     * 设置<p>Scheduled task ID. This parameter is optional. If it is empty, all tasks are queried.</p>
+                     * @param _scheduleId <p>Scheduled task ID. This parameter is optional. If it is empty, all tasks are queried.</p>
                      * 
                      */
                     void SetScheduleId(const std::string& _scheduleId);
@@ -129,25 +129,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Pagination offset. Default: 0.</p>
+                     * <p>Pagination offset. Default value: 0.</p>
                      */
                     int64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * <p>Pagination size. Default: 20. Maximum: 100.</p>
+                     * <p>Pagination size. Default value: 20. Maximum value: 100.</p>
                      */
                     int64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * <p>Status filtering. Value: 0 (all), 1 (enabled), 2 (disabled). Default: 0.</p>
+                     * <p>Status filter. Valid values: 0 (all), 1 (enabled), and 2 (disabled). Default value: 0.</p>
                      */
                     int64_t m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * <p>Scheduled task ID. It is optional. If it is empty, a full query is performed.</p>
+                     * <p>Scheduled task ID. This parameter is optional. If it is empty, all tasks are queried.</p>
                      */
                     std::string m_scheduleId;
                     bool m_scheduleIdHasBeenSet;

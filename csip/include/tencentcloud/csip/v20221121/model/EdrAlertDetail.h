@@ -37,7 +37,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * EDR alert details (including content JSON and asset/intelligence enrichment fields)
+                * EDR alert details (including content JSON + asset/intelligence enrichment fields)
                 */
                 class EdrAlertDetail : public AbstractModel
                 {
@@ -91,15 +91,15 @@ namespace TencentCloud
                     bool AppIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Alarm unique ID</p>
-                     * @return AlertId <p>Alarm unique ID</p>
+                     * 获取<p>Unique alert ID</p>
+                     * @return AlertId <p>Unique alert ID</p>
                      * 
                      */
                     std::string GetAlertId() const;
 
                     /**
-                     * 设置<p>Alarm unique ID</p>
-                     * @param _alertId <p>Alarm unique ID</p>
+                     * 设置<p>Unique alert ID</p>
+                     * @param _alertId <p>Unique alert ID</p>
                      * 
                      */
                     void SetAlertId(const std::string& _alertId);
@@ -112,15 +112,15 @@ namespace TencentCloud
                     bool AlertIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Major category of alarm (English enumeration: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
-                     * @return AlertCategory <p>Major category of alarm (English enumeration: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
+                     * 获取<p>Alert category (English enum: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
+                     * @return AlertCategory <p>Alert category (English enum: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
                      * 
                      */
                     std::string GetAlertCategory() const;
 
                     /**
-                     * 设置<p>Major category of alarm (English enumeration: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
-                     * @param _alertCategory <p>Major category of alarm (English enumeration: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
+                     * 设置<p>Alert category (English enum: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
+                     * @param _alertCategory <p>Alert category (English enum: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
                      * 
                      */
                     void SetAlertCategory(const std::string& _alertCategory);
@@ -133,15 +133,15 @@ namespace TencentCloud
                     bool AlertCategoryHasBeenSet() const;
 
                     /**
-                     * 获取<p>Alarm sub-type (enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK)</p>
-                     * @return AlertSubType <p>Alarm sub-type (enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK)</p>
+                     * 获取<p>Alert subtype (English enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK/ABNORMAL_K8S_API_REQUEST)</p><p>Enum values:</p><ul><li>MALWARE_FILE: Malicious file</li><li>MALWARE_PROCESS: Malicious process</li><li>RISK_LOGIN: Abnormal login</li><li>BRUTE_FORCE: Password cracking</li><li>MALICIOUS_REQUEST: Malicious request</li><li>HIGH_RISK_COMMAND: High-risk command</li><li>PRIVILEGE_ESCALATION: Local privilege escalation</li><li>REVERSE_SHELL: Reverse shell</li><li>NETWORK_ATTACK: Network attack</li><li>VUL_DEFENSE: Vulnerability defense</li><li>MEMORY_SHELL_INJECT: Memory shell injection</li><li>MEMORY_SHELL_SCAN: Memory shell scan</li><li>MULTI_BEHAVIOR_ATTACK: Multi-behavior attack</li><li>ABNORMAL_K8S_API_REQUEST: Abnormal K8s API request</li></ul>
+                     * @return AlertSubType <p>Alert subtype (English enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK/ABNORMAL_K8S_API_REQUEST)</p><p>Enum values:</p><ul><li>MALWARE_FILE: Malicious file</li><li>MALWARE_PROCESS: Malicious process</li><li>RISK_LOGIN: Abnormal login</li><li>BRUTE_FORCE: Password cracking</li><li>MALICIOUS_REQUEST: Malicious request</li><li>HIGH_RISK_COMMAND: High-risk command</li><li>PRIVILEGE_ESCALATION: Local privilege escalation</li><li>REVERSE_SHELL: Reverse shell</li><li>NETWORK_ATTACK: Network attack</li><li>VUL_DEFENSE: Vulnerability defense</li><li>MEMORY_SHELL_INJECT: Memory shell injection</li><li>MEMORY_SHELL_SCAN: Memory shell scan</li><li>MULTI_BEHAVIOR_ATTACK: Multi-behavior attack</li><li>ABNORMAL_K8S_API_REQUEST: Abnormal K8s API request</li></ul>
                      * 
                      */
                     std::string GetAlertSubType() const;
 
                     /**
-                     * 设置<p>Alarm sub-type (enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK)</p>
-                     * @param _alertSubType <p>Alarm sub-type (enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK)</p>
+                     * 设置<p>Alert subtype (English enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK/ABNORMAL_K8S_API_REQUEST)</p><p>Enum values:</p><ul><li>MALWARE_FILE: Malicious file</li><li>MALWARE_PROCESS: Malicious process</li><li>RISK_LOGIN: Abnormal login</li><li>BRUTE_FORCE: Password cracking</li><li>MALICIOUS_REQUEST: Malicious request</li><li>HIGH_RISK_COMMAND: High-risk command</li><li>PRIVILEGE_ESCALATION: Local privilege escalation</li><li>REVERSE_SHELL: Reverse shell</li><li>NETWORK_ATTACK: Network attack</li><li>VUL_DEFENSE: Vulnerability defense</li><li>MEMORY_SHELL_INJECT: Memory shell injection</li><li>MEMORY_SHELL_SCAN: Memory shell scan</li><li>MULTI_BEHAVIOR_ATTACK: Multi-behavior attack</li><li>ABNORMAL_K8S_API_REQUEST: Abnormal K8s API request</li></ul>
+                     * @param _alertSubType <p>Alert subtype (English enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK/ABNORMAL_K8S_API_REQUEST)</p><p>Enum values:</p><ul><li>MALWARE_FILE: Malicious file</li><li>MALWARE_PROCESS: Malicious process</li><li>RISK_LOGIN: Abnormal login</li><li>BRUTE_FORCE: Password cracking</li><li>MALICIOUS_REQUEST: Malicious request</li><li>HIGH_RISK_COMMAND: High-risk command</li><li>PRIVILEGE_ESCALATION: Local privilege escalation</li><li>REVERSE_SHELL: Reverse shell</li><li>NETWORK_ATTACK: Network attack</li><li>VUL_DEFENSE: Vulnerability defense</li><li>MEMORY_SHELL_INJECT: Memory shell injection</li><li>MEMORY_SHELL_SCAN: Memory shell scan</li><li>MULTI_BEHAVIOR_ATTACK: Multi-behavior attack</li><li>ABNORMAL_K8S_API_REQUEST: Abnormal K8s API request</li></ul>
                      * 
                      */
                     void SetAlertSubType(const std::string& _alertSubType);
@@ -175,15 +175,15 @@ namespace TencentCloud
                     bool RuleIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Rule type: 0 - system rule; 1 - user-customized</p>
-                     * @return RuleType <p>Rule type: 0 - system rule; 1 - user-customized</p>
+                     * 获取<p>Rule type: 0 - system rule, 1 - user-defined</p>
+                     * @return RuleType <p>Rule type: 0 - system rule, 1 - user-defined</p>
                      * 
                      */
                     int64_t GetRuleType() const;
 
                     /**
-                     * 设置<p>Rule type: 0 - system rule; 1 - user-customized</p>
-                     * @param _ruleType <p>Rule type: 0 - system rule; 1 - user-customized</p>
+                     * 设置<p>Rule type: 0 - system rule, 1 - user-defined</p>
+                     * @param _ruleType <p>Rule type: 0 - system rule, 1 - user-defined</p>
                      * 
                      */
                     void SetRuleType(const int64_t& _ruleType);
@@ -196,15 +196,15 @@ namespace TencentCloud
                     bool RuleTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Alarm level (English enumeration: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
-                     * @return Level <p>Alarm level (English enumeration: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
+                     * 获取<p>Alert severity (English enum: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
+                     * @return Level <p>Alert severity (English enum: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
                      * 
                      */
                     std::string GetLevel() const;
 
                     /**
-                     * 设置<p>Alarm level (English enumeration: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
-                     * @param _level <p>Alarm level (English enumeration: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
+                     * 设置<p>Alert severity (English enum: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
+                     * @param _level <p>Alert severity (English enum: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
                      * 
                      */
                     void SetLevel(const std::string& _level);
@@ -217,15 +217,15 @@ namespace TencentCloud
                     bool LevelHasBeenSet() const;
 
                     /**
-                     * 获取<p>Processing status (English enumeration: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
-                     * @return Status <p>Processing status (English enumeration: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
+                     * 获取<p>Processing status (English enum: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
+                     * @return Status <p>Processing status (English enum: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置<p>Processing status (English enumeration: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
-                     * @param _status <p>Processing status (English enumeration: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
+                     * 设置<p>Processing status (English enum: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
+                     * @param _status <p>Processing status (English enum: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -238,15 +238,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>ATT&amp;CK attack stages</p>
-                     * @return AttackStage <p>ATT&amp;CK attack stages</p>
+                     * 获取<p>ATT&amp;CK attack phase</p>
+                     * @return AttackStage <p>ATT&amp;CK attack phase</p>
                      * 
                      */
                     std::string GetAttackStage() const;
 
                     /**
-                     * 设置<p>ATT&amp;CK attack stages</p>
-                     * @param _attackStage <p>ATT&amp;CK attack stages</p>
+                     * 设置<p>ATT&amp;CK attack phase</p>
+                     * @param _attackStage <p>ATT&amp;CK attack phase</p>
                      * 
                      */
                     void SetAttackStage(const std::string& _attackStage);
@@ -259,15 +259,15 @@ namespace TencentCloud
                     bool AttackStageHasBeenSet() const;
 
                     /**
-                     * 获取<p>Detection Mode (Enum: PRECISE/BALANCED/DEEP)</p>
-                     * @return DetectMode <p>Detection Mode (Enum: PRECISE/BALANCED/DEEP)</p>
+                     * 获取<p>Detection mode (English enum: PRECISE/BALANCED/DEEP)</p>
+                     * @return DetectMode <p>Detection mode (English enum: PRECISE/BALANCED/DEEP)</p>
                      * 
                      */
                     std::string GetDetectMode() const;
 
                     /**
-                     * 设置<p>Detection Mode (Enum: PRECISE/BALANCED/DEEP)</p>
-                     * @param _detectMode <p>Detection Mode (Enum: PRECISE/BALANCED/DEEP)</p>
+                     * 设置<p>Detection mode (English enum: PRECISE/BALANCED/DEEP)</p>
+                     * @param _detectMode <p>Detection mode (English enum: PRECISE/BALANCED/DEEP)</p>
                      * 
                      */
                     void SetDetectMode(const std::string& _detectMode);
@@ -322,15 +322,15 @@ namespace TencentCloud
                     bool QuuidHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of aggregations</p>
-                     * @return EventCount <p>Number of aggregations</p>
+                     * 获取<p>Number of aggregated events</p>
+                     * @return EventCount <p>Number of aggregated events</p>
                      * 
                      */
                     int64_t GetEventCount() const;
 
                     /**
-                     * 设置<p>Number of aggregations</p>
-                     * @param _eventCount <p>Number of aggregations</p>
+                     * 设置<p>Number of aggregated events</p>
+                     * @param _eventCount <p>Number of aggregated events</p>
                      * 
                      */
                     void SetEventCount(const int64_t& _eventCount);
@@ -343,15 +343,15 @@ namespace TencentCloud
                     bool EventCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether it is a paid edition</p>
-                     * @return IsProVersion <p>Whether it is a paid edition</p>
+                     * 获取<p>Whether it is the paid edition</p>
+                     * @return IsProVersion <p>Whether it is the paid edition</p>
                      * 
                      */
                     int64_t GetIsProVersion() const;
 
                     /**
-                     * 设置<p>Whether it is a paid edition</p>
-                     * @param _isProVersion <p>Whether it is a paid edition</p>
+                     * 设置<p>Whether it is the paid edition</p>
+                     * @param _isProVersion <p>Whether it is the paid edition</p>
                      * 
                      */
                     void SetIsProVersion(const int64_t& _isProVersion);
@@ -364,15 +364,15 @@ namespace TencentCloud
                     bool IsProVersionHasBeenSet() const;
 
                     /**
-                     * 获取<p>Alarm source (English enumeration: HOST/CONTAINER/K8S/CSIP)</p>
-                     * @return AlertSource <p>Alarm source (English enumeration: HOST/CONTAINER/K8S/CSIP)</p>
+                     * 获取<p>Alert source (English enum: HOST/CONTAINER/K8S/CSIP)</p>
+                     * @return AlertSource <p>Alert source (English enum: HOST/CONTAINER/K8S/CSIP)</p>
                      * 
                      */
                     std::string GetAlertSource() const;
 
                     /**
-                     * 设置<p>Alarm source (English enumeration: HOST/CONTAINER/K8S/CSIP)</p>
-                     * @param _alertSource <p>Alarm source (English enumeration: HOST/CONTAINER/K8S/CSIP)</p>
+                     * 设置<p>Alert source (English enum: HOST/CONTAINER/K8S/CSIP)</p>
+                     * @param _alertSource <p>Alert source (English enum: HOST/CONTAINER/K8S/CSIP)</p>
                      * 
                      */
                     void SetAlertSource(const std::string& _alertSource);
@@ -385,15 +385,15 @@ namespace TencentCloud
                     bool AlertSourceHasBeenSet() const;
 
                     /**
-                     * 获取<p>Container image ID (reserved field, always an empty string).</p>
-                     * @return ImageId <p>Container image ID (reserved field, always an empty string).</p>
+                     * 获取<p>Container image ID (reserved field, always an empty string)</p>
+                     * @return ImageId <p>Container image ID (reserved field, always an empty string)</p>
                      * 
                      */
                     std::string GetImageId() const;
 
                     /**
-                     * 设置<p>Container image ID (reserved field, always an empty string).</p>
-                     * @param _imageId <p>Container image ID (reserved field, always an empty string).</p>
+                     * 设置<p>Container image ID (reserved field, always an empty string)</p>
+                     * @param _imageId <p>Container image ID (reserved field, always an empty string)</p>
                      * 
                      */
                     void SetImageId(const std::string& _imageId);
@@ -469,15 +469,15 @@ namespace TencentCloud
                     bool FirstDetectTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Most recent discovery time</p>
-                     * @return LatestDetectTime <p>Most recent discovery time</p>
+                     * 获取<p>Latest discovery time</p>
+                     * @return LatestDetectTime <p>Latest discovery time</p>
                      * 
                      */
                     std::string GetLatestDetectTime() const;
 
                     /**
-                     * 设置<p>Most recent discovery time</p>
-                     * @param _latestDetectTime <p>Most recent discovery time</p>
+                     * 设置<p>Latest discovery time</p>
+                     * @param _latestDetectTime <p>Latest discovery time</p>
                      * 
                      */
                     void SetLatestDetectTime(const std::string& _latestDetectTime);
@@ -553,15 +553,15 @@ namespace TencentCloud
                     bool InstanceNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Public IP address (asset enrichment)</p>
-                     * @return PublicIp <p>Public IP address (asset enrichment)</p>
+                     * 获取<p>Public IP (asset enrichment)</p>
+                     * @return PublicIp <p>Public IP (asset enrichment)</p>
                      * 
                      */
                     std::string GetPublicIp() const;
 
                     /**
-                     * 设置<p>Public IP address (asset enrichment)</p>
-                     * @param _publicIp <p>Public IP address (asset enrichment)</p>
+                     * 设置<p>Public IP (asset enrichment)</p>
+                     * @param _publicIp <p>Public IP (asset enrichment)</p>
                      * 
                      */
                     void SetPublicIp(const std::string& _publicIp);
@@ -574,15 +574,15 @@ namespace TencentCloud
                     bool PublicIpHasBeenSet() const;
 
                     /**
-                     * 获取<p>Private IP address (asset enrichment)</p>
-                     * @return PrivateIp <p>Private IP address (asset enrichment)</p>
+                     * 获取<p>Private IP (asset enrichment)</p>
+                     * @return PrivateIp <p>Private IP (asset enrichment)</p>
                      * 
                      */
                     std::string GetPrivateIp() const;
 
                     /**
-                     * 设置<p>Private IP address (asset enrichment)</p>
-                     * @param _privateIp <p>Private IP address (asset enrichment)</p>
+                     * 设置<p>Private IP (asset enrichment)</p>
+                     * @param _privateIp <p>Private IP (asset enrichment)</p>
                      * 
                      */
                     void SetPrivateIp(const std::string& _privateIp);
@@ -595,15 +595,15 @@ namespace TencentCloud
                     bool PrivateIpHasBeenSet() const;
 
                     /**
-                     * 获取<p>Alert details json string (parsed by the frontend via JSON.parse; empty value is &quot;{}&quot;)</p>
-                     * @return Content <p>Alert details json string (parsed by the frontend via JSON.parse; empty value is &quot;{}&quot;)</p>
+                     * 获取<p>Alert details JSON string (parsed by the frontend through JSON.parse; empty value is &quot;{}&quot;)</p>
+                     * @return Content <p>Alert details JSON string (parsed by the frontend through JSON.parse; empty value is &quot;{}&quot;)</p>
                      * 
                      */
                     std::string GetContent() const;
 
                     /**
-                     * 设置<p>Alert details json string (parsed by the frontend via JSON.parse; empty value is &quot;{}&quot;)</p>
-                     * @param _content <p>Alert details json string (parsed by the frontend via JSON.parse; empty value is &quot;{}&quot;)</p>
+                     * 设置<p>Alert details JSON string (parsed by the frontend through JSON.parse; empty value is &quot;{}&quot;)</p>
+                     * @param _content <p>Alert details JSON string (parsed by the frontend through JSON.parse; empty value is &quot;{}&quot;)</p>
                      * 
                      */
                     void SetContent(const std::string& _content);
@@ -616,15 +616,15 @@ namespace TencentCloud
                     bool ContentHasBeenSet() const;
 
                     /**
-                     * 获取<p>Alarm name (Chinese and English name of the sub-type)</p>
-                     * @return AlertName <p>Alarm name (Chinese and English name of the sub-type)</p>
+                     * 获取<p>Alert name (Chinese and English names of the subtype)</p>
+                     * @return AlertName <p>Alert name (Chinese and English names of the subtype)</p>
                      * 
                      */
                     std::string GetAlertName() const;
 
                     /**
-                     * 设置<p>Alarm name (Chinese and English name of the sub-type)</p>
-                     * @param _alertName <p>Alarm name (Chinese and English name of the sub-type)</p>
+                     * 设置<p>Alert name (Chinese and English names of the subtype)</p>
+                     * @param _alertName <p>Alert name (Chinese and English names of the subtype)</p>
                      * 
                      */
                     void SetAlertName(const std::string& _alertName);
@@ -637,15 +637,15 @@ namespace TencentCloud
                     bool AlertNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Security center tag</p>
-                     * @return CSIPTags <p>Security center tag</p>
+                     * 获取<p>Security Center tag</p>
+                     * @return CSIPTags <p>Security Center tag</p>
                      * 
                      */
                     std::vector<CSIPTag> GetCSIPTags() const;
 
                     /**
-                     * 设置<p>Security center tag</p>
-                     * @param _cSIPTags <p>Security center tag</p>
+                     * 设置<p>Security Center tag</p>
+                     * @param _cSIPTags <p>Security Center tag</p>
                      * 
                      */
                     void SetCSIPTags(const std::vector<CSIPTag>& _cSIPTags);
@@ -658,15 +658,15 @@ namespace TencentCloud
                     bool CSIPTagsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Severity description (unified field, merged from original independent fields of sub-types)</p>
-                     * @return HarmDesc <p>Severity description (unified field, merged from original independent fields of sub-types)</p>
+                     * 获取<p>Hazard description (unified field that merges the original independent fields of each subtype)</p>
+                     * @return HarmDesc <p>Hazard description (unified field that merges the original independent fields of each subtype)</p>
                      * 
                      */
                     std::string GetHarmDesc() const;
 
                     /**
-                     * 设置<p>Severity description (unified field, merged from original independent fields of sub-types)</p>
-                     * @param _harmDesc <p>Severity description (unified field, merged from original independent fields of sub-types)</p>
+                     * 设置<p>Hazard description (unified field that merges the original independent fields of each subtype)</p>
+                     * @param _harmDesc <p>Hazard description (unified field that merges the original independent fields of each subtype)</p>
                      * 
                      */
                     void SetHarmDesc(const std::string& _harmDesc);
@@ -679,15 +679,15 @@ namespace TencentCloud
                     bool HarmDescHasBeenSet() const;
 
                     /**
-                     * 获取<p>Repair advice (unified field)</p>
-                     * @return SuggestScheme <p>Repair advice (unified field)</p>
+                     * 获取<p>Repair suggestion (unified field)</p>
+                     * @return SuggestScheme <p>Repair suggestion (unified field)</p>
                      * 
                      */
                     std::string GetSuggestScheme() const;
 
                     /**
-                     * 设置<p>Repair advice (unified field)</p>
-                     * @param _suggestScheme <p>Repair advice (unified field)</p>
+                     * 设置<p>Repair suggestion (unified field)</p>
+                     * @param _suggestScheme <p>Repair suggestion (unified field)</p>
                      * 
                      */
                     void SetSuggestScheme(const std::string& _suggestScheme);
@@ -721,15 +721,15 @@ namespace TencentCloud
                     bool HarmDescSourceHasBeenSet() const;
 
                     /**
-                     * 获取<p>Unified threat intelligence tag (routes to different intelligence sources by sub-type)</p>
-                     * @return ThreatTags <p>Unified threat intelligence tag (routes to different intelligence sources by sub-type)</p>
+                     * 获取<p>Unified threat intelligence tag (routes to different intelligence sources by subtype)</p>
+                     * @return ThreatTags <p>Unified threat intelligence tag (routes to different intelligence sources by subtype)</p>
                      * 
                      */
                     std::vector<std::string> GetThreatTags() const;
 
                     /**
-                     * 设置<p>Unified threat intelligence tag (routes to different intelligence sources by sub-type)</p>
-                     * @param _threatTags <p>Unified threat intelligence tag (routes to different intelligence sources by sub-type)</p>
+                     * 设置<p>Unified threat intelligence tag (routes to different intelligence sources by subtype)</p>
+                     * @param _threatTags <p>Unified threat intelligence tag (routes to different intelligence sources by subtype)</p>
                      * 
                      */
                     void SetThreatTags(const std::vector<std::string>& _threatTags);
@@ -742,15 +742,15 @@ namespace TencentCloud
                     bool ThreatTagsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Base64-decoded command (unique to high-risk command sub-type)</p>
-                     * @return BashCmdDecoded <p>Base64-decoded command (unique to high-risk command sub-type)</p>
+                     * 获取<p>Base64-decoded command (unique to the high-risk command subtype)</p>
+                     * @return BashCmdDecoded <p>Base64-decoded command (unique to the high-risk command subtype)</p>
                      * 
                      */
                     std::string GetBashCmdDecoded() const;
 
                     /**
-                     * 设置<p>Base64-decoded command (unique to high-risk command sub-type)</p>
-                     * @param _bashCmdDecoded <p>Base64-decoded command (unique to high-risk command sub-type)</p>
+                     * 设置<p>Base64-decoded command (unique to the high-risk command subtype)</p>
+                     * @param _bashCmdDecoded <p>Base64-decoded command (unique to the high-risk command subtype)</p>
                      * 
                      */
                     void SetBashCmdDecoded(const std::string& _bashCmdDecoded);
@@ -763,15 +763,15 @@ namespace TencentCloud
                     bool BashCmdDecodedHasBeenSet() const;
 
                     /**
-                     * 获取<p>Vulnerability name (unique to network attack sub-type)</p>
-                     * @return NetVulName <p>Vulnerability name (unique to network attack sub-type)</p>
+                     * 获取<p>Vulnerability name (unique to the network attack subtype)</p>
+                     * @return NetVulName <p>Vulnerability name (unique to the network attack subtype)</p>
                      * 
                      */
                     std::string GetNetVulName() const;
 
                     /**
-                     * 设置<p>Vulnerability name (unique to network attack sub-type)</p>
-                     * @param _netVulName <p>Vulnerability name (unique to network attack sub-type)</p>
+                     * 设置<p>Vulnerability name (unique to the network attack subtype)</p>
+                     * @param _netVulName <p>Vulnerability name (unique to the network attack subtype)</p>
                      * 
                      */
                     void SetNetVulName(const std::string& _netVulName);
@@ -784,15 +784,15 @@ namespace TencentCloud
                     bool NetVulNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>CVE ID (unique to network attack sub-type)</p>
-                     * @return NetCVEId <p>CVE ID (unique to network attack sub-type)</p>
+                     * 获取<p>CVE number (unique to the network attack subtype)</p>
+                     * @return NetCVEId <p>CVE number (unique to the network attack subtype)</p>
                      * 
                      */
                     std::string GetNetCVEId() const;
 
                     /**
-                     * 设置<p>CVE ID (unique to network attack sub-type)</p>
-                     * @param _netCVEId <p>CVE ID (unique to network attack sub-type)</p>
+                     * 设置<p>CVE number (unique to the network attack subtype)</p>
+                     * @param _netCVEId <p>CVE number (unique to the network attack subtype)</p>
                      * 
                      */
                     void SetNetCVEId(const std::string& _netCVEId);
@@ -805,15 +805,15 @@ namespace TencentCloud
                     bool NetCVEIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Exception behavior (unique to network attack sub-type)</p>
-                     * @return NetAbnormalAction <p>Exception behavior (unique to network attack sub-type)</p>
+                     * 获取<p>Abnormal behavior (unique to the network attack subtype)</p>
+                     * @return NetAbnormalAction <p>Abnormal behavior (unique to the network attack subtype)</p>
                      * 
                      */
                     std::string GetNetAbnormalAction() const;
 
                     /**
-                     * 设置<p>Exception behavior (unique to network attack sub-type)</p>
-                     * @param _netAbnormalAction <p>Exception behavior (unique to network attack sub-type)</p>
+                     * 设置<p>Abnormal behavior (unique to the network attack subtype)</p>
+                     * @param _netAbnormalAction <p>Abnormal behavior (unique to the network attack subtype)</p>
                      * 
                      */
                     void SetNetAbnormalAction(const std::string& _netAbnormalAction);
@@ -826,15 +826,15 @@ namespace TencentCloud
                     bool NetAbnormalActionHasBeenSet() const;
 
                     /**
-                     * 获取<p>IP intelligence information (do not return if empty)</p>
-                     * @return IPIntel <p>IP intelligence information (do not return if empty)</p>
+                     * 获取<p>IP intelligence information (not returned if empty)</p>
+                     * @return IPIntel <p>IP intelligence information (not returned if empty)</p>
                      * 
                      */
                     IPIntelInfo GetIPIntel() const;
 
                     /**
-                     * 设置<p>IP intelligence information (do not return if empty)</p>
-                     * @param _iPIntel <p>IP intelligence information (do not return if empty)</p>
+                     * 设置<p>IP intelligence information (not returned if empty)</p>
+                     * @param _iPIntel <p>IP intelligence information (not returned if empty)</p>
                      * 
                      */
                     void SetIPIntel(const IPIntelInfo& _iPIntel);
@@ -847,15 +847,15 @@ namespace TencentCloud
                     bool IPIntelHasBeenSet() const;
 
                     /**
-                     * 获取<p>Multi-act attack rule type categorization: sequence/threshold/command</p>
-                     * @return MultiBehaviorDetectionMode <p>Multi-act attack rule type categorization: sequence/threshold/command</p>
+                     * 获取<p>Multi-behavior attack rule type classification: sequence/threshold/command</p>
+                     * @return MultiBehaviorDetectionMode <p>Multi-behavior attack rule type classification: sequence/threshold/command</p>
                      * 
                      */
                     std::string GetMultiBehaviorDetectionMode() const;
 
                     /**
-                     * 设置<p>Multi-act attack rule type categorization: sequence/threshold/command</p>
-                     * @param _multiBehaviorDetectionMode <p>Multi-act attack rule type categorization: sequence/threshold/command</p>
+                     * 设置<p>Multi-behavior attack rule type classification: sequence/threshold/command</p>
+                     * @param _multiBehaviorDetectionMode <p>Multi-behavior attack rule type classification: sequence/threshold/command</p>
                      * 
                      */
                     void SetMultiBehaviorDetectionMode(const std::string& _multiBehaviorDetectionMode);
@@ -868,15 +868,15 @@ namespace TencentCloud
                     bool MultiBehaviorDetectionModeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Alarm source description (derived by sub-type, describing which engine/rule detects it)</p>
-                     * @return SourceDesc <p>Alarm source description (derived by sub-type, describing which engine/rule detects it)</p>
+                     * 获取<p>Alert source description (derived by subtype, describing which engine/rule detected the alert)</p>
+                     * @return SourceDesc <p>Alert source description (derived by subtype, describing which engine/rule detected the alert)</p>
                      * 
                      */
                     std::string GetSourceDesc() const;
 
                     /**
-                     * 设置<p>Alarm source description (derived by sub-type, describing which engine/rule detects it)</p>
-                     * @param _sourceDesc <p>Alarm source description (derived by sub-type, describing which engine/rule detects it)</p>
+                     * 设置<p>Alert source description (derived by subtype, describing which engine/rule detected the alert)</p>
+                     * @param _sourceDesc <p>Alert source description (derived by subtype, describing which engine/rule detected the alert)</p>
                      * 
                      */
                     void SetSourceDesc(const std::string& _sourceDesc);
@@ -889,15 +889,15 @@ namespace TencentCloud
                     bool SourceDescHasBeenSet() const;
 
                     /**
-                     * 获取<p>Time parameter format to process: 2026-05-26 19:45:48</p>
-                     * @return ModifyTime <p>Time parameter format to process: 2026-05-26 19:45:48</p>
+                     * 获取<p>Processing time parameter format: 2026-05-26 19:45:48</p>
+                     * @return ModifyTime <p>Processing time parameter format: 2026-05-26 19:45:48</p>
                      * 
                      */
                     std::string GetModifyTime() const;
 
                     /**
-                     * 设置<p>Time parameter format to process: 2026-05-26 19:45:48</p>
-                     * @param _modifyTime <p>Time parameter format to process: 2026-05-26 19:45:48</p>
+                     * 设置<p>Processing time parameter format: 2026-05-26 19:45:48</p>
+                     * @param _modifyTime <p>Processing time parameter format: 2026-05-26 19:45:48</p>
                      * 
                      */
                     void SetModifyTime(const std::string& _modifyTime);
@@ -910,15 +910,15 @@ namespace TencentCloud
                     bool ModifyTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Source of intelligence enrichment result (flag indicating whether external intelligence is hit successfully this time). Parameter Value: "VDC" / "IPAnalysis" / "BreakingTI" / empty string</p>
-                     * @return IntelSource <p>Source of intelligence enrichment result (flag indicating whether external intelligence is hit successfully this time). Parameter Value: "VDC" / "IPAnalysis" / "BreakingTI" / empty string</p>
+                     * 获取<p>Source of the intelligence enrichment result (indicates whether external intelligence was successfully matched for this detail). Valid values: &quot;VDC&quot; / &quot;IPAnalysis&quot; / &quot;BreakingTI&quot; / empty string</p>
+                     * @return IntelSource <p>Source of the intelligence enrichment result (indicates whether external intelligence was successfully matched for this detail). Valid values: &quot;VDC&quot; / &quot;IPAnalysis&quot; / &quot;BreakingTI&quot; / empty string</p>
                      * 
                      */
                     std::string GetIntelSource() const;
 
                     /**
-                     * 设置<p>Source of intelligence enrichment result (flag indicating whether external intelligence is hit successfully this time). Parameter Value: "VDC" / "IPAnalysis" / "BreakingTI" / empty string</p>
-                     * @param _intelSource <p>Source of intelligence enrichment result (flag indicating whether external intelligence is hit successfully this time). Parameter Value: "VDC" / "IPAnalysis" / "BreakingTI" / empty string</p>
+                     * 设置<p>Source of the intelligence enrichment result (indicates whether external intelligence was successfully matched for this detail). Valid values: &quot;VDC&quot; / &quot;IPAnalysis&quot; / &quot;BreakingTI&quot; / empty string</p>
+                     * @param _intelSource <p>Source of the intelligence enrichment result (indicates whether external intelligence was successfully matched for this detail). Valid values: &quot;VDC&quot; / &quot;IPAnalysis&quot; / &quot;BreakingTI&quot; / empty string</p>
                      * 
                      */
                     void SetIntelSource(const std::string& _intelSource);
@@ -931,15 +931,15 @@ namespace TencentCloud
                     bool IntelSourceHasBeenSet() const;
 
                     /**
-                     * 获取<p>Comprehensive analysis: Chinese and English are translated. Chinese: Malicious/Safe/Unknown; English: Malicious/Safe/Unknown</p>
-                     * @return Verdict <p>Comprehensive analysis: Chinese and English are translated. Chinese: Malicious/Safe/Unknown; English: Malicious/Safe/Unknown</p>
+                     * 获取<p>Comprehensive analysis. Valid values: Malicious/Safe/Unknown</p>
+                     * @return Verdict <p>Comprehensive analysis. Valid values: Malicious/Safe/Unknown</p>
                      * 
                      */
                     std::string GetVerdict() const;
 
                     /**
-                     * 设置<p>Comprehensive analysis: Chinese and English are translated. Chinese: Malicious/Safe/Unknown; English: Malicious/Safe/Unknown</p>
-                     * @param _verdict <p>Comprehensive analysis: Chinese and English are translated. Chinese: Malicious/Safe/Unknown; English: Malicious/Safe/Unknown</p>
+                     * 设置<p>Comprehensive analysis. Valid values: Malicious/Safe/Unknown</p>
+                     * @param _verdict <p>Comprehensive analysis. Valid values: Malicious/Safe/Unknown</p>
                      * 
                      */
                     void SetVerdict(const std::string& _verdict);
@@ -1015,15 +1015,15 @@ namespace TencentCloud
                     bool VirusFamilyHasBeenSet() const;
 
                     /**
-                     * 获取<p>NetResponsePayload response packet (base64 encoded string)</p>
-                     * @return NetResponsePayload <p>NetResponsePayload response packet (base64 encoded string)</p>
+                     * 获取<p>NetResponsePayload response packet (Base64-encoded string)</p>
+                     * @return NetResponsePayload <p>NetResponsePayload response packet (Base64-encoded string)</p>
                      * 
                      */
                     std::string GetNetResponsePayload() const;
 
                     /**
-                     * 设置<p>NetResponsePayload response packet (base64 encoded string)</p>
-                     * @param _netResponsePayload <p>NetResponsePayload response packet (base64 encoded string)</p>
+                     * 设置<p>NetResponsePayload response packet (Base64-encoded string)</p>
+                     * @param _netResponsePayload <p>NetResponsePayload response packet (Base64-encoded string)</p>
                      * 
                      */
                     void SetNetResponsePayload(const std::string& _netResponsePayload);
@@ -1036,15 +1036,15 @@ namespace TencentCloud
                     bool NetResponsePayloadHasBeenSet() const;
 
                     /**
-                     * 获取<p>Service process information (JSON string after base64 encoding)</p>
-                     * @return NetSvcPs <p>Service process information (JSON string after base64 encoding)</p>
+                     * 获取<p>Service process information (Base64-encoded JSON string)</p>
+                     * @return NetSvcPs <p>Service process information (Base64-encoded JSON string)</p>
                      * 
                      */
                     std::string GetNetSvcPs() const;
 
                     /**
-                     * 设置<p>Service process information (JSON string after base64 encoding)</p>
-                     * @param _netSvcPs <p>Service process information (JSON string after base64 encoding)</p>
+                     * 设置<p>Service process information (Base64-encoded JSON string)</p>
+                     * @param _netSvcPs <p>Service process information (Base64-encoded JSON string)</p>
                      * 
                      */
                     void SetNetSvcPs(const std::string& _netSvcPs);
@@ -1120,15 +1120,15 @@ namespace TencentCloud
                     bool ClusterNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Container running status (raw enumeration: RUNNING/PAUSED/STOPPED...; frontend performs mapping itself)</p><p>Enumeration values:</p><ul><li>RUNNING: running</li><li>PAUSED: suspended</li><li>STOPPED: stopped</li><li>CREATED: created</li><li>DESTROYED: terminated</li><li>RESTARTING: restarting</li><li>REMOVING: migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: unknown</li></ul>
-                     * @return RunStatus <p>Container running status (raw enumeration: RUNNING/PAUSED/STOPPED...; frontend performs mapping itself)</p><p>Enumeration values:</p><ul><li>RUNNING: running</li><li>PAUSED: suspended</li><li>STOPPED: stopped</li><li>CREATED: created</li><li>DESTROYED: terminated</li><li>RESTARTING: restarting</li><li>REMOVING: migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: unknown</li></ul>
+                     * 获取<p>Container running status (raw enum values: RUNNING/PAUSED/STOPPED..., mapped by the frontend)</p><p>Enum values:</p><ul><li>RUNNING: Running</li><li>PAUSED: Paused</li><li>STOPPED: Stopped</li><li>CREATED: Created</li><li>DESTROYED: Destroyed</li><li>RESTARTING: Restarting</li><li>REMOVING: Migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: Unknown</li></ul>
+                     * @return RunStatus <p>Container running status (raw enum values: RUNNING/PAUSED/STOPPED..., mapped by the frontend)</p><p>Enum values:</p><ul><li>RUNNING: Running</li><li>PAUSED: Paused</li><li>STOPPED: Stopped</li><li>CREATED: Created</li><li>DESTROYED: Destroyed</li><li>RESTARTING: Restarting</li><li>REMOVING: Migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: Unknown</li></ul>
                      * 
                      */
                     std::string GetRunStatus() const;
 
                     /**
-                     * 设置<p>Container running status (raw enumeration: RUNNING/PAUSED/STOPPED...; frontend performs mapping itself)</p><p>Enumeration values:</p><ul><li>RUNNING: running</li><li>PAUSED: suspended</li><li>STOPPED: stopped</li><li>CREATED: created</li><li>DESTROYED: terminated</li><li>RESTARTING: restarting</li><li>REMOVING: migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: unknown</li></ul>
-                     * @param _runStatus <p>Container running status (raw enumeration: RUNNING/PAUSED/STOPPED...; frontend performs mapping itself)</p><p>Enumeration values:</p><ul><li>RUNNING: running</li><li>PAUSED: suspended</li><li>STOPPED: stopped</li><li>CREATED: created</li><li>DESTROYED: terminated</li><li>RESTARTING: restarting</li><li>REMOVING: migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: unknown</li></ul>
+                     * 设置<p>Container running status (raw enum values: RUNNING/PAUSED/STOPPED..., mapped by the frontend)</p><p>Enum values:</p><ul><li>RUNNING: Running</li><li>PAUSED: Paused</li><li>STOPPED: Stopped</li><li>CREATED: Created</li><li>DESTROYED: Destroyed</li><li>RESTARTING: Restarting</li><li>REMOVING: Migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: Unknown</li></ul>
+                     * @param _runStatus <p>Container running status (raw enum values: RUNNING/PAUSED/STOPPED..., mapped by the frontend)</p><p>Enum values:</p><ul><li>RUNNING: Running</li><li>PAUSED: Paused</li><li>STOPPED: Stopped</li><li>CREATED: Created</li><li>DESTROYED: Destroyed</li><li>RESTARTING: Restarting</li><li>REMOVING: Migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: Unknown</li></ul>
                      * 
                      */
                     void SetRunStatus(const std::string& _runStatus);
@@ -1141,15 +1141,15 @@ namespace TencentCloud
                     bool RunStatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>POD Name</p>
-                     * @return PodName <p>POD Name</p>
+                     * 获取<p>POD name</p>
+                     * @return PodName <p>POD name</p>
                      * 
                      */
                     std::string GetPodName() const;
 
                     /**
-                     * 设置<p>POD Name</p>
-                     * @param _podName <p>POD Name</p>
+                     * 设置<p>POD name</p>
+                     * @param _podName <p>POD name</p>
                      * 
                      */
                     void SetPodName(const std::string& _podName);
@@ -1225,15 +1225,15 @@ namespace TencentCloud
                     bool PodWorkloadTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Cluster ca cert md5</p>
-                     * @return ClusterCaMD5 <p>Cluster ca cert md5</p>
+                     * 获取<p>md5 of the cluster ca certificate</p>
+                     * @return ClusterCaMD5 <p>md5 of the cluster ca certificate</p>
                      * 
                      */
                     std::string GetClusterCaMD5() const;
 
                     /**
-                     * 设置<p>Cluster ca cert md5</p>
-                     * @param _clusterCaMD5 <p>Cluster ca cert md5</p>
+                     * 设置<p>md5 of the cluster ca certificate</p>
+                     * @param _clusterCaMD5 <p>md5 of the cluster ca certificate</p>
                      * 
                      */
                     void SetClusterCaMD5(const std::string& _clusterCaMD5);
@@ -1246,15 +1246,15 @@ namespace TencentCloud
                     bool ClusterCaMD5HasBeenSet() const;
 
                     /**
-                     * 获取<p>POD Unique id</p>
-                     * @return PodUniqueId <p>POD Unique id</p>
+                     * 获取<p>Unique POD id</p>
+                     * @return PodUniqueId <p>Unique POD id</p>
                      * 
                      */
                     std::string GetPodUniqueId() const;
 
                     /**
-                     * 设置<p>POD Unique id</p>
-                     * @param _podUniqueId <p>POD Unique id</p>
+                     * 设置<p>Unique POD id</p>
+                     * @param _podUniqueId <p>Unique POD id</p>
                      * 
                      */
                     void SetPodUniqueId(const std::string& _podUniqueId);
@@ -1265,6 +1265,48 @@ namespace TencentCloud
                      * 
                      */
                     bool PodUniqueIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Name of the application vulnerability/attack type</p>
+                     * @return RaspAttackType <p>Name of the application vulnerability/attack type</p>
+                     * 
+                     */
+                    std::string GetRaspAttackType() const;
+
+                    /**
+                     * 设置<p>Name of the application vulnerability/attack type</p>
+                     * @param _raspAttackType <p>Name of the application vulnerability/attack type</p>
+                     * 
+                     */
+                    void SetRaspAttackType(const std::string& _raspAttackType);
+
+                    /**
+                     * 判断参数 RaspAttackType 是否已赋值
+                     * @return RaspAttackType 是否已赋值
+                     * 
+                     */
+                    bool RaspAttackTypeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Display name of the Java memory shell type. Returned only for MEMORY_SHELL_SCAN.</p>
+                     * @return MemshellTypeName <p>Display name of the Java memory shell type. Returned only for MEMORY_SHELL_SCAN.</p>
+                     * 
+                     */
+                    std::string GetMemshellTypeName() const;
+
+                    /**
+                     * 设置<p>Display name of the Java memory shell type. Returned only for MEMORY_SHELL_SCAN.</p>
+                     * @param _memshellTypeName <p>Display name of the Java memory shell type. Returned only for MEMORY_SHELL_SCAN.</p>
+                     * 
+                     */
+                    void SetMemshellTypeName(const std::string& _memshellTypeName);
+
+                    /**
+                     * 判断参数 MemshellTypeName 是否已赋值
+                     * @return MemshellTypeName 是否已赋值
+                     * 
+                     */
+                    bool MemshellTypeNameHasBeenSet() const;
 
                 private:
 
@@ -1281,19 +1323,19 @@ namespace TencentCloud
                     bool m_appIdHasBeenSet;
 
                     /**
-                     * <p>Alarm unique ID</p>
+                     * <p>Unique alert ID</p>
                      */
                     std::string m_alertId;
                     bool m_alertIdHasBeenSet;
 
                     /**
-                     * <p>Major category of alarm (English enumeration: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
+                     * <p>Alert category (English enum: VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE)</p>
                      */
                     std::string m_alertCategory;
                     bool m_alertCategoryHasBeenSet;
 
                     /**
-                     * <p>Alarm sub-type (enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK)</p>
+                     * <p>Alert subtype (English enum: MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK/ABNORMAL_K8S_API_REQUEST)</p><p>Enum values:</p><ul><li>MALWARE_FILE: Malicious file</li><li>MALWARE_PROCESS: Malicious process</li><li>RISK_LOGIN: Abnormal login</li><li>BRUTE_FORCE: Password cracking</li><li>MALICIOUS_REQUEST: Malicious request</li><li>HIGH_RISK_COMMAND: High-risk command</li><li>PRIVILEGE_ESCALATION: Local privilege escalation</li><li>REVERSE_SHELL: Reverse shell</li><li>NETWORK_ATTACK: Network attack</li><li>VUL_DEFENSE: Vulnerability defense</li><li>MEMORY_SHELL_INJECT: Memory shell injection</li><li>MEMORY_SHELL_SCAN: Memory shell scan</li><li>MULTI_BEHAVIOR_ATTACK: Multi-behavior attack</li><li>ABNORMAL_K8S_API_REQUEST: Abnormal K8s API request</li></ul>
                      */
                     std::string m_alertSubType;
                     bool m_alertSubTypeHasBeenSet;
@@ -1305,31 +1347,31 @@ namespace TencentCloud
                     bool m_ruleIdHasBeenSet;
 
                     /**
-                     * <p>Rule type: 0 - system rule; 1 - user-customized</p>
+                     * <p>Rule type: 0 - system rule, 1 - user-defined</p>
                      */
                     int64_t m_ruleType;
                     bool m_ruleTypeHasBeenSet;
 
                     /**
-                     * <p>Alarm level (English enumeration: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
+                     * <p>Alert severity (English enum: CRITICAL/HIGH/MEDIUM/LOW/INFO)</p>
                      */
                     std::string m_level;
                     bool m_levelHasBeenSet;
 
                     /**
-                     * <p>Processing status (English enumeration: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
+                     * <p>Processing status (English enum: PENDING/PROCESSED/WHITELISTED/ISOLATED/CLEANED/IGNORED/ISOLATING/RESTORING/BLOCKED/DELETED)</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * <p>ATT&amp;CK attack stages</p>
+                     * <p>ATT&amp;CK attack phase</p>
                      */
                     std::string m_attackStage;
                     bool m_attackStageHasBeenSet;
 
                     /**
-                     * <p>Detection Mode (Enum: PRECISE/BALANCED/DEEP)</p>
+                     * <p>Detection mode (English enum: PRECISE/BALANCED/DEEP)</p>
                      */
                     std::string m_detectMode;
                     bool m_detectModeHasBeenSet;
@@ -1347,25 +1389,25 @@ namespace TencentCloud
                     bool m_quuidHasBeenSet;
 
                     /**
-                     * <p>Number of aggregations</p>
+                     * <p>Number of aggregated events</p>
                      */
                     int64_t m_eventCount;
                     bool m_eventCountHasBeenSet;
 
                     /**
-                     * <p>Whether it is a paid edition</p>
+                     * <p>Whether it is the paid edition</p>
                      */
                     int64_t m_isProVersion;
                     bool m_isProVersionHasBeenSet;
 
                     /**
-                     * <p>Alarm source (English enumeration: HOST/CONTAINER/K8S/CSIP)</p>
+                     * <p>Alert source (English enum: HOST/CONTAINER/K8S/CSIP)</p>
                      */
                     std::string m_alertSource;
                     bool m_alertSourceHasBeenSet;
 
                     /**
-                     * <p>Container image ID (reserved field, always an empty string).</p>
+                     * <p>Container image ID (reserved field, always an empty string)</p>
                      */
                     std::string m_imageId;
                     bool m_imageIdHasBeenSet;
@@ -1389,7 +1431,7 @@ namespace TencentCloud
                     bool m_firstDetectTimeHasBeenSet;
 
                     /**
-                     * <p>Most recent discovery time</p>
+                     * <p>Latest discovery time</p>
                      */
                     std::string m_latestDetectTime;
                     bool m_latestDetectTimeHasBeenSet;
@@ -1413,43 +1455,43 @@ namespace TencentCloud
                     bool m_instanceNameHasBeenSet;
 
                     /**
-                     * <p>Public IP address (asset enrichment)</p>
+                     * <p>Public IP (asset enrichment)</p>
                      */
                     std::string m_publicIp;
                     bool m_publicIpHasBeenSet;
 
                     /**
-                     * <p>Private IP address (asset enrichment)</p>
+                     * <p>Private IP (asset enrichment)</p>
                      */
                     std::string m_privateIp;
                     bool m_privateIpHasBeenSet;
 
                     /**
-                     * <p>Alert details json string (parsed by the frontend via JSON.parse; empty value is &quot;{}&quot;)</p>
+                     * <p>Alert details JSON string (parsed by the frontend through JSON.parse; empty value is &quot;{}&quot;)</p>
                      */
                     std::string m_content;
                     bool m_contentHasBeenSet;
 
                     /**
-                     * <p>Alarm name (Chinese and English name of the sub-type)</p>
+                     * <p>Alert name (Chinese and English names of the subtype)</p>
                      */
                     std::string m_alertName;
                     bool m_alertNameHasBeenSet;
 
                     /**
-                     * <p>Security center tag</p>
+                     * <p>Security Center tag</p>
                      */
                     std::vector<CSIPTag> m_cSIPTags;
                     bool m_cSIPTagsHasBeenSet;
 
                     /**
-                     * <p>Severity description (unified field, merged from original independent fields of sub-types)</p>
+                     * <p>Hazard description (unified field that merges the original independent fields of each subtype)</p>
                      */
                     std::string m_harmDesc;
                     bool m_harmDescHasBeenSet;
 
                     /**
-                     * <p>Repair advice (unified field)</p>
+                     * <p>Repair suggestion (unified field)</p>
                      */
                     std::string m_suggestScheme;
                     bool m_suggestSchemeHasBeenSet;
@@ -1461,67 +1503,67 @@ namespace TencentCloud
                     bool m_harmDescSourceHasBeenSet;
 
                     /**
-                     * <p>Unified threat intelligence tag (routes to different intelligence sources by sub-type)</p>
+                     * <p>Unified threat intelligence tag (routes to different intelligence sources by subtype)</p>
                      */
                     std::vector<std::string> m_threatTags;
                     bool m_threatTagsHasBeenSet;
 
                     /**
-                     * <p>Base64-decoded command (unique to high-risk command sub-type)</p>
+                     * <p>Base64-decoded command (unique to the high-risk command subtype)</p>
                      */
                     std::string m_bashCmdDecoded;
                     bool m_bashCmdDecodedHasBeenSet;
 
                     /**
-                     * <p>Vulnerability name (unique to network attack sub-type)</p>
+                     * <p>Vulnerability name (unique to the network attack subtype)</p>
                      */
                     std::string m_netVulName;
                     bool m_netVulNameHasBeenSet;
 
                     /**
-                     * <p>CVE ID (unique to network attack sub-type)</p>
+                     * <p>CVE number (unique to the network attack subtype)</p>
                      */
                     std::string m_netCVEId;
                     bool m_netCVEIdHasBeenSet;
 
                     /**
-                     * <p>Exception behavior (unique to network attack sub-type)</p>
+                     * <p>Abnormal behavior (unique to the network attack subtype)</p>
                      */
                     std::string m_netAbnormalAction;
                     bool m_netAbnormalActionHasBeenSet;
 
                     /**
-                     * <p>IP intelligence information (do not return if empty)</p>
+                     * <p>IP intelligence information (not returned if empty)</p>
                      */
                     IPIntelInfo m_iPIntel;
                     bool m_iPIntelHasBeenSet;
 
                     /**
-                     * <p>Multi-act attack rule type categorization: sequence/threshold/command</p>
+                     * <p>Multi-behavior attack rule type classification: sequence/threshold/command</p>
                      */
                     std::string m_multiBehaviorDetectionMode;
                     bool m_multiBehaviorDetectionModeHasBeenSet;
 
                     /**
-                     * <p>Alarm source description (derived by sub-type, describing which engine/rule detects it)</p>
+                     * <p>Alert source description (derived by subtype, describing which engine/rule detected the alert)</p>
                      */
                     std::string m_sourceDesc;
                     bool m_sourceDescHasBeenSet;
 
                     /**
-                     * <p>Time parameter format to process: 2026-05-26 19:45:48</p>
+                     * <p>Processing time parameter format: 2026-05-26 19:45:48</p>
                      */
                     std::string m_modifyTime;
                     bool m_modifyTimeHasBeenSet;
 
                     /**
-                     * <p>Source of intelligence enrichment result (flag indicating whether external intelligence is hit successfully this time). Parameter Value: "VDC" / "IPAnalysis" / "BreakingTI" / empty string</p>
+                     * <p>Source of the intelligence enrichment result (indicates whether external intelligence was successfully matched for this detail). Valid values: &quot;VDC&quot; / &quot;IPAnalysis&quot; / &quot;BreakingTI&quot; / empty string</p>
                      */
                     std::string m_intelSource;
                     bool m_intelSourceHasBeenSet;
 
                     /**
-                     * <p>Comprehensive analysis: Chinese and English are translated. Chinese: Malicious/Safe/Unknown; English: Malicious/Safe/Unknown</p>
+                     * <p>Comprehensive analysis. Valid values: Malicious/Safe/Unknown</p>
                      */
                     std::string m_verdict;
                     bool m_verdictHasBeenSet;
@@ -1545,13 +1587,13 @@ namespace TencentCloud
                     bool m_virusFamilyHasBeenSet;
 
                     /**
-                     * <p>NetResponsePayload response packet (base64 encoded string)</p>
+                     * <p>NetResponsePayload response packet (Base64-encoded string)</p>
                      */
                     std::string m_netResponsePayload;
                     bool m_netResponsePayloadHasBeenSet;
 
                     /**
-                     * <p>Service process information (JSON string after base64 encoding)</p>
+                     * <p>Service process information (Base64-encoded JSON string)</p>
                      */
                     std::string m_netSvcPs;
                     bool m_netSvcPsHasBeenSet;
@@ -1575,13 +1617,13 @@ namespace TencentCloud
                     bool m_clusterNameHasBeenSet;
 
                     /**
-                     * <p>Container running status (raw enumeration: RUNNING/PAUSED/STOPPED...; frontend performs mapping itself)</p><p>Enumeration values:</p><ul><li>RUNNING: running</li><li>PAUSED: suspended</li><li>STOPPED: stopped</li><li>CREATED: created</li><li>DESTROYED: terminated</li><li>RESTARTING: restarting</li><li>REMOVING: migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: unknown</li></ul>
+                     * <p>Container running status (raw enum values: RUNNING/PAUSED/STOPPED..., mapped by the frontend)</p><p>Enum values:</p><ul><li>RUNNING: Running</li><li>PAUSED: Paused</li><li>STOPPED: Stopped</li><li>CREATED: Created</li><li>DESTROYED: Destroyed</li><li>RESTARTING: Restarting</li><li>REMOVING: Migrating</li><li>DEAD: DEAD</li><li>UNKNOWN: Unknown</li></ul>
                      */
                     std::string m_runStatus;
                     bool m_runStatusHasBeenSet;
 
                     /**
-                     * <p>POD Name</p>
+                     * <p>POD name</p>
                      */
                     std::string m_podName;
                     bool m_podNameHasBeenSet;
@@ -1605,16 +1647,28 @@ namespace TencentCloud
                     bool m_podWorkloadTypeHasBeenSet;
 
                     /**
-                     * <p>Cluster ca cert md5</p>
+                     * <p>md5 of the cluster ca certificate</p>
                      */
                     std::string m_clusterCaMD5;
                     bool m_clusterCaMD5HasBeenSet;
 
                     /**
-                     * <p>POD Unique id</p>
+                     * <p>Unique POD id</p>
                      */
                     std::string m_podUniqueId;
                     bool m_podUniqueIdHasBeenSet;
+
+                    /**
+                     * <p>Name of the application vulnerability/attack type</p>
+                     */
+                    std::string m_raspAttackType;
+                    bool m_raspAttackTypeHasBeenSet;
+
+                    /**
+                     * <p>Display name of the Java memory shell type. Returned only for MEMORY_SHELL_SCAN.</p>
+                     */
+                    std::string m_memshellTypeName;
+                    bool m_memshellTypeNameHasBeenSet;
 
                 };
             }

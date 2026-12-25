@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Process command line information</p>
-                     * @return Process <p>Process command line information</p>
+                     * 获取<p>Process command-line information.</p>
+                     * @return Process <p>Process command-line information.</p>
                      * 
                      */
                     RuleContentProcessInfo GetProcess() const;
 
                     /**
-                     * 设置<p>Process command line information</p>
-                     * @param _process <p>Process command line information</p>
+                     * 设置<p>Process command-line information.</p>
+                     * @param _process <p>Process command-line information.</p>
                      * 
                      */
                     void SetProcess(const RuleContentProcessInfo& _process);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool ProcessHasBeenSet() const;
 
                     /**
-                     * 获取<p>Command line information of the parent process</p>
-                     * @return ParentProcess <p>Command line information of the parent process</p>
+                     * 获取<p>Parent process command-line information.</p>
+                     * @return ParentProcess <p>Parent process command-line information.</p>
                      * 
                      */
                     RuleContentProcessInfo GetParentProcess() const;
 
                     /**
-                     * 设置<p>Command line information of the parent process</p>
-                     * @param _parentProcess <p>Command line information of the parent process</p>
+                     * 设置<p>Parent process command-line information.</p>
+                     * @param _parentProcess <p>Parent process command-line information.</p>
                      * 
                      */
                     void SetParentProcess(const RuleContentProcessInfo& _parentProcess);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool ParentProcessHasBeenSet() const;
 
                     /**
-                     * 获取<p>Command line information of the ancestor process</p>
-                     * @return AncestorProcess <p>Command line information of the ancestor process</p>
+                     * 获取<p>Ancestor process command-line information.</p>
+                     * @return AncestorProcess <p>Ancestor process command-line information.</p>
                      * 
                      */
                     RuleContentProcessInfo GetAncestorProcess() const;
 
                     /**
-                     * 设置<p>Command line information of the ancestor process</p>
-                     * @param _ancestorProcess <p>Command line information of the ancestor process</p>
+                     * 设置<p>Ancestor process command-line information.</p>
+                     * @param _ancestorProcess <p>Ancestor process command-line information.</p>
                      * 
                      */
                     void SetAncestorProcess(const RuleContentProcessInfo& _ancestorProcess);
@@ -113,19 +113,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Process command line information</p>
+                     * <p>Process command-line information.</p>
                      */
                     RuleContentProcessInfo m_process;
                     bool m_processHasBeenSet;
 
                     /**
-                     * <p>Command line information of the parent process</p>
+                     * <p>Parent process command-line information.</p>
                      */
                     RuleContentProcessInfo m_parentProcess;
                     bool m_parentProcessHasBeenSet;
 
                     /**
-                     * <p>Command line information of the ancestor process</p>
+                     * <p>Ancestor process command-line information.</p>
                      */
                     RuleContentProcessInfo m_ancestorProcess;
                     bool m_ancestorProcessHasBeenSet;

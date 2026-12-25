@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * User identity information for the AI assistant
+                * AI assistant user identity information.
                 */
                 class AIScheduleUserIdentity : public AbstractModel
                 {
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool UinHasBeenSet() const;
 
                     /**
-                     * 获取<p>Sub-account uin</p>
-                     * @return SubUin <p>Sub-account uin</p>
+                     * 获取<p>Sub-account uin.</p>
+                     * @return SubUin <p>Sub-account uin.</p>
                      * 
                      */
                     std::string GetSubUin() const;
 
                     /**
-                     * 设置<p>Sub-account uin</p>
-                     * @param _subUin <p>Sub-account uin</p>
+                     * 设置<p>Sub-account uin.</p>
+                     * @param _subUin <p>Sub-account uin.</p>
                      * 
                      */
                     void SetSubUin(const std::string& _subUin);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool SubUinHasBeenSet() const;
 
                     /**
-                     * 获取<p>uid</p>
-                     * @return UserId <p>uid</p>
+                     * 获取<p>User ID.</p>
+                     * @return UserId <p>User ID.</p>
                      * 
                      */
                     std::string GetUserId() const;
 
                     /**
-                     * 设置<p>uid</p>
-                     * @param _userId <p>uid</p>
+                     * 设置<p>User ID.</p>
+                     * @param _userId <p>User ID.</p>
                      * 
                      */
                     void SetUserId(const std::string& _userId);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool UserIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Robot ID</p>
-                     * @return BotId <p>Robot ID</p>
+                     * 获取<p>Robot ID.</p>
+                     * @return BotId <p>Robot ID.</p>
                      * 
                      */
                     std::string GetBotId() const;
 
                     /**
-                     * 设置<p>Robot ID</p>
-                     * @param _botId <p>Robot ID</p>
+                     * 设置<p>Robot ID.</p>
+                     * @param _botId <p>Robot ID.</p>
                      * 
                      */
                     void SetBotId(const std::string& _botId);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool ChatIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud</p>
-                     * @return Channel <p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud</p>
+                     * 获取<p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud.</p>
+                     * @return Channel <p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud.</p>
                      * 
                      */
                     std::string GetChannel() const;
 
                     /**
-                     * 设置<p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud</p>
-                     * @param _channel <p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud</p>
+                     * 设置<p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud.</p>
+                     * @param _channel <p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud.</p>
                      * 
                      */
                     void SetChannel(const std::string& _channel);
@@ -208,19 +208,19 @@ namespace TencentCloud
                     bool m_uinHasBeenSet;
 
                     /**
-                     * <p>Sub-account uin</p>
+                     * <p>Sub-account uin.</p>
                      */
                     std::string m_subUin;
                     bool m_subUinHasBeenSet;
 
                     /**
-                     * <p>uid</p>
+                     * <p>User ID.</p>
                      */
                     std::string m_userId;
                     bool m_userIdHasBeenSet;
 
                     /**
-                     * <p>Robot ID</p>
+                     * <p>Robot ID.</p>
                      */
                     std::string m_botId;
                     bool m_botIdHasBeenSet;
@@ -232,7 +232,7 @@ namespace TencentCloud
                     bool m_chatIdHasBeenSet;
 
                     /**
-                     * <p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud</p>
+                     * <p>Channel identifier, such as wecom / qq / wx / feishu / dingtalk / cloud.</p>
                      */
                     std::string m_channel;
                     bool m_channelHasBeenSet;

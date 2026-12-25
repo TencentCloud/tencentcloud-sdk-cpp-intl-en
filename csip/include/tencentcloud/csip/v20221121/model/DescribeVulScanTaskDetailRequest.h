@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool MemberIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Filter criteria, support the following Name:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact matching when ExactMatch=1)</li><li>Ip - Asset IP, exact match</li><li>Status - Scan status, exact match</li>
-                     * @return Filters <p>Filter criteria, support the following Name:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact matching when ExactMatch=1)</li><li>Ip - Asset IP, exact match</li><li>Status - Scan status, exact match</li>
+                     * 获取<p>Filter criteria support the following Names:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact match when ExactMatch=1)</li><li>Ip - Asset IP address, exact match</li><li>Status - Scan status, exact match</li>
+                     * @return Filters <p>Filter criteria support the following Names:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact match when ExactMatch=1)</li><li>Ip - Asset IP address, exact match</li><li>Status - Scan status, exact match</li>
                      * 
                      */
                     std::vector<Filters> GetFilters() const;
 
                     /**
-                     * 设置<p>Filter criteria, support the following Name:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact matching when ExactMatch=1)</li><li>Ip - Asset IP, exact match</li><li>Status - Scan status, exact match</li>
-                     * @param _filters <p>Filter criteria, support the following Name:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact matching when ExactMatch=1)</li><li>Ip - Asset IP, exact match</li><li>Status - Scan status, exact match</li>
+                     * 设置<p>Filter criteria support the following Names:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact match when ExactMatch=1)</li><li>Ip - Asset IP address, exact match</li><li>Status - Scan status, exact match</li>
+                     * @param _filters <p>Filter criteria support the following Names:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact match when ExactMatch=1)</li><li>Ip - Asset IP address, exact match</li><li>Status - Scan status, exact match</li>
                      * 
                      */
                     void SetFilters(const std::vector<Filters>& _filters);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取<p>Page size. Default: 10. Maximum: 100</p>
-                     * @return Limit <p>Page size. Default: 10. Maximum: 100</p>
+                     * 获取<p>Pagination size. Default value: 10. Maximum value: 100</p>
+                     * @return Limit <p>Pagination size. Default value: 10. Maximum value: 100</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置<p>Page size. Default: 10. Maximum: 100</p>
-                     * @param _limit <p>Page size. Default: 10. Maximum: 100</p>
+                     * 设置<p>Pagination size. Default value: 10. Maximum value: 100</p>
+                     * @param _limit <p>Pagination size. Default value: 10. Maximum value: 100</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取<p>Sorting order: asc (ascending)/ desc (descending). Default is desc.</p>
-                     * @return Order <p>Sorting order: asc (ascending)/ desc (descending). Default is desc.</p>
+                     * 获取<p>Sorting order: asc (ascending) / desc (descending). Default value: desc</p>
+                     * @return Order <p>Sorting order: asc (ascending) / desc (descending). Default value: desc</p>
                      * 
                      */
                     std::string GetOrder() const;
 
                     /**
-                     * 设置<p>Sorting order: asc (ascending)/ desc (descending). Default is desc.</p>
-                     * @param _order <p>Sorting order: asc (ascending)/ desc (descending). Default is desc.</p>
+                     * 设置<p>Sorting order: asc (ascending) / desc (descending). Default value: desc</p>
+                     * @param _order <p>Sorting order: asc (ascending) / desc (descending). Default value: desc</p>
                      * 
                      */
                     void SetOrder(const std::string& _order);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool OrderHasBeenSet() const;
 
                     /**
-                     * 获取<p>Sorting field, default sorting order is creation time (CreateTime)</p>
-                     * @return By <p>Sorting field, default sorting order is creation time (CreateTime)</p>
+                     * 获取<p>Sorting field. Sorted by creation time (CreateTime) by default.</p>
+                     * @return By <p>Sorting field. Sorted by creation time (CreateTime) by default.</p>
                      * 
                      */
                     std::string GetBy() const;
 
                     /**
-                     * 设置<p>Sorting field, default sorting order is creation time (CreateTime)</p>
-                     * @param _by <p>Sorting field, default sorting order is creation time (CreateTime)</p>
+                     * 设置<p>Sorting field. Sorted by creation time (CreateTime) by default.</p>
+                     * @param _by <p>Sorting field. Sorted by creation time (CreateTime) by default.</p>
                      * 
                      */
                     void SetBy(const std::string& _by);
@@ -205,13 +205,13 @@ namespace TencentCloud
                     bool m_memberIdHasBeenSet;
 
                     /**
-                     * <p>Filter criteria, support the following Name:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact matching when ExactMatch=1)</li><li>Ip - Asset IP, exact match</li><li>Status - Scan status, exact match</li>
+                     * <p>Filter criteria support the following Names:</p><li>InstanceId - Asset Instance ID, exact match</li><li>InstanceName - Asset instance name, fuzzy matching (exact match when ExactMatch=1)</li><li>Ip - Asset IP address, exact match</li><li>Status - Scan status, exact match</li>
                      */
                     std::vector<Filters> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * <p>Page size. Default: 10. Maximum: 100</p>
+                     * <p>Pagination size. Default value: 10. Maximum value: 100</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
@@ -223,13 +223,13 @@ namespace TencentCloud
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * <p>Sorting order: asc (ascending)/ desc (descending). Default is desc.</p>
+                     * <p>Sorting order: asc (ascending) / desc (descending). Default value: desc</p>
                      */
                     std::string m_order;
                     bool m_orderHasBeenSet;
 
                     /**
-                     * <p>Sorting field, default sorting order is creation time (CreateTime)</p>
+                     * <p>Sorting field. Sorted by creation time (CreateTime) by default.</p>
                      */
                     std::string m_by;
                     bool m_byHasBeenSet;

@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Alert details</p>
-                     * @return Alert <p>Alert details</p>
+                     * 获取<p>Alert details.</p>
+                     * @return Alert <p>Alert details.</p>
                      * 
                      */
                     EdrAlertDetail GetAlert() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Alert details</p>
+                     * <p>Alert details.</p>
                      */
                     EdrAlertDetail m_alert;
                     bool m_alertHasBeenSet;

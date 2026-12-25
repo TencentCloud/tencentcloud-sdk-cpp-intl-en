@@ -91,15 +91,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Execute the prompt content. Maximum 2048 characters.</p>
-                     * @return Prompts <p>Execute the prompt content. Maximum 2048 characters.</p>
+                     * 获取<p>Execution prompt. Maximum 2048 characters.</p>
+                     * @return Prompts <p>Execution prompt. Maximum 2048 characters.</p>
                      * 
                      */
                     std::string GetPrompts() const;
 
                     /**
-                     * 设置<p>Execute the prompt content. Maximum 2048 characters.</p>
-                     * @param _prompts <p>Execute the prompt content. Maximum 2048 characters.</p>
+                     * 设置<p>Execution prompt. Maximum 2048 characters.</p>
+                     * @param _prompts <p>Execution prompt. Maximum 2048 characters.</p>
                      * 
                      */
                     void SetPrompts(const std::string& _prompts);
@@ -112,15 +112,15 @@ namespace TencentCloud
                     bool PromptsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Status. Value: 1 (enabled), 2 (disabled).</p>
-                     * @return Status <p>Status. Value: 1 (enabled), 2 (disabled).</p>
+                     * 获取<p>Status. Valid values: 1 (enabled) and 2 (disabled).</p>
+                     * @return Status <p>Status. Valid values: 1 (enabled) and 2 (disabled).</p>
                      * 
                      */
                     int64_t GetStatus() const;
 
                     /**
-                     * 设置<p>Status. Value: 1 (enabled), 2 (disabled).</p>
-                     * @param _status <p>Status. Value: 1 (enabled), 2 (disabled).</p>
+                     * 设置<p>Status. Valid values: 1 (enabled) and 2 (disabled).</p>
+                     * @param _status <p>Status. Valid values: 1 (enabled) and 2 (disabled).</p>
                      * 
                      */
                     void SetStatus(const int64_t& _status);
@@ -175,15 +175,15 @@ namespace TencentCloud
                     bool MaxFireCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>Trigger count.</p>
-                     * @return CurrentFireCount <p>Trigger count.</p>
+                     * 获取<p>Triggered count.</p>
+                     * @return CurrentFireCount <p>Triggered count.</p>
                      * 
                      */
                     int64_t GetCurrentFireCount() const;
 
                     /**
-                     * 设置<p>Trigger count.</p>
-                     * @param _currentFireCount <p>Trigger count.</p>
+                     * 设置<p>Triggered count.</p>
+                     * @param _currentFireCount <p>Triggered count.</p>
                      * 
                      */
                     void SetCurrentFireCount(const int64_t& _currentFireCount);
@@ -196,15 +196,15 @@ namespace TencentCloud
                     bool CurrentFireCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>Start of effective time, Unix millisecond timestamp. 0 means effective immediately.</p>
-                     * @return StartTime <p>Start of effective time, Unix millisecond timestamp. 0 means effective immediately.</p>
+                     * 获取<p>Effective start time, Unix timestamp in milliseconds. 0 indicates immediate effect.</p>
+                     * @return StartTime <p>Effective start time, Unix timestamp in milliseconds. 0 indicates immediate effect.</p>
                      * 
                      */
                     int64_t GetStartTime() const;
 
                     /**
-                     * 设置<p>Start of effective time, Unix millisecond timestamp. 0 means effective immediately.</p>
-                     * @param _startTime <p>Start of effective time, Unix millisecond timestamp. 0 means effective immediately.</p>
+                     * 设置<p>Effective start time, Unix timestamp in milliseconds. 0 indicates immediate effect.</p>
+                     * @param _startTime <p>Effective start time, Unix timestamp in milliseconds. 0 indicates immediate effect.</p>
                      * 
                      */
                     void SetStartTime(const int64_t& _startTime);
@@ -217,15 +217,15 @@ namespace TencentCloud
                     bool StartTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Expiration time, Unix millisecond timestamp. 0 means never expires.</p>
-                     * @return EndTime <p>Expiration time, Unix millisecond timestamp. 0 means never expires.</p>
+                     * 获取<p>Effective end time, Unix timestamp in milliseconds. 0 indicates never expires.</p>
+                     * @return EndTime <p>Effective end time, Unix timestamp in milliseconds. 0 indicates never expires.</p>
                      * 
                      */
                     int64_t GetEndTime() const;
 
                     /**
-                     * 设置<p>Expiration time, Unix millisecond timestamp. 0 means never expires.</p>
-                     * @param _endTime <p>Expiration time, Unix millisecond timestamp. 0 means never expires.</p>
+                     * 设置<p>Effective end time, Unix timestamp in milliseconds. 0 indicates never expires.</p>
+                     * @param _endTime <p>Effective end time, Unix timestamp in milliseconds. 0 indicates never expires.</p>
                      * 
                      */
                     void SetEndTime(const int64_t& _endTime);
@@ -238,15 +238,15 @@ namespace TencentCloud
                     bool EndTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Creation time, Unix millisecond timestamp.</p>
-                     * @return CreateTime <p>Creation time, Unix millisecond timestamp.</p>
+                     * 获取<p>Creation time, Unix timestamp in milliseconds.</p>
+                     * @return CreateTime <p>Creation time, Unix timestamp in milliseconds.</p>
                      * 
                      */
                     int64_t GetCreateTime() const;
 
                     /**
-                     * 设置<p>Creation time, Unix millisecond timestamp.</p>
-                     * @param _createTime <p>Creation time, Unix millisecond timestamp.</p>
+                     * 设置<p>Creation time, Unix timestamp in milliseconds.</p>
+                     * @param _createTime <p>Creation time, Unix timestamp in milliseconds.</p>
                      * 
                      */
                     void SetCreateTime(const int64_t& _createTime);
@@ -259,15 +259,15 @@ namespace TencentCloud
                     bool CreateTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Update time, Unix millisecond timestamp.</p>
-                     * @return UpdateTime <p>Update time, Unix millisecond timestamp.</p>
+                     * 获取<p>Update time, Unix timestamp in milliseconds.</p>
+                     * @return UpdateTime <p>Update time, Unix timestamp in milliseconds.</p>
                      * 
                      */
                     int64_t GetUpdateTime() const;
 
                     /**
-                     * 设置<p>Update time, Unix millisecond timestamp.</p>
-                     * @param _updateTime <p>Update time, Unix millisecond timestamp.</p>
+                     * 设置<p>Update time, Unix timestamp in milliseconds.</p>
+                     * @param _updateTime <p>Update time, Unix timestamp in milliseconds.</p>
                      * 
                      */
                     void SetUpdateTime(const int64_t& _updateTime);
@@ -280,15 +280,15 @@ namespace TencentCloud
                     bool UpdateTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Identity information</p>
-                     * @return Identity <p>Identity information</p>
+                     * 获取<p>Identity information.</p>
+                     * @return Identity <p>Identity information.</p>
                      * 
                      */
                     AIScheduleUserIdentity GetIdentity() const;
 
                     /**
-                     * 设置<p>Identity information</p>
-                     * @param _identity <p>Identity information</p>
+                     * 设置<p>Identity information.</p>
+                     * @param _identity <p>Identity information.</p>
                      * 
                      */
                     void SetIdentity(const AIScheduleUserIdentity& _identity);
@@ -299,6 +299,48 @@ namespace TencentCloud
                      * 
                      */
                     bool IdentityHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Scheduled task type. HUNT: scheduled task for hunting analysis. This field is not returned for general tasks (general tasks are used by default).</p><p>Valid values:</p><ul><li>HUNT: scheduled task for hunting analysis</li></ul><p>Default value: GENERAL</p>
+                     * @return ScheduleType <p>Scheduled task type. HUNT: scheduled task for hunting analysis. This field is not returned for general tasks (general tasks are used by default).</p><p>Valid values:</p><ul><li>HUNT: scheduled task for hunting analysis</li></ul><p>Default value: GENERAL</p>
+                     * 
+                     */
+                    std::string GetScheduleType() const;
+
+                    /**
+                     * 设置<p>Scheduled task type. HUNT: scheduled task for hunting analysis. This field is not returned for general tasks (general tasks are used by default).</p><p>Valid values:</p><ul><li>HUNT: scheduled task for hunting analysis</li></ul><p>Default value: GENERAL</p>
+                     * @param _scheduleType <p>Scheduled task type. HUNT: scheduled task for hunting analysis. This field is not returned for general tasks (general tasks are used by default).</p><p>Valid values:</p><ul><li>HUNT: scheduled task for hunting analysis</li></ul><p>Default value: GENERAL</p>
+                     * 
+                     */
+                    void SetScheduleType(const std::string& _scheduleType);
+
+                    /**
+                     * 判断参数 ScheduleType 是否已赋值
+                     * @return ScheduleType 是否已赋值
+                     * 
+                     */
+                    bool ScheduleTypeHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Primary key of the configuration for the scheduled hunting analysis task. Returned only when ScheduleType=HUNT. Used for displaying and locating the configuration record in edit mode.</p>
+                     * @return ConfigId <p>Primary key of the configuration for the scheduled hunting analysis task. Returned only when ScheduleType=HUNT. Used for displaying and locating the configuration record in edit mode.</p>
+                     * 
+                     */
+                    std::string GetConfigId() const;
+
+                    /**
+                     * 设置<p>Primary key of the configuration for the scheduled hunting analysis task. Returned only when ScheduleType=HUNT. Used for displaying and locating the configuration record in edit mode.</p>
+                     * @param _configId <p>Primary key of the configuration for the scheduled hunting analysis task. Returned only when ScheduleType=HUNT. Used for displaying and locating the configuration record in edit mode.</p>
+                     * 
+                     */
+                    void SetConfigId(const std::string& _configId);
+
+                    /**
+                     * 判断参数 ConfigId 是否已赋值
+                     * @return ConfigId 是否已赋值
+                     * 
+                     */
+                    bool ConfigIdHasBeenSet() const;
 
                 private:
 
@@ -315,13 +357,13 @@ namespace TencentCloud
                     bool m_nameHasBeenSet;
 
                     /**
-                     * <p>Execute the prompt content. Maximum 2048 characters.</p>
+                     * <p>Execution prompt. Maximum 2048 characters.</p>
                      */
                     std::string m_prompts;
                     bool m_promptsHasBeenSet;
 
                     /**
-                     * <p>Status. Value: 1 (enabled), 2 (disabled).</p>
+                     * <p>Status. Valid values: 1 (enabled) and 2 (disabled).</p>
                      */
                     int64_t m_status;
                     bool m_statusHasBeenSet;
@@ -339,40 +381,52 @@ namespace TencentCloud
                     bool m_maxFireCountHasBeenSet;
 
                     /**
-                     * <p>Trigger count.</p>
+                     * <p>Triggered count.</p>
                      */
                     int64_t m_currentFireCount;
                     bool m_currentFireCountHasBeenSet;
 
                     /**
-                     * <p>Start of effective time, Unix millisecond timestamp. 0 means effective immediately.</p>
+                     * <p>Effective start time, Unix timestamp in milliseconds. 0 indicates immediate effect.</p>
                      */
                     int64_t m_startTime;
                     bool m_startTimeHasBeenSet;
 
                     /**
-                     * <p>Expiration time, Unix millisecond timestamp. 0 means never expires.</p>
+                     * <p>Effective end time, Unix timestamp in milliseconds. 0 indicates never expires.</p>
                      */
                     int64_t m_endTime;
                     bool m_endTimeHasBeenSet;
 
                     /**
-                     * <p>Creation time, Unix millisecond timestamp.</p>
+                     * <p>Creation time, Unix timestamp in milliseconds.</p>
                      */
                     int64_t m_createTime;
                     bool m_createTimeHasBeenSet;
 
                     /**
-                     * <p>Update time, Unix millisecond timestamp.</p>
+                     * <p>Update time, Unix timestamp in milliseconds.</p>
                      */
                     int64_t m_updateTime;
                     bool m_updateTimeHasBeenSet;
 
                     /**
-                     * <p>Identity information</p>
+                     * <p>Identity information.</p>
                      */
                     AIScheduleUserIdentity m_identity;
                     bool m_identityHasBeenSet;
+
+                    /**
+                     * <p>Scheduled task type. HUNT: scheduled task for hunting analysis. This field is not returned for general tasks (general tasks are used by default).</p><p>Valid values:</p><ul><li>HUNT: scheduled task for hunting analysis</li></ul><p>Default value: GENERAL</p>
+                     */
+                    std::string m_scheduleType;
+                    bool m_scheduleTypeHasBeenSet;
+
+                    /**
+                     * <p>Primary key of the configuration for the scheduled hunting analysis task. Returned only when ScheduleType=HUNT. Used for displaying and locating the configuration record in edit mode.</p>
+                     */
+                    std::string m_configId;
+                    bool m_configIdHasBeenSet;
 
                 };
             }

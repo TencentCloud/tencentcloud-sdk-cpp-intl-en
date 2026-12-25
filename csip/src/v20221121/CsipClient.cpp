@@ -12090,6 +12090,56 @@ CsipClient::DescribeBaselineUserWeakPasswordConfOutcomeCallable CsipClient::Desc
     return prom->get_future();
 }
 
+CsipClient::DescribeBruteAttackConfigEDROutcome CsipClient::DescribeBruteAttackConfigEDR(const DescribeBruteAttackConfigEDRRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeBruteAttackConfigEDR");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeBruteAttackConfigEDRResponse rsp = DescribeBruteAttackConfigEDRResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeBruteAttackConfigEDROutcome(rsp);
+        else
+            return DescribeBruteAttackConfigEDROutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeBruteAttackConfigEDROutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeBruteAttackConfigEDRAsync(const DescribeBruteAttackConfigEDRRequest& request, const DescribeBruteAttackConfigEDRAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeBruteAttackConfigEDRRequest&;
+    using Resp = DescribeBruteAttackConfigEDRResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeBruteAttackConfigEDR", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeBruteAttackConfigEDROutcomeCallable CsipClient::DescribeBruteAttackConfigEDRCallable(const DescribeBruteAttackConfigEDRRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeBruteAttackConfigEDROutcome>>();
+    DescribeBruteAttackConfigEDRAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeBruteAttackConfigEDRRequest&,
+        DescribeBruteAttackConfigEDROutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CsipClient::DescribeBruteAttackRulesOutcome CsipClient::DescribeBruteAttackRules(const DescribeBruteAttackRulesRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeBruteAttackRules");
@@ -12482,6 +12532,56 @@ CsipClient::DescribeCLSLogListV3OutcomeCallable CsipClient::DescribeCLSLogListV3
         const CsipClient*,
         const DescribeCLSLogListV3Request&,
         DescribeCLSLogListV3Outcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeCLSRegionsOutcome CsipClient::DescribeCLSRegions(const DescribeCLSRegionsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeCLSRegions");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeCLSRegionsResponse rsp = DescribeCLSRegionsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeCLSRegionsOutcome(rsp);
+        else
+            return DescribeCLSRegionsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeCLSRegionsOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeCLSRegionsAsync(const DescribeCLSRegionsRequest& request, const DescribeCLSRegionsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeCLSRegionsRequest&;
+    using Resp = DescribeCLSRegionsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeCLSRegions", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeCLSRegionsOutcomeCallable CsipClient::DescribeCLSRegionsCallable(const DescribeCLSRegionsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeCLSRegionsOutcome>>();
+    DescribeCLSRegionsAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeCLSRegionsRequest&,
+        DescribeCLSRegionsOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -24990,6 +25090,156 @@ CsipClient::DescribeLogAnalysisKafkaDeliveryOutcomeCallable CsipClient::Describe
     return prom->get_future();
 }
 
+CsipClient::DescribeLogAnalysisKafkaInstancesOutcome CsipClient::DescribeLogAnalysisKafkaInstances(const DescribeLogAnalysisKafkaInstancesRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeLogAnalysisKafkaInstances");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeLogAnalysisKafkaInstancesResponse rsp = DescribeLogAnalysisKafkaInstancesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeLogAnalysisKafkaInstancesOutcome(rsp);
+        else
+            return DescribeLogAnalysisKafkaInstancesOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeLogAnalysisKafkaInstancesOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeLogAnalysisKafkaInstancesAsync(const DescribeLogAnalysisKafkaInstancesRequest& request, const DescribeLogAnalysisKafkaInstancesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeLogAnalysisKafkaInstancesRequest&;
+    using Resp = DescribeLogAnalysisKafkaInstancesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeLogAnalysisKafkaInstances", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeLogAnalysisKafkaInstancesOutcomeCallable CsipClient::DescribeLogAnalysisKafkaInstancesCallable(const DescribeLogAnalysisKafkaInstancesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeLogAnalysisKafkaInstancesOutcome>>();
+    DescribeLogAnalysisKafkaInstancesAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeLogAnalysisKafkaInstancesRequest&,
+        DescribeLogAnalysisKafkaInstancesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeLogAnalysisKafkaRoutersOutcome CsipClient::DescribeLogAnalysisKafkaRouters(const DescribeLogAnalysisKafkaRoutersRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeLogAnalysisKafkaRouters");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeLogAnalysisKafkaRoutersResponse rsp = DescribeLogAnalysisKafkaRoutersResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeLogAnalysisKafkaRoutersOutcome(rsp);
+        else
+            return DescribeLogAnalysisKafkaRoutersOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeLogAnalysisKafkaRoutersOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeLogAnalysisKafkaRoutersAsync(const DescribeLogAnalysisKafkaRoutersRequest& request, const DescribeLogAnalysisKafkaRoutersAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeLogAnalysisKafkaRoutersRequest&;
+    using Resp = DescribeLogAnalysisKafkaRoutersResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeLogAnalysisKafkaRouters", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeLogAnalysisKafkaRoutersOutcomeCallable CsipClient::DescribeLogAnalysisKafkaRoutersCallable(const DescribeLogAnalysisKafkaRoutersRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeLogAnalysisKafkaRoutersOutcome>>();
+    DescribeLogAnalysisKafkaRoutersAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeLogAnalysisKafkaRoutersRequest&,
+        DescribeLogAnalysisKafkaRoutersOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeLogAnalysisKafkaTopicsOutcome CsipClient::DescribeLogAnalysisKafkaTopics(const DescribeLogAnalysisKafkaTopicsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeLogAnalysisKafkaTopics");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeLogAnalysisKafkaTopicsResponse rsp = DescribeLogAnalysisKafkaTopicsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeLogAnalysisKafkaTopicsOutcome(rsp);
+        else
+            return DescribeLogAnalysisKafkaTopicsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeLogAnalysisKafkaTopicsOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeLogAnalysisKafkaTopicsAsync(const DescribeLogAnalysisKafkaTopicsRequest& request, const DescribeLogAnalysisKafkaTopicsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeLogAnalysisKafkaTopicsRequest&;
+    using Resp = DescribeLogAnalysisKafkaTopicsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeLogAnalysisKafkaTopics", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeLogAnalysisKafkaTopicsOutcomeCallable CsipClient::DescribeLogAnalysisKafkaTopicsCallable(const DescribeLogAnalysisKafkaTopicsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeLogAnalysisKafkaTopicsOutcome>>();
+    DescribeLogAnalysisKafkaTopicsAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeLogAnalysisKafkaTopicsRequest&,
+        DescribeLogAnalysisKafkaTopicsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CsipClient::DescribeLogAnalysisPayInfoOutcome CsipClient::DescribeLogAnalysisPayInfo(const DescribeLogAnalysisPayInfoRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeLogAnalysisPayInfo");
@@ -27840,6 +28090,56 @@ CsipClient::DescribeRiskCenterRiskTrendAnalysisOutcomeCallable CsipClient::Descr
     return prom->get_future();
 }
 
+CsipClient::DescribeRiskCenterScanPlansOutcome CsipClient::DescribeRiskCenterScanPlans(const DescribeRiskCenterScanPlansRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeRiskCenterScanPlans");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeRiskCenterScanPlansResponse rsp = DescribeRiskCenterScanPlansResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeRiskCenterScanPlansOutcome(rsp);
+        else
+            return DescribeRiskCenterScanPlansOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeRiskCenterScanPlansOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeRiskCenterScanPlansAsync(const DescribeRiskCenterScanPlansRequest& request, const DescribeRiskCenterScanPlansAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeRiskCenterScanPlansRequest&;
+    using Resp = DescribeRiskCenterScanPlansResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeRiskCenterScanPlans", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeRiskCenterScanPlansOutcomeCallable CsipClient::DescribeRiskCenterScanPlansCallable(const DescribeRiskCenterScanPlansRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeRiskCenterScanPlansOutcome>>();
+    DescribeRiskCenterScanPlansAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeRiskCenterScanPlansRequest&,
+        DescribeRiskCenterScanPlansOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CsipClient::DescribeRiskCenterServerRiskListOutcome CsipClient::DescribeRiskCenterServerRiskList(const DescribeRiskCenterServerRiskListRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeRiskCenterServerRiskList");
@@ -28082,6 +28382,56 @@ CsipClient::DescribeRiskItemListOutcomeCallable CsipClient::DescribeRiskItemList
         const CsipClient*,
         const DescribeRiskItemListRequest&,
         DescribeRiskItemListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeRiskLoginDetectConfigEDROutcome CsipClient::DescribeRiskLoginDetectConfigEDR(const DescribeRiskLoginDetectConfigEDRRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeRiskLoginDetectConfigEDR");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeRiskLoginDetectConfigEDRResponse rsp = DescribeRiskLoginDetectConfigEDRResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeRiskLoginDetectConfigEDROutcome(rsp);
+        else
+            return DescribeRiskLoginDetectConfigEDROutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeRiskLoginDetectConfigEDROutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeRiskLoginDetectConfigEDRAsync(const DescribeRiskLoginDetectConfigEDRRequest& request, const DescribeRiskLoginDetectConfigEDRAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeRiskLoginDetectConfigEDRRequest&;
+    using Resp = DescribeRiskLoginDetectConfigEDRResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeRiskLoginDetectConfigEDR", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeRiskLoginDetectConfigEDROutcomeCallable CsipClient::DescribeRiskLoginDetectConfigEDRCallable(const DescribeRiskLoginDetectConfigEDRRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeRiskLoginDetectConfigEDROutcome>>();
+    DescribeRiskLoginDetectConfigEDRAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeRiskLoginDetectConfigEDRRequest&,
+        DescribeRiskLoginDetectConfigEDROutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -33690,6 +34040,56 @@ CsipClient::ModifyBruteAttackBanStatusOutcomeCallable CsipClient::ModifyBruteAtt
     return prom->get_future();
 }
 
+CsipClient::ModifyBruteAttackConfigEDROutcome CsipClient::ModifyBruteAttackConfigEDR(const ModifyBruteAttackConfigEDRRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyBruteAttackConfigEDR");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyBruteAttackConfigEDRResponse rsp = ModifyBruteAttackConfigEDRResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyBruteAttackConfigEDROutcome(rsp);
+        else
+            return ModifyBruteAttackConfigEDROutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyBruteAttackConfigEDROutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::ModifyBruteAttackConfigEDRAsync(const ModifyBruteAttackConfigEDRRequest& request, const ModifyBruteAttackConfigEDRAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyBruteAttackConfigEDRRequest&;
+    using Resp = ModifyBruteAttackConfigEDRResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyBruteAttackConfigEDR", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::ModifyBruteAttackConfigEDROutcomeCallable CsipClient::ModifyBruteAttackConfigEDRCallable(const ModifyBruteAttackConfigEDRRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyBruteAttackConfigEDROutcome>>();
+    ModifyBruteAttackConfigEDRAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const ModifyBruteAttackConfigEDRRequest&,
+        ModifyBruteAttackConfigEDROutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CsipClient::ModifyBruteAttackRulesOutcome CsipClient::ModifyBruteAttackRules(const ModifyBruteAttackRulesRequest &request)
 {
     auto outcome = MakeRequest(request, "ModifyBruteAttackRules");
@@ -34332,6 +34732,56 @@ CsipClient::ModifyCspmShardConfigOutcomeCallable CsipClient::ModifyCspmShardConf
         const CsipClient*,
         const ModifyCspmShardConfigRequest&,
         ModifyCspmShardConfigOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::ModifyDisableShareSecurityLakeOutcome CsipClient::ModifyDisableShareSecurityLake(const ModifyDisableShareSecurityLakeRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyDisableShareSecurityLake");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyDisableShareSecurityLakeResponse rsp = ModifyDisableShareSecurityLakeResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyDisableShareSecurityLakeOutcome(rsp);
+        else
+            return ModifyDisableShareSecurityLakeOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyDisableShareSecurityLakeOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::ModifyDisableShareSecurityLakeAsync(const ModifyDisableShareSecurityLakeRequest& request, const ModifyDisableShareSecurityLakeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyDisableShareSecurityLakeRequest&;
+    using Resp = ModifyDisableShareSecurityLakeResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyDisableShareSecurityLake", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::ModifyDisableShareSecurityLakeOutcomeCallable CsipClient::ModifyDisableShareSecurityLakeCallable(const ModifyDisableShareSecurityLakeRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyDisableShareSecurityLakeOutcome>>();
+    ModifyDisableShareSecurityLakeAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const ModifyDisableShareSecurityLakeRequest&,
+        ModifyDisableShareSecurityLakeOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -36240,6 +36690,56 @@ CsipClient::ModifyEdrLogCollectPathOutcomeCallable CsipClient::ModifyEdrLogColle
     return prom->get_future();
 }
 
+CsipClient::ModifyEnableShareSecurityLakeOutcome CsipClient::ModifyEnableShareSecurityLake(const ModifyEnableShareSecurityLakeRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyEnableShareSecurityLake");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyEnableShareSecurityLakeResponse rsp = ModifyEnableShareSecurityLakeResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyEnableShareSecurityLakeOutcome(rsp);
+        else
+            return ModifyEnableShareSecurityLakeOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyEnableShareSecurityLakeOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::ModifyEnableShareSecurityLakeAsync(const ModifyEnableShareSecurityLakeRequest& request, const ModifyEnableShareSecurityLakeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyEnableShareSecurityLakeRequest&;
+    using Resp = ModifyEnableShareSecurityLakeResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyEnableShareSecurityLake", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::ModifyEnableShareSecurityLakeOutcomeCallable CsipClient::ModifyEnableShareSecurityLakeCallable(const ModifyEnableShareSecurityLakeRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyEnableShareSecurityLakeOutcome>>();
+    ModifyEnableShareSecurityLakeAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const ModifyEnableShareSecurityLakeRequest&,
+        ModifyEnableShareSecurityLakeOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CsipClient::ModifyExposureAutoTagRuleOutcome CsipClient::ModifyExposureAutoTagRule(const ModifyExposureAutoTagRuleRequest &request)
 {
     auto outcome = MakeRequest(request, "ModifyExposureAutoTagRule");
@@ -36882,6 +37382,56 @@ CsipClient::ModifyLogAnalysisCLSDeliveryDetailOutcomeCallable CsipClient::Modify
         const CsipClient*,
         const ModifyLogAnalysisCLSDeliveryDetailRequest&,
         ModifyLogAnalysisCLSDeliveryDetailOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::ModifyLogAnalysisDeliverySwitchOutcome CsipClient::ModifyLogAnalysisDeliverySwitch(const ModifyLogAnalysisDeliverySwitchRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyLogAnalysisDeliverySwitch");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyLogAnalysisDeliverySwitchResponse rsp = ModifyLogAnalysisDeliverySwitchResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyLogAnalysisDeliverySwitchOutcome(rsp);
+        else
+            return ModifyLogAnalysisDeliverySwitchOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyLogAnalysisDeliverySwitchOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::ModifyLogAnalysisDeliverySwitchAsync(const ModifyLogAnalysisDeliverySwitchRequest& request, const ModifyLogAnalysisDeliverySwitchAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyLogAnalysisDeliverySwitchRequest&;
+    using Resp = ModifyLogAnalysisDeliverySwitchResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyLogAnalysisDeliverySwitch", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::ModifyLogAnalysisDeliverySwitchOutcomeCallable CsipClient::ModifyLogAnalysisDeliverySwitchCallable(const ModifyLogAnalysisDeliverySwitchRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyLogAnalysisDeliverySwitchOutcome>>();
+    ModifyLogAnalysisDeliverySwitchAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const ModifyLogAnalysisDeliverySwitchRequest&,
+        ModifyLogAnalysisDeliverySwitchOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -38382,6 +38932,56 @@ CsipClient::ModifyRiskCenterScanTaskOutcomeCallable CsipClient::ModifyRiskCenter
         const CsipClient*,
         const ModifyRiskCenterScanTaskRequest&,
         ModifyRiskCenterScanTaskOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::ModifyRiskLoginDetectConfigEDROutcome CsipClient::ModifyRiskLoginDetectConfigEDR(const ModifyRiskLoginDetectConfigEDRRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyRiskLoginDetectConfigEDR");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyRiskLoginDetectConfigEDRResponse rsp = ModifyRiskLoginDetectConfigEDRResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyRiskLoginDetectConfigEDROutcome(rsp);
+        else
+            return ModifyRiskLoginDetectConfigEDROutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyRiskLoginDetectConfigEDROutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::ModifyRiskLoginDetectConfigEDRAsync(const ModifyRiskLoginDetectConfigEDRRequest& request, const ModifyRiskLoginDetectConfigEDRAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyRiskLoginDetectConfigEDRRequest&;
+    using Resp = ModifyRiskLoginDetectConfigEDRResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyRiskLoginDetectConfigEDR", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::ModifyRiskLoginDetectConfigEDROutcomeCallable CsipClient::ModifyRiskLoginDetectConfigEDRCallable(const ModifyRiskLoginDetectConfigEDRRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyRiskLoginDetectConfigEDROutcome>>();
+    ModifyRiskLoginDetectConfigEDRAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const ModifyRiskLoginDetectConfigEDRRequest&,
+        ModifyRiskLoginDetectConfigEDROutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

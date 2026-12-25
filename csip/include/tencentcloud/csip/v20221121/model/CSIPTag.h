@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Security center tag
+                * Security Center tag.
                 */
                 class CSIPTag : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Tag color</p>
-                     * @return TagColor <p>Tag color</p>
+                     * 获取<p>Tag color.</p>
+                     * @return TagColor <p>Tag color.</p>
                      * 
                      */
                     std::string GetTagColor() const;
 
                     /**
-                     * 设置<p>Tag color</p>
-                     * @param _tagColor <p>Tag color</p>
+                     * 设置<p>Tag color.</p>
+                     * @param _tagColor <p>Tag color.</p>
                      * 
                      */
                     void SetTagColor(const std::string& _tagColor);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool TagColorHasBeenSet() const;
 
                     /**
-                     * 获取<p>Tag ID</p>
-                     * @return TagID <p>Tag ID</p>
+                     * 获取<p>Tag ID.</p>
+                     * @return TagID <p>Tag ID.</p>
                      * 
                      */
                     uint64_t GetTagID() const;
 
                     /**
-                     * 设置<p>Tag ID</p>
-                     * @param _tagID <p>Tag ID</p>
+                     * 设置<p>Tag ID.</p>
+                     * @param _tagID <p>Tag ID.</p>
                      * 
                      */
                     void SetTagID(const uint64_t& _tagID);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool TagIDHasBeenSet() const;
 
                     /**
-                     * 获取<p>Tag key (returned in Chinese or English according to the language environment)</p>
-                     * @return TagKey <p>Tag key (returned in Chinese or English according to the language environment)</p>
+                     * 获取<p>Tag key (returned in Chinese or English based on the language environment).</p>
+                     * @return TagKey <p>Tag key (returned in Chinese or English based on the language environment).</p>
                      * 
                      */
                     std::string GetTagKey() const;
 
                     /**
-                     * 设置<p>Tag key (returned in Chinese or English according to the language environment)</p>
-                     * @param _tagKey <p>Tag key (returned in Chinese or English according to the language environment)</p>
+                     * 设置<p>Tag key (returned in Chinese or English based on the language environment).</p>
+                     * @param _tagKey <p>Tag key (returned in Chinese or English based on the language environment).</p>
                      * 
                      */
                     void SetTagKey(const std::string& _tagKey);
@@ -133,19 +133,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Tag color</p>
+                     * <p>Tag color.</p>
                      */
                     std::string m_tagColor;
                     bool m_tagColorHasBeenSet;
 
                     /**
-                     * <p>Tag ID</p>
+                     * <p>Tag ID.</p>
                      */
                     uint64_t m_tagID;
                     bool m_tagIDHasBeenSet;
 
                     /**
-                     * <p>Tag key (returned in Chinese or English according to the language environment)</p>
+                     * <p>Tag key (returned in Chinese or English based on the language environment).</p>
                      */
                     std::string m_tagKey;
                     bool m_tagKeyHasBeenSet;

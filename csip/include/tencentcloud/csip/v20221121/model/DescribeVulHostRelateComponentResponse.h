@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>List of hosts affected by the component</p>
-                     * @return List <p>List of hosts affected by the component</p>
+                     * 获取<p>Host list affected by this component</p>
+                     * @return List <p>Host list affected by this component</p>
                      * 
                      */
                     std::vector<HostVulComponent> GetList() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>List of hosts affected by the component</p>
+                     * <p>Host list affected by this component</p>
                      */
                     std::vector<HostVulComponent> m_list;
                     bool m_listHasBeenSet;

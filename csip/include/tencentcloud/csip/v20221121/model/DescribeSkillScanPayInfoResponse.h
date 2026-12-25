@@ -253,6 +253,48 @@ namespace TencentCloud
                      */
                     bool NickNameHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Postpaid resource status<br>Enumeration values:<br>0: Not activated<br>1: Normal<br>2: Isolated</p>
+                     * @return PostPayStatus <p>Postpaid resource status<br>Enumeration values:<br>0: Not activated<br>1: Normal<br>2: Isolated</p>
+                     * 
+                     */
+                    int64_t GetPostPayStatus() const;
+
+                    /**
+                     * 判断参数 PostPayStatus 是否已赋值
+                     * @return PostPayStatus 是否已赋值
+                     * 
+                     */
+                    bool PostPayStatusHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Postpaid resource ID, empty if post-payment is not enabled</p>
+                     * @return PostPayResourceId <p>Postpaid resource ID, empty if post-payment is not enabled</p>
+                     * 
+                     */
+                    std::string GetPostPayResourceId() const;
+
+                    /**
+                     * 判断参数 PostPayResourceId 是否已赋值
+                     * @return PostPayResourceId 是否已赋值
+                     * 
+                     */
+                    bool PostPayResourceIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Activation time of the postpaid resources. This field is empty if the postpaid mode is not enabled. Format: YYYY-MM-DD HH:mm:ss</p>
+                     * @return PostPayBeginTime <p>Activation time of the postpaid resources. This field is empty if the postpaid mode is not enabled. Format: YYYY-MM-DD HH:mm:ss</p>
+                     * 
+                     */
+                    std::string GetPostPayBeginTime() const;
+
+                    /**
+                     * 判断参数 PostPayBeginTime 是否已赋值
+                     * @return PostPayBeginTime 是否已赋值
+                     * 
+                     */
+                    bool PostPayBeginTimeHasBeenSet() const;
+
                 private:
 
                     /**
@@ -344,6 +386,24 @@ namespace TencentCloud
                      */
                     std::string m_nickName;
                     bool m_nickNameHasBeenSet;
+
+                    /**
+                     * <p>Postpaid resource status<br>Enumeration values:<br>0: Not activated<br>1: Normal<br>2: Isolated</p>
+                     */
+                    int64_t m_postPayStatus;
+                    bool m_postPayStatusHasBeenSet;
+
+                    /**
+                     * <p>Postpaid resource ID, empty if post-payment is not enabled</p>
+                     */
+                    std::string m_postPayResourceId;
+                    bool m_postPayResourceIdHasBeenSet;
+
+                    /**
+                     * <p>Activation time of the postpaid resources. This field is empty if the postpaid mode is not enabled. Format: YYYY-MM-DD HH:mm:ss</p>
+                     */
+                    std::string m_postPayBeginTime;
+                    bool m_postPayBeginTimeHasBeenSet;
 
                 };
             }

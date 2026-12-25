@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Image ID and corresponding appid account information
+                * Image ID and corresponding appid account information.
                 */
                 class ImageIDWithAppIdItem : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Account ID</p>
-                     * @return AppId <p>Account ID</p>
+                     * 获取<p>Account ID.</p>
+                     * @return AppId <p>Account ID.</p>
                      * 
                      */
                     uint64_t GetAppId() const;
 
                     /**
-                     * 设置<p>Account ID</p>
-                     * @param _appId <p>Account ID</p>
+                     * 设置<p>Account ID.</p>
+                     * @param _appId <p>Account ID.</p>
                      * 
                      */
                     void SetAppId(const uint64_t& _appId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool AppIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Container image ID</p>
-                     * @return ImageID <p>Container image ID</p>
+                     * 获取<p>Container image ID.</p>
+                     * @return ImageID <p>Container image ID.</p>
                      * 
                      */
                     std::string GetImageID() const;
 
                     /**
-                     * 设置<p>Container image ID</p>
-                     * @param _imageID <p>Container image ID</p>
+                     * 设置<p>Container image ID.</p>
+                     * @param _imageID <p>Container image ID.</p>
                      * 
                      */
                     void SetImageID(const std::string& _imageID);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Account ID</p>
+                     * <p>Account ID.</p>
                      */
                     uint64_t m_appId;
                     bool m_appIdHasBeenSet;
 
                     /**
-                     * <p>Container image ID</p>
+                     * <p>Container image ID.</p>
                      */
                     std::string m_imageID;
                     bool m_imageIDHasBeenSet;

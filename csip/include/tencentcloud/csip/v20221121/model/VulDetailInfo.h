@@ -51,15 +51,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Vulnerability ID</p>
-                     * @return ID <p>Vulnerability ID</p>
+                     * 获取<p>vulnerability ID</p>
+                     * @return ID <p>vulnerability ID</p>
                      * 
                      */
                     uint64_t GetID() const;
 
                     /**
-                     * 设置<p>Vulnerability ID</p>
-                     * @param _iD <p>Vulnerability ID</p>
+                     * 设置<p>vulnerability ID</p>
+                     * @param _iD <p>vulnerability ID</p>
                      * 
                      */
                     void SetID(const uint64_t& _iD);
@@ -117,15 +117,15 @@ namespace TencentCloud
                      * 获取Vulnerability category
 Enumeration values:
 LINUX: Linux software vulnerability
-WINDOWS: Windows systems patch
-WEB_CMS: Web-CMS vulnerabilities
+WINDOWS: Windows system patch
+WEB_CMS: Web-CMS vulnerability
 APPLICATION: Application vulnerability
 EMERGENCY: Urgent vulnerability
                      * @return Category Vulnerability category
 Enumeration values:
 LINUX: Linux software vulnerability
-WINDOWS: Windows systems patch
-WEB_CMS: Web-CMS vulnerabilities
+WINDOWS: Windows system patch
+WEB_CMS: Web-CMS vulnerability
 APPLICATION: Application vulnerability
 EMERGENCY: Urgent vulnerability
                      * 
@@ -136,15 +136,15 @@ EMERGENCY: Urgent vulnerability
                      * 设置Vulnerability category
 Enumeration values:
 LINUX: Linux software vulnerability
-WINDOWS: Windows systems patch
-WEB_CMS: Web-CMS vulnerabilities
+WINDOWS: Windows system patch
+WEB_CMS: Web-CMS vulnerability
 APPLICATION: Application vulnerability
 EMERGENCY: Urgent vulnerability
                      * @param _category Vulnerability category
 Enumeration values:
 LINUX: Linux software vulnerability
-WINDOWS: Windows systems patch
-WEB_CMS: Web-CMS vulnerabilities
+WINDOWS: Windows system patch
+WEB_CMS: Web-CMS vulnerability
 APPLICATION: Application vulnerability
 EMERGENCY: Urgent vulnerability
                      * 
@@ -184,15 +184,15 @@ Parameter format: YYYY-MM-DD HH:mm:ss
                     bool PublishTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Detection mode</p><p>Enumeration value:</p><ul><li>VersionCompare: Version comparison</li><li>POC: POC detection</li></ul>
-                     * @return CheckMethod <p>Detection mode</p><p>Enumeration value:</p><ul><li>VersionCompare: Version comparison</li><li>POC: POC detection</li></ul>
+                     * 获取<p>Detection mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li></ul>
+                     * @return CheckMethod <p>Detection mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li></ul>
                      * 
                      */
                     std::string GetCheckMethod() const;
 
                     /**
-                     * 设置<p>Detection mode</p><p>Enumeration value:</p><ul><li>VersionCompare: Version comparison</li><li>POC: POC detection</li></ul>
-                     * @param _checkMethod <p>Detection mode</p><p>Enumeration value:</p><ul><li>VersionCompare: Version comparison</li><li>POC: POC detection</li></ul>
+                     * 设置<p>Detection mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li></ul>
+                     * @param _checkMethod <p>Detection mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li></ul>
                      * 
                      */
                     void SetCheckMethod(const std::string& _checkMethod);
@@ -207,13 +207,13 @@ Parameter format: YYYY-MM-DD HH:mm:ss
                     /**
                      * 获取Vulnerability defense status
 Enumeration values:
-ENABLED: On
-NOT_SUPPORTED: Not supported
+ENABLED: enabled
+NOT_SUPPORTED: Unsupported
 NOT_ENABLED: not enabled
                      * @return DefendStatus Vulnerability defense status
 Enumeration values:
-ENABLED: On
-NOT_SUPPORTED: Not supported
+ENABLED: enabled
+NOT_SUPPORTED: Unsupported
 NOT_ENABLED: not enabled
                      * 
                      */
@@ -222,13 +222,13 @@ NOT_ENABLED: not enabled
                     /**
                      * 设置Vulnerability defense status
 Enumeration values:
-ENABLED: On
-NOT_SUPPORTED: Not supported
+ENABLED: enabled
+NOT_SUPPORTED: Unsupported
 NOT_ENABLED: not enabled
                      * @param _defendStatus Vulnerability defense status
 Enumeration values:
-ENABLED: On
-NOT_SUPPORTED: Not supported
+ENABLED: enabled
+NOT_SUPPORTED: Unsupported
 NOT_ENABLED: not enabled
                      * 
                      */
@@ -244,11 +244,11 @@ NOT_ENABLED: not enabled
                     /**
                      * 获取Whether one-click repair is supported
 Enumeration values:
-true: Support
+true: support
 false: Not supported
                      * @return SupportFix Whether one-click repair is supported
 Enumeration values:
-true: Support
+true: support
 false: Not supported
                      * 
                      */
@@ -257,11 +257,11 @@ false: Not supported
                     /**
                      * 设置Whether one-click repair is supported
 Enumeration values:
-true: Support
+true: support
 false: Not supported
                      * @param _supportFix Whether one-click repair is supported
 Enumeration values:
-true: Support
+true: support
 false: Not supported
                      * 
                      */
@@ -275,15 +275,15 @@ false: Not supported
                     bool SupportFixHasBeenSet() const;
 
                     /**
-                     * 获取VPR rating information (including rating result, description, and phased score)
-                     * @return VRPRatingInfo VPR rating information (including rating result, description, and phased score)
+                     * 获取VPR rating information (including rating result, description, and staged score)
+                     * @return VRPRatingInfo VPR rating information (including rating result, description, and staged score)
                      * 
                      */
                     VPRRatingInfo GetVRPRatingInfo() const;
 
                     /**
-                     * 设置VPR rating information (including rating result, description, and phased score)
-                     * @param _vRPRatingInfo VPR rating information (including rating result, description, and phased score)
+                     * 设置VPR rating information (including rating result, description, and staged score)
+                     * @param _vRPRatingInfo VPR rating information (including rating result, description, and staged score)
                      * 
                      */
                     void SetVRPRatingInfo(const VPRRatingInfo& _vRPRatingInfo);
@@ -321,15 +321,15 @@ Valid values: [0.0, 10.0]
                     bool CvssScoreHasBeenSet() const;
 
                     /**
-                     * 获取VPR risk tag list (such as exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
-                     * @return Label VPR risk tag list (such as exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
+                     * 获取VPR risk tag list (for example, exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
+                     * @return Label VPR risk tag list (for example, exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
                      * 
                      */
                     std::vector<VPRLabel> GetLabel() const;
 
                     /**
-                     * 设置VPR risk tag list (such as exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
-                     * @param _label VPR risk tag list (such as exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
+                     * 设置VPR risk tag list (for example, exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
+                     * @param _label VPR risk tag list (for example, exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
                      * 
                      */
                     void SetLabel(const std::vector<VPRLabel>& _label);
@@ -405,15 +405,15 @@ Valid values: [0.0, 10.0]
                     bool DefendHostCountHasBeenSet() const;
 
                     /**
-                     * 获取Number of hosts with vulnerability defense disabled
-                     * @return NotDefendHostCount Number of hosts with vulnerability defense disabled
+                     * 获取Number of hosts for which vulnerability defense is not enabled
+                     * @return NotDefendHostCount Number of hosts for which vulnerability defense is not enabled
                      * 
                      */
                     uint64_t GetNotDefendHostCount() const;
 
                     /**
-                     * 设置Number of hosts with vulnerability defense disabled
-                     * @param _notDefendHostCount Number of hosts with vulnerability defense disabled
+                     * 设置Number of hosts for which vulnerability defense is not enabled
+                     * @param _notDefendHostCount Number of hosts for which vulnerability defense is not enabled
                      * 
                      */
                     void SetNotDefendHostCount(const uint64_t& _notDefendHostCount);
@@ -453,20 +453,20 @@ Parameter format: YYYY-MM-DD HH:mm:ss
                     /**
                      * 获取CVSS severity level
 Enumeration values:
-INVALID: Invalid
+INVALID: invalid
 INFO: Notification
 LOW: low-risk
 MEDIUM: Medium risk
 HIGH: High risk
-CRITICAL
+CRITICAL: Critical
                      * @return CVSSLevel CVSS severity level
 Enumeration values:
-INVALID: Invalid
+INVALID: invalid
 INFO: Notification
 LOW: low-risk
 MEDIUM: Medium risk
 HIGH: High risk
-CRITICAL
+CRITICAL: Critical
                      * 
                      */
                     std::string GetCVSSLevel() const;
@@ -474,20 +474,20 @@ CRITICAL
                     /**
                      * 设置CVSS severity level
 Enumeration values:
-INVALID: Invalid
+INVALID: invalid
 INFO: Notification
 LOW: low-risk
 MEDIUM: Medium risk
 HIGH: High risk
-CRITICAL
+CRITICAL: Critical
                      * @param _cVSSLevel CVSS severity level
 Enumeration values:
-INVALID: Invalid
+INVALID: invalid
 INFO: Notification
 LOW: low-risk
 MEDIUM: Medium risk
 HIGH: High risk
-CRITICAL
+CRITICAL: Critical
                      * 
                      */
                     void SetCVSSLevel(const std::string& _cVSSLevel);
@@ -521,27 +521,27 @@ CRITICAL
                     bool VulAffectHasBeenSet() const;
 
                     /**
-                     * 获取Whether included in the KVE (Known Vulnerability Exploitation) library
+                     * 获取Whether it is included in the KVE (known exploited vulnerability) library
 Enumeration values:
-true: Recorded
-false: Not recorded
-                     * @return KVERecord Whether included in the KVE (Known Vulnerability Exploitation) library
+true: Included
+false: Not included
+                     * @return KVERecord Whether it is included in the KVE (known exploited vulnerability) library
 Enumeration values:
-true: Recorded
-false: Not recorded
+true: Included
+false: Not included
                      * 
                      */
                     bool GetKVERecord() const;
 
                     /**
-                     * 设置Whether included in the KVE (Known Vulnerability Exploitation) library
+                     * 设置Whether it is included in the KVE (known exploited vulnerability) library
 Enumeration values:
-true: Recorded
-false: Not recorded
-                     * @param _kVERecord Whether included in the KVE (Known Vulnerability Exploitation) library
+true: Included
+false: Not included
+                     * @param _kVERecord Whether it is included in the KVE (known exploited vulnerability) library
 Enumeration values:
-true: Recorded
-false: Not recorded
+true: Included
+false: Not included
                      * 
                      */
                     void SetKVERecord(const bool& _kVERecord);
@@ -554,18 +554,18 @@ false: Not recorded
                     bool KVERecordHasBeenSet() const;
 
                     /**
-                     * 获取KVE collection time
+                     * 获取KVE ingestion time
 Parameter format: YYYY-MM-DD HH:mm:ss
-                     * @return KVERecordTime KVE collection time
+                     * @return KVERecordTime KVE ingestion time
 Parameter format: YYYY-MM-DD HH:mm:ss
                      * 
                      */
                     std::string GetKVERecordTime() const;
 
                     /**
-                     * 设置KVE collection time
+                     * 设置KVE ingestion time
 Parameter format: YYYY-MM-DD HH:mm:ss
-                     * @param _kVERecordTime KVE collection time
+                     * @param _kVERecordTime KVE ingestion time
 Parameter format: YYYY-MM-DD HH:mm:ss
                      * 
                      */
@@ -579,18 +579,18 @@ Parameter format: YYYY-MM-DD HH:mm:ss
                     bool KVERecordTimeHasBeenSet() const;
 
                     /**
-                     * 获取EPSS score (vulnerability type probability prediction)
+                     * 获取EPSS score (vulnerability exploitation probability prediction)
 Valid values: [0.0, 1.0]
-                     * @return EPSSScore EPSS score (vulnerability type probability prediction)
+                     * @return EPSSScore EPSS score (vulnerability exploitation probability prediction)
 Valid values: [0.0, 1.0]
                      * 
                      */
                     double GetEPSSScore() const;
 
                     /**
-                     * 设置EPSS score (vulnerability type probability prediction)
+                     * 设置EPSS score (vulnerability exploitation probability prediction)
 Valid values: [0.0, 1.0]
-                     * @param _ePSSScore EPSS score (vulnerability type probability prediction)
+                     * @param _ePSSScore EPSS score (vulnerability exploitation probability prediction)
 Valid values: [0.0, 1.0]
                      * 
                      */
@@ -646,15 +646,15 @@ Valid values: [0.0, 1.0]
                     bool AffectProductHasBeenSet() const;
 
                     /**
-                     * 获取Vulnerability type mechanism description
-                     * @return Mechanism Vulnerability type mechanism description
+                     * 获取Explanation of vulnerability exploitation mechanisms
+                     * @return Mechanism Explanation of vulnerability exploitation mechanisms
                      * 
                      */
                     std::string GetMechanism() const;
 
                     /**
-                     * 设置Vulnerability type mechanism description
-                     * @param _mechanism Vulnerability type mechanism description
+                     * 设置Explanation of vulnerability exploitation mechanisms
+                     * @param _mechanism Explanation of vulnerability exploitation mechanisms
                      * 
                      */
                     void SetMechanism(const std::string& _mechanism);
@@ -667,15 +667,15 @@ Valid values: [0.0, 1.0]
                     bool MechanismHasBeenSet() const;
 
                     /**
-                     * 获取Pre-deployment instructions for vulnerability type
-                     * @return Precondition Pre-deployment instructions for vulnerability type
+                     * 获取Pre-deployment Instructions for vulnerability type
+                     * @return Precondition Pre-deployment Instructions for vulnerability type
                      * 
                      */
                     std::string GetPrecondition() const;
 
                     /**
-                     * 设置Pre-deployment instructions for vulnerability type
-                     * @param _precondition Pre-deployment instructions for vulnerability type
+                     * 设置Pre-deployment Instructions for vulnerability type
+                     * @param _precondition Pre-deployment Instructions for vulnerability type
                      * 
                      */
                     void SetPrecondition(const std::string& _precondition);
@@ -688,15 +688,15 @@ Valid values: [0.0, 1.0]
                     bool PreconditionHasBeenSet() const;
 
                     /**
-                     * 获取Latest vulnerability spread trend data list (by date)
-                     * @return LatestTrend Latest vulnerability spread trend data list (by date)
+                     * 获取Data list of the latest vulnerability propagation trend by date.
+                     * @return LatestTrend Data list of the latest vulnerability propagation trend by date.
                      * 
                      */
                     std::vector<VulSpreadTrend> GetLatestTrend() const;
 
                     /**
-                     * 设置Latest vulnerability spread trend data list (by date)
-                     * @param _latestTrend Latest vulnerability spread trend data list (by date)
+                     * 设置Data list of the latest vulnerability propagation trend by date.
+                     * @param _latestTrend Data list of the latest vulnerability propagation trend by date.
                      * 
                      */
                     void SetLatestTrend(const std::vector<VulSpreadTrend>& _latestTrend);
@@ -795,7 +795,7 @@ Valid values: [0.0, 1.0]
                 private:
 
                     /**
-                     * <p>Vulnerability ID</p>
+                     * <p>vulnerability ID</p>
                      */
                     uint64_t m_iD;
                     bool m_iDHasBeenSet;
@@ -816,8 +816,8 @@ Valid values: [0.0, 1.0]
                      * Vulnerability category
 Enumeration values:
 LINUX: Linux software vulnerability
-WINDOWS: Windows systems patch
-WEB_CMS: Web-CMS vulnerabilities
+WINDOWS: Windows system patch
+WEB_CMS: Web-CMS vulnerability
 APPLICATION: Application vulnerability
 EMERGENCY: Urgent vulnerability
                      */
@@ -832,7 +832,7 @@ Parameter format: YYYY-MM-DD HH:mm:ss
                     bool m_publishTimeHasBeenSet;
 
                     /**
-                     * <p>Detection mode</p><p>Enumeration value:</p><ul><li>VersionCompare: Version comparison</li><li>POC: POC detection</li></ul>
+                     * <p>Detection mode</p><p>Enumeration values:</p><ul><li>VersionCompare: version comparison</li><li>POC: POC detection</li></ul>
                      */
                     std::string m_checkMethod;
                     bool m_checkMethodHasBeenSet;
@@ -840,8 +840,8 @@ Parameter format: YYYY-MM-DD HH:mm:ss
                     /**
                      * Vulnerability defense status
 Enumeration values:
-ENABLED: On
-NOT_SUPPORTED: Not supported
+ENABLED: enabled
+NOT_SUPPORTED: Unsupported
 NOT_ENABLED: not enabled
                      */
                     std::string m_defendStatus;
@@ -850,14 +850,14 @@ NOT_ENABLED: not enabled
                     /**
                      * Whether one-click repair is supported
 Enumeration values:
-true: Support
+true: support
 false: Not supported
                      */
                     bool m_supportFix;
                     bool m_supportFixHasBeenSet;
 
                     /**
-                     * VPR rating information (including rating result, description, and phased score)
+                     * VPR rating information (including rating result, description, and staged score)
                      */
                     VPRRatingInfo m_vRPRatingInfo;
                     bool m_vRPRatingInfoHasBeenSet;
@@ -870,7 +870,7 @@ Valid values: [0.0, 10.0]
                     bool m_cvssScoreHasBeenSet;
 
                     /**
-                     * VPR risk tag list (such as exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
+                     * VPR risk tag list (for example, exploitation in the wild, EXP available, POC available, public network exposure, no restart required)
                      */
                     std::vector<VPRLabel> m_label;
                     bool m_labelHasBeenSet;
@@ -894,7 +894,7 @@ Valid values: [0.0, 10.0]
                     bool m_defendHostCountHasBeenSet;
 
                     /**
-                     * Number of hosts with vulnerability defense disabled
+                     * Number of hosts for which vulnerability defense is not enabled
                      */
                     uint64_t m_notDefendHostCount;
                     bool m_notDefendHostCountHasBeenSet;
@@ -909,12 +909,12 @@ Parameter format: YYYY-MM-DD HH:mm:ss
                     /**
                      * CVSS severity level
 Enumeration values:
-INVALID: Invalid
+INVALID: invalid
 INFO: Notification
 LOW: low-risk
 MEDIUM: Medium risk
 HIGH: High risk
-CRITICAL
+CRITICAL: Critical
                      */
                     std::string m_cVSSLevel;
                     bool m_cVSSLevelHasBeenSet;
@@ -926,23 +926,23 @@ CRITICAL
                     bool m_vulAffectHasBeenSet;
 
                     /**
-                     * Whether included in the KVE (Known Vulnerability Exploitation) library
+                     * Whether it is included in the KVE (known exploited vulnerability) library
 Enumeration values:
-true: Recorded
-false: Not recorded
+true: Included
+false: Not included
                      */
                     bool m_kVERecord;
                     bool m_kVERecordHasBeenSet;
 
                     /**
-                     * KVE collection time
+                     * KVE ingestion time
 Parameter format: YYYY-MM-DD HH:mm:ss
                      */
                     std::string m_kVERecordTime;
                     bool m_kVERecordTimeHasBeenSet;
 
                     /**
-                     * EPSS score (vulnerability type probability prediction)
+                     * EPSS score (vulnerability exploitation probability prediction)
 Valid values: [0.0, 1.0]
                      */
                     double m_ePSSScore;
@@ -961,19 +961,19 @@ Valid values: [0.0, 1.0]
                     bool m_affectProductHasBeenSet;
 
                     /**
-                     * Vulnerability type mechanism description
+                     * Explanation of vulnerability exploitation mechanisms
                      */
                     std::string m_mechanism;
                     bool m_mechanismHasBeenSet;
 
                     /**
-                     * Pre-deployment instructions for vulnerability type
+                     * Pre-deployment Instructions for vulnerability type
                      */
                     std::string m_precondition;
                     bool m_preconditionHasBeenSet;
 
                     /**
-                     * Latest vulnerability spread trend data list (by date)
+                     * Data list of the latest vulnerability propagation trend by date.
                      */
                     std::vector<VulSpreadTrend> m_latestTrend;
                     bool m_latestTrendHasBeenSet;

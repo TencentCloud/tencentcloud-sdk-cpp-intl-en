@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Host vulnerability risk list (aggregated by vulnerability)</p>
-                     * @return List <p>Host vulnerability risk list (aggregated by vulnerability)</p>
+                     * 获取<p>Host vulnerability risk list (aggregated by vulnerability dimension)</p>
+                     * @return List <p>Host vulnerability risk list (aggregated by vulnerability dimension)</p>
                      * 
                      */
                     std::vector<HostVulRisk> GetList() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool ListHasBeenSet() const;
 
                     /**
-                     * 获取<p>Total number of secrets.</p>
-                     * @return TotalCount <p>Total number of secrets.</p>
+                     * 获取<p>Total number of secrets</p>
+                     * @return TotalCount <p>Total number of secrets</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Host vulnerability risk list (aggregated by vulnerability)</p>
+                     * <p>Host vulnerability risk list (aggregated by vulnerability dimension)</p>
                      */
                     std::vector<HostVulRisk> m_list;
                     bool m_listHasBeenSet;
 
                     /**
-                     * <p>Total number of secrets.</p>
+                     * <p>Total number of secrets</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;

@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool MemberIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Filtering Conditions, support the following Name: <li>JobId - exact match of task ID</li><li>TaskType - exact match of task type</li></p>
-                     * @return Filters <p>Filtering Conditions, support the following Name: <li>JobId - exact match of task ID</li><li>TaskType - exact match of task type</li></p>
+                     * 获取<p>Filter criteria, support the following Name: <li>JobId - exact match by task ID</li><li>TaskType - exact match by task type</li></p>
+                     * @return Filters <p>Filter criteria, support the following Name: <li>JobId - exact match by task ID</li><li>TaskType - exact match by task type</li></p>
                      * 
                      */
                     std::vector<Filters> GetFilters() const;
 
                     /**
-                     * 设置<p>Filtering Conditions, support the following Name: <li>JobId - exact match of task ID</li><li>TaskType - exact match of task type</li></p>
-                     * @param _filters <p>Filtering Conditions, support the following Name: <li>JobId - exact match of task ID</li><li>TaskType - exact match of task type</li></p>
+                     * 设置<p>Filter criteria, support the following Name: <li>JobId - exact match by task ID</li><li>TaskType - exact match by task type</li></p>
+                     * @param _filters <p>Filter criteria, support the following Name: <li>JobId - exact match by task ID</li><li>TaskType - exact match by task type</li></p>
                      * 
                      */
                     void SetFilters(const std::vector<Filters>& _filters);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取<p>Page size</p><p>Value ranges from 1 to 100</p><p>Unit: entry</p><p>Default value: 10</p>
-                     * @return Limit <p>Page size</p><p>Value ranges from 1 to 100</p><p>Unit: entry</p><p>Default value: 10</p>
+                     * 获取<p>Page size</p><p>Value range: [1, 100]</p><p>Unit: items</p><p>Default value: 10</p>
+                     * @return Limit <p>Page size</p><p>Value range: [1, 100]</p><p>Unit: items</p><p>Default value: 10</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置<p>Page size</p><p>Value ranges from 1 to 100</p><p>Unit: entry</p><p>Default value: 10</p>
-                     * @param _limit <p>Page size</p><p>Value ranges from 1 to 100</p><p>Unit: entry</p><p>Default value: 10</p>
+                     * 设置<p>Page size</p><p>Value range: [1, 100]</p><p>Unit: items</p><p>Default value: 10</p>
+                     * @param _limit <p>Page size</p><p>Value range: [1, 100]</p><p>Unit: items</p><p>Default value: 10</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取<p>Pagination offset</p><p>Value ranges from 0 to 99999</p><p>Unit: piece</p>
-                     * @return Offset <p>Pagination offset</p><p>Value ranges from 0 to 99999</p><p>Unit: piece</p>
+                     * 获取<p>Pagination offset</p><p>Value range: [0, 99999]</p><p>Unit: item</p>
+                     * @return Offset <p>Pagination offset</p><p>Value range: [0, 99999]</p><p>Unit: item</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置<p>Pagination offset</p><p>Value ranges from 0 to 99999</p><p>Unit: piece</p>
-                     * @param _offset <p>Pagination offset</p><p>Value ranges from 0 to 99999</p><p>Unit: piece</p>
+                     * 设置<p>Pagination offset</p><p>Value range: [0, 99999]</p><p>Unit: item</p>
+                     * @param _offset <p>Pagination offset</p><p>Value range: [0, 99999]</p><p>Unit: item</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取<p>Filter orientation</p><p>Enumeration value:</p><ul><li>DESC: Descending order</li><li>ASC: Ascending order</li></ul>
-                     * @return Order <p>Filter orientation</p><p>Enumeration value:</p><ul><li>DESC: Descending order</li><li>ASC: Ascending order</li></ul>
+                     * 获取<p>Filtering order</p><p>Enumeration values:</p><ul><li>DESC: descending</li><li>ASC: ascending</li></ul>
+                     * @return Order <p>Filtering order</p><p>Enumeration values:</p><ul><li>DESC: descending</li><li>ASC: ascending</li></ul>
                      * 
                      */
                     std::string GetOrder() const;
 
                     /**
-                     * 设置<p>Filter orientation</p><p>Enumeration value:</p><ul><li>DESC: Descending order</li><li>ASC: Ascending order</li></ul>
-                     * @param _order <p>Filter orientation</p><p>Enumeration value:</p><ul><li>DESC: Descending order</li><li>ASC: Ascending order</li></ul>
+                     * 设置<p>Filtering order</p><p>Enumeration values:</p><ul><li>DESC: descending</li><li>ASC: ascending</li></ul>
+                     * @param _order <p>Filtering order</p><p>Enumeration values:</p><ul><li>DESC: descending</li><li>ASC: ascending</li></ul>
                      * 
                      */
                     void SetOrder(const std::string& _order);
@@ -178,25 +178,25 @@ namespace TencentCloud
                     bool m_memberIdHasBeenSet;
 
                     /**
-                     * <p>Filtering Conditions, support the following Name: <li>JobId - exact match of task ID</li><li>TaskType - exact match of task type</li></p>
+                     * <p>Filter criteria, support the following Name: <li>JobId - exact match by task ID</li><li>TaskType - exact match by task type</li></p>
                      */
                     std::vector<Filters> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * <p>Page size</p><p>Value ranges from 1 to 100</p><p>Unit: entry</p><p>Default value: 10</p>
+                     * <p>Page size</p><p>Value range: [1, 100]</p><p>Unit: items</p><p>Default value: 10</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * <p>Pagination offset</p><p>Value ranges from 0 to 99999</p><p>Unit: piece</p>
+                     * <p>Pagination offset</p><p>Value range: [0, 99999]</p><p>Unit: item</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * <p>Filter orientation</p><p>Enumeration value:</p><ul><li>DESC: Descending order</li><li>ASC: Ascending order</li></ul>
+                     * <p>Filtering order</p><p>Enumeration values:</p><ul><li>DESC: descending</li><li>ASC: ascending</li></ul>
                      */
                     std::string m_order;
                     bool m_orderHasBeenSet;

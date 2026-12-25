@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * 
+                * Content of the EDR K8s API exception request rule.
                 */
                 class RuleContentK8sAPI : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取
-                     * @return RequestURI 
+                     * 获取<p>Requested resource.</p>
+                     * @return RequestURI <p>Requested resource.</p>
                      * 
                      */
                     std::string GetRequestURI() const;
 
                     /**
-                     * 设置
-                     * @param _requestURI 
+                     * 设置<p>Requested resource.</p>
+                     * @param _requestURI <p>Requested resource.</p>
                      * 
                      */
                     void SetRequestURI(const std::string& _requestURI);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool RequestURIHasBeenSet() const;
 
                     /**
-                     * 获取
-                     * @return Verb 
+                     * 获取<p>Operation type.</p>
+                     * @return Verb <p>Operation type.</p>
                      * 
                      */
                     std::string GetVerb() const;
 
                     /**
-                     * 设置
-                     * @param _verb 
+                     * 设置<p>Operation type.</p>
+                     * @param _verb <p>Operation type.</p>
                      * 
                      */
                     void SetVerb(const std::string& _verb);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool VerbHasBeenSet() const;
 
                     /**
-                     * 获取
-                     * @return RequestUser 
+                     * 获取<p>User who initiated the request.</p>
+                     * @return RequestUser <p>User who initiated the request.</p>
                      * 
                      */
                     std::string GetRequestUser() const;
 
                     /**
-                     * 设置
-                     * @param _requestUser 
+                     * 设置<p>User who initiated the request.</p>
+                     * @param _requestUser <p>User who initiated the request.</p>
                      * 
                      */
                     void SetRequestUser(const std::string& _requestUser);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool RequestUserHasBeenSet() const;
 
                     /**
-                     * 获取
-                     * @return UserAgent 
+                     * 获取<p>User agent.</p>
+                     * @return UserAgent <p>User agent.</p>
                      * 
                      */
                     std::string GetUserAgent() const;
 
                     /**
-                     * 设置
-                     * @param _userAgent 
+                     * 设置<p>User agent.</p>
+                     * @param _userAgent <p>User agent.</p>
                      * 
                      */
                     void SetUserAgent(const std::string& _userAgent);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool UserAgentHasBeenSet() const;
 
                     /**
-                     * 获取
-                     * @return SourceIPS 
+                     * 获取<p>Source IP.</p>
+                     * @return SourceIPS <p>Source IP.</p>
                      * 
                      */
                     std::string GetSourceIPS() const;
 
                     /**
-                     * 设置
-                     * @param _sourceIPS 
+                     * 设置<p>Source IP.</p>
+                     * @param _sourceIPS <p>Source IP.</p>
                      * 
                      */
                     void SetSourceIPS(const std::string& _sourceIPS);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool SourceIPSHasBeenSet() const;
 
                     /**
-                     * 获取
-                     * @return ResponseStatusCode 
+                     * 获取<p>Response status code.</p>
+                     * @return ResponseStatusCode <p>Response status code.</p>
                      * 
                      */
                     std::string GetResponseStatusCode() const;
 
                     /**
-                     * 设置
-                     * @param _responseStatusCode 
+                     * 设置<p>Response status code.</p>
+                     * @param _responseStatusCode <p>Response status code.</p>
                      * 
                      */
                     void SetResponseStatusCode(const std::string& _responseStatusCode);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool ResponseStatusCodeHasBeenSet() const;
 
                     /**
-                     * 获取
-                     * @return RequestObject 
+                     * 获取<p>Request data.</p>
+                     * @return RequestObject <p>Request data.</p>
                      * 
                      */
                     std::string GetRequestObject() const;
 
                     /**
-                     * 设置
-                     * @param _requestObject 
+                     * 设置<p>Request data.</p>
+                     * @param _requestObject <p>Request data.</p>
                      * 
                      */
                     void SetRequestObject(const std::string& _requestObject);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool RequestObjectHasBeenSet() const;
 
                     /**
-                     * 获取
-                     * @return ResponseObject 
+                     * 获取<p>Response data.</p>
+                     * @return ResponseObject <p>Response data.</p>
                      * 
                      */
                     std::string GetResponseObject() const;
 
                     /**
-                     * 设置
-                     * @param _responseObject 
+                     * 设置<p>Response data.</p>
+                     * @param _responseObject <p>Response data.</p>
                      * 
                      */
                     void SetResponseObject(const std::string& _responseObject);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool ResponseObjectHasBeenSet() const;
 
                     /**
-                     * 获取
-                     * @return MountHostDir 
+                     * 获取<p>Mount a host directory.</p>
+                     * @return MountHostDir <p>Mount a host directory.</p>
                      * 
                      */
                     std::string GetMountHostDir() const;
 
                     /**
-                     * 设置
-                     * @param _mountHostDir 
+                     * 设置<p>Mount a host directory.</p>
+                     * @param _mountHostDir <p>Mount a host directory.</p>
                      * 
                      */
                     void SetMountHostDir(const std::string& _mountHostDir);
@@ -236,15 +236,15 @@ namespace TencentCloud
                     bool MountHostDirHasBeenSet() const;
 
                     /**
-                     * 获取
-                     * @return PodNameIP 
+                     * 获取<p>Pod name or IP.</p>
+                     * @return PodNameIP <p>Pod name or IP.</p>
                      * 
                      */
                     std::string GetPodNameIP() const;
 
                     /**
-                     * 设置
-                     * @param _podNameIP 
+                     * 设置<p>Pod name or IP.</p>
+                     * @param _podNameIP <p>Pod name or IP.</p>
                      * 
                      */
                     void SetPodNameIP(const std::string& _podNameIP);
@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool PodNameIPHasBeenSet() const;
 
                     /**
-                     * 获取
-                     * @return AuditID 
+                     * 获取<p>Audit log ID.</p>
+                     * @return AuditID <p>Audit log ID.</p>
                      * 
                      */
                     std::string GetAuditID() const;
 
                     /**
-                     * 设置
-                     * @param _auditID 
+                     * 设置<p>Audit log ID.</p>
+                     * @param _auditID <p>Audit log ID.</p>
                      * 
                      */
                     void SetAuditID(const std::string& _auditID);
@@ -280,67 +280,67 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 
+                     * <p>Requested resource.</p>
                      */
                     std::string m_requestURI;
                     bool m_requestURIHasBeenSet;
 
                     /**
-                     * 
+                     * <p>Operation type.</p>
                      */
                     std::string m_verb;
                     bool m_verbHasBeenSet;
 
                     /**
-                     * 
+                     * <p>User who initiated the request.</p>
                      */
                     std::string m_requestUser;
                     bool m_requestUserHasBeenSet;
 
                     /**
-                     * 
+                     * <p>User agent.</p>
                      */
                     std::string m_userAgent;
                     bool m_userAgentHasBeenSet;
 
                     /**
-                     * 
+                     * <p>Source IP.</p>
                      */
                     std::string m_sourceIPS;
                     bool m_sourceIPSHasBeenSet;
 
                     /**
-                     * 
+                     * <p>Response status code.</p>
                      */
                     std::string m_responseStatusCode;
                     bool m_responseStatusCodeHasBeenSet;
 
                     /**
-                     * 
+                     * <p>Request data.</p>
                      */
                     std::string m_requestObject;
                     bool m_requestObjectHasBeenSet;
 
                     /**
-                     * 
+                     * <p>Response data.</p>
                      */
                     std::string m_responseObject;
                     bool m_responseObjectHasBeenSet;
 
                     /**
-                     * 
+                     * <p>Mount a host directory.</p>
                      */
                     std::string m_mountHostDir;
                     bool m_mountHostDirHasBeenSet;
 
                     /**
-                     * 
+                     * <p>Pod name or IP.</p>
                      */
                     std::string m_podNameIP;
                     bool m_podNameIPHasBeenSet;
 
                     /**
-                     * 
+                     * <p>Audit log ID.</p>
                      */
                     std::string m_auditID;
                     bool m_auditIDHasBeenSet;

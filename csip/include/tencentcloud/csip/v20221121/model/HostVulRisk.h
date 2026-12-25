@@ -112,15 +112,15 @@ namespace TencentCloud
                     bool LatestScanTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Account list it belongs to</p>
-                     * @return Account <p>Account list it belongs to</p>
+                     * 获取<p>Account list belonging to</p>
+                     * @return Account <p>Account list belonging to</p>
                      * 
                      */
                     std::vector<AccountBriefInfo> GetAccount() const;
 
                     /**
-                     * 设置<p>Account list it belongs to</p>
-                     * @param _account <p>Account list it belongs to</p>
+                     * 设置<p>Account list belonging to</p>
+                     * @param _account <p>Account list belonging to</p>
                      * 
                      */
                     void SetAccount(const std::vector<AccountBriefInfo>& _account);
@@ -133,15 +133,15 @@ namespace TencentCloud
                     bool AccountHasBeenSet() const;
 
                     /**
-                     * 获取<p>Vulnerability defense status<br>Enumeration value:<br>ENABLED: Enabled<br>NOT_SUPPORTED: Unsupported<br>NOT_ENABLED: Not enabled</p>
-                     * @return DefendStatus <p>Vulnerability defense status<br>Enumeration value:<br>ENABLED: Enabled<br>NOT_SUPPORTED: Unsupported<br>NOT_ENABLED: Not enabled</p>
+                     * 获取<p>Vulnerability defense status<br>Enumeration values:<br>ENABLED: enabled<br>NOT_SUPPORTED: unsupported<br>NOT_ENABLED: not enabled</p>
+                     * @return DefendStatus <p>Vulnerability defense status<br>Enumeration values:<br>ENABLED: enabled<br>NOT_SUPPORTED: unsupported<br>NOT_ENABLED: not enabled</p>
                      * 
                      */
                     std::string GetDefendStatus() const;
 
                     /**
-                     * 设置<p>Vulnerability defense status<br>Enumeration value:<br>ENABLED: Enabled<br>NOT_SUPPORTED: Unsupported<br>NOT_ENABLED: Not enabled</p>
-                     * @param _defendStatus <p>Vulnerability defense status<br>Enumeration value:<br>ENABLED: Enabled<br>NOT_SUPPORTED: Unsupported<br>NOT_ENABLED: Not enabled</p>
+                     * 设置<p>Vulnerability defense status<br>Enumeration values:<br>ENABLED: enabled<br>NOT_SUPPORTED: unsupported<br>NOT_ENABLED: not enabled</p>
+                     * @param _defendStatus <p>Vulnerability defense status<br>Enumeration values:<br>ENABLED: enabled<br>NOT_SUPPORTED: unsupported<br>NOT_ENABLED: not enabled</p>
                      * 
                      */
                     void SetDefendStatus(const std::string& _defendStatus);
@@ -154,15 +154,15 @@ namespace TencentCloud
                     bool DefendStatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scan in progress<br>FIXED: fixed<br>IGNORED: whitelisted<br>FIXING: fix<br>FIX_FAILED: FIX_FAILURE<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
-                     * @return RiskStatus <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scan in progress<br>FIXED: fixed<br>IGNORED: whitelisted<br>FIXING: fix<br>FIX_FAILED: FIX_FAILURE<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
+                     * 获取<p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scanning<br>FIXED: fixed<br>IGNORED: allowlisted<br>FIXING: in remediation<br>FIX_FAILED: fix failed<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
+                     * @return RiskStatus <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scanning<br>FIXED: fixed<br>IGNORED: allowlisted<br>FIXING: in remediation<br>FIX_FAILED: fix failed<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
                      * 
                      */
                     std::string GetRiskStatus() const;
 
                     /**
-                     * 设置<p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scan in progress<br>FIXED: fixed<br>IGNORED: whitelisted<br>FIXING: fix<br>FIX_FAILED: FIX_FAILURE<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
-                     * @param _riskStatus <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scan in progress<br>FIXED: fixed<br>IGNORED: whitelisted<br>FIXING: fix<br>FIX_FAILED: FIX_FAILURE<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
+                     * 设置<p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scanning<br>FIXED: fixed<br>IGNORED: allowlisted<br>FIXING: in remediation<br>FIX_FAILED: fix failed<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
+                     * @param _riskStatus <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scanning<br>FIXED: fixed<br>IGNORED: allowlisted<br>FIXING: in remediation<br>FIX_FAILED: fix failed<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
                      * 
                      */
                     void SetRiskStatus(const std::string& _riskStatus);
@@ -216,19 +216,19 @@ namespace TencentCloud
                     bool m_latestScanTimeHasBeenSet;
 
                     /**
-                     * <p>Account list it belongs to</p>
+                     * <p>Account list belonging to</p>
                      */
                     std::vector<AccountBriefInfo> m_account;
                     bool m_accountHasBeenSet;
 
                     /**
-                     * <p>Vulnerability defense status<br>Enumeration value:<br>ENABLED: Enabled<br>NOT_SUPPORTED: Unsupported<br>NOT_ENABLED: Not enabled</p>
+                     * <p>Vulnerability defense status<br>Enumeration values:<br>ENABLED: enabled<br>NOT_SUPPORTED: unsupported<br>NOT_ENABLED: not enabled</p>
                      */
                     std::string m_defendStatus;
                     bool m_defendStatusHasBeenSet;
 
                     /**
-                     * <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scan in progress<br>FIXED: fixed<br>IGNORED: whitelisted<br>FIXING: fix<br>FIX_FAILED: FIX_FAILURE<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
+                     * <p>Remediation status<br>Enumeration values:<br>PENDING: to be fixed<br>SCANNING: scanning<br>FIXED: fixed<br>IGNORED: allowlisted<br>FIXING: in remediation<br>FIX_FAILED: fix failed<br>NOTSCAN: unscanned<br>WITHOUT_RISK: no risk<br>NEED_REBOOT: pending restart</p>
                      */
                     std::string m_riskStatus;
                     bool m_riskStatusHasBeenSet;

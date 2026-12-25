@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Vulnerability ID (vul_vuls.id)</p>
-                     * @return VulID <p>Vulnerability ID (vul_vuls.id)</p>
+                     * 获取<p>vulnerability ID (vul_vuls.id)</p>
+                     * @return VulID <p>vulnerability ID (vul_vuls.id)</p>
                      * 
                      */
                     uint64_t GetVulID() const;
 
                     /**
-                     * 设置<p>Vulnerability ID (vul_vuls.id)</p>
-                     * @param _vulID <p>Vulnerability ID (vul_vuls.id)</p>
+                     * 设置<p>vulnerability ID (vul_vuls.id)</p>
+                     * @param _vulID <p>vulnerability ID (vul_vuls.id)</p>
                      * 
                      */
                     void SetVulID(const uint64_t& _vulID);
@@ -108,7 +108,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Vulnerability ID (vul_vuls.id)</p>
+                     * <p>vulnerability ID (vul_vuls.id)</p>
                      */
                     uint64_t m_vulID;
                     bool m_vulIDHasBeenSet;

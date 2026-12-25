@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Asset instance ID
-                     * @return AssetId Asset instance ID
+                     * 获取<p>Asset instance id</p>
+                     * @return AssetId <p>Asset instance id</p>
                      * 
                      */
                     std::string GetAssetId() const;
 
                     /**
-                     * 设置Asset instance ID
-                     * @param _assetId Asset instance ID
+                     * 设置<p>Asset instance id</p>
+                     * @param _assetId <p>Asset instance id</p>
                      * 
                      */
                     void SetAssetId(const std::string& _assetId);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool AssetIdHasBeenSet() const;
 
                     /**
-                     * 获取Database name.
-                     * @return DbName Database name.
+                     * 获取<p>Database name</p>
+                     * @return DbName <p>Database name</p>
                      * 
                      */
                     std::string GetDbName() const;
 
                     /**
-                     * 设置Database name.
-                     * @param _dbName Database name.
+                     * 设置<p>Database name</p>
+                     * @param _dbName <p>Database name</p>
                      * 
                      */
                     void SetDbName(const std::string& _dbName);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool DbNameHasBeenSet() const;
 
                     /**
-                     * 获取Table name
-                     * @return TableName Table name
+                     * 获取<p>Table name.</p>
+                     * @return TableName <p>Table name.</p>
                      * 
                      */
                     std::string GetTableName() const;
 
                     /**
-                     * 设置Table name
-                     * @param _tableName Table name
+                     * 设置<p>Table name.</p>
+                     * @param _tableName <p>Table name.</p>
                      * 
                      */
                     void SetTableName(const std::string& _tableName);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool MemberIdHasBeenSet() const;
 
                     /**
-                     * 获取Filter items.
-                     * @return Filter Filter items.
+                     * 获取<p>Filter item</p>
+                     * @return Filter <p>Filter item</p>
                      * 
                      */
                     Filter GetFilter() const;
 
                     /**
-                     * 设置Filter items.
-                     * @param _filter Filter items.
+                     * 设置<p>Filter item</p>
+                     * @param _filter <p>Filter item</p>
                      * 
                      */
                     void SetFilter(const Filter& _filter);
@@ -148,22 +148,43 @@ namespace TencentCloud
                      */
                     bool FilterHasBeenSet() const;
 
+                    /**
+                     * 获取<p>SchemaName</p>
+                     * @return SchemaName <p>SchemaName</p>
+                     * 
+                     */
+                    std::string GetSchemaName() const;
+
+                    /**
+                     * 设置<p>SchemaName</p>
+                     * @param _schemaName <p>SchemaName</p>
+                     * 
+                     */
+                    void SetSchemaName(const std::string& _schemaName);
+
+                    /**
+                     * 判断参数 SchemaName 是否已赋值
+                     * @return SchemaName 是否已赋值
+                     * 
+                     */
+                    bool SchemaNameHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Asset instance ID
+                     * <p>Asset instance id</p>
                      */
                     std::string m_assetId;
                     bool m_assetIdHasBeenSet;
 
                     /**
-                     * Database name.
+                     * <p>Database name</p>
                      */
                     std::string m_dbName;
                     bool m_dbNameHasBeenSet;
 
                     /**
-                     * Table name
+                     * <p>Table name.</p>
                      */
                     std::string m_tableName;
                     bool m_tableNameHasBeenSet;
@@ -175,10 +196,16 @@ namespace TencentCloud
                     bool m_memberIdHasBeenSet;
 
                     /**
-                     * Filter items.
+                     * <p>Filter item</p>
                      */
                     Filter m_filter;
                     bool m_filterHasBeenSet;
+
+                    /**
+                     * <p>SchemaName</p>
+                     */
+                    std::string m_schemaName;
+                    bool m_schemaNameHasBeenSet;
 
                 };
             }

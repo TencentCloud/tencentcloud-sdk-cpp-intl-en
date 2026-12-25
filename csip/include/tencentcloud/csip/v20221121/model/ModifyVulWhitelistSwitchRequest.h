@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool MemberIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Policy switch</p><p>Enumeration value:</p><ul><li>0: Turn off</li><li>1: Enable</li></ul>
-                     * @return Switch <p>Policy switch</p><p>Enumeration value:</p><ul><li>0: Turn off</li><li>1: Enable</li></ul>
+                     * 获取<p>Policy switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul>
+                     * @return Switch <p>Policy switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul>
                      * 
                      */
                     uint64_t GetSwitch() const;
 
                     /**
-                     * 设置<p>Policy switch</p><p>Enumeration value:</p><ul><li>0: Turn off</li><li>1: Enable</li></ul>
-                     * @param _switch <p>Policy switch</p><p>Enumeration value:</p><ul><li>0: Turn off</li><li>1: Enable</li></ul>
+                     * 设置<p>Policy switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul>
+                     * @param _switch <p>Policy switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul>
                      * 
                      */
                     void SetSwitch(const uint64_t& _switch);
@@ -120,7 +120,7 @@ namespace TencentCloud
                     bool m_memberIdHasBeenSet;
 
                     /**
-                     * <p>Policy switch</p><p>Enumeration value:</p><ul><li>0: Turn off</li><li>1: Enable</li></ul>
+                     * <p>Policy switch</p><p>Enumeration values:</p><ul><li>0: Disable</li><li>1: Enable</li></ul>
                      */
                     uint64_t m_switch;
                     bool m_switchHasBeenSet;

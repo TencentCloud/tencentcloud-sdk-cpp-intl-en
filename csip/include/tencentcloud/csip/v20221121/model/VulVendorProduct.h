@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Vulnerability Impact Manufacturer and Product
+                * Vulnerability Impact manufacturer and product
                 */
                 class VulVendorProduct : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>supplier</p>
-                     * @return Vendor <p>supplier</p>
+                     * 获取<p>Supplier</p>
+                     * @return Vendor <p>Supplier</p>
                      * 
                      */
                     std::string GetVendor() const;
 
                     /**
-                     * 设置<p>supplier</p>
-                     * @param _vendor <p>supplier</p>
+                     * 设置<p>Supplier</p>
+                     * @param _vendor <p>Supplier</p>
                      * 
                      */
                     void SetVendor(const std::string& _vendor);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ProductHasBeenSet() const;
 
                     /**
-                     * 获取<p>Affected version</p>
-                     * @return VersionRange <p>Affected version</p>
+                     * 获取<p>Affected versions</p>
+                     * @return VersionRange <p>Affected versions</p>
                      * 
                      */
                     std::vector<std::string> GetVersionRange() const;
 
                     /**
-                     * 设置<p>Affected version</p>
-                     * @param _versionRange <p>Affected version</p>
+                     * 设置<p>Affected versions</p>
+                     * @param _versionRange <p>Affected versions</p>
                      * 
                      */
                     void SetVersionRange(const std::vector<std::string>& _versionRange);
@@ -112,7 +112,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>supplier</p>
+                     * <p>Supplier</p>
                      */
                     std::string m_vendor;
                     bool m_vendorHasBeenSet;
@@ -124,7 +124,7 @@ namespace TencentCloud
                     bool m_productHasBeenSet;
 
                     /**
-                     * <p>Affected version</p>
+                     * <p>Affected versions</p>
                      */
                     std::vector<std::string> m_versionRange;
                     bool m_versionRangeHasBeenSet;

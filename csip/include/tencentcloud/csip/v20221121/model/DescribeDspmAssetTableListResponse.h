@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Total number.
-                     * @return TotalCount Total number.
+                     * 获取<p>Total.</p>
+                     * @return TotalCount <p>Total.</p>
                      * 
                      */
                     uint64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取Result set.
-                     * @return DataSet Result set.
+                     * 获取<p>Result set</p>
+                     * @return DataSet <p>Result set</p>
                      * 
                      */
                     std::vector<DspmAssetTableInfo> GetDataSet() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * Total number.
+                     * <p>Total.</p>
                      */
                     uint64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * Result set.
+                     * <p>Result set</p>
                      */
                     std::vector<DspmAssetTableInfo> m_dataSet;
                     bool m_dataSetHasBeenSet;

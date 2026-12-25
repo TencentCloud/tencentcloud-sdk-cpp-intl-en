@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool PrivateIpHasBeenSet() const;
 
                     /**
-                     * 获取<p>os</p>
-                     * @return OS <p>os</p>
+                     * 获取<p>Operating system.</p>
+                     * @return OS <p>Operating system.</p>
                      * 
                      */
                     std::string GetOS() const;
 
                     /**
-                     * 设置<p>os</p>
-                     * @param _oS <p>os</p>
+                     * 设置<p>Operating system.</p>
+                     * @param _oS <p>Operating system.</p>
                      * 
                      */
                     void SetOS(const std::string& _oS);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool OSHasBeenSet() const;
 
                     /**
-                     * 获取<p>Scan status (SUCCESS: Scan complete/successful, OFFLINE: Client offline, TIMEOUT: Scan timeout, FAILED: Scan failed, UNSUPPORTED: Client version too low/Do not support scanning, TERMINATED: Terminated, TERMINATING: Terminating)</p><p>Enumeration value:</p><ul><li>SCANNING: Scanning</li></ul>
-                     * @return Status <p>Scan status (SUCCESS: Scan complete/successful, OFFLINE: Client offline, TIMEOUT: Scan timeout, FAILED: Scan failed, UNSUPPORTED: Client version too low/Do not support scanning, TERMINATED: Terminated, TERMINATING: Terminating)</p><p>Enumeration value:</p><ul><li>SCANNING: Scanning</li></ul>
+                     * 获取<p>Scan status (SUCCESS: scan completed/successful, OFFLINE: client offline, TIMEOUT: scan timeout, FAILED: scan failure, UNSUPPORTED: client version too low/do not support scanning, TERMINATED: terminated, TERMINATING: terminating)</p><p>Enumeration values:</p><ul><li>SCANNING: scan in progress</li></ul>
+                     * @return Status <p>Scan status (SUCCESS: scan completed/successful, OFFLINE: client offline, TIMEOUT: scan timeout, FAILED: scan failure, UNSUPPORTED: client version too low/do not support scanning, TERMINATED: terminated, TERMINATING: terminating)</p><p>Enumeration values:</p><ul><li>SCANNING: scan in progress</li></ul>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置<p>Scan status (SUCCESS: Scan complete/successful, OFFLINE: Client offline, TIMEOUT: Scan timeout, FAILED: Scan failed, UNSUPPORTED: Client version too low/Do not support scanning, TERMINATED: Terminated, TERMINATING: Terminating)</p><p>Enumeration value:</p><ul><li>SCANNING: Scanning</li></ul>
-                     * @param _status <p>Scan status (SUCCESS: Scan complete/successful, OFFLINE: Client offline, TIMEOUT: Scan timeout, FAILED: Scan failed, UNSUPPORTED: Client version too low/Do not support scanning, TERMINATED: Terminated, TERMINATING: Terminating)</p><p>Enumeration value:</p><ul><li>SCANNING: Scanning</li></ul>
+                     * 设置<p>Scan status (SUCCESS: scan completed/successful, OFFLINE: client offline, TIMEOUT: scan timeout, FAILED: scan failure, UNSUPPORTED: client version too low/do not support scanning, TERMINATED: terminated, TERMINATING: terminating)</p><p>Enumeration values:</p><ul><li>SCANNING: scan in progress</li></ul>
+                     * @param _status <p>Scan status (SUCCESS: scan completed/successful, OFFLINE: client offline, TIMEOUT: scan timeout, FAILED: scan failure, UNSUPPORTED: client version too low/do not support scanning, TERMINATED: terminated, TERMINATING: terminating)</p><p>Enumeration values:</p><ul><li>SCANNING: scan in progress</li></ul>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool EndTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Vulnerability count</p>
-                     * @return Vuls <p>Vulnerability count</p>
+                     * 获取<p>Number of vulnerabilities</p>
+                     * @return Vuls <p>Number of vulnerabilities</p>
                      * 
                      */
                     uint64_t GetVuls() const;
 
                     /**
-                     * 设置<p>Vulnerability count</p>
-                     * @param _vuls <p>Vulnerability count</p>
+                     * 设置<p>Number of vulnerabilities</p>
+                     * @param _vuls <p>Number of vulnerabilities</p>
                      * 
                      */
                     void SetVuls(const uint64_t& _vuls);
@@ -278,15 +278,15 @@ namespace TencentCloud
                     bool VulsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Failure reason</p>
-                     * @return Description <p>Failure reason</p>
+                     * 获取<p>Reason for failure</p>
+                     * @return Description <p>Reason for failure</p>
                      * 
                      */
                     std::string GetDescription() const;
 
                     /**
-                     * 设置<p>Failure reason</p>
-                     * @param _description <p>Failure reason</p>
+                     * 设置<p>Reason for failure</p>
+                     * @param _description <p>Reason for failure</p>
                      * 
                      */
                     void SetDescription(const std::string& _description);
@@ -337,13 +337,13 @@ namespace TencentCloud
                     bool m_privateIpHasBeenSet;
 
                     /**
-                     * <p>os</p>
+                     * <p>Operating system.</p>
                      */
                     std::string m_oS;
                     bool m_oSHasBeenSet;
 
                     /**
-                     * <p>Scan status (SUCCESS: Scan complete/successful, OFFLINE: Client offline, TIMEOUT: Scan timeout, FAILED: Scan failed, UNSUPPORTED: Client version too low/Do not support scanning, TERMINATED: Terminated, TERMINATING: Terminating)</p><p>Enumeration value:</p><ul><li>SCANNING: Scanning</li></ul>
+                     * <p>Scan status (SUCCESS: scan completed/successful, OFFLINE: client offline, TIMEOUT: scan timeout, FAILED: scan failure, UNSUPPORTED: client version too low/do not support scanning, TERMINATED: terminated, TERMINATING: terminating)</p><p>Enumeration values:</p><ul><li>SCANNING: scan in progress</li></ul>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
@@ -361,13 +361,13 @@ namespace TencentCloud
                     bool m_endTimeHasBeenSet;
 
                     /**
-                     * <p>Vulnerability count</p>
+                     * <p>Number of vulnerabilities</p>
                      */
                     uint64_t m_vuls;
                     bool m_vulsHasBeenSet;
 
                     /**
-                     * <p>Failure reason</p>
+                     * <p>Reason for failure</p>
                      */
                     std::string m_description;
                     bool m_descriptionHasBeenSet;

@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool TriggerIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Trigger type. Value: 1 (Cron expression), 2 (fixed time).</p>
-                     * @return TriggerType <p>Trigger type. Value: 1 (Cron expression), 2 (fixed time).</p>
+                     * 获取<p>Trigger type. Valid values: 1 (Cron expression) and 2 (fixed time).</p>
+                     * @return TriggerType <p>Trigger type. Valid values: 1 (Cron expression) and 2 (fixed time).</p>
                      * 
                      */
                     int64_t GetTriggerType() const;
 
                     /**
-                     * 设置<p>Trigger type. Value: 1 (Cron expression), 2 (fixed time).</p>
-                     * @param _triggerType <p>Trigger type. Value: 1 (Cron expression), 2 (fixed time).</p>
+                     * 设置<p>Trigger type. Valid values: 1 (Cron expression) and 2 (fixed time).</p>
+                     * @param _triggerType <p>Trigger type. Valid values: 1 (Cron expression) and 2 (fixed time).</p>
                      * 
                      */
                     void SetTriggerType(const int64_t& _triggerType);
@@ -97,7 +97,7 @@ namespace TencentCloud
                     bool m_triggerIdHasBeenSet;
 
                     /**
-                     * <p>Trigger type. Value: 1 (Cron expression), 2 (fixed time).</p>
+                     * <p>Trigger type. Valid values: 1 (Cron expression) and 2 (fixed time).</p>
                      */
                     int64_t m_triggerType;
                     bool m_triggerTypeHasBeenSet;

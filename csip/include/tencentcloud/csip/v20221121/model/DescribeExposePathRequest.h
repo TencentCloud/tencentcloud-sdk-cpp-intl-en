@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool MemberIdHasBeenSet() const;
 
                     /**
-                     * 获取Asset ID
-                     * @return AssetId Asset ID
+                     * 获取<p>Asset ID.</p>
+                     * @return AssetId <p>Asset ID.</p>
                      * 
                      */
                     std::string GetAssetId() const;
 
                     /**
-                     * 设置Asset ID
-                     * @param _assetId Asset ID
+                     * 设置<p>Asset ID.</p>
+                     * @param _assetId <p>Asset ID.</p>
                      * 
                      */
                     void SetAssetId(const std::string& _assetId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool AssetIdHasBeenSet() const;
 
                     /**
-                     * 获取Asset IP
-                     * @return Ip Asset IP
+                     * 获取<p>Asset IP</p>
+                     * @return Ip <p>Asset IP</p>
                      * 
                      */
                     std::string GetIp() const;
 
                     /**
-                     * 设置Asset IP
-                     * @param _ip Asset IP
+                     * 设置<p>Asset IP</p>
+                     * @param _ip <p>Asset IP</p>
                      * 
                      */
                     void SetIp(const std::string& _ip);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool IpHasBeenSet() const;
 
                     /**
-                     * 获取Asset domain
-                     * @return Domain Asset domain
+                     * 获取<p>Asset Domain</p>
+                     * @return Domain <p>Asset Domain</p>
                      * 
                      */
                     std::string GetDomain() const;
 
                     /**
-                     * 设置Asset domain
-                     * @param _domain Asset domain
+                     * 设置<p>Asset Domain</p>
+                     * @param _domain <p>Asset Domain</p>
                      * 
                      */
                     void SetDomain(const std::string& _domain);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool DomainHasBeenSet() const;
 
                     /**
-                     * 获取Port or port range
-                     * @return Port Port or port range
+                     * 获取<p>Port or port range</p>
+                     * @return Port <p>Port or port range</p>
                      * 
                      */
                     std::string GetPort() const;
 
                     /**
-                     * 设置Port or port range
-                     * @param _port Port or port range
+                     * 设置<p>Port or port range</p>
+                     * @param _port <p>Port or port range</p>
                      * 
                      */
                     void SetPort(const std::string& _port);
@@ -156,25 +156,25 @@ namespace TencentCloud
                     bool m_memberIdHasBeenSet;
 
                     /**
-                     * Asset ID
+                     * <p>Asset ID.</p>
                      */
                     std::string m_assetId;
                     bool m_assetIdHasBeenSet;
 
                     /**
-                     * Asset IP
+                     * <p>Asset IP</p>
                      */
                     std::string m_ip;
                     bool m_ipHasBeenSet;
 
                     /**
-                     * Asset domain
+                     * <p>Asset Domain</p>
                      */
                     std::string m_domain;
                     bool m_domainHasBeenSet;
 
                     /**
-                     * Port or port range
+                     * <p>Port or port range</p>
                      */
                     std::string m_port;
                     bool m_portHasBeenSet;

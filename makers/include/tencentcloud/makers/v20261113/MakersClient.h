@@ -57,6 +57,8 @@
 #include <tencentcloud/makers/v20261113/model/DeleteKVNamespaceResponse.h>
 #include <tencentcloud/makers/v20261113/model/DeleteKVRecordRequest.h>
 #include <tencentcloud/makers/v20261113/model/DeleteKVRecordResponse.h>
+#include <tencentcloud/makers/v20261113/model/DeletePlatformMiddlewareRequest.h>
+#include <tencentcloud/makers/v20261113/model/DeletePlatformMiddlewareResponse.h>
 #include <tencentcloud/makers/v20261113/model/DeleteProjectRequest.h>
 #include <tencentcloud/makers/v20261113/model/DeleteProjectResponse.h>
 #include <tencentcloud/makers/v20261113/model/DeleteProjectCustomDomainsRequest.h>
@@ -101,6 +103,10 @@
 #include <tencentcloud/makers/v20261113/model/DescribeKVNamespacesResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeKVRecordRequest.h>
 #include <tencentcloud/makers/v20261113/model/DescribeKVRecordResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribePlatformMiddlewareRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribePlatformMiddlewareResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribePlatformMiddlewareTokenRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribePlatformMiddlewareTokenResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeProjectDatabasesRequest.h>
 #include <tencentcloud/makers/v20261113/model/DescribeProjectDatabasesResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeProjectEnvsRequest.h>
@@ -125,6 +131,8 @@
 #include <tencentcloud/makers/v20261113/model/ModifyEnvironmentResponse.h>
 #include <tencentcloud/makers/v20261113/model/ModifyEventSubscriptionsRequest.h>
 #include <tencentcloud/makers/v20261113/model/ModifyEventSubscriptionsResponse.h>
+#include <tencentcloud/makers/v20261113/model/ModifyPlatformMiddlewareRequest.h>
+#include <tencentcloud/makers/v20261113/model/ModifyPlatformMiddlewareResponse.h>
 #include <tencentcloud/makers/v20261113/model/ModifyProjectRequest.h>
 #include <tencentcloud/makers/v20261113/model/ModifyProjectResponse.h>
 #include <tencentcloud/makers/v20261113/model/ModifyProjectEnvsRequest.h>
@@ -208,6 +216,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteKVRecordResponse> DeleteKVRecordOutcome;
                 typedef std::future<DeleteKVRecordOutcome> DeleteKVRecordOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DeleteKVRecordRequest&, DeleteKVRecordOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteKVRecordAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeletePlatformMiddlewareResponse> DeletePlatformMiddlewareOutcome;
+                typedef std::future<DeletePlatformMiddlewareOutcome> DeletePlatformMiddlewareOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DeletePlatformMiddlewareRequest&, DeletePlatformMiddlewareOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeletePlatformMiddlewareAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteProjectResponse> DeleteProjectOutcome;
                 typedef std::future<DeleteProjectOutcome> DeleteProjectOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DeleteProjectRequest&, DeleteProjectOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteProjectAsyncHandler;
@@ -274,6 +285,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeKVRecordResponse> DescribeKVRecordOutcome;
                 typedef std::future<DescribeKVRecordOutcome> DescribeKVRecordOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DescribeKVRecordRequest&, DescribeKVRecordOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeKVRecordAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribePlatformMiddlewareResponse> DescribePlatformMiddlewareOutcome;
+                typedef std::future<DescribePlatformMiddlewareOutcome> DescribePlatformMiddlewareOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribePlatformMiddlewareRequest&, DescribePlatformMiddlewareOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribePlatformMiddlewareAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribePlatformMiddlewareTokenResponse> DescribePlatformMiddlewareTokenOutcome;
+                typedef std::future<DescribePlatformMiddlewareTokenOutcome> DescribePlatformMiddlewareTokenOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribePlatformMiddlewareTokenRequest&, DescribePlatformMiddlewareTokenOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribePlatformMiddlewareTokenAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeProjectDatabasesResponse> DescribeProjectDatabasesOutcome;
                 typedef std::future<DescribeProjectDatabasesOutcome> DescribeProjectDatabasesOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DescribeProjectDatabasesRequest&, DescribeProjectDatabasesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeProjectDatabasesAsyncHandler;
@@ -310,6 +327,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyEventSubscriptionsResponse> ModifyEventSubscriptionsOutcome;
                 typedef std::future<ModifyEventSubscriptionsOutcome> ModifyEventSubscriptionsOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::ModifyEventSubscriptionsRequest&, ModifyEventSubscriptionsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyEventSubscriptionsAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyPlatformMiddlewareResponse> ModifyPlatformMiddlewareOutcome;
+                typedef std::future<ModifyPlatformMiddlewareOutcome> ModifyPlatformMiddlewareOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::ModifyPlatformMiddlewareRequest&, ModifyPlatformMiddlewareOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyPlatformMiddlewareAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyProjectResponse> ModifyProjectOutcome;
                 typedef std::future<ModifyProjectOutcome> ModifyProjectOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::ModifyProjectRequest&, ModifyProjectOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyProjectAsyncHandler;
@@ -492,6 +512,15 @@ namespace TencentCloud
                 DeleteKVRecordOutcome DeleteKVRecord(const Model::DeleteKVRecordRequest &request);
                 void DeleteKVRecordAsync(const Model::DeleteKVRecordRequest& request, const DeleteKVRecordAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DeleteKVRecordOutcomeCallable DeleteKVRecordCallable(const Model::DeleteKVRecordRequest& request);
+
+                /**
+                 *This API is used to delete the platform request middleware.
+                 * @param req DeletePlatformMiddlewareRequest
+                 * @return DeletePlatformMiddlewareOutcome
+                 */
+                DeletePlatformMiddlewareOutcome DeletePlatformMiddleware(const Model::DeletePlatformMiddlewareRequest &request);
+                void DeletePlatformMiddlewareAsync(const Model::DeletePlatformMiddlewareRequest& request, const DeletePlatformMiddlewareAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeletePlatformMiddlewareOutcomeCallable DeletePlatformMiddlewareCallable(const Model::DeletePlatformMiddlewareRequest& request);
 
                 /**
                  *Delete a project. In-progress builds prevent deletion.
@@ -692,6 +721,24 @@ namespace TencentCloud
                 DescribeKVRecordOutcomeCallable DescribeKVRecordCallable(const Model::DescribeKVRecordRequest& request);
 
                 /**
+                 *This API is used to query the platform request middleware.
+                 * @param req DescribePlatformMiddlewareRequest
+                 * @return DescribePlatformMiddlewareOutcome
+                 */
+                DescribePlatformMiddlewareOutcome DescribePlatformMiddleware(const Model::DescribePlatformMiddlewareRequest &request);
+                void DescribePlatformMiddlewareAsync(const Model::DescribePlatformMiddlewareRequest& request, const DescribePlatformMiddlewareAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribePlatformMiddlewareOutcomeCallable DescribePlatformMiddlewareCallable(const Model::DescribePlatformMiddlewareRequest& request);
+
+                /**
+                 *This API is used to query the upload Token of the platform middleware.
+                 * @param req DescribePlatformMiddlewareTokenRequest
+                 * @return DescribePlatformMiddlewareTokenOutcome
+                 */
+                DescribePlatformMiddlewareTokenOutcome DescribePlatformMiddlewareToken(const Model::DescribePlatformMiddlewareTokenRequest &request);
+                void DescribePlatformMiddlewareTokenAsync(const Model::DescribePlatformMiddlewareTokenRequest& request, const DescribePlatformMiddlewareTokenAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribePlatformMiddlewareTokenOutcomeCallable DescribePlatformMiddlewareTokenCallable(const Model::DescribePlatformMiddlewareTokenRequest& request);
+
+                /**
                  *This API is used to list the databases bound to a project in descending order by binding time. Deleted databases are not displayed.
                  * @param req DescribeProjectDatabasesRequest
                  * @return DescribeProjectDatabasesOutcome
@@ -798,6 +845,22 @@ namespace TencentCloud
                 ModifyEventSubscriptionsOutcome ModifyEventSubscriptions(const Model::ModifyEventSubscriptionsRequest &request);
                 void ModifyEventSubscriptionsAsync(const Model::ModifyEventSubscriptionsRequest& request, const ModifyEventSubscriptionsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyEventSubscriptionsOutcomeCallable ModifyEventSubscriptionsCallable(const Model::ModifyEventSubscriptionsRequest& request);
+
+                /**
+                 *This API is used to modify the platform request middleware.
+This API cannot be used to directly upload files or code content. The correct steps are as follows:
+
+1. First, use DescribePlatformMiddlewareToken to query the Tencent Cloud COS temporary secret key.
+2. Use the temporary secret key obtained in step 1 to upload the middleware content to the platform COS bucket.
+3. Call this API and pass in the SourceKey and FileName returned by DescribePlatformMiddlewareToken.
+
+Otherwise, this API reports an error.
+                 * @param req ModifyPlatformMiddlewareRequest
+                 * @return ModifyPlatformMiddlewareOutcome
+                 */
+                ModifyPlatformMiddlewareOutcome ModifyPlatformMiddleware(const Model::ModifyPlatformMiddlewareRequest &request);
+                void ModifyPlatformMiddlewareAsync(const Model::ModifyPlatformMiddlewareRequest& request, const ModifyPlatformMiddlewareAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyPlatformMiddlewareOutcomeCallable ModifyPlatformMiddlewareCallable(const Model::ModifyPlatformMiddlewareRequest& request);
 
                 /**
                  *This API is used to modify the project name and build configuration. Fields that are not passed retain their original values.

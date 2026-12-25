@@ -638,6 +638,27 @@ namespace TencentCloud
                     bool LogDeliveryDisableReasonHasBeenSet() const;
 
                     /**
+                     * 获取<p>Detailed explanation of why log audit cannot be enabled</p>
+                     * @return LogDeliveryDisableMessage <p>Detailed explanation of why log audit cannot be enabled</p>
+                     * 
+                     */
+                    std::string GetLogDeliveryDisableMessage() const;
+
+                    /**
+                     * 设置<p>Detailed explanation of why log audit cannot be enabled</p>
+                     * @param _logDeliveryDisableMessage <p>Detailed explanation of why log audit cannot be enabled</p>
+                     * 
+                     */
+                    void SetLogDeliveryDisableMessage(const std::string& _logDeliveryDisableMessage);
+
+                    /**
+                     * 判断参数 LogDeliveryDisableMessage 是否已赋值
+                     * @return LogDeliveryDisableMessage 是否已赋值
+                     * 
+                     */
+                    bool LogDeliveryDisableMessageHasBeenSet() const;
+
+                    /**
                      * 获取<p>Start timestamp of online log, accurate to second</p>
                      * @return OldestOnlineLogTimestamp <p>Start timestamp of online log, accurate to second</p>
                      * 
@@ -826,6 +847,27 @@ namespace TencentCloud
                      */
                     bool ClusterNameHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Database version.</p>
+                     * @return DbVersion <p>Database version.</p>
+                     * 
+                     */
+                    std::string GetDbVersion() const;
+
+                    /**
+                     * 设置<p>Database version.</p>
+                     * @param _dbVersion <p>Database version.</p>
+                     * 
+                     */
+                    void SetDbVersion(const std::string& _dbVersion);
+
+                    /**
+                     * 判断参数 DbVersion 是否已赋值
+                     * @return DbVersion 是否已赋值
+                     * 
+                     */
+                    bool DbVersionHasBeenSet() const;
+
                 private:
 
                     /**
@@ -997,6 +1039,12 @@ namespace TencentCloud
                     bool m_logDeliveryDisableReasonHasBeenSet;
 
                     /**
+                     * <p>Detailed explanation of why log audit cannot be enabled</p>
+                     */
+                    std::string m_logDeliveryDisableMessage;
+                    bool m_logDeliveryDisableMessageHasBeenSet;
+
+                    /**
                      * <p>Start timestamp of online log, accurate to second</p>
                      */
                     uint64_t m_oldestOnlineLogTimestamp;
@@ -1049,6 +1097,12 @@ namespace TencentCloud
                      */
                     std::string m_clusterName;
                     bool m_clusterNameHasBeenSet;
+
+                    /**
+                     * <p>Database version.</p>
+                     */
+                    std::string m_dbVersion;
+                    bool m_dbVersionHasBeenSet;
 
                 };
             }

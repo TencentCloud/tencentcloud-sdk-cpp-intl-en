@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Alarm primary key ID</p>
-                     * @return Id <p>Alarm primary key ID</p>
+                     * 获取<p>Primary key ID of the alert</p>
+                     * @return Id <p>Primary key ID of the alert</p>
                      * 
                      */
                     int64_t GetId() const;
 
                     /**
-                     * 设置<p>Alarm primary key ID</p>
-                     * @param _id <p>Alarm primary key ID</p>
+                     * 设置<p>Primary key ID of the alert</p>
+                     * @param _id <p>Primary key ID of the alert</p>
                      * 
                      */
                     void SetId(const int64_t& _id);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Alarm account ID (across different accounts, required by frontend)</p>
-                     * @return AppId <p>Alarm account ID (across different accounts, required by frontend)</p>
+                     * 获取<p>ID of the account to which the alert belongs (cross-account, required by the frontend)</p>
+                     * @return AppId <p>ID of the account to which the alert belongs (cross-account, required by the frontend)</p>
                      * 
                      */
                     uint64_t GetAppId() const;
 
                     /**
-                     * 设置<p>Alarm account ID (across different accounts, required by frontend)</p>
-                     * @param _appId <p>Alarm account ID (across different accounts, required by frontend)</p>
+                     * 设置<p>ID of the account to which the alert belongs (cross-account, required by the frontend)</p>
+                     * @param _appId <p>ID of the account to which the alert belongs (cross-account, required by the frontend)</p>
                      * 
                      */
                     void SetAppId(const uint64_t& _appId);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool AppIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Alarm unique ID</p>
-                     * @return AlertId <p>Alarm unique ID</p>
+                     * 获取<p>Unique alert ID</p>
+                     * @return AlertId <p>Unique alert ID</p>
                      * 
                      */
                     std::string GetAlertId() const;
 
                     /**
-                     * 设置<p>Alarm unique ID</p>
-                     * @param _alertId <p>Alarm unique ID</p>
+                     * 设置<p>Unique alert ID</p>
+                     * @param _alertId <p>Unique alert ID</p>
                      * 
                      */
                     void SetAlertId(const std::string& _alertId);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool AlertIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Host UUID (Optional, returned from the list and passed through)</p>
-                     * @return Quuid <p>Host UUID (Optional, returned from the list and passed through)</p>
+                     * 获取<p>Host UUID (optional, passed through from the list)</p>
+                     * @return Quuid <p>Host UUID (optional, passed through from the list)</p>
                      * 
                      */
                     std::string GetQuuid() const;
 
                     /**
-                     * 设置<p>Host UUID (Optional, returned from the list and passed through)</p>
-                     * @param _quuid <p>Host UUID (Optional, returned from the list and passed through)</p>
+                     * 设置<p>Host UUID (optional, passed through from the list)</p>
+                     * @param _quuid <p>Host UUID (optional, passed through from the list)</p>
                      * 
                      */
                     void SetQuuid(const std::string& _quuid);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool QuuidHasBeenSet() const;
 
                     /**
-                     * 获取<p>Instance ID (optional, passed through from the list, used for tag enrichment in security center)</p>
-                     * @return InstanceId <p>Instance ID (optional, passed through from the list, used for tag enrichment in security center)</p>
+                     * 获取<p>Instance ID (optional, passed through from the list, used for tag enrichment in the security center)</p>
+                     * @return InstanceId <p>Instance ID (optional, passed through from the list, used for tag enrichment in the security center)</p>
                      * 
                      */
                     std::string GetInstanceId() const;
 
                     /**
-                     * 设置<p>Instance ID (optional, passed through from the list, used for tag enrichment in security center)</p>
-                     * @param _instanceId <p>Instance ID (optional, passed through from the list, used for tag enrichment in security center)</p>
+                     * 设置<p>Instance ID (optional, passed through from the list, used for tag enrichment in the security center)</p>
+                     * @param _instanceId <p>Instance ID (optional, passed through from the list, used for tag enrichment in the security center)</p>
                      * 
                      */
                     void SetInstanceId(const std::string& _instanceId);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool InstanceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Alarm sub-type</p>
-                     * @return AlertSubType <p>Alarm sub-type</p>
+                     * 获取<p>Alert subtype</p>
+                     * @return AlertSubType <p>Alert subtype</p>
                      * 
                      */
                     std::string GetAlertSubType() const;
 
                     /**
-                     * 设置<p>Alarm sub-type</p>
-                     * @param _alertSubType <p>Alarm sub-type</p>
+                     * 设置<p>Alert subtype</p>
+                     * @param _alertSubType <p>Alert subtype</p>
                      * 
                      */
                     void SetAlertSubType(const std::string& _alertSubType);
@@ -175,37 +175,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Alarm primary key ID</p>
+                     * <p>Primary key ID of the alert</p>
                      */
                     int64_t m_id;
                     bool m_idHasBeenSet;
 
                     /**
-                     * <p>Alarm account ID (across different accounts, required by frontend)</p>
+                     * <p>ID of the account to which the alert belongs (cross-account, required by the frontend)</p>
                      */
                     uint64_t m_appId;
                     bool m_appIdHasBeenSet;
 
                     /**
-                     * <p>Alarm unique ID</p>
+                     * <p>Unique alert ID</p>
                      */
                     std::string m_alertId;
                     bool m_alertIdHasBeenSet;
 
                     /**
-                     * <p>Host UUID (Optional, returned from the list and passed through)</p>
+                     * <p>Host UUID (optional, passed through from the list)</p>
                      */
                     std::string m_quuid;
                     bool m_quuidHasBeenSet;
 
                     /**
-                     * <p>Instance ID (optional, passed through from the list, used for tag enrichment in security center)</p>
+                     * <p>Instance ID (optional, passed through from the list, used for tag enrichment in the security center)</p>
                      */
                     std::string m_instanceId;
                     bool m_instanceIdHasBeenSet;
 
                     /**
-                     * <p>Alarm sub-type</p>
+                     * <p>Alert subtype</p>
                      */
                     std::string m_alertSubType;
                     bool m_alertSubTypeHasBeenSet;

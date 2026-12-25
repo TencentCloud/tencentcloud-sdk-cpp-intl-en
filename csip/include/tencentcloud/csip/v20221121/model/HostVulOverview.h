@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Host Vulnerability Overview
+                * Host vulnerability overview
                 */
                 class HostVulOverview : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Number of vulnerabilities that require immediate fix (number of vulnerabilities with VPR rating of URGENT)</p>
-                     * @return UrgentRepairCount <p>Number of vulnerabilities that require immediate fix (number of vulnerabilities with VPR rating of URGENT)</p>
+                     * 获取<p>Number of vulnerabilities to fix immediately (number of vulnerabilities with a VPR rating of URGENT)</p>
+                     * @return UrgentRepairCount <p>Number of vulnerabilities to fix immediately (number of vulnerabilities with a VPR rating of URGENT)</p>
                      * 
                      */
                     uint64_t GetUrgentRepairCount() const;
 
                     /**
-                     * 设置<p>Number of vulnerabilities that require immediate fix (number of vulnerabilities with VPR rating of URGENT)</p>
-                     * @param _urgentRepairCount <p>Number of vulnerabilities that require immediate fix (number of vulnerabilities with VPR rating of URGENT)</p>
+                     * 设置<p>Number of vulnerabilities to fix immediately (number of vulnerabilities with a VPR rating of URGENT)</p>
+                     * @param _urgentRepairCount <p>Number of vulnerabilities to fix immediately (number of vulnerabilities with a VPR rating of URGENT)</p>
                      * 
                      */
                     void SetUrgentRepairCount(const uint64_t& _urgentRepairCount);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool DefendHostCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>Total hosts</p>
-                     * @return TotalHostCount <p>Total hosts</p>
+                     * 获取<p>Total number of hosts</p>
+                     * @return TotalHostCount <p>Total number of hosts</p>
                      * 
                      */
                     uint64_t GetTotalHostCount() const;
 
                     /**
-                     * 设置<p>Total hosts</p>
-                     * @param _totalHostCount <p>Total hosts</p>
+                     * 设置<p>Total number of hosts</p>
+                     * @param _totalHostCount <p>Total number of hosts</p>
                      * 
                      */
                     void SetTotalHostCount(const uint64_t& _totalHostCount);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool TotalHostCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>Total number of times vulnerabilities have been fixed</p>
-                     * @return FixedVulCount <p>Total number of times vulnerabilities have been fixed</p>
+                     * 获取<p>Total number of fixed vulnerabilities</p>
+                     * @return FixedVulCount <p>Total number of fixed vulnerabilities</p>
                      * 
                      */
                     uint64_t GetFixedVulCount() const;
 
                     /**
-                     * 设置<p>Total number of times vulnerabilities have been fixed</p>
-                     * @param _fixedVulCount <p>Total number of times vulnerabilities have been fixed</p>
+                     * 设置<p>Total number of fixed vulnerabilities</p>
+                     * @param _fixedVulCount <p>Total number of fixed vulnerabilities</p>
                      * 
                      */
                     void SetFixedVulCount(const uint64_t& _fixedVulCount);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool FixedVulCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>Linux software vulnerability count</p>
-                     * @return LinuxVulCount <p>Linux software vulnerability count</p>
+                     * 获取<p>Number of Linux software vulnerabilities</p>
+                     * @return LinuxVulCount <p>Number of Linux software vulnerabilities</p>
                      * 
                      */
                     uint64_t GetLinuxVulCount() const;
 
                     /**
-                     * 设置<p>Linux software vulnerability count</p>
-                     * @param _linuxVulCount <p>Linux software vulnerability count</p>
+                     * 设置<p>Number of Linux software vulnerabilities</p>
+                     * @param _linuxVulCount <p>Number of Linux software vulnerabilities</p>
                      * 
                      */
                     void SetLinuxVulCount(const uint64_t& _linuxVulCount);
@@ -236,15 +236,15 @@ namespace TencentCloud
                     bool EmergencyCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>Total number of vulnerability knowledge base</p>
-                     * @return VulItemCount <p>Total number of vulnerability knowledge base</p>
+                     * 获取<p>Total vulnerabilities in the vulnerability knowledge base</p>
+                     * @return VulItemCount <p>Total vulnerabilities in the vulnerability knowledge base</p>
                      * 
                      */
                     uint64_t GetVulItemCount() const;
 
                     /**
-                     * 设置<p>Total number of vulnerability knowledge base</p>
-                     * @param _vulItemCount <p>Total number of vulnerability knowledge base</p>
+                     * 设置<p>Total vulnerabilities in the vulnerability knowledge base</p>
+                     * @param _vulItemCount <p>Total vulnerabilities in the vulnerability knowledge base</p>
                      * 
                      */
                     void SetVulItemCount(const uint64_t& _vulItemCount);
@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool VulItemCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>Latest scan time.</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
-                     * @return LatestScanTime <p>Latest scan time.</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
+                     * 获取<p>Latest scan time</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
+                     * @return LatestScanTime <p>Latest scan time</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
                      * 
                      */
                     std::string GetLatestScanTime() const;
 
                     /**
-                     * 设置<p>Latest scan time.</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
-                     * @param _latestScanTime <p>Latest scan time.</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
+                     * 设置<p>Latest scan time</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
+                     * @param _latestScanTime <p>Latest scan time</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
                      * 
                      */
                     void SetLatestScanTime(const std::string& _latestScanTime);
@@ -278,15 +278,15 @@ namespace TencentCloud
                     bool LatestScanTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether period scanning is enabled</p><p>Enumeration value:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
-                     * @return EnableTimingScan <p>Whether period scanning is enabled</p><p>Enumeration value:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
+                     * 获取<p>Whether period scanning is enabled</p><p>Enumeration values:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
+                     * @return EnableTimingScan <p>Whether period scanning is enabled</p><p>Enumeration values:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
                      * 
                      */
                     uint64_t GetEnableTimingScan() const;
 
                     /**
-                     * 设置<p>Whether period scanning is enabled</p><p>Enumeration value:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
-                     * @param _enableTimingScan <p>Whether period scanning is enabled</p><p>Enumeration value:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
+                     * 设置<p>Whether period scanning is enabled</p><p>Enumeration values:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
+                     * @param _enableTimingScan <p>Whether period scanning is enabled</p><p>Enumeration values:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
                      * 
                      */
                     void SetEnableTimingScan(const uint64_t& _enableTimingScan);
@@ -320,15 +320,15 @@ namespace TencentCloud
                     bool CriticalRepairCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>Critical Linux vulnerability fix count</p>
-                     * @return CriticalRepairLinuxVulCount <p>Critical Linux vulnerability fix count</p>
+                     * 获取<p>Number of critically fixed Linux vulnerabilities</p>
+                     * @return CriticalRepairLinuxVulCount <p>Number of critically fixed Linux vulnerabilities</p>
                      * 
                      */
                     uint64_t GetCriticalRepairLinuxVulCount() const;
 
                     /**
-                     * 设置<p>Critical Linux vulnerability fix count</p>
-                     * @param _criticalRepairLinuxVulCount <p>Critical Linux vulnerability fix count</p>
+                     * 设置<p>Number of critically fixed Linux vulnerabilities</p>
+                     * @param _criticalRepairLinuxVulCount <p>Number of critically fixed Linux vulnerabilities</p>
                      * 
                      */
                     void SetCriticalRepairLinuxVulCount(const uint64_t& _criticalRepairLinuxVulCount);
@@ -341,15 +341,15 @@ namespace TencentCloud
                     bool CriticalRepairLinuxVulCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>Severe application vulnerability fix count</p>
-                     * @return CriticalRepairAppVulCount <p>Severe application vulnerability fix count</p>
+                     * 获取<p>Number of severely fixed application vulnerabilities</p>
+                     * @return CriticalRepairAppVulCount <p>Number of severely fixed application vulnerabilities</p>
                      * 
                      */
                     uint64_t GetCriticalRepairAppVulCount() const;
 
                     /**
-                     * 设置<p>Severe application vulnerability fix count</p>
-                     * @param _criticalRepairAppVulCount <p>Severe application vulnerability fix count</p>
+                     * 设置<p>Number of severely fixed application vulnerabilities</p>
+                     * @param _criticalRepairAppVulCount <p>Number of severely fixed application vulnerabilities</p>
                      * 
                      */
                     void SetCriticalRepairAppVulCount(const uint64_t& _criticalRepairAppVulCount);
@@ -362,15 +362,15 @@ namespace TencentCloud
                     bool CriticalRepairAppVulCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>Critical fix for Web-CMS vulnerabilities</p>
-                     * @return CriticalRepairWebCMSVulCount <p>Critical fix for Web-CMS vulnerabilities</p>
+                     * 获取<p>Number of critical Web-CMS vulnerabilities fixed</p>
+                     * @return CriticalRepairWebCMSVulCount <p>Number of critical Web-CMS vulnerabilities fixed</p>
                      * 
                      */
                     uint64_t GetCriticalRepairWebCMSVulCount() const;
 
                     /**
-                     * 设置<p>Critical fix for Web-CMS vulnerabilities</p>
-                     * @param _criticalRepairWebCMSVulCount <p>Critical fix for Web-CMS vulnerabilities</p>
+                     * 设置<p>Number of critical Web-CMS vulnerabilities fixed</p>
+                     * @param _criticalRepairWebCMSVulCount <p>Number of critical Web-CMS vulnerabilities fixed</p>
                      * 
                      */
                     void SetCriticalRepairWebCMSVulCount(const uint64_t& _criticalRepairWebCMSVulCount);
@@ -383,15 +383,15 @@ namespace TencentCloud
                     bool CriticalRepairWebCMSVulCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>Critical fix emergency vulnerability count</p>
-                     * @return CriticalRepairEmergencyCount <p>Critical fix emergency vulnerability count</p>
+                     * 获取<p>Number of critical fixes for emergency vulnerabilities</p>
+                     * @return CriticalRepairEmergencyCount <p>Number of critical fixes for emergency vulnerabilities</p>
                      * 
                      */
                     uint64_t GetCriticalRepairEmergencyCount() const;
 
                     /**
-                     * 设置<p>Critical fix emergency vulnerability count</p>
-                     * @param _criticalRepairEmergencyCount <p>Critical fix emergency vulnerability count</p>
+                     * 设置<p>Number of critical fixes for emergency vulnerabilities</p>
+                     * @param _criticalRepairEmergencyCount <p>Number of critical fixes for emergency vulnerabilities</p>
                      * 
                      */
                     void SetCriticalRepairEmergencyCount(const uint64_t& _criticalRepairEmergencyCount);
@@ -406,7 +406,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Number of vulnerabilities that require immediate fix (number of vulnerabilities with VPR rating of URGENT)</p>
+                     * <p>Number of vulnerabilities to fix immediately (number of vulnerabilities with a VPR rating of URGENT)</p>
                      */
                     uint64_t m_urgentRepairCount;
                     bool m_urgentRepairCountHasBeenSet;
@@ -418,19 +418,19 @@ namespace TencentCloud
                     bool m_defendHostCountHasBeenSet;
 
                     /**
-                     * <p>Total hosts</p>
+                     * <p>Total number of hosts</p>
                      */
                     uint64_t m_totalHostCount;
                     bool m_totalHostCountHasBeenSet;
 
                     /**
-                     * <p>Total number of times vulnerabilities have been fixed</p>
+                     * <p>Total number of fixed vulnerabilities</p>
                      */
                     uint64_t m_fixedVulCount;
                     bool m_fixedVulCountHasBeenSet;
 
                     /**
-                     * <p>Linux software vulnerability count</p>
+                     * <p>Number of Linux software vulnerabilities</p>
                      */
                     uint64_t m_linuxVulCount;
                     bool m_linuxVulCountHasBeenSet;
@@ -460,19 +460,19 @@ namespace TencentCloud
                     bool m_emergencyCountHasBeenSet;
 
                     /**
-                     * <p>Total number of vulnerability knowledge base</p>
+                     * <p>Total vulnerabilities in the vulnerability knowledge base</p>
                      */
                     uint64_t m_vulItemCount;
                     bool m_vulItemCountHasBeenSet;
 
                     /**
-                     * <p>Latest scan time.</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
+                     * <p>Latest scan time</p><p>Parameter format: YYYY-MM-DDTHH:mm:ssZ</p>
                      */
                     std::string m_latestScanTime;
                     bool m_latestScanTimeHasBeenSet;
 
                     /**
-                     * <p>Whether period scanning is enabled</p><p>Enumeration value:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
+                     * <p>Whether period scanning is enabled</p><p>Enumeration values:</p><ul><li>1: Enabled</li><li>0: Not enabled</li></ul>
                      */
                     uint64_t m_enableTimingScan;
                     bool m_enableTimingScanHasBeenSet;
@@ -484,25 +484,25 @@ namespace TencentCloud
                     bool m_criticalRepairCountHasBeenSet;
 
                     /**
-                     * <p>Critical Linux vulnerability fix count</p>
+                     * <p>Number of critically fixed Linux vulnerabilities</p>
                      */
                     uint64_t m_criticalRepairLinuxVulCount;
                     bool m_criticalRepairLinuxVulCountHasBeenSet;
 
                     /**
-                     * <p>Severe application vulnerability fix count</p>
+                     * <p>Number of severely fixed application vulnerabilities</p>
                      */
                     uint64_t m_criticalRepairAppVulCount;
                     bool m_criticalRepairAppVulCountHasBeenSet;
 
                     /**
-                     * <p>Critical fix for Web-CMS vulnerabilities</p>
+                     * <p>Number of critical Web-CMS vulnerabilities fixed</p>
                      */
                     uint64_t m_criticalRepairWebCMSVulCount;
                     bool m_criticalRepairWebCMSVulCountHasBeenSet;
 
                     /**
-                     * <p>Critical fix emergency vulnerability count</p>
+                     * <p>Number of critical fixes for emergency vulnerabilities</p>
                      */
                     uint64_t m_criticalRepairEmergencyCount;
                     bool m_criticalRepairEmergencyCountHasBeenSet;

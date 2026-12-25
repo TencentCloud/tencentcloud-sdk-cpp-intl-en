@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Filter condition array. Multi-condition with each other is AND relationship<br>SUPPORTED Filter.Name:<br>Keyword: Fuzzy search by Keyword (fuzzy matching for vulnerability Name/CVE/VulID)<br>Category: Vulnerability Category (LINUX/WINDOWS/WEB_CMS/APPLICATION/EMERGENCY)<br>Level: Threat Level<br>VPRLevel: VPR rating<br>Label: Risk tag<br>CheckMethod: Detection mode (VERSION_COMPARE/POC/VERSION_COMPARE_POC)<br>DefendStatus: Vulnerability defense status (ENABLED/NOT_SUPPORTED/NOT_ENABLED)<br>SupportFix: Whether one-click repair is SUPPORTED (true/false)<br>EMERGENCY: EMERGENCY vulnerability query (0/1)<br>Top5HotVul: Top 5 hotspot vulnerabilities (0/1)</p>
-                     * @return Filters <p>Filter condition array. Multi-condition with each other is AND relationship<br>SUPPORTED Filter.Name:<br>Keyword: Fuzzy search by Keyword (fuzzy matching for vulnerability Name/CVE/VulID)<br>Category: Vulnerability Category (LINUX/WINDOWS/WEB_CMS/APPLICATION/EMERGENCY)<br>Level: Threat Level<br>VPRLevel: VPR rating<br>Label: Risk tag<br>CheckMethod: Detection mode (VERSION_COMPARE/POC/VERSION_COMPARE_POC)<br>DefendStatus: Vulnerability defense status (ENABLED/NOT_SUPPORTED/NOT_ENABLED)<br>SupportFix: Whether one-click repair is SUPPORTED (true/false)<br>EMERGENCY: EMERGENCY vulnerability query (0/1)<br>Top5HotVul: Top 5 hotspot vulnerabilities (0/1)</p>
+                     * 获取<p>Filter criteria array. Multiple criteria are in an AND relationship with each other<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching on vulnerability name/CVE/VulID)<br>Category: vulnerability category (LINUX/WINDOWS/WEB_CMS/APPLICATION/EMERGENCY)<br>Level: threat level<br>VPRLevel: VPR rating<br>Label: risk tag<br>CheckMethod: detection mode (VERSION_COMPARE/POC/VERSION_COMPARE_POC)<br>DefendStatus: vulnerability defense status (ENABLED/NOT_SUPPORTED/NOT_ENABLED)<br>SupportFix: whether one-click repair is supported (true/false)<br>Emergency: query emergency vulnerabilities (0/1)<br>Top5HotVul: top 5 hotspot vulnerabilities (0/1)</p>
+                     * @return Filters <p>Filter criteria array. Multiple criteria are in an AND relationship with each other<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching on vulnerability name/CVE/VulID)<br>Category: vulnerability category (LINUX/WINDOWS/WEB_CMS/APPLICATION/EMERGENCY)<br>Level: threat level<br>VPRLevel: VPR rating<br>Label: risk tag<br>CheckMethod: detection mode (VERSION_COMPARE/POC/VERSION_COMPARE_POC)<br>DefendStatus: vulnerability defense status (ENABLED/NOT_SUPPORTED/NOT_ENABLED)<br>SupportFix: whether one-click repair is supported (true/false)<br>Emergency: query emergency vulnerabilities (0/1)<br>Top5HotVul: top 5 hotspot vulnerabilities (0/1)</p>
                      * 
                      */
                     std::vector<Filters> GetFilters() const;
 
                     /**
-                     * 设置<p>Filter condition array. Multi-condition with each other is AND relationship<br>SUPPORTED Filter.Name:<br>Keyword: Fuzzy search by Keyword (fuzzy matching for vulnerability Name/CVE/VulID)<br>Category: Vulnerability Category (LINUX/WINDOWS/WEB_CMS/APPLICATION/EMERGENCY)<br>Level: Threat Level<br>VPRLevel: VPR rating<br>Label: Risk tag<br>CheckMethod: Detection mode (VERSION_COMPARE/POC/VERSION_COMPARE_POC)<br>DefendStatus: Vulnerability defense status (ENABLED/NOT_SUPPORTED/NOT_ENABLED)<br>SupportFix: Whether one-click repair is SUPPORTED (true/false)<br>EMERGENCY: EMERGENCY vulnerability query (0/1)<br>Top5HotVul: Top 5 hotspot vulnerabilities (0/1)</p>
-                     * @param _filters <p>Filter condition array. Multi-condition with each other is AND relationship<br>SUPPORTED Filter.Name:<br>Keyword: Fuzzy search by Keyword (fuzzy matching for vulnerability Name/CVE/VulID)<br>Category: Vulnerability Category (LINUX/WINDOWS/WEB_CMS/APPLICATION/EMERGENCY)<br>Level: Threat Level<br>VPRLevel: VPR rating<br>Label: Risk tag<br>CheckMethod: Detection mode (VERSION_COMPARE/POC/VERSION_COMPARE_POC)<br>DefendStatus: Vulnerability defense status (ENABLED/NOT_SUPPORTED/NOT_ENABLED)<br>SupportFix: Whether one-click repair is SUPPORTED (true/false)<br>EMERGENCY: EMERGENCY vulnerability query (0/1)<br>Top5HotVul: Top 5 hotspot vulnerabilities (0/1)</p>
+                     * 设置<p>Filter criteria array. Multiple criteria are in an AND relationship with each other<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching on vulnerability name/CVE/VulID)<br>Category: vulnerability category (LINUX/WINDOWS/WEB_CMS/APPLICATION/EMERGENCY)<br>Level: threat level<br>VPRLevel: VPR rating<br>Label: risk tag<br>CheckMethod: detection mode (VERSION_COMPARE/POC/VERSION_COMPARE_POC)<br>DefendStatus: vulnerability defense status (ENABLED/NOT_SUPPORTED/NOT_ENABLED)<br>SupportFix: whether one-click repair is supported (true/false)<br>Emergency: query emergency vulnerabilities (0/1)<br>Top5HotVul: top 5 hotspot vulnerabilities (0/1)</p>
+                     * @param _filters <p>Filter criteria array. Multiple criteria are in an AND relationship with each other<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching on vulnerability name/CVE/VulID)<br>Category: vulnerability category (LINUX/WINDOWS/WEB_CMS/APPLICATION/EMERGENCY)<br>Level: threat level<br>VPRLevel: VPR rating<br>Label: risk tag<br>CheckMethod: detection mode (VERSION_COMPARE/POC/VERSION_COMPARE_POC)<br>DefendStatus: vulnerability defense status (ENABLED/NOT_SUPPORTED/NOT_ENABLED)<br>SupportFix: whether one-click repair is supported (true/false)<br>Emergency: query emergency vulnerabilities (0/1)<br>Top5HotVul: top 5 hotspot vulnerabilities (0/1)</p>
                      * 
                      */
                     void SetFilters(const std::vector<Filters>& _filters);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
-                     * @return Limit <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
+                     * 获取<p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
+                     * @return Limit <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
                      * 
                      */
                     uint64_t GetLimit() const;
 
                     /**
-                     * 设置<p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
-                     * @param _limit <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
+                     * 设置<p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
+                     * @param _limit <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
                      * 
                      */
                     void SetLimit(const uint64_t& _limit);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取<p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
-                     * @return Offset <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
+                     * 获取<p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
+                     * @return Offset <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
                      * 
                      */
                     uint64_t GetOffset() const;
 
                     /**
-                     * 设置<p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
-                     * @param _offset <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
+                     * 设置<p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
+                     * @param _offset <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
                      * 
                      */
                     void SetOffset(const uint64_t& _offset);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取<p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
-                     * @return Order <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
+                     * 获取<p>Sorting order<br>Enumeration values:<br>ASC: in ascending order<br>DESC: in descending order<br>Default value: DESC</p>
+                     * @return Order <p>Sorting order<br>Enumeration values:<br>ASC: in ascending order<br>DESC: in descending order<br>Default value: DESC</p>
                      * 
                      */
                     std::string GetOrder() const;
 
                     /**
-                     * 设置<p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
-                     * @param _order <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
+                     * 设置<p>Sorting order<br>Enumeration values:<br>ASC: in ascending order<br>DESC: in descending order<br>Default value: DESC</p>
+                     * @param _order <p>Sorting order<br>Enumeration values:<br>ASC: in ascending order<br>DESC: in descending order<br>Default value: DESC</p>
                      * 
                      */
                     void SetOrder(const std::string& _order);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool OrderHasBeenSet() const;
 
                     /**
-                     * 获取<p>Sorting field<br>Enumeration value:<br>PublishTime: vulnerability disclosure time<br>Default value: PublishTime</p>
-                     * @return By <p>Sorting field<br>Enumeration value:<br>PublishTime: vulnerability disclosure time<br>Default value: PublishTime</p>
+                     * 获取<p>Sorting field<br>Enumeration values:<br>PublishTime: vulnerability disclosure time<br>Default value: PublishTime</p>
+                     * @return By <p>Sorting field<br>Enumeration values:<br>PublishTime: vulnerability disclosure time<br>Default value: PublishTime</p>
                      * 
                      */
                     std::string GetBy() const;
 
                     /**
-                     * 设置<p>Sorting field<br>Enumeration value:<br>PublishTime: vulnerability disclosure time<br>Default value: PublishTime</p>
-                     * @param _by <p>Sorting field<br>Enumeration value:<br>PublishTime: vulnerability disclosure time<br>Default value: PublishTime</p>
+                     * 设置<p>Sorting field<br>Enumeration values:<br>PublishTime: vulnerability disclosure time<br>Default value: PublishTime</p>
+                     * @param _by <p>Sorting field<br>Enumeration values:<br>PublishTime: vulnerability disclosure time<br>Default value: PublishTime</p>
                      * 
                      */
                     void SetBy(const std::string& _by);
@@ -151,31 +151,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Filter condition array. Multi-condition with each other is AND relationship<br>SUPPORTED Filter.Name:<br>Keyword: Fuzzy search by Keyword (fuzzy matching for vulnerability Name/CVE/VulID)<br>Category: Vulnerability Category (LINUX/WINDOWS/WEB_CMS/APPLICATION/EMERGENCY)<br>Level: Threat Level<br>VPRLevel: VPR rating<br>Label: Risk tag<br>CheckMethod: Detection mode (VERSION_COMPARE/POC/VERSION_COMPARE_POC)<br>DefendStatus: Vulnerability defense status (ENABLED/NOT_SUPPORTED/NOT_ENABLED)<br>SupportFix: Whether one-click repair is SUPPORTED (true/false)<br>EMERGENCY: EMERGENCY vulnerability query (0/1)<br>Top5HotVul: Top 5 hotspot vulnerabilities (0/1)</p>
+                     * <p>Filter criteria array. Multiple criteria are in an AND relationship with each other<br>Supported Filter.Name:<br>Keyword: keyword fuzzy search (fuzzy matching on vulnerability name/CVE/VulID)<br>Category: vulnerability category (LINUX/WINDOWS/WEB_CMS/APPLICATION/EMERGENCY)<br>Level: threat level<br>VPRLevel: VPR rating<br>Label: risk tag<br>CheckMethod: detection mode (VERSION_COMPARE/POC/VERSION_COMPARE_POC)<br>DefendStatus: vulnerability defense status (ENABLED/NOT_SUPPORTED/NOT_ENABLED)<br>SupportFix: whether one-click repair is supported (true/false)<br>Emergency: query emergency vulnerabilities (0/1)<br>Top5HotVul: top 5 hotspot vulnerabilities (0/1)</p>
                      */
                     std::vector<Filters> m_filters;
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * <p>Number of results per page<br>Value ranges from 1 to 100<br>Default value: 10</p>
+                     * <p>Number of results per page<br>Value range: [1, 100]<br>Default value: 10</p>
                      */
                     uint64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * <p>Paging offset<br>Value ranges from 0 to +∞<br>Default value: 0</p>
+                     * <p>Paging offset<br>Value range: [0, +∞)<br>Default value: 0</p>
                      */
                     uint64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * <p>Sorting order<br>Enumeration value:<br>ASC: Ascending<br>DESC: Descending order<br>Default value: DESC</p>
+                     * <p>Sorting order<br>Enumeration values:<br>ASC: in ascending order<br>DESC: in descending order<br>Default value: DESC</p>
                      */
                     std::string m_order;
                     bool m_orderHasBeenSet;
 
                     /**
-                     * <p>Sorting field<br>Enumeration value:<br>PublishTime: vulnerability disclosure time<br>Default value: PublishTime</p>
+                     * <p>Sorting field<br>Enumeration values:<br>PublishTime: vulnerability disclosure time<br>Default value: PublishTime</p>
                      */
                     std::string m_by;
                     bool m_byHasBeenSet;

@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Advanced mirror conditional matching (one and only one of the three match strings is non-empty)
+                * Advanced image condition match (only one of the five match strings can be non-empty).
                 */
                 class ConditionMatch : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Image ID match string (select one of the three, one and only one can be non-empty)</p>
-                     * @return ImageIDMatchString <p>Image ID match string (select one of the three, one and only one can be non-empty)</p>
+                     * 获取<p>Image ID match string (choose one of three, and only one can be non-empty).</p>
+                     * @return ImageIDMatchString <p>Image ID match string (choose one of three, and only one can be non-empty).</p>
                      * 
                      */
                     std::string GetImageIDMatchString() const;
 
                     /**
-                     * 设置<p>Image ID match string (select one of the three, one and only one can be non-empty)</p>
-                     * @param _imageIDMatchString <p>Image ID match string (select one of the three, one and only one can be non-empty)</p>
+                     * 设置<p>Image ID match string (choose one of three, and only one can be non-empty).</p>
+                     * @param _imageIDMatchString <p>Image ID match string (choose one of three, and only one can be non-empty).</p>
                      * 
                      */
                     void SetImageIDMatchString(const std::string& _imageIDMatchString);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool ImageIDMatchStringHasBeenSet() const;
 
                     /**
-                     * 获取<p>Image name match string (choose one of three, one and only one is non-empty)</p>
-                     * @return ImageNameMatchString <p>Image name match string (choose one of three, one and only one is non-empty)</p>
+                     * 获取<p>Image name match string (choose one of three, and only one can be non-empty).</p>
+                     * @return ImageNameMatchString <p>Image name match string (choose one of three, and only one can be non-empty).</p>
                      * 
                      */
                     std::string GetImageNameMatchString() const;
 
                     /**
-                     * 设置<p>Image name match string (choose one of three, one and only one is non-empty)</p>
-                     * @param _imageNameMatchString <p>Image name match string (choose one of three, one and only one is non-empty)</p>
+                     * 设置<p>Image name match string (choose one of three, and only one can be non-empty).</p>
+                     * @param _imageNameMatchString <p>Image name match string (choose one of three, and only one can be non-empty).</p>
                      * 
                      */
                     void SetImageNameMatchString(const std::string& _imageNameMatchString);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ImageNameMatchStringHasBeenSet() const;
 
                     /**
-                     * 获取<p>Image address match string (Select one of the three. One and only one is non-empty)</p>
-                     * @return ImageAddressMatchString <p>Image address match string (Select one of the three. One and only one is non-empty)</p>
+                     * 获取<p>Image address match string (choose one of three, and only one can be non-empty).</p>
+                     * @return ImageAddressMatchString <p>Image address match string (choose one of three, and only one can be non-empty).</p>
                      * 
                      */
                     std::string GetImageAddressMatchString() const;
 
                     /**
-                     * 设置<p>Image address match string (Select one of the three. One and only one is non-empty)</p>
-                     * @param _imageAddressMatchString <p>Image address match string (Select one of the three. One and only one is non-empty)</p>
+                     * 设置<p>Image address match string (choose one of three, and only one can be non-empty).</p>
+                     * @param _imageAddressMatchString <p>Image address match string (choose one of three, and only one can be non-empty).</p>
                      * 
                      */
                     void SetImageAddressMatchString(const std::string& _imageAddressMatchString);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool ImageAddressMatchStringHasBeenSet() const;
 
                     /**
-                     * 获取<p>Match condition. Value: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starting with/NOT_STARTS_WITH-not starting with/ENDS_WITH-ending with/NOT_ENDS_WITH-not ending with/CONTAINS-containing/NOT_CONTAINS-excluding</p>
-                     * @return MatchType <p>Match condition. Value: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starting with/NOT_STARTS_WITH-not starting with/ENDS_WITH-ending with/NOT_ENDS_WITH-not ending with/CONTAINS-containing/NOT_CONTAINS-excluding</p>
+                     * 获取<p>Match condition. Valid values: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starts with/NOT_STARTS_WITH-does not start with/ENDS_WITH-ends with/NOT_ENDS_WITH-does not end with/CONTAINS-contains/NOT_CONTAINS-does not contain</p>
+                     * @return MatchType <p>Match condition. Valid values: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starts with/NOT_STARTS_WITH-does not start with/ENDS_WITH-ends with/NOT_ENDS_WITH-does not end with/CONTAINS-contains/NOT_CONTAINS-does not contain</p>
                      * 
                      */
                     std::string GetMatchType() const;
 
                     /**
-                     * 设置<p>Match condition. Value: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starting with/NOT_STARTS_WITH-not starting with/ENDS_WITH-ending with/NOT_ENDS_WITH-not ending with/CONTAINS-containing/NOT_CONTAINS-excluding</p>
-                     * @param _matchType <p>Match condition. Value: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starting with/NOT_STARTS_WITH-not starting with/ENDS_WITH-ending with/NOT_ENDS_WITH-not ending with/CONTAINS-containing/NOT_CONTAINS-excluding</p>
+                     * 设置<p>Match condition. Valid values: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starts with/NOT_STARTS_WITH-does not start with/ENDS_WITH-ends with/NOT_ENDS_WITH-does not end with/CONTAINS-contains/NOT_CONTAINS-does not contain</p>
+                     * @param _matchType <p>Match condition. Valid values: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starts with/NOT_STARTS_WITH-does not start with/ENDS_WITH-ends with/NOT_ENDS_WITH-does not end with/CONTAINS-contains/NOT_CONTAINS-does not contain</p>
                      * 
                      */
                     void SetMatchType(const std::string& _matchType);
@@ -130,31 +130,85 @@ namespace TencentCloud
                      */
                     bool MatchTypeHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Node ID match string.</p>
+                     * @return NodeIDMatchString <p>Node ID match string.</p>
+                     * 
+                     */
+                    std::string GetNodeIDMatchString() const;
+
+                    /**
+                     * 设置<p>Node ID match string.</p>
+                     * @param _nodeIDMatchString <p>Node ID match string.</p>
+                     * 
+                     */
+                    void SetNodeIDMatchString(const std::string& _nodeIDMatchString);
+
+                    /**
+                     * 判断参数 NodeIDMatchString 是否已赋值
+                     * @return NodeIDMatchString 是否已赋值
+                     * 
+                     */
+                    bool NodeIDMatchStringHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Node name match string.</p>
+                     * @return NodeNameMatchString <p>Node name match string.</p>
+                     * 
+                     */
+                    std::string GetNodeNameMatchString() const;
+
+                    /**
+                     * 设置<p>Node name match string.</p>
+                     * @param _nodeNameMatchString <p>Node name match string.</p>
+                     * 
+                     */
+                    void SetNodeNameMatchString(const std::string& _nodeNameMatchString);
+
+                    /**
+                     * 判断参数 NodeNameMatchString 是否已赋值
+                     * @return NodeNameMatchString 是否已赋值
+                     * 
+                     */
+                    bool NodeNameMatchStringHasBeenSet() const;
+
                 private:
 
                     /**
-                     * <p>Image ID match string (select one of the three, one and only one can be non-empty)</p>
+                     * <p>Image ID match string (choose one of three, and only one can be non-empty).</p>
                      */
                     std::string m_imageIDMatchString;
                     bool m_imageIDMatchStringHasBeenSet;
 
                     /**
-                     * <p>Image name match string (choose one of three, one and only one is non-empty)</p>
+                     * <p>Image name match string (choose one of three, and only one can be non-empty).</p>
                      */
                     std::string m_imageNameMatchString;
                     bool m_imageNameMatchStringHasBeenSet;
 
                     /**
-                     * <p>Image address match string (Select one of the three. One and only one is non-empty)</p>
+                     * <p>Image address match string (choose one of three, and only one can be non-empty).</p>
                      */
                     std::string m_imageAddressMatchString;
                     bool m_imageAddressMatchStringHasBeenSet;
 
                     /**
-                     * <p>Match condition. Value: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starting with/NOT_STARTS_WITH-not starting with/ENDS_WITH-ending with/NOT_ENDS_WITH-not ending with/CONTAINS-containing/NOT_CONTAINS-excluding</p>
+                     * <p>Match condition. Valid values: EQUALS-equal to/NOT_EQUALS-not equal to/STARTS_WITH-starts with/NOT_STARTS_WITH-does not start with/ENDS_WITH-ends with/NOT_ENDS_WITH-does not end with/CONTAINS-contains/NOT_CONTAINS-does not contain</p>
                      */
                     std::string m_matchType;
                     bool m_matchTypeHasBeenSet;
+
+                    /**
+                     * <p>Node ID match string.</p>
+                     */
+                    std::string m_nodeIDMatchString;
+                    bool m_nodeIDMatchStringHasBeenSet;
+
+                    /**
+                     * <p>Node name match string.</p>
+                     */
+                    std::string m_nodeNameMatchString;
+                    bool m_nodeNameMatchStringHasBeenSet;
 
                 };
             }

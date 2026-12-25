@@ -32,7 +32,9 @@ AiScheduleInfo::AiScheduleInfo() :
     m_endTimeHasBeenSet(false),
     m_createTimeHasBeenSet(false),
     m_updateTimeHasBeenSet(false),
-    m_identityHasBeenSet(false)
+    m_identityHasBeenSet(false),
+    m_scheduleTypeHasBeenSet(false),
+    m_configIdHasBeenSet(false)
 {
 }
 
@@ -178,6 +180,26 @@ CoreInternalOutcome AiScheduleInfo::Deserialize(const rapidjson::Value &value)
         m_identityHasBeenSet = true;
     }
 
+    if (value.HasMember("ScheduleType") && !value["ScheduleType"].IsNull())
+    {
+        if (!value["ScheduleType"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AiScheduleInfo.ScheduleType` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_scheduleType = string(value["ScheduleType"].GetString());
+        m_scheduleTypeHasBeenSet = true;
+    }
+
+    if (value.HasMember("ConfigId") && !value["ConfigId"].IsNull())
+    {
+        if (!value["ConfigId"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `AiScheduleInfo.ConfigId` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_configId = string(value["ConfigId"].GetString());
+        m_configIdHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -287,6 +309,22 @@ void AiScheduleInfo::ToJsonObject(rapidjson::Value &value, rapidjson::Document::
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(rapidjson::kObjectType).Move(), allocator);
         m_identity.ToJsonObject(value[key.c_str()], allocator);
+    }
+
+    if (m_scheduleTypeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ScheduleType";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_scheduleType.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_configIdHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ConfigId";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_configId.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -482,5 +520,37 @@ void AiScheduleInfo::SetIdentity(const AIScheduleUserIdentity& _identity)
 bool AiScheduleInfo::IdentityHasBeenSet() const
 {
     return m_identityHasBeenSet;
+}
+
+string AiScheduleInfo::GetScheduleType() const
+{
+    return m_scheduleType;
+}
+
+void AiScheduleInfo::SetScheduleType(const string& _scheduleType)
+{
+    m_scheduleType = _scheduleType;
+    m_scheduleTypeHasBeenSet = true;
+}
+
+bool AiScheduleInfo::ScheduleTypeHasBeenSet() const
+{
+    return m_scheduleTypeHasBeenSet;
+}
+
+string AiScheduleInfo::GetConfigId() const
+{
+    return m_configId;
+}
+
+void AiScheduleInfo::SetConfigId(const string& _configId)
+{
+    m_configId = _configId;
+    m_configIdHasBeenSet = true;
+}
+
+bool AiScheduleInfo::ConfigIdHasBeenSet() const
+{
+    return m_configIdHasBeenSet;
 }
 

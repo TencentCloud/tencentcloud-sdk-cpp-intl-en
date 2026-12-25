@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Current process</p>
-                     * @return Process <p>Current process</p>
+                     * 获取<p>Current process.</p>
+                     * @return Process <p>Current process.</p>
                      * 
                      */
                     RuleContentProcessInfo GetProcess() const;
 
                     /**
-                     * 设置<p>Current process</p>
-                     * @param _process <p>Current process</p>
+                     * 设置<p>Current process.</p>
+                     * @param _process <p>Current process.</p>
                      * 
                      */
                     void SetProcess(const RuleContentProcessInfo& _process);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool ProcessHasBeenSet() const;
 
                     /**
-                     * 获取<p>Destination IP (required): enable individually IP/IP range/CIDR. Both IPv4 and IPv6 are supported.</p>
-                     * @return DstIP <p>Destination IP (required): enable individually IP/IP range/CIDR. Both IPv4 and IPv6 are supported.</p>
+                     * 获取<p>Destination IP (required): Supports a single IP/IP range/CIDR. Supports IPv4 and IPv6.</p>
+                     * @return DstIP <p>Destination IP (required): Supports a single IP/IP range/CIDR. Supports IPv4 and IPv6.</p>
                      * 
                      */
                     std::string GetDstIP() const;
 
                     /**
-                     * 设置<p>Destination IP (required): enable individually IP/IP range/CIDR. Both IPv4 and IPv6 are supported.</p>
-                     * @param _dstIP <p>Destination IP (required): enable individually IP/IP range/CIDR. Both IPv4 and IPv6 are supported.</p>
+                     * 设置<p>Destination IP (required): Supports a single IP/IP range/CIDR. Supports IPv4 and IPv6.</p>
+                     * @param _dstIP <p>Destination IP (required): Supports a single IP/IP range/CIDR. Supports IPv4 and IPv6.</p>
                      * 
                      */
                     void SetDstIP(const std::string& _dstIP);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool DstIPHasBeenSet() const;
 
                     /**
-                     * 获取<p>Parent process</p>
-                     * @return ParentProcess <p>Parent process</p>
+                     * 获取<p>Parent process.</p>
+                     * @return ParentProcess <p>Parent process.</p>
                      * 
                      */
                     RuleContentProcessInfo GetParentProcess() const;
 
                     /**
-                     * 设置<p>Parent process</p>
-                     * @param _parentProcess <p>Parent process</p>
+                     * 设置<p>Parent process.</p>
+                     * @param _parentProcess <p>Parent process.</p>
                      * 
                      */
                     void SetParentProcess(const RuleContentProcessInfo& _parentProcess);
@@ -111,15 +111,15 @@ namespace TencentCloud
                     bool ParentProcessHasBeenSet() const;
 
                     /**
-                     * 获取<p>Destination port list (optional): supports 1-65535, being empty indicates no port limit</p>
-                     * @return DstPorts <p>Destination port list (optional): supports 1-65535, being empty indicates no port limit</p>
+                     * 获取<p>Destination port list (optional): Supports ports 1-65535. If empty, all ports are allowed.</p>
+                     * @return DstPorts <p>Destination port list (optional): Supports ports 1-65535. If empty, all ports are allowed.</p>
                      * 
                      */
                     std::vector<uint64_t> GetDstPorts() const;
 
                     /**
-                     * 设置<p>Destination port list (optional): supports 1-65535, being empty indicates no port limit</p>
-                     * @param _dstPorts <p>Destination port list (optional): supports 1-65535, being empty indicates no port limit</p>
+                     * 设置<p>Destination port list (optional): Supports ports 1-65535. If empty, all ports are allowed.</p>
+                     * @param _dstPorts <p>Destination port list (optional): Supports ports 1-65535. If empty, all ports are allowed.</p>
                      * 
                      */
                     void SetDstPorts(const std::vector<uint64_t>& _dstPorts);
@@ -134,25 +134,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Current process</p>
+                     * <p>Current process.</p>
                      */
                     RuleContentProcessInfo m_process;
                     bool m_processHasBeenSet;
 
                     /**
-                     * <p>Destination IP (required): enable individually IP/IP range/CIDR. Both IPv4 and IPv6 are supported.</p>
+                     * <p>Destination IP (required): Supports a single IP/IP range/CIDR. Supports IPv4 and IPv6.</p>
                      */
                     std::string m_dstIP;
                     bool m_dstIPHasBeenSet;
 
                     /**
-                     * <p>Parent process</p>
+                     * <p>Parent process.</p>
                      */
                     RuleContentProcessInfo m_parentProcess;
                     bool m_parentProcessHasBeenSet;
 
                     /**
-                     * <p>Destination port list (optional): supports 1-65535, being empty indicates no port limit</p>
+                     * <p>Destination port list (optional): Supports ports 1-65535. If empty, all ports are allowed.</p>
                      */
                     std::vector<uint64_t> m_dstPorts;
                     bool m_dstPortsHasBeenSet;

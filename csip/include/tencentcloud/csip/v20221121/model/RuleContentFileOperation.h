@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * 
+                * EDR file operation rules (ContentType=file_operation, added for high-risk command aggregation and noise reduction).
                 */
                 class RuleContentFileOperation : public AbstractModel
                 {
@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取
-                     * @return Process 
+                     * 获取<p>Command line information of the current process (optional; if not configured, this dimension is not used for matching).</p>
+                     * @return Process <p>Command line information of the current process (optional; if not configured, this dimension is not used for matching).</p>
                      * 
                      */
                     RuleContentProcessInfo GetProcess() const;
 
                     /**
-                     * 设置
-                     * @param _process 
+                     * 设置<p>Command line information of the current process (optional; if not configured, this dimension is not used for matching).</p>
+                     * @param _process <p>Command line information of the current process (optional; if not configured, this dimension is not used for matching).</p>
                      * 
                      */
                     void SetProcess(const RuleContentProcessInfo& _process);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool ProcessHasBeenSet() const;
 
                     /**
-                     * 获取
-                     * @return ParentProcess 
+                     * 获取<p>Command line information of the parent process (optional; if not configured, this dimension is not used for matching).</p>
+                     * @return ParentProcess <p>Command line information of the parent process (optional; if not configured, this dimension is not used for matching).</p>
                      * 
                      */
                     RuleContentProcessInfo GetParentProcess() const;
 
                     /**
-                     * 设置
-                     * @param _parentProcess 
+                     * 设置<p>Command line information of the parent process (optional; if not configured, this dimension is not used for matching).</p>
+                     * @param _parentProcess <p>Command line information of the parent process (optional; if not configured, this dimension is not used for matching).</p>
                      * 
                      */
                     void SetParentProcess(const RuleContentProcessInfo& _parentProcess);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool ParentProcessHasBeenSet() const;
 
                     /**
-                     * 获取
-                     * @return FilePath 
+                     * 获取<p>Target file path (regular expression).</p>
+                     * @return FilePath <p>Target file path (regular expression).</p>
                      * 
                      */
                     std::string GetFilePath() const;
 
                     /**
-                     * 设置
-                     * @param _filePath 
+                     * 设置<p>Target file path (regular expression).</p>
+                     * @param _filePath <p>Target file path (regular expression).</p>
                      * 
                      */
                     void SetFilePath(const std::string& _filePath);
@@ -111,15 +111,15 @@ namespace TencentCloud
                     bool FilePathHasBeenSet() const;
 
                     /**
-                     * 获取
-                     * @return FileActions 
+                     * 获取<p>Action list (multiple selections are in OR relationship): read, write, rename, delete, truncate.</p>
+                     * @return FileActions <p>Action list (multiple selections are in OR relationship): read, write, rename, delete, truncate.</p>
                      * 
                      */
                     std::vector<std::string> GetFileActions() const;
 
                     /**
-                     * 设置
-                     * @param _fileActions 
+                     * 设置<p>Action list (multiple selections are in OR relationship): read, write, rename, delete, truncate.</p>
+                     * @param _fileActions <p>Action list (multiple selections are in OR relationship): read, write, rename, delete, truncate.</p>
                      * 
                      */
                     void SetFileActions(const std::vector<std::string>& _fileActions);
@@ -134,25 +134,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * 
+                     * <p>Command line information of the current process (optional; if not configured, this dimension is not used for matching).</p>
                      */
                     RuleContentProcessInfo m_process;
                     bool m_processHasBeenSet;
 
                     /**
-                     * 
+                     * <p>Command line information of the parent process (optional; if not configured, this dimension is not used for matching).</p>
                      */
                     RuleContentProcessInfo m_parentProcess;
                     bool m_parentProcessHasBeenSet;
 
                     /**
-                     * 
+                     * <p>Target file path (regular expression).</p>
                      */
                     std::string m_filePath;
                     bool m_filePathHasBeenSet;
 
                     /**
-                     * 
+                     * <p>Action list (multiple selections are in OR relationship): read, write, rename, delete, truncate.</p>
                      */
                     std::vector<std::string> m_fileActions;
                     bool m_fileActionsHasBeenSet;

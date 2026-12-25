@@ -1,0 +1,111 @@
+/*
+ * Copyright (c) 2017-2025 Tencent. All Rights Reserved.
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *    http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+#include <tencentcloud/csip/v20221121/model/BruteAttackConfigRuleEDR.h>
+
+using TencentCloud::CoreInternalOutcome;
+using namespace TencentCloud::Csip::V20221121::Model;
+using namespace std;
+
+BruteAttackConfigRuleEDR::BruteAttackConfigRuleEDR() :
+    m_timeRangeHasBeenSet(false),
+    m_loginFailTimesHasBeenSet(false)
+{
+}
+
+CoreInternalOutcome BruteAttackConfigRuleEDR::Deserialize(const rapidjson::Value &value)
+{
+    string requestId = "";
+
+
+    if (value.HasMember("TimeRange") && !value["TimeRange"].IsNull())
+    {
+        if (!value["TimeRange"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `BruteAttackConfigRuleEDR.TimeRange` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_timeRange = value["TimeRange"].GetUint64();
+        m_timeRangeHasBeenSet = true;
+    }
+
+    if (value.HasMember("LoginFailTimes") && !value["LoginFailTimes"].IsNull())
+    {
+        if (!value["LoginFailTimes"].IsUint64())
+        {
+            return CoreInternalOutcome(Core::Error("response `BruteAttackConfigRuleEDR.LoginFailTimes` IsUint64=false incorrectly").SetRequestId(requestId));
+        }
+        m_loginFailTimes = value["LoginFailTimes"].GetUint64();
+        m_loginFailTimesHasBeenSet = true;
+    }
+
+
+    return CoreInternalOutcome(true);
+}
+
+void BruteAttackConfigRuleEDR::ToJsonObject(rapidjson::Value &value, rapidjson::Document::AllocatorType& allocator) const
+{
+
+    if (m_timeRangeHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "TimeRange";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_timeRange, allocator);
+    }
+
+    if (m_loginFailTimesHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "LoginFailTimes";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, m_loginFailTimes, allocator);
+    }
+
+}
+
+
+uint64_t BruteAttackConfigRuleEDR::GetTimeRange() const
+{
+    return m_timeRange;
+}
+
+void BruteAttackConfigRuleEDR::SetTimeRange(const uint64_t& _timeRange)
+{
+    m_timeRange = _timeRange;
+    m_timeRangeHasBeenSet = true;
+}
+
+bool BruteAttackConfigRuleEDR::TimeRangeHasBeenSet() const
+{
+    return m_timeRangeHasBeenSet;
+}
+
+uint64_t BruteAttackConfigRuleEDR::GetLoginFailTimes() const
+{
+    return m_loginFailTimes;
+}
+
+void BruteAttackConfigRuleEDR::SetLoginFailTimes(const uint64_t& _loginFailTimes)
+{
+    m_loginFailTimes = _loginFailTimes;
+    m_loginFailTimesHasBeenSet = true;
+}
+
+bool BruteAttackConfigRuleEDR::LoginFailTimesHasBeenSet() const
+{
+    return m_loginFailTimesHasBeenSet;
+}
+

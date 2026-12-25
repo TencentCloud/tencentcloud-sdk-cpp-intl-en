@@ -73,8 +73,8 @@ namespace TencentCloud
                     bool TotalHasBeenSet() const;
 
                     /**
-                     * 获取<p>Vulnerability count</p>
-                     * @return Vuls <p>Vulnerability count</p>
+                     * 获取<p>Number of vulnerabilities</p>
+                     * @return Vuls <p>Number of vulnerabilities</p>
                      * 
                      */
                     uint64_t GetVuls() const;
@@ -101,8 +101,8 @@ namespace TencentCloud
                     bool ScannedHasBeenSet() const;
 
                     /**
-                     * 获取<p>Risk quantity.</p>
-                     * @return Risk <p>Risk quantity.</p>
+                     * 获取<p>Number of risks</p>
+                     * @return Risk <p>Number of risks</p>
                      * 
                      */
                     uint64_t GetRisk() const;
@@ -115,8 +115,8 @@ namespace TencentCloud
                     bool RiskHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of failures.</p>
-                     * @return Failed <p>Number of failures.</p>
+                     * 获取<p>Number of failures</p>
+                     * @return Failed <p>Number of failures</p>
                      * 
                      */
                     uint64_t GetFailed() const;
@@ -157,8 +157,8 @@ namespace TencentCloud
                     bool TaskPdfHasBeenSet() const;
 
                     /**
-                     * 获取<p>Task excel report address</p>
-                     * @return TaskExcel <p>Task excel report address</p>
+                     * 获取<p>excel report address of the task</p>
+                     * @return TaskExcel <p>excel report address of the task</p>
                      * 
                      */
                     std::string GetTaskExcel() const;
@@ -241,7 +241,7 @@ namespace TencentCloud
                     bool m_totalHasBeenSet;
 
                     /**
-                     * <p>Vulnerability count</p>
+                     * <p>Number of vulnerabilities</p>
                      */
                     uint64_t m_vuls;
                     bool m_vulsHasBeenSet;
@@ -253,13 +253,13 @@ namespace TencentCloud
                     bool m_scannedHasBeenSet;
 
                     /**
-                     * <p>Risk quantity.</p>
+                     * <p>Number of risks</p>
                      */
                     uint64_t m_risk;
                     bool m_riskHasBeenSet;
 
                     /**
-                     * <p>Number of failures.</p>
+                     * <p>Number of failures</p>
                      */
                     uint64_t m_failed;
                     bool m_failedHasBeenSet;
@@ -277,7 +277,7 @@ namespace TencentCloud
                     bool m_taskPdfHasBeenSet;
 
                     /**
-                     * <p>Task excel report address</p>
+                     * <p>excel report address of the task</p>
                      */
                     std::string m_taskExcel;
                     bool m_taskExcelHasBeenSet;

@@ -505,6 +505,8 @@
 #include <tencentcloud/csip/v20221121/model/DescribeBaselineUserOtherConfResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeBaselineUserWeakPasswordConfRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeBaselineUserWeakPasswordConfResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeBruteAttackConfigEDRRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeBruteAttackConfigEDRResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeBruteAttackRulesRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeBruteAttackRulesResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeBucketInvokeIpListRequest.h>
@@ -521,6 +523,8 @@
 #include <tencentcloud/csip/v20221121/model/DescribeCLSLogIndexV3Response.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCLSLogListV3Request.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCLSLogListV3Response.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCLSRegionsRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeCLSRegionsResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCSCPayInfoRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCSCPayInfoResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeCSIPLicenseBindScheduleRequest.h>
@@ -1021,6 +1025,12 @@
 #include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisCategoryTreeResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisKafkaDeliveryRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisKafkaDeliveryResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisKafkaInstancesRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisKafkaInstancesResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisKafkaRoutersRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisKafkaRoutersResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisKafkaTopicsRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisKafkaTopicsResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisPayInfoRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisPayInfoResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisSplunkDeliveryRequest.h>
@@ -1135,6 +1145,8 @@
 #include <tencentcloud/csip/v20221121/model/DescribeRiskCenterPortViewPortRiskListResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeRiskCenterRiskTrendAnalysisRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeRiskCenterRiskTrendAnalysisResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeRiskCenterScanPlansRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeRiskCenterScanPlansResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeRiskCenterServerRiskListRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeRiskCenterServerRiskListResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeRiskCenterVULViewVULRiskListRequest.h>
@@ -1145,6 +1157,8 @@
 #include <tencentcloud/csip/v20221121/model/DescribeRiskDetailListResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeRiskItemListRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeRiskItemListResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeRiskLoginDetectConfigEDRRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeRiskLoginDetectConfigEDRResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeRiskRuleDetailRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeRiskRuleDetailResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeRiskRuleParamsRequest.h>
@@ -1369,6 +1383,8 @@
 #include <tencentcloud/csip/v20221121/model/ModifyBaselineUserWeakPasswordConfResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyBruteAttackBanStatusRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyBruteAttackBanStatusResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyBruteAttackConfigEDRRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyBruteAttackConfigEDRResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyBruteAttackRulesRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyBruteAttackRulesResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyCSIPLicenseBindsRequest.h>
@@ -1395,6 +1411,8 @@
 #include <tencentcloud/csip/v20221121/model/ModifyCosMarkInfoResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyCspmShardConfigRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyCspmShardConfigResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyDisableShareSecurityLakeRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyDisableShareSecurityLakeResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyDspmAccessRecordRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyDspmAccessRecordResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyDspmApplyingIdentifyComplianceGroupRequest.h>
@@ -1471,6 +1489,8 @@
 #include <tencentcloud/csip/v20221121/model/ModifyEdrExcludeNetworkSegmentsResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyEdrLogCollectPathRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyEdrLogCollectPathResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyEnableShareSecurityLakeRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyEnableShareSecurityLakeResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyExposureAutoTagRuleRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyExposureAutoTagRuleResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyExposureAutoTagRuleStatusRequest.h>
@@ -1497,6 +1517,8 @@
 #include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisCLSDeliveryConfigResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisCLSDeliveryDetailRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisCLSDeliveryDetailResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisDeliverySwitchRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisDeliverySwitchResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisKafkaDeliveryConfigRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisKafkaDeliveryConfigResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisKafkaDeliveryDetailRequest.h>
@@ -1557,6 +1579,8 @@
 #include <tencentcloud/csip/v20221121/model/ModifyRiskCenterRiskStatusResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyRiskCenterScanTaskRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyRiskCenterScanTaskResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyRiskLoginDetectConfigEDRRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyRiskLoginDetectConfigEDRResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyRiskRuleParamsRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyRiskRuleParamsResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyRiskScanCronConfigRequest.h>
@@ -2412,6 +2436,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeBaselineUserWeakPasswordConfResponse> DescribeBaselineUserWeakPasswordConfOutcome;
                 typedef std::future<DescribeBaselineUserWeakPasswordConfOutcome> DescribeBaselineUserWeakPasswordConfOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeBaselineUserWeakPasswordConfRequest&, DescribeBaselineUserWeakPasswordConfOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeBaselineUserWeakPasswordConfAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeBruteAttackConfigEDRResponse> DescribeBruteAttackConfigEDROutcome;
+                typedef std::future<DescribeBruteAttackConfigEDROutcome> DescribeBruteAttackConfigEDROutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeBruteAttackConfigEDRRequest&, DescribeBruteAttackConfigEDROutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeBruteAttackConfigEDRAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeBruteAttackRulesResponse> DescribeBruteAttackRulesOutcome;
                 typedef std::future<DescribeBruteAttackRulesOutcome> DescribeBruteAttackRulesOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeBruteAttackRulesRequest&, DescribeBruteAttackRulesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeBruteAttackRulesAsyncHandler;
@@ -2436,6 +2463,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeCLSLogListV3Response> DescribeCLSLogListV3Outcome;
                 typedef std::future<DescribeCLSLogListV3Outcome> DescribeCLSLogListV3OutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeCLSLogListV3Request&, DescribeCLSLogListV3Outcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCLSLogListV3AsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeCLSRegionsResponse> DescribeCLSRegionsOutcome;
+                typedef std::future<DescribeCLSRegionsOutcome> DescribeCLSRegionsOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeCLSRegionsRequest&, DescribeCLSRegionsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCLSRegionsAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeCSCPayInfoResponse> DescribeCSCPayInfoOutcome;
                 typedef std::future<DescribeCSCPayInfoOutcome> DescribeCSCPayInfoOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeCSCPayInfoRequest&, DescribeCSCPayInfoOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeCSCPayInfoAsyncHandler;
@@ -3186,6 +3216,15 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeLogAnalysisKafkaDeliveryResponse> DescribeLogAnalysisKafkaDeliveryOutcome;
                 typedef std::future<DescribeLogAnalysisKafkaDeliveryOutcome> DescribeLogAnalysisKafkaDeliveryOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisKafkaDeliveryRequest&, DescribeLogAnalysisKafkaDeliveryOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisKafkaDeliveryAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLogAnalysisKafkaInstancesResponse> DescribeLogAnalysisKafkaInstancesOutcome;
+                typedef std::future<DescribeLogAnalysisKafkaInstancesOutcome> DescribeLogAnalysisKafkaInstancesOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisKafkaInstancesRequest&, DescribeLogAnalysisKafkaInstancesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisKafkaInstancesAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLogAnalysisKafkaRoutersResponse> DescribeLogAnalysisKafkaRoutersOutcome;
+                typedef std::future<DescribeLogAnalysisKafkaRoutersOutcome> DescribeLogAnalysisKafkaRoutersOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisKafkaRoutersRequest&, DescribeLogAnalysisKafkaRoutersOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisKafkaRoutersAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLogAnalysisKafkaTopicsResponse> DescribeLogAnalysisKafkaTopicsOutcome;
+                typedef std::future<DescribeLogAnalysisKafkaTopicsOutcome> DescribeLogAnalysisKafkaTopicsOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisKafkaTopicsRequest&, DescribeLogAnalysisKafkaTopicsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisKafkaTopicsAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeLogAnalysisPayInfoResponse> DescribeLogAnalysisPayInfoOutcome;
                 typedef std::future<DescribeLogAnalysisPayInfoOutcome> DescribeLogAnalysisPayInfoOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisPayInfoRequest&, DescribeLogAnalysisPayInfoOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisPayInfoAsyncHandler;
@@ -3357,6 +3396,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeRiskCenterRiskTrendAnalysisResponse> DescribeRiskCenterRiskTrendAnalysisOutcome;
                 typedef std::future<DescribeRiskCenterRiskTrendAnalysisOutcome> DescribeRiskCenterRiskTrendAnalysisOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeRiskCenterRiskTrendAnalysisRequest&, DescribeRiskCenterRiskTrendAnalysisOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeRiskCenterRiskTrendAnalysisAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeRiskCenterScanPlansResponse> DescribeRiskCenterScanPlansOutcome;
+                typedef std::future<DescribeRiskCenterScanPlansOutcome> DescribeRiskCenterScanPlansOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeRiskCenterScanPlansRequest&, DescribeRiskCenterScanPlansOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeRiskCenterScanPlansAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeRiskCenterServerRiskListResponse> DescribeRiskCenterServerRiskListOutcome;
                 typedef std::future<DescribeRiskCenterServerRiskListOutcome> DescribeRiskCenterServerRiskListOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeRiskCenterServerRiskListRequest&, DescribeRiskCenterServerRiskListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeRiskCenterServerRiskListAsyncHandler;
@@ -3372,6 +3414,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeRiskItemListResponse> DescribeRiskItemListOutcome;
                 typedef std::future<DescribeRiskItemListOutcome> DescribeRiskItemListOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeRiskItemListRequest&, DescribeRiskItemListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeRiskItemListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeRiskLoginDetectConfigEDRResponse> DescribeRiskLoginDetectConfigEDROutcome;
+                typedef std::future<DescribeRiskLoginDetectConfigEDROutcome> DescribeRiskLoginDetectConfigEDROutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeRiskLoginDetectConfigEDRRequest&, DescribeRiskLoginDetectConfigEDROutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeRiskLoginDetectConfigEDRAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeRiskRuleDetailResponse> DescribeRiskRuleDetailOutcome;
                 typedef std::future<DescribeRiskRuleDetailOutcome> DescribeRiskRuleDetailOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeRiskRuleDetailRequest&, DescribeRiskRuleDetailOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeRiskRuleDetailAsyncHandler;
@@ -3708,6 +3753,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyBruteAttackBanStatusResponse> ModifyBruteAttackBanStatusOutcome;
                 typedef std::future<ModifyBruteAttackBanStatusOutcome> ModifyBruteAttackBanStatusOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyBruteAttackBanStatusRequest&, ModifyBruteAttackBanStatusOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyBruteAttackBanStatusAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyBruteAttackConfigEDRResponse> ModifyBruteAttackConfigEDROutcome;
+                typedef std::future<ModifyBruteAttackConfigEDROutcome> ModifyBruteAttackConfigEDROutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyBruteAttackConfigEDRRequest&, ModifyBruteAttackConfigEDROutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyBruteAttackConfigEDRAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyBruteAttackRulesResponse> ModifyBruteAttackRulesOutcome;
                 typedef std::future<ModifyBruteAttackRulesOutcome> ModifyBruteAttackRulesOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyBruteAttackRulesRequest&, ModifyBruteAttackRulesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyBruteAttackRulesAsyncHandler;
@@ -3747,6 +3795,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyCspmShardConfigResponse> ModifyCspmShardConfigOutcome;
                 typedef std::future<ModifyCspmShardConfigOutcome> ModifyCspmShardConfigOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyCspmShardConfigRequest&, ModifyCspmShardConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyCspmShardConfigAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyDisableShareSecurityLakeResponse> ModifyDisableShareSecurityLakeOutcome;
+                typedef std::future<ModifyDisableShareSecurityLakeOutcome> ModifyDisableShareSecurityLakeOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyDisableShareSecurityLakeRequest&, ModifyDisableShareSecurityLakeOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyDisableShareSecurityLakeAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyDspmAccessRecordResponse> ModifyDspmAccessRecordOutcome;
                 typedef std::future<ModifyDspmAccessRecordOutcome> ModifyDspmAccessRecordOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyDspmAccessRecordRequest&, ModifyDspmAccessRecordOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyDspmAccessRecordAsyncHandler;
@@ -3861,6 +3912,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyEdrLogCollectPathResponse> ModifyEdrLogCollectPathOutcome;
                 typedef std::future<ModifyEdrLogCollectPathOutcome> ModifyEdrLogCollectPathOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyEdrLogCollectPathRequest&, ModifyEdrLogCollectPathOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyEdrLogCollectPathAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyEnableShareSecurityLakeResponse> ModifyEnableShareSecurityLakeOutcome;
+                typedef std::future<ModifyEnableShareSecurityLakeOutcome> ModifyEnableShareSecurityLakeOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyEnableShareSecurityLakeRequest&, ModifyEnableShareSecurityLakeOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyEnableShareSecurityLakeAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyExposureAutoTagRuleResponse> ModifyExposureAutoTagRuleOutcome;
                 typedef std::future<ModifyExposureAutoTagRuleOutcome> ModifyExposureAutoTagRuleOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyExposureAutoTagRuleRequest&, ModifyExposureAutoTagRuleOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyExposureAutoTagRuleAsyncHandler;
@@ -3900,6 +3954,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyLogAnalysisCLSDeliveryDetailResponse> ModifyLogAnalysisCLSDeliveryDetailOutcome;
                 typedef std::future<ModifyLogAnalysisCLSDeliveryDetailOutcome> ModifyLogAnalysisCLSDeliveryDetailOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyLogAnalysisCLSDeliveryDetailRequest&, ModifyLogAnalysisCLSDeliveryDetailOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogAnalysisCLSDeliveryDetailAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyLogAnalysisDeliverySwitchResponse> ModifyLogAnalysisDeliverySwitchOutcome;
+                typedef std::future<ModifyLogAnalysisDeliverySwitchOutcome> ModifyLogAnalysisDeliverySwitchOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyLogAnalysisDeliverySwitchRequest&, ModifyLogAnalysisDeliverySwitchOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogAnalysisDeliverySwitchAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyLogAnalysisKafkaDeliveryConfigResponse> ModifyLogAnalysisKafkaDeliveryConfigOutcome;
                 typedef std::future<ModifyLogAnalysisKafkaDeliveryConfigOutcome> ModifyLogAnalysisKafkaDeliveryConfigOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyLogAnalysisKafkaDeliveryConfigRequest&, ModifyLogAnalysisKafkaDeliveryConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogAnalysisKafkaDeliveryConfigAsyncHandler;
@@ -3990,6 +4047,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyRiskCenterScanTaskResponse> ModifyRiskCenterScanTaskOutcome;
                 typedef std::future<ModifyRiskCenterScanTaskOutcome> ModifyRiskCenterScanTaskOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyRiskCenterScanTaskRequest&, ModifyRiskCenterScanTaskOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyRiskCenterScanTaskAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyRiskLoginDetectConfigEDRResponse> ModifyRiskLoginDetectConfigEDROutcome;
+                typedef std::future<ModifyRiskLoginDetectConfigEDROutcome> ModifyRiskLoginDetectConfigEDROutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyRiskLoginDetectConfigEDRRequest&, ModifyRiskLoginDetectConfigEDROutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyRiskLoginDetectConfigEDRAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyRiskRuleParamsResponse> ModifyRiskRuleParamsOutcome;
                 typedef std::future<ModifyRiskRuleParamsOutcome> ModifyRiskRuleParamsOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyRiskRuleParamsRequest&, ModifyRiskRuleParamsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyRiskRuleParamsAsyncHandler;
@@ -4216,7 +4276,7 @@ namespace TencentCloud
                 AddNewBindRoleUserOutcomeCallable AddNewBindRoleUserCallable(const Model::AddNewBindRoleUserRequest& request);
 
                 /**
-                 *Add a vulnerability allowlist
+                 *Adds a vulnerability allowlist.
                  * @param req AddVulWhitelistRequest
                  * @return AddVulWhitelistOutcome
                  */
@@ -5181,7 +5241,7 @@ Create an AI scheduled task by entering the task name, prompt content, and trigg
                 CreateVulFixedExportJobOutcomeCallable CreateVulFixedExportJobCallable(const Model::CreateVulFixedExportJobRequest& request);
 
                 /**
-                 *This API is used to create a vulnerability rescan
+                 *This API is used to create a vulnerability rescan.
                  * @param req CreateVulReScanRequest
                  * @return CreateVulReScanOutcome
                  */
@@ -5199,7 +5259,7 @@ Create an AI scheduled task by entering the task name, prompt content, and trigg
                 CreateVulRisksExportJobOutcomeCallable CreateVulRisksExportJobCallable(const Model::CreateVulRisksExportJobRequest& request);
 
                 /**
-                 *This API is used to create a vulnerability scanning (one-click scan).
+                 *This API is used to create a one-click vulnerability scan.
                  * @param req CreateVulScanManualRequest
                  * @return CreateVulScanManualOutcome
                  */
@@ -5651,7 +5711,7 @@ This API is used to delete a scheduled task based on the specified AI scheduled 
                 DeleteSandboxLLMAuditRuleOutcomeCallable DeleteSandboxLLMAuditRuleCallable(const Model::DeleteSandboxLLMAuditRuleRequest& request);
 
                 /**
-                 *This API is used to delete a vulnerability allowlist.
+                 *Deletes a vulnerability allowlist
                  * @param req DeleteVulWhitelistRequest
                  * @return DeleteVulWhitelistOutcome
                  */
@@ -5788,9 +5848,9 @@ The original address of the input file. Returns a signed temporary download link
                 DescribeAILinkSettingOutcomeCallable DescribeAILinkSettingCallable(const Model::DescribeAILinkSettingRequest& request);
 
                 /**
-                 *Query the list of AI scheduled tasks.
+                 *This API is used to query the list of AI scheduled tasks.
 
-Supports paging query and status filtering, and returns the scheduled task list and total number of entries.
+This API supports paginated queries and status filtering, and returns the list of scheduled tasks and the total count.
                  * @param req DescribeAIScheduleListRequest
                  * @return DescribeAIScheduleListOutcome
                  */
@@ -6356,6 +6416,15 @@ This API is used to query the historical execution records of AI scheduled tasks
                 DescribeBaselineUserWeakPasswordConfOutcomeCallable DescribeBaselineUserWeakPasswordConfCallable(const Model::DescribeBaselineUserWeakPasswordConfRequest& request);
 
                 /**
+                 *This API is used to query password cracking configuration, including determining rules, three blocking switches, blocking duration, and effective asset scopes of custom rules and built-in rules. If the tenant has not saved determining rules, default rules are returned.
+                 * @param req DescribeBruteAttackConfigEDRRequest
+                 * @return DescribeBruteAttackConfigEDROutcome
+                 */
+                DescribeBruteAttackConfigEDROutcome DescribeBruteAttackConfigEDR(const Model::DescribeBruteAttackConfigEDRRequest &request);
+                void DescribeBruteAttackConfigEDRAsync(const Model::DescribeBruteAttackConfigEDRRequest& request, const DescribeBruteAttackConfigEDRAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeBruteAttackConfigEDROutcomeCallable DescribeBruteAttackConfigEDRCallable(const Model::DescribeBruteAttackConfigEDRRequest& request);
+
+                /**
                  *This API is used to obtain brute force cracking rules.
                  * @param req DescribeBruteAttackRulesRequest
                  * @return DescribeBruteAttackRulesOutcome
@@ -6426,6 +6495,15 @@ This API is used to query the historical execution records of AI scheduled tasks
                 DescribeCLSLogListV3Outcome DescribeCLSLogListV3(const Model::DescribeCLSLogListV3Request &request);
                 void DescribeCLSLogListV3Async(const Model::DescribeCLSLogListV3Request& request, const DescribeCLSLogListV3AsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeCLSLogListV3OutcomeCallable DescribeCLSLogListV3Callable(const Model::DescribeCLSLogListV3Request& request);
+
+                /**
+                 *Get cls regional information
+                 * @param req DescribeCLSRegionsRequest
+                 * @return DescribeCLSRegionsOutcome
+                 */
+                DescribeCLSRegionsOutcome DescribeCLSRegions(const Model::DescribeCLSRegionsRequest &request);
+                void DescribeCLSRegionsAsync(const Model::DescribeCLSRegionsRequest& request, const DescribeCLSRegionsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeCLSRegionsOutcomeCallable DescribeCLSRegionsCallable(const Model::DescribeCLSRegionsRequest& request);
 
                 /**
                  *Query the consolidated billing information of the current account, including order status, payment mode, quotas, and other detailed information.
@@ -7995,7 +8073,7 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeEdrAlertCountForContainerOutcomeCallable DescribeEdrAlertCountForContainerCallable(const Model::DescribeEdrAlertCountForContainerRequest& request);
 
                 /**
-                 *This API is used to obtain EDR alert details, including complete information such as alert content JSON, asset enrichment, and intelligence enrichment.
+                 *This API is used to obtain EDR alarm details, including complete information such as alarm content JSON, asset enrichment, and threat intelligence enrichment.
                  * @param req DescribeEdrAlertInfoRequest
                  * @return DescribeEdrAlertInfoOutcome
                  */
@@ -8211,7 +8289,7 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeHostKBRiskListOutcomeCallable DescribeHostKBRiskListCallable(const Model::DescribeHostKBRiskListRequest& request);
 
                 /**
-                 *This API is used to obtain host vulnerability VPR information.
+                 *This API is used to obtain VPR information of host vulnerabilities.
                  * @param req DescribeHostVulItemVPRInfoRequest
                  * @return DescribeHostVulItemVPRInfoOutcome
                  */
@@ -8220,7 +8298,7 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeHostVulItemVPRInfoOutcomeCallable DescribeHostVulItemVPRInfoCallable(const Model::DescribeHostVulItemVPRInfoRequest& request);
 
                 /**
-                 *This API is used to obtain the host vulnerability overview.
+                 *This API is used to obtain the vulnerability overview of hosts.
                  * @param req DescribeHostVulOverviewRequest
                  * @return DescribeHostVulOverviewOutcome
                  */
@@ -8238,7 +8316,7 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeHostVulRiskEventListOutcomeCallable DescribeHostVulRiskEventListCallable(const Model::DescribeHostVulRiskEventListRequest& request);
 
                 /**
-                 *This API is used to retrieve the host vulnerability risk list.
+                 *This API is used to obtain the vulnerability risk list of a host.
                  * @param req DescribeHostVulRiskListRequest
                  * @return DescribeHostVulRiskListOutcome
                  */
@@ -8677,6 +8755,33 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeLogAnalysisKafkaDeliveryOutcome DescribeLogAnalysisKafkaDelivery(const Model::DescribeLogAnalysisKafkaDeliveryRequest &request);
                 void DescribeLogAnalysisKafkaDeliveryAsync(const Model::DescribeLogAnalysisKafkaDeliveryRequest& request, const DescribeLogAnalysisKafkaDeliveryAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeLogAnalysisKafkaDeliveryOutcomeCallable DescribeLogAnalysisKafkaDeliveryCallable(const Model::DescribeLogAnalysisKafkaDeliveryRequest& request);
+
+                /**
+                 *This API is used to query the list of running CKafka instances under the current account, with results covering multiple supported regions.
+                 * @param req DescribeLogAnalysisKafkaInstancesRequest
+                 * @return DescribeLogAnalysisKafkaInstancesOutcome
+                 */
+                DescribeLogAnalysisKafkaInstancesOutcome DescribeLogAnalysisKafkaInstances(const Model::DescribeLogAnalysisKafkaInstancesRequest &request);
+                void DescribeLogAnalysisKafkaInstancesAsync(const Model::DescribeLogAnalysisKafkaInstancesRequest& request, const DescribeLogAnalysisKafkaInstancesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLogAnalysisKafkaInstancesOutcomeCallable DescribeLogAnalysisKafkaInstancesCallable(const Model::DescribeLogAnalysisKafkaInstancesRequest& request);
+
+                /**
+                 *This API is used to query the routing configuration of a CKafka instance in a specified region and return the access address and authentication information by access method.
+                 * @param req DescribeLogAnalysisKafkaRoutersRequest
+                 * @return DescribeLogAnalysisKafkaRoutersOutcome
+                 */
+                DescribeLogAnalysisKafkaRoutersOutcome DescribeLogAnalysisKafkaRouters(const Model::DescribeLogAnalysisKafkaRoutersRequest &request);
+                void DescribeLogAnalysisKafkaRoutersAsync(const Model::DescribeLogAnalysisKafkaRoutersRequest& request, const DescribeLogAnalysisKafkaRoutersAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLogAnalysisKafkaRoutersOutcomeCallable DescribeLogAnalysisKafkaRoutersCallable(const Model::DescribeLogAnalysisKafkaRoutersRequest& request);
+
+                /**
+                 *This API is used to query the Topic list in CKafka instances in a specified region.
+                 * @param req DescribeLogAnalysisKafkaTopicsRequest
+                 * @return DescribeLogAnalysisKafkaTopicsOutcome
+                 */
+                DescribeLogAnalysisKafkaTopicsOutcome DescribeLogAnalysisKafkaTopics(const Model::DescribeLogAnalysisKafkaTopicsRequest &request);
+                void DescribeLogAnalysisKafkaTopicsAsync(const Model::DescribeLogAnalysisKafkaTopicsRequest& request, const DescribeLogAnalysisKafkaTopicsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLogAnalysisKafkaTopicsOutcomeCallable DescribeLogAnalysisKafkaTopicsCallable(const Model::DescribeLogAnalysisKafkaTopicsRequest& request);
 
                 /**
                  *This API is used to query the overall entitlement information of log analysis.
@@ -9200,6 +9305,15 @@ Additional notes:
                 DescribeRiskCenterRiskTrendAnalysisOutcomeCallable DescribeRiskCenterRiskTrendAnalysisCallable(const Model::DescribeRiskCenterRiskTrendAnalysisRequest& request);
 
                 /**
+                 *Risk center period scanning plan
+                 * @param req DescribeRiskCenterScanPlansRequest
+                 * @return DescribeRiskCenterScanPlansOutcome
+                 */
+                DescribeRiskCenterScanPlansOutcome DescribeRiskCenterScanPlans(const Model::DescribeRiskCenterScanPlansRequest &request);
+                void DescribeRiskCenterScanPlansAsync(const Model::DescribeRiskCenterScanPlansRequest& request, const DescribeRiskCenterScanPlansAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeRiskCenterScanPlansOutcomeCallable DescribeRiskCenterScanPlansCallable(const Model::DescribeRiskCenterScanPlansRequest& request);
+
+                /**
                  *Obtain Risk Service List
                  * @param req DescribeRiskCenterServerRiskListRequest
                  * @return DescribeRiskCenterServerRiskListOutcome
@@ -9243,6 +9357,15 @@ Additional notes:
                 DescribeRiskItemListOutcome DescribeRiskItemList(const Model::DescribeRiskItemListRequest &request);
                 void DescribeRiskItemListAsync(const Model::DescribeRiskItemListRequest& request, const DescribeRiskItemListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeRiskItemListOutcomeCallable DescribeRiskItemListCallable(const Model::DescribeRiskItemListRequest& request);
+
+                /**
+                 *Query exception login detection settings. If the tenant has no configuration record, return the default configuration constructed by payment level (not stored).
+                 * @param req DescribeRiskLoginDetectConfigEDRRequest
+                 * @return DescribeRiskLoginDetectConfigEDROutcome
+                 */
+                DescribeRiskLoginDetectConfigEDROutcome DescribeRiskLoginDetectConfigEDR(const Model::DescribeRiskLoginDetectConfigEDRRequest &request);
+                void DescribeRiskLoginDetectConfigEDRAsync(const Model::DescribeRiskLoginDetectConfigEDRRequest& request, const DescribeRiskLoginDetectConfigEDRAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeRiskLoginDetectConfigEDROutcomeCallable DescribeRiskLoginDetectConfigEDRCallable(const Model::DescribeRiskLoginDetectConfigEDRRequest& request);
 
                 /**
                  *Sample code for querying risk rule details
@@ -9542,7 +9665,7 @@ Additional notes:
                 DescribeSkillScanAlertListOutcomeCallable DescribeSkillScanAlertListCallable(const Model::DescribeSkillScanAlertListRequest& request);
 
                 /**
-                 *This API is used to query Skill security detection billing information, including order status, total quota, consumed quota, expiration time, and payment mode. If no order exists, zero values are returned (only TimeNow and BetaEndTime). Trial orders are claimed through ModifyTrialStatus(Module=9), and official orders are created through the billing system.
+                 *Queries billing information for Skill security detection, including order status, total quota, consumed quota, expiration time, and payment mode. Returns zero values when no order exists (only TimeNow and BetaEndTime). Trial orders are claimed through ModifyTrialStatus(Module=9), and formal orders are generated by the billing system. Postpaid resource information is returned through PostPayStatus, PostPayResourceId, and PostPayBeginTime, independent of prepaid order fields. Both can be valid at the same time (overflow usage enters postpaid after the prepaid quota is exhausted).
                  * @param req DescribeSkillScanPayInfoRequest
                  * @return DescribeSkillScanPayInfoOutcome
                  */
@@ -9785,7 +9908,7 @@ Additional notes:
                 DescribeVpcAssetsOutcomeCallable DescribeVpcAssetsCallable(const Model::DescribeVpcAssetsRequest& request);
 
                 /**
-                 *This API is used to query the associated server of a vulnerable component.
+                 *This API is used to obtain the hosts associated with a vulnerability component.
                  * @param req DescribeVulComponentRelateHostRequest
                  * @return DescribeVulComponentRelateHostOutcome
                  */
@@ -9857,7 +9980,7 @@ Additional notes:
                 DescribeVulFixedListOutcomeCallable DescribeVulFixedListCallable(const Model::DescribeVulFixedListRequest& request);
 
                 /**
-                 *This API is used to query host-associated vulnerability components.
+                 *This API is used to obtain associated components of vulnerable hosts.
                  * @param req DescribeVulHostRelateComponentRequest
                  * @return DescribeVulHostRelateComponentOutcome
                  */
@@ -9866,7 +9989,7 @@ Additional notes:
                 DescribeVulHostRelateComponentOutcomeCallable DescribeVulHostRelateComponentCallable(const Model::DescribeVulHostRelateComponentRequest& request);
 
                 /**
-                 *This API is used to retrieve the vulnerability ignore list.
+                 *Get the vulnerability ignore list
                  * @param req DescribeVulIgnoreRuleListRequest
                  * @return DescribeVulIgnoreRuleListOutcome
                  */
@@ -9875,7 +9998,7 @@ Additional notes:
                 DescribeVulIgnoreRuleListOutcomeCallable DescribeVulIgnoreRuleListCallable(const Model::DescribeVulIgnoreRuleListRequest& request);
 
                 /**
-                 *This API is used to obtain vulnerability list
+                 *This API is used to obtain vulnerability list.
                  * @param req DescribeVulItemListRequest
                  * @return DescribeVulItemListOutcome
                  */
@@ -9929,7 +10052,7 @@ Additional notes:
                 DescribeVulScanPeriodicOutcomeCallable DescribeVulScanPeriodicCallable(const Model::DescribeVulScanPeriodicRequest& request);
 
                 /**
-                 *This API is used to retrieve vulnerability scanning task detail
+                 *Get vulnerability scan task details
                  * @param req DescribeVulScanTaskDetailRequest
                  * @return DescribeVulScanTaskDetailOutcome
                  */
@@ -9938,7 +10061,7 @@ Additional notes:
                 DescribeVulScanTaskDetailOutcomeCallable DescribeVulScanTaskDetailCallable(const Model::DescribeVulScanTaskDetailRequest& request);
 
                 /**
-                 *This API is used to search vulnerability scanning task history
+                 *Query vulnerability scanning task history
                  * @param req DescribeVulScanTaskListRequest
                  * @return DescribeVulScanTaskListOutcome
                  */
@@ -10265,6 +10388,15 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
                 ModifyBruteAttackBanStatusOutcomeCallable ModifyBruteAttackBanStatusCallable(const Model::ModifyBruteAttackBanStatusRequest& request);
 
                 /**
+                 *Modify password cracking configuration and save with full coverage by AppId. Determining rules support 1-5 entries, with full coverage across 5 levels and inactive levels set to 0. Support selecting asset scope by security center tag. When Scope=0, the tag and corresponding Quuids are in an OR relationship.
+                 * @param req ModifyBruteAttackConfigEDRRequest
+                 * @return ModifyBruteAttackConfigEDROutcome
+                 */
+                ModifyBruteAttackConfigEDROutcome ModifyBruteAttackConfigEDR(const Model::ModifyBruteAttackConfigEDRRequest &request);
+                void ModifyBruteAttackConfigEDRAsync(const Model::ModifyBruteAttackConfigEDRRequest& request, const ModifyBruteAttackConfigEDRAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyBruteAttackConfigEDROutcomeCallable ModifyBruteAttackConfigEDRCallable(const Model::ModifyBruteAttackConfigEDRRequest& request);
+
+                /**
                  *This API is used to modify brute force cracking rules.
                  * @param req ModifyBruteAttackRulesRequest
                  * @return ModifyBruteAttackRulesOutcome
@@ -10380,6 +10512,15 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
                 ModifyCspmShardConfigOutcome ModifyCspmShardConfig(const Model::ModifyCspmShardConfigRequest &request);
                 void ModifyCspmShardConfigAsync(const Model::ModifyCspmShardConfigRequest& request, const ModifyCspmShardConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyCspmShardConfigOutcomeCallable ModifyCspmShardConfigCallable(const Model::ModifyCspmShardConfigRequest& request);
+
+                /**
+                 *Edit sdl shared account
+                 * @param req ModifyDisableShareSecurityLakeRequest
+                 * @return ModifyDisableShareSecurityLakeOutcome
+                 */
+                ModifyDisableShareSecurityLakeOutcome ModifyDisableShareSecurityLake(const Model::ModifyDisableShareSecurityLakeRequest &request);
+                void ModifyDisableShareSecurityLakeAsync(const Model::ModifyDisableShareSecurityLakeRequest& request, const ModifyDisableShareSecurityLakeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyDisableShareSecurityLakeOutcomeCallable ModifyDisableShareSecurityLakeCallable(const Model::ModifyDisableShareSecurityLakeRequest& request);
 
                 /**
                  *Modify Dspm access management information
@@ -10724,6 +10865,15 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
                 ModifyEdrLogCollectPathOutcomeCallable ModifyEdrLogCollectPathCallable(const Model::ModifyEdrLogCollectPathRequest& request);
 
                 /**
+                 *Edit sdl shared account
+                 * @param req ModifyEnableShareSecurityLakeRequest
+                 * @return ModifyEnableShareSecurityLakeOutcome
+                 */
+                ModifyEnableShareSecurityLakeOutcome ModifyEnableShareSecurityLake(const Model::ModifyEnableShareSecurityLakeRequest &request);
+                void ModifyEnableShareSecurityLakeAsync(const Model::ModifyEnableShareSecurityLakeRequest& request, const ModifyEnableShareSecurityLakeAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyEnableShareSecurityLakeOutcomeCallable ModifyEnableShareSecurityLakeCallable(const Model::ModifyEnableShareSecurityLakeRequest& request);
+
+                /**
                  *Update automatic cloud boundary tagging rules
                  * @param req ModifyExposureAutoTagRuleRequest
                  * @return ModifyExposureAutoTagRuleOutcome
@@ -10839,6 +10989,15 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
                 ModifyLogAnalysisCLSDeliveryDetailOutcome ModifyLogAnalysisCLSDeliveryDetail(const Model::ModifyLogAnalysisCLSDeliveryDetailRequest &request);
                 void ModifyLogAnalysisCLSDeliveryDetailAsync(const Model::ModifyLogAnalysisCLSDeliveryDetailRequest& request, const ModifyLogAnalysisCLSDeliveryDetailAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyLogAnalysisCLSDeliveryDetailOutcomeCallable ModifyLogAnalysisCLSDeliveryDetailCallable(const Model::ModifyLogAnalysisCLSDeliveryDetailRequest& request);
+
+                /**
+                 *Modify the shipping switch for log categories (kafka / cls / splunk). All rule groups under each category take effect together.
+                 * @param req ModifyLogAnalysisDeliverySwitchRequest
+                 * @return ModifyLogAnalysisDeliverySwitchOutcome
+                 */
+                ModifyLogAnalysisDeliverySwitchOutcome ModifyLogAnalysisDeliverySwitch(const Model::ModifyLogAnalysisDeliverySwitchRequest &request);
+                void ModifyLogAnalysisDeliverySwitchAsync(const Model::ModifyLogAnalysisDeliverySwitchRequest& request, const ModifyLogAnalysisDeliverySwitchAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyLogAnalysisDeliverySwitchOutcomeCallable ModifyLogAnalysisDeliverySwitchCallable(const Model::ModifyLogAnalysisDeliverySwitchRequest& request);
 
                 /**
                  *This API is used to save Kafka access configurations and delivery rules.
@@ -11132,6 +11291,15 @@ Supplemental description:
                 ModifyRiskCenterScanTaskOutcomeCallable ModifyRiskCenterScanTaskCallable(const Model::ModifyRiskCenterScanTaskRequest& request);
 
                 /**
+                 *Modify exception login detection settings and save the configuration with full coverage by AppId.
+                 * @param req ModifyRiskLoginDetectConfigEDRRequest
+                 * @return ModifyRiskLoginDetectConfigEDROutcome
+                 */
+                ModifyRiskLoginDetectConfigEDROutcome ModifyRiskLoginDetectConfigEDR(const Model::ModifyRiskLoginDetectConfigEDRRequest &request);
+                void ModifyRiskLoginDetectConfigEDRAsync(const Model::ModifyRiskLoginDetectConfigEDRRequest& request, const ModifyRiskLoginDetectConfigEDRAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyRiskLoginDetectConfigEDROutcomeCallable ModifyRiskLoginDetectConfigEDRCallable(const Model::ModifyRiskLoginDetectConfigEDRRequest& request);
+
+                /**
                  *This API is used to modify custom thresholds for risk rules.
                  * @param req ModifyRiskRuleParamsRequest
                  * @return ModifyRiskRuleParamsOutcome
@@ -11312,7 +11480,7 @@ Supplemental description:
                 ModifyVulWhitelistConfigOutcomeCallable ModifyVulWhitelistConfigCallable(const Model::ModifyVulWhitelistConfigRequest& request);
 
                 /**
-                 *This API is used to modify the vulnerability allowlist switch.
+                 *Modify the vulnerability allowlist switch
                  * @param req ModifyVulWhitelistSwitchRequest
                  * @return ModifyVulWhitelistSwitchOutcome
                  */

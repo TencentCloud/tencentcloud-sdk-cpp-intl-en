@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>AI scheduled task list.</p>
-                     * @return ScheduleSet <p>AI scheduled task list.</p>
+                     * 获取<p>List of AI scheduled tasks.</p>
+                     * @return ScheduleSet <p>List of AI scheduled tasks.</p>
                      * 
                      */
                     std::vector<AiScheduleInfo> GetScheduleSet() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool ScheduleSetHasBeenSet() const;
 
                     /**
-                     * 获取<p>Total quantity.</p>
-                     * @return TotalCount <p>Total quantity.</p>
+                     * 获取<p>Total number of entries.</p>
+                     * @return TotalCount <p>Total number of entries.</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>AI scheduled task list.</p>
+                     * <p>List of AI scheduled tasks.</p>
                      */
                     std::vector<AiScheduleInfo> m_scheduleSet;
                     bool m_scheduleSetHasBeenSet;
 
                     /**
-                     * <p>Total quantity.</p>
+                     * <p>Total number of entries.</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;

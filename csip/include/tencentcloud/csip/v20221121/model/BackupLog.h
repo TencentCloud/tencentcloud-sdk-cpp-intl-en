@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取Index.
-                     * @return Id Index.
+                     * 获取<p>Index</p>
+                     * @return Id <p>Index</p>
                      * 
                      */
                     int64_t GetId() const;
 
                     /**
-                     * 设置Index.
-                     * @param _id Index.
+                     * 设置<p>Index</p>
+                     * @param _id <p>Index</p>
                      * 
                      */
                     void SetId(const int64_t& _id);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取Index start time.
-                     * @return IndexStartTime Index start time.
+                     * 获取<p>Index start time</p>
+                     * @return IndexStartTime <p>Index start time</p>
                      * 
                      */
                     int64_t GetIndexStartTime() const;
 
                     /**
-                     * 设置Index start time.
-                     * @param _indexStartTime Index start time.
+                     * 设置<p>Index start time</p>
+                     * @param _indexStartTime <p>Index start time</p>
                      * 
                      */
                     void SetIndexStartTime(const int64_t& _indexStartTime);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool IndexStartTimeHasBeenSet() const;
 
                     /**
-                     * 获取Index end time.
-                     * @return IndexEndTime Index end time.
+                     * 获取<p>Index end time</p>
+                     * @return IndexEndTime <p>Index end time</p>
                      * 
                      */
                     int64_t GetIndexEndTime() const;
 
                     /**
-                     * 设置Index end time.
-                     * @param _indexEndTime Index end time.
+                     * 设置<p>Index end time</p>
+                     * @param _indexEndTime <p>Index end time</p>
                      * 
                      */
                     void SetIndexEndTime(const int64_t& _indexEndTime);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool IndexEndTimeHasBeenSet() const;
 
                     /**
-                     * 获取Compressed size after backup, in MB.
-                     * @return BackupSize Compressed size after backup, in MB.
+                     * 获取<p>Compressed size after backup. Unit: M</p>
+                     * @return BackupSize <p>Compressed size after backup. Unit: M</p>
                      * 
                      */
                     int64_t GetBackupSize() const;
 
                     /**
-                     * 设置Compressed size after backup, in MB.
-                     * @param _backupSize Compressed size after backup, in MB.
+                     * 设置<p>Compressed size after backup. Unit: M</p>
+                     * @param _backupSize <p>Compressed size after backup. Unit: M</p>
                      * 
                      */
                     void SetBackupSize(const int64_t& _backupSize);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool BackupSizeHasBeenSet() const;
 
                     /**
-                     * 获取Log status. 0: backup incomplete; 1: backup file; 2: restoration in progress; 3: restored; 4: deleted.
-                     * @return Status Log status. 0: backup incomplete; 1: backup file; 2: restoration in progress; 3: restored; 4: deleted.
+                     * 获取<p>Log status: 0 - backup not completed, 1 - backup file, 2 - recovering, 3 - restored, 4 - deleted</p>
+                     * @return Status <p>Log status: 0 - backup not completed, 1 - backup file, 2 - recovering, 3 - restored, 4 - deleted</p>
                      * 
                      */
                     int64_t GetStatus() const;
 
                     /**
-                     * 设置Log status. 0: backup incomplete; 1: backup file; 2: restoration in progress; 3: restored; 4: deleted.
-                     * @param _status Log status. 0: backup incomplete; 1: backup file; 2: restoration in progress; 3: restored; 4: deleted.
+                     * 设置<p>Log status: 0 - backup not completed, 1 - backup file, 2 - recovering, 3 - restored, 4 - deleted</p>
+                     * @param _status <p>Log status: 0 - backup not completed, 1 - backup file, 2 - recovering, 3 - restored, 4 - deleted</p>
                      * 
                      */
                     void SetStatus(const int64_t& _status);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取Remaining restore time in minutes. Minutes must be converted by the frontend.
-                     * @return RestoreProcessRemindTime Remaining restore time in minutes. Minutes must be converted by the frontend.
+                     * 获取<p>Number of minutes remaining for recovery, minutes, frontend switch is required</p>
+                     * @return RestoreProcessRemindTime <p>Number of minutes remaining for recovery, minutes, frontend switch is required</p>
                      * 
                      */
                     int64_t GetRestoreProcessRemindTime() const;
 
                     /**
-                     * 设置Remaining restore time in minutes. Minutes must be converted by the frontend.
-                     * @param _restoreProcessRemindTime Remaining restore time in minutes. Minutes must be converted by the frontend.
+                     * 设置<p>Number of minutes remaining for recovery, minutes, frontend switch is required</p>
+                     * @param _restoreProcessRemindTime <p>Number of minutes remaining for recovery, minutes, frontend switch is required</p>
                      * 
                      */
                     void SetRestoreProcessRemindTime(const int64_t& _restoreProcessRemindTime);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool RestoreProcessRemindTimeHasBeenSet() const;
 
                     /**
-                     * 获取Time until which restored logs are retained.
-                     * @return RestoreRemindTime Time until which restored logs are retained.
+                     * 获取<p>Time retained for restore logs</p>
+                     * @return RestoreRemindTime <p>Time retained for restore logs</p>
                      * 
                      */
                     int64_t GetRestoreRemindTime() const;
 
                     /**
-                     * 设置Time until which restored logs are retained.
-                     * @param _restoreRemindTime Time until which restored logs are retained.
+                     * 设置<p>Time retained for restore logs</p>
+                     * @param _restoreRemindTime <p>Time retained for restore logs</p>
                      * 
                      */
                     void SetRestoreRemindTime(const int64_t& _restoreRemindTime);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool RestoreRemindTimeHasBeenSet() const;
 
                     /**
-                     * 获取Restoration index size.
-                     * @return RestoreIndexSize Restoration index size.
+                     * 获取<p>Index size for recovery</p>
+                     * @return RestoreIndexSize <p>Index size for recovery</p>
                      * 
                      */
                     int64_t GetRestoreIndexSize() const;
 
                     /**
-                     * 设置Restoration index size.
-                     * @param _restoreIndexSize Restoration index size.
+                     * 设置<p>Index size for recovery</p>
+                     * @param _restoreIndexSize <p>Index size for recovery</p>
                      * 
                      */
                     void SetRestoreIndexSize(const int64_t& _restoreIndexSize);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool RestoreIndexSizeHasBeenSet() const;
 
                     /**
-                     * 获取End time of the recovery log execution.
-                     * @return RestoreEndTime End time of the recovery log execution.
+                     * 获取<p>Restore log execution end time</p>
+                     * @return RestoreEndTime <p>Restore log execution end time</p>
                      * 
                      */
                     int64_t GetRestoreEndTime() const;
 
                     /**
-                     * 设置End time of the recovery log execution.
-                     * @param _restoreEndTime End time of the recovery log execution.
+                     * 设置<p>Restore log execution end time</p>
+                     * @param _restoreEndTime <p>Restore log execution end time</p>
                      * 
                      */
                     void SetRestoreEndTime(const int64_t& _restoreEndTime);
@@ -236,15 +236,15 @@ namespace TencentCloud
                     bool RestoreEndTimeHasBeenSet() const;
 
                     /**
-                     * 获取appId to which the backup belongs
-                     * @return AppId appId to which the backup belongs
+                     * 获取<p>appId of the backup</p>
+                     * @return AppId <p>appId of the backup</p>
                      * 
                      */
                     uint64_t GetAppId() const;
 
                     /**
-                     * 设置appId to which the backup belongs
-                     * @param _appId appId to which the backup belongs
+                     * 设置<p>appId of the backup</p>
+                     * @param _appId <p>appId of the backup</p>
                      * 
                      */
                     void SetAppId(const uint64_t& _appId);
@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool AppIdHasBeenSet() const;
 
                     /**
-                     * 获取Asset ID to which the backup belongs
-                     * @return AssetId Asset ID to which the backup belongs
+                     * 获取<p>Asset ID to which the backup belongs</p>
+                     * @return AssetId <p>Asset ID to which the backup belongs</p>
                      * 
                      */
                     uint64_t GetAssetId() const;
 
                     /**
-                     * 设置Asset ID to which the backup belongs
-                     * @param _assetId Asset ID to which the backup belongs
+                     * 设置<p>Asset ID to which the backup belongs</p>
+                     * @param _assetId <p>Asset ID to which the backup belongs</p>
                      * 
                      */
                     void SetAssetId(const uint64_t& _assetId);
@@ -278,15 +278,15 @@ namespace TencentCloud
                     bool AssetIdHasBeenSet() const;
 
                     /**
-                     * 获取Account nickname
-                     * @return NickName Account nickname
+                     * 获取<p>Account nickname.</p>
+                     * @return NickName <p>Account nickname.</p>
                      * 
                      */
                     std::string GetNickName() const;
 
                     /**
-                     * 设置Account nickname
-                     * @param _nickName Account nickname
+                     * 设置<p>Account nickname.</p>
+                     * @param _nickName <p>Account nickname.</p>
                      * 
                      */
                     void SetNickName(const std::string& _nickName);
@@ -299,15 +299,15 @@ namespace TencentCloud
                     bool NickNameHasBeenSet() const;
 
                     /**
-                     * 获取uin of the account to which the asset belongs
-                     * @return Uin uin of the account to which the asset belongs
+                     * 获取<p>uin of the account associated with the asset</p>
+                     * @return Uin <p>uin of the account associated with the asset</p>
                      * 
                      */
                     std::string GetUin() const;
 
                     /**
-                     * 设置uin of the account to which the asset belongs
-                     * @param _uin uin of the account to which the asset belongs
+                     * 设置<p>uin of the account associated with the asset</p>
+                     * @param _uin <p>uin of the account associated with the asset</p>
                      * 
                      */
                     void SetUin(const std::string& _uin);
@@ -319,85 +319,166 @@ namespace TencentCloud
                      */
                     bool UinHasBeenSet() const;
 
+                    /**
+                     * 获取<p>Instance ID.</p>
+                     * @return InstanceId <p>Instance ID.</p>
+                     * 
+                     */
+                    std::string GetInstanceId() const;
+
+                    /**
+                     * 设置<p>Instance ID.</p>
+                     * @param _instanceId <p>Instance ID.</p>
+                     * 
+                     */
+                    void SetInstanceId(const std::string& _instanceId);
+
+                    /**
+                     * 判断参数 InstanceId 是否已赋值
+                     * @return InstanceId 是否已赋值
+                     * 
+                     */
+                    bool InstanceIdHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Instance name.</p>
+                     * @return InstanceName <p>Instance name.</p>
+                     * 
+                     */
+                    std::string GetInstanceName() const;
+
+                    /**
+                     * 设置<p>Instance name.</p>
+                     * @param _instanceName <p>Instance name.</p>
+                     * 
+                     */
+                    void SetInstanceName(const std::string& _instanceName);
+
+                    /**
+                     * 判断参数 InstanceName 是否已赋值
+                     * @return InstanceName 是否已赋值
+                     * 
+                     */
+                    bool InstanceNameHasBeenSet() const;
+
+                    /**
+                     * 获取<p>Instance type</p><p>Enumeration values:</p><ul><li>cdb: cdb</li><li>mariadb: mariadb</li></ul>
+                     * @return AssetType <p>Instance type</p><p>Enumeration values:</p><ul><li>cdb: cdb</li><li>mariadb: mariadb</li></ul>
+                     * 
+                     */
+                    std::string GetAssetType() const;
+
+                    /**
+                     * 设置<p>Instance type</p><p>Enumeration values:</p><ul><li>cdb: cdb</li><li>mariadb: mariadb</li></ul>
+                     * @param _assetType <p>Instance type</p><p>Enumeration values:</p><ul><li>cdb: cdb</li><li>mariadb: mariadb</li></ul>
+                     * 
+                     */
+                    void SetAssetType(const std::string& _assetType);
+
+                    /**
+                     * 判断参数 AssetType 是否已赋值
+                     * @return AssetType 是否已赋值
+                     * 
+                     */
+                    bool AssetTypeHasBeenSet() const;
+
                 private:
 
                     /**
-                     * Index.
+                     * <p>Index</p>
                      */
                     int64_t m_id;
                     bool m_idHasBeenSet;
 
                     /**
-                     * Index start time.
+                     * <p>Index start time</p>
                      */
                     int64_t m_indexStartTime;
                     bool m_indexStartTimeHasBeenSet;
 
                     /**
-                     * Index end time.
+                     * <p>Index end time</p>
                      */
                     int64_t m_indexEndTime;
                     bool m_indexEndTimeHasBeenSet;
 
                     /**
-                     * Compressed size after backup, in MB.
+                     * <p>Compressed size after backup. Unit: M</p>
                      */
                     int64_t m_backupSize;
                     bool m_backupSizeHasBeenSet;
 
                     /**
-                     * Log status. 0: backup incomplete; 1: backup file; 2: restoration in progress; 3: restored; 4: deleted.
+                     * <p>Log status: 0 - backup not completed, 1 - backup file, 2 - recovering, 3 - restored, 4 - deleted</p>
                      */
                     int64_t m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * Remaining restore time in minutes. Minutes must be converted by the frontend.
+                     * <p>Number of minutes remaining for recovery, minutes, frontend switch is required</p>
                      */
                     int64_t m_restoreProcessRemindTime;
                     bool m_restoreProcessRemindTimeHasBeenSet;
 
                     /**
-                     * Time until which restored logs are retained.
+                     * <p>Time retained for restore logs</p>
                      */
                     int64_t m_restoreRemindTime;
                     bool m_restoreRemindTimeHasBeenSet;
 
                     /**
-                     * Restoration index size.
+                     * <p>Index size for recovery</p>
                      */
                     int64_t m_restoreIndexSize;
                     bool m_restoreIndexSizeHasBeenSet;
 
                     /**
-                     * End time of the recovery log execution.
+                     * <p>Restore log execution end time</p>
                      */
                     int64_t m_restoreEndTime;
                     bool m_restoreEndTimeHasBeenSet;
 
                     /**
-                     * appId to which the backup belongs
+                     * <p>appId of the backup</p>
                      */
                     uint64_t m_appId;
                     bool m_appIdHasBeenSet;
 
                     /**
-                     * Asset ID to which the backup belongs
+                     * <p>Asset ID to which the backup belongs</p>
                      */
                     uint64_t m_assetId;
                     bool m_assetIdHasBeenSet;
 
                     /**
-                     * Account nickname
+                     * <p>Account nickname.</p>
                      */
                     std::string m_nickName;
                     bool m_nickNameHasBeenSet;
 
                     /**
-                     * uin of the account to which the asset belongs
+                     * <p>uin of the account associated with the asset</p>
                      */
                     std::string m_uin;
                     bool m_uinHasBeenSet;
+
+                    /**
+                     * <p>Instance ID.</p>
+                     */
+                    std::string m_instanceId;
+                    bool m_instanceIdHasBeenSet;
+
+                    /**
+                     * <p>Instance name.</p>
+                     */
+                    std::string m_instanceName;
+                    bool m_instanceNameHasBeenSet;
+
+                    /**
+                     * <p>Instance type</p><p>Enumeration values:</p><ul><li>cdb: cdb</li><li>mariadb: mariadb</li></ul>
+                     */
+                    std::string m_assetType;
+                    bool m_assetTypeHasBeenSet;
 
                 };
             }
