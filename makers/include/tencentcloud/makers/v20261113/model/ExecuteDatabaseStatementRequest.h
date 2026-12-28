@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool DatabaseIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Only ADMIN is supported. The lowercase admin is compatible for backward compatibility.</p>
-                     * @return Scope <p>Only ADMIN is supported. The lowercase admin is compatible for backward compatibility.</p>
+                     * 获取<p>Only ADMIN is supported. The historical lowercase admin is also compatible.</p>
+                     * @return Scope <p>Only ADMIN is supported. The historical lowercase admin is also compatible.</p>
                      * 
                      */
                     std::string GetScope() const;
 
                     /**
-                     * 设置<p>Only ADMIN is supported. The lowercase admin is compatible for backward compatibility.</p>
-                     * @param _scope <p>Only ADMIN is supported. The lowercase admin is compatible for backward compatibility.</p>
+                     * 设置<p>Only ADMIN is supported. The historical lowercase admin is also compatible.</p>
+                     * @param _scope <p>Only ADMIN is supported. The historical lowercase admin is also compatible.</p>
                      * 
                      */
                     void SetScope(const std::string& _scope);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool ParametersHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workspace ID. It must belong to the current account.</p>
-                     * @return ZoneId <p>Workspace ID. It must belong to the current account.</p>
+                     * 获取<p>Workspace ID, which must belong to the current account.</p>
+                     * @return ZoneId <p>Workspace ID, which must belong to the current account.</p>
                      * 
                      */
                     std::string GetZoneId() const;
 
                     /**
-                     * 设置<p>Workspace ID. It must belong to the current account.</p>
-                     * @param _zoneId <p>Workspace ID. It must belong to the current account.</p>
+                     * 设置<p>Workspace ID, which must belong to the current account.</p>
+                     * @param _zoneId <p>Workspace ID, which must belong to the current account.</p>
                      * 
                      */
                     void SetZoneId(const std::string& _zoneId);
@@ -156,7 +156,7 @@ namespace TencentCloud
                     bool m_databaseIdHasBeenSet;
 
                     /**
-                     * <p>Only ADMIN is supported. The lowercase admin is compatible for backward compatibility.</p>
+                     * <p>Only ADMIN is supported. The historical lowercase admin is also compatible.</p>
                      */
                     std::string m_scope;
                     bool m_scopeHasBeenSet;
@@ -174,7 +174,7 @@ namespace TencentCloud
                     bool m_parametersHasBeenSet;
 
                     /**
-                     * <p>Workspace ID. It must belong to the current account.</p>
+                     * <p>Workspace ID, which must belong to the current account.</p>
                      */
                     std::string m_zoneId;
                     bool m_zoneIdHasBeenSet;

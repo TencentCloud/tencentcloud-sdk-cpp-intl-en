@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Aggregation granularity: 5min, 1hour, or 1day</p>
-                     * @return Granularity <p>Aggregation granularity: 5min, 1hour, or 1day</p>
+                     * 获取<p>Aggregation granularity. Valid values: 5min, 1hour, and 1day.</p>
+                     * @return Granularity <p>Aggregation granularity. Valid values: 5min, 1hour, and 1day.</p>
                      * 
                      */
                     std::string GetGranularity() const;
 
                     /**
-                     * 设置<p>Aggregation granularity: 5min, 1hour, or 1day</p>
-                     * @param _granularity <p>Aggregation granularity: 5min, 1hour, or 1day</p>
+                     * 设置<p>Aggregation granularity. Valid values: 5min, 1hour, and 1day.</p>
+                     * @param _granularity <p>Aggregation granularity. Valid values: 5min, 1hour, and 1day.</p>
                      * 
                      */
                     void SetGranularity(const std::string& _granularity);
@@ -177,7 +177,7 @@ namespace TencentCloud
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Aggregation granularity: 5min, 1hour, or 1day</p>
+                     * <p>Aggregation granularity. Valid values: 5min, 1hour, and 1day.</p>
                      */
                     std::string m_granularity;
                     bool m_granularityHasBeenSet;

@@ -111,15 +111,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Associate a branch. Wildcards are supported.</p>
-                     * @return Branches <p>Associate a branch. Wildcards are supported.</p>
+                     * 获取<p>Associated branch. Wildcards are supported.</p>
+                     * @return Branches <p>Associated branch. Wildcards are supported.</p>
                      * 
                      */
                     std::vector<std::string> GetBranches() const;
 
                     /**
-                     * 设置<p>Associate a branch. Wildcards are supported.</p>
-                     * @param _branches <p>Associate a branch. Wildcards are supported.</p>
+                     * 设置<p>Associated branch. Wildcards are supported.</p>
+                     * @param _branches <p>Associated branch. Wildcards are supported.</p>
                      * 
                      */
                     void SetBranches(const std::vector<std::string>& _branches);
@@ -132,15 +132,15 @@ namespace TencentCloud
                     bool BranchesHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether to deploy automatically. Production is always true</p>
-                     * @return AutoDeploy <p>Whether to deploy automatically. Production is always true</p>
+                     * 获取<p>Indicates whether to deploy automatically. The value is always true for Production.</p>
+                     * @return AutoDeploy <p>Indicates whether to deploy automatically. The value is always true for Production.</p>
                      * 
                      */
                     bool GetAutoDeploy() const;
 
                     /**
-                     * 设置<p>Whether to deploy automatically. Production is always true</p>
-                     * @param _autoDeploy <p>Whether to deploy automatically. Production is always true</p>
+                     * 设置<p>Indicates whether to deploy automatically. The value is always true for Production.</p>
+                     * @param _autoDeploy <p>Indicates whether to deploy automatically. The value is always true for Production.</p>
                      * 
                      */
                     void SetAutoDeploy(const bool& _autoDeploy);
@@ -153,15 +153,15 @@ namespace TencentCloud
                     bool AutoDeployHasBeenSet() const;
 
                     /**
-                     * 获取<p>Bound custom domain name</p>
-                     * @return CustomDomains <p>Bound custom domain name</p>
+                     * 获取<p>Bound custom domain name.</p>
+                     * @return CustomDomains <p>Bound custom domain name.</p>
                      * 
                      */
                     std::vector<std::string> GetCustomDomains() const;
 
                     /**
-                     * 设置<p>Bound custom domain name</p>
-                     * @param _customDomains <p>Bound custom domain name</p>
+                     * 设置<p>Bound custom domain name.</p>
+                     * @param _customDomains <p>Bound custom domain name.</p>
                      * 
                      */
                     void SetCustomDomains(const std::vector<std::string>& _customDomains);
@@ -257,19 +257,19 @@ namespace TencentCloud
                     bool m_typeHasBeenSet;
 
                     /**
-                     * <p>Associate a branch. Wildcards are supported.</p>
+                     * <p>Associated branch. Wildcards are supported.</p>
                      */
                     std::vector<std::string> m_branches;
                     bool m_branchesHasBeenSet;
 
                     /**
-                     * <p>Whether to deploy automatically. Production is always true</p>
+                     * <p>Indicates whether to deploy automatically. The value is always true for Production.</p>
                      */
                     bool m_autoDeploy;
                     bool m_autoDeployHasBeenSet;
 
                     /**
-                     * <p>Bound custom domain name</p>
+                     * <p>Bound custom domain name.</p>
                      */
                     std::vector<std::string> m_customDomains;
                     bool m_customDomainsHasBeenSet;

@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * COS Temporary Key
+                * COS temporary key
                 */
                 class CosCredentials : public AbstractModel
                 {

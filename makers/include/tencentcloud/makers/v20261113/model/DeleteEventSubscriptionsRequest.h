@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of subscription IDs to delete. Each ID is a numeric string. You can specify up to 100 IDs</p>
-                     * @return SubscriptionIds <p>List of subscription IDs to delete. Each ID is a numeric string. You can specify up to 100 IDs</p>
+                     * 获取<p>List of subscription IDs to delete. Each item is a numeric string. A maximum of 100 items is allowed.</p>
+                     * @return SubscriptionIds <p>List of subscription IDs to delete. Each item is a numeric string. A maximum of 100 items is allowed.</p>
                      * 
                      */
                     std::vector<std::string> GetSubscriptionIds() const;
 
                     /**
-                     * 设置<p>List of subscription IDs to delete. Each ID is a numeric string. You can specify up to 100 IDs</p>
-                     * @param _subscriptionIds <p>List of subscription IDs to delete. Each ID is a numeric string. You can specify up to 100 IDs</p>
+                     * 设置<p>List of subscription IDs to delete. Each item is a numeric string. A maximum of 100 items is allowed.</p>
+                     * @param _subscriptionIds <p>List of subscription IDs to delete. Each item is a numeric string. A maximum of 100 items is allowed.</p>
                      * 
                      */
                     void SetSubscriptionIds(const std::vector<std::string>& _subscriptionIds);
@@ -93,7 +93,7 @@ namespace TencentCloud
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>List of subscription IDs to delete. Each ID is a numeric string. You can specify up to 100 IDs</p>
+                     * <p>List of subscription IDs to delete. Each item is a numeric string. A maximum of 100 items is allowed.</p>
                      */
                     std::vector<std::string> m_subscriptionIds;
                     bool m_subscriptionIdsHasBeenSet;

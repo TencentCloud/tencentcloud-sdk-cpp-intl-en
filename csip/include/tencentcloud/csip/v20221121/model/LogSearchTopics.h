@@ -37,7 +37,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Topic information of log retrieval
+                * Log retrieval topic information.
                 */
                 class LogSearchTopics : public AbstractModel
                 {
@@ -70,15 +70,15 @@ namespace TencentCloud
                     bool ErrorsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Normal information</p>
-                     * @return Infos <p>Normal information</p>
+                     * 获取<p>Normal information.</p>
+                     * @return Infos <p>Normal information.</p>
                      * 
                      */
                     std::vector<LogSearchInfos> GetInfos() const;
 
                     /**
-                     * 设置<p>Normal information</p>
-                     * @param _infos <p>Normal information</p>
+                     * 设置<p>Normal information.</p>
+                     * @param _infos <p>Normal information.</p>
                      * 
                      */
                     void SetInfos(const std::vector<LogSearchInfos>& _infos);
@@ -99,7 +99,7 @@ namespace TencentCloud
                     bool m_errorsHasBeenSet;
 
                     /**
-                     * <p>Normal information</p>
+                     * <p>Normal information.</p>
                      */
                     std::vector<LogSearchInfos> m_infos;
                     bool m_infosHasBeenSet;

@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>on or off</p>
-                     * @return Switch <p>on or off</p>
+                     * 获取on or off
+                     * @return Switch on or off
                      * 
                      */
                     std::string GetSwitch() const;
 
                     /**
-                     * 设置<p>on or off</p>
-                     * @param _switch <p>on or off</p>
+                     * 设置on or off
+                     * @param _switch on or off
                      * 
                      */
                     void SetSwitch(const std::string& _switch);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool SwitchHasBeenSet() const;
 
                     /**
-                     * 获取<p>Valid period in seconds.</p>
-                     * @return MaxAge <p>Valid period in seconds.</p>
+                     * 获取Validity period, in seconds
+                     * @return MaxAge Validity period, in seconds
                      * 
                      */
                     int64_t GetMaxAge() const;
 
                     /**
-                     * 设置<p>Valid period in seconds.</p>
-                     * @param _maxAge <p>Valid period in seconds.</p>
+                     * 设置Validity period, in seconds
+                     * @param _maxAge Validity period, in seconds
                      * 
                      */
                     void SetMaxAge(const int64_t& _maxAge);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool MaxAgeHasBeenSet() const;
 
                     /**
-                     * 获取<p>on or off</p>
-                     * @return IncludeSubDomains <p>on or off</p>
+                     * 获取on or off
+                     * @return IncludeSubDomains on or off
                      * 
                      */
                     std::string GetIncludeSubDomains() const;
 
                     /**
-                     * 设置<p>on or off</p>
-                     * @param _includeSubDomains <p>on or off</p>
+                     * 设置on or off
+                     * @param _includeSubDomains on or off
                      * 
                      */
                     void SetIncludeSubDomains(const std::string& _includeSubDomains);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool IncludeSubDomainsHasBeenSet() const;
 
                     /**
-                     * 获取<p>on or off</p>
-                     * @return Preload <p>on or off</p>
+                     * 获取on or off
+                     * @return Preload on or off
                      * 
                      */
                     std::string GetPreload() const;
 
                     /**
-                     * 设置<p>on or off</p>
-                     * @param _preload <p>on or off</p>
+                     * 设置on or off
+                     * @param _preload on or off
                      * 
                      */
                     void SetPreload(const std::string& _preload);
@@ -133,25 +133,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>on or off</p>
+                     * on or off
                      */
                     std::string m_switch;
                     bool m_switchHasBeenSet;
 
                     /**
-                     * <p>Valid period in seconds.</p>
+                     * Validity period, in seconds
                      */
                     int64_t m_maxAge;
                     bool m_maxAgeHasBeenSet;
 
                     /**
-                     * <p>on or off</p>
+                     * on or off
                      */
                     std::string m_includeSubDomains;
                     bool m_includeSubDomainsHasBeenSet;
 
                     /**
-                     * <p>on or off</p>
+                     * on or off
                      */
                     std::string m_preload;
                     bool m_preloadHasBeenSet;

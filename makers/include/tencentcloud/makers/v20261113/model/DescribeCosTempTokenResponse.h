@@ -73,8 +73,8 @@ namespace TencentCloud
                     bool RegionHasBeenSet() const;
 
                     /**
-                     * 获取<p>Upload path, format: appId/projectName/timestamp</p>
-                     * @return TargetPath <p>Upload path, format: appId/projectName/timestamp</p>
+                     * 获取<p>Upload path in the format of appId/projectName/timestamp</p>
+                     * @return TargetPath <p>Upload path in the format of appId/projectName/timestamp</p>
                      * 
                      */
                     std::string GetTargetPath() const;
@@ -87,8 +87,8 @@ namespace TencentCloud
                     bool TargetPathHasBeenSet() const;
 
                     /**
-                     * 获取<p>Temporary key expiration time in Unix seconds</p>
-                     * @return ExpiredTime <p>Temporary key expiration time in Unix seconds</p>
+                     * 获取<p>Expiration time of the temporary key, in Unix seconds</p>
+                     * @return ExpiredTime <p>Expiration time of the temporary key, in Unix seconds</p>
                      * 
                      */
                     int64_t GetExpiredTime() const;
@@ -101,8 +101,8 @@ namespace TencentCloud
                     bool ExpiredTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Time when the temporary key expires in ISO 8601</p>
-                     * @return Expiration <p>Time when the temporary key expires in ISO 8601</p>
+                     * 获取<p>Expiration time of the temporary key, in ISO 8601 format</p>
+                     * @return Expiration <p>Expiration time of the temporary key, in ISO 8601 format</p>
                      * 
                      */
                     std::string GetExpiration() const;
@@ -143,19 +143,19 @@ namespace TencentCloud
                     bool m_regionHasBeenSet;
 
                     /**
-                     * <p>Upload path, format: appId/projectName/timestamp</p>
+                     * <p>Upload path in the format of appId/projectName/timestamp</p>
                      */
                     std::string m_targetPath;
                     bool m_targetPathHasBeenSet;
 
                     /**
-                     * <p>Temporary key expiration time in Unix seconds</p>
+                     * <p>Expiration time of the temporary key, in Unix seconds</p>
                      */
                     int64_t m_expiredTime;
                     bool m_expiredTimeHasBeenSet;
 
                     /**
-                     * <p>Time when the temporary key expires in ISO 8601</p>
+                     * <p>Expiration time of the temporary key, in ISO 8601 format</p>
                      */
                     std::string m_expiration;
                     bool m_expirationHasBeenSet;

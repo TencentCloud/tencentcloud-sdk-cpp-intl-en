@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Makers site ID</p>
-                     * @return ZoneId <p>Makers site ID</p>
+                     * 获取<p>Makers site ID.</p>
+                     * @return ZoneId <p>Makers site ID.</p>
                      * 
                      */
                     std::string GetZoneId() const;
 
                     /**
-                     * 设置<p>Makers site ID</p>
-                     * @param _zoneId <p>Makers site ID</p>
+                     * 设置<p>Makers site ID.</p>
+                     * @param _zoneId <p>Makers site ID.</p>
                      * 
                      */
                     void SetZoneId(const std::string& _zoneId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Project ID</p>
-                     * @return ProjectId <p>Project ID</p>
+                     * 获取<p>Project ID.</p>
+                     * @return ProjectId <p>Project ID.</p>
                      * 
                      */
                     std::string GetProjectId() const;
 
                     /**
-                     * 设置<p>Project ID</p>
-                     * @param _projectId <p>Project ID</p>
+                     * 设置<p>Project ID.</p>
+                     * @param _projectId <p>Project ID.</p>
                      * 
                      */
                     void SetProjectId(const std::string& _projectId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Operation type. Currently, Ban indicates banning a project, and Normal indicates unbanning a project.</p><p>Valid values:</p><ul><li>Ban: Ban a project</li><li>Normal: Unban a project</li></ul>
-                     * @return Status <p>Operation type. Currently, Ban indicates banning a project, and Normal indicates unbanning a project.</p><p>Valid values:</p><ul><li>Ban: Ban a project</li><li>Normal: Unban a project</li></ul>
+                     * 获取<p>Operation type. Currently, Ban indicates blocking a project, and Normal indicates unblocking a project.</p><p>Valid values:</p><ul><li>Ban: Block a project.</li><li>Normal: Unblock a project.</li></ul>
+                     * @return Status <p>Operation type. Currently, Ban indicates blocking a project, and Normal indicates unblocking a project.</p><p>Valid values:</p><ul><li>Ban: Block a project.</li><li>Normal: Unblock a project.</li></ul>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置<p>Operation type. Currently, Ban indicates banning a project, and Normal indicates unbanning a project.</p><p>Valid values:</p><ul><li>Ban: Ban a project</li><li>Normal: Unban a project</li></ul>
-                     * @param _status <p>Operation type. Currently, Ban indicates banning a project, and Normal indicates unbanning a project.</p><p>Valid values:</p><ul><li>Ban: Ban a project</li><li>Normal: Unban a project</li></ul>
+                     * 设置<p>Operation type. Currently, Ban indicates blocking a project, and Normal indicates unblocking a project.</p><p>Valid values:</p><ul><li>Ban: Block a project.</li><li>Normal: Unblock a project.</li></ul>
+                     * @param _status <p>Operation type. Currently, Ban indicates blocking a project, and Normal indicates unblocking a project.</p><p>Valid values:</p><ul><li>Ban: Block a project.</li><li>Normal: Unblock a project.</li></ul>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Makers site ID</p>
+                     * <p>Makers site ID.</p>
                      */
                     std::string m_zoneId;
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Project ID</p>
+                     * <p>Project ID.</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * <p>Operation type. Currently, Ban indicates banning a project, and Normal indicates unbanning a project.</p><p>Valid values:</p><ul><li>Ban: Ban a project</li><li>Normal: Unban a project</li></ul>
+                     * <p>Operation type. Currently, Ban indicates blocking a project, and Normal indicates unblocking a project.</p><p>Valid values:</p><ul><li>Ban: Block a project.</li><li>Normal: Unblock a project.</li></ul>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;

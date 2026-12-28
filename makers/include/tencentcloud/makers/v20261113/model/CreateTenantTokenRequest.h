@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Tenant ID, up to 64 characters. Sub-tokens can only access projects created with the same TenantId.</p>
-                     * @return TenantId <p>Tenant ID, up to 64 characters. Sub-tokens can only access projects created with the same TenantId.</p>
+                     * 获取<p>Tenant ID, up to 64 characters. A sub-token can only access projects created with the same TenantId.</p>
+                     * @return TenantId <p>Tenant ID, up to 64 characters. A sub-token can only access projects created with the same TenantId.</p>
                      * 
                      */
                     std::string GetTenantId() const;
 
                     /**
-                     * 设置<p>Tenant ID, up to 64 characters. Sub-tokens can only access projects created with the same TenantId.</p>
-                     * @param _tenantId <p>Tenant ID, up to 64 characters. Sub-tokens can only access projects created with the same TenantId.</p>
+                     * 设置<p>Tenant ID, up to 64 characters. A sub-token can only access projects created with the same TenantId.</p>
+                     * @param _tenantId <p>Tenant ID, up to 64 characters. A sub-token can only access projects created with the same TenantId.</p>
                      * 
                      */
                     void SetTenantId(const std::string& _tenantId);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool TenantIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Validity period, starting from the time of issuance.</p><p>Value range: [10, 315360000].</p><p>Unit: second</p>
-                     * @return Expired <p>Validity period, starting from the time of issuance.</p><p>Value range: [10, 315360000].</p><p>Unit: second</p>
+                     * 获取<p>Validity period, starting from the time of issuance.</p><p>Value range: [10, 315360000]</p><p>Unit: second</p>
+                     * @return Expired <p>Validity period, starting from the time of issuance.</p><p>Value range: [10, 315360000]</p><p>Unit: second</p>
                      * 
                      */
                     int64_t GetExpired() const;
 
                     /**
-                     * 设置<p>Validity period, starting from the time of issuance.</p><p>Value range: [10, 315360000].</p><p>Unit: second</p>
-                     * @param _expired <p>Validity period, starting from the time of issuance.</p><p>Value range: [10, 315360000].</p><p>Unit: second</p>
+                     * 设置<p>Validity period, starting from the time of issuance.</p><p>Value range: [10, 315360000]</p><p>Unit: second</p>
+                     * @param _expired <p>Validity period, starting from the time of issuance.</p><p>Value range: [10, 315360000]</p><p>Unit: second</p>
                      * 
                      */
                     void SetExpired(const int64_t& _expired);
@@ -141,13 +141,13 @@ namespace TencentCloud
                     bool m_nameHasBeenSet;
 
                     /**
-                     * <p>Tenant ID, up to 64 characters. Sub-tokens can only access projects created with the same TenantId.</p>
+                     * <p>Tenant ID, up to 64 characters. A sub-token can only access projects created with the same TenantId.</p>
                      */
                     std::string m_tenantId;
                     bool m_tenantIdHasBeenSet;
 
                     /**
-                     * <p>Validity period, starting from the time of issuance.</p><p>Value range: [10, 315360000].</p><p>Unit: second</p>
+                     * <p>Validity period, starting from the time of issuance.</p><p>Value range: [10, 315360000]</p><p>Unit: second</p>
                      */
                     int64_t m_expired;
                     bool m_expiredHasBeenSet;

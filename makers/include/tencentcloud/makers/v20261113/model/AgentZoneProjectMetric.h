@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Call details of a single Agent project under the site
+                * Call details of a single Agent project under the site.
                 */
                 class AgentZoneProjectMetric : public AbstractModel
                 {
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ProjectNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of Agent invocations</p>
-                     * @return AgentCall <p>Number of Agent invocations</p>
+                     * 获取<p>Number of Agent calls.</p>
+                     * @return AgentCall <p>Number of Agent calls.</p>
                      * 
                      */
                     int64_t GetAgentCall() const;
 
                     /**
-                     * 设置<p>Number of Agent invocations</p>
-                     * @param _agentCall <p>Number of Agent invocations</p>
+                     * 设置<p>Number of Agent calls.</p>
+                     * @param _agentCall <p>Number of Agent calls.</p>
                      * 
                      */
                     void SetAgentCall(const int64_t& _agentCall);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool AgentCallHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of model invocations</p>
-                     * @return ModelCall <p>Number of model invocations</p>
+                     * 获取<p>Number of model calls.</p>
+                     * @return ModelCall <p>Number of model calls.</p>
                      * 
                      */
                     int64_t GetModelCall() const;
 
                     /**
-                     * 设置<p>Number of model invocations</p>
-                     * @param _modelCall <p>Number of model invocations</p>
+                     * 设置<p>Number of model calls.</p>
+                     * @param _modelCall <p>Number of model calls.</p>
                      * 
                      */
                     void SetModelCall(const int64_t& _modelCall);
@@ -145,13 +145,13 @@ namespace TencentCloud
                     bool m_projectNameHasBeenSet;
 
                     /**
-                     * <p>Number of Agent invocations</p>
+                     * <p>Number of Agent calls.</p>
                      */
                     int64_t m_agentCall;
                     bool m_agentCallHasBeenSet;
 
                     /**
-                     * <p>Number of model invocations</p>
+                     * <p>Number of model calls.</p>
                      */
                     int64_t m_modelCall;
                     bool m_modelCallHasBeenSet;

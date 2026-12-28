@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Domain item for binding a custom domain
+                * Domain item for binding a custom domain name
                 */
                 class CustomDomainInput : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Domain name.</p>
-                     * @return Domain <p>Domain name.</p>
+                     * 获取<p>Domain name</p>
+                     * @return Domain <p>Domain name</p>
                      * 
                      */
                     std::string GetDomain() const;
 
                     /**
-                     * 设置<p>Domain name.</p>
-                     * @param _domain <p>Domain name.</p>
+                     * 设置<p>Domain name</p>
+                     * @param _domain <p>Domain name</p>
                      * 
                      */
                     void SetDomain(const std::string& _domain);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool CertificateIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Verification status. Verify, Pass, Fail</p>
-                     * @return Status <p>Verification status. Verify, Pass, Fail</p>
+                     * 获取<p>Verification status. Valid values: Verify, Pass, and Fail.</p>
+                     * @return Status <p>Verification status. Valid values: Verify, Pass, and Fail.</p>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置<p>Verification status. Verify, Pass, Fail</p>
-                     * @param _status <p>Verification status. Verify, Pass, Fail</p>
+                     * 设置<p>Verification status. Valid values: Verify, Pass, and Fail.</p>
+                     * @param _status <p>Verification status. Valid values: Verify, Pass, and Fail.</p>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether not to apply for a certificate.</p>
-                     * @return NoCertificate <p>Whether not to apply for a certificate.</p>
+                     * 获取<p>Whether to not apply for a certificate</p>
+                     * @return NoCertificate <p>Whether to not apply for a certificate</p>
                      * 
                      */
                     bool GetNoCertificate() const;
 
                     /**
-                     * 设置<p>Whether not to apply for a certificate.</p>
-                     * @param _noCertificate <p>Whether not to apply for a certificate.</p>
+                     * 设置<p>Whether to not apply for a certificate</p>
+                     * @param _noCertificate <p>Whether to not apply for a certificate</p>
                      * 
                      */
                     void SetNoCertificate(const bool& _noCertificate);
@@ -133,7 +133,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Domain name.</p>
+                     * <p>Domain name</p>
                      */
                     std::string m_domain;
                     bool m_domainHasBeenSet;
@@ -145,13 +145,13 @@ namespace TencentCloud
                     bool m_certificateIdHasBeenSet;
 
                     /**
-                     * <p>Verification status. Verify, Pass, Fail</p>
+                     * <p>Verification status. Valid values: Verify, Pass, and Fail.</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * <p>Whether not to apply for a certificate.</p>
+                     * <p>Whether to not apply for a certificate</p>
                      */
                     bool m_noCertificate;
                     bool m_noCertificateHasBeenSet;

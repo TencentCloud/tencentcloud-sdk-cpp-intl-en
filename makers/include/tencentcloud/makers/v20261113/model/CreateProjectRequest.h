@@ -401,15 +401,15 @@ namespace TencentCloud
                     bool RepoBranchHasBeenSet() const;
 
                     /**
-                     * 获取<p>Initial environment variable.</p>
-                     * @return EnvVars <p>Initial environment variable.</p>
+                     * 获取<p>Initial environment variables.</p>
+                     * @return EnvVars <p>Initial environment variables.</p>
                      * 
                      */
                     std::vector<EnvVar> GetEnvVars() const;
 
                     /**
-                     * 设置<p>Initial environment variable.</p>
-                     * @param _envVars <p>Initial environment variable.</p>
+                     * 设置<p>Initial environment variables.</p>
+                     * @param _envVars <p>Initial environment variables.</p>
                      * 
                      */
                     void SetEnvVars(const std::vector<EnvVar>& _envVars);
@@ -464,15 +464,15 @@ namespace TencentCloud
                     bool CodingProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
-                     * @return BuildMachine <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+                     * 获取<p>Build specifications.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro plan and above. If declared in a lower-tier plan, it will be processed as standard and a prompt to upgrade will be issued.</li></ul>
+                     * @return BuildMachine <p>Build specifications.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro plan and above. If declared in a lower-tier plan, it will be processed as standard and a prompt to upgrade will be issued.</li></ul>
                      * 
                      */
                     std::string GetBuildMachine() const;
 
                     /**
-                     * 设置<p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
-                     * @param _buildMachine <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+                     * 设置<p>Build specifications.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro plan and above. If declared in a lower-tier plan, it will be processed as standard and a prompt to upgrade will be issued.</li></ul>
+                     * @param _buildMachine <p>Build specifications.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro plan and above. If declared in a lower-tier plan, it will be processed as standard and a prompt to upgrade will be issued.</li></ul>
                      * 
                      */
                     void SetBuildMachine(const std::string& _buildMachine);
@@ -589,7 +589,7 @@ namespace TencentCloud
                     bool m_repoBranchHasBeenSet;
 
                     /**
-                     * <p>Initial environment variable.</p>
+                     * <p>Initial environment variables.</p>
                      */
                     std::vector<EnvVar> m_envVars;
                     bool m_envVarsHasBeenSet;
@@ -607,7 +607,7 @@ namespace TencentCloud
                     bool m_codingProjectIdHasBeenSet;
 
                     /**
-                     * <p>Build specification.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro and higher plans. If declared in a lower plan, it is processed as standard and a prompt to upgrade is displayed.</li></ul>
+                     * <p>Build specifications.</p><p>Valid values:</p><ul><li>standard: 4C6G, the default specification, available for all plans.</li><li>enhanced: 8C14G, available for Pro plan and above. If declared in a lower-tier plan, it will be processed as standard and a prompt to upgrade will be issued.</li></ul>
                      */
                     std::string m_buildMachine;
                     bool m_buildMachineHasBeenSet;

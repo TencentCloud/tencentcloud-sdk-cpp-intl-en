@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Domain name.</p>
-                     * @return Domain <p>Domain name.</p>
+                     * 获取<p>Domain name</p>
+                     * @return Domain <p>Domain name</p>
                      * 
                      */
                     std::string GetDomain() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool DomainHasBeenSet() const;
 
                     /**
-                     * 获取<p>Domain configuration ID</p>
-                     * @return Id <p>Domain configuration ID</p>
+                     * 获取<p>Domain name configuration ID</p>
+                     * @return Id <p>Domain name configuration ID</p>
                      * 
                      */
                     std::string GetId() const;
@@ -74,13 +74,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Domain name.</p>
+                     * <p>Domain name</p>
                      */
                     std::string m_domain;
                     bool m_domainHasBeenSet;
 
                     /**
-                     * <p>Domain configuration ID</p>
+                     * <p>Domain name configuration ID</p>
                      */
                     std::string m_id;
                     bool m_idHasBeenSet;

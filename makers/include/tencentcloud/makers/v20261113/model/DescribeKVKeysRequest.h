@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
-                     * @return NamespaceId <p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
+                     * 获取<p>KV namespace ID under the site. It must contain at least one non-whitespace character.</p>
+                     * @return NamespaceId <p>KV namespace ID under the site. It must contain at least one non-whitespace character.</p>
                      * 
                      */
                     std::string GetNamespaceId() const;
 
                     /**
-                     * 设置<p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
-                     * @param _namespaceId <p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
+                     * 设置<p>KV namespace ID under the site. It must contain at least one non-whitespace character.</p>
+                     * @param _namespaceId <p>KV namespace ID under the site. It must contain at least one non-whitespace character.</p>
                      * 
                      */
                     void SetNamespaceId(const std::string& _namespaceId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool NamespaceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Filter by key prefix. Omit this parameter to disable filtering. If provided, it must be 1–512 bytes of UTF-8 text, with spaces preserved. C0/C1 control characters (including DEL) and unpaired UTF-16 surrogates are not allowed.</p>
-                     * @return Prefix <p>Filter by key prefix. Omit this parameter to disable filtering. If provided, it must be 1–512 bytes of UTF-8 text, with spaces preserved. C0/C1 control characters (including DEL) and unpaired UTF-16 surrogates are not allowed.</p>
+                     * 获取<p>Key prefix filter. Omit this parameter if no filtering is needed. If provided, it must be 1–512 bytes of UTF-8 text, with spaces preserved. C0/C1 control characters (including DEL) and unpaired UTF-16 surrogates are not allowed.</p>
+                     * @return Prefix <p>Key prefix filter. Omit this parameter if no filtering is needed. If provided, it must be 1–512 bytes of UTF-8 text, with spaces preserved. C0/C1 control characters (including DEL) and unpaired UTF-16 surrogates are not allowed.</p>
                      * 
                      */
                     std::string GetPrefix() const;
 
                     /**
-                     * 设置<p>Filter by key prefix. Omit this parameter to disable filtering. If provided, it must be 1–512 bytes of UTF-8 text, with spaces preserved. C0/C1 control characters (including DEL) and unpaired UTF-16 surrogates are not allowed.</p>
-                     * @param _prefix <p>Filter by key prefix. Omit this parameter to disable filtering. If provided, it must be 1–512 bytes of UTF-8 text, with spaces preserved. C0/C1 control characters (including DEL) and unpaired UTF-16 surrogates are not allowed.</p>
+                     * 设置<p>Key prefix filter. Omit this parameter if no filtering is needed. If provided, it must be 1–512 bytes of UTF-8 text, with spaces preserved. C0/C1 control characters (including DEL) and unpaired UTF-16 surrogates are not allowed.</p>
+                     * @param _prefix <p>Key prefix filter. Omit this parameter if no filtering is needed. If provided, it must be 1–512 bytes of UTF-8 text, with spaces preserved. C0/C1 control characters (including DEL) and unpaired UTF-16 surrogates are not allowed.</p>
                      * 
                      */
                     void SetPrefix(const std::string& _prefix);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool PrefixHasBeenSet() const;
 
                     /**
-                     * 获取<p>Opaque pagination cursor. It must be 1–4096 bytes of UTF-8 text, and unpaired UTF-16 surrogates are not allowed. Omit this parameter for the first page. For subsequent pages, pass the non-empty NextCursor from the previous page as-is. Do not pass an empty string.</p>
-                     * @return Cursor <p>Opaque pagination cursor. It must be 1–4096 bytes of UTF-8 text, and unpaired UTF-16 surrogates are not allowed. Omit this parameter for the first page. For subsequent pages, pass the non-empty NextCursor from the previous page as-is. Do not pass an empty string.</p>
+                     * 获取<p>Opaque pagination cursor. It must be 1–4096 bytes of UTF-8 text, and unpaired UTF-16 surrogates are not allowed. Omit it on the first page. For subsequent pages, pass the non-empty NextCursor from the previous page as is. Do not pass an empty string.</p>
+                     * @return Cursor <p>Opaque pagination cursor. It must be 1–4096 bytes of UTF-8 text, and unpaired UTF-16 surrogates are not allowed. Omit it on the first page. For subsequent pages, pass the non-empty NextCursor from the previous page as is. Do not pass an empty string.</p>
                      * 
                      */
                     std::string GetCursor() const;
 
                     /**
-                     * 设置<p>Opaque pagination cursor. It must be 1–4096 bytes of UTF-8 text, and unpaired UTF-16 surrogates are not allowed. Omit this parameter for the first page. For subsequent pages, pass the non-empty NextCursor from the previous page as-is. Do not pass an empty string.</p>
-                     * @param _cursor <p>Opaque pagination cursor. It must be 1–4096 bytes of UTF-8 text, and unpaired UTF-16 surrogates are not allowed. Omit this parameter for the first page. For subsequent pages, pass the non-empty NextCursor from the previous page as-is. Do not pass an empty string.</p>
+                     * 设置<p>Opaque pagination cursor. It must be 1–4096 bytes of UTF-8 text, and unpaired UTF-16 surrogates are not allowed. Omit it on the first page. For subsequent pages, pass the non-empty NextCursor from the previous page as is. Do not pass an empty string.</p>
+                     * @param _cursor <p>Opaque pagination cursor. It must be 1–4096 bytes of UTF-8 text, and unpaired UTF-16 surrogates are not allowed. Omit it on the first page. For subsequent pages, pass the non-empty NextCursor from the previous page as is. Do not pass an empty string.</p>
                      * 
                      */
                     void SetCursor(const std::string& _cursor);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool CursorHasBeenSet() const;
 
                     /**
-                     * 获取<p>Maximum number of keys to return per page. If omitted, the default value is 20. Valid range: 1–1000.</p>
-                     * @return Limit <p>Maximum number of keys to return per page. If omitted, the default value is 20. Valid range: 1–1000.</p>
+                     * 获取<p>Maximum number of keys to return per page. If omitted, the default value is 20. The value range is 1–1000.</p>
+                     * @return Limit <p>Maximum number of keys to return per page. If omitted, the default value is 20. The value range is 1–1000.</p>
                      * 
                      */
                     int64_t GetLimit() const;
 
                     /**
-                     * 设置<p>Maximum number of keys to return per page. If omitted, the default value is 20. Valid range: 1–1000.</p>
-                     * @param _limit <p>Maximum number of keys to return per page. If omitted, the default value is 20. Valid range: 1–1000.</p>
+                     * 设置<p>Maximum number of keys to return per page. If omitted, the default value is 20. The value range is 1–1000.</p>
+                     * @param _limit <p>Maximum number of keys to return per page. If omitted, the default value is 20. The value range is 1–1000.</p>
                      * 
                      */
                     void SetLimit(const int64_t& _limit);
@@ -156,25 +156,25 @@ namespace TencentCloud
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
+                     * <p>KV namespace ID under the site. It must contain at least one non-whitespace character.</p>
                      */
                     std::string m_namespaceId;
                     bool m_namespaceIdHasBeenSet;
 
                     /**
-                     * <p>Filter by key prefix. Omit this parameter to disable filtering. If provided, it must be 1–512 bytes of UTF-8 text, with spaces preserved. C0/C1 control characters (including DEL) and unpaired UTF-16 surrogates are not allowed.</p>
+                     * <p>Key prefix filter. Omit this parameter if no filtering is needed. If provided, it must be 1–512 bytes of UTF-8 text, with spaces preserved. C0/C1 control characters (including DEL) and unpaired UTF-16 surrogates are not allowed.</p>
                      */
                     std::string m_prefix;
                     bool m_prefixHasBeenSet;
 
                     /**
-                     * <p>Opaque pagination cursor. It must be 1–4096 bytes of UTF-8 text, and unpaired UTF-16 surrogates are not allowed. Omit this parameter for the first page. For subsequent pages, pass the non-empty NextCursor from the previous page as-is. Do not pass an empty string.</p>
+                     * <p>Opaque pagination cursor. It must be 1–4096 bytes of UTF-8 text, and unpaired UTF-16 surrogates are not allowed. Omit it on the first page. For subsequent pages, pass the non-empty NextCursor from the previous page as is. Do not pass an empty string.</p>
                      */
                     std::string m_cursor;
                     bool m_cursorHasBeenSet;
 
                     /**
-                     * <p>Maximum number of keys to return per page. If omitted, the default value is 20. Valid range: 1–1000.</p>
+                     * <p>Maximum number of keys to return per page. If omitted, the default value is 20. The value range is 1–1000.</p>
                      */
                     int64_t m_limit;
                     bool m_limitHasBeenSet;

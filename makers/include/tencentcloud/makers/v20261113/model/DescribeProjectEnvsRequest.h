@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Only return the variables of the environment slug</p>
-                     * @return Env <p>Only return the variables of the environment slug</p>
+                     * 获取<p>Only return variables for this environment slug.</p>
+                     * @return Env <p>Only return variables for this environment slug.</p>
                      * 
                      */
                     std::string GetEnv() const;
 
                     /**
-                     * 设置<p>Only return the variables of the environment slug</p>
-                     * @param _env <p>Only return the variables of the environment slug</p>
+                     * 设置<p>Only return variables for this environment slug.</p>
+                     * @param _env <p>Only return variables for this environment slug.</p>
                      * 
                      */
                     void SetEnv(const std::string& _env);
@@ -120,7 +120,7 @@ namespace TencentCloud
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * <p>Only return the variables of the environment slug</p>
+                     * <p>Only return variables for this environment slug.</p>
                      */
                     std::string m_env;
                     bool m_envHasBeenSet;

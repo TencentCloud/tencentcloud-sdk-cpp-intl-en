@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Makers site ID</p>
-                     * @return ZoneId <p>Makers site ID</p>
+                     * 获取<p>Makers site ID.</p>
+                     * @return ZoneId <p>Makers site ID.</p>
                      * 
                      */
                     std::string GetZoneId() const;
 
                     /**
-                     * 设置<p>Makers site ID</p>
-                     * @param _zoneId <p>Makers site ID</p>
+                     * 设置<p>Makers site ID.</p>
+                     * @param _zoneId <p>Makers site ID.</p>
                      * 
                      */
                     void SetZoneId(const std::string& _zoneId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>ID of the subscription to modify, that is, the SubscriptionId returned by CreateEventSubscriptions / DescribeEventSubscriptions</p>
-                     * @return SubscriptionId <p>ID of the subscription to modify, that is, the SubscriptionId returned by CreateEventSubscriptions / DescribeEventSubscriptions</p>
+                     * 获取<p>ID of the subscription to modify, that is, the SubscriptionId returned by CreateEventSubscriptions / DescribeEventSubscriptions.</p>
+                     * @return SubscriptionId <p>ID of the subscription to modify, that is, the SubscriptionId returned by CreateEventSubscriptions / DescribeEventSubscriptions.</p>
                      * 
                      */
                     std::string GetSubscriptionId() const;
 
                     /**
-                     * 设置<p>ID of the subscription to modify, that is, the SubscriptionId returned by CreateEventSubscriptions / DescribeEventSubscriptions</p>
-                     * @param _subscriptionId <p>ID of the subscription to modify, that is, the SubscriptionId returned by CreateEventSubscriptions / DescribeEventSubscriptions</p>
+                     * 设置<p>ID of the subscription to modify, that is, the SubscriptionId returned by CreateEventSubscriptions / DescribeEventSubscriptions.</p>
+                     * @param _subscriptionId <p>ID of the subscription to modify, that is, the SubscriptionId returned by CreateEventSubscriptions / DescribeEventSubscriptions.</p>
                      * 
                      */
                     void SetSubscriptionId(const std::string& _subscriptionId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool SubscriptionIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of subscribed project IDs. Each ID is 6 to 64 characters in length. If specified, the entire list is replaced. If not specified, the existing list remains unchanged</p>
-                     * @return ProjectIds <p>List of subscribed project IDs. Each ID is 6 to 64 characters in length. If specified, the entire list is replaced. If not specified, the existing list remains unchanged</p>
+                     * 获取<p>List of subscribed project IDs. Each ID is 6 to 64 characters in length. If specified, the existing list is replaced as a whole. If not specified, the list remains unchanged.</p>
+                     * @return ProjectIds <p>List of subscribed project IDs. Each ID is 6 to 64 characters in length. If specified, the existing list is replaced as a whole. If not specified, the list remains unchanged.</p>
                      * 
                      */
                     std::vector<std::string> GetProjectIds() const;
 
                     /**
-                     * 设置<p>List of subscribed project IDs. Each ID is 6 to 64 characters in length. If specified, the entire list is replaced. If not specified, the existing list remains unchanged</p>
-                     * @param _projectIds <p>List of subscribed project IDs. Each ID is 6 to 64 characters in length. If specified, the entire list is replaced. If not specified, the existing list remains unchanged</p>
+                     * 设置<p>List of subscribed project IDs. Each ID is 6 to 64 characters in length. If specified, the existing list is replaced as a whole. If not specified, the list remains unchanged.</p>
+                     * @param _projectIds <p>List of subscribed project IDs. Each ID is 6 to 64 characters in length. If specified, the existing list is replaced as a whole. If not specified, the list remains unchanged.</p>
                      * 
                      */
                     void SetProjectIds(const std::vector<std::string>& _projectIds);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool ProjectIdsHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of subscribed event types. If specified, at least 1 event type is required and the entire list is replaced. If not specified, the existing list remains unchanged. Valid values: deployment.created (deployment created), deployment.building (deployment building), deployment.succeeded (deployment succeeded), deployment.failed (deployment failed), deployment.promoted (deployment promoted), project.created (project created), project.deleted (project deleted), project.updated (project updated), domain.added (domain added), domain.verified (domain verified), domain.ssl.issued (domain certificate issued)</p>
-                     * @return EventTypes <p>List of subscribed event types. If specified, at least 1 event type is required and the entire list is replaced. If not specified, the existing list remains unchanged. Valid values: deployment.created (deployment created), deployment.building (deployment building), deployment.succeeded (deployment succeeded), deployment.failed (deployment failed), deployment.promoted (deployment promoted), project.created (project created), project.deleted (project deleted), project.updated (project updated), domain.added (domain added), domain.verified (domain verified), domain.ssl.issued (domain certificate issued)</p>
+                     * 获取<p>List of subscribed event types. If specified, at least one event type is required and the existing list is replaced as a whole. If not specified, the list remains unchanged. Valid values: deployment.created (deployment created), deployment.building (deployment building), deployment.succeeded (deployment succeeded), deployment.failed (deployment failed), deployment.promoted (deployment promoted), project.created (project created), project.deleted (project deleted), project.updated (project updated), domain.added (domain added), domain.verified (domain verified), domain.ssl.issued (domain certificate issued).</p>
+                     * @return EventTypes <p>List of subscribed event types. If specified, at least one event type is required and the existing list is replaced as a whole. If not specified, the list remains unchanged. Valid values: deployment.created (deployment created), deployment.building (deployment building), deployment.succeeded (deployment succeeded), deployment.failed (deployment failed), deployment.promoted (deployment promoted), project.created (project created), project.deleted (project deleted), project.updated (project updated), domain.added (domain added), domain.verified (domain verified), domain.ssl.issued (domain certificate issued).</p>
                      * 
                      */
                     std::vector<std::string> GetEventTypes() const;
 
                     /**
-                     * 设置<p>List of subscribed event types. If specified, at least 1 event type is required and the entire list is replaced. If not specified, the existing list remains unchanged. Valid values: deployment.created (deployment created), deployment.building (deployment building), deployment.succeeded (deployment succeeded), deployment.failed (deployment failed), deployment.promoted (deployment promoted), project.created (project created), project.deleted (project deleted), project.updated (project updated), domain.added (domain added), domain.verified (domain verified), domain.ssl.issued (domain certificate issued)</p>
-                     * @param _eventTypes <p>List of subscribed event types. If specified, at least 1 event type is required and the entire list is replaced. If not specified, the existing list remains unchanged. Valid values: deployment.created (deployment created), deployment.building (deployment building), deployment.succeeded (deployment succeeded), deployment.failed (deployment failed), deployment.promoted (deployment promoted), project.created (project created), project.deleted (project deleted), project.updated (project updated), domain.added (domain added), domain.verified (domain verified), domain.ssl.issued (domain certificate issued)</p>
+                     * 设置<p>List of subscribed event types. If specified, at least one event type is required and the existing list is replaced as a whole. If not specified, the list remains unchanged. Valid values: deployment.created (deployment created), deployment.building (deployment building), deployment.succeeded (deployment succeeded), deployment.failed (deployment failed), deployment.promoted (deployment promoted), project.created (project created), project.deleted (project deleted), project.updated (project updated), domain.added (domain added), domain.verified (domain verified), domain.ssl.issued (domain certificate issued).</p>
+                     * @param _eventTypes <p>List of subscribed event types. If specified, at least one event type is required and the existing list is replaced as a whole. If not specified, the list remains unchanged. Valid values: deployment.created (deployment created), deployment.building (deployment building), deployment.succeeded (deployment succeeded), deployment.failed (deployment failed), deployment.promoted (deployment promoted), project.created (project created), project.deleted (project deleted), project.updated (project updated), domain.added (domain added), domain.verified (domain verified), domain.ssl.issued (domain certificate issued).</p>
                      * 
                      */
                     void SetEventTypes(const std::vector<std::string>& _eventTypes);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool EventTypesHasBeenSet() const;
 
                     /**
-                     * 获取<p>Webhook push URL, up to 500 characters in length. If not specified, the existing URL remains unchanged</p>
-                     * @return TargetUrl <p>Webhook push URL, up to 500 characters in length. If not specified, the existing URL remains unchanged</p>
+                     * 获取<p>Webhook push URL, up to 500 characters. If not specified, it remains unchanged.</p>
+                     * @return TargetUrl <p>Webhook push URL, up to 500 characters. If not specified, it remains unchanged.</p>
                      * 
                      */
                     std::string GetTargetUrl() const;
 
                     /**
-                     * 设置<p>Webhook push URL, up to 500 characters in length. If not specified, the existing URL remains unchanged</p>
-                     * @param _targetUrl <p>Webhook push URL, up to 500 characters in length. If not specified, the existing URL remains unchanged</p>
+                     * 设置<p>Webhook push URL, up to 500 characters. If not specified, it remains unchanged.</p>
+                     * @param _targetUrl <p>Webhook push URL, up to 500 characters. If not specified, it remains unchanged.</p>
                      * 
                      */
                     void SetTargetUrl(const std::string& _targetUrl);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool TargetUrlHasBeenSet() const;
 
                     /**
-                     * 获取<p>Webhook authentication token, 8 to 128 characters in length. If not specified, the existing token remains unchanged</p>
-                     * @return WebhookToken <p>Webhook authentication token, 8 to 128 characters in length. If not specified, the existing token remains unchanged</p>
+                     * 获取<p>Webhook authentication Token, 8 to 128 characters in length. If not specified, it remains unchanged.</p>
+                     * @return WebhookToken <p>Webhook authentication Token, 8 to 128 characters in length. If not specified, it remains unchanged.</p>
                      * 
                      */
                     std::string GetWebhookToken() const;
 
                     /**
-                     * 设置<p>Webhook authentication token, 8 to 128 characters in length. If not specified, the existing token remains unchanged</p>
-                     * @param _webhookToken <p>Webhook authentication token, 8 to 128 characters in length. If not specified, the existing token remains unchanged</p>
+                     * 设置<p>Webhook authentication Token, 8 to 128 characters in length. If not specified, it remains unchanged.</p>
+                     * @param _webhookToken <p>Webhook authentication Token, 8 to 128 characters in length. If not specified, it remains unchanged.</p>
                      * 
                      */
                     void SetWebhookToken(const std::string& _webhookToken);
@@ -169,15 +169,15 @@ namespace TencentCloud
                     bool WebhookTokenHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether to enable the subscription. If not specified, the existing setting remains unchanged</p>
-                     * @return IsActive <p>Whether to enable the subscription. If not specified, the existing setting remains unchanged</p>
+                     * 获取<p>Whether to enable the subscription. If not specified, it remains unchanged.</p>
+                     * @return IsActive <p>Whether to enable the subscription. If not specified, it remains unchanged.</p>
                      * 
                      */
                     bool GetIsActive() const;
 
                     /**
-                     * 设置<p>Whether to enable the subscription. If not specified, the existing setting remains unchanged</p>
-                     * @param _isActive <p>Whether to enable the subscription. If not specified, the existing setting remains unchanged</p>
+                     * 设置<p>Whether to enable the subscription. If not specified, it remains unchanged.</p>
+                     * @param _isActive <p>Whether to enable the subscription. If not specified, it remains unchanged.</p>
                      * 
                      */
                     void SetIsActive(const bool& _isActive);
@@ -192,43 +192,43 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Makers site ID</p>
+                     * <p>Makers site ID.</p>
                      */
                     std::string m_zoneId;
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>ID of the subscription to modify, that is, the SubscriptionId returned by CreateEventSubscriptions / DescribeEventSubscriptions</p>
+                     * <p>ID of the subscription to modify, that is, the SubscriptionId returned by CreateEventSubscriptions / DescribeEventSubscriptions.</p>
                      */
                     std::string m_subscriptionId;
                     bool m_subscriptionIdHasBeenSet;
 
                     /**
-                     * <p>List of subscribed project IDs. Each ID is 6 to 64 characters in length. If specified, the entire list is replaced. If not specified, the existing list remains unchanged</p>
+                     * <p>List of subscribed project IDs. Each ID is 6 to 64 characters in length. If specified, the existing list is replaced as a whole. If not specified, the list remains unchanged.</p>
                      */
                     std::vector<std::string> m_projectIds;
                     bool m_projectIdsHasBeenSet;
 
                     /**
-                     * <p>List of subscribed event types. If specified, at least 1 event type is required and the entire list is replaced. If not specified, the existing list remains unchanged. Valid values: deployment.created (deployment created), deployment.building (deployment building), deployment.succeeded (deployment succeeded), deployment.failed (deployment failed), deployment.promoted (deployment promoted), project.created (project created), project.deleted (project deleted), project.updated (project updated), domain.added (domain added), domain.verified (domain verified), domain.ssl.issued (domain certificate issued)</p>
+                     * <p>List of subscribed event types. If specified, at least one event type is required and the existing list is replaced as a whole. If not specified, the list remains unchanged. Valid values: deployment.created (deployment created), deployment.building (deployment building), deployment.succeeded (deployment succeeded), deployment.failed (deployment failed), deployment.promoted (deployment promoted), project.created (project created), project.deleted (project deleted), project.updated (project updated), domain.added (domain added), domain.verified (domain verified), domain.ssl.issued (domain certificate issued).</p>
                      */
                     std::vector<std::string> m_eventTypes;
                     bool m_eventTypesHasBeenSet;
 
                     /**
-                     * <p>Webhook push URL, up to 500 characters in length. If not specified, the existing URL remains unchanged</p>
+                     * <p>Webhook push URL, up to 500 characters. If not specified, it remains unchanged.</p>
                      */
                     std::string m_targetUrl;
                     bool m_targetUrlHasBeenSet;
 
                     /**
-                     * <p>Webhook authentication token, 8 to 128 characters in length. If not specified, the existing token remains unchanged</p>
+                     * <p>Webhook authentication Token, 8 to 128 characters in length. If not specified, it remains unchanged.</p>
                      */
                     std::string m_webhookToken;
                     bool m_webhookTokenHasBeenSet;
 
                     /**
-                     * <p>Whether to enable the subscription. If not specified, the existing setting remains unchanged</p>
+                     * <p>Whether to enable the subscription. If not specified, it remains unchanged.</p>
                      */
                     bool m_isActive;
                     bool m_isActiveHasBeenSet;

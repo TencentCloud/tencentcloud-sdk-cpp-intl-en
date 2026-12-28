@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Image scanning mirror matching configuration
+                * Image scan image match configuration
                 */
                 class ImageScanAssetTarget : public AbstractModel
                 {
@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Target image match mode</p><p>Enumeration values:</p><ul><li>ALL: all images</li><li>MANUAL: select</li><li>AUTO_MATCH: auto-match</li></ul>
-                     * @return Mode <p>Target image match mode</p><p>Enumeration values:</p><ul><li>ALL: all images</li><li>MANUAL: select</li><li>AUTO_MATCH: auto-match</li></ul>
+                     * 获取<p>Target image match mode</p><p>Valid values:</p><ul><li>ALL: All images</li><li>MANUAL: Manual selection</li><li>AUTO_MATCH: Auto match</li></ul>
+                     * @return Mode <p>Target image match mode</p><p>Valid values:</p><ul><li>ALL: All images</li><li>MANUAL: Manual selection</li><li>AUTO_MATCH: Auto match</li></ul>
                      * 
                      */
                     std::string GetMode() const;
 
                     /**
-                     * 设置<p>Target image match mode</p><p>Enumeration values:</p><ul><li>ALL: all images</li><li>MANUAL: select</li><li>AUTO_MATCH: auto-match</li></ul>
-                     * @param _mode <p>Target image match mode</p><p>Enumeration values:</p><ul><li>ALL: all images</li><li>MANUAL: select</li><li>AUTO_MATCH: auto-match</li></ul>
+                     * 设置<p>Target image match mode</p><p>Valid values:</p><ul><li>ALL: All images</li><li>MANUAL: Manual selection</li><li>AUTO_MATCH: Auto match</li></ul>
+                     * @param _mode <p>Target image match mode</p><p>Valid values:</p><ul><li>ALL: All images</li><li>MANUAL: Manual selection</li><li>AUTO_MATCH: Auto match</li></ul>
                      * 
                      */
                     void SetMode(const std::string& _mode);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool ModeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Image id excluded from scan in mirror mode for all</p>
-                     * @return ExcludeImages <p>Image id excluded from scan in mirror mode for all</p>
+                     * 获取<p>IDs of images excluded from scanning in all-image mode</p>
+                     * @return ExcludeImages <p>IDs of images excluded from scanning in all-image mode</p>
                      * 
                      */
                     std::vector<std::string> GetExcludeImages() const;
 
                     /**
-                     * 设置<p>Image id excluded from scan in mirror mode for all</p>
-                     * @param _excludeImages <p>Image id excluded from scan in mirror mode for all</p>
+                     * 设置<p>IDs of images excluded from scanning in all-image mode</p>
+                     * @param _excludeImages <p>IDs of images excluded from scanning in all-image mode</p>
                      * 
                      */
                     void SetExcludeImages(const std::vector<std::string>& _excludeImages);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool ExcludeImagesHasBeenSet() const;
 
                     /**
-                     * 获取<p>id of the mirror that needs to be scanned in manual selection mode</p>
-                     * @return Images <p>id of the mirror that needs to be scanned in manual selection mode</p>
+                     * 获取<p>IDs of images to scan in manual selection mode</p>
+                     * @return Images <p>IDs of images to scan in manual selection mode</p>
                      * 
                      */
                     std::vector<std::string> GetImages() const;
 
                     /**
-                     * 设置<p>id of the mirror that needs to be scanned in manual selection mode</p>
-                     * @param _images <p>id of the mirror that needs to be scanned in manual selection mode</p>
+                     * 设置<p>IDs of images to scan in manual selection mode</p>
+                     * @param _images <p>IDs of images to scan in manual selection mode</p>
                      * 
                      */
                     void SetImages(const std::vector<std::string>& _images);
@@ -111,15 +111,15 @@ namespace TencentCloud
                     bool ImagesHasBeenSet() const;
 
                     /**
-                     * 获取<p>Matching configuration in auto-match mode</p>
-                     * @return AutoMatch <p>Matching configuration in auto-match mode</p>
+                     * 获取<p>Match configuration in auto match mode</p>
+                     * @return AutoMatch <p>Match configuration in auto match mode</p>
                      * 
                      */
                     ImageScanAutoMatchConfig GetAutoMatch() const;
 
                     /**
-                     * 设置<p>Matching configuration in auto-match mode</p>
-                     * @param _autoMatch <p>Matching configuration in auto-match mode</p>
+                     * 设置<p>Match configuration in auto match mode</p>
+                     * @param _autoMatch <p>Match configuration in auto match mode</p>
                      * 
                      */
                     void SetAutoMatch(const ImageScanAutoMatchConfig& _autoMatch);
@@ -134,25 +134,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Target image match mode</p><p>Enumeration values:</p><ul><li>ALL: all images</li><li>MANUAL: select</li><li>AUTO_MATCH: auto-match</li></ul>
+                     * <p>Target image match mode</p><p>Valid values:</p><ul><li>ALL: All images</li><li>MANUAL: Manual selection</li><li>AUTO_MATCH: Auto match</li></ul>
                      */
                     std::string m_mode;
                     bool m_modeHasBeenSet;
 
                     /**
-                     * <p>Image id excluded from scan in mirror mode for all</p>
+                     * <p>IDs of images excluded from scanning in all-image mode</p>
                      */
                     std::vector<std::string> m_excludeImages;
                     bool m_excludeImagesHasBeenSet;
 
                     /**
-                     * <p>id of the mirror that needs to be scanned in manual selection mode</p>
+                     * <p>IDs of images to scan in manual selection mode</p>
                      */
                     std::vector<std::string> m_images;
                     bool m_imagesHasBeenSet;
 
                     /**
-                     * <p>Matching configuration in auto-match mode</p>
+                     * <p>Match configuration in auto match mode</p>
                      */
                     ImageScanAutoMatchConfig m_autoMatch;
                     bool m_autoMatchHasBeenSet;

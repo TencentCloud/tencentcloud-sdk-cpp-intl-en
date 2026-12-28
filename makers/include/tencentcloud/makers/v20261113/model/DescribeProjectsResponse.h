@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>Project list</p>
-                     * @return Projects <p>Project list</p>
+                     * 获取<p>List of projects.</p>
+                     * @return Projects <p>List of projects.</p>
                      * 
                      */
                     std::vector<Project> GetProjects() const;
@@ -81,7 +81,7 @@ namespace TencentCloud
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * <p>Project list</p>
+                     * <p>List of projects.</p>
                      */
                     std::vector<Project> m_projects;
                     bool m_projectsHasBeenSet;

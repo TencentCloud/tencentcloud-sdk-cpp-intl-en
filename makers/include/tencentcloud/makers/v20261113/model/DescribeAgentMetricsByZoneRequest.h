@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Start time in Unix seconds (used together with EndTime; if not specified, TimeRange takes effect)</p>
-                     * @return StartTime <p>Start time in Unix seconds (used together with EndTime; if not specified, TimeRange takes effect)</p>
+                     * 获取<p>Start time in Unix seconds. It is used together with EndTime. If not specified, TimeRange takes effect.</p>
+                     * @return StartTime <p>Start time in Unix seconds. It is used together with EndTime. If not specified, TimeRange takes effect.</p>
                      * 
                      */
                     int64_t GetStartTime() const;
 
                     /**
-                     * 设置<p>Start time in Unix seconds (used together with EndTime; if not specified, TimeRange takes effect)</p>
-                     * @param _startTime <p>Start time in Unix seconds (used together with EndTime; if not specified, TimeRange takes effect)</p>
+                     * 设置<p>Start time in Unix seconds. It is used together with EndTime. If not specified, TimeRange takes effect.</p>
+                     * @param _startTime <p>Start time in Unix seconds. It is used together with EndTime. If not specified, TimeRange takes effect.</p>
                      * 
                      */
                     void SetStartTime(const int64_t& _startTime);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool EndTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Quick time range: 15min, 30min, 1hour, 6hour, 24hour, 3day, 7day, 14day, 30day. Default: 24hour</p>
-                     * @return TimeRange <p>Quick time range: 15min, 30min, 1hour, 6hour, 24hour, 3day, 7day, 14day, 30day. Default: 24hour</p>
+                     * 获取<p>Quick time range: 15min, 30min, 1hour, 6hour, 24hour, 3day, 7day, 14day, 30day. Default value: 24hour.</p>
+                     * @return TimeRange <p>Quick time range: 15min, 30min, 1hour, 6hour, 24hour, 3day, 7day, 14day, 30day. Default value: 24hour.</p>
                      * 
                      */
                     std::string GetTimeRange() const;
 
                     /**
-                     * 设置<p>Quick time range: 15min, 30min, 1hour, 6hour, 24hour, 3day, 7day, 14day, 30day. Default: 24hour</p>
-                     * @param _timeRange <p>Quick time range: 15min, 30min, 1hour, 6hour, 24hour, 3day, 7day, 14day, 30day. Default: 24hour</p>
+                     * 设置<p>Quick time range: 15min, 30min, 1hour, 6hour, 24hour, 3day, 7day, 14day, 30day. Default value: 24hour.</p>
+                     * @param _timeRange <p>Quick time range: 15min, 30min, 1hour, 6hour, 24hour, 3day, 7day, 14day, 30day. Default value: 24hour.</p>
                      * 
                      */
                     void SetTimeRange(const std::string& _timeRange);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool TimeRangeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Environment filter: all, production, preview. Default: all</p>
-                     * @return Environment <p>Environment filter: all, production, preview. Default: all</p>
+                     * 获取<p>Environment filter: all, production, preview. Default value: all.</p>
+                     * @return Environment <p>Environment filter: all, production, preview. Default value: all.</p>
                      * 
                      */
                     std::string GetEnvironment() const;
 
                     /**
-                     * 设置<p>Environment filter: all, production, preview. Default: all</p>
-                     * @param _environment <p>Environment filter: all, production, preview. Default: all</p>
+                     * 设置<p>Environment filter: all, production, preview. Default value: all.</p>
+                     * @param _environment <p>Environment filter: all, production, preview. Default value: all.</p>
                      * 
                      */
                     void SetEnvironment(const std::string& _environment);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool EnvironmentHasBeenSet() const;
 
                     /**
-                     * 获取<p>Page number (starting from 0; Skipped records = Offset × Limit). Applies only to Projects details</p>
-                     * @return Offset <p>Page number (starting from 0; Skipped records = Offset × Limit). Applies only to Projects details</p>
+                     * 获取<p>Page number, starting from 0. Skipped entries = Offset × Limit. This parameter applies only to Projects details.</p>
+                     * @return Offset <p>Page number, starting from 0. Skipped entries = Offset × Limit. This parameter applies only to Projects details.</p>
                      * 
                      */
                     int64_t GetOffset() const;
 
                     /**
-                     * 设置<p>Page number (starting from 0; Skipped records = Offset × Limit). Applies only to Projects details</p>
-                     * @param _offset <p>Page number (starting from 0; Skipped records = Offset × Limit). Applies only to Projects details</p>
+                     * 设置<p>Page number, starting from 0. Skipped entries = Offset × Limit. This parameter applies only to Projects details.</p>
+                     * @param _offset <p>Page number, starting from 0. Skipped entries = Offset × Limit. This parameter applies only to Projects details.</p>
                      * 
                      */
                     void SetOffset(const int64_t& _offset);
@@ -169,15 +169,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取<p>Maximum number of projects per page (1–100, default: 10). Applies only to Projects details</p>
-                     * @return Limit <p>Maximum number of projects per page (1–100, default: 10). Applies only to Projects details</p>
+                     * 获取<p>Maximum number of items per page (1–100, default: 10). This parameter applies only to Projects details.</p>
+                     * @return Limit <p>Maximum number of items per page (1–100, default: 10). This parameter applies only to Projects details.</p>
                      * 
                      */
                     int64_t GetLimit() const;
 
                     /**
-                     * 设置<p>Maximum number of projects per page (1–100, default: 10). Applies only to Projects details</p>
-                     * @param _limit <p>Maximum number of projects per page (1–100, default: 10). Applies only to Projects details</p>
+                     * 设置<p>Maximum number of items per page (1–100, default: 10). This parameter applies only to Projects details.</p>
+                     * @param _limit <p>Maximum number of items per page (1–100, default: 10). This parameter applies only to Projects details.</p>
                      * 
                      */
                     void SetLimit(const int64_t& _limit);
@@ -198,7 +198,7 @@ namespace TencentCloud
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Start time in Unix seconds (used together with EndTime; if not specified, TimeRange takes effect)</p>
+                     * <p>Start time in Unix seconds. It is used together with EndTime. If not specified, TimeRange takes effect.</p>
                      */
                     int64_t m_startTime;
                     bool m_startTimeHasBeenSet;
@@ -210,25 +210,25 @@ namespace TencentCloud
                     bool m_endTimeHasBeenSet;
 
                     /**
-                     * <p>Quick time range: 15min, 30min, 1hour, 6hour, 24hour, 3day, 7day, 14day, 30day. Default: 24hour</p>
+                     * <p>Quick time range: 15min, 30min, 1hour, 6hour, 24hour, 3day, 7day, 14day, 30day. Default value: 24hour.</p>
                      */
                     std::string m_timeRange;
                     bool m_timeRangeHasBeenSet;
 
                     /**
-                     * <p>Environment filter: all, production, preview. Default: all</p>
+                     * <p>Environment filter: all, production, preview. Default value: all.</p>
                      */
                     std::string m_environment;
                     bool m_environmentHasBeenSet;
 
                     /**
-                     * <p>Page number (starting from 0; Skipped records = Offset × Limit). Applies only to Projects details</p>
+                     * <p>Page number, starting from 0. Skipped entries = Offset × Limit. This parameter applies only to Projects details.</p>
                      */
                     int64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * <p>Maximum number of projects per page (1–100, default: 10). Applies only to Projects details</p>
+                     * <p>Maximum number of items per page (1–100, default: 10). This parameter applies only to Projects details.</p>
                      */
                     int64_t m_limit;
                     bool m_limitHasBeenSet;

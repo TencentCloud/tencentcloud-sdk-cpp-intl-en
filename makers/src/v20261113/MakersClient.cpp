@@ -2640,6 +2640,56 @@ MakersClient::ModifyDatabaseBindingOutcomeCallable MakersClient::ModifyDatabaseB
     return prom->get_future();
 }
 
+MakersClient::ModifyDomainHttpConfigOutcome MakersClient::ModifyDomainHttpConfig(const ModifyDomainHttpConfigRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyDomainHttpConfig");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyDomainHttpConfigResponse rsp = ModifyDomainHttpConfigResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyDomainHttpConfigOutcome(rsp);
+        else
+            return ModifyDomainHttpConfigOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyDomainHttpConfigOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::ModifyDomainHttpConfigAsync(const ModifyDomainHttpConfigRequest& request, const ModifyDomainHttpConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyDomainHttpConfigRequest&;
+    using Resp = ModifyDomainHttpConfigResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyDomainHttpConfig", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::ModifyDomainHttpConfigOutcomeCallable MakersClient::ModifyDomainHttpConfigCallable(const ModifyDomainHttpConfigRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyDomainHttpConfigOutcome>>();
+    ModifyDomainHttpConfigAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const ModifyDomainHttpConfigRequest&,
+        ModifyDomainHttpConfigOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 MakersClient::ModifyEnvironmentOutcome MakersClient::ModifyEnvironment(const ModifyEnvironmentRequest &request)
 {
     auto outcome = MakeRequest(request, "ModifyEnvironment");

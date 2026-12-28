@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool DatabaseIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Tables and views under public.</p>
-                     * @return Tables <p>Tables and views under public.</p>
+                     * 获取<p>Tables and views in the public schema.</p>
+                     * @return Tables <p>Tables and views in the public schema.</p>
                      * 
                      */
                     std::vector<DatabaseTable> GetTables() const;
@@ -81,7 +81,7 @@ namespace TencentCloud
                     bool m_databaseIdHasBeenSet;
 
                     /**
-                     * <p>Tables and views under public.</p>
+                     * <p>Tables and views in the public schema.</p>
                      */
                     std::vector<DatabaseTable> m_tables;
                     bool m_tablesHasBeenSet;

@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Time series point of maximum and average values for cloud functions and Agent
+                * Time series points of maximum and average values for cloud functions and agents.
                 */
                 class CloudFunctionMaxAvgPoint : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Bucket start UTC timestamp in milliseconds</p>
-                     * @return Ts <p>Bucket start UTC timestamp in milliseconds</p>
+                     * 获取<p>Bucket start time in UTC milliseconds.</p>
+                     * @return Ts <p>Bucket start time in UTC milliseconds.</p>
                      * 
                      */
                     int64_t GetTs() const;
 
                     /**
-                     * 设置<p>Bucket start UTC timestamp in milliseconds</p>
-                     * @param _ts <p>Bucket start UTC timestamp in milliseconds</p>
+                     * 设置<p>Bucket start time in UTC milliseconds.</p>
+                     * @param _ts <p>Bucket start time in UTC milliseconds.</p>
                      * 
                      */
                     void SetTs(const int64_t& _ts);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool TsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Peak value in the interval</p>
-                     * @return Max <p>Peak value in the interval</p>
+                     * 获取<p>Peak value in the interval.</p>
+                     * @return Max <p>Peak value in the interval.</p>
                      * 
                      */
                     double GetMax() const;
 
                     /**
-                     * 设置<p>Peak value in the interval</p>
-                     * @param _max <p>Peak value in the interval</p>
+                     * 设置<p>Peak value in the interval.</p>
+                     * @param _max <p>Peak value in the interval.</p>
                      * 
                      */
                     void SetMax(const double& _max);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool MaxHasBeenSet() const;
 
                     /**
-                     * 获取<p>Average value in the interval. If there is no invocation, the value is null.</p>
-                     * @return Avg <p>Average value in the interval. If there is no invocation, the value is null.</p>
+                     * 获取<p>Average value in the interval. If there are no invocations, the value is null.</p>
+                     * @return Avg <p>Average value in the interval. If there are no invocations, the value is null.</p>
                      * 
                      */
                     double GetAvg() const;
 
                     /**
-                     * 设置<p>Average value in the interval. If there is no invocation, the value is null.</p>
-                     * @param _avg <p>Average value in the interval. If there is no invocation, the value is null.</p>
+                     * 设置<p>Average value in the interval. If there are no invocations, the value is null.</p>
+                     * @param _avg <p>Average value in the interval. If there are no invocations, the value is null.</p>
                      * 
                      */
                     void SetAvg(const double& _avg);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Bucket start UTC timestamp in milliseconds</p>
+                     * <p>Bucket start time in UTC milliseconds.</p>
                      */
                     int64_t m_ts;
                     bool m_tsHasBeenSet;
 
                     /**
-                     * <p>Peak value in the interval</p>
+                     * <p>Peak value in the interval.</p>
                      */
                     double m_max;
                     bool m_maxHasBeenSet;
 
                     /**
-                     * <p>Average value in the interval. If there is no invocation, the value is null.</p>
+                     * <p>Average value in the interval. If there are no invocations, the value is null.</p>
                      */
                     double m_avg;
                     bool m_avgHasBeenSet;

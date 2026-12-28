@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Forced HTTPS redirection
+                * Forced HTTPS redirect
                 */
                 class ForceRedirectConfig : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>on or off</p>
-                     * @return Switch <p>on or off</p>
+                     * 获取on or off
+                     * @return Switch on or off
                      * 
                      */
                     std::string GetSwitch() const;
 
                     /**
-                     * 设置<p>on or off</p>
-                     * @param _switch <p>on or off</p>
+                     * 设置on or off
+                     * @param _switch on or off
                      * 
                      */
                     void SetSwitch(const std::string& _switch);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool SwitchHasBeenSet() const;
 
                     /**
-                     * 获取<p>301,302,307,308</p>
-                     * @return RedirectStatusCode <p>301,302,307,308</p>
+                     * 获取301,302,307,308
+                     * @return RedirectStatusCode 301,302,307,308
                      * 
                      */
                     int64_t GetRedirectStatusCode() const;
 
                     /**
-                     * 设置<p>301,302,307,308</p>
-                     * @param _redirectStatusCode <p>301,302,307,308</p>
+                     * 设置301,302,307,308
+                     * @param _redirectStatusCode 301,302,307,308
                      * 
                      */
                     void SetRedirectStatusCode(const int64_t& _redirectStatusCode);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>on or off</p>
+                     * on or off
                      */
                     std::string m_switch;
                     bool m_switchHasBeenSet;
 
                     /**
-                     * <p>301,302,307,308</p>
+                     * 301,302,307,308
                      */
                     int64_t m_redirectStatusCode;
                     bool m_redirectStatusCodeHasBeenSet;

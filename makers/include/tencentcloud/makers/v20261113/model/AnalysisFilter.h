@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Analysis query filter conditions
+                * Analysis query filter conditions.
                 */
                 class AnalysisFilter : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Filter field name, such as domain, host, and functionName</p>
-                     * @return Key <p>Filter field name, such as domain, host, and functionName</p>
+                     * 获取<p>Filter field name, such as domain, host, and functionName.</p>
+                     * @return Key <p>Filter field name, such as domain, host, and functionName.</p>
                      * 
                      */
                     std::string GetKey() const;
 
                     /**
-                     * 设置<p>Filter field name, such as domain, host, and functionName</p>
-                     * @param _key <p>Filter field name, such as domain, host, and functionName</p>
+                     * 设置<p>Filter field name, such as domain, host, and functionName.</p>
+                     * @param _key <p>Filter field name, such as domain, host, and functionName.</p>
                      * 
                      */
                     void SetKey(const std::string& _key);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool KeyHasBeenSet() const;
 
                     /**
-                     * 获取<p>Operator: equals, notEquals, include, notInclude, startWith, notStartWith, endWith, notEndWith</p>
-                     * @return Operator <p>Operator: equals, notEquals, include, notInclude, startWith, notStartWith, endWith, notEndWith</p>
+                     * 获取<p>Operator: equals, notEquals, include, notInclude, startWith, notStartWith, endWith, notEndWith.</p>
+                     * @return Operator <p>Operator: equals, notEquals, include, notInclude, startWith, notStartWith, endWith, notEndWith.</p>
                      * 
                      */
                     std::string GetOperator() const;
 
                     /**
-                     * 设置<p>Operator: equals, notEquals, include, notInclude, startWith, notStartWith, endWith, notEndWith</p>
-                     * @param _operator <p>Operator: equals, notEquals, include, notInclude, startWith, notStartWith, endWith, notEndWith</p>
+                     * 设置<p>Operator: equals, notEquals, include, notInclude, startWith, notStartWith, endWith, notEndWith.</p>
+                     * @param _operator <p>Operator: equals, notEquals, include, notInclude, startWith, notStartWith, endWith, notEndWith.</p>
                      * 
                      */
                     void SetOperator(const std::string& _operator);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool OperatorHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of filter values</p>
-                     * @return Value <p>List of filter values</p>
+                     * 获取<p>List of filter values.</p>
+                     * @return Value <p>List of filter values.</p>
                      * 
                      */
                     std::vector<std::string> GetValue() const;
 
                     /**
-                     * 设置<p>List of filter values</p>
-                     * @param _value <p>List of filter values</p>
+                     * 设置<p>List of filter values.</p>
+                     * @param _value <p>List of filter values.</p>
                      * 
                      */
                     void SetValue(const std::vector<std::string>& _value);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Filter field name, such as domain, host, and functionName</p>
+                     * <p>Filter field name, such as domain, host, and functionName.</p>
                      */
                     std::string m_key;
                     bool m_keyHasBeenSet;
 
                     /**
-                     * <p>Operator: equals, notEquals, include, notInclude, startWith, notStartWith, endWith, notEndWith</p>
+                     * <p>Operator: equals, notEquals, include, notInclude, startWith, notStartWith, endWith, notEndWith.</p>
                      */
                     std::string m_operator;
                     bool m_operatorHasBeenSet;
 
                     /**
-                     * <p>List of filter values</p>
+                     * <p>List of filter values.</p>
                      */
                     std::vector<std::string> m_value;
                     bool m_valueHasBeenSet;

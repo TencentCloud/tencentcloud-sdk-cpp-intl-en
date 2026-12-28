@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Log retrieval information
+                * Log search information.
                 */
                 class LogSearchInfos : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Topic</p>
-                     * @return TopicId <p>Topic</p>
+                     * 获取<p>Topic.</p>
+                     * @return TopicId <p>Topic.</p>
                      * 
                      */
                     std::string GetTopicId() const;
 
                     /**
-                     * 设置<p>Topic</p>
-                     * @param _topicId <p>Topic</p>
+                     * 设置<p>Topic.</p>
+                     * @param _topicId <p>Topic.</p>
                      * 
                      */
                     void SetTopicId(const std::string& _topicId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool TopicIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Time interval</p>
-                     * @return Period <p>Time interval</p>
+                     * 获取<p>Time interval.</p>
+                     * @return Period <p>Time interval.</p>
                      * 
                      */
                     int64_t GetPeriod() const;
 
                     /**
-                     * 设置<p>Time interval</p>
-                     * @param _period <p>Time interval</p>
+                     * 设置<p>Time interval.</p>
+                     * @param _period <p>Time interval.</p>
                      * 
                      */
                     void SetPeriod(const int64_t& _period);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool PeriodHasBeenSet() const;
 
                     /**
-                     * 获取<p>context</p>
-                     * @return Context <p>context</p>
+                     * 获取<p>Context.</p>
+                     * @return Context <p>Context.</p>
                      * 
                      */
                     std::string GetContext() const;
 
                     /**
-                     * 设置<p>context</p>
-                     * @param _context <p>context</p>
+                     * 设置<p>Context.</p>
+                     * @param _context <p>Context.</p>
                      * 
                      */
                     void SetContext(const std::string& _context);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Topic</p>
+                     * <p>Topic.</p>
                      */
                     std::string m_topicId;
                     bool m_topicIdHasBeenSet;
 
                     /**
-                     * <p>Time interval</p>
+                     * <p>Time interval.</p>
                      */
                     int64_t m_period;
                     bool m_periodHasBeenSet;
 
                     /**
-                     * <p>context</p>
+                     * <p>Context.</p>
                      */
                     std::string m_context;
                     bool m_contextHasBeenSet;

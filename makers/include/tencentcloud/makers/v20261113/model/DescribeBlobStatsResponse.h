@@ -46,8 +46,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Request and traffic time series list</p>
-                     * @return TimeSeries <p>Request and traffic time series list</p>
+                     * 获取<p>List of request and traffic time series.</p>
+                     * @return TimeSeries <p>List of request and traffic time series.</p>
                      * 
                      */
                     std::vector<BlobTimeSeriesItem> GetTimeSeries() const;
@@ -60,8 +60,8 @@ namespace TencentCloud
                     bool TimeSeriesHasBeenSet() const;
 
                     /**
-                     * 获取<p>Storage capacity snapshot curve</p>
-                     * @return Storage <p>Storage capacity snapshot curve</p>
+                     * 获取<p>Storage capacity snapshot curve.</p>
+                     * @return Storage <p>Storage capacity snapshot curve.</p>
                      * 
                      */
                     std::vector<BlobStoragePoint> GetStorage() const;
@@ -76,13 +76,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Request and traffic time series list</p>
+                     * <p>List of request and traffic time series.</p>
                      */
                     std::vector<BlobTimeSeriesItem> m_timeSeries;
                     bool m_timeSeriesHasBeenSet;
 
                     /**
-                     * <p>Storage capacity snapshot curve</p>
+                     * <p>Storage capacity snapshot curve.</p>
                      */
                     std::vector<BlobStoragePoint> m_storage;
                     bool m_storageHasBeenSet;

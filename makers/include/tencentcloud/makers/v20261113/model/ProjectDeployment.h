@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Last deployment of the project
+                * Latest deployment of the project.
                 */
                 class ProjectDeployment : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Deployment ID</p>
-                     * @return DeploymentId <p>Deployment ID</p>
+                     * 获取<p>Deployment ID.</p>
+                     * @return DeploymentId <p>Deployment ID.</p>
                      * 
                      */
                     std::string GetDeploymentId() const;
 
                     /**
-                     * 设置<p>Deployment ID</p>
-                     * @param _deploymentId <p>Deployment ID</p>
+                     * 设置<p>Deployment ID.</p>
+                     * @param _deploymentId <p>Deployment ID.</p>
                      * 
                      */
                     void SetDeploymentId(const std::string& _deploymentId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool DeploymentIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Project ID</p>
-                     * @return ProjectId <p>Project ID</p>
+                     * 获取<p>Project ID.</p>
+                     * @return ProjectId <p>Project ID.</p>
                      * 
                      */
                     std::string GetProjectId() const;
 
                     /**
-                     * 设置<p>Project ID</p>
-                     * @param _projectId <p>Project ID</p>
+                     * 设置<p>Project ID.</p>
+                     * @param _projectId <p>Project ID.</p>
                      * 
                      */
                     void SetProjectId(const std::string& _projectId);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Deployment state</p>
-                     * @return Status <p>Deployment state</p>
+                     * 获取<p>Deployment status.</p>
+                     * @return Status <p>Deployment status.</p>
                      * 
                      */
                     std::string GetStatus() const;
 
                     /**
-                     * 设置<p>Deployment state</p>
-                     * @param _status <p>Deployment state</p>
+                     * 设置<p>Deployment status.</p>
+                     * @param _status <p>Deployment status.</p>
                      * 
                      */
                     void SetStatus(const std::string& _status);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool ViaMetaHasBeenSet() const;
 
                     /**
-                     * 获取<p>Environment slug</p>
-                     * @return Env <p>Environment slug</p>
+                     * 获取<p>Environment slug.</p>
+                     * @return Env <p>Environment slug.</p>
                      * 
                      */
                     std::string GetEnv() const;
 
                     /**
-                     * 设置<p>Environment slug</p>
-                     * @param _env <p>Environment slug</p>
+                     * 设置<p>Environment slug.</p>
+                     * @param _env <p>Environment slug.</p>
                      * 
                      */
                     void SetEnv(const std::string& _env);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool EnvHasBeenSet() const;
 
                     /**
-                     * 获取<p>Branch</p>
-                     * @return RepoBranch <p>Branch</p>
+                     * 获取<p>Branch.</p>
+                     * @return RepoBranch <p>Branch.</p>
                      * 
                      */
                     std::string GetRepoBranch() const;
 
                     /**
-                     * 设置<p>Branch</p>
-                     * @param _repoBranch <p>Branch</p>
+                     * 设置<p>Branch.</p>
+                     * @param _repoBranch <p>Branch.</p>
                      * 
                      */
                     void SetRepoBranch(const std::string& _repoBranch);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool RepoBranchHasBeenSet() const;
 
                     /**
-                     * 获取<p>Submit hash</p>
-                     * @return RepoCommitHash <p>Submit hash</p>
+                     * 获取<p>Commit hash.</p>
+                     * @return RepoCommitHash <p>Commit hash.</p>
                      * 
                      */
                     std::string GetRepoCommitHash() const;
 
                     /**
-                     * 设置<p>Submit hash</p>
-                     * @param _repoCommitHash <p>Submit hash</p>
+                     * 设置<p>Commit hash.</p>
+                     * @param _repoCommitHash <p>Commit hash.</p>
                      * 
                      */
                     void SetRepoCommitHash(const std::string& _repoCommitHash);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool RepoCommitHashHasBeenSet() const;
 
                     /**
-                     * 获取<p>Commit description</p>
-                     * @return RepoCommitMsg <p>Commit description</p>
+                     * 获取<p>Commit message.</p>
+                     * @return RepoCommitMsg <p>Commit message.</p>
                      * 
                      */
                     std::string GetRepoCommitMsg() const;
 
                     /**
-                     * 设置<p>Commit description</p>
-                     * @param _repoCommitMsg <p>Commit description</p>
+                     * 设置<p>Commit message.</p>
+                     * @param _repoCommitMsg <p>Commit message.</p>
                      * 
                      */
                     void SetRepoCommitMsg(const std::string& _repoCommitMsg);
@@ -236,15 +236,15 @@ namespace TencentCloud
                     bool RepoCommitMsgHasBeenSet() const;
 
                     /**
-                     * 获取<p>Preview address</p>
-                     * @return PreviewUrl <p>Preview address</p>
+                     * 获取<p>Preview URL.</p>
+                     * @return PreviewUrl <p>Preview URL.</p>
                      * 
                      */
                     std::string GetPreviewUrl() const;
 
                     /**
-                     * 设置<p>Preview address</p>
-                     * @param _previewUrl <p>Preview address</p>
+                     * 设置<p>Preview URL.</p>
+                     * @param _previewUrl <p>Preview URL.</p>
                      * 
                      */
                     void SetPreviewUrl(const std::string& _previewUrl);
@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool PreviewUrlHasBeenSet() const;
 
                     /**
-                     * 获取<p>Address of a cover</p>
-                     * @return CoverUrl <p>Address of a cover</p>
+                     * 获取<p>Cover URL.</p>
+                     * @return CoverUrl <p>Cover URL.</p>
                      * 
                      */
                     std::string GetCoverUrl() const;
 
                     /**
-                     * 设置<p>Address of a cover</p>
-                     * @param _coverUrl <p>Address of a cover</p>
+                     * 设置<p>Cover URL.</p>
+                     * @param _coverUrl <p>Cover URL.</p>
                      * 
                      */
                     void SetCoverUrl(const std::string& _coverUrl);
@@ -320,15 +320,15 @@ namespace TencentCloud
                     bool ModifiedOnHasBeenSet() const;
 
                     /**
-                     * 获取<p>Repository address used for this deployment</p>
-                     * @return DplRepoUrl <p>Repository address used for this deployment</p>
+                     * 获取<p>Repository URL used for this deployment.</p>
+                     * @return DplRepoUrl <p>Repository URL used for this deployment.</p>
                      * 
                      */
                     std::string GetDplRepoUrl() const;
 
                     /**
-                     * 设置<p>Repository address used for this deployment</p>
-                     * @param _dplRepoUrl <p>Repository address used for this deployment</p>
+                     * 设置<p>Repository URL used for this deployment.</p>
+                     * @param _dplRepoUrl <p>Repository URL used for this deployment.</p>
                      * 
                      */
                     void SetDplRepoUrl(const std::string& _dplRepoUrl);
@@ -343,19 +343,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Deployment ID</p>
+                     * <p>Deployment ID.</p>
                      */
                     std::string m_deploymentId;
                     bool m_deploymentIdHasBeenSet;
 
                     /**
-                     * <p>Project ID</p>
+                     * <p>Project ID.</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * <p>Deployment state</p>
+                     * <p>Deployment status.</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
@@ -373,37 +373,37 @@ namespace TencentCloud
                     bool m_viaMetaHasBeenSet;
 
                     /**
-                     * <p>Environment slug</p>
+                     * <p>Environment slug.</p>
                      */
                     std::string m_env;
                     bool m_envHasBeenSet;
 
                     /**
-                     * <p>Branch</p>
+                     * <p>Branch.</p>
                      */
                     std::string m_repoBranch;
                     bool m_repoBranchHasBeenSet;
 
                     /**
-                     * <p>Submit hash</p>
+                     * <p>Commit hash.</p>
                      */
                     std::string m_repoCommitHash;
                     bool m_repoCommitHashHasBeenSet;
 
                     /**
-                     * <p>Commit description</p>
+                     * <p>Commit message.</p>
                      */
                     std::string m_repoCommitMsg;
                     bool m_repoCommitMsgHasBeenSet;
 
                     /**
-                     * <p>Preview address</p>
+                     * <p>Preview URL.</p>
                      */
                     std::string m_previewUrl;
                     bool m_previewUrlHasBeenSet;
 
                     /**
-                     * <p>Address of a cover</p>
+                     * <p>Cover URL.</p>
                      */
                     std::string m_coverUrl;
                     bool m_coverUrlHasBeenSet;
@@ -421,7 +421,7 @@ namespace TencentCloud
                     bool m_modifiedOnHasBeenSet;
 
                     /**
-                     * <p>Repository address used for this deployment</p>
+                     * <p>Repository URL used for this deployment.</p>
                      */
                     std::string m_dplRepoUrl;
                     bool m_dplRepoUrlHasBeenSet;

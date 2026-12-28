@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool DatabaseIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Scope of this rotation, which is the same as the requested value.</p>
-                     * @return CredentialType <p>Scope of this rotation, which is the same as the requested value.</p>
+                     * 获取<p>Scope of this rotation, consistent with the requested value.</p>
+                     * @return CredentialType <p>Scope of this rotation, consistent with the requested value.</p>
                      * 
                      */
                     std::string GetCredentialType() const;
@@ -80,7 +80,7 @@ namespace TencentCloud
                     bool m_databaseIdHasBeenSet;
 
                     /**
-                     * <p>Scope of this rotation, which is the same as the requested value.</p>
+                     * <p>Scope of this rotation, consistent with the requested value.</p>
                      */
                     std::string m_credentialType;
                     bool m_credentialTypeHasBeenSet;

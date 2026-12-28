@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>Environment list</p>
-                     * @return Environments <p>Environment list</p>
+                     * 获取<p>List of environments.</p>
+                     * @return Environments <p>List of environments.</p>
                      * 
                      */
                     std::vector<Environment> GetEnvironments() const;
@@ -81,7 +81,7 @@ namespace TencentCloud
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * <p>Environment list</p>
+                     * <p>List of environments.</p>
                      */
                     std::vector<Environment> m_environments;
                     bool m_environmentsHasBeenSet;

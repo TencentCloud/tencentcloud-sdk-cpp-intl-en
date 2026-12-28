@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * List filter criteria of a project. The Values of the same condition are connected with each other by OR.
+                * Filter conditions for the project list. Values within the same condition are ORed.
                 */
                 class ProjectFilter : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Filter field. ProjectId, Name, Status, Provider</p>
-                     * @return Name <p>Filter field. ProjectId, Name, Status, Provider</p>
+                     * 获取<p>Filter field. Valid values: ProjectId, Name, Status, and Provider.</p>
+                     * @return Name <p>Filter field. Valid values: ProjectId, Name, Status, and Provider.</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置<p>Filter field. ProjectId, Name, Status, Provider</p>
-                     * @param _name <p>Filter field. ProjectId, Name, Status, Provider</p>
+                     * 设置<p>Filter field. Valid values: ProjectId, Name, Status, and Provider.</p>
+                     * @param _name <p>Filter field. Valid values: ProjectId, Name, Status, and Provider.</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -91,7 +91,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Filter field. ProjectId, Name, Status, Provider</p>
+                     * <p>Filter field. Valid values: ProjectId, Name, Status, and Provider.</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;

@@ -63,6 +63,7 @@ set(makers_public_header_model
   include/tencentcloud/makers/v20261113/model/CreateProjectRequest.h
   include/tencentcloud/makers/v20261113/model/TenantTokenData.h
   include/tencentcloud/makers/v20261113/model/DescribeDeploymentLogResponse.h
+  include/tencentcloud/makers/v20261113/model/ModifyDomainHttpConfigRequest.h
   include/tencentcloud/makers/v20261113/model/ProjectDeployment.h
   include/tencentcloud/makers/v20261113/model/CosCredentials.h
   include/tencentcloud/makers/v20261113/model/CloudFunctionMetricsSeries.h
@@ -141,6 +142,7 @@ set(makers_public_header_model
   include/tencentcloud/makers/v20261113/model/ModifyZoneCustomDomainEnvRequest.h
   include/tencentcloud/makers/v20261113/model/DescribeTimingL7StatusCategoryDataResponse.h
   include/tencentcloud/makers/v20261113/model/ZoneDomain.h
+  include/tencentcloud/makers/v20261113/model/ModifyDomainHttpConfigResponse.h
   include/tencentcloud/makers/v20261113/model/ExecuteDatabaseStatementResponse.h
   include/tencentcloud/makers/v20261113/model/CloudFunctionErrorRatePoint.h
   include/tencentcloud/makers/v20261113/model/CancelDeploymentResponse.h
@@ -250,6 +252,7 @@ set(makers_src
   src/v20261113/model/CreateProjectRequest.cpp
   src/v20261113/model/TenantTokenData.cpp
   src/v20261113/model/DescribeDeploymentLogResponse.cpp
+  src/v20261113/model/ModifyDomainHttpConfigRequest.cpp
   src/v20261113/model/ProjectDeployment.cpp
   src/v20261113/model/CosCredentials.cpp
   src/v20261113/model/CloudFunctionMetricsSeries.cpp
@@ -328,6 +331,7 @@ set(makers_src
   src/v20261113/model/ModifyZoneCustomDomainEnvRequest.cpp
   src/v20261113/model/DescribeTimingL7StatusCategoryDataResponse.cpp
   src/v20261113/model/ZoneDomain.cpp
+  src/v20261113/model/ModifyDomainHttpConfigResponse.cpp
   src/v20261113/model/ExecuteDatabaseStatementResponse.cpp
   src/v20261113/model/CloudFunctionErrorRatePoint.cpp
   src/v20261113/model/CancelDeploymentResponse.cpp

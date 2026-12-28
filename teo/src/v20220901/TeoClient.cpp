@@ -340,6 +340,56 @@ TeoClient::CheckFreeCertificateVerificationOutcomeCallable TeoClient::CheckFreeC
     return prom->get_future();
 }
 
+TeoClient::CheckResourceOutcome TeoClient::CheckResource(const CheckResourceRequest &request)
+{
+    auto outcome = MakeRequest(request, "CheckResource");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CheckResourceResponse rsp = CheckResourceResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CheckResourceOutcome(rsp);
+        else
+            return CheckResourceOutcome(o.GetError());
+    }
+    else
+    {
+        return CheckResourceOutcome(outcome.GetError());
+    }
+}
+
+void TeoClient::CheckResourceAsync(const CheckResourceRequest& request, const CheckResourceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CheckResourceRequest&;
+    using Resp = CheckResourceResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CheckResource", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TeoClient::CheckResourceOutcomeCallable TeoClient::CheckResourceCallable(const CheckResourceRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CheckResourceOutcome>>();
+    CheckResourceAsync(
+    request,
+    [prom](
+        const TeoClient*,
+        const CheckResourceRequest&,
+        CheckResourceOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TeoClient::ConfirmMultiPathGatewayOriginACLOutcome TeoClient::ConfirmMultiPathGatewayOriginACL(const ConfirmMultiPathGatewayOriginACLRequest &request)
 {
     auto outcome = MakeRequest(request, "ConfirmMultiPathGatewayOriginACL");

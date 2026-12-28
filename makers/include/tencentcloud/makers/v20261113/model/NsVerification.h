@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * NS ownership verification info. Makers is currently always null.
+                * NS ownership verification information. Makers is currently always null.
                 */
                 class NsVerification : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>NS server</p>
-                     * @return NameServers <p>NS server</p>
+                     * 获取<p>NS server.</p>
+                     * @return NameServers <p>NS server.</p>
                      * 
                      */
                     std::vector<std::string> GetNameServers() const;
 
                     /**
-                     * 设置<p>NS server</p>
-                     * @param _nameServers <p>NS server</p>
+                     * 设置<p>NS server.</p>
+                     * @param _nameServers <p>NS server.</p>
                      * 
                      */
                     void SetNameServers(const std::vector<std::string>& _nameServers);
@@ -70,7 +70,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>NS server</p>
+                     * <p>NS server.</p>
                      */
                     std::vector<std::string> m_nameServers;
                     bool m_nameServersHasBeenSet;

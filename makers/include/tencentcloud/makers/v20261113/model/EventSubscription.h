@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Event subscription details
+                * Event subscription details.
                 */
                 class EventSubscription : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Subscription ID</p>
-                     * @return SubscriptionId <p>Subscription ID</p>
+                     * 获取<p>Subscription ID.</p>
+                     * @return SubscriptionId <p>Subscription ID.</p>
                      * 
                      */
                     std::string GetSubscriptionId() const;
 
                     /**
-                     * 设置<p>Subscription ID</p>
-                     * @param _subscriptionId <p>Subscription ID</p>
+                     * 设置<p>Subscription ID.</p>
+                     * @param _subscriptionId <p>Subscription ID.</p>
                      * 
                      */
                     void SetSubscriptionId(const std::string& _subscriptionId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool SubscriptionIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Site ID</p>
-                     * @return ZoneId <p>Site ID</p>
+                     * 获取<p>Site ID.</p>
+                     * @return ZoneId <p>Site ID.</p>
                      * 
                      */
                     std::string GetZoneId() const;
 
                     /**
-                     * 设置<p>Site ID</p>
-                     * @param _zoneId <p>Site ID</p>
+                     * 设置<p>Site ID.</p>
+                     * @param _zoneId <p>Site ID.</p>
                      * 
                      */
                     void SetZoneId(const std::string& _zoneId);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of subscribed project IDs. null indicates all projects under the site are subscribed</p>
-                     * @return ProjectIds <p>List of subscribed project IDs. null indicates all projects under the site are subscribed</p>
+                     * 获取<p>List of project IDs subscribed. A null value indicates all projects under the site are subscribed.</p>
+                     * @return ProjectIds <p>List of project IDs subscribed. A null value indicates all projects under the site are subscribed.</p>
                      * 
                      */
                     std::vector<std::string> GetProjectIds() const;
 
                     /**
-                     * 设置<p>List of subscribed project IDs. null indicates all projects under the site are subscribed</p>
-                     * @param _projectIds <p>List of subscribed project IDs. null indicates all projects under the site are subscribed</p>
+                     * 设置<p>List of project IDs subscribed. A null value indicates all projects under the site are subscribed.</p>
+                     * @param _projectIds <p>List of project IDs subscribed. A null value indicates all projects under the site are subscribed.</p>
                      * 
                      */
                     void SetProjectIds(const std::vector<std::string>& _projectIds);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool ProjectIdsHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of subscribed event types</p>
-                     * @return EventTypes <p>List of subscribed event types</p>
+                     * 获取<p>List of subscribed event types.</p>
+                     * @return EventTypes <p>List of subscribed event types.</p>
                      * 
                      */
                     std::vector<std::string> GetEventTypes() const;
 
                     /**
-                     * 设置<p>List of subscribed event types</p>
-                     * @param _eventTypes <p>List of subscribed event types</p>
+                     * 设置<p>List of subscribed event types.</p>
+                     * @param _eventTypes <p>List of subscribed event types.</p>
                      * 
                      */
                     void SetEventTypes(const std::vector<std::string>& _eventTypes);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool EventTypesHasBeenSet() const;
 
                     /**
-                     * 获取<p>Notification method: webhook (Webhook push) or internal (inbox message)</p>
-                     * @return NotificationType <p>Notification method: webhook (Webhook push) or internal (inbox message)</p>
+                     * 获取<p>Notification method: webhook (Webhook push) or internal (in-site message).</p>
+                     * @return NotificationType <p>Notification method: webhook (Webhook push) or internal (in-site message).</p>
                      * 
                      */
                     std::string GetNotificationType() const;
 
                     /**
-                     * 设置<p>Notification method: webhook (Webhook push) or internal (inbox message)</p>
-                     * @param _notificationType <p>Notification method: webhook (Webhook push) or internal (inbox message)</p>
+                     * 设置<p>Notification method: webhook (Webhook push) or internal (in-site message).</p>
+                     * @param _notificationType <p>Notification method: webhook (Webhook push) or internal (in-site message).</p>
                      * 
                      */
                     void SetNotificationType(const std::string& _notificationType);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool NotificationTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Webhook push URL. null for non-webhook methods</p>
-                     * @return TargetUrl <p>Webhook push URL. null for non-webhook methods</p>
+                     * 获取<p>Webhook push URL. It is null for non-webhook methods.</p>
+                     * @return TargetUrl <p>Webhook push URL. It is null for non-webhook methods.</p>
                      * 
                      */
                     std::string GetTargetUrl() const;
 
                     /**
-                     * 设置<p>Webhook push URL. null for non-webhook methods</p>
-                     * @param _targetUrl <p>Webhook push URL. null for non-webhook methods</p>
+                     * 设置<p>Webhook push URL. It is null for non-webhook methods.</p>
+                     * @param _targetUrl <p>Webhook push URL. It is null for non-webhook methods.</p>
                      * 
                      */
                     void SetTargetUrl(const std::string& _targetUrl);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool IsActiveHasBeenSet() const;
 
                     /**
-                     * 获取<p>Creation time in ISO 8601 format (UTC)</p>
-                     * @return CreatedAt <p>Creation time in ISO 8601 format (UTC)</p>
+                     * 获取<p>Creation time in ISO 8601 format (UTC).</p>
+                     * @return CreatedAt <p>Creation time in ISO 8601 format (UTC).</p>
                      * 
                      */
                     std::string GetCreatedAt() const;
 
                     /**
-                     * 设置<p>Creation time in ISO 8601 format (UTC)</p>
-                     * @param _createdAt <p>Creation time in ISO 8601 format (UTC)</p>
+                     * 设置<p>Creation time in ISO 8601 format (UTC).</p>
+                     * @param _createdAt <p>Creation time in ISO 8601 format (UTC).</p>
                      * 
                      */
                     void SetCreatedAt(const std::string& _createdAt);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool CreatedAtHasBeenSet() const;
 
                     /**
-                     * 获取<p>Update time in ISO 8601 format (UTC)</p>
-                     * @return UpdatedAt <p>Update time in ISO 8601 format (UTC)</p>
+                     * 获取<p>Update time in ISO 8601 format (UTC).</p>
+                     * @return UpdatedAt <p>Update time in ISO 8601 format (UTC).</p>
                      * 
                      */
                     std::string GetUpdatedAt() const;
 
                     /**
-                     * 设置<p>Update time in ISO 8601 format (UTC)</p>
-                     * @param _updatedAt <p>Update time in ISO 8601 format (UTC)</p>
+                     * 设置<p>Update time in ISO 8601 format (UTC).</p>
+                     * @param _updatedAt <p>Update time in ISO 8601 format (UTC).</p>
                      * 
                      */
                     void SetUpdatedAt(const std::string& _updatedAt);
@@ -238,37 +238,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Subscription ID</p>
+                     * <p>Subscription ID.</p>
                      */
                     std::string m_subscriptionId;
                     bool m_subscriptionIdHasBeenSet;
 
                     /**
-                     * <p>Site ID</p>
+                     * <p>Site ID.</p>
                      */
                     std::string m_zoneId;
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>List of subscribed project IDs. null indicates all projects under the site are subscribed</p>
+                     * <p>List of project IDs subscribed. A null value indicates all projects under the site are subscribed.</p>
                      */
                     std::vector<std::string> m_projectIds;
                     bool m_projectIdsHasBeenSet;
 
                     /**
-                     * <p>List of subscribed event types</p>
+                     * <p>List of subscribed event types.</p>
                      */
                     std::vector<std::string> m_eventTypes;
                     bool m_eventTypesHasBeenSet;
 
                     /**
-                     * <p>Notification method: webhook (Webhook push) or internal (inbox message)</p>
+                     * <p>Notification method: webhook (Webhook push) or internal (in-site message).</p>
                      */
                     std::string m_notificationType;
                     bool m_notificationTypeHasBeenSet;
 
                     /**
-                     * <p>Webhook push URL. null for non-webhook methods</p>
+                     * <p>Webhook push URL. It is null for non-webhook methods.</p>
                      */
                     std::string m_targetUrl;
                     bool m_targetUrlHasBeenSet;
@@ -280,13 +280,13 @@ namespace TencentCloud
                     bool m_isActiveHasBeenSet;
 
                     /**
-                     * <p>Creation time in ISO 8601 format (UTC)</p>
+                     * <p>Creation time in ISO 8601 format (UTC).</p>
                      */
                     std::string m_createdAt;
                     bool m_createdAtHasBeenSet;
 
                     /**
-                     * <p>Update time in ISO 8601 format (UTC)</p>
+                     * <p>Update time in ISO 8601 format (UTC).</p>
                      */
                     std::string m_updatedAt;
                     bool m_updatedAtHasBeenSet;

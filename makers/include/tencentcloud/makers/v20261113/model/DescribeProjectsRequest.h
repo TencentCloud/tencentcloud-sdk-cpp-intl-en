@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Page number offset, starting from 0. The backend skips Offset * Limit entries</p>
-                     * @return Offset <p>Page number offset, starting from 0. The backend skips Offset * Limit entries</p>
+                     * 获取<p>Page offset, starting from 0. The backend skips Offset * Limit records.</p>
+                     * @return Offset <p>Page offset, starting from 0. The backend skips Offset * Limit records.</p>
                      * 
                      */
                     int64_t GetOffset() const;
 
                     /**
-                     * 设置<p>Page number offset, starting from 0. The backend skips Offset * Limit entries</p>
-                     * @param _offset <p>Page number offset, starting from 0. The backend skips Offset * Limit entries</p>
+                     * 设置<p>Page offset, starting from 0. The backend skips Offset * Limit records.</p>
+                     * @param _offset <p>Page offset, starting from 0. The backend skips Offset * Limit records.</p>
                      * 
                      */
                     void SetOffset(const int64_t& _offset);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of items per page. Maximum value: 100.</p>
-                     * @return Limit <p>Number of items per page. Maximum value: 100.</p>
+                     * 获取<p>Number of entries per page. Maximum value: 100.</p>
+                     * @return Limit <p>Number of entries per page. Maximum value: 100.</p>
                      * 
                      */
                     int64_t GetLimit() const;
 
                     /**
-                     * 设置<p>Number of items per page. Maximum value: 100.</p>
-                     * @param _limit <p>Number of items per page. Maximum value: 100.</p>
+                     * 设置<p>Number of entries per page. Maximum value: 100.</p>
+                     * @param _limit <p>Number of entries per page. Maximum value: 100.</p>
                      * 
                      */
                     void SetLimit(const int64_t& _limit);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取<p>Filter criteria. Name parameter values: ProjectId, Name, Status, Provider</p>
-                     * @return Filters <p>Filter criteria. Name parameter values: ProjectId, Name, Status, Provider</p>
+                     * 获取<p>Filter conditions. Valid values of Name: ProjectId, Name, Status, and Provider.</p>
+                     * @return Filters <p>Filter conditions. Valid values of Name: ProjectId, Name, Status, and Provider.</p>
                      * 
                      */
                     std::vector<ProjectFilter> GetFilters() const;
 
                     /**
-                     * 设置<p>Filter criteria. Name parameter values: ProjectId, Name, Status, Provider</p>
-                     * @param _filters <p>Filter criteria. Name parameter values: ProjectId, Name, Status, Provider</p>
+                     * 设置<p>Filter conditions. Valid values of Name: ProjectId, Name, Status, and Provider.</p>
+                     * @param _filters <p>Filter conditions. Valid values of Name: ProjectId, Name, Status, and Provider.</p>
                      * 
                      */
                     void SetFilters(const std::vector<ProjectFilter>& _filters);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool ProjectIdsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Sorting field. CreatedOn, ModifiedOn. Default: CreatedOn</p>
-                     * @return OrderBy <p>Sorting field. CreatedOn, ModifiedOn. Default: CreatedOn</p>
+                     * 获取<p>Sorting field. Valid values: CreatedOn and ModifiedOn. Default value: CreatedOn.</p>
+                     * @return OrderBy <p>Sorting field. Valid values: CreatedOn and ModifiedOn. Default value: CreatedOn.</p>
                      * 
                      */
                     std::string GetOrderBy() const;
 
                     /**
-                     * 设置<p>Sorting field. CreatedOn, ModifiedOn. Default: CreatedOn</p>
-                     * @param _orderBy <p>Sorting field. CreatedOn, ModifiedOn. Default: CreatedOn</p>
+                     * 设置<p>Sorting field. Valid values: CreatedOn and ModifiedOn. Default value: CreatedOn.</p>
+                     * @param _orderBy <p>Sorting field. Valid values: CreatedOn and ModifiedOn. Default value: CreatedOn.</p>
                      * 
                      */
                     void SetOrderBy(const std::string& _orderBy);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool OrderByHasBeenSet() const;
 
                     /**
-                     * 获取<p>Sorting order. Asc, Desc, ASC, DESC. Default: DESC</p>
-                     * @return OrderType <p>Sorting order. Asc, Desc, ASC, DESC. Default: DESC</p>
+                     * 获取<p>Sorting order. Valid values: Asc, Desc, ASC, and DESC. Default value: DESC.</p>
+                     * @return OrderType <p>Sorting order. Valid values: Asc, Desc, ASC, and DESC. Default value: DESC.</p>
                      * 
                      */
                     std::string GetOrderType() const;
 
                     /**
-                     * 设置<p>Sorting order. Asc, Desc, ASC, DESC. Default: DESC</p>
-                     * @param _orderType <p>Sorting order. Asc, Desc, ASC, DESC. Default: DESC</p>
+                     * 设置<p>Sorting order. Valid values: Asc, Desc, ASC, and DESC. Default value: DESC.</p>
+                     * @param _orderType <p>Sorting order. Valid values: Asc, Desc, ASC, and DESC. Default value: DESC.</p>
                      * 
                      */
                     void SetOrderType(const std::string& _orderType);
@@ -191,15 +191,15 @@ namespace TencentCloud
                     bool OrderTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Source. Only return the Upload project on drop</p>
-                     * @return Source <p>Source. Only return the Upload project on drop</p>
+                     * 获取<p>Source. Only Upload projects are returned when the value is drop.</p>
+                     * @return Source <p>Source. Only Upload projects are returned when the value is drop.</p>
                      * 
                      */
                     std::string GetSource() const;
 
                     /**
-                     * 设置<p>Source. Only return the Upload project on drop</p>
-                     * @param _source <p>Source. Only return the Upload project on drop</p>
+                     * 设置<p>Source. Only Upload projects are returned when the value is drop.</p>
+                     * @param _source <p>Source. Only Upload projects are returned when the value is drop.</p>
                      * 
                      */
                     void SetSource(const std::string& _source);
@@ -241,19 +241,19 @@ namespace TencentCloud
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Page number offset, starting from 0. The backend skips Offset * Limit entries</p>
+                     * <p>Page offset, starting from 0. The backend skips Offset * Limit records.</p>
                      */
                     int64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * <p>Number of items per page. Maximum value: 100.</p>
+                     * <p>Number of entries per page. Maximum value: 100.</p>
                      */
                     int64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * <p>Filter criteria. Name parameter values: ProjectId, Name, Status, Provider</p>
+                     * <p>Filter conditions. Valid values of Name: ProjectId, Name, Status, and Provider.</p>
                      */
                     std::vector<ProjectFilter> m_filters;
                     bool m_filtersHasBeenSet;
@@ -265,19 +265,19 @@ namespace TencentCloud
                     bool m_projectIdsHasBeenSet;
 
                     /**
-                     * <p>Sorting field. CreatedOn, ModifiedOn. Default: CreatedOn</p>
+                     * <p>Sorting field. Valid values: CreatedOn and ModifiedOn. Default value: CreatedOn.</p>
                      */
                     std::string m_orderBy;
                     bool m_orderByHasBeenSet;
 
                     /**
-                     * <p>Sorting order. Asc, Desc, ASC, DESC. Default: DESC</p>
+                     * <p>Sorting order. Valid values: Asc, Desc, ASC, and DESC. Default value: DESC.</p>
                      */
                     std::string m_orderType;
                     bool m_orderTypeHasBeenSet;
 
                     /**
-                     * <p>Source. Only return the Upload project on drop</p>
+                     * <p>Source. Only Upload projects are returned when the value is drop.</p>
                      */
                     std::string m_source;
                     bool m_sourceHasBeenSet;

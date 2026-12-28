@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool SourceKeyHasBeenSet() const;
 
                     /**
-                     * 获取<p>Tencent Cloud COS bucket temporary secret ID.</p>
-                     * @return TmpSecretId <p>Tencent Cloud COS bucket temporary secret ID.</p>
+                     * 获取<p>Temporary secret ID of the Tencent Cloud COS bucket.</p>
+                     * @return TmpSecretId <p>Temporary secret ID of the Tencent Cloud COS bucket.</p>
                      * 
                      */
                     std::string GetTmpSecretId() const;
@@ -100,8 +100,8 @@ namespace TencentCloud
                     bool TmpSecretIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Tencent Cloud COS bucket temporary secret Key.</p>
-                     * @return TmpSecretKey <p>Tencent Cloud COS bucket temporary secret Key.</p>
+                     * 获取<p>Temporary secret Key of the Tencent Cloud COS bucket.</p>
+                     * @return TmpSecretKey <p>Temporary secret Key of the Tencent Cloud COS bucket.</p>
                      * 
                      */
                     std::string GetTmpSecretKey() const;
@@ -176,13 +176,13 @@ namespace TencentCloud
                     bool m_sourceKeyHasBeenSet;
 
                     /**
-                     * <p>Tencent Cloud COS bucket temporary secret ID.</p>
+                     * <p>Temporary secret ID of the Tencent Cloud COS bucket.</p>
                      */
                     std::string m_tmpSecretId;
                     bool m_tmpSecretIdHasBeenSet;
 
                     /**
-                     * <p>Tencent Cloud COS bucket temporary secret Key.</p>
+                     * <p>Temporary secret Key of the Tencent Cloud COS bucket.</p>
                      */
                     std::string m_tmpSecretKey;
                     bool m_tmpSecretKeyHasBeenSet;

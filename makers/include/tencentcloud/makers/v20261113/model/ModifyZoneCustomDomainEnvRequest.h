@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Domain name.</p>
-                     * @return Domain <p>Domain name.</p>
+                     * 获取<p>Domain name</p>
+                     * @return Domain <p>Domain name</p>
                      * 
                      */
                     std::string GetDomain() const;
 
                     /**
-                     * 设置<p>Domain name.</p>
-                     * @param _domain <p>Domain name.</p>
+                     * 设置<p>Domain name</p>
+                     * @param _domain <p>Domain name</p>
                      * 
                      */
                     void SetDomain(const std::string& _domain);
@@ -141,7 +141,7 @@ namespace TencentCloud
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * <p>Domain name.</p>
+                     * <p>Domain name</p>
                      */
                     std::string m_domain;
                     bool m_domainHasBeenSet;

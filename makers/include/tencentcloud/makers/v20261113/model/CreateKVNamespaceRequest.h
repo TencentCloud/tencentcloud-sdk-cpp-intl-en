@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Namespace name, 1–50 ASCII letters, digits, underscores, or hyphens. Hyphens cannot be at the beginning or end, and cannot be consecutive.</p>
-                     * @return Name <p>Namespace name, 1–50 ASCII letters, digits, underscores, or hyphens. Hyphens cannot be at the beginning or end, and cannot be consecutive.</p>
+                     * 获取<p>Namespace name. It must contain 1 to 50 ASCII letters, digits, underscores, or hyphens. Hyphens cannot be at the beginning or end, or appear consecutively.</p>
+                     * @return Name <p>Namespace name. It must contain 1 to 50 ASCII letters, digits, underscores, or hyphens. Hyphens cannot be at the beginning or end, or appear consecutively.</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置<p>Namespace name, 1–50 ASCII letters, digits, underscores, or hyphens. Hyphens cannot be at the beginning or end, and cannot be consecutive.</p>
-                     * @param _name <p>Namespace name, 1–50 ASCII letters, digits, underscores, or hyphens. Hyphens cannot be at the beginning or end, and cannot be consecutive.</p>
+                     * 设置<p>Namespace name. It must contain 1 to 50 ASCII letters, digits, underscores, or hyphens. Hyphens cannot be at the beginning or end, or appear consecutively.</p>
+                     * @param _name <p>Namespace name. It must contain 1 to 50 ASCII letters, digits, underscores, or hyphens. Hyphens cannot be at the beginning or end, or appear consecutively.</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -93,7 +93,7 @@ namespace TencentCloud
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Namespace name, 1–50 ASCII letters, digits, underscores, or hyphens. Hyphens cannot be at the beginning or end, and cannot be consecutive.</p>
+                     * <p>Namespace name. It must contain 1 to 50 ASCII letters, digits, underscores, or hyphens. Hyphens cannot be at the beginning or end, or appear consecutively.</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;

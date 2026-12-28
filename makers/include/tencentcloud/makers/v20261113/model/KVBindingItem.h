@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Binding relationship between a KV namespace and a project
+                * Binding relationship between a KV namespace and a project.
                 */
                 class KVBindingItem : public AbstractModel
                 {
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Name of the variable bound to this namespace in the project</p>
-                     * @return VarName <p>Name of the variable bound to this namespace in the project</p>
+                     * 获取<p>Name of the variable bound to this namespace in the project.</p>
+                     * @return VarName <p>Name of the variable bound to this namespace in the project.</p>
                      * 
                      */
                     std::string GetVarName() const;
 
                     /**
-                     * 设置<p>Name of the variable bound to this namespace in the project</p>
-                     * @param _varName <p>Name of the variable bound to this namespace in the project</p>
+                     * 设置<p>Name of the variable bound to this namespace in the project.</p>
+                     * @param _varName <p>Name of the variable bound to this namespace in the project.</p>
                      * 
                      */
                     void SetVarName(const std::string& _varName);
@@ -124,7 +124,7 @@ namespace TencentCloud
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * <p>Name of the variable bound to this namespace in the project</p>
+                     * <p>Name of the variable bound to this namespace in the project.</p>
                      */
                     std::string m_varName;
                     bool m_varNameHasBeenSet;

@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Time series data point of cloud function and Agent resource usage
+                * Time series data points of resource usage for cloud functions and agents.
                 */
                 class CloudFunctionMemDurationPoint : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Bucket start UTC millisecond timestamp</p>
-                     * @return Ts <p>Bucket start UTC millisecond timestamp</p>
+                     * 获取<p>Bucket start time in UTC milliseconds timestamp.</p>
+                     * @return Ts <p>Bucket start time in UTC milliseconds timestamp.</p>
                      * 
                      */
                     int64_t GetTs() const;
 
                     /**
-                     * 设置<p>Bucket start UTC millisecond timestamp</p>
-                     * @param _ts <p>Bucket start UTC millisecond timestamp</p>
+                     * 设置<p>Bucket start time in UTC milliseconds timestamp.</p>
+                     * @param _ts <p>Bucket start time in UTC milliseconds timestamp.</p>
                      * 
                      */
                     void SetTs(const int64_t& _ts);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool TsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Resource usage (MB·ms)</p>
-                     * @return Sum <p>Resource usage (MB·ms)</p>
+                     * 获取<p>Resource usage (MB·ms).</p>
+                     * @return Sum <p>Resource usage (MB·ms).</p>
                      * 
                      */
                     double GetSum() const;
 
                     /**
-                     * 设置<p>Resource usage (MB·ms)</p>
-                     * @param _sum <p>Resource usage (MB·ms)</p>
+                     * 设置<p>Resource usage (MB·ms).</p>
+                     * @param _sum <p>Resource usage (MB·ms).</p>
                      * 
                      */
                     void SetSum(const double& _sum);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool SumHasBeenSet() const;
 
                     /**
-                     * 获取<p>Billing metric GB·s</p>
-                     * @return GbSeconds <p>Billing metric GB·s</p>
+                     * 获取<p>Billing unit: GB·s.</p>
+                     * @return GbSeconds <p>Billing unit: GB·s.</p>
                      * 
                      */
                     double GetGbSeconds() const;
 
                     /**
-                     * 设置<p>Billing metric GB·s</p>
-                     * @param _gbSeconds <p>Billing metric GB·s</p>
+                     * 设置<p>Billing unit: GB·s.</p>
+                     * @param _gbSeconds <p>Billing unit: GB·s.</p>
                      * 
                      */
                     void SetGbSeconds(const double& _gbSeconds);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Bucket start UTC millisecond timestamp</p>
+                     * <p>Bucket start time in UTC milliseconds timestamp.</p>
                      */
                     int64_t m_ts;
                     bool m_tsHasBeenSet;
 
                     /**
-                     * <p>Resource usage (MB·ms)</p>
+                     * <p>Resource usage (MB·ms).</p>
                      */
                     double m_sum;
                     bool m_sumHasBeenSet;
 
                     /**
-                     * <p>Billing metric GB·s</p>
+                     * <p>Billing unit: GB·s.</p>
                      */
                     double m_gbSeconds;
                     bool m_gbSecondsHasBeenSet;

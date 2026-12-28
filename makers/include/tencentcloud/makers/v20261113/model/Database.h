@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool DatabaseIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Database name</p>
-                     * @return Name <p>Database name</p>
+                     * 获取<p>Database name.</p>
+                     * @return Name <p>Database name.</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置<p>Database name</p>
-                     * @param _name <p>Database name</p>
+                     * 设置<p>Database name.</p>
+                     * @param _name <p>Database name.</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Display name</p>
-                     * @return DisplayName <p>Display name</p>
+                     * 获取<p>Display name.</p>
+                     * @return DisplayName <p>Display name.</p>
                      * 
                      */
                     std::string GetDisplayName() const;
 
                     /**
-                     * 设置<p>Display name</p>
-                     * @param _displayName <p>Display name</p>
+                     * 设置<p>Display name.</p>
+                     * @param _displayName <p>Display name.</p>
                      * 
                      */
                     void SetDisplayName(const std::string& _displayName);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool DisplayNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
-                     * @return Plan <p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
+                     * 获取<p>Plan derived by site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
+                     * @return Plan <p>Plan derived by site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
                      * 
                      */
                     std::string GetPlan() const;
 
                     /**
-                     * 设置<p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
-                     * @param _plan <p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
+                     * 设置<p>Plan derived by site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
+                     * @param _plan <p>Plan derived by site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
                      * 
                      */
                     void SetPlan(const std::string& _plan);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool RegionHasBeenSet() const;
 
                     /**
-                     * 获取<p>Site to which the database belongs</p>
-                     * @return ZoneId <p>Site to which the database belongs</p>
+                     * 获取<p>Site to which the database belongs.</p>
+                     * @return ZoneId <p>Site to which the database belongs.</p>
                      * 
                      */
                     std::string GetZoneId() const;
 
                     /**
-                     * 设置<p>Site to which the database belongs</p>
-                     * @param _zoneId <p>Site to which the database belongs</p>
+                     * 设置<p>Site to which the database belongs.</p>
+                     * @param _zoneId <p>Site to which the database belongs.</p>
                      * 
                      */
                     void SetZoneId(const std::string& _zoneId);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>Failure code. Empty when the operation succeeds.</p>
-                     * @return FailureCode <p>Failure code. Empty when the operation succeeds.</p>
+                     * 获取<p>Failure code. Empty if the operation succeeds.</p>
+                     * @return FailureCode <p>Failure code. Empty if the operation succeeds.</p>
                      * 
                      */
                     std::string GetFailureCode() const;
 
                     /**
-                     * 设置<p>Failure code. Empty when the operation succeeds.</p>
-                     * @param _failureCode <p>Failure code. Empty when the operation succeeds.</p>
+                     * 设置<p>Failure code. Empty if the operation succeeds.</p>
+                     * @param _failureCode <p>Failure code. Empty if the operation succeeds.</p>
                      * 
                      */
                     void SetFailureCode(const std::string& _failureCode);
@@ -236,15 +236,15 @@ namespace TencentCloud
                     bool StorageOverLimitHasBeenSet() const;
 
                     /**
-                     * 获取<p>Data API hostname. This parameter is not returned if the region is unknown.</p>
-                     * @return DataApiHost <p>Data API hostname. This parameter is not returned if the region is unknown.</p>
+                     * 获取<p>Data API hostname. Not returned if the region is unknown.</p>
+                     * @return DataApiHost <p>Data API hostname. Not returned if the region is unknown.</p>
                      * 
                      */
                     std::string GetDataApiHost() const;
 
                     /**
-                     * 设置<p>Data API hostname. This parameter is not returned if the region is unknown.</p>
-                     * @param _dataApiHost <p>Data API hostname. This parameter is not returned if the region is unknown.</p>
+                     * 设置<p>Data API hostname. Not returned if the region is unknown.</p>
+                     * @param _dataApiHost <p>Data API hostname. Not returned if the region is unknown.</p>
                      * 
                      */
                     void SetDataApiHost(const std::string& _dataApiHost);
@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool DataApiHostHasBeenSet() const;
 
                     /**
-                     * 获取<p>Data API URL, in the format of https://{DataApiHost}/rest/v1. This parameter is not returned if the region is unknown.</p>
-                     * @return DataApiUrl <p>Data API URL, in the format of https://{DataApiHost}/rest/v1. This parameter is not returned if the region is unknown.</p>
+                     * 获取<p>Data API URL, in the format of https://{DataApiHost}/rest/v1. Not returned if the region is unknown.</p>
+                     * @return DataApiUrl <p>Data API URL, in the format of https://{DataApiHost}/rest/v1. Not returned if the region is unknown.</p>
                      * 
                      */
                     std::string GetDataApiUrl() const;
 
                     /**
-                     * 设置<p>Data API URL, in the format of https://{DataApiHost}/rest/v1. This parameter is not returned if the region is unknown.</p>
-                     * @param _dataApiUrl <p>Data API URL, in the format of https://{DataApiHost}/rest/v1. This parameter is not returned if the region is unknown.</p>
+                     * 设置<p>Data API URL, in the format of https://{DataApiHost}/rest/v1. Not returned if the region is unknown.</p>
+                     * @param _dataApiUrl <p>Data API URL, in the format of https://{DataApiHost}/rest/v1. Not returned if the region is unknown.</p>
                      * 
                      */
                     void SetDataApiUrl(const std::string& _dataApiUrl);
@@ -278,15 +278,15 @@ namespace TencentCloud
                     bool DataApiUrlHasBeenSet() const;
 
                     /**
-                     * 获取<p>Public Data API key, starting with pk_. This parameter is not returned if it is not available in the ledger. The sk_ key is issued only in RevealDatabaseCredential.</p>
-                     * @return PublishableKey <p>Public Data API key, starting with pk_. This parameter is not returned if it is not available in the ledger. The sk_ key is issued only in RevealDatabaseCredential.</p>
+                     * 获取<p>Public Data API key, starting with pk_. Not returned if it is not in the ledger. The sk_ key is only issued in RevealDatabaseCredential.</p>
+                     * @return PublishableKey <p>Public Data API key, starting with pk_. Not returned if it is not in the ledger. The sk_ key is only issued in RevealDatabaseCredential.</p>
                      * 
                      */
                     std::string GetPublishableKey() const;
 
                     /**
-                     * 设置<p>Public Data API key, starting with pk_. This parameter is not returned if it is not available in the ledger. The sk_ key is issued only in RevealDatabaseCredential.</p>
-                     * @param _publishableKey <p>Public Data API key, starting with pk_. This parameter is not returned if it is not available in the ledger. The sk_ key is issued only in RevealDatabaseCredential.</p>
+                     * 设置<p>Public Data API key, starting with pk_. Not returned if it is not in the ledger. The sk_ key is only issued in RevealDatabaseCredential.</p>
+                     * @param _publishableKey <p>Public Data API key, starting with pk_. Not returned if it is not in the ledger. The sk_ key is only issued in RevealDatabaseCredential.</p>
                      * 
                      */
                     void SetPublishableKey(const std::string& _publishableKey);
@@ -349,19 +349,19 @@ namespace TencentCloud
                     bool m_databaseIdHasBeenSet;
 
                     /**
-                     * <p>Database name</p>
+                     * <p>Database name.</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * <p>Display name</p>
+                     * <p>Display name.</p>
                      */
                     std::string m_displayName;
                     bool m_displayNameHasBeenSet;
 
                     /**
-                     * <p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
+                     * <p>Plan derived by site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
                      */
                     std::string m_plan;
                     bool m_planHasBeenSet;
@@ -373,7 +373,7 @@ namespace TencentCloud
                     bool m_regionHasBeenSet;
 
                     /**
-                     * <p>Site to which the database belongs</p>
+                     * <p>Site to which the database belongs.</p>
                      */
                     std::string m_zoneId;
                     bool m_zoneIdHasBeenSet;
@@ -385,7 +385,7 @@ namespace TencentCloud
                     bool m_statusHasBeenSet;
 
                     /**
-                     * <p>Failure code. Empty when the operation succeeds.</p>
+                     * <p>Failure code. Empty if the operation succeeds.</p>
                      */
                     std::string m_failureCode;
                     bool m_failureCodeHasBeenSet;
@@ -397,19 +397,19 @@ namespace TencentCloud
                     bool m_storageOverLimitHasBeenSet;
 
                     /**
-                     * <p>Data API hostname. This parameter is not returned if the region is unknown.</p>
+                     * <p>Data API hostname. Not returned if the region is unknown.</p>
                      */
                     std::string m_dataApiHost;
                     bool m_dataApiHostHasBeenSet;
 
                     /**
-                     * <p>Data API URL, in the format of https://{DataApiHost}/rest/v1. This parameter is not returned if the region is unknown.</p>
+                     * <p>Data API URL, in the format of https://{DataApiHost}/rest/v1. Not returned if the region is unknown.</p>
                      */
                     std::string m_dataApiUrl;
                     bool m_dataApiUrlHasBeenSet;
 
                     /**
-                     * <p>Public Data API key, starting with pk_. This parameter is not returned if it is not available in the ledger. The sk_ key is issued only in RevealDatabaseCredential.</p>
+                     * <p>Public Data API key, starting with pk_. Not returned if it is not in the ledger. The sk_ key is only issued in RevealDatabaseCredential.</p>
                      */
                     std::string m_publishableKey;
                     bool m_publishableKeyHasBeenSet;

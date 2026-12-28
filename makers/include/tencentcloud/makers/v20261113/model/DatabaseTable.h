@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Tables or views under public.
+                * Table or view under public.
                 */
                 class DatabaseTable : public AbstractModel
                 {

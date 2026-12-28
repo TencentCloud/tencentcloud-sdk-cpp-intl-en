@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Binding record ID, starting with pgbind-.</p><p>Binding record ID.</p>
-                     * @return BindingId <p>Binding record ID, starting with pgbind-.</p><p>Binding record ID.</p>
+                     * 获取<p>Binding record ID, starting with pgbind-.</p><p>Binding record ID</p>
+                     * @return BindingId <p>Binding record ID, starting with pgbind-.</p><p>Binding record ID</p>
                      * 
                      */
                     std::string GetBindingId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool BindingIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>ID of the platform-managed PostgreSQL database.</p><p>Database ID.</p>
-                     * @return DatabaseId <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID.</p>
+                     * 获取<p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
+                     * @return DatabaseId <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
                      * 
                      */
                     std::string GetDatabaseId() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool DatabaseIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Project ID.</p><p>Project ID.</p>
-                     * @return ProjectId <p>Project ID.</p><p>Project ID.</p>
+                     * 获取<p>Project ID.</p><p>Project ID</p>
+                     * @return ProjectId <p>Project ID.</p><p>Project ID</p>
                      * 
                      */
                     std::string GetProjectId() const;
@@ -88,19 +88,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Binding record ID, starting with pgbind-.</p><p>Binding record ID.</p>
+                     * <p>Binding record ID, starting with pgbind-.</p><p>Binding record ID</p>
                      */
                     std::string m_bindingId;
                     bool m_bindingIdHasBeenSet;
 
                     /**
-                     * <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID.</p>
+                     * <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
                      */
                     std::string m_databaseId;
                     bool m_databaseIdHasBeenSet;
 
                     /**
-                     * <p>Project ID.</p><p>Project ID.</p>
+                     * <p>Project ID.</p><p>Project ID</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;

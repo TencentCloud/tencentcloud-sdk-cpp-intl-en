@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
-                     * @return ZoneId <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
+                     * 获取<p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
+                     * @return ZoneId <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
                      * 
                      */
                     std::string GetZoneId() const;
 
                     /**
-                     * 设置<p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
-                     * @param _zoneId <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
+                     * 设置<p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
+                     * @param _zoneId <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
                      * 
                      */
                     void SetZoneId(const std::string& _zoneId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Project ID.</p><p>Project ID.</p>
-                     * @return ProjectId <p>Project ID.</p><p>Project ID.</p>
+                     * 获取<p>Project ID.</p><p>Project ID</p>
+                     * @return ProjectId <p>Project ID.</p><p>Project ID</p>
                      * 
                      */
                     std::string GetProjectId() const;
 
                     /**
-                     * 设置<p>Project ID.</p><p>Project ID.</p>
-                     * @param _projectId <p>Project ID.</p><p>Project ID.</p>
+                     * 设置<p>Project ID.</p><p>Project ID</p>
+                     * @param _projectId <p>Project ID.</p><p>Project ID</p>
                      * 
                      */
                     void SetProjectId(const std::string& _projectId);
@@ -87,13 +87,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
+                     * <p>Workspace ID, which must belong to the current account.</p><p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
                      */
                     std::string m_zoneId;
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Project ID.</p><p>Project ID.</p>
+                     * <p>Project ID.</p><p>Project ID</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;

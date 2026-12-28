@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Start time in ISO 8601 format with a time zone, for example, 2026-12-08T15:00:00+08:00. The maximum span is 32 days.</p>
-                     * @return StartTime <p>Start time in ISO 8601 format with a time zone, for example, 2026-12-08T15:00:00+08:00. The maximum span is 32 days.</p>
+                     * 获取<p>Start time in ISO 8601 format with time zone, for example, 2026-12-08T15:00:00+08:00. The maximum span is 32 days.</p>
+                     * @return StartTime <p>Start time in ISO 8601 format with time zone, for example, 2026-12-08T15:00:00+08:00. The maximum span is 32 days.</p>
                      * 
                      */
                     std::string GetStartTime() const;
 
                     /**
-                     * 设置<p>Start time in ISO 8601 format with a time zone, for example, 2026-12-08T15:00:00+08:00. The maximum span is 32 days.</p>
-                     * @param _startTime <p>Start time in ISO 8601 format with a time zone, for example, 2026-12-08T15:00:00+08:00. The maximum span is 32 days.</p>
+                     * 设置<p>Start time in ISO 8601 format with time zone, for example, 2026-12-08T15:00:00+08:00. The maximum span is 32 days.</p>
+                     * @param _startTime <p>Start time in ISO 8601 format with time zone, for example, 2026-12-08T15:00:00+08:00. The maximum span is 32 days.</p>
                      * 
                      */
                     void SetStartTime(const std::string& _startTime);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool StartTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>End time in ISO 8601 format with a time zone</p>
-                     * @return EndTime <p>End time in ISO 8601 format with a time zone</p>
+                     * 获取<p>End time in ISO 8601 format with time zone</p>
+                     * @return EndTime <p>End time in ISO 8601 format with time zone</p>
                      * 
                      */
                     std::string GetEndTime() const;
 
                     /**
-                     * 设置<p>End time in ISO 8601 format with a time zone</p>
-                     * @param _endTime <p>End time in ISO 8601 format with a time zone</p>
+                     * 设置<p>End time in ISO 8601 format with time zone</p>
+                     * @param _endTime <p>End time in ISO 8601 format with time zone</p>
                      * 
                      */
                     void SetEndTime(const std::string& _endTime);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool EndTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Time granularity: min, 5min, hour, and day</p>
-                     * @return Interval <p>Time granularity: min, 5min, hour, and day</p>
+                     * 获取<p>Time granularity: min, 5min, hour, day</p>
+                     * @return Interval <p>Time granularity: min, 5min, hour, day</p>
                      * 
                      */
                     std::string GetInterval() const;
 
                     /**
-                     * 设置<p>Time granularity: min, 5min, hour, and day</p>
-                     * @param _interval <p>Time granularity: min, 5min, hour, and day</p>
+                     * 设置<p>Time granularity: min, 5min, hour, day</p>
+                     * @param _interval <p>Time granularity: min, 5min, hour, day</p>
                      * 
                      */
                     void SetInterval(const std::string& _interval);
@@ -156,19 +156,19 @@ namespace TencentCloud
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Start time in ISO 8601 format with a time zone, for example, 2026-12-08T15:00:00+08:00. The maximum span is 32 days.</p>
+                     * <p>Start time in ISO 8601 format with time zone, for example, 2026-12-08T15:00:00+08:00. The maximum span is 32 days.</p>
                      */
                     std::string m_startTime;
                     bool m_startTimeHasBeenSet;
 
                     /**
-                     * <p>End time in ISO 8601 format with a time zone</p>
+                     * <p>End time in ISO 8601 format with time zone</p>
                      */
                     std::string m_endTime;
                     bool m_endTimeHasBeenSet;
 
                     /**
-                     * <p>Time granularity: min, 5min, hour, and day</p>
+                     * <p>Time granularity: min, 5min, hour, day</p>
                      */
                     std::string m_interval;
                     bool m_intervalHasBeenSet;

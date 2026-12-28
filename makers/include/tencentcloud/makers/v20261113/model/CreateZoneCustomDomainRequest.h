@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Site ID</p>
-                     * @return ZoneId <p>Site ID</p>
+                     * 获取<p>Zone ID.</p>
+                     * @return ZoneId <p>Zone ID.</p>
                      * 
                      */
                     std::string GetZoneId() const;
 
                     /**
-                     * 设置<p>Site ID</p>
-                     * @param _zoneId <p>Site ID</p>
+                     * 设置<p>Zone ID.</p>
+                     * @param _zoneId <p>Zone ID.</p>
                      * 
                      */
                     void SetZoneId(const std::string& _zoneId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Project ID</p>
-                     * @return ProjectId <p>Project ID</p>
+                     * 获取<p>Project ID.</p>
+                     * @return ProjectId <p>Project ID.</p>
                      * 
                      */
                     std::string GetProjectId() const;
 
                     /**
-                     * 设置<p>Project ID</p>
-                     * @param _projectId <p>Project ID</p>
+                     * 设置<p>Project ID.</p>
+                     * @param _projectId <p>Project ID.</p>
                      * 
                      */
                     void SetProjectId(const std::string& _projectId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Custom domain name</p>
-                     * @return Domain <p>Custom domain name</p>
+                     * 获取<p>Custom domain name.</p>
+                     * @return Domain <p>Custom domain name.</p>
                      * 
                      */
                     std::string GetDomain() const;
 
                     /**
-                     * 设置<p>Custom domain name</p>
-                     * @param _domain <p>Custom domain name</p>
+                     * 设置<p>Custom domain name.</p>
+                     * @param _domain <p>Custom domain name.</p>
                      * 
                      */
                     void SetDomain(const std::string& _domain);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool DomainHasBeenSet() const;
 
                     /**
-                     * 获取<p>Environment slug. If not passed, it is determined by the backend.</p>
-                     * @return Env <p>Environment slug. If not passed, it is determined by the backend.</p>
+                     * 获取<p>Environment slug. If not specified, it is determined by the backend.</p>
+                     * @return Env <p>Environment slug. If not specified, it is determined by the backend.</p>
                      * 
                      */
                     std::string GetEnv() const;
 
                     /**
-                     * 设置<p>Environment slug. If not passed, it is determined by the backend.</p>
-                     * @param _env <p>Environment slug. If not passed, it is determined by the backend.</p>
+                     * 设置<p>Environment slug. If not specified, it is determined by the backend.</p>
+                     * @param _env <p>Environment slug. If not specified, it is determined by the backend.</p>
                      * 
                      */
                     void SetEnv(const std::string& _env);
@@ -129,25 +129,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Site ID</p>
+                     * <p>Zone ID.</p>
                      */
                     std::string m_zoneId;
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Project ID</p>
+                     * <p>Project ID.</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * <p>Custom domain name</p>
+                     * <p>Custom domain name.</p>
                      */
                     std::string m_domain;
                     bool m_domainHasBeenSet;
 
                     /**
-                     * <p>Environment slug. If not passed, it is determined by the backend.</p>
+                     * <p>Environment slug. If not specified, it is determined by the backend.</p>
                      */
                     std::string m_env;
                     bool m_envHasBeenSet;

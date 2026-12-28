@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool DatabasesHasBeenSet() const;
 
                     /**
-                     * 获取<p>Total number of matched entries.</p><p>Total number of entries</p>
-                     * @return TotalCount <p>Total number of matched entries.</p><p>Total number of entries</p>
+                     * 获取<p>Total number of matched entries.</p><p>Total count</p>
+                     * @return TotalCount <p>Total number of matched entries.</p><p>Total count</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -81,7 +81,7 @@ namespace TencentCloud
                     bool m_databasesHasBeenSet;
 
                     /**
-                     * <p>Total number of matched entries.</p><p>Total number of entries</p>
+                     * <p>Total number of matched entries.</p><p>Total count</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;

@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Variable in the environment.
+                * Variables on the environment.
                 */
                 class EnvironmentEnvVar : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Variable ID</p>
-                     * @return Id <p>Variable ID</p>
+                     * 获取<p>Variable ID.</p>
+                     * @return Id <p>Variable ID.</p>
                      * 
                      */
                     int64_t GetId() const;
 
                     /**
-                     * 设置<p>Variable ID</p>
-                     * @param _id <p>Variable ID</p>
+                     * 设置<p>Variable ID.</p>
+                     * @param _id <p>Variable ID.</p>
                      * 
                      */
                     void SetId(const int64_t& _id);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Variable name</p>
-                     * @return Key <p>Variable name</p>
+                     * 获取<p>Variable name.</p>
+                     * @return Key <p>Variable name.</p>
                      * 
                      */
                     std::string GetKey() const;
 
                     /**
-                     * 设置<p>Variable name</p>
-                     * @param _key <p>Variable name</p>
+                     * 设置<p>Variable name.</p>
+                     * @param _key <p>Variable name.</p>
                      * 
                      */
                     void SetKey(const std::string& _key);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool KeyHasBeenSet() const;
 
                     /**
-                     * 获取<p>Variable value</p>
-                     * @return Value <p>Variable value</p>
+                     * 获取<p>Variable value.</p>
+                     * @return Value <p>Variable value.</p>
                      * 
                      */
                     std::string GetValue() const;
 
                     /**
-                     * 设置<p>Variable value</p>
-                     * @param _value <p>Variable value</p>
+                     * 设置<p>Variable value.</p>
+                     * @param _value <p>Variable value.</p>
                      * 
                      */
                     void SetValue(const std::string& _value);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool CommentHasBeenSet() const;
 
                     /**
-                     * 获取<p>Effective environment slug</p>
-                     * @return Env <p>Effective environment slug</p>
+                     * 获取<p>slug of the environment where the variable takes effect.</p>
+                     * @return Env <p>slug of the environment where the variable takes effect.</p>
                      * 
                      */
                     std::vector<std::string> GetEnv() const;
 
                     /**
-                     * 设置<p>Effective environment slug</p>
-                     * @param _env <p>Effective environment slug</p>
+                     * 设置<p>slug of the environment where the variable takes effect.</p>
+                     * @param _env <p>slug of the environment where the variable takes effect.</p>
                      * 
                      */
                     void SetEnv(const std::vector<std::string>& _env);
@@ -154,19 +154,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Variable ID</p>
+                     * <p>Variable ID.</p>
                      */
                     int64_t m_id;
                     bool m_idHasBeenSet;
 
                     /**
-                     * <p>Variable name</p>
+                     * <p>Variable name.</p>
                      */
                     std::string m_key;
                     bool m_keyHasBeenSet;
 
                     /**
-                     * <p>Variable value</p>
+                     * <p>Variable value.</p>
                      */
                     std::string m_value;
                     bool m_valueHasBeenSet;
@@ -178,7 +178,7 @@ namespace TencentCloud
                     bool m_commentHasBeenSet;
 
                     /**
-                     * <p>Effective environment slug</p>
+                     * <p>slug of the environment where the variable takes effect.</p>
                      */
                     std::vector<std::string> m_env;
                     bool m_envHasBeenSet;

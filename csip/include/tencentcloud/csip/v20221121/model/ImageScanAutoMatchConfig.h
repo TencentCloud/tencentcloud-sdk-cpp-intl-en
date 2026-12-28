@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Image scanning auto-match configuration
+                * Image scan auto-match configuration
                 */
                 class ImageScanAutoMatchConfig : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Match mode</p><p>Enumeration values:</p><ul><li>BY_CLUSTER: select by cluster</li><li>RUNNING_CONTAINER: images running on the container cluster</li><li>LATEST_VERSION: latest version image</li><li>LOCAL_HOST: images running on the host node</li></ul>
-                     * @return Modes <p>Match mode</p><p>Enumeration values:</p><ul><li>BY_CLUSTER: select by cluster</li><li>RUNNING_CONTAINER: images running on the container cluster</li><li>LATEST_VERSION: latest version image</li><li>LOCAL_HOST: images running on the host node</li></ul>
+                     * 获取<p>Match mode.</p><p>Valid values:</p><ul><li>BY_CLUSTER: Select by cluster.</li><li>RUNNING_CONTAINER: Images running on the container cluster.</li><li>LATEST_VERSION: Latest image version.</li><li>LOCAL_HOST: Images running on the host node.</li></ul>
+                     * @return Modes <p>Match mode.</p><p>Valid values:</p><ul><li>BY_CLUSTER: Select by cluster.</li><li>RUNNING_CONTAINER: Images running on the container cluster.</li><li>LATEST_VERSION: Latest image version.</li><li>LOCAL_HOST: Images running on the host node.</li></ul>
                      * 
                      */
                     std::vector<std::string> GetModes() const;
 
                     /**
-                     * 设置<p>Match mode</p><p>Enumeration values:</p><ul><li>BY_CLUSTER: select by cluster</li><li>RUNNING_CONTAINER: images running on the container cluster</li><li>LATEST_VERSION: latest version image</li><li>LOCAL_HOST: images running on the host node</li></ul>
-                     * @param _modes <p>Match mode</p><p>Enumeration values:</p><ul><li>BY_CLUSTER: select by cluster</li><li>RUNNING_CONTAINER: images running on the container cluster</li><li>LATEST_VERSION: latest version image</li><li>LOCAL_HOST: images running on the host node</li></ul>
+                     * 设置<p>Match mode.</p><p>Valid values:</p><ul><li>BY_CLUSTER: Select by cluster.</li><li>RUNNING_CONTAINER: Images running on the container cluster.</li><li>LATEST_VERSION: Latest image version.</li><li>LOCAL_HOST: Images running on the host node.</li></ul>
+                     * @param _modes <p>Match mode.</p><p>Valid values:</p><ul><li>BY_CLUSTER: Select by cluster.</li><li>RUNNING_CONTAINER: Images running on the container cluster.</li><li>LATEST_VERSION: Latest image version.</li><li>LOCAL_HOST: Images running on the host node.</li></ul>
                      * 
                      */
                     void SetModes(const std::vector<std::string>& _modes);
@@ -91,7 +91,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Match mode</p><p>Enumeration values:</p><ul><li>BY_CLUSTER: select by cluster</li><li>RUNNING_CONTAINER: images running on the container cluster</li><li>LATEST_VERSION: latest version image</li><li>LOCAL_HOST: images running on the host node</li></ul>
+                     * <p>Match mode.</p><p>Valid values:</p><ul><li>BY_CLUSTER: Select by cluster.</li><li>RUNNING_CONTAINER: Images running on the container cluster.</li><li>LATEST_VERSION: Latest image version.</li><li>LOCAL_HOST: Images running on the host node.</li></ul>
                      */
                     std::vector<std::string> m_modes;
                     bool m_modesHasBeenSet;

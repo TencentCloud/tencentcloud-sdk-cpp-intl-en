@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Log column information
+                * Log column information.
                 */
                 class LogColumn : public AbstractModel
                 {

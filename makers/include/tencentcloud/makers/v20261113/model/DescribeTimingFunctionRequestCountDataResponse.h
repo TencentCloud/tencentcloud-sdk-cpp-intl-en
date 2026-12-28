@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Three curves: Total requests/successful executions/failed executions</p>
-                     * @return Data <p>Three curves: Total requests/successful executions/failed executions</p>
+                     * 获取<p>Three curves: total requests, successful executions, and abnormal executions.</p>
+                     * @return Data <p>Three curves: total requests, successful executions, and abnormal executions.</p>
                      * 
                      */
                     std::vector<GroupedTypeValueItem> GetData() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Three curves: Total requests/successful executions/failed executions</p>
+                     * <p>Three curves: total requests, successful executions, and abnormal executions.</p>
                      */
                     std::vector<GroupedTypeValueItem> m_data;
                     bool m_dataHasBeenSet;

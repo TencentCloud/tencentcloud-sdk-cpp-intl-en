@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Blob request and traffic time series points
+                * Blob request and traffic time series data points
                 */
                 class BlobTimeSeriesItem : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Time bucket ID</p>
-                     * @return TimeBucket <p>Time bucket ID</p>
+                     * 获取<p>Time bucket identifier.</p>
+                     * @return TimeBucket <p>Time bucket identifier.</p>
                      * 
                      */
                     std::string GetTimeBucket() const;
 
                     /**
-                     * 设置<p>Time bucket ID</p>
-                     * @param _timeBucket <p>Time bucket ID</p>
+                     * 设置<p>Time bucket identifier.</p>
+                     * @param _timeBucket <p>Time bucket identifier.</p>
                      * 
                      */
                     void SetTimeBucket(const std::string& _timeBucket);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool TimeBucketHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of simple operations (reads)</p>
-                     * @return SimpleOps <p>Number of simple operations (reads)</p>
+                     * 获取<p>Number of simple (read) operations.</p>
+                     * @return SimpleOps <p>Number of simple (read) operations.</p>
                      * 
                      */
                     int64_t GetSimpleOps() const;
 
                     /**
-                     * 设置<p>Number of simple operations (reads)</p>
-                     * @param _simpleOps <p>Number of simple operations (reads)</p>
+                     * 设置<p>Number of simple (read) operations.</p>
+                     * @param _simpleOps <p>Number of simple (read) operations.</p>
                      * 
                      */
                     void SetSimpleOps(const int64_t& _simpleOps);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool SimpleOpsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of complex operations (writes)</p>
-                     * @return ComplexOps <p>Number of complex operations (writes)</p>
+                     * 获取<p>Number of complex (write) operations.</p>
+                     * @return ComplexOps <p>Number of complex (write) operations.</p>
                      * 
                      */
                     int64_t GetComplexOps() const;
 
                     /**
-                     * 设置<p>Number of complex operations (writes)</p>
-                     * @param _complexOps <p>Number of complex operations (writes)</p>
+                     * 设置<p>Number of complex (write) operations.</p>
+                     * @param _complexOps <p>Number of complex (write) operations.</p>
                      * 
                      */
                     void SetComplexOps(const int64_t& _complexOps);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool ComplexOpsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Outbound public traffic (bytes)</p>
-                     * @return EgressBytes <p>Outbound public traffic (bytes)</p>
+                     * 获取<p>Public network outbound traffic (bytes).</p>
+                     * @return EgressBytes <p>Public network outbound traffic (bytes).</p>
                      * 
                      */
                     int64_t GetEgressBytes() const;
 
                     /**
-                     * 设置<p>Outbound public traffic (bytes)</p>
-                     * @param _egressBytes <p>Outbound public traffic (bytes)</p>
+                     * 设置<p>Public network outbound traffic (bytes).</p>
+                     * @param _egressBytes <p>Public network outbound traffic (bytes).</p>
                      * 
                      */
                     void SetEgressBytes(const int64_t& _egressBytes);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool EgressBytesHasBeenSet() const;
 
                     /**
-                     * 获取<p>Inbound traffic (bytes)</p>
-                     * @return IngressBytes <p>Inbound traffic (bytes)</p>
+                     * 获取<p>Inbound traffic (bytes).</p>
+                     * @return IngressBytes <p>Inbound traffic (bytes).</p>
                      * 
                      */
                     int64_t GetIngressBytes() const;
 
                     /**
-                     * 设置<p>Inbound traffic (bytes)</p>
-                     * @param _ingressBytes <p>Inbound traffic (bytes)</p>
+                     * 设置<p>Inbound traffic (bytes).</p>
+                     * @param _ingressBytes <p>Inbound traffic (bytes).</p>
                      * 
                      */
                     void SetIngressBytes(const int64_t& _ingressBytes);
@@ -154,31 +154,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Time bucket ID</p>
+                     * <p>Time bucket identifier.</p>
                      */
                     std::string m_timeBucket;
                     bool m_timeBucketHasBeenSet;
 
                     /**
-                     * <p>Number of simple operations (reads)</p>
+                     * <p>Number of simple (read) operations.</p>
                      */
                     int64_t m_simpleOps;
                     bool m_simpleOpsHasBeenSet;
 
                     /**
-                     * <p>Number of complex operations (writes)</p>
+                     * <p>Number of complex (write) operations.</p>
                      */
                     int64_t m_complexOps;
                     bool m_complexOpsHasBeenSet;
 
                     /**
-                     * <p>Outbound public traffic (bytes)</p>
+                     * <p>Public network outbound traffic (bytes).</p>
                      */
                     int64_t m_egressBytes;
                     bool m_egressBytesHasBeenSet;
 
                     /**
-                     * <p>Inbound traffic (bytes)</p>
+                     * <p>Inbound traffic (bytes).</p>
                      */
                     int64_t m_ingressBytes;
                     bool m_ingressBytesHasBeenSet;

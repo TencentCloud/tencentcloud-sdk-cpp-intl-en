@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Environment variables. If Env is omitted or an empty array, it indicates global. When writing, it is expanded to all current environments of the project.
+                * Environment variable. If Env is omitted or an empty array, it indicates global, and when written, it expands to all current environments of the project.
                 */
                 class EnvVar : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Variable name, up to 255 characters.</p>
-                     * @return Key <p>Variable name, up to 255 characters.</p>
+                     * 获取<p>Variable name, up to 255 characters</p>
+                     * @return Key <p>Variable name, up to 255 characters</p>
                      * 
                      */
                     std::string GetKey() const;
 
                     /**
-                     * 设置<p>Variable name, up to 255 characters.</p>
-                     * @param _key <p>Variable name, up to 255 characters.</p>
+                     * 设置<p>Variable name, up to 255 characters</p>
+                     * @param _key <p>Variable name, up to 255 characters</p>
                      * 
                      */
                     void SetKey(const std::string& _key);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool KeyHasBeenSet() const;
 
                     /**
-                     * 获取<p>Variable value, up to 1000 characters.</p>
-                     * @return Value <p>Variable value, up to 1000 characters.</p>
+                     * 获取<p>Variable value, up to 1000 characters</p>
+                     * @return Value <p>Variable value, up to 1000 characters</p>
                      * 
                      */
                     std::string GetValue() const;
 
                     /**
-                     * 设置<p>Variable value, up to 1000 characters.</p>
-                     * @param _value <p>Variable value, up to 1000 characters.</p>
+                     * 设置<p>Variable value, up to 1000 characters</p>
+                     * @param _value <p>Variable value, up to 1000 characters</p>
                      * 
                      */
                     void SetValue(const std::string& _value);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Remarks, up to 255 characters.</p>
-                     * @return Comment <p>Remarks, up to 255 characters.</p>
+                     * 获取<p>Remarks, up to 255 characters</p>
+                     * @return Comment <p>Remarks, up to 255 characters</p>
                      * 
                      */
                     std::string GetComment() const;
 
                     /**
-                     * 设置<p>Remarks, up to 255 characters.</p>
-                     * @param _comment <p>Remarks, up to 255 characters.</p>
+                     * 设置<p>Remarks, up to 255 characters</p>
+                     * @param _comment <p>Remarks, up to 255 characters</p>
                      * 
                      */
                     void SetComment(const std::string& _comment);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool CommentHasBeenSet() const;
 
                     /**
-                     * 获取<p>slug of the effective environment, such as Production and Preview. Environments of multiple rows with the same Key cannot overlap.</p>
-                     * @return Env <p>slug of the effective environment, such as Production and Preview. Environments of multiple rows with the same Key cannot overlap.</p>
+                     * 获取<p>slug of the environment where the variable takes effect, such as Production and Preview. Environments of multiple lines with the same Key cannot overlap.</p>
+                     * @return Env <p>slug of the environment where the variable takes effect, such as Production and Preview. Environments of multiple lines with the same Key cannot overlap.</p>
                      * 
                      */
                     std::vector<std::string> GetEnv() const;
 
                     /**
-                     * 设置<p>slug of the effective environment, such as Production and Preview. Environments of multiple rows with the same Key cannot overlap.</p>
-                     * @param _env <p>slug of the effective environment, such as Production and Preview. Environments of multiple rows with the same Key cannot overlap.</p>
+                     * 设置<p>slug of the environment where the variable takes effect, such as Production and Preview. Environments of multiple lines with the same Key cannot overlap.</p>
+                     * @param _env <p>slug of the environment where the variable takes effect, such as Production and Preview. Environments of multiple lines with the same Key cannot overlap.</p>
                      * 
                      */
                     void SetEnv(const std::vector<std::string>& _env);
@@ -154,13 +154,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Variable name, up to 255 characters.</p>
+                     * <p>Variable name, up to 255 characters</p>
                      */
                     std::string m_key;
                     bool m_keyHasBeenSet;
 
                     /**
-                     * <p>Variable value, up to 1000 characters.</p>
+                     * <p>Variable value, up to 1000 characters</p>
                      */
                     std::string m_value;
                     bool m_valueHasBeenSet;
@@ -172,13 +172,13 @@ namespace TencentCloud
                     bool m_idHasBeenSet;
 
                     /**
-                     * <p>Remarks, up to 255 characters.</p>
+                     * <p>Remarks, up to 255 characters</p>
                      */
                     std::string m_comment;
                     bool m_commentHasBeenSet;
 
                     /**
-                     * <p>slug of the effective environment, such as Production and Preview. Environments of multiple rows with the same Key cannot overlap.</p>
+                     * <p>slug of the environment where the variable takes effect, such as Production and Preview. Environments of multiple lines with the same Key cannot overlap.</p>
                      */
                     std::vector<std::string> m_env;
                     bool m_envHasBeenSet;

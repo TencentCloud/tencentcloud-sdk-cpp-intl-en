@@ -49,15 +49,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Aggregation granularity: 5min, hour, and day</p>
-                     * @return Interval <p>Aggregation granularity: 5min, hour, and day</p>
+                     * 获取<p>Aggregation granularity: 5min, hour, and day.</p>
+                     * @return Interval <p>Aggregation granularity: 5min, hour, and day.</p>
                      * 
                      */
                     std::string GetInterval() const;
 
                     /**
-                     * 设置<p>Aggregation granularity: 5min, hour, and day</p>
-                     * @param _interval <p>Aggregation granularity: 5min, hour, and day</p>
+                     * 设置<p>Aggregation granularity: 5min, hour, and day.</p>
+                     * @param _interval <p>Aggregation granularity: 5min, hour, and day.</p>
                      * 
                      */
                     void SetInterval(const std::string& _interval);
@@ -70,15 +70,15 @@ namespace TencentCloud
                     bool IntervalHasBeenSet() const;
 
                     /**
-                     * 获取<p>Site region: mainland or intl</p>
-                     * @return Site <p>Site region: mainland or intl</p>
+                     * 获取<p>Site region: mainland or intl.</p>
+                     * @return Site <p>Site region: mainland or intl.</p>
                      * 
                      */
                     std::string GetSite() const;
 
                     /**
-                     * 设置<p>Site region: mainland or intl</p>
-                     * @param _site <p>Site region: mainland or intl</p>
+                     * 设置<p>Site region: mainland or intl.</p>
+                     * @param _site <p>Site region: mainland or intl.</p>
                      * 
                      */
                     void SetSite(const std::string& _site);
@@ -91,15 +91,15 @@ namespace TencentCloud
                     bool SiteHasBeenSet() const;
 
                     /**
-                     * 获取<p>Project type echo: cloud_function or agent. If not passed, the value is null</p>
-                     * @return ProjectType <p>Project type echo: cloud_function or agent. If not passed, the value is null</p>
+                     * 获取<p>Project type echo: cloud_function or agent. If not passed, the value is null.</p>
+                     * @return ProjectType <p>Project type echo: cloud_function or agent. If not passed, the value is null.</p>
                      * 
                      */
                     std::string GetProjectType() const;
 
                     /**
-                     * 设置<p>Project type echo: cloud_function or agent. If not passed, the value is null</p>
-                     * @param _projectType <p>Project type echo: cloud_function or agent. If not passed, the value is null</p>
+                     * 设置<p>Project type echo: cloud_function or agent. If not passed, the value is null.</p>
+                     * @param _projectType <p>Project type echo: cloud_function or agent. If not passed, the value is null.</p>
                      * 
                      */
                     void SetProjectType(const std::string& _projectType);
@@ -133,15 +133,15 @@ namespace TencentCloud
                     bool ScopeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Aligned query start UTC millisecond timestamp</p>
-                     * @return StartTime <p>Aligned query start UTC millisecond timestamp</p>
+                     * 获取<p>Aligned query start UTC timestamp in milliseconds</p>
+                     * @return StartTime <p>Aligned query start UTC timestamp in milliseconds</p>
                      * 
                      */
                     int64_t GetStartTime() const;
 
                     /**
-                     * 设置<p>Aligned query start UTC millisecond timestamp</p>
-                     * @param _startTime <p>Aligned query start UTC millisecond timestamp</p>
+                     * 设置<p>Aligned query start UTC timestamp in milliseconds</p>
+                     * @param _startTime <p>Aligned query start UTC timestamp in milliseconds</p>
                      * 
                      */
                     void SetStartTime(const int64_t& _startTime);
@@ -154,15 +154,15 @@ namespace TencentCloud
                     bool StartTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Aligned query end UTC millisecond timestamp</p>
-                     * @return EndTime <p>Aligned query end UTC millisecond timestamp</p>
+                     * 获取<p>Aligned query end UTC timestamp in milliseconds</p>
+                     * @return EndTime <p>Aligned query end UTC timestamp in milliseconds</p>
                      * 
                      */
                     int64_t GetEndTime() const;
 
                     /**
-                     * 设置<p>Aligned query end UTC millisecond timestamp</p>
-                     * @param _endTime <p>Aligned query end UTC millisecond timestamp</p>
+                     * 设置<p>Aligned query end UTC timestamp in milliseconds</p>
+                     * @param _endTime <p>Aligned query end UTC timestamp in milliseconds</p>
                      * 
                      */
                     void SetEndTime(const int64_t& _endTime);
@@ -198,19 +198,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Aggregation granularity: 5min, hour, and day</p>
+                     * <p>Aggregation granularity: 5min, hour, and day.</p>
                      */
                     std::string m_interval;
                     bool m_intervalHasBeenSet;
 
                     /**
-                     * <p>Site region: mainland or intl</p>
+                     * <p>Site region: mainland or intl.</p>
                      */
                     std::string m_site;
                     bool m_siteHasBeenSet;
 
                     /**
-                     * <p>Project type echo: cloud_function or agent. If not passed, the value is null</p>
+                     * <p>Project type echo: cloud_function or agent. If not passed, the value is null.</p>
                      */
                     std::string m_projectType;
                     bool m_projectTypeHasBeenSet;
@@ -222,13 +222,13 @@ namespace TencentCloud
                     bool m_scopeHasBeenSet;
 
                     /**
-                     * <p>Aligned query start UTC millisecond timestamp</p>
+                     * <p>Aligned query start UTC timestamp in milliseconds</p>
                      */
                     int64_t m_startTime;
                     bool m_startTimeHasBeenSet;
 
                     /**
-                     * <p>Aligned query end UTC millisecond timestamp</p>
+                     * <p>Aligned query end UTC timestamp in milliseconds</p>
                      */
                     int64_t m_endTime;
                     bool m_endTimeHasBeenSet;

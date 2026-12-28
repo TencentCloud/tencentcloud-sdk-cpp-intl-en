@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Site ID. It must be explicitly specified and contain at least one non-whitespace character</p>
-                     * @return ZoneId <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character</p>
+                     * 获取<p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
+                     * @return ZoneId <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
                      * 
                      */
                     std::string GetZoneId() const;
 
                     /**
-                     * 设置<p>Site ID. It must be explicitly specified and contain at least one non-whitespace character</p>
-                     * @param _zoneId <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character</p>
+                     * 设置<p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
+                     * @param _zoneId <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
                      * 
                      */
                     void SetZoneId(const std::string& _zoneId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Exact filter for namespace ID. It must contain at least one non-whitespace character</p>
-                     * @return NamespaceId <p>Exact filter for namespace ID. It must contain at least one non-whitespace character</p>
+                     * 获取<p>Exact match filter for namespace ID. It must contain at least one non-whitespace character.</p>
+                     * @return NamespaceId <p>Exact match filter for namespace ID. It must contain at least one non-whitespace character.</p>
                      * 
                      */
                     std::string GetNamespaceId() const;
 
                     /**
-                     * 设置<p>Exact filter for namespace ID. It must contain at least one non-whitespace character</p>
-                     * @param _namespaceId <p>Exact filter for namespace ID. It must contain at least one non-whitespace character</p>
+                     * 设置<p>Exact match filter for namespace ID. It must contain at least one non-whitespace character.</p>
+                     * @param _namespaceId <p>Exact match filter for namespace ID. It must contain at least one non-whitespace character.</p>
                      * 
                      */
                     void SetNamespaceId(const std::string& _namespaceId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool NamespaceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Exact match filter by name. LIKE fuzzy match is not supported. It must contain 1–63 ASCII letters, digits, underscores, or hyphens</p>
-                     * @return Name <p>Exact match filter by name. LIKE fuzzy match is not supported. It must contain 1–63 ASCII letters, digits, underscores, or hyphens</p>
+                     * 获取<p>Exact match filter by name. Fuzzy match with LIKE is not supported. The value must be 1–63 ASCII letters, digits, underscores, or hyphens.</p>
+                     * @return Name <p>Exact match filter by name. Fuzzy match with LIKE is not supported. The value must be 1–63 ASCII letters, digits, underscores, or hyphens.</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置<p>Exact match filter by name. LIKE fuzzy match is not supported. It must contain 1–63 ASCII letters, digits, underscores, or hyphens</p>
-                     * @param _name <p>Exact match filter by name. LIKE fuzzy match is not supported. It must contain 1–63 ASCII letters, digits, underscores, or hyphens</p>
+                     * 设置<p>Exact match filter by name. Fuzzy match with LIKE is not supported. The value must be 1–63 ASCII letters, digits, underscores, or hyphens.</p>
+                     * @param _name <p>Exact match filter by name. Fuzzy match with LIKE is not supported. The value must be 1–63 ASCII letters, digits, underscores, or hyphens.</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default: 0</p>
-                     * @return Offset <p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default: 0</p>
+                     * 获取<p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default value: 0.</p>
+                     * @return Offset <p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default value: 0.</p>
                      * 
                      */
                     int64_t GetOffset() const;
 
                     /**
-                     * 设置<p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default: 0</p>
-                     * @param _offset <p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default: 0</p>
+                     * 设置<p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default value: 0.</p>
+                     * @param _offset <p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default value: 0.</p>
                      * 
                      */
                     void SetOffset(const int64_t& _offset);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取<p>Maximum number of rows to return per page. The value must be an integer from 1 to 100. Default: 20</p>
-                     * @return Limit <p>Maximum number of rows to return per page. The value must be an integer from 1 to 100. Default: 20</p>
+                     * 获取<p>Maximum number of rows to return per page. The value must be an integer from 1 to 100. Default value: 20.</p>
+                     * @return Limit <p>Maximum number of rows to return per page. The value must be an integer from 1 to 100. Default value: 20.</p>
                      * 
                      */
                     int64_t GetLimit() const;
 
                     /**
-                     * 设置<p>Maximum number of rows to return per page. The value must be an integer from 1 to 100. Default: 20</p>
-                     * @param _limit <p>Maximum number of rows to return per page. The value must be an integer from 1 to 100. Default: 20</p>
+                     * 设置<p>Maximum number of rows to return per page. The value must be an integer from 1 to 100. Default value: 20.</p>
+                     * @param _limit <p>Maximum number of rows to return per page. The value must be an integer from 1 to 100. Default value: 20.</p>
                      * 
                      */
                     void SetLimit(const int64_t& _limit);
@@ -150,31 +150,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character</p>
+                     * <p>Site ID. It must be explicitly specified and contain at least one non-whitespace character.</p>
                      */
                     std::string m_zoneId;
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Exact filter for namespace ID. It must contain at least one non-whitespace character</p>
+                     * <p>Exact match filter for namespace ID. It must contain at least one non-whitespace character.</p>
                      */
                     std::string m_namespaceId;
                     bool m_namespaceIdHasBeenSet;
 
                     /**
-                     * <p>Exact match filter by name. LIKE fuzzy match is not supported. It must contain 1–63 ASCII letters, digits, underscores, or hyphens</p>
+                     * <p>Exact match filter by name. Fuzzy match with LIKE is not supported. The value must be 1–63 ASCII letters, digits, underscores, or hyphens.</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * <p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default: 0</p>
+                     * <p>Offset from which to start returning rows (starting from 0, not a page number). Only non-negative safe integers are accepted. Default value: 0.</p>
                      */
                     int64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * <p>Maximum number of rows to return per page. The value must be an integer from 1 to 100. Default: 20</p>
+                     * <p>Maximum number of rows to return per page. The value must be an integer from 1 to 100. Default value: 20.</p>
                      */
                     int64_t m_limit;
                     bool m_limitHasBeenSet;

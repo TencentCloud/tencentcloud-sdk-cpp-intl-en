@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * DNS ownership verification record
+                * DNS ownership verification record.
                 */
                 class DnsVerification : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Record type, TXT</p>
-                     * @return RecordType <p>Record type, TXT</p>
+                     * 获取<p>Record type. Valid value: TXT.</p>
+                     * @return RecordType <p>Record type. Valid value: TXT.</p>
                      * 
                      */
                     std::string GetRecordType() const;
 
                     /**
-                     * 设置<p>Record type, TXT</p>
-                     * @param _recordType <p>Record type, TXT</p>
+                     * 设置<p>Record type. Valid value: TXT.</p>
+                     * @param _recordType <p>Record type. Valid value: TXT.</p>
                      * 
                      */
                     void SetRecordType(const std::string& _recordType);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool RecordTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Host record</p>
-                     * @return Subdomain <p>Host record</p>
+                     * 获取<p>Host record.</p>
+                     * @return Subdomain <p>Host record.</p>
                      * 
                      */
                     std::string GetSubdomain() const;
 
                     /**
-                     * 设置<p>Host record</p>
-                     * @param _subdomain <p>Host record</p>
+                     * 设置<p>Host record.</p>
+                     * @param _subdomain <p>Host record.</p>
                      * 
                      */
                     void SetSubdomain(const std::string& _subdomain);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool SubdomainHasBeenSet() const;
 
                     /**
-                     * 获取<p>Record value</p>
-                     * @return RecordValue <p>Record value</p>
+                     * 获取<p>Record value.</p>
+                     * @return RecordValue <p>Record value.</p>
                      * 
                      */
                     std::string GetRecordValue() const;
 
                     /**
-                     * 设置<p>Record value</p>
-                     * @param _recordValue <p>Record value</p>
+                     * 设置<p>Record value.</p>
+                     * @param _recordValue <p>Record value.</p>
                      * 
                      */
                     void SetRecordValue(const std::string& _recordValue);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Record type, TXT</p>
+                     * <p>Record type. Valid value: TXT.</p>
                      */
                     std::string m_recordType;
                     bool m_recordTypeHasBeenSet;
 
                     /**
-                     * <p>Host record</p>
+                     * <p>Host record.</p>
                      */
                     std::string m_subdomain;
                     bool m_subdomainHasBeenSet;
 
                     /**
-                     * <p>Record value</p>
+                     * <p>Record value.</p>
                      */
                     std::string m_recordValue;
                     bool m_recordValueHasBeenSet;

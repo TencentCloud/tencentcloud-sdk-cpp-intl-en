@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Image repository scanning filter
+                * Image repository scan filter.
                 */
                 class ImageScanRegistryFilter : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Repository type</p>
-                     * @return RegistryType <p>Repository type</p>
+                     * 获取<p>Repository type.</p>
+                     * @return RegistryType <p>Repository type.</p>
                      * 
                      */
                     std::vector<std::string> GetRegistryType() const;
 
                     /**
-                     * 设置<p>Repository type</p>
-                     * @param _registryType <p>Repository type</p>
+                     * 设置<p>Repository type.</p>
+                     * @param _registryType <p>Repository type.</p>
                      * 
                      */
                     void SetRegistryType(const std::vector<std::string>& _registryType);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool RegistryTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Repository namespace</p>
-                     * @return Namespace <p>Repository namespace</p>
+                     * 获取<p>Repository namespace.</p>
+                     * @return Namespace <p>Repository namespace.</p>
                      * 
                      */
                     std::vector<std::string> GetNamespace() const;
 
                     /**
-                     * 设置<p>Repository namespace</p>
-                     * @param _namespace <p>Repository namespace</p>
+                     * 设置<p>Repository namespace.</p>
+                     * @param _namespace <p>Repository namespace.</p>
                      * 
                      */
                     void SetNamespace(const std::vector<std::string>& _namespace);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Repository type</p>
+                     * <p>Repository type.</p>
                      */
                     std::vector<std::string> m_registryType;
                     bool m_registryTypeHasBeenSet;
 
                     /**
-                     * <p>Repository namespace</p>
+                     * <p>Repository namespace.</p>
                      */
                     std::vector<std::string> m_namespace;
                     bool m_namespaceHasBeenSet;

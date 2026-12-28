@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Binding record ID, starting with pgbind-.</p>
-                     * @return BindingId <p>Binding record ID, starting with pgbind-.</p>
+                     * 获取<p>Binding record ID, starting with pgbind-</p>
+                     * @return BindingId <p>Binding record ID, starting with pgbind-</p>
                      * 
                      */
                     std::string GetBindingId() const;
 
                     /**
-                     * 设置<p>Binding record ID, starting with pgbind-.</p>
-                     * @param _bindingId <p>Binding record ID, starting with pgbind-.</p>
+                     * 设置<p>Binding record ID, starting with pgbind-</p>
+                     * @param _bindingId <p>Binding record ID, starting with pgbind-</p>
                      * 
                      */
                     void SetBindingId(const std::string& _bindingId);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>Indicates whether the database is set to read-only because the storage limit is exceeded.</p>
-                     * @return StorageOverLimit <p>Indicates whether the database is set to read-only because the storage limit is exceeded.</p>
+                     * 获取<p>Whether the storage is set to read-only due to exceeding the limit</p>
+                     * @return StorageOverLimit <p>Whether the storage is set to read-only due to exceeding the limit</p>
                      * 
                      */
                     bool GetStorageOverLimit() const;
 
                     /**
-                     * 设置<p>Indicates whether the database is set to read-only because the storage limit is exceeded.</p>
-                     * @param _storageOverLimit <p>Indicates whether the database is set to read-only because the storage limit is exceeded.</p>
+                     * 设置<p>Whether the storage is set to read-only due to exceeding the limit</p>
+                     * @param _storageOverLimit <p>Whether the storage is set to read-only due to exceeding the limit</p>
                      * 
                      */
                     void SetStorageOverLimit(const bool& _storageOverLimit);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool AliasHasBeenSet() const;
 
                     /**
-                     * 获取<p>Data API address. This parameter is not returned if it does not exist.</p>
-                     * @return DataApiUrl <p>Data API address. This parameter is not returned if it does not exist.</p>
+                     * 获取<p>Data API address. It is not returned if it does not exist.</p>
+                     * @return DataApiUrl <p>Data API address. It is not returned if it does not exist.</p>
                      * 
                      */
                     std::string GetDataApiUrl() const;
 
                     /**
-                     * 设置<p>Data API address. This parameter is not returned if it does not exist.</p>
-                     * @param _dataApiUrl <p>Data API address. This parameter is not returned if it does not exist.</p>
+                     * 设置<p>Data API address. It is not returned if it does not exist.</p>
+                     * @param _dataApiUrl <p>Data API address. It is not returned if it does not exist.</p>
                      * 
                      */
                     void SetDataApiUrl(const std::string& _dataApiUrl);
@@ -217,7 +217,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Binding record ID, starting with pgbind-.</p>
+                     * <p>Binding record ID, starting with pgbind-</p>
                      */
                     std::string m_bindingId;
                     bool m_bindingIdHasBeenSet;
@@ -247,7 +247,7 @@ namespace TencentCloud
                     bool m_statusHasBeenSet;
 
                     /**
-                     * <p>Indicates whether the database is set to read-only because the storage limit is exceeded.</p>
+                     * <p>Whether the storage is set to read-only due to exceeding the limit</p>
                      */
                     bool m_storageOverLimit;
                     bool m_storageOverLimitHasBeenSet;
@@ -259,7 +259,7 @@ namespace TencentCloud
                     bool m_aliasHasBeenSet;
 
                     /**
-                     * <p>Data API address. This parameter is not returned if it does not exist.</p>
+                     * <p>Data API address. It is not returned if it does not exist.</p>
                      */
                     std::string m_dataApiUrl;
                     bool m_dataApiUrlHasBeenSet;

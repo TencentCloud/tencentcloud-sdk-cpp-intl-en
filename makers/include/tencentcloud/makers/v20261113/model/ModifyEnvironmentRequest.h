@@ -44,15 +44,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Makers site ID</p>
-                     * @return ZoneId <p>Makers site ID</p>
+                     * 获取<p>Makers site ID.</p>
+                     * @return ZoneId <p>Makers site ID.</p>
                      * 
                      */
                     std::string GetZoneId() const;
 
                     /**
-                     * 设置<p>Makers site ID</p>
-                     * @param _zoneId <p>Makers site ID</p>
+                     * 设置<p>Makers site ID.</p>
+                     * @param _zoneId <p>Makers site ID.</p>
                      * 
                      */
                     void SetZoneId(const std::string& _zoneId);
@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Project ID</p>
-                     * @return ProjectId <p>Project ID</p>
+                     * 获取<p>Project ID.</p>
+                     * @return ProjectId <p>Project ID.</p>
                      * 
                      */
                     std::string GetProjectId() const;
 
                     /**
-                     * 设置<p>Project ID</p>
-                     * @param _projectId <p>Project ID</p>
+                     * 设置<p>Project ID.</p>
+                     * @param _projectId <p>Project ID.</p>
                      * 
                      */
                     void SetProjectId(const std::string& _projectId);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Identifier of the environment to modify (case-insensitive). Built-in environments: Production and Preview</p>
-                     * @return Slug <p>Identifier of the environment to modify (case-insensitive). Built-in environments: Production and Preview</p>
+                     * 获取<p>ID of the environment to modify (case-insensitive). Valid values for built-in environments: Production and Preview.</p>
+                     * @return Slug <p>ID of the environment to modify (case-insensitive). Valid values for built-in environments: Production and Preview.</p>
                      * 
                      */
                     std::string GetSlug() const;
 
                     /**
-                     * 设置<p>Identifier of the environment to modify (case-insensitive). Built-in environments: Production and Preview</p>
-                     * @param _slug <p>Identifier of the environment to modify (case-insensitive). Built-in environments: Production and Preview</p>
+                     * 设置<p>ID of the environment to modify (case-insensitive). Valid values for built-in environments: Production and Preview.</p>
+                     * @param _slug <p>ID of the environment to modify (case-insensitive). Valid values for built-in environments: Production and Preview.</p>
                      * 
                      */
                     void SetSlug(const std::string& _slug);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool SlugHasBeenSet() const;
 
                     /**
-                     * 获取<p>Environment name, 2 to 32 characters. Built-in environments cannot be modified</p>
-                     * @return Name <p>Environment name, 2 to 32 characters. Built-in environments cannot be modified</p>
+                     * 获取<p>Environment name, 2–32 characters. Built-in environments cannot be modified.</p>
+                     * @return Name <p>Environment name, 2–32 characters. Built-in environments cannot be modified.</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置<p>Environment name, 2 to 32 characters. Built-in environments cannot be modified</p>
-                     * @param _name <p>Environment name, 2 to 32 characters. Built-in environments cannot be modified</p>
+                     * 设置<p>Environment name, 2–32 characters. Built-in environments cannot be modified.</p>
+                     * @param _name <p>Environment name, 2–32 characters. Built-in environments cannot be modified.</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Passing this parameter replaces the entire list, and the rules cannot overlap with those of other environments in the project</p>
-                     * @return Branches <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Passing this parameter replaces the entire list, and the rules cannot overlap with those of other environments in the project</p>
+                     * 获取<p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Passing this parameter replaces the entire list, and the rules cannot overlap with those of other environments in the project.</p>
+                     * @return Branches <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Passing this parameter replaces the entire list, and the rules cannot overlap with those of other environments in the project.</p>
                      * 
                      */
                     std::vector<std::string> GetBranches() const;
 
                     /**
-                     * 设置<p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Passing this parameter replaces the entire list, and the rules cannot overlap with those of other environments in the project</p>
-                     * @param _branches <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Passing this parameter replaces the entire list, and the rules cannot overlap with those of other environments in the project</p>
+                     * 设置<p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Passing this parameter replaces the entire list, and the rules cannot overlap with those of other environments in the project.</p>
+                     * @param _branches <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Passing this parameter replaces the entire list, and the rules cannot overlap with those of other environments in the project.</p>
                      * 
                      */
                     void SetBranches(const std::vector<std::string>& _branches);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool BranchesHasBeenSet() const;
 
                     /**
-                     * 获取<p>Indicates whether to deploy automatically when associated branches are pushed. This parameter does not take effect for the Production environment</p>
-                     * @return AutoDeploy <p>Indicates whether to deploy automatically when associated branches are pushed. This parameter does not take effect for the Production environment</p>
+                     * 获取<p>Indicates whether to automatically deploy when associated branches are pushed. This parameter does not take effect for the Production environment.</p>
+                     * @return AutoDeploy <p>Indicates whether to automatically deploy when associated branches are pushed. This parameter does not take effect for the Production environment.</p>
                      * 
                      */
                     bool GetAutoDeploy() const;
 
                     /**
-                     * 设置<p>Indicates whether to deploy automatically when associated branches are pushed. This parameter does not take effect for the Production environment</p>
-                     * @param _autoDeploy <p>Indicates whether to deploy automatically when associated branches are pushed. This parameter does not take effect for the Production environment</p>
+                     * 设置<p>Indicates whether to automatically deploy when associated branches are pushed. This parameter does not take effect for the Production environment.</p>
+                     * @param _autoDeploy <p>Indicates whether to automatically deploy when associated branches are pushed. This parameter does not take effect for the Production environment.</p>
                      * 
                      */
                     void SetAutoDeploy(const bool& _autoDeploy);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool AutoDeployHasBeenSet() const;
 
                     /**
-                     * 获取<p>Environment-specific environment variables. If this parameter is not passed, the variables remain unchanged. If it is passed (including an empty array), all variables are replaced: Variables not in the list are deleted, and new keys are added</p>
-                     * @return EnvVars <p>Environment-specific environment variables. If this parameter is not passed, the variables remain unchanged. If it is passed (including an empty array), all variables are replaced: Variables not in the list are deleted, and new keys are added</p>
+                     * 获取<p>Environment-specific environment variables. If not passed, the existing variables remain unchanged. If passed (including an empty array), all variables are replaced: Variables not in the list are deleted, and new keys are added.</p>
+                     * @return EnvVars <p>Environment-specific environment variables. If not passed, the existing variables remain unchanged. If passed (including an empty array), all variables are replaced: Variables not in the list are deleted, and new keys are added.</p>
                      * 
                      */
                     std::vector<EnvironmentVariableInput> GetEnvVars() const;
 
                     /**
-                     * 设置<p>Environment-specific environment variables. If this parameter is not passed, the variables remain unchanged. If it is passed (including an empty array), all variables are replaced: Variables not in the list are deleted, and new keys are added</p>
-                     * @param _envVars <p>Environment-specific environment variables. If this parameter is not passed, the variables remain unchanged. If it is passed (including an empty array), all variables are replaced: Variables not in the list are deleted, and new keys are added</p>
+                     * 设置<p>Environment-specific environment variables. If not passed, the existing variables remain unchanged. If passed (including an empty array), all variables are replaced: Variables not in the list are deleted, and new keys are added.</p>
+                     * @param _envVars <p>Environment-specific environment variables. If not passed, the existing variables remain unchanged. If passed (including an empty array), all variables are replaced: Variables not in the list are deleted, and new keys are added.</p>
                      * 
                      */
                     void SetEnvVars(const std::vector<EnvironmentVariableInput>& _envVars);
@@ -193,43 +193,43 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Makers site ID</p>
+                     * <p>Makers site ID.</p>
                      */
                     std::string m_zoneId;
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Project ID</p>
+                     * <p>Project ID.</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * <p>Identifier of the environment to modify (case-insensitive). Built-in environments: Production and Preview</p>
+                     * <p>ID of the environment to modify (case-insensitive). Valid values for built-in environments: Production and Preview.</p>
                      */
                     std::string m_slug;
                     bool m_slugHasBeenSet;
 
                     /**
-                     * <p>Environment name, 2 to 32 characters. Built-in environments cannot be modified</p>
+                     * <p>Environment name, 2–32 characters. Built-in environments cannot be modified.</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Passing this parameter replaces the entire list, and the rules cannot overlap with those of other environments in the project</p>
+                     * <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Passing this parameter replaces the entire list, and the rules cannot overlap with those of other environments in the project.</p>
                      */
                     std::vector<std::string> m_branches;
                     bool m_branchesHasBeenSet;
 
                     /**
-                     * <p>Indicates whether to deploy automatically when associated branches are pushed. This parameter does not take effect for the Production environment</p>
+                     * <p>Indicates whether to automatically deploy when associated branches are pushed. This parameter does not take effect for the Production environment.</p>
                      */
                     bool m_autoDeploy;
                     bool m_autoDeployHasBeenSet;
 
                     /**
-                     * <p>Environment-specific environment variables. If this parameter is not passed, the variables remain unchanged. If it is passed (including an empty array), all variables are replaced: Variables not in the list are deleted, and new keys are added</p>
+                     * <p>Environment-specific environment variables. If not passed, the existing variables remain unchanged. If passed (including an empty array), all variables are replaced: Variables not in the list are deleted, and new keys are added.</p>
                      */
                     std::vector<EnvironmentVariableInput> m_envVars;
                     bool m_envVarsHasBeenSet;

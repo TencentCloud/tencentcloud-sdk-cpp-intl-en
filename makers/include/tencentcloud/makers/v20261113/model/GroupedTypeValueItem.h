@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Grouped time series curve (such as status code category or execution status)
+                * Grouped time series curves (such as status code categories or execution statuses)
                 */
                 class GroupedTypeValueItem : public AbstractModel
                 {
@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Group identifier, such as 1XX–5XX or total/ok/exception</p>
-                     * @return Type <p>Group identifier, such as 1XX–5XX or total/ok/exception</p>
+                     * 获取<p>Group identifier, such as 1XX–5XX or total/ok/exception.</p>
+                     * @return Type <p>Group identifier, such as 1XX–5XX or total/ok/exception.</p>
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置<p>Group identifier, such as 1XX–5XX or total/ok/exception</p>
-                     * @param _type <p>Group identifier, such as 1XX–5XX or total/ok/exception</p>
+                     * 设置<p>Group identifier, such as 1XX–5XX or total/ok/exception.</p>
+                     * @param _type <p>Group identifier, such as 1XX–5XX or total/ok/exception.</p>
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Curve legend name</p>
-                     * @return Legend <p>Curve legend name</p>
+                     * 获取<p>Legend name of the curve.</p>
+                     * @return Legend <p>Legend name of the curve.</p>
                      * 
                      */
                     std::string GetLegend() const;
 
                     /**
-                     * 设置<p>Curve legend name</p>
-                     * @param _legend <p>Curve legend name</p>
+                     * 设置<p>Legend name of the curve.</p>
+                     * @param _legend <p>Legend name of the curve.</p>
                      * 
                      */
                     void SetLegend(const std::string& _legend);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool LegendHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of metric time series in this group</p>
-                     * @return TypeValue <p>List of metric time series in this group</p>
+                     * 获取<p>List of metric time series in this group.</p>
+                     * @return TypeValue <p>List of metric time series in this group.</p>
                      * 
                      */
                     std::vector<MetricTypeValue> GetTypeValue() const;
 
                     /**
-                     * 设置<p>List of metric time series in this group</p>
-                     * @param _typeValue <p>List of metric time series in this group</p>
+                     * 设置<p>List of metric time series in this group.</p>
+                     * @param _typeValue <p>List of metric time series in this group.</p>
                      * 
                      */
                     void SetTypeValue(const std::vector<MetricTypeValue>& _typeValue);
@@ -113,19 +113,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Group identifier, such as 1XX–5XX or total/ok/exception</p>
+                     * <p>Group identifier, such as 1XX–5XX or total/ok/exception.</p>
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
 
                     /**
-                     * <p>Curve legend name</p>
+                     * <p>Legend name of the curve.</p>
                      */
                     std::string m_legend;
                     bool m_legendHasBeenSet;
 
                     /**
-                     * <p>List of metric time series in this group</p>
+                     * <p>List of metric time series in this group.</p>
                      */
                     std::vector<MetricTypeValue> m_typeValue;
                     bool m_typeValueHasBeenSet;

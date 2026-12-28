@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>on or off</p>
-                     * @return Switch <p>on or off</p>
+                     * 获取on or off
+                     * @return Switch on or off
                      * 
                      */
                     std::string GetSwitch() const;
 
                     /**
-                     * 设置<p>on or off</p>
-                     * @param _switch <p>on or off</p>
+                     * 设置on or off
+                     * @param _switch on or off
                      * 
                      */
                     void SetSwitch(const std::string& _switch);
@@ -70,7 +70,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>on or off</p>
+                     * on or off
                      */
                     std::string m_switch;
                     bool m_switchHasBeenSet;

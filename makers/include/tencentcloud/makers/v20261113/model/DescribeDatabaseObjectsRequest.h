@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Database ID. The database must be READY.</p>
-                     * @return DatabaseId <p>Database ID. The database must be READY.</p>
+                     * 获取<p>Database ID. The database must be in the READY state.</p>
+                     * @return DatabaseId <p>Database ID. The database must be in the READY state.</p>
                      * 
                      */
                     std::string GetDatabaseId() const;
 
                     /**
-                     * 设置<p>Database ID. The database must be READY.</p>
-                     * @param _databaseId <p>Database ID. The database must be READY.</p>
+                     * 设置<p>Database ID. The database must be in the READY state.</p>
+                     * @param _databaseId <p>Database ID. The database must be in the READY state.</p>
                      * 
                      */
                     void SetDatabaseId(const std::string& _databaseId);
@@ -93,7 +93,7 @@ namespace TencentCloud
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Database ID. The database must be READY.</p>
+                     * <p>Database ID. The database must be in the READY state.</p>
                      */
                     std::string m_databaseId;
                     bool m_databaseIdHasBeenSet;

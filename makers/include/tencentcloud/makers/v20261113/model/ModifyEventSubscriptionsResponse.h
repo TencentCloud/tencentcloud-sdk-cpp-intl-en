@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>ID of the modified subscription</p>
-                     * @return SubscriptionId <p>ID of the modified subscription</p>
+                     * 获取<p>ID of the modified subscription.</p>
+                     * @return SubscriptionId <p>ID of the modified subscription.</p>
                      * 
                      */
                     std::string GetSubscriptionId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>ID of the modified subscription</p>
+                     * <p>ID of the modified subscription.</p>
                      */
                     std::string m_subscriptionId;
                     bool m_subscriptionIdHasBeenSet;

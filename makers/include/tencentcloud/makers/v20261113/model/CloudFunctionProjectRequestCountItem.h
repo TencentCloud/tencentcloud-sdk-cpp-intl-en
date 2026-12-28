@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Summary of cloud function and Agent request counts for a single project
+                * Aggregated number of cloud function and Agent requests for a single project.
                 */
                 class CloudFunctionProjectRequestCountItem : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Project ID</p>
-                     * @return ProjectId <p>Project ID</p>
+                     * 获取<p>Project ID.</p>
+                     * @return ProjectId <p>Project ID.</p>
                      * 
                      */
                     std::string GetProjectId() const;
 
                     /**
-                     * 设置<p>Project ID</p>
-                     * @param _projectId <p>Project ID</p>
+                     * 设置<p>Project ID.</p>
+                     * @param _projectId <p>Project ID.</p>
                      * 
                      */
                     void SetProjectId(const std::string& _projectId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Total number of requests within the time range</p>
-                     * @return RequestCount <p>Total number of requests within the time range</p>
+                     * 获取<p>Total number of requests within the time range.</p>
+                     * @return RequestCount <p>Total number of requests within the time range.</p>
                      * 
                      */
                     int64_t GetRequestCount() const;
 
                     /**
-                     * 设置<p>Total number of requests within the time range</p>
-                     * @param _requestCount <p>Total number of requests within the time range</p>
+                     * 设置<p>Total number of requests within the time range.</p>
+                     * @param _requestCount <p>Total number of requests within the time range.</p>
                      * 
                      */
                     void SetRequestCount(const int64_t& _requestCount);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Project ID</p>
+                     * <p>Project ID.</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * <p>Total number of requests within the time range</p>
+                     * <p>Total number of requests within the time range.</p>
                      */
                     int64_t m_requestCount;
                     bool m_requestCountHasBeenSet;

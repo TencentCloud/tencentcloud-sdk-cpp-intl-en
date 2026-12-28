@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Agent overview metric card
+                * Agent overview metric card.
                 */
                 class AgentOverviewItem : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Metric identifier, such as agent_call, model_call, model_error_rate, model_avg_latency, token_total, and avg_token_per_model</p>
-                     * @return Key <p>Metric identifier, such as agent_call, model_call, model_error_rate, model_avg_latency, token_total, and avg_token_per_model</p>
+                     * 获取<p>Metric identifier, such as agent_call, model_call, model_error_rate, model_avg_latency, token_total, and avg_token_per_model.</p>
+                     * @return Key <p>Metric identifier, such as agent_call, model_call, model_error_rate, model_avg_latency, token_total, and avg_token_per_model.</p>
                      * 
                      */
                     std::string GetKey() const;
 
                     /**
-                     * 设置<p>Metric identifier, such as agent_call, model_call, model_error_rate, model_avg_latency, token_total, and avg_token_per_model</p>
-                     * @param _key <p>Metric identifier, such as agent_call, model_call, model_error_rate, model_avg_latency, token_total, and avg_token_per_model</p>
+                     * 设置<p>Metric identifier, such as agent_call, model_call, model_error_rate, model_avg_latency, token_total, and avg_token_per_model.</p>
+                     * @param _key <p>Metric identifier, such as agent_call, model_call, model_error_rate, model_avg_latency, token_total, and avg_token_per_model.</p>
                      * 
                      */
                     void SetKey(const std::string& _key);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool KeyHasBeenSet() const;
 
                     /**
-                     * 获取<p>Metric display name</p>
-                     * @return Label <p>Metric display name</p>
+                     * 获取<p>Metric display name.</p>
+                     * @return Label <p>Metric display name.</p>
                      * 
                      */
                     std::string GetLabel() const;
 
                     /**
-                     * 设置<p>Metric display name</p>
-                     * @param _label <p>Metric display name</p>
+                     * 设置<p>Metric display name.</p>
+                     * @param _label <p>Metric display name.</p>
                      * 
                      */
                     void SetLabel(const std::string& _label);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool LabelHasBeenSet() const;
 
                     /**
-                     * 获取<p>Metric value</p>
-                     * @return Value <p>Metric value</p>
+                     * 获取<p>Metric value.</p>
+                     * @return Value <p>Metric value.</p>
                      * 
                      */
                     double GetValue() const;
 
                     /**
-                     * 设置<p>Metric value</p>
-                     * @param _value <p>Metric value</p>
+                     * 设置<p>Metric value.</p>
+                     * @param _value <p>Metric value.</p>
                      * 
                      */
                     void SetValue(const double& _value);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool ValueHasBeenSet() const;
 
                     /**
-                     * 获取<p>Unit, such as % and s</p>
-                     * @return Unit <p>Unit, such as % and s</p>
+                     * 获取<p>Unit, such as % and s.</p>
+                     * @return Unit <p>Unit, such as % and s.</p>
                      * 
                      */
                     std::string GetUnit() const;
 
                     /**
-                     * 设置<p>Unit, such as % and s</p>
-                     * @param _unit <p>Unit, such as % and s</p>
+                     * 设置<p>Unit, such as % and s.</p>
+                     * @param _unit <p>Unit, such as % and s.</p>
                      * 
                      */
                     void SetUnit(const std::string& _unit);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool UnitHasBeenSet() const;
 
                     /**
-                     * 获取<p>Percentage change compared to the previous period or the same period last year</p>
-                     * @return Yoy <p>Percentage change compared to the previous period or the same period last year</p>
+                     * 获取<p>Percentage change compared to the previous period or the same period last year.</p>
+                     * @return Yoy <p>Percentage change compared to the previous period or the same period last year.</p>
                      * 
                      */
                     double GetYoy() const;
 
                     /**
-                     * 设置<p>Percentage change compared to the previous period or the same period last year</p>
-                     * @param _yoy <p>Percentage change compared to the previous period or the same period last year</p>
+                     * 设置<p>Percentage change compared to the previous period or the same period last year.</p>
+                     * @param _yoy <p>Percentage change compared to the previous period or the same period last year.</p>
                      * 
                      */
                     void SetYoy(const double& _yoy);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool YoyHasBeenSet() const;
 
                     /**
-                     * 获取<p>Change semantics: higherIsBetter or lowerIsBetter</p>
-                     * @return DeltaSemantic <p>Change semantics: higherIsBetter or lowerIsBetter</p>
+                     * 获取<p>Change semantics: higherIsBetter or lowerIsBetter.</p>
+                     * @return DeltaSemantic <p>Change semantics: higherIsBetter or lowerIsBetter.</p>
                      * 
                      */
                     std::string GetDeltaSemantic() const;
 
                     /**
-                     * 设置<p>Change semantics: higherIsBetter or lowerIsBetter</p>
-                     * @param _deltaSemantic <p>Change semantics: higherIsBetter or lowerIsBetter</p>
+                     * 设置<p>Change semantics: higherIsBetter or lowerIsBetter.</p>
+                     * @param _deltaSemantic <p>Change semantics: higherIsBetter or lowerIsBetter.</p>
                      * 
                      */
                     void SetDeltaSemantic(const std::string& _deltaSemantic);
@@ -175,37 +175,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Metric identifier, such as agent_call, model_call, model_error_rate, model_avg_latency, token_total, and avg_token_per_model</p>
+                     * <p>Metric identifier, such as agent_call, model_call, model_error_rate, model_avg_latency, token_total, and avg_token_per_model.</p>
                      */
                     std::string m_key;
                     bool m_keyHasBeenSet;
 
                     /**
-                     * <p>Metric display name</p>
+                     * <p>Metric display name.</p>
                      */
                     std::string m_label;
                     bool m_labelHasBeenSet;
 
                     /**
-                     * <p>Metric value</p>
+                     * <p>Metric value.</p>
                      */
                     double m_value;
                     bool m_valueHasBeenSet;
 
                     /**
-                     * <p>Unit, such as % and s</p>
+                     * <p>Unit, such as % and s.</p>
                      */
                     std::string m_unit;
                     bool m_unitHasBeenSet;
 
                     /**
-                     * <p>Percentage change compared to the previous period or the same period last year</p>
+                     * <p>Percentage change compared to the previous period or the same period last year.</p>
                      */
                     double m_yoy;
                     bool m_yoyHasBeenSet;
 
                     /**
-                     * <p>Change semantics: higherIsBetter or lowerIsBetter</p>
+                     * <p>Change semantics: higherIsBetter or lowerIsBetter.</p>
                      */
                     std::string m_deltaSemantic;
                     bool m_deltaSemanticHasBeenSet;

@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Time series data point of cloud function and Agent error rate
+                * Time series points of cloud function and Agent error rates
                 */
                 class CloudFunctionErrorRatePoint : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Bucket start UTC millisecond timestamp</p>
-                     * @return Ts <p>Bucket start UTC millisecond timestamp</p>
+                     * 获取<p>Bucket start time, UTC timestamp in milliseconds</p>
+                     * @return Ts <p>Bucket start time, UTC timestamp in milliseconds</p>
                      * 
                      */
                     int64_t GetTs() const;
 
                     /**
-                     * 设置<p>Bucket start UTC millisecond timestamp</p>
-                     * @param _ts <p>Bucket start UTC millisecond timestamp</p>
+                     * 设置<p>Bucket start time, UTC timestamp in milliseconds</p>
+                     * @param _ts <p>Bucket start time, UTC timestamp in milliseconds</p>
                      * 
                      */
                     void SetTs(const int64_t& _ts);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool TsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of error requests</p>
-                     * @return ErrorCount <p>Number of error requests</p>
+                     * 获取<p>Number of failed requests</p>
+                     * @return ErrorCount <p>Number of failed requests</p>
                      * 
                      */
                     int64_t GetErrorCount() const;
 
                     /**
-                     * 设置<p>Number of error requests</p>
-                     * @param _errorCount <p>Number of error requests</p>
+                     * 设置<p>Number of failed requests</p>
+                     * @param _errorCount <p>Number of failed requests</p>
                      * 
                      */
                     void SetErrorCount(const int64_t& _errorCount);
@@ -133,13 +133,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Bucket start UTC millisecond timestamp</p>
+                     * <p>Bucket start time, UTC timestamp in milliseconds</p>
                      */
                     int64_t m_ts;
                     bool m_tsHasBeenSet;
 
                     /**
-                     * <p>Number of error requests</p>
+                     * <p>Number of failed requests</p>
                      */
                     int64_t m_errorCount;
                     bool m_errorCountHasBeenSet;

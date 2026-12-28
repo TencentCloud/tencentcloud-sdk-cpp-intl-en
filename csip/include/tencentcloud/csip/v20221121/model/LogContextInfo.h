@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Context information of log retrieval
+                * Log search context information
                 */
                 class LogContextInfo : public AbstractModel
                 {
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool TopicIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>context</p>
-                     * @return Context <p>context</p>
+                     * 获取<p>Context</p>
+                     * @return Context <p>Context</p>
                      * 
                      */
                     std::string GetContext() const;
 
                     /**
-                     * 设置<p>context</p>
-                     * @param _context <p>context</p>
+                     * 设置<p>Context</p>
+                     * @param _context <p>Context</p>
                      * 
                      */
                     void SetContext(const std::string& _context);
@@ -97,7 +97,7 @@ namespace TencentCloud
                     bool m_topicIdHasBeenSet;
 
                     /**
-                     * <p>context</p>
+                     * <p>Context</p>
                      */
                     std::string m_context;
                     bool m_contextHasBeenSet;

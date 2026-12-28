@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Sub-API Token
+                * Sub API Token.
                 */
                 class TenantTokenData : public AbstractModel
                 {
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Last active time, in Unix seconds. It is empty if never used.</p>
-                     * @return Active <p>Last active time, in Unix seconds. It is empty if never used.</p>
+                     * 获取<p>Last active time, in Unix seconds. Empty if never used.</p>
+                     * @return Active <p>Last active time, in Unix seconds. Empty if never used.</p>
                      * 
                      */
                     int64_t GetActive() const;
 
                     /**
-                     * 设置<p>Last active time, in Unix seconds. It is empty if never used.</p>
-                     * @param _active <p>Last active time, in Unix seconds. It is empty if never used.</p>
+                     * 设置<p>Last active time, in Unix seconds. Empty if never used.</p>
+                     * @param _active <p>Last active time, in Unix seconds. Empty if never used.</p>
                      * 
                      */
                     void SetActive(const int64_t& _active);
@@ -220,7 +220,7 @@ namespace TencentCloud
                     bool m_typeHasBeenSet;
 
                     /**
-                     * <p>Last active time, in Unix seconds. It is empty if never used.</p>
+                     * <p>Last active time, in Unix seconds. Empty if never used.</p>
                      */
                     int64_t m_active;
                     bool m_activeHasBeenSet;

@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Log entry list
+                * List of log entries.
                 */
                 class LogItems : public AbstractModel
                 {

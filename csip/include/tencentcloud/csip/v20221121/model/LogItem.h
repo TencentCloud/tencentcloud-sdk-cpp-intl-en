@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Key</p>
-                     * @return Key <p>Key</p>
+                     * 获取<p>Key.</p>
+                     * @return Key <p>Key.</p>
                      * 
                      */
                     std::string GetKey() const;
 
                     /**
-                     * 设置<p>Key</p>
-                     * @param _key <p>Key</p>
+                     * 设置<p>Key.</p>
+                     * @param _key <p>Key.</p>
                      * 
                      */
                     void SetKey(const std::string& _key);
@@ -91,7 +91,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Key</p>
+                     * <p>Key.</p>
                      */
                     std::string m_key;
                     bool m_keyHasBeenSet;

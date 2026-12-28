@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Time series point of cloud function and Agent request count
+                * Time series point of cloud function and Agent requests
                 */
                 class CloudFunctionRequestCountPoint : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Bucket start UTC millisecond timestamp</p>
-                     * @return Ts <p>Bucket start UTC millisecond timestamp</p>
+                     * 获取<p>Bucket start UTC timestamp in milliseconds</p>
+                     * @return Ts <p>Bucket start UTC timestamp in milliseconds</p>
                      * 
                      */
                     int64_t GetTs() const;
 
                     /**
-                     * 设置<p>Bucket start UTC millisecond timestamp</p>
-                     * @param _ts <p>Bucket start UTC millisecond timestamp</p>
+                     * 设置<p>Bucket start UTC timestamp in milliseconds</p>
+                     * @param _ts <p>Bucket start UTC timestamp in milliseconds</p>
                      * 
                      */
                     void SetTs(const int64_t& _ts);
@@ -91,7 +91,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Bucket start UTC millisecond timestamp</p>
+                     * <p>Bucket start UTC timestamp in milliseconds</p>
                      */
                     int64_t m_ts;
                     bool m_tsHasBeenSet;

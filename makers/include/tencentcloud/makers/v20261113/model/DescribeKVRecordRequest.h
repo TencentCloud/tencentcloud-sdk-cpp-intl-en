@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
-                     * @return NamespaceId <p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
+                     * 获取<p>KV namespace ID under the site. It must contain at least one non-whitespace character.</p>
+                     * @return NamespaceId <p>KV namespace ID under the site. It must contain at least one non-whitespace character.</p>
                      * 
                      */
                     std::string GetNamespaceId() const;
 
                     /**
-                     * 设置<p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
-                     * @param _namespaceId <p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
+                     * 设置<p>KV namespace ID under the site. It must contain at least one non-whitespace character.</p>
+                     * @param _namespaceId <p>KV namespace ID under the site. It must contain at least one non-whitespace character.</p>
                      * 
                      */
                     void SetNamespaceId(const std::string& _namespaceId);
@@ -114,7 +114,7 @@ namespace TencentCloud
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>ID of the KV namespace under the site. It must contain at least one non-whitespace character.</p>
+                     * <p>KV namespace ID under the site. It must contain at least one non-whitespace character.</p>
                      */
                     std::string m_namespaceId;
                     bool m_namespaceIdHasBeenSet;

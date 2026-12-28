@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Time series point of cloud function and Agent application-layer status code distribution
+                * Time series points of status code distribution at the cloud function and Agent application layer
                 */
                 class CloudFunctionStatusCodePoint : public AbstractModel
                 {

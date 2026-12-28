@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>ID of the platform-hosted PostgreSQL database.</p><p>ID of the platform-hosted PostgreSQL database. It consists of "makers-" plus 8 lowercase letters or digits.</p>
-                     * @return DatabaseId <p>ID of the platform-hosted PostgreSQL database.</p><p>ID of the platform-hosted PostgreSQL database. It consists of "makers-" plus 8 lowercase letters or digits.</p>
+                     * 获取<p>ID of the platform-hosted PostgreSQL database.</p><p>ID of the platform-hosted PostgreSQL database, in the format of "makers-" plus 8 lowercase letters or digits</p>
+                     * @return DatabaseId <p>ID of the platform-hosted PostgreSQL database.</p><p>ID of the platform-hosted PostgreSQL database, in the format of "makers-" plus 8 lowercase letters or digits</p>
                      * 
                      */
                     std::string GetDatabaseId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool DatabaseIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Database name.</p><p>Database name.</p>
-                     * @return Name <p>Database name.</p><p>Database name.</p>
+                     * 获取<p>Database name.</p><p>Database name</p>
+                     * @return Name <p>Database name.</p><p>Database name</p>
                      * 
                      */
                     std::string GetName() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Display name of the database.</p><p>Display name.</p>
-                     * @return DisplayName <p>Display name of the database.</p><p>Display name.</p>
+                     * 获取<p>Display name of the database.</p><p>Display name</p>
+                     * @return DisplayName <p>Display name of the database.</p><p>Display name</p>
                      * 
                      */
                     std::string GetDisplayName() const;
@@ -100,8 +100,8 @@ namespace TencentCloud
                     bool PlanHasBeenSet() const;
 
                     /**
-                     * 获取<p>Region where the database resides, not the region for common request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the common parameter Region.</p>
-                     * @return Region <p>Region where the database resides, not the region for common request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the common parameter Region.</p>
+                     * 获取<p>Region where the database resides, not the region for public request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the public parameter Region.</p>
+                     * @return Region <p>Region where the database resides, not the region for public request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the public parameter Region.</p>
                      * 
                      */
                     std::string GetRegion() const;
@@ -114,8 +114,8 @@ namespace TencentCloud
                     bool RegionHasBeenSet() const;
 
                     /**
-                     * 获取<p>Workspace to which the database belongs.</p><p>Site to which the database belongs.</p>
-                     * @return ZoneId <p>Workspace to which the database belongs.</p><p>Site to which the database belongs.</p>
+                     * 获取<p>Workspace to which the database belongs.</p><p>Site to which the database belongs</p>
+                     * @return ZoneId <p>Workspace to which the database belongs.</p><p>Site to which the database belongs</p>
                      * 
                      */
                     std::string GetZoneId() const;
@@ -128,8 +128,8 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED.</p><p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED.</p>
-                     * @return Status <p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED.</p><p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED.</p>
+                     * 获取<p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED.</p><p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED</p>
+                     * @return Status <p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED.</p><p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED</p>
                      * 
                      */
                     std::string GetStatus() const;
@@ -142,8 +142,8 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>Failure code for database creation, for example, ProvisionFailed. It is null when the creation succeeds.</p><p>Failure code. It is empty when the operation succeeds.</p>
-                     * @return FailureCode <p>Failure code for database creation, for example, ProvisionFailed. It is null when the creation succeeds.</p><p>Failure code. It is empty when the operation succeeds.</p>
+                     * 获取<p>Error code for database creation failure, for example, ProvisionFailed. It is null when the creation succeeds.</p><p>Error code. It is empty when the creation succeeds</p>
+                     * @return FailureCode <p>Error code for database creation failure, for example, ProvisionFailed. It is null when the creation succeeds.</p><p>Error code. It is empty when the creation succeeds</p>
                      * 
                      */
                     std::string GetFailureCode() const;
@@ -156,8 +156,8 @@ namespace TencentCloud
                     bool FailureCodeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the query fails.</p><p>It is true when the storage reaches the quota and the database is set to read-only. It is false when the query fails.</p>
-                     * @return StorageOverLimit <p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the query fails.</p><p>It is true when the storage reaches the quota and the database is set to read-only. It is false when the query fails.</p>
+                     * 获取<p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the query fails.</p><p>It is true when the storage reaches the quota and the database has been set to read-only. It is false when the query fails.</p>
+                     * @return StorageOverLimit <p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the query fails.</p><p>It is true when the storage reaches the quota and the database has been set to read-only. It is false when the query fails.</p>
                      * 
                      */
                     bool GetStorageOverLimit() const;
@@ -184,8 +184,8 @@ namespace TencentCloud
                     bool DataApiHostHasBeenSet() const;
 
                     /**
-                     * 获取<p>Data API URL. It is not returned when unavailable.</p><p>Data API URL, https://{DataApiHost}/rest/v1. It is not returned when the region is unknown.</p>
-                     * @return DataApiUrl <p>Data API URL. It is not returned when unavailable.</p><p>Data API URL, https://{DataApiHost}/rest/v1. It is not returned when the region is unknown.</p>
+                     * 获取<p>Data API URL. It is not returned when unavailable.</p><p>Data API URL, in the format of https://{DataApiHost}/rest/v1. It is not returned when the region is unknown.</p>
+                     * @return DataApiUrl <p>Data API URL. It is not returned when unavailable.</p><p>Data API URL, in the format of https://{DataApiHost}/rest/v1. It is not returned when the region is unknown.</p>
                      * 
                      */
                     std::string GetDataApiUrl() const;
@@ -212,8 +212,8 @@ namespace TencentCloud
                     bool PublishableKeyHasBeenSet() const;
 
                     /**
-                     * 获取<p>Creation time.</p><p>Creation time in ISO 8601 format.</p>
-                     * @return CreatedOn <p>Creation time.</p><p>Creation time in ISO 8601 format.</p>
+                     * 获取<p>Creation time.</p><p>Creation time, in ISO 8601 format</p>
+                     * @return CreatedOn <p>Creation time.</p><p>Creation time, in ISO 8601 format</p>
                      * 
                      */
                     std::string GetCreatedOn() const;
@@ -226,8 +226,8 @@ namespace TencentCloud
                     bool CreatedOnHasBeenSet() const;
 
                     /**
-                     * 获取<p>Last modification time.</p><p>Last modification time in ISO 8601 format.</p>
-                     * @return ModifiedOn <p>Last modification time.</p><p>Last modification time in ISO 8601 format.</p>
+                     * 获取<p>Last modification time.</p><p>Last modification time, in ISO 8601 format</p>
+                     * @return ModifiedOn <p>Last modification time.</p><p>Last modification time, in ISO 8601 format</p>
                      * 
                      */
                     std::string GetModifiedOn() const;
@@ -240,8 +240,8 @@ namespace TencentCloud
                     bool ModifiedOnHasBeenSet() const;
 
                     /**
-                     * 获取<p>Actual disk usage of the database in bytes. It is returned only when the database is READY and the usage is read. The default value is not equal to 0.</p>
-                     * @return StorageUsedBytes <p>Actual disk usage of the database in bytes. It is returned only when the database is READY and the usage is read. The default value is not equal to 0.</p>
+                     * 获取<p>Actual disk usage of the database, in bytes. It is returned only when the database is READY and the usage is read. The default value is not 0.</p>
+                     * @return StorageUsedBytes <p>Actual disk usage of the database, in bytes. It is returned only when the database is READY and the usage is read. The default value is not 0.</p>
                      * 
                      */
                     int64_t GetStorageUsedBytes() const;
@@ -256,19 +256,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>ID of the platform-hosted PostgreSQL database.</p><p>ID of the platform-hosted PostgreSQL database. It consists of "makers-" plus 8 lowercase letters or digits.</p>
+                     * <p>ID of the platform-hosted PostgreSQL database.</p><p>ID of the platform-hosted PostgreSQL database, in the format of "makers-" plus 8 lowercase letters or digits</p>
                      */
                     std::string m_databaseId;
                     bool m_databaseIdHasBeenSet;
 
                     /**
-                     * <p>Database name.</p><p>Database name.</p>
+                     * <p>Database name.</p><p>Database name</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * <p>Display name of the database.</p><p>Display name.</p>
+                     * <p>Display name of the database.</p><p>Display name</p>
                      */
                     std::string m_displayName;
                     bool m_displayNameHasBeenSet;
@@ -280,31 +280,31 @@ namespace TencentCloud
                     bool m_planHasBeenSet;
 
                     /**
-                     * <p>Region where the database resides, not the region for common request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the common parameter Region.</p>
+                     * <p>Region where the database resides, not the region for public request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the public parameter Region.</p>
                      */
                     std::string m_region;
                     bool m_regionHasBeenSet;
 
                     /**
-                     * <p>Workspace to which the database belongs.</p><p>Site to which the database belongs.</p>
+                     * <p>Workspace to which the database belongs.</p><p>Site to which the database belongs</p>
                      */
                     std::string m_zoneId;
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED.</p><p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED.</p>
+                     * <p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED.</p><p>Database status. Valid values: CREATING, READY, MIGRATING, DELETING, DELETED, and FAILED</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * <p>Failure code for database creation, for example, ProvisionFailed. It is null when the creation succeeds.</p><p>Failure code. It is empty when the operation succeeds.</p>
+                     * <p>Error code for database creation failure, for example, ProvisionFailed. It is null when the creation succeeds.</p><p>Error code. It is empty when the creation succeeds</p>
                      */
                     std::string m_failureCode;
                     bool m_failureCodeHasBeenSet;
 
                     /**
-                     * <p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the query fails.</p><p>It is true when the storage reaches the quota and the database is set to read-only. It is false when the query fails.</p>
+                     * <p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the query fails.</p><p>It is true when the storage reaches the quota and the database has been set to read-only. It is false when the query fails.</p>
                      */
                     bool m_storageOverLimit;
                     bool m_storageOverLimitHasBeenSet;
@@ -316,7 +316,7 @@ namespace TencentCloud
                     bool m_dataApiHostHasBeenSet;
 
                     /**
-                     * <p>Data API URL. It is not returned when unavailable.</p><p>Data API URL, https://{DataApiHost}/rest/v1. It is not returned when the region is unknown.</p>
+                     * <p>Data API URL. It is not returned when unavailable.</p><p>Data API URL, in the format of https://{DataApiHost}/rest/v1. It is not returned when the region is unknown.</p>
                      */
                     std::string m_dataApiUrl;
                     bool m_dataApiUrlHasBeenSet;
@@ -328,19 +328,19 @@ namespace TencentCloud
                     bool m_publishableKeyHasBeenSet;
 
                     /**
-                     * <p>Creation time.</p><p>Creation time in ISO 8601 format.</p>
+                     * <p>Creation time.</p><p>Creation time, in ISO 8601 format</p>
                      */
                     std::string m_createdOn;
                     bool m_createdOnHasBeenSet;
 
                     /**
-                     * <p>Last modification time.</p><p>Last modification time in ISO 8601 format.</p>
+                     * <p>Last modification time.</p><p>Last modification time, in ISO 8601 format</p>
                      */
                     std::string m_modifiedOn;
                     bool m_modifiedOnHasBeenSet;
 
                     /**
-                     * <p>Actual disk usage of the database in bytes. It is returned only when the database is READY and the usage is read. The default value is not equal to 0.</p>
+                     * <p>Actual disk usage of the database, in bytes. It is returned only when the database is READY and the usage is read. The default value is not 0.</p>
                      */
                     int64_t m_storageUsedBytes;
                     bool m_storageUsedBytesHasBeenSet;

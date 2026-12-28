@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TokenDataHasBeenSet() const;
 
                     /**
-                     * 获取<p>AppId of the account</p>
-                     * @return AppId <p>AppId of the account</p>
+                     * 获取<p>Account AppId</p>
+                     * @return AppId <p>Account AppId</p>
                      * 
                      */
                     int64_t GetAppId() const;
@@ -73,8 +73,8 @@ namespace TencentCloud
                     bool AppIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Uin of the root account</p>
-                     * @return Uin <p>Uin of the root account</p>
+                     * 获取<p>Root account Uin</p>
+                     * @return Uin <p>Root account Uin</p>
                      * 
                      */
                     std::string GetUin() const;
@@ -87,8 +87,8 @@ namespace TencentCloud
                     bool UinHasBeenSet() const;
 
                     /**
-                     * 获取<p>Uin of the caller sub-account</p>
-                     * @return SubAccountUin <p>Uin of the caller sub-account</p>
+                     * 获取<p>Caller sub-account Uin</p>
+                     * @return SubAccountUin <p>Caller sub-account Uin</p>
                      * 
                      */
                     std::string GetSubAccountUin() const;
@@ -109,19 +109,19 @@ namespace TencentCloud
                     bool m_tokenDataHasBeenSet;
 
                     /**
-                     * <p>AppId of the account</p>
+                     * <p>Account AppId</p>
                      */
                     int64_t m_appId;
                     bool m_appIdHasBeenSet;
 
                     /**
-                     * <p>Uin of the root account</p>
+                     * <p>Root account Uin</p>
                      */
                     std::string m_uin;
                     bool m_uinHasBeenSet;
 
                     /**
-                     * <p>Uin of the caller sub-account</p>
+                     * <p>Caller sub-account Uin</p>
                      */
                     std::string m_subAccountUin;
                     bool m_subAccountUinHasBeenSet;

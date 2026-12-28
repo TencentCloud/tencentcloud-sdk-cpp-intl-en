@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Time series data point
+                * Time series data point.
                 */
                 class TimingDetail : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Unix timestamp in seconds</p>
-                     * @return Timestamp <p>Unix timestamp in seconds</p>
+                     * 获取<p>Unix timestamp in seconds.</p>
+                     * @return Timestamp <p>Unix timestamp in seconds.</p>
                      * 
                      */
                     int64_t GetTimestamp() const;
 
                     /**
-                     * 设置<p>Unix timestamp in seconds</p>
-                     * @param _timestamp <p>Unix timestamp in seconds</p>
+                     * 设置<p>Unix timestamp in seconds.</p>
+                     * @param _timestamp <p>Unix timestamp in seconds.</p>
                      * 
                      */
                     void SetTimestamp(const int64_t& _timestamp);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool TimestampHasBeenSet() const;
 
                     /**
-                     * 获取<p>Metric value at this time point</p>
-                     * @return Value <p>Metric value at this time point</p>
+                     * 获取<p>Metric value at the time point.</p>
+                     * @return Value <p>Metric value at the time point.</p>
                      * 
                      */
                     double GetValue() const;
 
                     /**
-                     * 设置<p>Metric value at this time point</p>
-                     * @param _value <p>Metric value at this time point</p>
+                     * 设置<p>Metric value at the time point.</p>
+                     * @param _value <p>Metric value at the time point.</p>
                      * 
                      */
                     void SetValue(const double& _value);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Unix timestamp in seconds</p>
+                     * <p>Unix timestamp in seconds.</p>
                      */
                     int64_t m_timestamp;
                     bool m_timestampHasBeenSet;
 
                     /**
-                     * <p>Metric value at this time point</p>
+                     * <p>Metric value at the time point.</p>
                      */
                     double m_value;
                     bool m_valueHasBeenSet;

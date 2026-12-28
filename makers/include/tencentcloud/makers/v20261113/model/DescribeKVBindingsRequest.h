@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Filters by exact namespace ID. It must contain at least one non-whitespace character.</p>
-                     * @return NamespaceId <p>Filters by exact namespace ID. It must contain at least one non-whitespace character.</p>
+                     * 获取<p>Filters by the exact namespace ID. It must contain at least one non-whitespace character.</p>
+                     * @return NamespaceId <p>Filters by the exact namespace ID. It must contain at least one non-whitespace character.</p>
                      * 
                      */
                     std::string GetNamespaceId() const;
 
                     /**
-                     * 设置<p>Filters by exact namespace ID. It must contain at least one non-whitespace character.</p>
-                     * @param _namespaceId <p>Filters by exact namespace ID. It must contain at least one non-whitespace character.</p>
+                     * 设置<p>Filters by the exact namespace ID. It must contain at least one non-whitespace character.</p>
+                     * @param _namespaceId <p>Filters by the exact namespace ID. It must contain at least one non-whitespace character.</p>
                      * 
                      */
                     void SetNamespaceId(const std::string& _namespaceId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool NamespaceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Filters by exact project ID of the current site. It must contain at least one non-whitespace character.</p>
-                     * @return ProjectId <p>Filters by exact project ID of the current site. It must contain at least one non-whitespace character.</p>
+                     * 获取<p>Filters by the exact project ID of the current site. It must contain at least one non-whitespace character.</p>
+                     * @return ProjectId <p>Filters by the exact project ID of the current site. It must contain at least one non-whitespace character.</p>
                      * 
                      */
                     std::string GetProjectId() const;
 
                     /**
-                     * 设置<p>Filters by exact project ID of the current site. It must contain at least one non-whitespace character.</p>
-                     * @param _projectId <p>Filters by exact project ID of the current site. It must contain at least one non-whitespace character.</p>
+                     * 设置<p>Filters by the exact project ID of the current site. It must contain at least one non-whitespace character.</p>
+                     * @param _projectId <p>Filters by the exact project ID of the current site. It must contain at least one non-whitespace character.</p>
                      * 
                      */
                     void SetProjectId(const std::string& _projectId);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取<p>Maximum number of rows to return per page. The value is an integer ranging from 1 to 100. Default value: 20.</p>
-                     * @return Limit <p>Maximum number of rows to return per page. The value is an integer ranging from 1 to 100. Default value: 20.</p>
+                     * 获取<p>Maximum number of rows to return per page. The value is an integer from 1 to 100. Default value: 20.</p>
+                     * @return Limit <p>Maximum number of rows to return per page. The value is an integer from 1 to 100. Default value: 20.</p>
                      * 
                      */
                     int64_t GetLimit() const;
 
                     /**
-                     * 设置<p>Maximum number of rows to return per page. The value is an integer ranging from 1 to 100. Default value: 20.</p>
-                     * @param _limit <p>Maximum number of rows to return per page. The value is an integer ranging from 1 to 100. Default value: 20.</p>
+                     * 设置<p>Maximum number of rows to return per page. The value is an integer from 1 to 100. Default value: 20.</p>
+                     * @param _limit <p>Maximum number of rows to return per page. The value is an integer from 1 to 100. Default value: 20.</p>
                      * 
                      */
                     void SetLimit(const int64_t& _limit);
@@ -156,13 +156,13 @@ namespace TencentCloud
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Filters by exact namespace ID. It must contain at least one non-whitespace character.</p>
+                     * <p>Filters by the exact namespace ID. It must contain at least one non-whitespace character.</p>
                      */
                     std::string m_namespaceId;
                     bool m_namespaceIdHasBeenSet;
 
                     /**
-                     * <p>Filters by exact project ID of the current site. It must contain at least one non-whitespace character.</p>
+                     * <p>Filters by the exact project ID of the current site. It must contain at least one non-whitespace character.</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;
@@ -174,7 +174,7 @@ namespace TencentCloud
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * <p>Maximum number of rows to return per page. The value is an integer ranging from 1 to 100. Default value: 20.</p>
+                     * <p>Maximum number of rows to return per page. The value is an integer from 1 to 100. Default value: 20.</p>
                      */
                     int64_t m_limit;
                     bool m_limitHasBeenSet;

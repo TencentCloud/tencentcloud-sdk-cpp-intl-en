@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Aggregated request count result by project</p>
-                     * @return Data <p>Aggregated request count result by project</p>
+                     * 获取<p>Aggregated request count of the project</p>
+                     * @return Data <p>Aggregated request count of the project</p>
                      * 
                      */
                     CloudFunctionProjectRequestCountData GetData() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Aggregated request count result by project</p>
+                     * <p>Aggregated request count of the project</p>
                      */
                     CloudFunctionProjectRequestCountData m_data;
                     bool m_dataHasBeenSet;

@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>List of matched key names, excluding values. If no key is matched, an empty array is returned.</p>
-                     * @return Keys <p>List of matched key names, excluding values. If no key is matched, an empty array is returned.</p>
+                     * 获取<p>List of matched key names, excluding values. An empty array is returned if no key matches.</p>
+                     * @return Keys <p>List of matched key names, excluding values. An empty array is returned if no key matches.</p>
                      * 
                      */
                     std::vector<std::string> GetKeys() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool KeysHasBeenSet() const;
 
                     /**
-                     * 获取<p>If there is a next page, pass this value as the Cursor for the next request. If this is the last page, this parameter is an empty string.</p>
-                     * @return NextCursor <p>If there is a next page, pass this value as the Cursor for the next request. If this is the last page, this parameter is an empty string.</p>
+                     * 获取<p>If there is a next page, pass this value as the Cursor for the next request. It is an empty string on the last page.</p>
+                     * @return NextCursor <p>If there is a next page, pass this value as the Cursor for the next request. It is an empty string on the last page.</p>
                      * 
                      */
                     std::string GetNextCursor() const;
@@ -74,13 +74,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>List of matched key names, excluding values. If no key is matched, an empty array is returned.</p>
+                     * <p>List of matched key names, excluding values. An empty array is returned if no key matches.</p>
                      */
                     std::vector<std::string> m_keys;
                     bool m_keysHasBeenSet;
 
                     /**
-                     * <p>If there is a next page, pass this value as the Cursor for the next request. If this is the last page, this parameter is an empty string.</p>
+                     * <p>If there is a next page, pass this value as the Cursor for the next request. It is an empty string on the last page.</p>
                      */
                     std::string m_nextCursor;
                     bool m_nextCursorHasBeenSet;

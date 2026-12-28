@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Filtering conditions for the database list.
+                * Database list filter criteria
                 */
                 class DatabaseFilter : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Database name prefix match, with LIKE wildcards escaped. Maximum length: 64.</p>
-                     * @return Name <p>Database name prefix match, with LIKE wildcards escaped. Maximum length: 64.</p>
+                     * 获取<p>Database name prefix match. LIKE wildcards are escaped. Maximum length: 64.</p>
+                     * @return Name <p>Database name prefix match. LIKE wildcards are escaped. Maximum length: 64.</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置<p>Database name prefix match, with LIKE wildcards escaped. Maximum length: 64.</p>
-                     * @param _name <p>Database name prefix match, with LIKE wildcards escaped. Maximum length: 64.</p>
+                     * 设置<p>Database name prefix match. LIKE wildcards are escaped. Maximum length: 64.</p>
+                     * @param _name <p>Database name prefix match. LIKE wildcards are escaped. Maximum length: 64.</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -133,7 +133,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Database name prefix match, with LIKE wildcards escaped. Maximum length: 64.</p>
+                     * <p>Database name prefix match. LIKE wildcards are escaped. Maximum length: 64.</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;

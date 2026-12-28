@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Makers site ID</p>
-                     * @return ZoneId <p>Makers site ID</p>
+                     * 获取<p>Makers site ID.</p>
+                     * @return ZoneId <p>Makers site ID.</p>
                      * 
                      */
                     std::string GetZoneId() const;
 
                     /**
-                     * 设置<p>Makers site ID</p>
-                     * @param _zoneId <p>Makers site ID</p>
+                     * 设置<p>Makers site ID.</p>
+                     * @param _zoneId <p>Makers site ID.</p>
                      * 
                      */
                     void SetZoneId(const std::string& _zoneId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Project ID</p>
-                     * @return ProjectId <p>Project ID</p>
+                     * 获取<p>Project ID.</p>
+                     * @return ProjectId <p>Project ID.</p>
                      * 
                      */
                     std::string GetProjectId() const;
 
                     /**
-                     * 设置<p>Project ID</p>
-                     * @param _projectId <p>Project ID</p>
+                     * 设置<p>Project ID.</p>
+                     * @param _projectId <p>Project ID.</p>
                      * 
                      */
                     void SetProjectId(const std::string& _projectId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Deployment ID</p>
-                     * @return DeploymentId <p>Deployment ID</p>
+                     * 获取<p>Deployment ID.</p>
+                     * @return DeploymentId <p>Deployment ID.</p>
                      * 
                      */
                     std::string GetDeploymentId() const;
 
                     /**
-                     * 设置<p>Deployment ID</p>
-                     * @param _deploymentId <p>Deployment ID</p>
+                     * 设置<p>Deployment ID.</p>
+                     * @param _deploymentId <p>Deployment ID.</p>
                      * 
                      */
                     void SetDeploymentId(const std::string& _deploymentId);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Makers site ID</p>
+                     * <p>Makers site ID.</p>
                      */
                     std::string m_zoneId;
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Project ID</p>
+                     * <p>Project ID.</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * <p>Deployment ID</p>
+                     * <p>Deployment ID.</p>
                      */
                     std::string m_deploymentId;
                     bool m_deploymentIdHasBeenSet;

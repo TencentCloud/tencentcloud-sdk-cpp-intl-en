@@ -127,6 +127,8 @@
 #include <tencentcloud/makers/v20261113/model/ExecuteDatabaseStatementResponse.h>
 #include <tencentcloud/makers/v20261113/model/ModifyDatabaseBindingRequest.h>
 #include <tencentcloud/makers/v20261113/model/ModifyDatabaseBindingResponse.h>
+#include <tencentcloud/makers/v20261113/model/ModifyDomainHttpConfigRequest.h>
+#include <tencentcloud/makers/v20261113/model/ModifyDomainHttpConfigResponse.h>
 #include <tencentcloud/makers/v20261113/model/ModifyEnvironmentRequest.h>
 #include <tencentcloud/makers/v20261113/model/ModifyEnvironmentResponse.h>
 #include <tencentcloud/makers/v20261113/model/ModifyEventSubscriptionsRequest.h>
@@ -321,6 +323,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyDatabaseBindingResponse> ModifyDatabaseBindingOutcome;
                 typedef std::future<ModifyDatabaseBindingOutcome> ModifyDatabaseBindingOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::ModifyDatabaseBindingRequest&, ModifyDatabaseBindingOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyDatabaseBindingAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyDomainHttpConfigResponse> ModifyDomainHttpConfigOutcome;
+                typedef std::future<ModifyDomainHttpConfigOutcome> ModifyDomainHttpConfigOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::ModifyDomainHttpConfigRequest&, ModifyDomainHttpConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyDomainHttpConfigAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyEnvironmentResponse> ModifyEnvironmentOutcome;
                 typedef std::future<ModifyEnvironmentOutcome> ModifyEnvironmentOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::ModifyEnvironmentRequest&, ModifyEnvironmentOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyEnvironmentAsyncHandler;
@@ -361,7 +366,7 @@ namespace TencentCloud
 
 
                 /**
-                 *This API is used to bind a READY database to a project in the same site. In the next deployment, {Alias}_URL, {Alias}_PUBLISHABLE_KEY, and {Alias}_SECRET_KEY are injected by alias. The default alias is MY_PG.
+                 *This API is used to bind a READY database to a project in the same site. On the next deployment, {Alias}_URL, {Alias}_PUBLISHABLE_KEY, and {Alias}_SECRET_KEY are injected by alias. The default alias is MY_PG.
                  * @param req BindDatabaseRequest
                  * @return BindDatabaseOutcome
                  */
@@ -370,7 +375,7 @@ namespace TencentCloud
                 BindDatabaseOutcomeCallable BindDatabaseCallable(const Model::BindDatabaseRequest& request);
 
                 /**
-                 *This API is used to bind the new KV namespaces under the current account and site to live projects in the same site by variable name. Old KV namespaces are not accepted. No business fields are returned upon success.
+                 *This API is used to bind a new KV namespace under the current account and site to a live project at the same site by variable name. Old KV namespaces are not accepted. No business fields are returned on success.
                  * @param req BindKVNamespaceToProjectRequest
                  * @return BindKVNamespaceToProjectOutcome
                  */
@@ -388,7 +393,7 @@ namespace TencentCloud
                 BlockProjectOutcomeCallable BlockProjectCallable(const Model::BlockProjectRequest& request);
 
                 /**
-                 *This API is used to cancel a deployment in the Pending or Process state.
+                 *This API is used to cancel a deployment in the `Pending` or `Process` state.
                  * @param req CancelDeploymentRequest
                  * @return CancelDeploymentOutcome
                  */
@@ -397,7 +402,7 @@ namespace TencentCloud
                 CancelDeploymentOutcomeCallable CancelDeploymentCallable(const Model::CancelDeploymentRequest& request);
 
                 /**
-                 *This API is used to create a platform-managed PostgreSQL database. It is synchronous, and Status is READY when successful. Use DatabaseRegion for the database region instead of the common Region parameter. You can optionally bind it to a project after it is ready.
+                 *This API is used to create a platform-managed PostgreSQL instance. It is completed synchronously, and Status is READY on success. Use DatabaseRegion instead of the common parameter Region for the database region. You can optionally bind it to a project after it is ready.
                  * @param req CreateDatabaseRequest
                  * @return CreateDatabaseOutcome
                  */
@@ -406,7 +411,7 @@ namespace TencentCloud
                 CreateDatabaseOutcomeCallable CreateDatabaseCallable(const Model::CreateDatabaseRequest& request);
 
                 /**
-                 *This API is used to create a deployment. When uploading an artifact, pass Upload for ViaMeta and Provider, and pass the path of the uploaded object for TempBucketPath.
+                 *This API is used to create a deployment. When uploading artifacts, pass `Upload` for `ViaMeta` and `Provider`, and pass the path of the uploaded object for `TempBucketPath`.
                  * @param req CreateDeploymentRequest
                  * @return CreateDeploymentOutcome
                  */
@@ -415,7 +420,7 @@ namespace TencentCloud
                 CreateDeploymentOutcomeCallable CreateDeploymentCallable(const Model::CreateDeploymentRequest& request);
 
                 /**
-                 *This API is used to create a custom environment (`Custom` type) for a project. You can specify the environment identifier `Slug`, the associated Git branch, the auto-deployment switch, and environment-specific environment variables. The number of custom environments is limited by the site plan, and the free plan does not support them. Branch rules cannot overlap with those of other environments in the project.
+                 *This API is used to create a custom environment (Custom type) for a project. You can specify the environment Slug, associated Git branch, auto-deployment switch, and environment-specific environment variables. The number of custom environments is limited by the site plan, and the free plan does not support them. Branch rules cannot overlap with those of other environments in the project.
                  * @param req CreateEnvironmentRequest
                  * @return CreateEnvironmentOutcome
                  */
@@ -424,7 +429,7 @@ namespace TencentCloud
                 CreateEnvironmentOutcomeCallable CreateEnvironmentCallable(const Model::CreateEnvironmentRequest& request);
 
                 /**
-                 *This API is used to create an event subscription under a site. Notifications are pushed through the specified notification method when events such as project deployment, project changes, and domain changes occur. Only one subscription can be created for each notification method per site. For the Webhook method, a push URL is required. During push, the WebhookToken is used by the receiver to verify the source, and it is automatically generated if not specified.
+                 *This API is used to create an event subscription at a site. When events such as project deployment, project changes, and domain changes occur, notifications are pushed according to the notification method. Only one subscription can be created for each notification method at each site. For the Webhook method, you need to provide a push URL. When pushing, the WebhookToken is used by the receiver to verify the source. If it is not specified, it is automatically generated.
                  * @param req CreateEventSubscriptionsRequest
                  * @return CreateEventSubscriptionsOutcome
                  */
@@ -433,7 +438,7 @@ namespace TencentCloud
                 CreateEventSubscriptionsOutcomeCallable CreateEventSubscriptionsCallable(const Model::CreateEventSubscriptionsRequest& request);
 
                 /**
-                 *This API is used to create a new KV namespace in an explicitly specified site and return its NamespaceId. NamespaceId cannot be passed in during creation.
+                 *This API is used to create a new KV namespace in an explicitly specified site and return its `NamespaceId`. `NamespaceId` cannot be passed in during creation.
                  * @param req CreateKVNamespaceRequest
                  * @return CreateKVNamespaceOutcome
                  */
@@ -451,7 +456,7 @@ namespace TencentCloud
                 CreateProjectOutcomeCallable CreateProjectCallable(const Model::CreateProjectRequest& request);
 
                 /**
-                 *This API is used to issue a sub-API token for a tenant (Type is tenant). A sub-token can only access projects with the same TenantId. A tenant can have only one sub-token. Issuing it again renews the same token with the new Expired value and returns the same token. You can delete it by TenantId using the DeleteTokens API.
+                 *This API is used to issue a sub API Token for a tenant (Type is tenant). A sub Token can only access projects with the same TenantId. A tenant can have only one sub Token. Issuing it again renews it based on the new Expired value and returns the same Token. You can delete it by TenantId using the DeleteTokens API.
                  * @param req CreateTenantTokenRequest
                  * @return CreateTenantTokenOutcome
                  */
@@ -460,7 +465,7 @@ namespace TencentCloud
                 CreateTenantTokenOutcomeCallable CreateTenantTokenCallable(const Model::CreateTenantTokenRequest& request);
 
                 /**
-                 *Bind a custom domain name to a specified environment of a project.
+                 *This API is used to bind a custom domain to a specified environment of a project.
                  * @param req CreateZoneCustomDomainRequest
                  * @return CreateZoneCustomDomainOutcome
                  */
@@ -469,7 +474,7 @@ namespace TencentCloud
                 CreateZoneCustomDomainOutcomeCallable CreateZoneCustomDomainCallable(const Model::CreateZoneCustomDomainRequest& request);
 
                 /**
-                 *This API is used to delete a platform-managed PostgreSQL database. If the database is already in the DELETED state, the API returns success directly. If the database is in the MIGRATING state, the API rejects the request.
+                 *This API is used to delete a platform-managed PostgreSQL database. If the database is already in the DELETED state, the deletion succeeds directly. If it is in the MIGRATING state, the deletion is rejected.
                  * @param req DeleteDatabaseRequest
                  * @return DeleteDatabaseOutcome
                  */
@@ -478,7 +483,7 @@ namespace TencentCloud
                 DeleteDatabaseOutcomeCallable DeleteDatabaseCallable(const Model::DeleteDatabaseRequest& request);
 
                 /**
-                 *This API is used to delete a custom environment of a project. Built-in environments (`Production` and `Preview`) cannot be deleted. After deletion, the deployment records under the environment are moved to the `Preview` environment. Environment variables that apply only to the environment are deleted, and for variables shared by multiple environments, only the scope of the environment is removed.
+                 *This API is used to delete a custom environment of a project. Built-in environments (Production and Preview) cannot be deleted. After deletion, the deployment records under this environment are moved to the Preview environment. Environment variables that apply only to this environment are deleted, and for variables shared by multiple environments, only the scope of this environment is removed.
                  * @param req DeleteEnvironmentRequest
                  * @return DeleteEnvironmentOutcome
                  */
@@ -487,7 +492,7 @@ namespace TencentCloud
                 DeleteEnvironmentOutcomeCallable DeleteEnvironmentCallable(const Model::DeleteEnvironmentRequest& request);
 
                 /**
-                 *This API is used to delete event subscriptions under a site in batches, with a maximum of 100 per request. Duplicate IDs are automatically deduplicated. If any subscription does not exist or does not belong to the site, the entire batch is not deleted and an error is returned.
+                 *This API is used to delete event subscriptions under a site in batches. A maximum of 100 subscriptions can be deleted at a time, and duplicate IDs are automatically deduplicated. If any subscription does not exist or does not belong to the site, the entire batch is not deleted and an error is returned.
                  * @param req DeleteEventSubscriptionsRequest
                  * @return DeleteEventSubscriptionsOutcome
                  */
@@ -496,7 +501,7 @@ namespace TencentCloud
                 DeleteEventSubscriptionsOutcomeCallable DeleteEventSubscriptionsCallable(const Model::DeleteEventSubscriptionsRequest& request);
 
                 /**
-                 *This API is used to delete a new KV namespace that is not bound to any project in the specified site. If the namespace is still bound to any project, `ResourceInUse.KVNamespaceBound` is returned, and all bindings must be removed first. The `Force` parameter is not supported, and cascading unbinding is not performed. If the namespace does not exist, an error is returned instead of treating the deletion as successful. No business fields are returned upon success.
+                 *This API is used to delete a new KV namespace that is no longer bound to any project in a specified site. If the namespace is still bound to any project, `ResourceInUse.KVNamespaceBound` is returned, and all bindings must be removed first. The `Force` parameter is not supported, and cascading unbinding is not performed. If the namespace does not exist, an error is returned instead of treating the deletion as successful. No business fields are returned upon success.
                  * @param req DeleteKVNamespaceRequest
                  * @return DeleteKVNamespaceOutcome
                  */
@@ -505,7 +510,7 @@ namespace TencentCloud
                 DeleteKVNamespaceOutcomeCallable DeleteKVNamespaceCallable(const Model::DeleteKVNamespaceRequest& request);
 
                 /**
-                 *This API is used to delete a single record by its full key name. No business fields are returned upon success. If the key is confirmed to not exist, the deletion is also considered successful. If the namespace does not exist, you do not have the required permissions, or a service error occurs, the deletion is not considered successful.
+                 *This API is used to delete a single record by its full key name. No business fields are returned upon success. If the key is confirmed not to exist, the operation is also considered successful. However, if the namespace does not exist, you do not have the required permissions, or a service error occurs, the operation is not considered successful.
                  * @param req DeleteKVRecordRequest
                  * @return DeleteKVRecordOutcome
                  */
@@ -514,7 +519,7 @@ namespace TencentCloud
                 DeleteKVRecordOutcomeCallable DeleteKVRecordCallable(const Model::DeleteKVRecordRequest& request);
 
                 /**
-                 *This API is used to delete the platform request middleware.
+                 *This API is used to delete platform request middleware.
                  * @param req DeletePlatformMiddlewareRequest
                  * @return DeletePlatformMiddlewareOutcome
                  */
@@ -523,7 +528,7 @@ namespace TencentCloud
                 DeletePlatformMiddlewareOutcomeCallable DeletePlatformMiddlewareCallable(const Model::DeletePlatformMiddlewareRequest& request);
 
                 /**
-                 *Delete a project. In-progress builds prevent deletion.
+                 *This API is used to delete a project. In-progress builds prevent the deletion.
                  * @param req DeleteProjectRequest
                  * @return DeleteProjectOutcome
                  */
@@ -532,7 +537,7 @@ namespace TencentCloud
                 DeleteProjectOutcomeCallable DeleteProjectCallable(const Model::DeleteProjectRequest& request);
 
                 /**
-                 *Unbind a custom domain name from a project by domain name.
+                 *This API is used to unbind a custom domain from a project by domain.
                  * @param req DeleteProjectCustomDomainsRequest
                  * @return DeleteProjectCustomDomainsOutcome
                  */
@@ -541,7 +546,7 @@ namespace TencentCloud
                 DeleteProjectCustomDomainsOutcomeCallable DeleteProjectCustomDomainsCallable(const Model::DeleteProjectCustomDomainsRequest& request);
 
                 /**
-                 *Delete environment variables by EnvVars. Match by Id or Key. Value is required but not used for matching. You can pass any value.
+                 *This API is used to delete environment variables by EnvVars. Matching is performed by Id or Key. Value is required but not used for matching, and any value can be passed.
                  * @param req DeleteProjectEnvsRequest
                  * @return DeleteProjectEnvsOutcome
                  */
@@ -550,7 +555,7 @@ namespace TencentCloud
                 DeleteProjectEnvsOutcomeCallable DeleteProjectEnvsCallable(const Model::DeleteProjectEnvsRequest& request);
 
                 /**
-                 *This API is used to delete an API token by TokenId, or invalidate all sub-tokens under a tenant by TenantId. At least one of TokenIds and TenantId must be passed. If no matching token is found, FailedOperation is returned.
+                 *This API is used to delete an API token by TokenId, or revoke all sub-tokens under a tenant by TenantId. At least one of TokenIds and TenantId must be passed. If no matching token is found, FailedOperation is returned.
                  * @param req DeleteTokensRequest
                  * @return DeleteTokensOutcome
                  */
@@ -559,7 +564,7 @@ namespace TencentCloud
                 DeleteTokensOutcomeCallable DeleteTokensCallable(const Model::DeleteTokensRequest& request);
 
                 /**
-                 *This API is used to query site-level Agent invocations, model invocations, error rate, average latency, Token consumption KPI overview, time series charts, and paginated details by project.
+                 *This API is used to query site-level KPI overviews, time series charts, and project-based paginated details for Agent calls, model calls, error rates, average latency, and Token consumption.
                  * @param req DescribeAgentMetricsByZoneRequest
                  * @return DescribeAgentMetricsByZoneOutcome
                  */
@@ -568,7 +573,7 @@ namespace TencentCloud
                 DescribeAgentMetricsByZoneOutcomeCallable DescribeAgentMetricsByZoneCallable(const Model::DescribeAgentMetricsByZoneRequest& request);
 
                 /**
-                 *This API is used to query the read/write request count, upstream/downstream traffic time series, and storage capacity snapshot curves of Blobs under a site or a specified project.
+                 *This API is used to query the read/write request counts, upstream/downstream traffic time series, and storage capacity snapshot curves of blobs under a site or a specified project.
                  * @param req DescribeBlobStatsRequest
                  * @return DescribeBlobStatsOutcome
                  */
@@ -577,7 +582,7 @@ namespace TencentCloud
                 DescribeBlobStatsOutcomeCallable DescribeBlobStatsCallable(const Model::DescribeBlobStatsRequest& request);
 
                 /**
-                 *This API is used to query the invocation count, execution duration, memory usage, resource usage, status code distribution, error rate, and Top path time series data of cloud functions or agents.
+                 *This API is used to query the time series data of cloud function or Agent invocations, execution duration, memory usage, resource usage, status code distribution, error rate, and Top paths.
                  * @param req DescribeCloudFunctionMetricsRequest
                  * @return DescribeCloudFunctionMetricsOutcome
                  */
@@ -595,7 +600,7 @@ namespace TencentCloud
                 DescribeCloudFunctionProjectRequestCountOutcomeCallable DescribeCloudFunctionProjectRequestCountCallable(const Model::DescribeCloudFunctionProjectRequestCountRequest& request);
 
                 /**
-                 *Get the COS bucket, region, target path, and temporary key for uploading artifacts.
+                 *This API is used to obtain the COS bucket, region, target path, and temporary credentials for uploading artifacts.
                  * @param req DescribeCosTempTokenRequest
                  * @return DescribeCosTempTokenOutcome
                  */
@@ -604,7 +609,7 @@ namespace TencentCloud
                 DescribeCosTempTokenOutcomeCallable DescribeCosTempTokenCallable(const Model::DescribeCosTempTokenRequest& request);
 
                 /**
-                 *This API is used to list the projects bound to a database in descending order by binding time.
+                 *This API is used to list the projects bound to a library in descending order by binding time.
                  * @param req DescribeDatabaseBindingsRequest
                  * @return DescribeDatabaseBindingsOutcome
                  */
@@ -622,7 +627,7 @@ namespace TencentCloud
                 DescribeDatabaseDetailOutcomeCallable DescribeDatabaseDetailCallable(const Model::DescribeDatabaseDetailRequest& request);
 
                 /**
-                 *This API is used to list tables and views under the public schema. The database must be in the READY state.
+                 *This API is used to list tables and views under `public`. The database must be `READY`.
                  * @param req DescribeDatabaseObjectsRequest
                  * @return DescribeDatabaseObjectsOutcome
                  */
@@ -631,7 +636,7 @@ namespace TencentCloud
                 DescribeDatabaseObjectsOutcomeCallable DescribeDatabaseObjectsCallable(const Model::DescribeDatabaseObjectsRequest& request);
 
                 /**
-                 *This API is used to query the account database quota. Used counts the undeleted databases by AppId. Limit is determined by the input parameter Plan, and defaults to plan-free.
+                 *This API is used to query the account database quota. Used counts undeleted databases by AppId. Limit is determined by the input parameter Plan, and defaults to plan-free.
                  * @param req DescribeDatabaseQuotaRequest
                  * @return DescribeDatabaseQuotaOutcome
                  */
@@ -640,7 +645,7 @@ namespace TencentCloud
                 DescribeDatabaseQuotaOutcomeCallable DescribeDatabaseQuotaCallable(const Model::DescribeDatabaseQuotaRequest& request);
 
                 /**
-                 *This API is used to list the undeleted databases under the specified AppId in descending order by creation time. If PageSize is not specified, all databases are returned.
+                 *This API is used to list the databases that are not deleted under the specified AppId, in descending order by creation time. If PageSize is not specified, all databases are returned.
                  * @param req DescribeDatabasesRequest
                  * @return DescribeDatabasesOutcome
                  */
@@ -649,7 +654,7 @@ namespace TencentCloud
                 DescribeDatabasesOutcomeCallable DescribeDatabasesCallable(const Model::DescribeDatabasesRequest& request);
 
                 /**
-                 *Return the access address of the build log.
+                 *This API is used to return the access URL of build logs.
                  * @param req DescribeDeploymentLogRequest
                  * @return DescribeDeploymentLogOutcome
                  */
@@ -658,7 +663,7 @@ namespace TencentCloud
                 DescribeDeploymentLogOutcomeCallable DescribeDeploymentLogCallable(const Model::DescribeDeploymentLogRequest& request);
 
                 /**
-                 *Query deployment records of a project.
+                 *This API is used to query the deployment records of a project.
                  * @param req DescribeDeploymentsRequest
                  * @return DescribeDeploymentsOutcome
                  */
@@ -667,7 +672,7 @@ namespace TencentCloud
                 DescribeDeploymentsOutcomeCallable DescribeDeploymentsCallable(const Model::DescribeDeploymentsRequest& request);
 
                 /**
-                 *Query environments in a project, including built-in Production, Preview, and custom environments.
+                 *This API is used to query environments in a project, including the built-in Production and Preview environments and custom environments.
                  * @param req DescribeEnvironmentsRequest
                  * @return DescribeEnvironmentsOutcome
                  */
@@ -676,7 +681,7 @@ namespace TencentCloud
                 DescribeEnvironmentsOutcomeCallable DescribeEnvironmentsCallable(const Model::DescribeEnvironmentsRequest& request);
 
                 /**
-                 *This API is used to query event subscriptions under a site with pagination. It supports filtering by project, event type, notification method, and enablement status, and returns results in ascending order by subscription ID.
+                 *This API is used to paginate event subscriptions under a site. It supports filtering by project, event type, notification method, and enablement status, and returns results in ascending order by subscription ID.
                  * @param req DescribeEventSubscriptionsRequest
                  * @return DescribeEventSubscriptionsOutcome
                  */
@@ -685,7 +690,7 @@ namespace TencentCloud
                 DescribeEventSubscriptionsOutcomeCallable DescribeEventSubscriptionsCallable(const Model::DescribeEventSubscriptionsRequest& request);
 
                 /**
-                 *This API is used to query the new KV project bindings of the current account in the specified site. If all filter conditions are omitted, all new KV bindings in the site are listed. If both `NamespaceId` and `ProjectId` are specified, the intersection is returned. When querying by `ProjectId`, project validation may return `ResourceNotFound`.
+                 *This API is used to query the new KV project bindings of the current account in a specified site. If all filter conditions are omitted, all new KV bindings of the site are listed. If both NamespaceId and ProjectId are passed in, the intersection is returned. When querying by ProjectId, project validation may return ResourceNotFound.
                  * @param req DescribeKVBindingsRequest
                  * @return DescribeKVBindingsOutcome
                  */
@@ -694,7 +699,7 @@ namespace TencentCloud
                 DescribeKVBindingsOutcomeCallable DescribeKVBindingsCallable(const Model::DescribeKVBindingsRequest& request);
 
                 /**
-                 *This API is used to list key names by page in a specified namespace, with optional prefix filtering. Values are not returned. Stop paging when `NextCursor` is an empty string.
+                 *This API is used to list key names by page in a specified namespace, with optional prefix filtering. It does not return values. Stop paging when NextCursor is an empty string.
                  * @param req DescribeKVKeysRequest
                  * @return DescribeKVKeysOutcome
                  */
@@ -703,7 +708,7 @@ namespace TencentCloud
                 DescribeKVKeysOutcomeCallable DescribeKVKeysCallable(const Model::DescribeKVKeysRequest& request);
 
                 /**
-                 *This API is used to query the new KV namespaces of the current account in the specified site. If all filter conditions are omitted, all new KV namespaces in the site are listed. If both NamespaceId and Name are specified, the intersection is returned. Name is matched exactly, and fuzzy matching with LIKE is not supported.
+                 *This API is used to query the new KV namespaces of the current account under a specified site. If all filters are omitted, all new KV namespaces under the site are listed. If both NamespaceId and Name are specified, the intersection is returned. Name must be an exact match, and LIKE fuzzy matching is not supported.
                  * @param req DescribeKVNamespacesRequest
                  * @return DescribeKVNamespacesOutcome
                  */
@@ -712,7 +717,7 @@ namespace TencentCloud
                 DescribeKVNamespacesOutcomeCallable DescribeKVNamespacesCallable(const Model::DescribeKVNamespacesRequest& request);
 
                 /**
-                 *This API is used to read a single record by its full key name. Found=false and Value=null are returned only when the key is confirmed to not exist. Lack of permissions, a nonexistent namespace, or a service error are not considered as a missing key.
+                 *This API is used to read a single record by its full key name. Found=false and Value=null are returned only when the key is confirmed not to exist. A lack of permissions, a nonexistent namespace, or a service error is not considered a missing key.
                  * @param req DescribeKVRecordRequest
                  * @return DescribeKVRecordOutcome
                  */
@@ -721,7 +726,7 @@ namespace TencentCloud
                 DescribeKVRecordOutcomeCallable DescribeKVRecordCallable(const Model::DescribeKVRecordRequest& request);
 
                 /**
-                 *This API is used to query the platform request middleware.
+                 *This API is used to query platform request middleware.
                  * @param req DescribePlatformMiddlewareRequest
                  * @return DescribePlatformMiddlewareOutcome
                  */
@@ -730,7 +735,7 @@ namespace TencentCloud
                 DescribePlatformMiddlewareOutcomeCallable DescribePlatformMiddlewareCallable(const Model::DescribePlatformMiddlewareRequest& request);
 
                 /**
-                 *This API is used to query the upload Token of the platform middleware.
+                 *This API is used to query the upload Token for platform middleware.
                  * @param req DescribePlatformMiddlewareTokenRequest
                  * @return DescribePlatformMiddlewareTokenOutcome
                  */
@@ -739,7 +744,7 @@ namespace TencentCloud
                 DescribePlatformMiddlewareTokenOutcomeCallable DescribePlatformMiddlewareTokenCallable(const Model::DescribePlatformMiddlewareTokenRequest& request);
 
                 /**
-                 *This API is used to list the databases bound to a project in descending order by binding time. Deleted databases are not displayed.
+                 *This API is used to list the libraries bound to a project in descending order by binding time. Deleted libraries are not displayed.
                  * @param req DescribeProjectDatabasesRequest
                  * @return DescribeProjectDatabasesOutcome
                  */
@@ -748,7 +753,7 @@ namespace TencentCloud
                 DescribeProjectDatabasesOutcomeCallable DescribeProjectDatabasesCallable(const Model::DescribeProjectDatabasesRequest& request);
 
                 /**
-                 *Query project environment variables. If Env is not specified, return all application scopes.
+                 *This API is used to query project environment variables. If `Env` is not passed in, variables in all scopes are returned.
                  * @param req DescribeProjectEnvsRequest
                  * @return DescribeProjectEnvsOutcome
                  */
@@ -757,7 +762,7 @@ namespace TencentCloud
                 DescribeProjectEnvsOutcomeCallable DescribeProjectEnvsCallable(const Model::DescribeProjectEnvsRequest& request);
 
                 /**
-                 *This API is used to query projects under a site by page. Offset is the page number offset, and the backend skips Offset * Limit items.
+                 *This API is used to query projects under a site by page. Offset is the page offset, and the backend skips Offset * Limit items.
                  * @param req DescribeProjectsRequest
                  * @return DescribeProjectsOutcome
                  */
@@ -766,7 +771,7 @@ namespace TencentCloud
                 DescribeProjectsOutcomeCallable DescribeProjectsCallable(const Model::DescribeProjectsRequest& request);
 
                 /**
-                 *This API is used to query the execution count, CPU time, wall-clock time, and quantile time series data of edge functions under a site or project.
+                 *This API is used to query the execution count, CPU time, wall-clock time, and percentile time series data of edge functions under a site or project.
                  * @param req DescribeTimingFunctionAnalysisDataRequest
                  * @return DescribeTimingFunctionAnalysisDataOutcome
                  */
@@ -793,7 +798,7 @@ namespace TencentCloud
                 DescribeTimingL7StatusCategoryDataOutcomeCallable DescribeTimingL7StatusCategoryDataCallable(const Model::DescribeTimingL7StatusCategoryDataRequest& request);
 
                 /**
-                 *Queries the custom and preset domain names of a project under a site.
+                 *This API is used to query the custom domain names and preset domain names of a project under a site.
                  * @param req DescribeZoneCustomDomainsRequest
                  * @return DescribeZoneCustomDomainsOutcome
                  */
@@ -802,7 +807,7 @@ namespace TencentCloud
                 DescribeZoneCustomDomainsOutcomeCallable DescribeZoneCustomDomainsCallable(const Model::DescribeZoneCustomDomainsRequest& request);
 
                 /**
-                 *This API is used to query site-level L7 access time series data (traffic, number of requests, and bandwidth) for Makers. Usage of wildcard domains and non-wildcard domains is automatically merged in the backend.
+                 *This API is used to query Makers site-level L7 access time series data (traffic, requests, and bandwidth). The usage of wildcard domains and non-wildcard domains is automatically merged in the backend.
                  * @param req DescribeZoneL7AnalysisDataRequest
                  * @return DescribeZoneL7AnalysisDataOutcome
                  */
@@ -820,7 +825,7 @@ namespace TencentCloud
                 ExecuteDatabaseStatementOutcomeCallable ExecuteDatabaseStatementCallable(const Model::ExecuteDatabaseStatementRequest& request);
 
                 /**
-                 *This API is used to modify the alias of an existing binding. If the alias remains unchanged, the operation succeeds directly. If the binding does not exist, ResourceNotFound is returned.
+                 *This API is used to modify the alias of an existing binding. If the alias remains unchanged, the operation succeeds directly. If the binding does not exist, `ResourceNotFound` is returned.
                  * @param req ModifyDatabaseBindingRequest
                  * @return ModifyDatabaseBindingOutcome
                  */
@@ -829,7 +834,16 @@ namespace TencentCloud
                 ModifyDatabaseBindingOutcomeCallable ModifyDatabaseBindingCallable(const Model::ModifyDatabaseBindingRequest& request);
 
                 /**
-                 *This API is used to modify the name, associated branch, auto-deployment switch, or environment-specific environment variables of a project environment. The environment is located by `ProjectId` + `Slug`, and `Slug` cannot be modified. The name of built-in environments (`Production` and `Preview`) cannot be modified. `Production` is always auto-deployed, and `AutoDeploy` does not take effect for it. When `EnvVars` is passed in, all environment variables visible under the environment are replaced.
+                 *This API is used to modify the HTTP configuration of a domain name, including IPv6, HTTP/2, OCSP stapling, forced HTTPS redirect, and HSTS. Configuration items that are not passed in remain unchanged.
+                 * @param req ModifyDomainHttpConfigRequest
+                 * @return ModifyDomainHttpConfigOutcome
+                 */
+                ModifyDomainHttpConfigOutcome ModifyDomainHttpConfig(const Model::ModifyDomainHttpConfigRequest &request);
+                void ModifyDomainHttpConfigAsync(const Model::ModifyDomainHttpConfigRequest& request, const ModifyDomainHttpConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyDomainHttpConfigOutcomeCallable ModifyDomainHttpConfigCallable(const Model::ModifyDomainHttpConfigRequest& request);
+
+                /**
+                 *This API is used to modify the name, associated branch, auto-deployment switch, or environment-specific environment variables of a project environment. The environment is located by `ProjectId` + `Slug`, and `Slug` cannot be modified. The names of built-in environments (`Production` and `Preview`) cannot be modified. `Production` is always automatically deployed, and `AutoDeploy` does not take effect for it. When `EnvVars` is passed in, all environment variables visible in this environment are replaced.
                  * @param req ModifyEnvironmentRequest
                  * @return ModifyEnvironmentOutcome
                  */
@@ -838,7 +852,7 @@ namespace TencentCloud
                 ModifyEnvironmentOutcomeCallable ModifyEnvironmentCallable(const Model::ModifyEnvironmentRequest& request);
 
                 /**
-                 *This API is used to modify the project scope, event types, push URL, authentication Token, or enablement status of an existing event subscription under a site. The subscription is located by `SubscriptionId`, and the notification method cannot be modified. Fields that are not passed in remain unchanged. If `ProjectIds` or `EventTypes` is passed in, it is replaced as a whole. At least one modifiable field must be passed in.
+                 *This API is used to modify the project scope, event types, push URL, authentication Token, or enablement status of an existing event subscription under a site. The subscription is located by SubscriptionId, and the notification method cannot be modified. Fields that are not passed in remain unchanged. If ProjectIds or EventTypes are passed in, they are replaced as a whole. At least one modifiable field must be passed in.
                  * @param req ModifyEventSubscriptionsRequest
                  * @return ModifyEventSubscriptionsOutcome
                  */
@@ -847,11 +861,11 @@ namespace TencentCloud
                 ModifyEventSubscriptionsOutcomeCallable ModifyEventSubscriptionsCallable(const Model::ModifyEventSubscriptionsRequest& request);
 
                 /**
-                 *This API is used to modify the platform request middleware.
+                 *This API is used to modify platform request middleware.
 This API cannot be used to directly upload files or code content. The correct steps are as follows:
 
-1. First, use DescribePlatformMiddlewareToken to query the Tencent Cloud COS temporary secret key.
-2. Use the temporary secret key obtained in step 1 to upload the middleware content to the platform COS bucket.
+1. Use DescribePlatformMiddlewareToken to query the Tencent Cloud COS temporary key.
+2. Use the temporary key obtained in step 1 to upload the middleware content to the platform COS bucket.
 3. Call this API and pass in the SourceKey and FileName returned by DescribePlatformMiddlewareToken.
 
 Otherwise, this API reports an error.
@@ -872,7 +886,7 @@ Otherwise, this API reports an error.
                 ModifyProjectOutcomeCallable ModifyProjectCallable(const Model::ModifyProjectRequest& request);
 
                 /**
-                 *Write environment variables based on the passed-in EnvVars.
+                 *This API is used to write environment variables based on the passed-in `EnvVars`.
                  * @param req ModifyProjectEnvsRequest
                  * @return ModifyProjectEnvsOutcome
                  */
@@ -881,7 +895,7 @@ Otherwise, this API reports an error.
                 ModifyProjectEnvsOutcomeCallable ModifyProjectEnvsCallable(const Model::ModifyProjectEnvsRequest& request);
 
                 /**
-                 *Switch a bound custom domain name to another environment.
+                 *This API is used to switch a bound custom domain to another environment.
                  * @param req ModifyZoneCustomDomainEnvRequest
                  * @return ModifyZoneCustomDomainEnvOutcome
                  */
@@ -890,7 +904,7 @@ Otherwise, this API reports an error.
                 ModifyZoneCustomDomainEnvOutcomeCallable ModifyZoneCustomDomainEnvCallable(const Model::ModifyZoneCustomDomainEnvRequest& request);
 
                 /**
-                 *This API is used to write a single text record. If the key already exists, its value is overwritten. Setting an expiration time is not supported. Storage capacity limits only prevent writes. If the write operation quota is also reached, LimitExceeded.CreateKvStorageQuotaExceeded is returned first. No business fields are returned upon success.
+                 *This API is used to write a single text record. If the key already exists, its value is overwritten. Setting an expiration time is not supported. Storage capacity limits only block writes. If the write operation quota is also reached, LimitExceeded.CreateKvStorageQuotaExceeded is returned first. No business fields are returned on success.
                  * @param req PutKVRecordRequest
                  * @return PutKVRecordOutcome
                  */
@@ -899,7 +913,7 @@ Otherwise, this API reports an error.
                 PutKVRecordOutcomeCallable PutKVRecordCallable(const Model::PutKVRecordRequest& request);
 
                 /**
-                 *This API is used to deliver the pk_, sk_, and address of the Data API. The database must be READY. Scope only accepts authenticator. The database password is not returned.
+                 *This API is used to deliver the pk_, sk_, and URL of the Data API. The database must be READY. Scope only accepts authenticator. The database password is not returned.
                  * @param req RevealDatabaseCredentialRequest
                  * @return RevealDatabaseCredentialOutcome
                  */
@@ -908,7 +922,7 @@ Otherwise, this API reports an error.
                 RevealDatabaseCredentialOutcomeCallable RevealDatabaseCredentialCallable(const Model::RevealDatabaseCredentialRequest& request);
 
                 /**
-                 *This API is used to switch the production environment to a specified historical deployment. The default domain and the Production custom domain point to it, and it is set as the current production version. You can only switch to a deployment whose Env is Production and Status is Success. Otherwise, ResourceNotFound is returned.
+                 *This API is used to switch the production environment to a specified historical deployment. The preset domain and the Production custom domain point to it, and it is set as the current production version. You can only switch to a deployment whose Env is Production and Status is Success. Otherwise, ResourceNotFound is returned.
                  * @param req RevertDeploymentRequest
                  * @return RevertDeploymentOutcome
                  */
@@ -917,7 +931,7 @@ Otherwise, this API reports an error.
                 RevertDeploymentOutcomeCallable RevertDeploymentCallable(const Model::RevertDeploymentRequest& request);
 
                 /**
-                 *This API is used to update the key information PUBLISHABLE_KEY and SECRET_KEY. The old keys become invalid immediately after the update. The project needs to be redeployed to use the new keys, and access will be interrupted during the process.
+                 *This API is used to update the key information `PUBLISHABLE_KEY` and `SECRET_KEY`. The old keys become invalid immediately after the update. The project needs to be redeployed to use the new keys, and access will be interrupted during the process.
                  * @param req RotateDatabaseCredentialRequest
                  * @return RotateDatabaseCredentialOutcome
                  */
@@ -935,7 +949,7 @@ Otherwise, this API reports an error.
                 UnbindDatabaseOutcomeCallable UnbindDatabaseCallable(const Model::UnbindDatabaseRequest& request);
 
                 /**
-                 *This API is used to unbind a new KV namespace from a project in the specified site. If both the namespace and the project are still valid, repeated unbinding succeeds even if the binding no longer exists. Project validation may return `ResourceNotFound`. Unbinding only modifies the management plane configuration and does not revoke access rights of deployed versions in real time. The change takes effect only after the original deployment is redeployed or the related configuration is refreshed. No business fields are returned upon success.
+                 *This API is used to unbind a new KV namespace from a project under a specified site. If both are still valid, repeated unbinding succeeds even if the binding no longer exists. Project validation may return ResourceNotFound. Unbinding only modifies the management plane configuration and does not revoke access rights of deployed versions in real time. The change takes effect only after the original deployment is redeployed or the related configuration is refreshed. No business fields are returned on success.
                  * @param req UnbindKVNamespaceFromProjectRequest
                  * @return UnbindKVNamespaceFromProjectOutcome
                  */

@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * KV namespace metadata
+                * KV namespace metadata.
                 */
                 class KVNamespaceItem : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Namespace ID</p>
-                     * @return NamespaceId <p>Namespace ID</p>
+                     * 获取<p>Namespace ID.</p>
+                     * @return NamespaceId <p>Namespace ID.</p>
                      * 
                      */
                     std::string GetNamespaceId() const;
 
                     /**
-                     * 设置<p>Namespace ID</p>
-                     * @param _namespaceId <p>Namespace ID</p>
+                     * 设置<p>Namespace ID.</p>
+                     * @param _namespaceId <p>Namespace ID.</p>
                      * 
                      */
                     void SetNamespaceId(const std::string& _namespaceId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool NamespaceIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Namespace name</p>
-                     * @return Name <p>Namespace name</p>
+                     * 获取<p>Namespace name.</p>
+                     * @return Name <p>Namespace name.</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置<p>Namespace name</p>
-                     * @param _name <p>Namespace name</p>
+                     * 设置<p>Namespace name.</p>
+                     * @param _name <p>Namespace name.</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Namespace ID</p>
+                     * <p>Namespace ID.</p>
                      */
                     std::string m_namespaceId;
                     bool m_namespaceIdHasBeenSet;
 
                     /**
-                     * <p>Namespace name</p>
+                     * <p>Namespace name.</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;

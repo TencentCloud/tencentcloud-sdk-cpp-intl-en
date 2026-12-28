@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Environment variables returned in the project list, only keys and values
+                * Environment variables returned in the project list, containing only keys and values.
                 */
                 class ProjectEnvVar : public AbstractModel
                 {

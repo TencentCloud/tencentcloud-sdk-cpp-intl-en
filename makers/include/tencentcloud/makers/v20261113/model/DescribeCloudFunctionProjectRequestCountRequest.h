@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Start time in strict ISO 8601 with an explicit time zone; Maximum span: 32 days</p>
-                     * @return StartTime <p>Start time in strict ISO 8601 with an explicit time zone; Maximum span: 32 days</p>
+                     * 获取<p>Start time in strict ISO 8601 format with an explicit time zone. The maximum span is 32 days.</p>
+                     * @return StartTime <p>Start time in strict ISO 8601 format with an explicit time zone. The maximum span is 32 days.</p>
                      * 
                      */
                     std::string GetStartTime() const;
 
                     /**
-                     * 设置<p>Start time in strict ISO 8601 with an explicit time zone; Maximum span: 32 days</p>
-                     * @param _startTime <p>Start time in strict ISO 8601 with an explicit time zone; Maximum span: 32 days</p>
+                     * 设置<p>Start time in strict ISO 8601 format with an explicit time zone. The maximum span is 32 days.</p>
+                     * @param _startTime <p>Start time in strict ISO 8601 format with an explicit time zone. The maximum span is 32 days.</p>
                      * 
                      */
                     void SetStartTime(const std::string& _startTime);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool StartTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>End time in the same format as StartTime</p>
-                     * @return EndTime <p>End time in the same format as StartTime</p>
+                     * 获取<p>End time in the same format as StartTime.</p>
+                     * @return EndTime <p>End time in the same format as StartTime.</p>
                      * 
                      */
                     std::string GetEndTime() const;
 
                     /**
-                     * 设置<p>End time in the same format as StartTime</p>
-                     * @param _endTime <p>End time in the same format as StartTime</p>
+                     * 设置<p>End time in the same format as StartTime.</p>
+                     * @param _endTime <p>End time in the same format as StartTime.</p>
                      * 
                      */
                     void SetEndTime(const std::string& _endTime);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool EndTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Project type: cloud_function, agent</p>
-                     * @return ProjectType <p>Project type: cloud_function, agent</p>
+                     * 获取<p>Project type: cloud_function or agent.</p>
+                     * @return ProjectType <p>Project type: cloud_function or agent.</p>
                      * 
                      */
                     std::string GetProjectType() const;
 
                     /**
-                     * 设置<p>Project type: cloud_function, agent</p>
-                     * @param _projectType <p>Project type: cloud_function, agent</p>
+                     * 设置<p>Project type: cloud_function or agent.</p>
+                     * @param _projectType <p>Project type: cloud_function or agent.</p>
                      * 
                      */
                     void SetProjectType(const std::string& _projectType);
@@ -135,19 +135,19 @@ namespace TencentCloud
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Start time in strict ISO 8601 with an explicit time zone; Maximum span: 32 days</p>
+                     * <p>Start time in strict ISO 8601 format with an explicit time zone. The maximum span is 32 days.</p>
                      */
                     std::string m_startTime;
                     bool m_startTimeHasBeenSet;
 
                     /**
-                     * <p>End time in the same format as StartTime</p>
+                     * <p>End time in the same format as StartTime.</p>
                      */
                     std::string m_endTime;
                     bool m_endTimeHasBeenSet;
 
                     /**
-                     * <p>Project type: cloud_function, agent</p>
+                     * <p>Project type: cloud_function or agent.</p>
                      */
                     std::string m_projectType;
                     bool m_projectTypeHasBeenSet;

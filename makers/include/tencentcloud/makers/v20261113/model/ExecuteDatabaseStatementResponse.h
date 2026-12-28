@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>ID of the platform-managed PostgreSQL database.</p>
-                     * @return DatabaseId <p>ID of the platform-managed PostgreSQL database.</p>
+                     * 获取<p>ID of the platform-hosted PostgreSQL database.</p>
+                     * @return DatabaseId <p>ID of the platform-hosted PostgreSQL database.</p>
                      * 
                      */
                     std::string GetDatabaseId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool DatabaseIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Actual execution scope. ADMIN is returned.</p>
-                     * @return Scope <p>Actual execution scope. ADMIN is returned.</p>
+                     * 获取<p>Actual execution scope. The value ADMIN is returned.</p>
+                     * @return Scope <p>Actual execution scope. The value ADMIN is returned.</p>
                      * 
                      */
                     std::string GetScope() const;
@@ -114,8 +114,8 @@ namespace TencentCloud
                     bool RowsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Indicates whether the results of the last statement are truncated.</p>
-                     * @return Truncated <p>Indicates whether the results of the last statement are truncated.</p>
+                     * 获取<p>Whether the result of the last statement is truncated.</p>
+                     * @return Truncated <p>Whether the result of the last statement is truncated.</p>
                      * 
                      */
                     bool GetTruncated() const;
@@ -144,13 +144,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>ID of the platform-managed PostgreSQL database.</p>
+                     * <p>ID of the platform-hosted PostgreSQL database.</p>
                      */
                     std::string m_databaseId;
                     bool m_databaseIdHasBeenSet;
 
                     /**
-                     * <p>Actual execution scope. ADMIN is returned.</p>
+                     * <p>Actual execution scope. The value ADMIN is returned.</p>
                      */
                     std::string m_scope;
                     bool m_scopeHasBeenSet;
@@ -174,7 +174,7 @@ namespace TencentCloud
                     bool m_rowsHasBeenSet;
 
                     /**
-                     * <p>Indicates whether the results of the last statement are truncated.</p>
+                     * <p>Whether the result of the last statement is truncated.</p>
                      */
                     bool m_truncated;
                     bool m_truncatedHasBeenSet;

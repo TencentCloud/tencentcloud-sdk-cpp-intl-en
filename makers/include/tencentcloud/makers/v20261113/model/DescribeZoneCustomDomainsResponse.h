@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>Domain name list.</p>
-                     * @return PagesDomains <p>Domain name list.</p>
+                     * 获取<p>Domain list.</p>
+                     * @return PagesDomains <p>Domain list.</p>
                      * 
                      */
                     std::vector<ZoneDomain> GetPagesDomains() const;
@@ -81,7 +81,7 @@ namespace TencentCloud
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * <p>Domain name list.</p>
+                     * <p>Domain list.</p>
                      */
                     std::vector<ZoneDomain> m_pagesDomains;
                     bool m_pagesDomainsHasBeenSet;

@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>ID of the platform-managed PostgreSQL database.</p><p>Database ID.</p>
-                     * @return DatabaseId <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID.</p>
+                     * 获取<p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
+                     * @return DatabaseId <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
                      * 
                      */
                     std::string GetDatabaseId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool DatabaseIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Fixed to authenticator.</p><p>Fixed authenticator.</p>
-                     * @return Scope <p>Fixed to authenticator.</p><p>Fixed authenticator.</p>
+                     * 获取<p>Fixed value: authenticator.</p><p>Fixed value: authenticator</p>
+                     * @return Scope <p>Fixed value: authenticator.</p><p>Fixed value: authenticator</p>
                      * 
                      */
                     std::string GetScope() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool ScopeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Public key of the Data API, starting with pk_. If it does not exist, this parameter is not returned.</p><p>Starts with pk_. If it does not exist in the ledger, this parameter is not returned.</p>
-                     * @return PublishableKey <p>Public key of the Data API, starting with pk_. If it does not exist, this parameter is not returned.</p><p>Starts with pk_. If it does not exist in the ledger, this parameter is not returned.</p>
+                     * 获取<p>Public key of Data API, starting with pk_. This field is not returned if it does not exist.</p><p>Starts with pk_. This field is not returned if it does not exist in the ledger.</p>
+                     * @return PublishableKey <p>Public key of Data API, starting with pk_. This field is not returned if it does not exist.</p><p>Starts with pk_. This field is not returned if it does not exist in the ledger.</p>
                      * 
                      */
                     std::string GetPublishableKey() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool PublishableKeyHasBeenSet() const;
 
                     /**
-                     * 获取<p>Used only on the server, starting with sk_. If it does not exist, this parameter is not returned.</p><p>Starts with sk_. Can only be placed on the server. If it does not exist in the ledger, this parameter is not returned.</p>
-                     * @return SecretKey <p>Used only on the server, starting with sk_. If it does not exist, this parameter is not returned.</p><p>Starts with sk_. Can only be placed on the server. If it does not exist in the ledger, this parameter is not returned.</p>
+                     * 获取<p>Used only on the server side, starting with sk_. This field is not returned if it does not exist.</p><p>Starts with sk_. It can only be stored on the server side. This field is not returned if it does not exist in the ledger.</p>
+                     * @return SecretKey <p>Used only on the server side, starting with sk_. This field is not returned if it does not exist.</p><p>Starts with sk_. It can only be stored on the server side. This field is not returned if it does not exist in the ledger.</p>
                      * 
                      */
                     std::string GetSecretKey() const;
@@ -100,8 +100,8 @@ namespace TencentCloud
                     bool SecretKeyHasBeenSet() const;
 
                     /**
-                     * 获取<p>Hostname of the Data API. If it is unavailable, this parameter is not returned.</p><p>Hostname of the Data API.</p>
-                     * @return DataApiHost <p>Hostname of the Data API. If it is unavailable, this parameter is not returned.</p><p>Hostname of the Data API.</p>
+                     * 获取<p>Hostname of Data API. This field is not returned if it is unavailable.</p><p>Hostname of Data API</p>
+                     * @return DataApiHost <p>Hostname of Data API. This field is not returned if it is unavailable.</p><p>Hostname of Data API</p>
                      * 
                      */
                     std::string GetDataApiHost() const;
@@ -114,8 +114,8 @@ namespace TencentCloud
                     bool DataApiHostHasBeenSet() const;
 
                     /**
-                     * 获取<p>Address of the Data API. If it is unavailable, this parameter is not returned.</p><p>https://{DataApiHost}/rest/v1</p>
-                     * @return DataApiUrl <p>Address of the Data API. If it is unavailable, this parameter is not returned.</p><p>https://{DataApiHost}/rest/v1</p>
+                     * 获取<p>Data API URL. This field is not returned if it is unavailable.</p><p>https://{DataApiHost}/rest/v1</p>
+                     * @return DataApiUrl <p>Data API URL. This field is not returned if it is unavailable.</p><p>https://{DataApiHost}/rest/v1</p>
                      * 
                      */
                     std::string GetDataApiUrl() const;
@@ -130,37 +130,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID.</p>
+                     * <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
                      */
                     std::string m_databaseId;
                     bool m_databaseIdHasBeenSet;
 
                     /**
-                     * <p>Fixed to authenticator.</p><p>Fixed authenticator.</p>
+                     * <p>Fixed value: authenticator.</p><p>Fixed value: authenticator</p>
                      */
                     std::string m_scope;
                     bool m_scopeHasBeenSet;
 
                     /**
-                     * <p>Public key of the Data API, starting with pk_. If it does not exist, this parameter is not returned.</p><p>Starts with pk_. If it does not exist in the ledger, this parameter is not returned.</p>
+                     * <p>Public key of Data API, starting with pk_. This field is not returned if it does not exist.</p><p>Starts with pk_. This field is not returned if it does not exist in the ledger.</p>
                      */
                     std::string m_publishableKey;
                     bool m_publishableKeyHasBeenSet;
 
                     /**
-                     * <p>Used only on the server, starting with sk_. If it does not exist, this parameter is not returned.</p><p>Starts with sk_. Can only be placed on the server. If it does not exist in the ledger, this parameter is not returned.</p>
+                     * <p>Used only on the server side, starting with sk_. This field is not returned if it does not exist.</p><p>Starts with sk_. It can only be stored on the server side. This field is not returned if it does not exist in the ledger.</p>
                      */
                     std::string m_secretKey;
                     bool m_secretKeyHasBeenSet;
 
                     /**
-                     * <p>Hostname of the Data API. If it is unavailable, this parameter is not returned.</p><p>Hostname of the Data API.</p>
+                     * <p>Hostname of Data API. This field is not returned if it is unavailable.</p><p>Hostname of Data API</p>
                      */
                     std::string m_dataApiHost;
                     bool m_dataApiHostHasBeenSet;
 
                     /**
-                     * <p>Address of the Data API. If it is unavailable, this parameter is not returned.</p><p>https://{DataApiHost}/rest/v1</p>
+                     * <p>Data API URL. This field is not returned if it is unavailable.</p><p>https://{DataApiHost}/rest/v1</p>
                      */
                     std::string m_dataApiUrl;
                     bool m_dataApiUrlHasBeenSet;

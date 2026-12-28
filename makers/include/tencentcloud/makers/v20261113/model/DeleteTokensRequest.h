@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool TokenIdsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Tenant ID. If this parameter is passed, all sub-tokens under this tenant will be invalidated.</p>
-                     * @return TenantId <p>Tenant ID. If this parameter is passed, all sub-tokens under this tenant will be invalidated.</p>
+                     * 获取<p>Tenant ID. If specified, all sub-tokens under this tenant will be invalidated.</p>
+                     * @return TenantId <p>Tenant ID. If specified, all sub-tokens under this tenant will be invalidated.</p>
                      * 
                      */
                     std::string GetTenantId() const;
 
                     /**
-                     * 设置<p>Tenant ID. If this parameter is passed, all sub-tokens under this tenant will be invalidated.</p>
-                     * @param _tenantId <p>Tenant ID. If this parameter is passed, all sub-tokens under this tenant will be invalidated.</p>
+                     * 设置<p>Tenant ID. If specified, all sub-tokens under this tenant will be invalidated.</p>
+                     * @param _tenantId <p>Tenant ID. If specified, all sub-tokens under this tenant will be invalidated.</p>
                      * 
                      */
                     void SetTenantId(const std::string& _tenantId);
@@ -120,7 +120,7 @@ namespace TencentCloud
                     bool m_tokenIdsHasBeenSet;
 
                     /**
-                     * <p>Tenant ID. If this parameter is passed, all sub-tokens under this tenant will be invalidated.</p>
+                     * <p>Tenant ID. If specified, all sub-tokens under this tenant will be invalidated.</p>
                      */
                     std::string m_tenantId;
                     bool m_tenantIdHasBeenSet;

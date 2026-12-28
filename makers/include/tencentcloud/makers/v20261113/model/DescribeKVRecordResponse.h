@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>true if the key exists; false only when the key is confirmed to not exist</p>
-                     * @return Found <p>true if the key exists; false only when the key is confirmed to not exist</p>
+                     * 获取<p>true if the key exists; false only if the key is confirmed not to exist</p>
+                     * @return Found <p>true if the key exists; false only if the key is confirmed not to exist</p>
                      * 
                      */
                     bool GetFound() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool FoundHasBeenSet() const;
 
                     /**
-                     * 获取<p>Text if the key exists. Empty text is also considered a hit. null only when the key is confirmed to be missing</p>
-                     * @return Value <p>Text if the key exists. Empty text is also considered a hit. null only when the key is confirmed to be missing</p>
+                     * 获取<p>Text if the key exists, and empty text is also considered a hit; null only if the key is confirmed missing</p>
+                     * @return Value <p>Text if the key exists, and empty text is also considered a hit; null only if the key is confirmed missing</p>
                      * 
                      */
                     std::string GetValue() const;
@@ -74,13 +74,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>true if the key exists; false only when the key is confirmed to not exist</p>
+                     * <p>true if the key exists; false only if the key is confirmed not to exist</p>
                      */
                     bool m_found;
                     bool m_foundHasBeenSet;
 
                     /**
-                     * <p>Text if the key exists. Empty text is also considered a hit. null only when the key is confirmed to be missing</p>
+                     * <p>Text if the key exists, and empty text is also considered a hit; null only if the key is confirmed missing</p>
                      */
                     std::string m_value;
                     bool m_valueHasBeenSet;

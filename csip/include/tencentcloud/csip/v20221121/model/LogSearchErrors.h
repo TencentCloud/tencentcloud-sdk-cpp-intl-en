@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Log retrieval error message
+                * Log retrieval error information.
                 */
                 class LogSearchErrors : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Topic</p>
-                     * @return TopicId <p>Topic</p>
+                     * 获取<p>Topic.</p>
+                     * @return TopicId <p>Topic.</p>
                      * 
                      */
                     std::string GetTopicId() const;
 
                     /**
-                     * 设置<p>Topic</p>
-                     * @param _topicId <p>Topic</p>
+                     * 设置<p>Topic.</p>
+                     * @param _topicId <p>Topic.</p>
                      * 
                      */
                     void SetTopicId(const std::string& _topicId);
@@ -112,7 +112,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Topic</p>
+                     * <p>Topic.</p>
                      */
                     std::string m_topicId;
                     bool m_topicIdHasBeenSet;

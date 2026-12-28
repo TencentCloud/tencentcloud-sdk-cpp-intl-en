@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Makers site ID</p>
-                     * @return ZoneId <p>Makers site ID</p>
+                     * 获取<p>Makers site ID.</p>
+                     * @return ZoneId <p>Makers site ID.</p>
                      * 
                      */
                     std::string GetZoneId() const;
 
                     /**
-                     * 设置<p>Makers site ID</p>
-                     * @param _zoneId <p>Makers site ID</p>
+                     * 设置<p>Makers site ID.</p>
+                     * @param _zoneId <p>Makers site ID.</p>
                      * 
                      */
                     void SetZoneId(const std::string& _zoneId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Page number, starting from 1</p>
-                     * @return PageNumber <p>Page number, starting from 1</p>
+                     * 获取<p>Page number, starting from 1.</p>
+                     * @return PageNumber <p>Page number, starting from 1.</p>
                      * 
                      */
                     int64_t GetPageNumber() const;
 
                     /**
-                     * 设置<p>Page number, starting from 1</p>
-                     * @param _pageNumber <p>Page number, starting from 1</p>
+                     * 设置<p>Page number, starting from 1.</p>
+                     * @param _pageNumber <p>Page number, starting from 1.</p>
                      * 
                      */
                     void SetPageNumber(const int64_t& _pageNumber);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool PageNumberHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of entries per page. Valid values: 1 to 100</p>
-                     * @return PageSize <p>Number of entries per page. Valid values: 1 to 100</p>
+                     * 获取<p>Number of entries per page. Valid range: 1–100.</p>
+                     * @return PageSize <p>Number of entries per page. Valid range: 1–100.</p>
                      * 
                      */
                     int64_t GetPageSize() const;
 
                     /**
-                     * 设置<p>Number of entries per page. Valid values: 1 to 100</p>
-                     * @param _pageSize <p>Number of entries per page. Valid values: 1 to 100</p>
+                     * 设置<p>Number of entries per page. Valid range: 1–100.</p>
+                     * @param _pageSize <p>Number of entries per page. Valid range: 1–100.</p>
                      * 
                      */
                     void SetPageSize(const int64_t& _pageSize);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool PageSizeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Filter by project ID. Returns records that subscribe to the specified project or to all projects</p>
-                     * @return ProjectId <p>Filter by project ID. Returns records that subscribe to the specified project or to all projects</p>
+                     * 获取<p>Filters by project ID and returns records that subscribe to this project or to all projects.</p>
+                     * @return ProjectId <p>Filters by project ID and returns records that subscribe to this project or to all projects.</p>
                      * 
                      */
                     std::string GetProjectId() const;
 
                     /**
-                     * 设置<p>Filter by project ID. Returns records that subscribe to the specified project or to all projects</p>
-                     * @param _projectId <p>Filter by project ID. Returns records that subscribe to the specified project or to all projects</p>
+                     * 设置<p>Filters by project ID and returns records that subscribe to this project or to all projects.</p>
+                     * @param _projectId <p>Filters by project ID and returns records that subscribe to this project or to all projects.</p>
                      * 
                      */
                     void SetProjectId(const std::string& _projectId);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Filter by event type. Returns subscriptions that include the specified event type. Valid values are the same as EventTypes in CreateEventSubscriptions</p>
-                     * @return EventType <p>Filter by event type. Returns subscriptions that include the specified event type. Valid values are the same as EventTypes in CreateEventSubscriptions</p>
+                     * 获取<p>Filters by event type and returns subscriptions that include this event type. Valid values are the same as EventTypes in CreateEventSubscriptions.</p>
+                     * @return EventType <p>Filters by event type and returns subscriptions that include this event type. Valid values are the same as EventTypes in CreateEventSubscriptions.</p>
                      * 
                      */
                     std::string GetEventType() const;
 
                     /**
-                     * 设置<p>Filter by event type. Returns subscriptions that include the specified event type. Valid values are the same as EventTypes in CreateEventSubscriptions</p>
-                     * @param _eventType <p>Filter by event type. Returns subscriptions that include the specified event type. Valid values are the same as EventTypes in CreateEventSubscriptions</p>
+                     * 设置<p>Filters by event type and returns subscriptions that include this event type. Valid values are the same as EventTypes in CreateEventSubscriptions.</p>
+                     * @param _eventType <p>Filters by event type and returns subscriptions that include this event type. Valid values are the same as EventTypes in CreateEventSubscriptions.</p>
                      * 
                      */
                     void SetEventType(const std::string& _eventType);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool EventTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Filter by notification method. Valid values: webhook (Webhook push) and internal (internal message)</p>
-                     * @return NotificationType <p>Filter by notification method. Valid values: webhook (Webhook push) and internal (internal message)</p>
+                     * 获取<p>Filters by notification method. Valid values: webhook (Webhook push) and internal (in-site message).</p>
+                     * @return NotificationType <p>Filters by notification method. Valid values: webhook (Webhook push) and internal (in-site message).</p>
                      * 
                      */
                     std::string GetNotificationType() const;
 
                     /**
-                     * 设置<p>Filter by notification method. Valid values: webhook (Webhook push) and internal (internal message)</p>
-                     * @param _notificationType <p>Filter by notification method. Valid values: webhook (Webhook push) and internal (internal message)</p>
+                     * 设置<p>Filters by notification method. Valid values: webhook (Webhook push) and internal (in-site message).</p>
+                     * @param _notificationType <p>Filters by notification method. Valid values: webhook (Webhook push) and internal (in-site message).</p>
                      * 
                      */
                     void SetNotificationType(const std::string& _notificationType);
@@ -169,15 +169,15 @@ namespace TencentCloud
                     bool NotificationTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Filter by enabled status</p>
-                     * @return IsActive <p>Filter by enabled status</p>
+                     * 获取<p>Filters by enablement status.</p>
+                     * @return IsActive <p>Filters by enablement status.</p>
                      * 
                      */
                     bool GetIsActive() const;
 
                     /**
-                     * 设置<p>Filter by enabled status</p>
-                     * @param _isActive <p>Filter by enabled status</p>
+                     * 设置<p>Filters by enablement status.</p>
+                     * @param _isActive <p>Filters by enablement status.</p>
                      * 
                      */
                     void SetIsActive(const bool& _isActive);
@@ -192,43 +192,43 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Makers site ID</p>
+                     * <p>Makers site ID.</p>
                      */
                     std::string m_zoneId;
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Page number, starting from 1</p>
+                     * <p>Page number, starting from 1.</p>
                      */
                     int64_t m_pageNumber;
                     bool m_pageNumberHasBeenSet;
 
                     /**
-                     * <p>Number of entries per page. Valid values: 1 to 100</p>
+                     * <p>Number of entries per page. Valid range: 1–100.</p>
                      */
                     int64_t m_pageSize;
                     bool m_pageSizeHasBeenSet;
 
                     /**
-                     * <p>Filter by project ID. Returns records that subscribe to the specified project or to all projects</p>
+                     * <p>Filters by project ID and returns records that subscribe to this project or to all projects.</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * <p>Filter by event type. Returns subscriptions that include the specified event type. Valid values are the same as EventTypes in CreateEventSubscriptions</p>
+                     * <p>Filters by event type and returns subscriptions that include this event type. Valid values are the same as EventTypes in CreateEventSubscriptions.</p>
                      */
                     std::string m_eventType;
                     bool m_eventTypeHasBeenSet;
 
                     /**
-                     * <p>Filter by notification method. Valid values: webhook (Webhook push) and internal (internal message)</p>
+                     * <p>Filters by notification method. Valid values: webhook (Webhook push) and internal (in-site message).</p>
                      */
                     std::string m_notificationType;
                     bool m_notificationTypeHasBeenSet;
 
                     /**
-                     * <p>Filter by enabled status</p>
+                     * <p>Filters by enablement status.</p>
                      */
                     bool m_isActive;
                     bool m_isActiveHasBeenSet;

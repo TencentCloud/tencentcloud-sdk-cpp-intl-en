@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Start time in ISO 8601 format with a time zone</p>
-                     * @return StartTime <p>Start time in ISO 8601 format with a time zone</p>
+                     * 获取<p>Start time, in ISO 8601 format with time zone</p>
+                     * @return StartTime <p>Start time, in ISO 8601 format with time zone</p>
                      * 
                      */
                     std::string GetStartTime() const;
 
                     /**
-                     * 设置<p>Start time in ISO 8601 format with a time zone</p>
-                     * @param _startTime <p>Start time in ISO 8601 format with a time zone</p>
+                     * 设置<p>Start time, in ISO 8601 format with time zone</p>
+                     * @param _startTime <p>Start time, in ISO 8601 format with time zone</p>
                      * 
                      */
                     void SetStartTime(const std::string& _startTime);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool StartTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>End time in ISO 8601 format with a time zone</p>
-                     * @return EndTime <p>End time in ISO 8601 format with a time zone</p>
+                     * 获取<p>End time, in ISO 8601 format with time zone</p>
+                     * @return EndTime <p>End time, in ISO 8601 format with time zone</p>
                      * 
                      */
                     std::string GetEndTime() const;
 
                     /**
-                     * 设置<p>End time in ISO 8601 format with a time zone</p>
-                     * @param _endTime <p>End time in ISO 8601 format with a time zone</p>
+                     * 设置<p>End time, in ISO 8601 format with time zone</p>
+                     * @param _endTime <p>End time, in ISO 8601 format with time zone</p>
                      * 
                      */
                     void SetEndTime(const std::string& _endTime);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool EndTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Time granularity: min, 5min, hour, and day</p>
-                     * @return Interval <p>Time granularity: min, 5min, hour, and day</p>
+                     * 获取<p>Time granularity: min, 5min, hour, day</p>
+                     * @return Interval <p>Time granularity: min, 5min, hour, day</p>
                      * 
                      */
                     std::string GetInterval() const;
 
                     /**
-                     * 设置<p>Time granularity: min, 5min, hour, and day</p>
-                     * @param _interval <p>Time granularity: min, 5min, hour, and day</p>
+                     * 设置<p>Time granularity: min, 5min, hour, day</p>
+                     * @param _interval <p>Time granularity: min, 5min, hour, day</p>
                      * 
                      */
                     void SetInterval(const std::string& _interval);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取<p>Statistical region: global, mainland, and overseas</p>
-                     * @return Area <p>Statistical region: global, mainland, and overseas</p>
+                     * 获取<p>Statistical region: global, mainland, overseas</p>
+                     * @return Area <p>Statistical region: global, mainland, overseas</p>
                      * 
                      */
                     std::string GetArea() const;
 
                     /**
-                     * 设置<p>Statistical region: global, mainland, and overseas</p>
-                     * @param _area <p>Statistical region: global, mainland, and overseas</p>
+                     * 设置<p>Statistical region: global, mainland, overseas</p>
+                     * @param _area <p>Statistical region: global, mainland, overseas</p>
                      * 
                      */
                     void SetArea(const std::string& _area);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool AreaHasBeenSet() const;
 
                     /**
-                     * 获取<p>Project ID, used to filter by a single project</p>
-                     * @return ProjectId <p>Project ID, used to filter by a single project</p>
+                     * 获取<p>Project ID, filter by a single project</p>
+                     * @return ProjectId <p>Project ID, filter by a single project</p>
                      * 
                      */
                     std::string GetProjectId() const;
 
                     /**
-                     * 设置<p>Project ID, used to filter by a single project</p>
-                     * @param _projectId <p>Project ID, used to filter by a single project</p>
+                     * 设置<p>Project ID, filter by a single project</p>
+                     * @param _projectId <p>Project ID, filter by a single project</p>
                      * 
                      */
                     void SetProjectId(const std::string& _projectId);
@@ -212,15 +212,15 @@ namespace TencentCloud
                     bool EnvHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of specified domain names (takes precedence over automatic domain lookup by ProjectId)</p>
-                     * @return Hosts <p>List of specified domain names (takes precedence over automatic domain lookup by ProjectId)</p>
+                     * 获取<p>Specified list of domain names (takes precedence over automatic domain lookup by ProjectId)</p>
+                     * @return Hosts <p>Specified list of domain names (takes precedence over automatic domain lookup by ProjectId)</p>
                      * 
                      */
                     std::vector<std::string> GetHosts() const;
 
                     /**
-                     * 设置<p>List of specified domain names (takes precedence over automatic domain lookup by ProjectId)</p>
-                     * @param _hosts <p>List of specified domain names (takes precedence over automatic domain lookup by ProjectId)</p>
+                     * 设置<p>Specified list of domain names (takes precedence over automatic domain lookup by ProjectId)</p>
+                     * @param _hosts <p>Specified list of domain names (takes precedence over automatic domain lookup by ProjectId)</p>
                      * 
                      */
                     void SetHosts(const std::vector<std::string>& _hosts);
@@ -241,19 +241,19 @@ namespace TencentCloud
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Start time in ISO 8601 format with a time zone</p>
+                     * <p>Start time, in ISO 8601 format with time zone</p>
                      */
                     std::string m_startTime;
                     bool m_startTimeHasBeenSet;
 
                     /**
-                     * <p>End time in ISO 8601 format with a time zone</p>
+                     * <p>End time, in ISO 8601 format with time zone</p>
                      */
                     std::string m_endTime;
                     bool m_endTimeHasBeenSet;
 
                     /**
-                     * <p>Time granularity: min, 5min, hour, and day</p>
+                     * <p>Time granularity: min, 5min, hour, day</p>
                      */
                     std::string m_interval;
                     bool m_intervalHasBeenSet;
@@ -265,13 +265,13 @@ namespace TencentCloud
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * <p>Statistical region: global, mainland, and overseas</p>
+                     * <p>Statistical region: global, mainland, overseas</p>
                      */
                     std::string m_area;
                     bool m_areaHasBeenSet;
 
                     /**
-                     * <p>Project ID, used to filter by a single project</p>
+                     * <p>Project ID, filter by a single project</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;
@@ -283,7 +283,7 @@ namespace TencentCloud
                     bool m_envHasBeenSet;
 
                     /**
-                     * <p>List of specified domain names (takes precedence over automatic domain lookup by ProjectId)</p>
+                     * <p>Specified list of domain names (takes precedence over automatic domain lookup by ProjectId)</p>
                      */
                     std::vector<std::string> m_hosts;
                     bool m_hostsHasBeenSet;

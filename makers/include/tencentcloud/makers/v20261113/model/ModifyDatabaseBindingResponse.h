@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Bound environment variable prefix.</p><p>Alias.</p>
-                     * @return Alias <p>Bound environment variable prefix.</p><p>Alias.</p>
+                     * 获取<p>Prefix of the bound environment variable.</p><p>Alias.</p>
+                     * @return Alias <p>Prefix of the bound environment variable.</p><p>Alias.</p>
                      * 
                      */
                     std::string GetAlias() const;
@@ -120,7 +120,7 @@ namespace TencentCloud
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * <p>Bound environment variable prefix.</p><p>Alias.</p>
+                     * <p>Prefix of the bound environment variable.</p><p>Alias.</p>
                      */
                     std::string m_alias;
                     bool m_aliasHasBeenSet;

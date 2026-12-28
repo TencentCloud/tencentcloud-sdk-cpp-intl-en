@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool DomainHasBeenSet() const;
 
                     /**
-                     * 获取<p>Environment slug after toggling</p>
-                     * @return Env <p>Environment slug after toggling</p>
+                     * 获取<p>slug of the environment after switching.</p>
+                     * @return Env <p>slug of the environment after switching.</p>
                      * 
                      */
                     std::string GetEnv() const;
@@ -80,7 +80,7 @@ namespace TencentCloud
                     bool m_domainHasBeenSet;
 
                     /**
-                     * <p>Environment slug after toggling</p>
+                     * <p>slug of the environment after switching.</p>
                      */
                     std::string m_env;
                     bool m_envHasBeenSet;

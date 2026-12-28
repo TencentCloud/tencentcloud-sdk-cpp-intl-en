@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool DisplayNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Active plan. Quotas are calculated based on this plan.</p><p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
-                     * @return Plan <p>Active plan. Quotas are calculated based on this plan.</p><p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
+                     * 获取<p>Active plan based on which the quota is calculated.</p><p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
+                     * @return Plan <p>Active plan based on which the quota is calculated.</p><p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
                      * 
                      */
                     std::string GetPlan() const;
@@ -100,8 +100,8 @@ namespace TencentCloud
                     bool PlanHasBeenSet() const;
 
                     /**
-                     * 获取<p>Region where the database resides, not the region for common request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the common parameter Region.</p>
-                     * @return Region <p>Region where the database resides, not the region for common request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the common parameter Region.</p>
+                     * 获取<p>Region where the database resides, not the region for public request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the public parameter Region.</p>
+                     * @return Region <p>Region where the database resides, not the region for public request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the public parameter Region.</p>
                      * 
                      */
                     std::string GetRegion() const;
@@ -142,8 +142,8 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>Error code for database creation failure, for example, ProvisionFailed. It is null on success.</p><p>Error code. It is null on success</p>
-                     * @return FailureCode <p>Error code for database creation failure, for example, ProvisionFailed. It is null on success.</p><p>Error code. It is null on success</p>
+                     * 获取<p>Error code for database creation failure, for example, ProvisionFailed. It is null when the operation succeeds.</p><p>Error code. It is empty when the operation succeeds</p>
+                     * @return FailureCode <p>Error code for database creation failure, for example, ProvisionFailed. It is null when the operation succeeds.</p><p>Error code. It is empty when the operation succeeds</p>
                      * 
                      */
                     std::string GetFailureCode() const;
@@ -156,8 +156,8 @@ namespace TencentCloud
                     bool FailureCodeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the read fails.</p><p>It is true when the storage quota is reached and the database is set to read-only. It is false when the query fails.</p>
-                     * @return StorageOverLimit <p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the read fails.</p><p>It is true when the storage quota is reached and the database is set to read-only. It is false when the query fails.</p>
+                     * 获取<p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the read fails.</p><p>It is true when the storage reaches the quota and the database has been set to read-only. It is false when the query fails.</p>
+                     * @return StorageOverLimit <p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the read fails.</p><p>It is true when the storage reaches the quota and the database has been set to read-only. It is false when the query fails.</p>
                      * 
                      */
                     bool GetStorageOverLimit() const;
@@ -212,8 +212,8 @@ namespace TencentCloud
                     bool PublishableKeyHasBeenSet() const;
 
                     /**
-                     * 获取<p>Creation time.</p><p>Creation time in ISO 8601 format</p>
-                     * @return CreatedOn <p>Creation time.</p><p>Creation time in ISO 8601 format</p>
+                     * 获取<p>Creation time.</p><p>Creation time, in ISO 8601 format.</p>
+                     * @return CreatedOn <p>Creation time.</p><p>Creation time, in ISO 8601 format.</p>
                      * 
                      */
                     std::string GetCreatedOn() const;
@@ -226,8 +226,8 @@ namespace TencentCloud
                     bool CreatedOnHasBeenSet() const;
 
                     /**
-                     * 获取<p>Last modification time.</p><p>Last modification time in ISO 8601 format</p>
-                     * @return ModifiedOn <p>Last modification time.</p><p>Last modification time in ISO 8601 format</p>
+                     * 获取<p>Last modification time.</p><p>Last modification time, in ISO 8601 format.</p>
+                     * @return ModifiedOn <p>Last modification time.</p><p>Last modification time, in ISO 8601 format.</p>
                      * 
                      */
                     std::string GetModifiedOn() const;
@@ -260,13 +260,13 @@ namespace TencentCloud
                     bool m_displayNameHasBeenSet;
 
                     /**
-                     * <p>Active plan. Quotas are calculated based on this plan.</p><p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
+                     * <p>Active plan based on which the quota is calculated.</p><p>Plan derived from the site. Valid values: plan-free, plan-makers-pro, and plan-makers-business. The maximum number of databases is calculated based on this plan.</p>
                      */
                     std::string m_plan;
                     bool m_planHasBeenSet;
 
                     /**
-                     * <p>Region where the database resides, not the region for common request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the common parameter Region.</p>
+                     * <p>Region where the database resides, not the region for public request access.</p><p>Region where the database resides. Valid values: ap-guangzhou and ap-singapore. This is the database region, not the public parameter Region.</p>
                      */
                     std::string m_region;
                     bool m_regionHasBeenSet;
@@ -284,13 +284,13 @@ namespace TencentCloud
                     bool m_statusHasBeenSet;
 
                     /**
-                     * <p>Error code for database creation failure, for example, ProvisionFailed. It is null on success.</p><p>Error code. It is null on success</p>
+                     * <p>Error code for database creation failure, for example, ProvisionFailed. It is null when the operation succeeds.</p><p>Error code. It is empty when the operation succeeds</p>
                      */
                     std::string m_failureCode;
                     bool m_failureCodeHasBeenSet;
 
                     /**
-                     * <p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the read fails.</p><p>It is true when the storage quota is reached and the database is set to read-only. It is false when the query fails.</p>
+                     * <p>Indicates whether the database is set to read-only due to storage exceeding the limit. It is false when the read fails.</p><p>It is true when the storage reaches the quota and the database has been set to read-only. It is false when the query fails.</p>
                      */
                     bool m_storageOverLimit;
                     bool m_storageOverLimitHasBeenSet;
@@ -314,13 +314,13 @@ namespace TencentCloud
                     bool m_publishableKeyHasBeenSet;
 
                     /**
-                     * <p>Creation time.</p><p>Creation time in ISO 8601 format</p>
+                     * <p>Creation time.</p><p>Creation time, in ISO 8601 format.</p>
                      */
                     std::string m_createdOn;
                     bool m_createdOnHasBeenSet;
 
                     /**
-                     * <p>Last modification time.</p><p>Last modification time in ISO 8601 format</p>
+                     * <p>Last modification time.</p><p>Last modification time, in ISO 8601 format.</p>
                      */
                     std::string m_modifiedOn;
                     bool m_modifiedOnHasBeenSet;

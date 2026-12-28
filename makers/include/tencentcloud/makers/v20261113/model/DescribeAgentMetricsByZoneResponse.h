@@ -103,8 +103,8 @@ namespace TencentCloud
                     bool ProjectsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether the APM single-return limit is reached</p>
-                     * @return HitLimit <p>Whether the APM single-return limit is reached</p>
+                     * 获取<p>Indicates whether the APM single-return limit is reached</p>
+                     * @return HitLimit <p>Indicates whether the APM single-return limit is reached</p>
                      * 
                      */
                     bool GetHitLimit() const;
@@ -143,7 +143,7 @@ namespace TencentCloud
                     bool m_projectsHasBeenSet;
 
                     /**
-                     * <p>Whether the APM single-return limit is reached</p>
+                     * <p>Indicates whether the APM single-return limit is reached</p>
                      */
                     bool m_hitLimit;
                     bool m_hitLimitHasBeenSet;

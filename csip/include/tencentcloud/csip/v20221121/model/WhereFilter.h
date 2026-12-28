@@ -89,11 +89,11 @@ namespace TencentCloud
                     bool ValuesHasBeenSet() const;
 
                     /**
-                     * 获取Defined in the middle platform:
+                     * 获取Definition in the middle platform:
 1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
 Enter 7 for exact match and 9 for fuzzy match. 
 
-                     * @return OperatorType Defined in the middle platform:
+                     * @return OperatorType Definition in the middle platform:
 1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
 Enter 7 for exact match and 9 for fuzzy match. 
 
@@ -102,11 +102,11 @@ Enter 7 for exact match and 9 for fuzzy match.
                     int64_t GetOperatorType() const;
 
                     /**
-                     * 设置Defined in the middle platform:
+                     * 设置Definition in the middle platform:
 1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
 Enter 7 for exact match and 9 for fuzzy match. 
 
-                     * @param _operatorType Defined in the middle platform:
+                     * @param _operatorType Definition in the middle platform:
 1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
 Enter 7 for exact match and 9 for fuzzy match. 
 
@@ -136,7 +136,7 @@ Enter 7 for exact match and 9 for fuzzy match.
                     bool m_valuesHasBeenSet;
 
                     /**
-                     * Defined in the middle platform:
+                     * Definition in the middle platform:
 1: equal to; 2: greater than; 3: less than; 4: greater than or equal to; 5: less than or equal to; 6: not equal to; 9: fuzzy match; 13: non-fuzzy match; 14: bitwise AND
 Enter 7 for exact match and 9 for fuzzy match. 
 

@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Total number of rows that meet all filter criteria, unaffected by Offset and Limit.</p>
-                     * @return TotalCount <p>Total number of rows that meet all filter criteria, unaffected by Offset and Limit.</p>
+                     * 获取<p>Total number of rows that meet all filter conditions, unaffected by Offset and Limit.</p>
+                     * @return TotalCount <p>Total number of rows that meet all filter conditions, unaffected by Offset and Limit.</p>
                      * 
                      */
                     int64_t GetTotalCount() const;
@@ -59,8 +59,8 @@ namespace TencentCloud
                     bool TotalCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of namespaces on this page. If there are no results on this page, it is an empty array.</p>
-                     * @return Namespaces <p>List of namespaces on this page. If there are no results on this page, it is an empty array.</p>
+                     * 获取<p>List of namespaces on this page. If there are no results on this page, an empty array is returned.</p>
+                     * @return Namespaces <p>List of namespaces on this page. If there are no results on this page, an empty array is returned.</p>
                      * 
                      */
                     std::vector<KVNamespaceItem> GetNamespaces() const;
@@ -75,13 +75,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Total number of rows that meet all filter criteria, unaffected by Offset and Limit.</p>
+                     * <p>Total number of rows that meet all filter conditions, unaffected by Offset and Limit.</p>
                      */
                     int64_t m_totalCount;
                     bool m_totalCountHasBeenSet;
 
                     /**
-                     * <p>List of namespaces on this page. If there are no results on this page, it is an empty array.</p>
+                     * <p>List of namespaces on this page. If there are no results on this page, an empty array is returned.</p>
                      */
                     std::vector<KVNamespaceItem> m_namespaces;
                     bool m_namespacesHasBeenSet;

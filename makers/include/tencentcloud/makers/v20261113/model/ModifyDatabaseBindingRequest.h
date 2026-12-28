@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
-                     * @return DatabaseId <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
+                     * 获取<p>ID of the platform-hosted PostgreSQL database.</p><p>Database ID.</p>
+                     * @return DatabaseId <p>ID of the platform-hosted PostgreSQL database.</p><p>Database ID.</p>
                      * 
                      */
                     std::string GetDatabaseId() const;
 
                     /**
-                     * 设置<p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
-                     * @param _databaseId <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
+                     * 设置<p>ID of the platform-hosted PostgreSQL database.</p><p>Database ID.</p>
+                     * @param _databaseId <p>ID of the platform-hosted PostgreSQL database.</p><p>Database ID.</p>
                      * 
                      */
                     void SetDatabaseId(const std::string& _databaseId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool DatabaseIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Project ID.</p><p>Project ID</p>
-                     * @return ProjectId <p>Project ID.</p><p>Project ID</p>
+                     * 获取<p>Project ID.</p><p>Project ID.</p>
+                     * @return ProjectId <p>Project ID.</p><p>Project ID.</p>
                      * 
                      */
                     std::string GetProjectId() const;
 
                     /**
-                     * 设置<p>Project ID.</p><p>Project ID</p>
-                     * @param _projectId <p>Project ID.</p><p>Project ID</p>
+                     * 设置<p>Project ID.</p><p>Project ID.</p>
+                     * @param _projectId <p>Project ID.</p><p>Project ID.</p>
                      * 
                      */
                     void SetProjectId(const std::string& _projectId);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Environment variable prefix. It must start with a letter and can contain only letters, digits, and underscores, with a maximum length of 63 characters. It must be unique within a project.</p><p>New environment variable prefix. ^[A-Za-z][A-Za-z0-9_]{0,62}$, unique within a project</p>
-                     * @return Alias <p>Environment variable prefix. It must start with a letter and can contain only letters, digits, and underscores, with a maximum length of 63 characters. It must be unique within a project.</p><p>New environment variable prefix. ^[A-Za-z][A-Za-z0-9_]{0,62}$, unique within a project</p>
+                     * 获取<p>Environment variable prefix, which must start with a letter and can contain only letters, digits, and underscores. It can contain up to 63 characters and must be unique within a project.</p><p>New environment variable prefix. ^[A-Za-z][A-Za-z0-9_]{0,62}$, unique within a project.</p>
+                     * @return Alias <p>Environment variable prefix, which must start with a letter and can contain only letters, digits, and underscores. It can contain up to 63 characters and must be unique within a project.</p><p>New environment variable prefix. ^[A-Za-z][A-Za-z0-9_]{0,62}$, unique within a project.</p>
                      * 
                      */
                     std::string GetAlias() const;
 
                     /**
-                     * 设置<p>Environment variable prefix. It must start with a letter and can contain only letters, digits, and underscores, with a maximum length of 63 characters. It must be unique within a project.</p><p>New environment variable prefix. ^[A-Za-z][A-Za-z0-9_]{0,62}$, unique within a project</p>
-                     * @param _alias <p>Environment variable prefix. It must start with a letter and can contain only letters, digits, and underscores, with a maximum length of 63 characters. It must be unique within a project.</p><p>New environment variable prefix. ^[A-Za-z][A-Za-z0-9_]{0,62}$, unique within a project</p>
+                     * 设置<p>Environment variable prefix, which must start with a letter and can contain only letters, digits, and underscores. It can contain up to 63 characters and must be unique within a project.</p><p>New environment variable prefix. ^[A-Za-z][A-Za-z0-9_]{0,62}$, unique within a project.</p>
+                     * @param _alias <p>Environment variable prefix, which must start with a letter and can contain only letters, digits, and underscores. It can contain up to 63 characters and must be unique within a project.</p><p>New environment variable prefix. ^[A-Za-z][A-Za-z0-9_]{0,62}$, unique within a project.</p>
                      * 
                      */
                     void SetAlias(const std::string& _alias);
@@ -135,19 +135,19 @@ namespace TencentCloud
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
+                     * <p>ID of the platform-hosted PostgreSQL database.</p><p>Database ID.</p>
                      */
                     std::string m_databaseId;
                     bool m_databaseIdHasBeenSet;
 
                     /**
-                     * <p>Project ID.</p><p>Project ID</p>
+                     * <p>Project ID.</p><p>Project ID.</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * <p>Environment variable prefix. It must start with a letter and can contain only letters, digits, and underscores, with a maximum length of 63 characters. It must be unique within a project.</p><p>New environment variable prefix. ^[A-Za-z][A-Za-z0-9_]{0,62}$, unique within a project</p>
+                     * <p>Environment variable prefix, which must start with a letter and can contain only letters, digits, and underscores. It can contain up to 63 characters and must be unique within a project.</p><p>New environment variable prefix. ^[A-Za-z][A-Za-z0-9_]{0,62}$, unique within a project.</p>
                      */
                     std::string m_alias;
                     bool m_aliasHasBeenSet;

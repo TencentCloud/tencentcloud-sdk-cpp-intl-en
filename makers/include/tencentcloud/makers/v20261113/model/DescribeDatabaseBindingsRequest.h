@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
-                     * @return ZoneId <p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
+                     * 获取<p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
+                     * @return ZoneId <p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
                      * 
                      */
                     std::string GetZoneId() const;
 
                     /**
-                     * 设置<p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
-                     * @param _zoneId <p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
+                     * 设置<p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
+                     * @param _zoneId <p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
                      * 
                      */
                     void SetZoneId(const std::string& _zoneId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Database ID.</p>
-                     * @return DatabaseId <p>Database ID.</p>
+                     * 获取<p>Database ID</p>
+                     * @return DatabaseId <p>Database ID</p>
                      * 
                      */
                     std::string GetDatabaseId() const;
 
                     /**
-                     * 设置<p>Database ID.</p>
-                     * @param _databaseId <p>Database ID.</p>
+                     * 设置<p>Database ID</p>
+                     * @param _databaseId <p>Database ID</p>
                      * 
                      */
                     void SetDatabaseId(const std::string& _databaseId);
@@ -87,13 +87,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Makers site ID. The site guard is used to confirm that the site belongs to the current account.</p>
+                     * <p>Makers site ID. The site guard uses it to confirm that the site belongs to the current account.</p>
                      */
                     std::string m_zoneId;
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Database ID.</p>
+                     * <p>Database ID</p>
                      */
                     std::string m_databaseId;
                     bool m_databaseIdHasBeenSet;

@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * File ownership verification info
+                * File ownership verification information.
                 */
                 class FileVerification : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Verification file path</p>
-                     * @return Path <p>Verification file path</p>
+                     * 获取<p>Verification file path.</p>
+                     * @return Path <p>Verification file path.</p>
                      * 
                      */
                     std::string GetPath() const;
 
                     /**
-                     * 设置<p>Verification file path</p>
-                     * @param _path <p>Verification file path</p>
+                     * 设置<p>Verification file path.</p>
+                     * @param _path <p>Verification file path.</p>
                      * 
                      */
                     void SetPath(const std::string& _path);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool PathHasBeenSet() const;
 
                     /**
-                     * 获取<p>Verify file content</p>
-                     * @return Content <p>Verify file content</p>
+                     * 获取<p>Verification file content.</p>
+                     * @return Content <p>Verification file content.</p>
                      * 
                      */
                     std::string GetContent() const;
 
                     /**
-                     * 设置<p>Verify file content</p>
-                     * @param _content <p>Verify file content</p>
+                     * 设置<p>Verification file content.</p>
+                     * @param _content <p>Verification file content.</p>
                      * 
                      */
                     void SetContent(const std::string& _content);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Verification file path</p>
+                     * <p>Verification file path.</p>
                      */
                     std::string m_path;
                     bool m_pathHasBeenSet;
 
                     /**
-                     * <p>Verify file content</p>
+                     * <p>Verification file content.</p>
                      */
                     std::string m_content;
                     bool m_contentHasBeenSet;

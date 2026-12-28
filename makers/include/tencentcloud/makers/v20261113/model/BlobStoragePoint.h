@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Snapshot time</p>
-                     * @return SnapshotTime <p>Snapshot time</p>
+                     * 获取<p>Snapshot time.</p>
+                     * @return SnapshotTime <p>Snapshot time.</p>
                      * 
                      */
                     std::string GetSnapshotTime() const;
 
                     /**
-                     * 设置<p>Snapshot time</p>
-                     * @param _snapshotTime <p>Snapshot time</p>
+                     * 设置<p>Snapshot time.</p>
+                     * @param _snapshotTime <p>Snapshot time.</p>
                      * 
                      */
                     void SetSnapshotTime(const std::string& _snapshotTime);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool SnapshotTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Total storage size (in bytes)</p>
-                     * @return TotalSizeBytes <p>Total storage size (in bytes)</p>
+                     * 获取<p>Total storage size, in bytes.</p>
+                     * @return TotalSizeBytes <p>Total storage size, in bytes.</p>
                      * 
                      */
                     int64_t GetTotalSizeBytes() const;
 
                     /**
-                     * 设置<p>Total storage size (in bytes)</p>
-                     * @param _totalSizeBytes <p>Total storage size (in bytes)</p>
+                     * 设置<p>Total storage size, in bytes.</p>
+                     * @param _totalSizeBytes <p>Total storage size, in bytes.</p>
                      * 
                      */
                     void SetTotalSizeBytes(const int64_t& _totalSizeBytes);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool TotalSizeBytesHasBeenSet() const;
 
                     /**
-                     * 获取<p>Total number of objects</p>
-                     * @return ObjectCount <p>Total number of objects</p>
+                     * 获取<p>Total number of objects.</p>
+                     * @return ObjectCount <p>Total number of objects.</p>
                      * 
                      */
                     int64_t GetObjectCount() const;
 
                     /**
-                     * 设置<p>Total number of objects</p>
-                     * @param _objectCount <p>Total number of objects</p>
+                     * 设置<p>Total number of objects.</p>
+                     * @param _objectCount <p>Total number of objects.</p>
                      * 
                      */
                     void SetObjectCount(const int64_t& _objectCount);
@@ -112,19 +112,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Snapshot time</p>
+                     * <p>Snapshot time.</p>
                      */
                     std::string m_snapshotTime;
                     bool m_snapshotTimeHasBeenSet;
 
                     /**
-                     * <p>Total storage size (in bytes)</p>
+                     * <p>Total storage size, in bytes.</p>
                      */
                     int64_t m_totalSizeBytes;
                     bool m_totalSizeBytesHasBeenSet;
 
                     /**
-                     * <p>Total number of objects</p>
+                     * <p>Total number of objects.</p>
                      */
                     int64_t m_objectCount;
                     bool m_objectCountHasBeenSet;

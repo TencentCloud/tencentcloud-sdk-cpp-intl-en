@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Makers site ID</p>
-                     * @return ZoneId <p>Makers site ID</p>
+                     * 获取<p>Makers site ID.</p>
+                     * @return ZoneId <p>Makers site ID.</p>
                      * 
                      */
                     std::string GetZoneId() const;
 
                     /**
-                     * 设置<p>Makers site ID</p>
-                     * @param _zoneId <p>Makers site ID</p>
+                     * 设置<p>Makers site ID.</p>
+                     * @param _zoneId <p>Makers site ID.</p>
                      * 
                      */
                     void SetZoneId(const std::string& _zoneId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Start time in strict ISO 8601 format with explicit timezone (Z or ±HH:mm)</p>
-                     * @return StartTime <p>Start time in strict ISO 8601 format with explicit timezone (Z or ±HH:mm)</p>
+                     * 获取<p>Start time in strict ISO 8601 format with an explicit time zone (Z or ±HH:mm).</p>
+                     * @return StartTime <p>Start time in strict ISO 8601 format with an explicit time zone (Z or ±HH:mm).</p>
                      * 
                      */
                     std::string GetStartTime() const;
 
                     /**
-                     * 设置<p>Start time in strict ISO 8601 format with explicit timezone (Z or ±HH:mm)</p>
-                     * @param _startTime <p>Start time in strict ISO 8601 format with explicit timezone (Z or ±HH:mm)</p>
+                     * 设置<p>Start time in strict ISO 8601 format with an explicit time zone (Z or ±HH:mm).</p>
+                     * @param _startTime <p>Start time in strict ISO 8601 format with an explicit time zone (Z or ±HH:mm).</p>
                      * 
                      */
                     void SetStartTime(const std::string& _startTime);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool StartTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>End time in the same format as StartTime</p>
-                     * @return EndTime <p>End time in the same format as StartTime</p>
+                     * 获取<p>End time in the same format as StartTime.</p>
+                     * @return EndTime <p>End time in the same format as StartTime.</p>
                      * 
                      */
                     std::string GetEndTime() const;
 
                     /**
-                     * 设置<p>End time in the same format as StartTime</p>
-                     * @param _endTime <p>End time in the same format as StartTime</p>
+                     * 设置<p>End time in the same format as StartTime.</p>
+                     * @param _endTime <p>End time in the same format as StartTime.</p>
                      * 
                      */
                     void SetEndTime(const std::string& _endTime);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool EndTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Aggregation granularity: 5min (span ≤ 3 days), hour (≤ 8 days), day (≤ 32 days)</p>
-                     * @return Interval <p>Aggregation granularity: 5min (span ≤ 3 days), hour (≤ 8 days), day (≤ 32 days)</p>
+                     * 获取<p>Aggregation granularity: 5min (span ≤ 3 days), hour (≤ 8 days), day (≤ 32 days).</p>
+                     * @return Interval <p>Aggregation granularity: 5min (span ≤ 3 days), hour (≤ 8 days), day (≤ 32 days).</p>
                      * 
                      */
                     std::string GetInterval() const;
 
                     /**
-                     * 设置<p>Aggregation granularity: 5min (span ≤ 3 days), hour (≤ 8 days), day (≤ 32 days)</p>
-                     * @param _interval <p>Aggregation granularity: 5min (span ≤ 3 days), hour (≤ 8 days), day (≤ 32 days)</p>
+                     * 设置<p>Aggregation granularity: 5min (span ≤ 3 days), hour (≤ 8 days), day (≤ 32 days).</p>
+                     * @param _interval <p>Aggregation granularity: 5min (span ≤ 3 days), hour (≤ 8 days), day (≤ 32 days).</p>
                      * 
                      */
                     void SetInterval(const std::string& _interval);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool IntervalHasBeenSet() const;
 
                     /**
-                     * 获取<p>Non-empty metric list: request_count, duration, mem_usage, mem_duration, status_code, path_top, error_rate</p>
-                     * @return Metrics <p>Non-empty metric list: request_count, duration, mem_usage, mem_duration, status_code, path_top, error_rate</p>
+                     * 获取<p>Non-empty metric list: request_count, duration, mem_usage, mem_duration, status_code, path_top, error_rate.</p>
+                     * @return Metrics <p>Non-empty metric list: request_count, duration, mem_usage, mem_duration, status_code, path_top, error_rate.</p>
                      * 
                      */
                     std::vector<std::string> GetMetrics() const;
 
                     /**
-                     * 设置<p>Non-empty metric list: request_count, duration, mem_usage, mem_duration, status_code, path_top, error_rate</p>
-                     * @param _metrics <p>Non-empty metric list: request_count, duration, mem_usage, mem_duration, status_code, path_top, error_rate</p>
+                     * 设置<p>Non-empty metric list: request_count, duration, mem_usage, mem_duration, status_code, path_top, error_rate.</p>
+                     * @param _metrics <p>Non-empty metric list: request_count, duration, mem_usage, mem_duration, status_code, path_top, error_rate.</p>
                      * 
                      */
                     void SetMetrics(const std::vector<std::string>& _metrics);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool MetricsHasBeenSet() const;
 
                     /**
-                     * 获取<p>Project ID, filter by single project</p>
-                     * @return ProjectId <p>Project ID, filter by single project</p>
+                     * 获取<p>Project ID. Filters by a single project.</p>
+                     * @return ProjectId <p>Project ID. Filters by a single project.</p>
                      * 
                      */
                     std::string GetProjectId() const;
 
                     /**
-                     * 设置<p>Project ID, filter by single project</p>
-                     * @param _projectId <p>Project ID, filter by single project</p>
+                     * 设置<p>Project ID. Filters by a single project.</p>
+                     * @param _projectId <p>Project ID. Filters by a single project.</p>
                      * 
                      */
                     void SetProjectId(const std::string& _projectId);
@@ -169,15 +169,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Project type: cloud_function, agent</p>
-                     * @return ProjectType <p>Project type: cloud_function, agent</p>
+                     * 获取<p>Project type: cloud_function, agent.</p>
+                     * @return ProjectType <p>Project type: cloud_function, agent.</p>
                      * 
                      */
                     std::string GetProjectType() const;
 
                     /**
-                     * 设置<p>Project type: cloud_function, agent</p>
-                     * @param _projectType <p>Project type: cloud_function, agent</p>
+                     * 设置<p>Project type: cloud_function, agent.</p>
+                     * @param _projectType <p>Project type: cloud_function, agent.</p>
                      * 
                      */
                     void SetProjectType(const std::string& _projectType);
@@ -190,15 +190,15 @@ namespace TencentCloud
                     bool ProjectTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Deployment environment slug (case-sensitive): Production, Preview</p>
-                     * @return Env <p>Deployment environment slug (case-sensitive): Production, Preview</p>
+                     * 获取<p>Deployment environment slug (case-sensitive): Production, Preview.</p>
+                     * @return Env <p>Deployment environment slug (case-sensitive): Production, Preview.</p>
                      * 
                      */
                     std::string GetEnv() const;
 
                     /**
-                     * 设置<p>Deployment environment slug (case-sensitive): Production, Preview</p>
-                     * @param _env <p>Deployment environment slug (case-sensitive): Production, Preview</p>
+                     * 设置<p>Deployment environment slug (case-sensitive): Production, Preview.</p>
+                     * @param _env <p>Deployment environment slug (case-sensitive): Production, Preview.</p>
                      * 
                      */
                     void SetEnv(const std::string& _env);
@@ -213,49 +213,49 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Makers site ID</p>
+                     * <p>Makers site ID.</p>
                      */
                     std::string m_zoneId;
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Start time in strict ISO 8601 format with explicit timezone (Z or ±HH:mm)</p>
+                     * <p>Start time in strict ISO 8601 format with an explicit time zone (Z or ±HH:mm).</p>
                      */
                     std::string m_startTime;
                     bool m_startTimeHasBeenSet;
 
                     /**
-                     * <p>End time in the same format as StartTime</p>
+                     * <p>End time in the same format as StartTime.</p>
                      */
                     std::string m_endTime;
                     bool m_endTimeHasBeenSet;
 
                     /**
-                     * <p>Aggregation granularity: 5min (span ≤ 3 days), hour (≤ 8 days), day (≤ 32 days)</p>
+                     * <p>Aggregation granularity: 5min (span ≤ 3 days), hour (≤ 8 days), day (≤ 32 days).</p>
                      */
                     std::string m_interval;
                     bool m_intervalHasBeenSet;
 
                     /**
-                     * <p>Non-empty metric list: request_count, duration, mem_usage, mem_duration, status_code, path_top, error_rate</p>
+                     * <p>Non-empty metric list: request_count, duration, mem_usage, mem_duration, status_code, path_top, error_rate.</p>
                      */
                     std::vector<std::string> m_metrics;
                     bool m_metricsHasBeenSet;
 
                     /**
-                     * <p>Project ID, filter by single project</p>
+                     * <p>Project ID. Filters by a single project.</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * <p>Project type: cloud_function, agent</p>
+                     * <p>Project type: cloud_function, agent.</p>
                      */
                     std::string m_projectType;
                     bool m_projectTypeHasBeenSet;
 
                     /**
-                     * <p>Deployment environment slug (case-sensitive): Production, Preview</p>
+                     * <p>Deployment environment slug (case-sensitive): Production, Preview.</p>
                      */
                     std::string m_env;
                     bool m_envHasBeenSet;

@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Makers site ID</p>
-                     * @return ZoneId <p>Makers site ID</p>
+                     * 获取<p>Makers site ID.</p>
+                     * @return ZoneId <p>Makers site ID.</p>
                      * 
                      */
                     std::string GetZoneId() const;
 
                     /**
-                     * 设置<p>Makers site ID</p>
-                     * @param _zoneId <p>Makers site ID</p>
+                     * 设置<p>Makers site ID.</p>
+                     * @param _zoneId <p>Makers site ID.</p>
                      * 
                      */
                     void SetZoneId(const std::string& _zoneId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Project ID</p>
-                     * @return ProjectId <p>Project ID</p>
+                     * 获取<p>Project ID.</p>
+                     * @return ProjectId <p>Project ID.</p>
                      * 
                      */
                     std::string GetProjectId() const;
 
                     /**
-                     * 设置<p>Project ID</p>
-                     * @param _projectId <p>Project ID</p>
+                     * 设置<p>Project ID.</p>
+                     * @param _projectId <p>Project ID.</p>
                      * 
                      */
                     void SetProjectId(const std::string& _projectId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Identifier of the environment to delete (case-insensitive)</p>
-                     * @return Slug <p>Identifier of the environment to delete (case-insensitive)</p>
+                     * 获取<p>Identifier of the environment to delete (case-insensitive).</p>
+                     * @return Slug <p>Identifier of the environment to delete (case-insensitive).</p>
                      * 
                      */
                     std::string GetSlug() const;
 
                     /**
-                     * 设置<p>Identifier of the environment to delete (case-insensitive)</p>
-                     * @param _slug <p>Identifier of the environment to delete (case-insensitive)</p>
+                     * 设置<p>Identifier of the environment to delete (case-insensitive).</p>
+                     * @param _slug <p>Identifier of the environment to delete (case-insensitive).</p>
                      * 
                      */
                     void SetSlug(const std::string& _slug);
@@ -108,19 +108,19 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Makers site ID</p>
+                     * <p>Makers site ID.</p>
                      */
                     std::string m_zoneId;
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Project ID</p>
+                     * <p>Project ID.</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * <p>Identifier of the environment to delete (case-insensitive)</p>
+                     * <p>Identifier of the environment to delete (case-insensitive).</p>
                      */
                     std::string m_slug;
                     bool m_slugHasBeenSet;

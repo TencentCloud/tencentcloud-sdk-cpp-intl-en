@@ -38,7 +38,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Domain name ownership verification info
+                * Domain ownership verification information
                 */
                 class OwnershipVerification : public AbstractModel
                 {

@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Binding list.</p>
-                     * @return Bindings <p>Binding list.</p>
+                     * 获取<p>Binding list</p>
+                     * @return Bindings <p>Binding list</p>
                      * 
                      */
                     std::vector<DatabaseBinding> GetBindings() const;
@@ -75,7 +75,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Binding list.</p>
+                     * <p>Binding list</p>
                      */
                     std::vector<DatabaseBinding> m_bindings;
                     bool m_bindingsHasBeenSet;

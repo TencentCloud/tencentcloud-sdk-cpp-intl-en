@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Build log address</p>
-                     * @return LogUrl <p>Build log address</p>
+                     * 获取<p>Build log URL.</p>
+                     * @return LogUrl <p>Build log URL.</p>
                      * 
                      */
                     std::string GetLogUrl() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Build log address</p>
+                     * <p>Build log URL.</p>
                      */
                     std::string m_logUrl;
                     bool m_logUrlHasBeenSet;

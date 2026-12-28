@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Chinese mainland</p>
-                     * @return Mainland <p>Chinese mainland</p>
+                     * 获取<p>Chinese mainland region</p>
+                     * @return Mainland <p>Chinese mainland region</p>
                      * 
                      */
                     std::vector<std::string> GetMainland() const;
 
                     /**
-                     * 设置<p>Chinese mainland</p>
-                     * @param _mainland <p>Chinese mainland</p>
+                     * 设置<p>Chinese mainland region</p>
+                     * @param _mainland <p>Chinese mainland region</p>
                      * 
                      */
                     void SetMainland(const std::vector<std::string>& _mainland);
@@ -91,7 +91,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Chinese mainland</p>
+                     * <p>Chinese mainland region</p>
                      */
                     std::vector<std::string> m_mainland;
                     bool m_mainlandHasBeenSet;

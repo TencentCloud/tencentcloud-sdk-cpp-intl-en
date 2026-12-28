@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Environment name, 2 to 32 characters</p>
-                     * @return Name <p>Environment name, 2 to 32 characters</p>
+                     * 获取<p>Environment name, 2–32 characters</p>
+                     * @return Name <p>Environment name, 2–32 characters</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置<p>Environment name, 2 to 32 characters</p>
-                     * @param _name <p>Environment name, 2 to 32 characters</p>
+                     * 设置<p>Environment name, 2–32 characters</p>
+                     * @param _name <p>Environment name, 2–32 characters</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Environment identifier, 2 to 32 characters. Only letters, digits, and hyphens are supported, and it must start and end with a letter or digit. It must be unique within the project (case-insensitive). If not passed, it is automatically generated from Name</p>
-                     * @return Slug <p>Environment identifier, 2 to 32 characters. Only letters, digits, and hyphens are supported, and it must start and end with a letter or digit. It must be unique within the project (case-insensitive). If not passed, it is automatically generated from Name</p>
+                     * 获取<p>Environment identifier, 2–32 characters. Only letters, digits, and hyphens are supported, and it must start and end with a letter or digit. It is unique within a project (case-insensitive). If not passed, it is automatically generated from Name.</p>
+                     * @return Slug <p>Environment identifier, 2–32 characters. Only letters, digits, and hyphens are supported, and it must start and end with a letter or digit. It is unique within a project (case-insensitive). If not passed, it is automatically generated from Name.</p>
                      * 
                      */
                     std::string GetSlug() const;
 
                     /**
-                     * 设置<p>Environment identifier, 2 to 32 characters. Only letters, digits, and hyphens are supported, and it must start and end with a letter or digit. It must be unique within the project (case-insensitive). If not passed, it is automatically generated from Name</p>
-                     * @param _slug <p>Environment identifier, 2 to 32 characters. Only letters, digits, and hyphens are supported, and it must start and end with a letter or digit. It must be unique within the project (case-insensitive). If not passed, it is automatically generated from Name</p>
+                     * 设置<p>Environment identifier, 2–32 characters. Only letters, digits, and hyphens are supported, and it must start and end with a letter or digit. It is unique within a project (case-insensitive). If not passed, it is automatically generated from Name.</p>
+                     * @param _slug <p>Environment identifier, 2–32 characters. Only letters, digits, and hyphens are supported, and it must start and end with a letter or digit. It is unique within a project (case-insensitive). If not passed, it is automatically generated from Name.</p>
                      * 
                      */
                     void SetSlug(const std::string& _slug);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool SlugHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of associated Git branch rules. glob wildcards are supported, and each rule can be up to 255 characters. The rules cannot overlap with branch rules of other environments in the project. If not passed, the default is empty</p>
-                     * @return Branches <p>List of associated Git branch rules. glob wildcards are supported, and each rule can be up to 255 characters. The rules cannot overlap with branch rules of other environments in the project. If not passed, the default is empty</p>
+                     * 获取<p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Branch rules cannot overlap with those of other environments in the project. If not passed, it is empty by default.</p>
+                     * @return Branches <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Branch rules cannot overlap with those of other environments in the project. If not passed, it is empty by default.</p>
                      * 
                      */
                     std::vector<std::string> GetBranches() const;
 
                     /**
-                     * 设置<p>List of associated Git branch rules. glob wildcards are supported, and each rule can be up to 255 characters. The rules cannot overlap with branch rules of other environments in the project. If not passed, the default is empty</p>
-                     * @param _branches <p>List of associated Git branch rules. glob wildcards are supported, and each rule can be up to 255 characters. The rules cannot overlap with branch rules of other environments in the project. If not passed, the default is empty</p>
+                     * 设置<p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Branch rules cannot overlap with those of other environments in the project. If not passed, it is empty by default.</p>
+                     * @param _branches <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Branch rules cannot overlap with those of other environments in the project. If not passed, it is empty by default.</p>
                      * 
                      */
                     void SetBranches(const std::vector<std::string>& _branches);
@@ -149,15 +149,15 @@ namespace TencentCloud
                     bool BranchesHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether to automatically deploy when associated branches are pushed. Default value: false</p>
-                     * @return AutoDeploy <p>Whether to automatically deploy when associated branches are pushed. Default value: false</p>
+                     * 获取<p>Whether to automatically deploy when a push is made to the associated branch. Default value: false.</p>
+                     * @return AutoDeploy <p>Whether to automatically deploy when a push is made to the associated branch. Default value: false.</p>
                      * 
                      */
                     bool GetAutoDeploy() const;
 
                     /**
-                     * 设置<p>Whether to automatically deploy when associated branches are pushed. Default value: false</p>
-                     * @param _autoDeploy <p>Whether to automatically deploy when associated branches are pushed. Default value: false</p>
+                     * 设置<p>Whether to automatically deploy when a push is made to the associated branch. Default value: false.</p>
+                     * @param _autoDeploy <p>Whether to automatically deploy when a push is made to the associated branch. Default value: false.</p>
                      * 
                      */
                     void SetAutoDeploy(const bool& _autoDeploy);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool AutoDeployHasBeenSet() const;
 
                     /**
-                     * 获取<p>Environment-specific environment variables. After creation, the scope is fixed to the current environment</p>
-                     * @return EnvVars <p>Environment-specific environment variables. After creation, the scope is fixed to the current environment</p>
+                     * 获取<p>Environment-specific environment variables. After creation, the scope is fixed to the current environment.</p>
+                     * @return EnvVars <p>Environment-specific environment variables. After creation, the scope is fixed to the current environment.</p>
                      * 
                      */
                     std::vector<EnvironmentVariableInput> GetEnvVars() const;
 
                     /**
-                     * 设置<p>Environment-specific environment variables. After creation, the scope is fixed to the current environment</p>
-                     * @param _envVars <p>Environment-specific environment variables. After creation, the scope is fixed to the current environment</p>
+                     * 设置<p>Environment-specific environment variables. After creation, the scope is fixed to the current environment.</p>
+                     * @param _envVars <p>Environment-specific environment variables. After creation, the scope is fixed to the current environment.</p>
                      * 
                      */
                     void SetEnvVars(const std::vector<EnvironmentVariableInput>& _envVars);
@@ -205,31 +205,31 @@ namespace TencentCloud
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * <p>Environment name, 2 to 32 characters</p>
+                     * <p>Environment name, 2–32 characters</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * <p>Environment identifier, 2 to 32 characters. Only letters, digits, and hyphens are supported, and it must start and end with a letter or digit. It must be unique within the project (case-insensitive). If not passed, it is automatically generated from Name</p>
+                     * <p>Environment identifier, 2–32 characters. Only letters, digits, and hyphens are supported, and it must start and end with a letter or digit. It is unique within a project (case-insensitive). If not passed, it is automatically generated from Name.</p>
                      */
                     std::string m_slug;
                     bool m_slugHasBeenSet;
 
                     /**
-                     * <p>List of associated Git branch rules. glob wildcards are supported, and each rule can be up to 255 characters. The rules cannot overlap with branch rules of other environments in the project. If not passed, the default is empty</p>
+                     * <p>List of associated Git branch rules. glob wildcards are supported, and each rule can contain up to 255 characters. Branch rules cannot overlap with those of other environments in the project. If not passed, it is empty by default.</p>
                      */
                     std::vector<std::string> m_branches;
                     bool m_branchesHasBeenSet;
 
                     /**
-                     * <p>Whether to automatically deploy when associated branches are pushed. Default value: false</p>
+                     * <p>Whether to automatically deploy when a push is made to the associated branch. Default value: false.</p>
                      */
                     bool m_autoDeploy;
                     bool m_autoDeployHasBeenSet;
 
                     /**
-                     * <p>Environment-specific environment variables. After creation, the scope is fixed to the current environment</p>
+                     * <p>Environment-specific environment variables. After creation, the scope is fixed to the current environment.</p>
                      */
                     std::vector<EnvironmentVariableInput> m_envVars;
                     bool m_envVarsHasBeenSet;

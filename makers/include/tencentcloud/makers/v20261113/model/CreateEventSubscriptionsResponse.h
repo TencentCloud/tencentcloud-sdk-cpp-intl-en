@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Subscription ID</p>
-                     * @return SubscriptionId <p>Subscription ID</p>
+                     * 获取<p>Subscription ID.</p>
+                     * @return SubscriptionId <p>Subscription ID.</p>
                      * 
                      */
                     std::string GetSubscriptionId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool SubscriptionIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Webhook authentication Token. Keep it safe, as it will not be returned by query APIs</p>
-                     * @return WebhookToken <p>Webhook authentication Token. Keep it safe, as it will not be returned by query APIs</p>
+                     * 获取<p>Webhook authentication Token. Keep it safe, as it will not be returned by query APIs.</p>
+                     * @return WebhookToken <p>Webhook authentication Token. Keep it safe, as it will not be returned by query APIs.</p>
                      * 
                      */
                     std::string GetWebhookToken() const;
@@ -74,13 +74,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Subscription ID</p>
+                     * <p>Subscription ID.</p>
                      */
                     std::string m_subscriptionId;
                     bool m_subscriptionIdHasBeenSet;
 
                     /**
-                     * <p>Webhook authentication Token. Keep it safe, as it will not be returned by query APIs</p>
+                     * <p>Webhook authentication Token. Keep it safe, as it will not be returned by query APIs.</p>
                      */
                     std::string m_webhookToken;
                     bool m_webhookTokenHasBeenSet;

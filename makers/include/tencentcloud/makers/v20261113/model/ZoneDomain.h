@@ -39,7 +39,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Custom domain name under the site
+                * Custom domain names under the site
                 */
                 class ZoneDomain : public AbstractModel
                 {
@@ -72,15 +72,15 @@ namespace TencentCloud
                     bool TypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Domain name.</p>
-                     * @return Domain <p>Domain name.</p>
+                     * 获取<p>Domain name</p>
+                     * @return Domain <p>Domain name</p>
                      * 
                      */
                     std::string GetDomain() const;
 
                     /**
-                     * 设置<p>Domain name.</p>
-                     * @param _domain <p>Domain name.</p>
+                     * 设置<p>Domain name</p>
+                     * @param _domain <p>Domain name</p>
                      * 
                      */
                     void SetDomain(const std::string& _domain);
@@ -198,15 +198,15 @@ namespace TencentCloud
                     bool CnameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Primary domain name.</p>
-                     * @return MainDomain <p>Primary domain name.</p>
+                     * 获取<p>Main domain name</p>
+                     * @return MainDomain <p>Main domain name</p>
                      * 
                      */
                     std::string GetMainDomain() const;
 
                     /**
-                     * 设置<p>Primary domain name.</p>
-                     * @param _mainDomain <p>Primary domain name.</p>
+                     * 设置<p>Main domain name</p>
+                     * @param _mainDomain <p>Main domain name</p>
                      * 
                      */
                     void SetMainDomain(const std::string& _mainDomain);
@@ -353,7 +353,7 @@ namespace TencentCloud
                     bool m_typeHasBeenSet;
 
                     /**
-                     * <p>Domain name.</p>
+                     * <p>Domain name</p>
                      */
                     std::string m_domain;
                     bool m_domainHasBeenSet;
@@ -389,7 +389,7 @@ namespace TencentCloud
                     bool m_cnameHasBeenSet;
 
                     /**
-                     * <p>Primary domain name.</p>
+                     * <p>Main domain name</p>
                      */
                     std::string m_mainDomain;
                     bool m_mainDomainHasBeenSet;

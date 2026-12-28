@@ -41,7 +41,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Time series collection of cloud function and Agent metrics (returned as needed based on the Metrics parameter)
+                * Time series collection of metrics for cloud functions and agents (returned as needed based on the Metrics parameter)
                 */
                 class CloudFunctionMetricsSeries : public AbstractModel
                 {
@@ -158,15 +158,15 @@ namespace TencentCloud
                     bool StatusCodeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Top list of request paths</p>
-                     * @return PathTop <p>Top list of request paths</p>
+                     * 获取<p>Top request paths</p>
+                     * @return PathTop <p>Top request paths</p>
                      * 
                      */
                     std::vector<CloudFunctionPathTopItem> GetPathTop() const;
 
                     /**
-                     * 设置<p>Top list of request paths</p>
-                     * @param _pathTop <p>Top list of request paths</p>
+                     * 设置<p>Top request paths</p>
+                     * @param _pathTop <p>Top request paths</p>
                      * 
                      */
                     void SetPathTop(const std::vector<CloudFunctionPathTopItem>& _pathTop);
@@ -232,7 +232,7 @@ namespace TencentCloud
                     bool m_statusCodeHasBeenSet;
 
                     /**
-                     * <p>Top list of request paths</p>
+                     * <p>Top request paths</p>
                      */
                     std::vector<CloudFunctionPathTopItem> m_pathTop;
                     bool m_pathTopHasBeenSet;

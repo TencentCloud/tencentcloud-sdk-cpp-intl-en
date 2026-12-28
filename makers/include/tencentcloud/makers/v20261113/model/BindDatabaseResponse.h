@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Binding record ID, starting with pgbind-.</p><p>Binding record ID, starting with pgbind-.</p>
-                     * @return BindingId <p>Binding record ID, starting with pgbind-.</p><p>Binding record ID, starting with pgbind-.</p>
+                     * 获取<p>Binding record ID, starting with pgbind-.</p><p>Binding record ID, starting with pgbind-</p>
+                     * @return BindingId <p>Binding record ID, starting with pgbind-.</p><p>Binding record ID, starting with pgbind-</p>
                      * 
                      */
                     std::string GetBindingId() const;
@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool BindingIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>ID of the platform-managed PostgreSQL database.</p><p>Database ID.</p>
-                     * @return DatabaseId <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID.</p>
+                     * 获取<p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
+                     * @return DatabaseId <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
                      * 
                      */
                     std::string GetDatabaseId() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool DatabaseIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Project ID.</p><p>Project ID.</p>
-                     * @return ProjectId <p>Project ID.</p><p>Project ID.</p>
+                     * 获取<p>Project ID.</p><p>Project ID</p>
+                     * @return ProjectId <p>Project ID.</p><p>Project ID</p>
                      * 
                      */
                     std::string GetProjectId() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Prefix of the bound environment variable.</p><p>Alias.</p>
-                     * @return Alias <p>Prefix of the bound environment variable.</p><p>Alias.</p>
+                     * 获取<p>Prefix of the bound environment variable.</p><p>Alias</p>
+                     * @return Alias <p>Prefix of the bound environment variable.</p><p>Alias</p>
                      * 
                      */
                     std::string GetAlias() const;
@@ -100,8 +100,8 @@ namespace TencentCloud
                     bool AliasHasBeenSet() const;
 
                     /**
-                     * 获取<p>Creation time.</p><p>Creation time in ISO 8601 format.</p>
-                     * @return CreatedOn <p>Creation time.</p><p>Creation time in ISO 8601 format.</p>
+                     * 获取<p>Creation time.</p><p>Creation time, in ISO 8601 format</p>
+                     * @return CreatedOn <p>Creation time.</p><p>Creation time, in ISO 8601 format</p>
                      * 
                      */
                     std::string GetCreatedOn() const;
@@ -116,31 +116,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Binding record ID, starting with pgbind-.</p><p>Binding record ID, starting with pgbind-.</p>
+                     * <p>Binding record ID, starting with pgbind-.</p><p>Binding record ID, starting with pgbind-</p>
                      */
                     std::string m_bindingId;
                     bool m_bindingIdHasBeenSet;
 
                     /**
-                     * <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID.</p>
+                     * <p>ID of the platform-managed PostgreSQL database.</p><p>Database ID</p>
                      */
                     std::string m_databaseId;
                     bool m_databaseIdHasBeenSet;
 
                     /**
-                     * <p>Project ID.</p><p>Project ID.</p>
+                     * <p>Project ID.</p><p>Project ID</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * <p>Prefix of the bound environment variable.</p><p>Alias.</p>
+                     * <p>Prefix of the bound environment variable.</p><p>Alias</p>
                      */
                     std::string m_alias;
                     bool m_aliasHasBeenSet;
 
                     /**
-                     * <p>Creation time.</p><p>Creation time in ISO 8601 format.</p>
+                     * <p>Creation time.</p><p>Creation time, in ISO 8601 format</p>
                      */
                     std::string m_createdOn;
                     bool m_createdOnHasBeenSet;

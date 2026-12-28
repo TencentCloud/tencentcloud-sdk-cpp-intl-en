@@ -36,7 +36,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Log retrieval results
+                * Log search result
                 */
                 class LogSearchResult : public AbstractModel
                 {
@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Time</p>
-                     * @return Time <p>Time</p>
+                     * 获取<p>Time.</p>
+                     * @return Time <p>Time.</p>
                      * 
                      */
                     int64_t GetTime() const;
 
                     /**
-                     * 设置<p>Time</p>
-                     * @param _time <p>Time</p>
+                     * 设置<p>Time.</p>
+                     * @param _time <p>Time.</p>
                      * 
                      */
                     void SetTime(const int64_t& _time);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool TimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Topic</p>
-                     * @return TopicId <p>Topic</p>
+                     * 获取<p>Topic.</p>
+                     * @return TopicId <p>Topic.</p>
                      * 
                      */
                     std::string GetTopicId() const;
 
                     /**
-                     * 设置<p>Topic</p>
-                     * @param _topicId <p>Topic</p>
+                     * 设置<p>Topic.</p>
+                     * @param _topicId <p>Topic.</p>
                      * 
                      */
                     void SetTopicId(const std::string& _topicId);
@@ -132,15 +132,15 @@ namespace TencentCloud
                     bool SourceHasBeenSet() const;
 
                     /**
-                     * 获取<p>File name</p>
-                     * @return FileName <p>File name</p>
+                     * 获取<p>File name.</p>
+                     * @return FileName <p>File name.</p>
                      * 
                      */
                     std::string GetFileName() const;
 
                     /**
-                     * 设置<p>File name</p>
-                     * @param _fileName <p>File name</p>
+                     * 设置<p>File name.</p>
+                     * @param _fileName <p>File name.</p>
                      * 
                      */
                     void SetFileName(const std::string& _fileName);
@@ -195,15 +195,15 @@ namespace TencentCloud
                     bool PkgLogIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>json data</p>
-                     * @return LogJson <p>json data</p>
+                     * 获取<p>json data.</p>
+                     * @return LogJson <p>json data.</p>
                      * 
                      */
                     std::string GetLogJson() const;
 
                     /**
-                     * 设置<p>json data</p>
-                     * @param _logJson <p>json data</p>
+                     * 设置<p>json data.</p>
+                     * @param _logJson <p>json data.</p>
                      * 
                      */
                     void SetLogJson(const std::string& _logJson);
@@ -237,15 +237,15 @@ namespace TencentCloud
                     bool HostNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>log message</p>
-                     * @return RawLog <p>log message</p>
+                     * 获取<p>log information.</p>
+                     * @return RawLog <p>log information.</p>
                      * 
                      */
                     std::string GetRawLog() const;
 
                     /**
-                     * 设置<p>log message</p>
-                     * @param _rawLog <p>log message</p>
+                     * 设置<p>log information.</p>
+                     * @param _rawLog <p>log information.</p>
                      * 
                      */
                     void SetRawLog(const std::string& _rawLog);
@@ -279,15 +279,15 @@ namespace TencentCloud
                     bool IndexStatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>Highlighted Information</p>
-                     * @return HighLights <p>Highlighted Information</p>
+                     * 获取<p>Highlighted information.</p>
+                     * @return HighLights <p>Highlighted information.</p>
                      * 
                      */
                     std::vector<LogHighLightItem> GetHighLights() const;
 
                     /**
-                     * 设置<p>Highlighted Information</p>
-                     * @param _highLights <p>Highlighted Information</p>
+                     * 设置<p>Highlighted information.</p>
+                     * @param _highLights <p>Highlighted information.</p>
                      * 
                      */
                     void SetHighLights(const std::vector<LogHighLightItem>& _highLights);
@@ -302,13 +302,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Time</p>
+                     * <p>Time.</p>
                      */
                     int64_t m_time;
                     bool m_timeHasBeenSet;
 
                     /**
-                     * <p>Topic</p>
+                     * <p>Topic.</p>
                      */
                     std::string m_topicId;
                     bool m_topicIdHasBeenSet;
@@ -326,7 +326,7 @@ namespace TencentCloud
                     bool m_sourceHasBeenSet;
 
                     /**
-                     * <p>File name</p>
+                     * <p>File name.</p>
                      */
                     std::string m_fileName;
                     bool m_fileNameHasBeenSet;
@@ -344,7 +344,7 @@ namespace TencentCloud
                     bool m_pkgLogIdHasBeenSet;
 
                     /**
-                     * <p>json data</p>
+                     * <p>json data.</p>
                      */
                     std::string m_logJson;
                     bool m_logJsonHasBeenSet;
@@ -356,7 +356,7 @@ namespace TencentCloud
                     bool m_hostNameHasBeenSet;
 
                     /**
-                     * <p>log message</p>
+                     * <p>log information.</p>
                      */
                     std::string m_rawLog;
                     bool m_rawLogHasBeenSet;
@@ -368,7 +368,7 @@ namespace TencentCloud
                     bool m_indexStatusHasBeenSet;
 
                     /**
-                     * <p>Highlighted Information</p>
+                     * <p>Highlighted information.</p>
                      */
                     std::vector<LogHighLightItem> m_highLights;
                     bool m_highLightsHasBeenSet;

@@ -35,6 +35,8 @@
 #include <tencentcloud/teo/v20220901/model/CheckCnameStatusResponse.h>
 #include <tencentcloud/teo/v20220901/model/CheckFreeCertificateVerificationRequest.h>
 #include <tencentcloud/teo/v20220901/model/CheckFreeCertificateVerificationResponse.h>
+#include <tencentcloud/teo/v20220901/model/CheckResourceRequest.h>
+#include <tencentcloud/teo/v20220901/model/CheckResourceResponse.h>
 #include <tencentcloud/teo/v20220901/model/ConfirmMultiPathGatewayOriginACLRequest.h>
 #include <tencentcloud/teo/v20220901/model/ConfirmMultiPathGatewayOriginACLResponse.h>
 #include <tencentcloud/teo/v20220901/model/ConfirmOriginACLUpdateRequest.h>
@@ -555,6 +557,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CheckFreeCertificateVerificationResponse> CheckFreeCertificateVerificationOutcome;
                 typedef std::future<CheckFreeCertificateVerificationOutcome> CheckFreeCertificateVerificationOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::CheckFreeCertificateVerificationRequest&, CheckFreeCertificateVerificationOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CheckFreeCertificateVerificationAsyncHandler;
+                typedef Outcome<Core::Error, Model::CheckResourceResponse> CheckResourceOutcome;
+                typedef std::future<CheckResourceOutcome> CheckResourceOutcomeCallable;
+                typedef std::function<void(const TeoClient*, const Model::CheckResourceRequest&, CheckResourceOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CheckResourceAsyncHandler;
                 typedef Outcome<Core::Error, Model::ConfirmMultiPathGatewayOriginACLResponse> ConfirmMultiPathGatewayOriginACLOutcome;
                 typedef std::future<ConfirmMultiPathGatewayOriginACLOutcome> ConfirmMultiPathGatewayOriginACLOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::ConfirmMultiPathGatewayOriginACLRequest&, ConfirmMultiPathGatewayOriginACLOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ConfirmMultiPathGatewayOriginACLAsyncHandler;
@@ -1355,6 +1360,15 @@ After triggering the free certificate application API (https://www.tencentcloud.
                 CheckFreeCertificateVerificationOutcome CheckFreeCertificateVerification(const Model::CheckFreeCertificateVerificationRequest &request);
                 void CheckFreeCertificateVerificationAsync(const Model::CheckFreeCertificateVerificationRequest& request, const CheckFreeCertificateVerificationAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 CheckFreeCertificateVerificationOutcomeCallable CheckFreeCertificateVerificationCallable(const Model::CheckFreeCertificateVerificationRequest& request);
+
+                /**
+                 *This API is used to check whether a resource exists.
+                 * @param req CheckResourceRequest
+                 * @return CheckResourceOutcome
+                 */
+                CheckResourceOutcome CheckResource(const Model::CheckResourceRequest &request);
+                void CheckResourceAsync(const Model::CheckResourceRequest& request, const CheckResourceAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CheckResourceOutcomeCallable CheckResourceCallable(const Model::CheckResourceRequest& request);
 
                 /**
                  *This API is used to confirm that the latest origin-pull IP ranges have been updated to the origin server firewall when the origin-pull IP ranges of the multi-channel security acceleration gateway change.

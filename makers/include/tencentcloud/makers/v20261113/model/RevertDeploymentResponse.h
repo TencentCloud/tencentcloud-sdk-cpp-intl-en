@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>ID of the production deployment after the switch</p>
-                     * @return DeploymentId <p>ID of the production deployment after the switch</p>
+                     * 获取<p>ID of the production deployment after the switch.</p>
+                     * @return DeploymentId <p>ID of the production deployment after the switch.</p>
                      * 
                      */
                     std::string GetDeploymentId() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>ID of the production deployment after the switch</p>
+                     * <p>ID of the production deployment after the switch.</p>
                      */
                     std::string m_deploymentId;
                     bool m_deploymentIdHasBeenSet;

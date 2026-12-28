@@ -45,6 +45,16 @@
 #include <tencentcloud/csip/v20221121/model/BatchModifyImageVirusWhitelistResponse.h>
 #include <tencentcloud/csip/v20221121/model/BatchModifyImageVulWhitelistRequest.h>
 #include <tencentcloud/csip/v20221121/model/BatchModifyImageVulWhitelistResponse.h>
+#include <tencentcloud/csip/v20221121/model/BatchModifyLocalImageBuildRiskWhitelistRequest.h>
+#include <tencentcloud/csip/v20221121/model/BatchModifyLocalImageBuildRiskWhitelistResponse.h>
+#include <tencentcloud/csip/v20221121/model/BatchModifyLocalImageSensitiveFileWhitelistRequest.h>
+#include <tencentcloud/csip/v20221121/model/BatchModifyLocalImageSensitiveFileWhitelistResponse.h>
+#include <tencentcloud/csip/v20221121/model/BatchModifyLocalImageTimedScanTaskConfigRequest.h>
+#include <tencentcloud/csip/v20221121/model/BatchModifyLocalImageTimedScanTaskConfigResponse.h>
+#include <tencentcloud/csip/v20221121/model/BatchModifyLocalImageVirusWhitelistRequest.h>
+#include <tencentcloud/csip/v20221121/model/BatchModifyLocalImageVirusWhitelistResponse.h>
+#include <tencentcloud/csip/v20221121/model/BatchModifyLocalImageVulWhitelistRequest.h>
+#include <tencentcloud/csip/v20221121/model/BatchModifyLocalImageVulWhitelistResponse.h>
 #include <tencentcloud/csip/v20221121/model/CancelEdrAlertIgnoreRequest.h>
 #include <tencentcloud/csip/v20221121/model/CancelEdrAlertIgnoreResponse.h>
 #include <tencentcloud/csip/v20221121/model/CheckCWPExposePathPermissionRequest.h>
@@ -191,6 +201,10 @@
 #include <tencentcloud/csip/v20221121/model/CreateImageAssociatedContainerListExportJobResponse.h>
 #include <tencentcloud/csip/v20221121/model/CreateImageAssociatedHostListExportJobRequest.h>
 #include <tencentcloud/csip/v20221121/model/CreateImageAssociatedHostListExportJobResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateImageBuildRiskListExportJobRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateImageBuildRiskListExportJobResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateImageBuildRiskWhitelistRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateImageBuildRiskWhitelistResponse.h>
 #include <tencentcloud/csip/v20221121/model/CreateImageComponentListExportJobRequest.h>
 #include <tencentcloud/csip/v20221121/model/CreateImageComponentListExportJobResponse.h>
 #include <tencentcloud/csip/v20221121/model/CreateImageLayerVulListExportJobRequest.h>
@@ -203,6 +217,10 @@
 #include <tencentcloud/csip/v20221121/model/CreateImageRegistryScanTaskResponse.h>
 #include <tencentcloud/csip/v20221121/model/CreateImageRegistryTimedScanTaskConfigRequest.h>
 #include <tencentcloud/csip/v20221121/model/CreateImageRegistryTimedScanTaskConfigResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateImageSensitiveFileListExportJobRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateImageSensitiveFileListExportJobResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateImageSensitiveFileWhitelistRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateImageSensitiveFileWhitelistResponse.h>
 #include <tencentcloud/csip/v20221121/model/CreateImageSensitiveInfoListExportJobRequest.h>
 #include <tencentcloud/csip/v20221121/model/CreateImageSensitiveInfoListExportJobResponse.h>
 #include <tencentcloud/csip/v20221121/model/CreateImageSensitiveWhitelistRequest.h>
@@ -217,6 +235,46 @@
 #include <tencentcloud/csip/v20221121/model/CreateImageVulSummaryListExportJobResponse.h>
 #include <tencentcloud/csip/v20221121/model/CreateImageVulWhitelistRequest.h>
 #include <tencentcloud/csip/v20221121/model/CreateImageVulWhitelistResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageAssetComponentListExportJobRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageAssetComponentListExportJobResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageAssetComponentRelatedImageListExportJobRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageAssetComponentRelatedImageListExportJobResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageAssetListExportJobRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageAssetListExportJobResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageAssociatedClusterListExportJobRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageAssociatedClusterListExportJobResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageAssociatedContainerListExportJobRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageAssociatedContainerListExportJobResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageAssociatedHostListExportJobRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageAssociatedHostListExportJobResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageAssociatedSuperNodeListExportJobRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageAssociatedSuperNodeListExportJobResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageBuildRiskListExportJobRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageBuildRiskListExportJobResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageBuildRiskWhitelistRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageBuildRiskWhitelistResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageComponentListExportJobRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageComponentListExportJobResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageScanTaskRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageScanTaskResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageSensitiveFileListExportJobRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageSensitiveFileListExportJobResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageSensitiveFileWhitelistRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageSensitiveFileWhitelistResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageSyncTaskRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageSyncTaskResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageTimedScanTaskConfigRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageTimedScanTaskConfigResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageVirusListExportJobRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageVirusListExportJobResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageVirusWhitelistRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageVirusWhitelistResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageVulListExportJobRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageVulListExportJobResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageVulSummaryListExportJobRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageVulSummaryListExportJobResponse.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageVulWhitelistRequest.h>
+#include <tencentcloud/csip/v20221121/model/CreateLocalImageVulWhitelistResponse.h>
 #include <tencentcloud/csip/v20221121/model/CreatePodContainerListExportJobRequest.h>
 #include <tencentcloud/csip/v20221121/model/CreatePodContainerListExportJobResponse.h>
 #include <tencentcloud/csip/v20221121/model/CreatePodServiceListExportJobRequest.h>
@@ -321,18 +379,36 @@
 #include <tencentcloud/csip/v20221121/model/DeleteIaCAccessTokenResponse.h>
 #include <tencentcloud/csip/v20221121/model/DeleteIaCFileRequest.h>
 #include <tencentcloud/csip/v20221121/model/DeleteIaCFileResponse.h>
+#include <tencentcloud/csip/v20221121/model/DeleteImageBuildRiskWhitelistRequest.h>
+#include <tencentcloud/csip/v20221121/model/DeleteImageBuildRiskWhitelistResponse.h>
+#include <tencentcloud/csip/v20221121/model/DeleteImageCICDAccessTokenRequest.h>
+#include <tencentcloud/csip/v20221121/model/DeleteImageCICDAccessTokenResponse.h>
 #include <tencentcloud/csip/v20221121/model/DeleteImageRegistryRequest.h>
 #include <tencentcloud/csip/v20221121/model/DeleteImageRegistryResponse.h>
 #include <tencentcloud/csip/v20221121/model/DeleteImageRegistryScanTaskRequest.h>
 #include <tencentcloud/csip/v20221121/model/DeleteImageRegistryScanTaskResponse.h>
 #include <tencentcloud/csip/v20221121/model/DeleteImageRegistryTimedScanTaskConfigRequest.h>
 #include <tencentcloud/csip/v20221121/model/DeleteImageRegistryTimedScanTaskConfigResponse.h>
+#include <tencentcloud/csip/v20221121/model/DeleteImageSensitiveFileWhitelistRequest.h>
+#include <tencentcloud/csip/v20221121/model/DeleteImageSensitiveFileWhitelistResponse.h>
 #include <tencentcloud/csip/v20221121/model/DeleteImageSensitiveWhitelistRequest.h>
 #include <tencentcloud/csip/v20221121/model/DeleteImageSensitiveWhitelistResponse.h>
 #include <tencentcloud/csip/v20221121/model/DeleteImageVirusWhitelistRequest.h>
 #include <tencentcloud/csip/v20221121/model/DeleteImageVirusWhitelistResponse.h>
 #include <tencentcloud/csip/v20221121/model/DeleteImageVulWhitelistRequest.h>
 #include <tencentcloud/csip/v20221121/model/DeleteImageVulWhitelistResponse.h>
+#include <tencentcloud/csip/v20221121/model/DeleteLocalImageBuildRiskWhitelistRequest.h>
+#include <tencentcloud/csip/v20221121/model/DeleteLocalImageBuildRiskWhitelistResponse.h>
+#include <tencentcloud/csip/v20221121/model/DeleteLocalImageScanTaskRequest.h>
+#include <tencentcloud/csip/v20221121/model/DeleteLocalImageScanTaskResponse.h>
+#include <tencentcloud/csip/v20221121/model/DeleteLocalImageSensitiveFileWhitelistRequest.h>
+#include <tencentcloud/csip/v20221121/model/DeleteLocalImageSensitiveFileWhitelistResponse.h>
+#include <tencentcloud/csip/v20221121/model/DeleteLocalImageTimedScanTaskConfigRequest.h>
+#include <tencentcloud/csip/v20221121/model/DeleteLocalImageTimedScanTaskConfigResponse.h>
+#include <tencentcloud/csip/v20221121/model/DeleteLocalImageVirusWhitelistRequest.h>
+#include <tencentcloud/csip/v20221121/model/DeleteLocalImageVirusWhitelistResponse.h>
+#include <tencentcloud/csip/v20221121/model/DeleteLocalImageVulWhitelistRequest.h>
+#include <tencentcloud/csip/v20221121/model/DeleteLocalImageVulWhitelistResponse.h>
 #include <tencentcloud/csip/v20221121/model/DeleteLoginWhiteCustomEDRRequest.h>
 #include <tencentcloud/csip/v20221121/model/DeleteLoginWhiteCustomEDRResponse.h>
 #include <tencentcloud/csip/v20221121/model/DeleteLoginWhiteLearnEDRRequest.h>
@@ -633,6 +709,8 @@
 #include <tencentcloud/csip/v20221121/model/DescribeClusterContainerProcessListResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeClusterContainerWebServiceListRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeClusterContainerWebServiceListResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeClusterDefendQuotaInfoRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeClusterDefendQuotaInfoResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeClusterDetailRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeClusterDetailResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeClusterInstallCommandRequest.h>
@@ -949,6 +1027,10 @@
 #include <tencentcloud/csip/v20221121/model/DescribeImageAssociatedContainerListResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeImageAssociatedHostListRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeImageAssociatedHostListResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeImageBuildRiskDetailRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeImageBuildRiskDetailResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeImageCICDAccessTokenListRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeImageCICDAccessTokenListResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeImageComponentListRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeImageComponentListResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeImageExportJobListRequest.h>
@@ -973,6 +1055,8 @@
 #include <tencentcloud/csip/v20221121/model/DescribeImageRegistryTimedScanTaskConfigResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeImageRegistryTimedScanTaskPreviewRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeImageRegistryTimedScanTaskPreviewResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeImageSensitiveFileWhitelistRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeImageSensitiveFileWhitelistResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeImageSensitiveInfoListRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeImageSensitiveInfoListResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeImageSensitiveWhitelistRequest.h>
@@ -1009,6 +1093,14 @@
 #include <tencentcloud/csip/v20221121/model/DescribeLighthouseFirewallRulesResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeListenerListRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeListenerListResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLocalImageAssetComponentListRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLocalImageAssetComponentListResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLocalImageAssociatedAssetCountRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLocalImageAssociatedAssetCountResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLocalImageAssociatedContainerListRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLocalImageAssociatedContainerListResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLocalImageSensitiveFileWhitelistRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLocalImageSensitiveFileWhitelistResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisAccessAutoSyncConfigRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisAccessAutoSyncConfigResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisAccessConfigRequest.h>
@@ -1033,6 +1125,8 @@
 #include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisKafkaTopicsResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisPayInfoRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisPayInfoResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisSearchRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisSearchResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisSplunkDeliveryRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisSplunkDeliveryResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeLogAnalysisStorageLanguageRequest.h>
@@ -1221,6 +1315,8 @@
 #include <tencentcloud/csip/v20221121/model/DescribeSecurityScoreOverviewResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeSecurityScoreRuleRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeSecurityScoreRuleResponse.h>
+#include <tencentcloud/csip/v20221121/model/DescribeShareQuotaInfoRequest.h>
+#include <tencentcloud/csip/v20221121/model/DescribeShareQuotaInfoResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeSkillScanAlertDetailRequest.h>
 #include <tencentcloud/csip/v20221121/model/DescribeSkillScanAlertDetailResponse.h>
 #include <tencentcloud/csip/v20221121/model/DescribeSkillScanAlertListRequest.h>
@@ -1499,6 +1595,8 @@
 #include <tencentcloud/csip/v20221121/model/ModifyExposureTagResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyIaCTokenPeriodRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyIaCTokenPeriodResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyImageCICDAccessTokenRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyImageCICDAccessTokenResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyImageRegistryRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyImageRegistryResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyImageRegistryTimedScanTaskConfigRequest.h>
@@ -1509,6 +1607,8 @@
 #include <tencentcloud/csip/v20221121/model/ModifyImageVirusWhitelistResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyImageVulWhitelistRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyImageVulWhitelistResponse.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLocalImageSensitiveFileWhitelistRequest.h>
+#include <tencentcloud/csip/v20221121/model/ModifyLocalImageSensitiveFileWhitelistResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisAccessAutoSyncConfigRequest.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisAccessAutoSyncConfigResponse.h>
 #include <tencentcloud/csip/v20221121/model/ModifyLogAnalysisAccessConfigRequest.h>
@@ -1746,6 +1846,21 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::BatchModifyImageVulWhitelistResponse> BatchModifyImageVulWhitelistOutcome;
                 typedef std::future<BatchModifyImageVulWhitelistOutcome> BatchModifyImageVulWhitelistOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::BatchModifyImageVulWhitelistRequest&, BatchModifyImageVulWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> BatchModifyImageVulWhitelistAsyncHandler;
+                typedef Outcome<Core::Error, Model::BatchModifyLocalImageBuildRiskWhitelistResponse> BatchModifyLocalImageBuildRiskWhitelistOutcome;
+                typedef std::future<BatchModifyLocalImageBuildRiskWhitelistOutcome> BatchModifyLocalImageBuildRiskWhitelistOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::BatchModifyLocalImageBuildRiskWhitelistRequest&, BatchModifyLocalImageBuildRiskWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> BatchModifyLocalImageBuildRiskWhitelistAsyncHandler;
+                typedef Outcome<Core::Error, Model::BatchModifyLocalImageSensitiveFileWhitelistResponse> BatchModifyLocalImageSensitiveFileWhitelistOutcome;
+                typedef std::future<BatchModifyLocalImageSensitiveFileWhitelistOutcome> BatchModifyLocalImageSensitiveFileWhitelistOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::BatchModifyLocalImageSensitiveFileWhitelistRequest&, BatchModifyLocalImageSensitiveFileWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> BatchModifyLocalImageSensitiveFileWhitelistAsyncHandler;
+                typedef Outcome<Core::Error, Model::BatchModifyLocalImageTimedScanTaskConfigResponse> BatchModifyLocalImageTimedScanTaskConfigOutcome;
+                typedef std::future<BatchModifyLocalImageTimedScanTaskConfigOutcome> BatchModifyLocalImageTimedScanTaskConfigOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::BatchModifyLocalImageTimedScanTaskConfigRequest&, BatchModifyLocalImageTimedScanTaskConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> BatchModifyLocalImageTimedScanTaskConfigAsyncHandler;
+                typedef Outcome<Core::Error, Model::BatchModifyLocalImageVirusWhitelistResponse> BatchModifyLocalImageVirusWhitelistOutcome;
+                typedef std::future<BatchModifyLocalImageVirusWhitelistOutcome> BatchModifyLocalImageVirusWhitelistOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::BatchModifyLocalImageVirusWhitelistRequest&, BatchModifyLocalImageVirusWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> BatchModifyLocalImageVirusWhitelistAsyncHandler;
+                typedef Outcome<Core::Error, Model::BatchModifyLocalImageVulWhitelistResponse> BatchModifyLocalImageVulWhitelistOutcome;
+                typedef std::future<BatchModifyLocalImageVulWhitelistOutcome> BatchModifyLocalImageVulWhitelistOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::BatchModifyLocalImageVulWhitelistRequest&, BatchModifyLocalImageVulWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> BatchModifyLocalImageVulWhitelistAsyncHandler;
                 typedef Outcome<Core::Error, Model::CancelEdrAlertIgnoreResponse> CancelEdrAlertIgnoreOutcome;
                 typedef std::future<CancelEdrAlertIgnoreOutcome> CancelEdrAlertIgnoreOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::CancelEdrAlertIgnoreRequest&, CancelEdrAlertIgnoreOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CancelEdrAlertIgnoreAsyncHandler;
@@ -1965,6 +2080,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateImageAssociatedHostListExportJobResponse> CreateImageAssociatedHostListExportJobOutcome;
                 typedef std::future<CreateImageAssociatedHostListExportJobOutcome> CreateImageAssociatedHostListExportJobOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::CreateImageAssociatedHostListExportJobRequest&, CreateImageAssociatedHostListExportJobOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateImageAssociatedHostListExportJobAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateImageBuildRiskListExportJobResponse> CreateImageBuildRiskListExportJobOutcome;
+                typedef std::future<CreateImageBuildRiskListExportJobOutcome> CreateImageBuildRiskListExportJobOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateImageBuildRiskListExportJobRequest&, CreateImageBuildRiskListExportJobOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateImageBuildRiskListExportJobAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateImageBuildRiskWhitelistResponse> CreateImageBuildRiskWhitelistOutcome;
+                typedef std::future<CreateImageBuildRiskWhitelistOutcome> CreateImageBuildRiskWhitelistOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateImageBuildRiskWhitelistRequest&, CreateImageBuildRiskWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateImageBuildRiskWhitelistAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateImageComponentListExportJobResponse> CreateImageComponentListExportJobOutcome;
                 typedef std::future<CreateImageComponentListExportJobOutcome> CreateImageComponentListExportJobOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::CreateImageComponentListExportJobRequest&, CreateImageComponentListExportJobOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateImageComponentListExportJobAsyncHandler;
@@ -1983,6 +2104,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateImageRegistryTimedScanTaskConfigResponse> CreateImageRegistryTimedScanTaskConfigOutcome;
                 typedef std::future<CreateImageRegistryTimedScanTaskConfigOutcome> CreateImageRegistryTimedScanTaskConfigOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::CreateImageRegistryTimedScanTaskConfigRequest&, CreateImageRegistryTimedScanTaskConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateImageRegistryTimedScanTaskConfigAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateImageSensitiveFileListExportJobResponse> CreateImageSensitiveFileListExportJobOutcome;
+                typedef std::future<CreateImageSensitiveFileListExportJobOutcome> CreateImageSensitiveFileListExportJobOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateImageSensitiveFileListExportJobRequest&, CreateImageSensitiveFileListExportJobOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateImageSensitiveFileListExportJobAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateImageSensitiveFileWhitelistResponse> CreateImageSensitiveFileWhitelistOutcome;
+                typedef std::future<CreateImageSensitiveFileWhitelistOutcome> CreateImageSensitiveFileWhitelistOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateImageSensitiveFileWhitelistRequest&, CreateImageSensitiveFileWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateImageSensitiveFileWhitelistAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreateImageSensitiveInfoListExportJobResponse> CreateImageSensitiveInfoListExportJobOutcome;
                 typedef std::future<CreateImageSensitiveInfoListExportJobOutcome> CreateImageSensitiveInfoListExportJobOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::CreateImageSensitiveInfoListExportJobRequest&, CreateImageSensitiveInfoListExportJobOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateImageSensitiveInfoListExportJobAsyncHandler;
@@ -2004,6 +2131,66 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::CreateImageVulWhitelistResponse> CreateImageVulWhitelistOutcome;
                 typedef std::future<CreateImageVulWhitelistOutcome> CreateImageVulWhitelistOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::CreateImageVulWhitelistRequest&, CreateImageVulWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateImageVulWhitelistAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLocalImageAssetComponentListExportJobResponse> CreateLocalImageAssetComponentListExportJobOutcome;
+                typedef std::future<CreateLocalImageAssetComponentListExportJobOutcome> CreateLocalImageAssetComponentListExportJobOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateLocalImageAssetComponentListExportJobRequest&, CreateLocalImageAssetComponentListExportJobOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLocalImageAssetComponentListExportJobAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLocalImageAssetComponentRelatedImageListExportJobResponse> CreateLocalImageAssetComponentRelatedImageListExportJobOutcome;
+                typedef std::future<CreateLocalImageAssetComponentRelatedImageListExportJobOutcome> CreateLocalImageAssetComponentRelatedImageListExportJobOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateLocalImageAssetComponentRelatedImageListExportJobRequest&, CreateLocalImageAssetComponentRelatedImageListExportJobOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLocalImageAssetComponentRelatedImageListExportJobAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLocalImageAssetListExportJobResponse> CreateLocalImageAssetListExportJobOutcome;
+                typedef std::future<CreateLocalImageAssetListExportJobOutcome> CreateLocalImageAssetListExportJobOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateLocalImageAssetListExportJobRequest&, CreateLocalImageAssetListExportJobOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLocalImageAssetListExportJobAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLocalImageAssociatedClusterListExportJobResponse> CreateLocalImageAssociatedClusterListExportJobOutcome;
+                typedef std::future<CreateLocalImageAssociatedClusterListExportJobOutcome> CreateLocalImageAssociatedClusterListExportJobOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateLocalImageAssociatedClusterListExportJobRequest&, CreateLocalImageAssociatedClusterListExportJobOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLocalImageAssociatedClusterListExportJobAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLocalImageAssociatedContainerListExportJobResponse> CreateLocalImageAssociatedContainerListExportJobOutcome;
+                typedef std::future<CreateLocalImageAssociatedContainerListExportJobOutcome> CreateLocalImageAssociatedContainerListExportJobOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateLocalImageAssociatedContainerListExportJobRequest&, CreateLocalImageAssociatedContainerListExportJobOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLocalImageAssociatedContainerListExportJobAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLocalImageAssociatedHostListExportJobResponse> CreateLocalImageAssociatedHostListExportJobOutcome;
+                typedef std::future<CreateLocalImageAssociatedHostListExportJobOutcome> CreateLocalImageAssociatedHostListExportJobOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateLocalImageAssociatedHostListExportJobRequest&, CreateLocalImageAssociatedHostListExportJobOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLocalImageAssociatedHostListExportJobAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLocalImageAssociatedSuperNodeListExportJobResponse> CreateLocalImageAssociatedSuperNodeListExportJobOutcome;
+                typedef std::future<CreateLocalImageAssociatedSuperNodeListExportJobOutcome> CreateLocalImageAssociatedSuperNodeListExportJobOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateLocalImageAssociatedSuperNodeListExportJobRequest&, CreateLocalImageAssociatedSuperNodeListExportJobOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLocalImageAssociatedSuperNodeListExportJobAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLocalImageBuildRiskListExportJobResponse> CreateLocalImageBuildRiskListExportJobOutcome;
+                typedef std::future<CreateLocalImageBuildRiskListExportJobOutcome> CreateLocalImageBuildRiskListExportJobOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateLocalImageBuildRiskListExportJobRequest&, CreateLocalImageBuildRiskListExportJobOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLocalImageBuildRiskListExportJobAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLocalImageBuildRiskWhitelistResponse> CreateLocalImageBuildRiskWhitelistOutcome;
+                typedef std::future<CreateLocalImageBuildRiskWhitelistOutcome> CreateLocalImageBuildRiskWhitelistOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateLocalImageBuildRiskWhitelistRequest&, CreateLocalImageBuildRiskWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLocalImageBuildRiskWhitelistAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLocalImageComponentListExportJobResponse> CreateLocalImageComponentListExportJobOutcome;
+                typedef std::future<CreateLocalImageComponentListExportJobOutcome> CreateLocalImageComponentListExportJobOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateLocalImageComponentListExportJobRequest&, CreateLocalImageComponentListExportJobOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLocalImageComponentListExportJobAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLocalImageScanTaskResponse> CreateLocalImageScanTaskOutcome;
+                typedef std::future<CreateLocalImageScanTaskOutcome> CreateLocalImageScanTaskOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateLocalImageScanTaskRequest&, CreateLocalImageScanTaskOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLocalImageScanTaskAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLocalImageSensitiveFileListExportJobResponse> CreateLocalImageSensitiveFileListExportJobOutcome;
+                typedef std::future<CreateLocalImageSensitiveFileListExportJobOutcome> CreateLocalImageSensitiveFileListExportJobOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateLocalImageSensitiveFileListExportJobRequest&, CreateLocalImageSensitiveFileListExportJobOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLocalImageSensitiveFileListExportJobAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLocalImageSensitiveFileWhitelistResponse> CreateLocalImageSensitiveFileWhitelistOutcome;
+                typedef std::future<CreateLocalImageSensitiveFileWhitelistOutcome> CreateLocalImageSensitiveFileWhitelistOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateLocalImageSensitiveFileWhitelistRequest&, CreateLocalImageSensitiveFileWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLocalImageSensitiveFileWhitelistAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLocalImageSyncTaskResponse> CreateLocalImageSyncTaskOutcome;
+                typedef std::future<CreateLocalImageSyncTaskOutcome> CreateLocalImageSyncTaskOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateLocalImageSyncTaskRequest&, CreateLocalImageSyncTaskOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLocalImageSyncTaskAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLocalImageTimedScanTaskConfigResponse> CreateLocalImageTimedScanTaskConfigOutcome;
+                typedef std::future<CreateLocalImageTimedScanTaskConfigOutcome> CreateLocalImageTimedScanTaskConfigOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateLocalImageTimedScanTaskConfigRequest&, CreateLocalImageTimedScanTaskConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLocalImageTimedScanTaskConfigAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLocalImageVirusListExportJobResponse> CreateLocalImageVirusListExportJobOutcome;
+                typedef std::future<CreateLocalImageVirusListExportJobOutcome> CreateLocalImageVirusListExportJobOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateLocalImageVirusListExportJobRequest&, CreateLocalImageVirusListExportJobOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLocalImageVirusListExportJobAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLocalImageVirusWhitelistResponse> CreateLocalImageVirusWhitelistOutcome;
+                typedef std::future<CreateLocalImageVirusWhitelistOutcome> CreateLocalImageVirusWhitelistOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateLocalImageVirusWhitelistRequest&, CreateLocalImageVirusWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLocalImageVirusWhitelistAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLocalImageVulListExportJobResponse> CreateLocalImageVulListExportJobOutcome;
+                typedef std::future<CreateLocalImageVulListExportJobOutcome> CreateLocalImageVulListExportJobOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateLocalImageVulListExportJobRequest&, CreateLocalImageVulListExportJobOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLocalImageVulListExportJobAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLocalImageVulSummaryListExportJobResponse> CreateLocalImageVulSummaryListExportJobOutcome;
+                typedef std::future<CreateLocalImageVulSummaryListExportJobOutcome> CreateLocalImageVulSummaryListExportJobOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateLocalImageVulSummaryListExportJobRequest&, CreateLocalImageVulSummaryListExportJobOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLocalImageVulSummaryListExportJobAsyncHandler;
+                typedef Outcome<Core::Error, Model::CreateLocalImageVulWhitelistResponse> CreateLocalImageVulWhitelistOutcome;
+                typedef std::future<CreateLocalImageVulWhitelistOutcome> CreateLocalImageVulWhitelistOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::CreateLocalImageVulWhitelistRequest&, CreateLocalImageVulWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreateLocalImageVulWhitelistAsyncHandler;
                 typedef Outcome<Core::Error, Model::CreatePodContainerListExportJobResponse> CreatePodContainerListExportJobOutcome;
                 typedef std::future<CreatePodContainerListExportJobOutcome> CreatePodContainerListExportJobOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::CreatePodContainerListExportJobRequest&, CreatePodContainerListExportJobOutcome, const std::shared_ptr<const AsyncCallerContext>&)> CreatePodContainerListExportJobAsyncHandler;
@@ -2160,6 +2347,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteIaCFileResponse> DeleteIaCFileOutcome;
                 typedef std::future<DeleteIaCFileOutcome> DeleteIaCFileOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DeleteIaCFileRequest&, DeleteIaCFileOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteIaCFileAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteImageBuildRiskWhitelistResponse> DeleteImageBuildRiskWhitelistOutcome;
+                typedef std::future<DeleteImageBuildRiskWhitelistOutcome> DeleteImageBuildRiskWhitelistOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DeleteImageBuildRiskWhitelistRequest&, DeleteImageBuildRiskWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteImageBuildRiskWhitelistAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteImageCICDAccessTokenResponse> DeleteImageCICDAccessTokenOutcome;
+                typedef std::future<DeleteImageCICDAccessTokenOutcome> DeleteImageCICDAccessTokenOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DeleteImageCICDAccessTokenRequest&, DeleteImageCICDAccessTokenOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteImageCICDAccessTokenAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteImageRegistryResponse> DeleteImageRegistryOutcome;
                 typedef std::future<DeleteImageRegistryOutcome> DeleteImageRegistryOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DeleteImageRegistryRequest&, DeleteImageRegistryOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteImageRegistryAsyncHandler;
@@ -2169,6 +2362,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteImageRegistryTimedScanTaskConfigResponse> DeleteImageRegistryTimedScanTaskConfigOutcome;
                 typedef std::future<DeleteImageRegistryTimedScanTaskConfigOutcome> DeleteImageRegistryTimedScanTaskConfigOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DeleteImageRegistryTimedScanTaskConfigRequest&, DeleteImageRegistryTimedScanTaskConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteImageRegistryTimedScanTaskConfigAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteImageSensitiveFileWhitelistResponse> DeleteImageSensitiveFileWhitelistOutcome;
+                typedef std::future<DeleteImageSensitiveFileWhitelistOutcome> DeleteImageSensitiveFileWhitelistOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DeleteImageSensitiveFileWhitelistRequest&, DeleteImageSensitiveFileWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteImageSensitiveFileWhitelistAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteImageSensitiveWhitelistResponse> DeleteImageSensitiveWhitelistOutcome;
                 typedef std::future<DeleteImageSensitiveWhitelistOutcome> DeleteImageSensitiveWhitelistOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DeleteImageSensitiveWhitelistRequest&, DeleteImageSensitiveWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteImageSensitiveWhitelistAsyncHandler;
@@ -2178,6 +2374,24 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DeleteImageVulWhitelistResponse> DeleteImageVulWhitelistOutcome;
                 typedef std::future<DeleteImageVulWhitelistOutcome> DeleteImageVulWhitelistOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DeleteImageVulWhitelistRequest&, DeleteImageVulWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteImageVulWhitelistAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteLocalImageBuildRiskWhitelistResponse> DeleteLocalImageBuildRiskWhitelistOutcome;
+                typedef std::future<DeleteLocalImageBuildRiskWhitelistOutcome> DeleteLocalImageBuildRiskWhitelistOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DeleteLocalImageBuildRiskWhitelistRequest&, DeleteLocalImageBuildRiskWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteLocalImageBuildRiskWhitelistAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteLocalImageScanTaskResponse> DeleteLocalImageScanTaskOutcome;
+                typedef std::future<DeleteLocalImageScanTaskOutcome> DeleteLocalImageScanTaskOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DeleteLocalImageScanTaskRequest&, DeleteLocalImageScanTaskOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteLocalImageScanTaskAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteLocalImageSensitiveFileWhitelistResponse> DeleteLocalImageSensitiveFileWhitelistOutcome;
+                typedef std::future<DeleteLocalImageSensitiveFileWhitelistOutcome> DeleteLocalImageSensitiveFileWhitelistOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DeleteLocalImageSensitiveFileWhitelistRequest&, DeleteLocalImageSensitiveFileWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteLocalImageSensitiveFileWhitelistAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteLocalImageTimedScanTaskConfigResponse> DeleteLocalImageTimedScanTaskConfigOutcome;
+                typedef std::future<DeleteLocalImageTimedScanTaskConfigOutcome> DeleteLocalImageTimedScanTaskConfigOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DeleteLocalImageTimedScanTaskConfigRequest&, DeleteLocalImageTimedScanTaskConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteLocalImageTimedScanTaskConfigAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteLocalImageVirusWhitelistResponse> DeleteLocalImageVirusWhitelistOutcome;
+                typedef std::future<DeleteLocalImageVirusWhitelistOutcome> DeleteLocalImageVirusWhitelistOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DeleteLocalImageVirusWhitelistRequest&, DeleteLocalImageVirusWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteLocalImageVirusWhitelistAsyncHandler;
+                typedef Outcome<Core::Error, Model::DeleteLocalImageVulWhitelistResponse> DeleteLocalImageVulWhitelistOutcome;
+                typedef std::future<DeleteLocalImageVulWhitelistOutcome> DeleteLocalImageVulWhitelistOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DeleteLocalImageVulWhitelistRequest&, DeleteLocalImageVulWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteLocalImageVulWhitelistAsyncHandler;
                 typedef Outcome<Core::Error, Model::DeleteLoginWhiteCustomEDRResponse> DeleteLoginWhiteCustomEDROutcome;
                 typedef std::future<DeleteLoginWhiteCustomEDROutcome> DeleteLoginWhiteCustomEDROutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DeleteLoginWhiteCustomEDRRequest&, DeleteLoginWhiteCustomEDROutcome, const std::shared_ptr<const AsyncCallerContext>&)> DeleteLoginWhiteCustomEDRAsyncHandler;
@@ -2628,6 +2842,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeClusterContainerWebServiceListResponse> DescribeClusterContainerWebServiceListOutcome;
                 typedef std::future<DescribeClusterContainerWebServiceListOutcome> DescribeClusterContainerWebServiceListOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeClusterContainerWebServiceListRequest&, DescribeClusterContainerWebServiceListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeClusterContainerWebServiceListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeClusterDefendQuotaInfoResponse> DescribeClusterDefendQuotaInfoOutcome;
+                typedef std::future<DescribeClusterDefendQuotaInfoOutcome> DescribeClusterDefendQuotaInfoOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeClusterDefendQuotaInfoRequest&, DescribeClusterDefendQuotaInfoOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeClusterDefendQuotaInfoAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeClusterDetailResponse> DescribeClusterDetailOutcome;
                 typedef std::future<DescribeClusterDetailOutcome> DescribeClusterDetailOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeClusterDetailRequest&, DescribeClusterDetailOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeClusterDetailAsyncHandler;
@@ -3102,6 +3319,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeImageAssociatedHostListResponse> DescribeImageAssociatedHostListOutcome;
                 typedef std::future<DescribeImageAssociatedHostListOutcome> DescribeImageAssociatedHostListOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeImageAssociatedHostListRequest&, DescribeImageAssociatedHostListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeImageAssociatedHostListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeImageBuildRiskDetailResponse> DescribeImageBuildRiskDetailOutcome;
+                typedef std::future<DescribeImageBuildRiskDetailOutcome> DescribeImageBuildRiskDetailOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeImageBuildRiskDetailRequest&, DescribeImageBuildRiskDetailOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeImageBuildRiskDetailAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeImageCICDAccessTokenListResponse> DescribeImageCICDAccessTokenListOutcome;
+                typedef std::future<DescribeImageCICDAccessTokenListOutcome> DescribeImageCICDAccessTokenListOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeImageCICDAccessTokenListRequest&, DescribeImageCICDAccessTokenListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeImageCICDAccessTokenListAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeImageComponentListResponse> DescribeImageComponentListOutcome;
                 typedef std::future<DescribeImageComponentListOutcome> DescribeImageComponentListOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeImageComponentListRequest&, DescribeImageComponentListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeImageComponentListAsyncHandler;
@@ -3138,6 +3361,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeImageRegistryTimedScanTaskPreviewResponse> DescribeImageRegistryTimedScanTaskPreviewOutcome;
                 typedef std::future<DescribeImageRegistryTimedScanTaskPreviewOutcome> DescribeImageRegistryTimedScanTaskPreviewOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeImageRegistryTimedScanTaskPreviewRequest&, DescribeImageRegistryTimedScanTaskPreviewOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeImageRegistryTimedScanTaskPreviewAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeImageSensitiveFileWhitelistResponse> DescribeImageSensitiveFileWhitelistOutcome;
+                typedef std::future<DescribeImageSensitiveFileWhitelistOutcome> DescribeImageSensitiveFileWhitelistOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeImageSensitiveFileWhitelistRequest&, DescribeImageSensitiveFileWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeImageSensitiveFileWhitelistAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeImageSensitiveInfoListResponse> DescribeImageSensitiveInfoListOutcome;
                 typedef std::future<DescribeImageSensitiveInfoListOutcome> DescribeImageSensitiveInfoListOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeImageSensitiveInfoListRequest&, DescribeImageSensitiveInfoListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeImageSensitiveInfoListAsyncHandler;
@@ -3192,6 +3418,18 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeListenerListResponse> DescribeListenerListOutcome;
                 typedef std::future<DescribeListenerListOutcome> DescribeListenerListOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeListenerListRequest&, DescribeListenerListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeListenerListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLocalImageAssetComponentListResponse> DescribeLocalImageAssetComponentListOutcome;
+                typedef std::future<DescribeLocalImageAssetComponentListOutcome> DescribeLocalImageAssetComponentListOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeLocalImageAssetComponentListRequest&, DescribeLocalImageAssetComponentListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLocalImageAssetComponentListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLocalImageAssociatedAssetCountResponse> DescribeLocalImageAssociatedAssetCountOutcome;
+                typedef std::future<DescribeLocalImageAssociatedAssetCountOutcome> DescribeLocalImageAssociatedAssetCountOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeLocalImageAssociatedAssetCountRequest&, DescribeLocalImageAssociatedAssetCountOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLocalImageAssociatedAssetCountAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLocalImageAssociatedContainerListResponse> DescribeLocalImageAssociatedContainerListOutcome;
+                typedef std::future<DescribeLocalImageAssociatedContainerListOutcome> DescribeLocalImageAssociatedContainerListOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeLocalImageAssociatedContainerListRequest&, DescribeLocalImageAssociatedContainerListOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLocalImageAssociatedContainerListAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLocalImageSensitiveFileWhitelistResponse> DescribeLocalImageSensitiveFileWhitelistOutcome;
+                typedef std::future<DescribeLocalImageSensitiveFileWhitelistOutcome> DescribeLocalImageSensitiveFileWhitelistOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeLocalImageSensitiveFileWhitelistRequest&, DescribeLocalImageSensitiveFileWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLocalImageSensitiveFileWhitelistAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeLogAnalysisAccessAutoSyncConfigResponse> DescribeLogAnalysisAccessAutoSyncConfigOutcome;
                 typedef std::future<DescribeLogAnalysisAccessAutoSyncConfigOutcome> DescribeLogAnalysisAccessAutoSyncConfigOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisAccessAutoSyncConfigRequest&, DescribeLogAnalysisAccessAutoSyncConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisAccessAutoSyncConfigAsyncHandler;
@@ -3228,6 +3466,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeLogAnalysisPayInfoResponse> DescribeLogAnalysisPayInfoOutcome;
                 typedef std::future<DescribeLogAnalysisPayInfoOutcome> DescribeLogAnalysisPayInfoOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisPayInfoRequest&, DescribeLogAnalysisPayInfoOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisPayInfoAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeLogAnalysisSearchResponse> DescribeLogAnalysisSearchOutcome;
+                typedef std::future<DescribeLogAnalysisSearchOutcome> DescribeLogAnalysisSearchOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisSearchRequest&, DescribeLogAnalysisSearchOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisSearchAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeLogAnalysisSplunkDeliveryResponse> DescribeLogAnalysisSplunkDeliveryOutcome;
                 typedef std::future<DescribeLogAnalysisSplunkDeliveryOutcome> DescribeLogAnalysisSplunkDeliveryOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeLogAnalysisSplunkDeliveryRequest&, DescribeLogAnalysisSplunkDeliveryOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeLogAnalysisSplunkDeliveryAsyncHandler;
@@ -3510,6 +3751,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeSecurityScoreRuleResponse> DescribeSecurityScoreRuleOutcome;
                 typedef std::future<DescribeSecurityScoreRuleOutcome> DescribeSecurityScoreRuleOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeSecurityScoreRuleRequest&, DescribeSecurityScoreRuleOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeSecurityScoreRuleAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeShareQuotaInfoResponse> DescribeShareQuotaInfoOutcome;
+                typedef std::future<DescribeShareQuotaInfoOutcome> DescribeShareQuotaInfoOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::DescribeShareQuotaInfoRequest&, DescribeShareQuotaInfoOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeShareQuotaInfoAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeSkillScanAlertDetailResponse> DescribeSkillScanAlertDetailOutcome;
                 typedef std::future<DescribeSkillScanAlertDetailOutcome> DescribeSkillScanAlertDetailOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::DescribeSkillScanAlertDetailRequest&, DescribeSkillScanAlertDetailOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeSkillScanAlertDetailAsyncHandler;
@@ -3927,6 +4171,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyIaCTokenPeriodResponse> ModifyIaCTokenPeriodOutcome;
                 typedef std::future<ModifyIaCTokenPeriodOutcome> ModifyIaCTokenPeriodOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyIaCTokenPeriodRequest&, ModifyIaCTokenPeriodOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyIaCTokenPeriodAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyImageCICDAccessTokenResponse> ModifyImageCICDAccessTokenOutcome;
+                typedef std::future<ModifyImageCICDAccessTokenOutcome> ModifyImageCICDAccessTokenOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyImageCICDAccessTokenRequest&, ModifyImageCICDAccessTokenOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyImageCICDAccessTokenAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyImageRegistryResponse> ModifyImageRegistryOutcome;
                 typedef std::future<ModifyImageRegistryOutcome> ModifyImageRegistryOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyImageRegistryRequest&, ModifyImageRegistryOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyImageRegistryAsyncHandler;
@@ -3942,6 +4189,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyImageVulWhitelistResponse> ModifyImageVulWhitelistOutcome;
                 typedef std::future<ModifyImageVulWhitelistOutcome> ModifyImageVulWhitelistOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyImageVulWhitelistRequest&, ModifyImageVulWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyImageVulWhitelistAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyLocalImageSensitiveFileWhitelistResponse> ModifyLocalImageSensitiveFileWhitelistOutcome;
+                typedef std::future<ModifyLocalImageSensitiveFileWhitelistOutcome> ModifyLocalImageSensitiveFileWhitelistOutcomeCallable;
+                typedef std::function<void(const CsipClient*, const Model::ModifyLocalImageSensitiveFileWhitelistRequest&, ModifyLocalImageSensitiveFileWhitelistOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLocalImageSensitiveFileWhitelistAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyLogAnalysisAccessAutoSyncConfigResponse> ModifyLogAnalysisAccessAutoSyncConfigOutcome;
                 typedef std::future<ModifyLogAnalysisAccessAutoSyncConfigOutcome> ModifyLogAnalysisAccessAutoSyncConfigOutcomeCallable;
                 typedef std::function<void(const CsipClient*, const Model::ModifyLogAnalysisAccessAutoSyncConfigRequest&, ModifyLogAnalysisAccessAutoSyncConfigOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyLogAnalysisAccessAutoSyncConfigAsyncHandler;
@@ -4328,6 +4578,51 @@ namespace TencentCloud
                 BatchModifyImageVulWhitelistOutcome BatchModifyImageVulWhitelist(const Model::BatchModifyImageVulWhitelistRequest &request);
                 void BatchModifyImageVulWhitelistAsync(const Model::BatchModifyImageVulWhitelistRequest& request, const BatchModifyImageVulWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 BatchModifyImageVulWhitelistOutcomeCallable BatchModifyImageVulWhitelistCallable(const Model::BatchModifyImageVulWhitelistRequest& request);
+
+                /**
+                 *This API is used to modify the risk allowlist for local image build instructions in batches.
+                 * @param req BatchModifyLocalImageBuildRiskWhitelistRequest
+                 * @return BatchModifyLocalImageBuildRiskWhitelistOutcome
+                 */
+                BatchModifyLocalImageBuildRiskWhitelistOutcome BatchModifyLocalImageBuildRiskWhitelist(const Model::BatchModifyLocalImageBuildRiskWhitelistRequest &request);
+                void BatchModifyLocalImageBuildRiskWhitelistAsync(const Model::BatchModifyLocalImageBuildRiskWhitelistRequest& request, const BatchModifyLocalImageBuildRiskWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                BatchModifyLocalImageBuildRiskWhitelistOutcomeCallable BatchModifyLocalImageBuildRiskWhitelistCallable(const Model::BatchModifyLocalImageBuildRiskWhitelistRequest& request);
+
+                /**
+                 *This API is used to modify the allowlist of sensitive files in local images in batches.
+                 * @param req BatchModifyLocalImageSensitiveFileWhitelistRequest
+                 * @return BatchModifyLocalImageSensitiveFileWhitelistOutcome
+                 */
+                BatchModifyLocalImageSensitiveFileWhitelistOutcome BatchModifyLocalImageSensitiveFileWhitelist(const Model::BatchModifyLocalImageSensitiveFileWhitelistRequest &request);
+                void BatchModifyLocalImageSensitiveFileWhitelistAsync(const Model::BatchModifyLocalImageSensitiveFileWhitelistRequest& request, const BatchModifyLocalImageSensitiveFileWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                BatchModifyLocalImageSensitiveFileWhitelistOutcomeCallable BatchModifyLocalImageSensitiveFileWhitelistCallable(const Model::BatchModifyLocalImageSensitiveFileWhitelistRequest& request);
+
+                /**
+                 *This API is used to modify the local image scheduled scan task configuration in batches.
+                 * @param req BatchModifyLocalImageTimedScanTaskConfigRequest
+                 * @return BatchModifyLocalImageTimedScanTaskConfigOutcome
+                 */
+                BatchModifyLocalImageTimedScanTaskConfigOutcome BatchModifyLocalImageTimedScanTaskConfig(const Model::BatchModifyLocalImageTimedScanTaskConfigRequest &request);
+                void BatchModifyLocalImageTimedScanTaskConfigAsync(const Model::BatchModifyLocalImageTimedScanTaskConfigRequest& request, const BatchModifyLocalImageTimedScanTaskConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                BatchModifyLocalImageTimedScanTaskConfigOutcomeCallable BatchModifyLocalImageTimedScanTaskConfigCallable(const Model::BatchModifyLocalImageTimedScanTaskConfigRequest& request);
+
+                /**
+                 *This API is used to modify the trojan allowlist for local images in batches.
+                 * @param req BatchModifyLocalImageVirusWhitelistRequest
+                 * @return BatchModifyLocalImageVirusWhitelistOutcome
+                 */
+                BatchModifyLocalImageVirusWhitelistOutcome BatchModifyLocalImageVirusWhitelist(const Model::BatchModifyLocalImageVirusWhitelistRequest &request);
+                void BatchModifyLocalImageVirusWhitelistAsync(const Model::BatchModifyLocalImageVirusWhitelistRequest& request, const BatchModifyLocalImageVirusWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                BatchModifyLocalImageVirusWhitelistOutcomeCallable BatchModifyLocalImageVirusWhitelistCallable(const Model::BatchModifyLocalImageVirusWhitelistRequest& request);
+
+                /**
+                 *This API is used to modify the local image vulnerability allowlist in batches.
+                 * @param req BatchModifyLocalImageVulWhitelistRequest
+                 * @return BatchModifyLocalImageVulWhitelistOutcome
+                 */
+                BatchModifyLocalImageVulWhitelistOutcome BatchModifyLocalImageVulWhitelist(const Model::BatchModifyLocalImageVulWhitelistRequest &request);
+                void BatchModifyLocalImageVulWhitelistAsync(const Model::BatchModifyLocalImageVulWhitelistRequest& request, const BatchModifyLocalImageVulWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                BatchModifyLocalImageVulWhitelistOutcomeCallable BatchModifyLocalImageVulWhitelistCallable(const Model::BatchModifyLocalImageVulWhitelistRequest& request);
 
                 /**
                  *Cancel a permanently ignored EDR multi-behavior alarm. Remove the corresponding host and rule record from the AI-Link permanent ignore allowlist and restore the alarm status to PENDING.
@@ -4989,6 +5284,24 @@ Create an AI scheduled task by entering the task name, prompt content, and trigg
                 CreateImageAssociatedHostListExportJobOutcomeCallable CreateImageAssociatedHostListExportJobCallable(const Model::CreateImageAssociatedHostListExportJobRequest& request);
 
                 /**
+                 *This API is used to create an export task for image build instruction risks.
+                 * @param req CreateImageBuildRiskListExportJobRequest
+                 * @return CreateImageBuildRiskListExportJobOutcome
+                 */
+                CreateImageBuildRiskListExportJobOutcome CreateImageBuildRiskListExportJob(const Model::CreateImageBuildRiskListExportJobRequest &request);
+                void CreateImageBuildRiskListExportJobAsync(const Model::CreateImageBuildRiskListExportJobRequest& request, const CreateImageBuildRiskListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateImageBuildRiskListExportJobOutcomeCallable CreateImageBuildRiskListExportJobCallable(const Model::CreateImageBuildRiskListExportJobRequest& request);
+
+                /**
+                 *This API is used to create a risk allowlist for container image build instructions.
+                 * @param req CreateImageBuildRiskWhitelistRequest
+                 * @return CreateImageBuildRiskWhitelistOutcome
+                 */
+                CreateImageBuildRiskWhitelistOutcome CreateImageBuildRiskWhitelist(const Model::CreateImageBuildRiskWhitelistRequest &request);
+                void CreateImageBuildRiskWhitelistAsync(const Model::CreateImageBuildRiskWhitelistRequest& request, const CreateImageBuildRiskWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateImageBuildRiskWhitelistOutcomeCallable CreateImageBuildRiskWhitelistCallable(const Model::CreateImageBuildRiskWhitelistRequest& request);
+
+                /**
                  *Create an image component list export task.
                  * @param req CreateImageComponentListExportJobRequest
                  * @return CreateImageComponentListExportJobOutcome
@@ -5041,6 +5354,24 @@ Create an AI scheduled task by entering the task name, prompt content, and trigg
                 CreateImageRegistryTimedScanTaskConfigOutcome CreateImageRegistryTimedScanTaskConfig(const Model::CreateImageRegistryTimedScanTaskConfigRequest &request);
                 void CreateImageRegistryTimedScanTaskConfigAsync(const Model::CreateImageRegistryTimedScanTaskConfigRequest& request, const CreateImageRegistryTimedScanTaskConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 CreateImageRegistryTimedScanTaskConfigOutcomeCallable CreateImageRegistryTimedScanTaskConfigCallable(const Model::CreateImageRegistryTimedScanTaskConfigRequest& request);
+
+                /**
+                 *This API is used to create an export task for the list of sensitive files in images.
+                 * @param req CreateImageSensitiveFileListExportJobRequest
+                 * @return CreateImageSensitiveFileListExportJobOutcome
+                 */
+                CreateImageSensitiveFileListExportJobOutcome CreateImageSensitiveFileListExportJob(const Model::CreateImageSensitiveFileListExportJobRequest &request);
+                void CreateImageSensitiveFileListExportJobAsync(const Model::CreateImageSensitiveFileListExportJobRequest& request, const CreateImageSensitiveFileListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateImageSensitiveFileListExportJobOutcomeCallable CreateImageSensitiveFileListExportJobCallable(const Model::CreateImageSensitiveFileListExportJobRequest& request);
+
+                /**
+                 *This API is used to create a sensitive file allowlist for container images.
+                 * @param req CreateImageSensitiveFileWhitelistRequest
+                 * @return CreateImageSensitiveFileWhitelistOutcome
+                 */
+                CreateImageSensitiveFileWhitelistOutcome CreateImageSensitiveFileWhitelist(const Model::CreateImageSensitiveFileWhitelistRequest &request);
+                void CreateImageSensitiveFileWhitelistAsync(const Model::CreateImageSensitiveFileWhitelistRequest& request, const CreateImageSensitiveFileWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateImageSensitiveFileWhitelistOutcomeCallable CreateImageSensitiveFileWhitelistCallable(const Model::CreateImageSensitiveFileWhitelistRequest& request);
 
                 /**
                  *Create Image Sensitive Information List Export Task
@@ -5104,6 +5435,186 @@ Create an AI scheduled task by entering the task name, prompt content, and trigg
                 CreateImageVulWhitelistOutcome CreateImageVulWhitelist(const Model::CreateImageVulWhitelistRequest &request);
                 void CreateImageVulWhitelistAsync(const Model::CreateImageVulWhitelistRequest& request, const CreateImageVulWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 CreateImageVulWhitelistOutcomeCallable CreateImageVulWhitelistCallable(const Model::CreateImageVulWhitelistRequest& request);
+
+                /**
+                 *This API is used to create a task to export the component list from local image assets.
+                 * @param req CreateLocalImageAssetComponentListExportJobRequest
+                 * @return CreateLocalImageAssetComponentListExportJobOutcome
+                 */
+                CreateLocalImageAssetComponentListExportJobOutcome CreateLocalImageAssetComponentListExportJob(const Model::CreateLocalImageAssetComponentListExportJobRequest &request);
+                void CreateLocalImageAssetComponentListExportJobAsync(const Model::CreateLocalImageAssetComponentListExportJobRequest& request, const CreateLocalImageAssetComponentListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLocalImageAssetComponentListExportJobOutcomeCallable CreateLocalImageAssetComponentListExportJobCallable(const Model::CreateLocalImageAssetComponentListExportJobRequest& request);
+
+                /**
+                 *This API is used to create a task to export the list of images associated with local image components.
+                 * @param req CreateLocalImageAssetComponentRelatedImageListExportJobRequest
+                 * @return CreateLocalImageAssetComponentRelatedImageListExportJobOutcome
+                 */
+                CreateLocalImageAssetComponentRelatedImageListExportJobOutcome CreateLocalImageAssetComponentRelatedImageListExportJob(const Model::CreateLocalImageAssetComponentRelatedImageListExportJobRequest &request);
+                void CreateLocalImageAssetComponentRelatedImageListExportJobAsync(const Model::CreateLocalImageAssetComponentRelatedImageListExportJobRequest& request, const CreateLocalImageAssetComponentRelatedImageListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLocalImageAssetComponentRelatedImageListExportJobOutcomeCallable CreateLocalImageAssetComponentRelatedImageListExportJobCallable(const Model::CreateLocalImageAssetComponentRelatedImageListExportJobRequest& request);
+
+                /**
+                 *This API is used to create an export task for the local image asset list.
+                 * @param req CreateLocalImageAssetListExportJobRequest
+                 * @return CreateLocalImageAssetListExportJobOutcome
+                 */
+                CreateLocalImageAssetListExportJobOutcome CreateLocalImageAssetListExportJob(const Model::CreateLocalImageAssetListExportJobRequest &request);
+                void CreateLocalImageAssetListExportJobAsync(const Model::CreateLocalImageAssetListExportJobRequest& request, const CreateLocalImageAssetListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLocalImageAssetListExportJobOutcomeCallable CreateLocalImageAssetListExportJobCallable(const Model::CreateLocalImageAssetListExportJobRequest& request);
+
+                /**
+                 *This API is used to create a local image associated cluster information export task.
+                 * @param req CreateLocalImageAssociatedClusterListExportJobRequest
+                 * @return CreateLocalImageAssociatedClusterListExportJobOutcome
+                 */
+                CreateLocalImageAssociatedClusterListExportJobOutcome CreateLocalImageAssociatedClusterListExportJob(const Model::CreateLocalImageAssociatedClusterListExportJobRequest &request);
+                void CreateLocalImageAssociatedClusterListExportJobAsync(const Model::CreateLocalImageAssociatedClusterListExportJobRequest& request, const CreateLocalImageAssociatedClusterListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLocalImageAssociatedClusterListExportJobOutcomeCallable CreateLocalImageAssociatedClusterListExportJobCallable(const Model::CreateLocalImageAssociatedClusterListExportJobRequest& request);
+
+                /**
+                 *This API is used to create an export task for container assets associated with local images.
+                 * @param req CreateLocalImageAssociatedContainerListExportJobRequest
+                 * @return CreateLocalImageAssociatedContainerListExportJobOutcome
+                 */
+                CreateLocalImageAssociatedContainerListExportJobOutcome CreateLocalImageAssociatedContainerListExportJob(const Model::CreateLocalImageAssociatedContainerListExportJobRequest &request);
+                void CreateLocalImageAssociatedContainerListExportJobAsync(const Model::CreateLocalImageAssociatedContainerListExportJobRequest& request, const CreateLocalImageAssociatedContainerListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLocalImageAssociatedContainerListExportJobOutcomeCallable CreateLocalImageAssociatedContainerListExportJobCallable(const Model::CreateLocalImageAssociatedContainerListExportJobRequest& request);
+
+                /**
+                 *This API is used to create a task to export the list of host assets associated with local images.
+                 * @param req CreateLocalImageAssociatedHostListExportJobRequest
+                 * @return CreateLocalImageAssociatedHostListExportJobOutcome
+                 */
+                CreateLocalImageAssociatedHostListExportJobOutcome CreateLocalImageAssociatedHostListExportJob(const Model::CreateLocalImageAssociatedHostListExportJobRequest &request);
+                void CreateLocalImageAssociatedHostListExportJobAsync(const Model::CreateLocalImageAssociatedHostListExportJobRequest& request, const CreateLocalImageAssociatedHostListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLocalImageAssociatedHostListExportJobOutcomeCallable CreateLocalImageAssociatedHostListExportJobCallable(const Model::CreateLocalImageAssociatedHostListExportJobRequest& request);
+
+                /**
+                 *This API is used to create an export task for local images associated with super nodes.
+                 * @param req CreateLocalImageAssociatedSuperNodeListExportJobRequest
+                 * @return CreateLocalImageAssociatedSuperNodeListExportJobOutcome
+                 */
+                CreateLocalImageAssociatedSuperNodeListExportJobOutcome CreateLocalImageAssociatedSuperNodeListExportJob(const Model::CreateLocalImageAssociatedSuperNodeListExportJobRequest &request);
+                void CreateLocalImageAssociatedSuperNodeListExportJobAsync(const Model::CreateLocalImageAssociatedSuperNodeListExportJobRequest& request, const CreateLocalImageAssociatedSuperNodeListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLocalImageAssociatedSuperNodeListExportJobOutcomeCallable CreateLocalImageAssociatedSuperNodeListExportJobCallable(const Model::CreateLocalImageAssociatedSuperNodeListExportJobRequest& request);
+
+                /**
+                 *This API is used to create a local image build instruction risk list export task.
+                 * @param req CreateLocalImageBuildRiskListExportJobRequest
+                 * @return CreateLocalImageBuildRiskListExportJobOutcome
+                 */
+                CreateLocalImageBuildRiskListExportJobOutcome CreateLocalImageBuildRiskListExportJob(const Model::CreateLocalImageBuildRiskListExportJobRequest &request);
+                void CreateLocalImageBuildRiskListExportJobAsync(const Model::CreateLocalImageBuildRiskListExportJobRequest& request, const CreateLocalImageBuildRiskListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLocalImageBuildRiskListExportJobOutcomeCallable CreateLocalImageBuildRiskListExportJobCallable(const Model::CreateLocalImageBuildRiskListExportJobRequest& request);
+
+                /**
+                 *This API is used to create a risk allowlist for local image build instructions.
+                 * @param req CreateLocalImageBuildRiskWhitelistRequest
+                 * @return CreateLocalImageBuildRiskWhitelistOutcome
+                 */
+                CreateLocalImageBuildRiskWhitelistOutcome CreateLocalImageBuildRiskWhitelist(const Model::CreateLocalImageBuildRiskWhitelistRequest &request);
+                void CreateLocalImageBuildRiskWhitelistAsync(const Model::CreateLocalImageBuildRiskWhitelistRequest& request, const CreateLocalImageBuildRiskWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLocalImageBuildRiskWhitelistOutcomeCallable CreateLocalImageBuildRiskWhitelistCallable(const Model::CreateLocalImageBuildRiskWhitelistRequest& request);
+
+                /**
+                 *This API is used to create a task for exporting the local image component list.
+                 * @param req CreateLocalImageComponentListExportJobRequest
+                 * @return CreateLocalImageComponentListExportJobOutcome
+                 */
+                CreateLocalImageComponentListExportJobOutcome CreateLocalImageComponentListExportJob(const Model::CreateLocalImageComponentListExportJobRequest &request);
+                void CreateLocalImageComponentListExportJobAsync(const Model::CreateLocalImageComponentListExportJobRequest& request, const CreateLocalImageComponentListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLocalImageComponentListExportJobOutcomeCallable CreateLocalImageComponentListExportJobCallable(const Model::CreateLocalImageComponentListExportJobRequest& request);
+
+                /**
+                 *This API is used to create a local image scan task.
+                 * @param req CreateLocalImageScanTaskRequest
+                 * @return CreateLocalImageScanTaskOutcome
+                 */
+                CreateLocalImageScanTaskOutcome CreateLocalImageScanTask(const Model::CreateLocalImageScanTaskRequest &request);
+                void CreateLocalImageScanTaskAsync(const Model::CreateLocalImageScanTaskRequest& request, const CreateLocalImageScanTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLocalImageScanTaskOutcomeCallable CreateLocalImageScanTaskCallable(const Model::CreateLocalImageScanTaskRequest& request);
+
+                /**
+                 *This API is used to create a task for exporting a list of sensitive files from a local image.
+                 * @param req CreateLocalImageSensitiveFileListExportJobRequest
+                 * @return CreateLocalImageSensitiveFileListExportJobOutcome
+                 */
+                CreateLocalImageSensitiveFileListExportJobOutcome CreateLocalImageSensitiveFileListExportJob(const Model::CreateLocalImageSensitiveFileListExportJobRequest &request);
+                void CreateLocalImageSensitiveFileListExportJobAsync(const Model::CreateLocalImageSensitiveFileListExportJobRequest& request, const CreateLocalImageSensitiveFileListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLocalImageSensitiveFileListExportJobOutcomeCallable CreateLocalImageSensitiveFileListExportJobCallable(const Model::CreateLocalImageSensitiveFileListExportJobRequest& request);
+
+                /**
+                 *This API is used to add sensitive files to the local image allowlist.
+                 * @param req CreateLocalImageSensitiveFileWhitelistRequest
+                 * @return CreateLocalImageSensitiveFileWhitelistOutcome
+                 */
+                CreateLocalImageSensitiveFileWhitelistOutcome CreateLocalImageSensitiveFileWhitelist(const Model::CreateLocalImageSensitiveFileWhitelistRequest &request);
+                void CreateLocalImageSensitiveFileWhitelistAsync(const Model::CreateLocalImageSensitiveFileWhitelistRequest& request, const CreateLocalImageSensitiveFileWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLocalImageSensitiveFileWhitelistOutcomeCallable CreateLocalImageSensitiveFileWhitelistCallable(const Model::CreateLocalImageSensitiveFileWhitelistRequest& request);
+
+                /**
+                 *This API is used to create a local image sync task.
+                 * @param req CreateLocalImageSyncTaskRequest
+                 * @return CreateLocalImageSyncTaskOutcome
+                 */
+                CreateLocalImageSyncTaskOutcome CreateLocalImageSyncTask(const Model::CreateLocalImageSyncTaskRequest &request);
+                void CreateLocalImageSyncTaskAsync(const Model::CreateLocalImageSyncTaskRequest& request, const CreateLocalImageSyncTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLocalImageSyncTaskOutcomeCallable CreateLocalImageSyncTaskCallable(const Model::CreateLocalImageSyncTaskRequest& request);
+
+                /**
+                 *This API is used to create a scan task configuration for local images.
+                 * @param req CreateLocalImageTimedScanTaskConfigRequest
+                 * @return CreateLocalImageTimedScanTaskConfigOutcome
+                 */
+                CreateLocalImageTimedScanTaskConfigOutcome CreateLocalImageTimedScanTaskConfig(const Model::CreateLocalImageTimedScanTaskConfigRequest &request);
+                void CreateLocalImageTimedScanTaskConfigAsync(const Model::CreateLocalImageTimedScanTaskConfigRequest& request, const CreateLocalImageTimedScanTaskConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLocalImageTimedScanTaskConfigOutcomeCallable CreateLocalImageTimedScanTaskConfigCallable(const Model::CreateLocalImageTimedScanTaskConfigRequest& request);
+
+                /**
+                 *This API is used to create a task to export the list of trojans and viruses in local images.
+                 * @param req CreateLocalImageVirusListExportJobRequest
+                 * @return CreateLocalImageVirusListExportJobOutcome
+                 */
+                CreateLocalImageVirusListExportJobOutcome CreateLocalImageVirusListExportJob(const Model::CreateLocalImageVirusListExportJobRequest &request);
+                void CreateLocalImageVirusListExportJobAsync(const Model::CreateLocalImageVirusListExportJobRequest& request, const CreateLocalImageVirusListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLocalImageVirusListExportJobOutcomeCallable CreateLocalImageVirusListExportJobCallable(const Model::CreateLocalImageVirusListExportJobRequest& request);
+
+                /**
+                 *This API is used to create a trojan allowlist for local images.
+                 * @param req CreateLocalImageVirusWhitelistRequest
+                 * @return CreateLocalImageVirusWhitelistOutcome
+                 */
+                CreateLocalImageVirusWhitelistOutcome CreateLocalImageVirusWhitelist(const Model::CreateLocalImageVirusWhitelistRequest &request);
+                void CreateLocalImageVirusWhitelistAsync(const Model::CreateLocalImageVirusWhitelistRequest& request, const CreateLocalImageVirusWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLocalImageVirusWhitelistOutcomeCallable CreateLocalImageVirusWhitelistCallable(const Model::CreateLocalImageVirusWhitelistRequest& request);
+
+                /**
+                 *This API is used to create a local image vulnerability list export task.
+                 * @param req CreateLocalImageVulListExportJobRequest
+                 * @return CreateLocalImageVulListExportJobOutcome
+                 */
+                CreateLocalImageVulListExportJobOutcome CreateLocalImageVulListExportJob(const Model::CreateLocalImageVulListExportJobRequest &request);
+                void CreateLocalImageVulListExportJobAsync(const Model::CreateLocalImageVulListExportJobRequest& request, const CreateLocalImageVulListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLocalImageVulListExportJobOutcomeCallable CreateLocalImageVulListExportJobCallable(const Model::CreateLocalImageVulListExportJobRequest& request);
+
+                /**
+                 *This API is used to create a local image vulnerability overview list export task.
+                 * @param req CreateLocalImageVulSummaryListExportJobRequest
+                 * @return CreateLocalImageVulSummaryListExportJobOutcome
+                 */
+                CreateLocalImageVulSummaryListExportJobOutcome CreateLocalImageVulSummaryListExportJob(const Model::CreateLocalImageVulSummaryListExportJobRequest &request);
+                void CreateLocalImageVulSummaryListExportJobAsync(const Model::CreateLocalImageVulSummaryListExportJobRequest& request, const CreateLocalImageVulSummaryListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLocalImageVulSummaryListExportJobOutcomeCallable CreateLocalImageVulSummaryListExportJobCallable(const Model::CreateLocalImageVulSummaryListExportJobRequest& request);
+
+                /**
+                 *This API is used to create a vulnerability allowlist for local images.
+                 * @param req CreateLocalImageVulWhitelistRequest
+                 * @return CreateLocalImageVulWhitelistOutcome
+                 */
+                CreateLocalImageVulWhitelistOutcome CreateLocalImageVulWhitelist(const Model::CreateLocalImageVulWhitelistRequest &request);
+                void CreateLocalImageVulWhitelistAsync(const Model::CreateLocalImageVulWhitelistRequest& request, const CreateLocalImageVulWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                CreateLocalImageVulWhitelistOutcomeCallable CreateLocalImageVulWhitelistCallable(const Model::CreateLocalImageVulWhitelistRequest& request);
 
                 /**
                  *This API is used to create a Pod associated container list export task. Export fields include container ID, container name, running state, node ID, node type, image ID, image name, and isolation status. Filtering is supported. Export is implemented through an async task. After JobId is returned, front-end polling is used to query the export task status.
@@ -5576,6 +6087,24 @@ This API is used to delete a scheduled task based on the specified AI scheduled 
                 DeleteIaCFileOutcomeCallable DeleteIaCFileCallable(const Model::DeleteIaCFileRequest& request);
 
                 /**
+                 *This API is used to delete risk allowlist entries for container image build instructions.
+                 * @param req DeleteImageBuildRiskWhitelistRequest
+                 * @return DeleteImageBuildRiskWhitelistOutcome
+                 */
+                DeleteImageBuildRiskWhitelistOutcome DeleteImageBuildRiskWhitelist(const Model::DeleteImageBuildRiskWhitelistRequest &request);
+                void DeleteImageBuildRiskWhitelistAsync(const Model::DeleteImageBuildRiskWhitelistRequest& request, const DeleteImageBuildRiskWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteImageBuildRiskWhitelistOutcomeCallable DeleteImageBuildRiskWhitelistCallable(const Model::DeleteImageBuildRiskWhitelistRequest& request);
+
+                /**
+                 *This API is used to delete the CICD access token for image scanning.
+                 * @param req DeleteImageCICDAccessTokenRequest
+                 * @return DeleteImageCICDAccessTokenOutcome
+                 */
+                DeleteImageCICDAccessTokenOutcome DeleteImageCICDAccessToken(const Model::DeleteImageCICDAccessTokenRequest &request);
+                void DeleteImageCICDAccessTokenAsync(const Model::DeleteImageCICDAccessTokenRequest& request, const DeleteImageCICDAccessTokenAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteImageCICDAccessTokenOutcomeCallable DeleteImageCICDAccessTokenCallable(const Model::DeleteImageCICDAccessTokenRequest& request);
+
+                /**
                  *Delete image repository information.
                  * @param req DeleteImageRegistryRequest
                  * @return DeleteImageRegistryOutcome
@@ -5603,6 +6132,15 @@ This API is used to delete a scheduled task based on the specified AI scheduled 
                 DeleteImageRegistryTimedScanTaskConfigOutcomeCallable DeleteImageRegistryTimedScanTaskConfigCallable(const Model::DeleteImageRegistryTimedScanTaskConfigRequest& request);
 
                 /**
+                 *This API is used to delete the sensitive file allowlist for container images.
+                 * @param req DeleteImageSensitiveFileWhitelistRequest
+                 * @return DeleteImageSensitiveFileWhitelistOutcome
+                 */
+                DeleteImageSensitiveFileWhitelistOutcome DeleteImageSensitiveFileWhitelist(const Model::DeleteImageSensitiveFileWhitelistRequest &request);
+                void DeleteImageSensitiveFileWhitelistAsync(const Model::DeleteImageSensitiveFileWhitelistRequest& request, const DeleteImageSensitiveFileWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteImageSensitiveFileWhitelistOutcomeCallable DeleteImageSensitiveFileWhitelistCallable(const Model::DeleteImageSensitiveFileWhitelistRequest& request);
+
+                /**
                  *This API is used to delete an allowlist for sensitive information from a container image.
                  * @param req DeleteImageSensitiveWhitelistRequest
                  * @return DeleteImageSensitiveWhitelistOutcome
@@ -5628,6 +6166,60 @@ This API is used to delete a scheduled task based on the specified AI scheduled 
                 DeleteImageVulWhitelistOutcome DeleteImageVulWhitelist(const Model::DeleteImageVulWhitelistRequest &request);
                 void DeleteImageVulWhitelistAsync(const Model::DeleteImageVulWhitelistRequest& request, const DeleteImageVulWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DeleteImageVulWhitelistOutcomeCallable DeleteImageVulWhitelistCallable(const Model::DeleteImageVulWhitelistRequest& request);
+
+                /**
+                 *This API is used to delete the local image build instruction risk allowlist.
+                 * @param req DeleteLocalImageBuildRiskWhitelistRequest
+                 * @return DeleteLocalImageBuildRiskWhitelistOutcome
+                 */
+                DeleteLocalImageBuildRiskWhitelistOutcome DeleteLocalImageBuildRiskWhitelist(const Model::DeleteLocalImageBuildRiskWhitelistRequest &request);
+                void DeleteLocalImageBuildRiskWhitelistAsync(const Model::DeleteLocalImageBuildRiskWhitelistRequest& request, const DeleteLocalImageBuildRiskWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteLocalImageBuildRiskWhitelistOutcomeCallable DeleteLocalImageBuildRiskWhitelistCallable(const Model::DeleteLocalImageBuildRiskWhitelistRequest& request);
+
+                /**
+                 *This API is used to delete a local image scan task.
+                 * @param req DeleteLocalImageScanTaskRequest
+                 * @return DeleteLocalImageScanTaskOutcome
+                 */
+                DeleteLocalImageScanTaskOutcome DeleteLocalImageScanTask(const Model::DeleteLocalImageScanTaskRequest &request);
+                void DeleteLocalImageScanTaskAsync(const Model::DeleteLocalImageScanTaskRequest& request, const DeleteLocalImageScanTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteLocalImageScanTaskOutcomeCallable DeleteLocalImageScanTaskCallable(const Model::DeleteLocalImageScanTaskRequest& request);
+
+                /**
+                 *This API is used to delete sensitive files from the local image allowlist.
+                 * @param req DeleteLocalImageSensitiveFileWhitelistRequest
+                 * @return DeleteLocalImageSensitiveFileWhitelistOutcome
+                 */
+                DeleteLocalImageSensitiveFileWhitelistOutcome DeleteLocalImageSensitiveFileWhitelist(const Model::DeleteLocalImageSensitiveFileWhitelistRequest &request);
+                void DeleteLocalImageSensitiveFileWhitelistAsync(const Model::DeleteLocalImageSensitiveFileWhitelistRequest& request, const DeleteLocalImageSensitiveFileWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteLocalImageSensitiveFileWhitelistOutcomeCallable DeleteLocalImageSensitiveFileWhitelistCallable(const Model::DeleteLocalImageSensitiveFileWhitelistRequest& request);
+
+                /**
+                 *This API is used to delete a scheduled scan task configuration for local images.
+                 * @param req DeleteLocalImageTimedScanTaskConfigRequest
+                 * @return DeleteLocalImageTimedScanTaskConfigOutcome
+                 */
+                DeleteLocalImageTimedScanTaskConfigOutcome DeleteLocalImageTimedScanTaskConfig(const Model::DeleteLocalImageTimedScanTaskConfigRequest &request);
+                void DeleteLocalImageTimedScanTaskConfigAsync(const Model::DeleteLocalImageTimedScanTaskConfigRequest& request, const DeleteLocalImageTimedScanTaskConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteLocalImageTimedScanTaskConfigOutcomeCallable DeleteLocalImageTimedScanTaskConfigCallable(const Model::DeleteLocalImageTimedScanTaskConfigRequest& request);
+
+                /**
+                 *This API is used to delete a trojan allowlist entry for local images.
+                 * @param req DeleteLocalImageVirusWhitelistRequest
+                 * @return DeleteLocalImageVirusWhitelistOutcome
+                 */
+                DeleteLocalImageVirusWhitelistOutcome DeleteLocalImageVirusWhitelist(const Model::DeleteLocalImageVirusWhitelistRequest &request);
+                void DeleteLocalImageVirusWhitelistAsync(const Model::DeleteLocalImageVirusWhitelistRequest& request, const DeleteLocalImageVirusWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteLocalImageVirusWhitelistOutcomeCallable DeleteLocalImageVirusWhitelistCallable(const Model::DeleteLocalImageVirusWhitelistRequest& request);
+
+                /**
+                 *This API is used to delete vulnerabilities from the allowlist for local images.
+                 * @param req DeleteLocalImageVulWhitelistRequest
+                 * @return DeleteLocalImageVulWhitelistOutcome
+                 */
+                DeleteLocalImageVulWhitelistOutcome DeleteLocalImageVulWhitelist(const Model::DeleteLocalImageVulWhitelistRequest &request);
+                void DeleteLocalImageVulWhitelistAsync(const Model::DeleteLocalImageVulWhitelistRequest& request, const DeleteLocalImageVulWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DeleteLocalImageVulWhitelistOutcomeCallable DeleteLocalImageVulWhitelistCallable(const Model::DeleteLocalImageVulWhitelistRequest& request);
 
                 /**
                  *This API is used to delete CSC abnormal login custom allowlist entries in batches (soft delete, status=2), with support for cross-page select all. Either Ids or SelectAll is required. If both are empty, InvalidParameter is returned. If the total amount of cross-page select all exceeds 100,000 entries, the entire request is denied.
@@ -6990,6 +7582,24 @@ This API is used to query the historical execution records of AI scheduled tasks
                 DescribeClusterContainerWebServiceListOutcome DescribeClusterContainerWebServiceList(const Model::DescribeClusterContainerWebServiceListRequest &request);
                 void DescribeClusterContainerWebServiceListAsync(const Model::DescribeClusterContainerWebServiceListRequest& request, const DescribeClusterContainerWebServiceListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeClusterContainerWebServiceListOutcomeCallable DescribeClusterContainerWebServiceListCallable(const Model::DescribeClusterContainerWebServiceListRequest& request);
+
+                /**
+                 *This API is used to query cluster protection quota information, which displays the available host flagship edition licenses and container protection cores for each account before enabling container protection.
+
+Returns results grouped by quota source: accounts that share the same host flagship edition license pool and the same container protection core pool are grouped together. For each group, the order account, purchased quantity, usage, remaining quantity, and shared account list of the two types of quotas are returned.
+
+Additional notes:
+1. If an account has a valid order, its own order quota is used. Otherwise, the order quota shared with the account is used. Host flagship edition licenses and container protection cores are shared separately, and the two types of quotas for the same account may come from different order accounts;
+2. The usage is the total usage of the order account and all shared accounts, which is consistent with the quota verification scope when cluster protection is enabled;
+3. Accounts without valid orders for either type of quota are grouped separately, and `HasOrder` returns `false`;
+4. If `AppIDList` contains an account that the current account does not have permission to access, an `InvalidParameter` error is returned;
+5. For the two types of quotas, whether elastic scaling of orders is enabled (`ElasticEnabled`) is returned separately, regardless of the billing mode. For hosts, the value is taken from the general auto-scaling switch; for containers, it is taken from the container elastic scaling switch. A value of `true` only indicates that the switch is enabled for the order. Whether the excess quota can continue to be used and whether it is billed on a pay-as-you-go basis also depend on the order status, expiration time, and activation of postpaid resources, which are determined by the quota verification and billing process when protection is enabled.
+                 * @param req DescribeClusterDefendQuotaInfoRequest
+                 * @return DescribeClusterDefendQuotaInfoOutcome
+                 */
+                DescribeClusterDefendQuotaInfoOutcome DescribeClusterDefendQuotaInfo(const Model::DescribeClusterDefendQuotaInfoRequest &request);
+                void DescribeClusterDefendQuotaInfoAsync(const Model::DescribeClusterDefendQuotaInfoRequest& request, const DescribeClusterDefendQuotaInfoAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeClusterDefendQuotaInfoOutcomeCallable DescribeClusterDefendQuotaInfoCallable(const Model::DescribeClusterDefendQuotaInfoRequest& request);
 
                 /**
                  *Querying Cluster Details
@@ -8415,6 +9025,24 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeImageAssociatedHostListOutcomeCallable DescribeImageAssociatedHostListCallable(const Model::DescribeImageAssociatedHostListRequest& request);
 
                 /**
+                 *This API is used to query the risk details of image build instructions.
+                 * @param req DescribeImageBuildRiskDetailRequest
+                 * @return DescribeImageBuildRiskDetailOutcome
+                 */
+                DescribeImageBuildRiskDetailOutcome DescribeImageBuildRiskDetail(const Model::DescribeImageBuildRiskDetailRequest &request);
+                void DescribeImageBuildRiskDetailAsync(const Model::DescribeImageBuildRiskDetailRequest& request, const DescribeImageBuildRiskDetailAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeImageBuildRiskDetailOutcomeCallable DescribeImageBuildRiskDetailCallable(const Model::DescribeImageBuildRiskDetailRequest& request);
+
+                /**
+                 *This API is used to query the list of CICD access tokens for image scanning.
+                 * @param req DescribeImageCICDAccessTokenListRequest
+                 * @return DescribeImageCICDAccessTokenListOutcome
+                 */
+                DescribeImageCICDAccessTokenListOutcome DescribeImageCICDAccessTokenList(const Model::DescribeImageCICDAccessTokenListRequest &request);
+                void DescribeImageCICDAccessTokenListAsync(const Model::DescribeImageCICDAccessTokenListRequest& request, const DescribeImageCICDAccessTokenListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeImageCICDAccessTokenListOutcomeCallable DescribeImageCICDAccessTokenListCallable(const Model::DescribeImageCICDAccessTokenListRequest& request);
+
+                /**
                  *Queries the image component list.
                  * @param req DescribeImageComponentListRequest
                  * @return DescribeImageComponentListOutcome
@@ -8521,6 +9149,15 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeImageRegistryTimedScanTaskPreviewOutcome DescribeImageRegistryTimedScanTaskPreview(const Model::DescribeImageRegistryTimedScanTaskPreviewRequest &request);
                 void DescribeImageRegistryTimedScanTaskPreviewAsync(const Model::DescribeImageRegistryTimedScanTaskPreviewRequest& request, const DescribeImageRegistryTimedScanTaskPreviewAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeImageRegistryTimedScanTaskPreviewOutcomeCallable DescribeImageRegistryTimedScanTaskPreviewCallable(const Model::DescribeImageRegistryTimedScanTaskPreviewRequest& request);
+
+                /**
+                 *This API is used to query the sensitive file allowlist for container images.
+                 * @param req DescribeImageSensitiveFileWhitelistRequest
+                 * @return DescribeImageSensitiveFileWhitelistOutcome
+                 */
+                DescribeImageSensitiveFileWhitelistOutcome DescribeImageSensitiveFileWhitelist(const Model::DescribeImageSensitiveFileWhitelistRequest &request);
+                void DescribeImageSensitiveFileWhitelistAsync(const Model::DescribeImageSensitiveFileWhitelistRequest& request, const DescribeImageSensitiveFileWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeImageSensitiveFileWhitelistOutcomeCallable DescribeImageSensitiveFileWhitelistCallable(const Model::DescribeImageSensitiveFileWhitelistRequest& request);
 
                 /**
                  *Query the sensitive information list of an image
@@ -8685,6 +9322,42 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeListenerListOutcomeCallable DescribeListenerListCallable(const Model::DescribeListenerListRequest& request);
 
                 /**
+                 *This API is used to query the component list in local image assets.
+                 * @param req DescribeLocalImageAssetComponentListRequest
+                 * @return DescribeLocalImageAssetComponentListOutcome
+                 */
+                DescribeLocalImageAssetComponentListOutcome DescribeLocalImageAssetComponentList(const Model::DescribeLocalImageAssetComponentListRequest &request);
+                void DescribeLocalImageAssetComponentListAsync(const Model::DescribeLocalImageAssetComponentListRequest& request, const DescribeLocalImageAssetComponentListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLocalImageAssetComponentListOutcomeCallable DescribeLocalImageAssetComponentListCallable(const Model::DescribeLocalImageAssetComponentListRequest& request);
+
+                /**
+                 *This API is used to query the number of assets associated with a local image.
+                 * @param req DescribeLocalImageAssociatedAssetCountRequest
+                 * @return DescribeLocalImageAssociatedAssetCountOutcome
+                 */
+                DescribeLocalImageAssociatedAssetCountOutcome DescribeLocalImageAssociatedAssetCount(const Model::DescribeLocalImageAssociatedAssetCountRequest &request);
+                void DescribeLocalImageAssociatedAssetCountAsync(const Model::DescribeLocalImageAssociatedAssetCountRequest& request, const DescribeLocalImageAssociatedAssetCountAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLocalImageAssociatedAssetCountOutcomeCallable DescribeLocalImageAssociatedAssetCountCallable(const Model::DescribeLocalImageAssociatedAssetCountRequest& request);
+
+                /**
+                 *This API is used to query the container assets associated with local images.
+                 * @param req DescribeLocalImageAssociatedContainerListRequest
+                 * @return DescribeLocalImageAssociatedContainerListOutcome
+                 */
+                DescribeLocalImageAssociatedContainerListOutcome DescribeLocalImageAssociatedContainerList(const Model::DescribeLocalImageAssociatedContainerListRequest &request);
+                void DescribeLocalImageAssociatedContainerListAsync(const Model::DescribeLocalImageAssociatedContainerListRequest& request, const DescribeLocalImageAssociatedContainerListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLocalImageAssociatedContainerListOutcomeCallable DescribeLocalImageAssociatedContainerListCallable(const Model::DescribeLocalImageAssociatedContainerListRequest& request);
+
+                /**
+                 *This API is used to query the sensitive file allowlist for local images.
+                 * @param req DescribeLocalImageSensitiveFileWhitelistRequest
+                 * @return DescribeLocalImageSensitiveFileWhitelistOutcome
+                 */
+                DescribeLocalImageSensitiveFileWhitelistOutcome DescribeLocalImageSensitiveFileWhitelist(const Model::DescribeLocalImageSensitiveFileWhitelistRequest &request);
+                void DescribeLocalImageSensitiveFileWhitelistAsync(const Model::DescribeLocalImageSensitiveFileWhitelistRequest& request, const DescribeLocalImageSensitiveFileWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLocalImageSensitiveFileWhitelistOutcomeCallable DescribeLocalImageSensitiveFileWhitelistCallable(const Model::DescribeLocalImageSensitiveFileWhitelistRequest& request);
+
+                /**
                  *This API is used to query the automatic synchronization policy for the log storage configuration of the current group. After this feature is enabled, the log ingestion and storage configurations of the source account are automatically synchronized to existing and newly managed group member accounts.
                  * @param req DescribeLogAnalysisAccessAutoSyncConfigRequest
                  * @return DescribeLogAnalysisAccessAutoSyncConfigOutcome
@@ -8791,6 +9464,15 @@ The data is pre-aggregated in the backend, so there is no aggregation overhead o
                 DescribeLogAnalysisPayInfoOutcome DescribeLogAnalysisPayInfo(const Model::DescribeLogAnalysisPayInfoRequest &request);
                 void DescribeLogAnalysisPayInfoAsync(const Model::DescribeLogAnalysisPayInfoRequest& request, const DescribeLogAnalysisPayInfoAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeLogAnalysisPayInfoOutcomeCallable DescribeLogAnalysisPayInfoCallable(const Model::DescribeLogAnalysisPayInfoRequest& request);
+
+                /**
+                 *This API is used to search and analyze logs. v3
+                 * @param req DescribeLogAnalysisSearchRequest
+                 * @return DescribeLogAnalysisSearchOutcome
+                 */
+                DescribeLogAnalysisSearchOutcome DescribeLogAnalysisSearch(const Model::DescribeLogAnalysisSearchRequest &request);
+                void DescribeLogAnalysisSearchAsync(const Model::DescribeLogAnalysisSearchRequest& request, const DescribeLogAnalysisSearchAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeLogAnalysisSearchOutcomeCallable DescribeLogAnalysisSearchCallable(const Model::DescribeLogAnalysisSearchRequest& request);
 
                 /**
                  *This API is used to get the SPLUNK delivery configuration (only target address configurations) of the current account and the log type switches for delivery.
@@ -9645,6 +10327,24 @@ Additional notes:
                 DescribeSecurityScoreRuleOutcome DescribeSecurityScoreRule(const Model::DescribeSecurityScoreRuleRequest &request);
                 void DescribeSecurityScoreRuleAsync(const Model::DescribeSecurityScoreRuleRequest& request, const DescribeSecurityScoreRuleAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeSecurityScoreRuleOutcomeCallable DescribeSecurityScoreRuleCallable(const Model::DescribeSecurityScoreRuleRequest& request);
+
+                /**
+                 *This API is used to query the shared quota information of each billing module under the current account, which is used to display the "Edit Shared Quota" dialog.
+
+This API is used to return the list of accounts with which each module is currently shared, the set of accounts that can be shared with the selected account, the account information of the selected account, and the reason why the account cannot be shared in a single-account scenario. To query quota values (total and used), call DescribeCSCPayInfo.
+
+Additional notes:
+1. Only administrators or delegated administrators can call this API. If a regular member calls this API, a parameter error is returned;
+2. The target account set is the group member accounts converted from the common parameter MemberId (if MemberId is not passed, it degrades to the current logged-in account), which is used to calculate the set of accounts that can be shared with each module and must be within the organization member scope;
+3. The accounts that can be shared with have excluded the operator, accounts that have already purchased the module quota, and accounts that have already been shared the module quota by other accounts;
+4. For modules for which the operator has no valid orders, HasOrder returns false, the module cannot be shared (grayed out on the frontend), and the set of accounts that can be shared with is not calculated;
+5. When the target account is a single member, NonShareableReason returns the reason why the account cannot be shared with the corresponding module (NO_ORDER/SELF/SELF_BOUGHT/SHARED_BY_OTHER), and an empty string when sharing is allowed. When the target account consists of multiple members, per-account reasons are not returned, and this field is an empty string.
+                 * @param req DescribeShareQuotaInfoRequest
+                 * @return DescribeShareQuotaInfoOutcome
+                 */
+                DescribeShareQuotaInfoOutcome DescribeShareQuotaInfo(const Model::DescribeShareQuotaInfoRequest &request);
+                void DescribeShareQuotaInfoAsync(const Model::DescribeShareQuotaInfoRequest& request, const DescribeShareQuotaInfoAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeShareQuotaInfoOutcomeCallable DescribeShareQuotaInfoCallable(const Model::DescribeShareQuotaInfoRequest& request);
 
                 /**
                  *This API is used to query Skill security detection alarm details, including local alarm information and engine real-time detection data.
@@ -10910,6 +11610,15 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
                 ModifyIaCTokenPeriodOutcomeCallable ModifyIaCTokenPeriodCallable(const Model::ModifyIaCTokenPeriodRequest& request);
 
                 /**
+                 *This API is used to modify the CICD access Token for image scanning.
+                 * @param req ModifyImageCICDAccessTokenRequest
+                 * @return ModifyImageCICDAccessTokenOutcome
+                 */
+                ModifyImageCICDAccessTokenOutcome ModifyImageCICDAccessToken(const Model::ModifyImageCICDAccessTokenRequest &request);
+                void ModifyImageCICDAccessTokenAsync(const Model::ModifyImageCICDAccessTokenRequest& request, const ModifyImageCICDAccessTokenAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyImageCICDAccessTokenOutcomeCallable ModifyImageCICDAccessTokenCallable(const Model::ModifyImageCICDAccessTokenRequest& request);
+
+                /**
                  *Modify image repository information.
                  * @param req ModifyImageRegistryRequest
                  * @return ModifyImageRegistryOutcome
@@ -10953,6 +11662,15 @@ Partial update is supported. Only the passed-in optional fields are updated. Whe
                 ModifyImageVulWhitelistOutcome ModifyImageVulWhitelist(const Model::ModifyImageVulWhitelistRequest &request);
                 void ModifyImageVulWhitelistAsync(const Model::ModifyImageVulWhitelistRequest& request, const ModifyImageVulWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyImageVulWhitelistOutcomeCallable ModifyImageVulWhitelistCallable(const Model::ModifyImageVulWhitelistRequest& request);
+
+                /**
+                 *This API is used to modify the sensitive file allowlist for local images.
+                 * @param req ModifyLocalImageSensitiveFileWhitelistRequest
+                 * @return ModifyLocalImageSensitiveFileWhitelistOutcome
+                 */
+                ModifyLocalImageSensitiveFileWhitelistOutcome ModifyLocalImageSensitiveFileWhitelist(const Model::ModifyLocalImageSensitiveFileWhitelistRequest &request);
+                void ModifyLocalImageSensitiveFileWhitelistAsync(const Model::ModifyLocalImageSensitiveFileWhitelistRequest& request, const ModifyLocalImageSensitiveFileWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyLocalImageSensitiveFileWhitelistOutcomeCallable ModifyLocalImageSensitiveFileWhitelistCallable(const Model::ModifyLocalImageSensitiveFileWhitelistRequest& request);
 
                 /**
                  *This API is used to enable, modify, or disable the automatic synchronization policy for the current group's log storage configuration. After it is enabled, in addition to synchronizing the current eligible member accounts, the configuration of the source account will also be automatically synchronized by scheduled background tasks for accounts newly added to the group. To disable it, you only need to pass in Enabled=false.

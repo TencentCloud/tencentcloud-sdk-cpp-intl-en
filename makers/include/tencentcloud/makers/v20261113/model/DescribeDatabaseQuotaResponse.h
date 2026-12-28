@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Echoes the input plan. Default value: plan-free.</p>
-                     * @return Plan <p>Echoes the input plan. Default value: plan-free.</p>
+                     * 获取<p>Echoes the input plan. Defaults to plan-free.</p>
+                     * @return Plan <p>Echoes the input plan. Defaults to plan-free.</p>
                      * 
                      */
                     std::string GetPlan() const;
@@ -72,8 +72,8 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of undeleted databases under this AppId.</p>
-                     * @return Used <p>Number of undeleted databases under this AppId.</p>
+                     * 获取<p>Number of undeleted databases under this AppId</p>
+                     * @return Used <p>Number of undeleted databases under this AppId</p>
                      * 
                      */
                     int64_t GetUsed() const;
@@ -86,8 +86,8 @@ namespace TencentCloud
                     bool UsedHasBeenSet() const;
 
                     /**
-                     * 获取<p>Maximum storage per database for the plan (MB).</p><p>Default value: 100.</p><p>Free: 100, Pro: 8192, Business: 153600.</p>
-                     * @return StorageQuotaMb <p>Maximum storage per database for the plan (MB).</p><p>Default value: 100.</p><p>Free: 100, Pro: 8192, Business: 153600.</p>
+                     * 获取<p>Maximum storage per database for the plan (MB)</p><p>Default value: 100</p><p>Free: 100, Pro: 8192, Business: 153600.</p>
+                     * @return StorageQuotaMb <p>Maximum storage per database for the plan (MB)</p><p>Default value: 100</p><p>Free: 100, Pro: 8192, Business: 153600.</p>
                      * 
                      */
                     uint64_t GetStorageQuotaMb() const;
@@ -102,7 +102,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Echoes the input plan. Default value: plan-free.</p>
+                     * <p>Echoes the input plan. Defaults to plan-free.</p>
                      */
                     std::string m_plan;
                     bool m_planHasBeenSet;
@@ -114,13 +114,13 @@ namespace TencentCloud
                     bool m_limitHasBeenSet;
 
                     /**
-                     * <p>Number of undeleted databases under this AppId.</p>
+                     * <p>Number of undeleted databases under this AppId</p>
                      */
                     int64_t m_used;
                     bool m_usedHasBeenSet;
 
                     /**
-                     * <p>Maximum storage per database for the plan (MB).</p><p>Default value: 100.</p><p>Free: 100, Pro: 8192, Business: 153600.</p>
+                     * <p>Maximum storage per database for the plan (MB)</p><p>Default value: 100</p><p>Free: 100, Pro: 8192, Business: 153600.</p>
                      */
                     uint64_t m_storageQuotaMb;
                     bool m_storageQuotaMbHasBeenSet;

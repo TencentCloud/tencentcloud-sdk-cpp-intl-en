@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Asset of the host associated with the mirror
+                * Container assets associated with the image.
                 */
                 class ImageAssociatedContainer : public AbstractModel
                 {
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool PodIpHasBeenSet() const;
 
                     /**
-                     * 获取<p>Account name to which the pod belongs</p>
-                     * @return OwnerAccountName <p>Account name to which the pod belongs</p>
+                     * 获取<p>Account name to which the pod belongs.</p>
+                     * @return OwnerAccountName <p>Account name to which the pod belongs.</p>
                      * 
                      */
                     std::string GetOwnerAccountName() const;
 
                     /**
-                     * 设置<p>Account name to which the pod belongs</p>
-                     * @param _ownerAccountName <p>Account name to which the pod belongs</p>
+                     * 设置<p>Account name to which the pod belongs.</p>
+                     * @param _ownerAccountName <p>Account name to which the pod belongs.</p>
                      * 
                      */
                     void SetOwnerAccountName(const std::string& _ownerAccountName);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool OwnerAccountNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>appid of the account associated with the pod</p>
-                     * @return OwnerAppId <p>appid of the account associated with the pod</p>
+                     * 获取<p>appid of the account to which the pod belongs.</p>
+                     * @return OwnerAppId <p>appid of the account to which the pod belongs.</p>
                      * 
                      */
                     uint64_t GetOwnerAppId() const;
 
                     /**
-                     * 设置<p>appid of the account associated with the pod</p>
-                     * @param _ownerAppId <p>appid of the account associated with the pod</p>
+                     * 设置<p>appid of the account to which the pod belongs.</p>
+                     * @param _ownerAppId <p>appid of the account to which the pod belongs.</p>
                      * 
                      */
                     void SetOwnerAppId(const uint64_t& _ownerAppId);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool OwnerAppIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>uin of the account to which the pod belongs</p>
-                     * @return OwnerUin <p>uin of the account to which the pod belongs</p>
+                     * 获取<p>uin of the account to which the pod belongs.</p>
+                     * @return OwnerUin <p>uin of the account to which the pod belongs.</p>
                      * 
                      */
                     std::string GetOwnerUin() const;
 
                     /**
-                     * 设置<p>uin of the account to which the pod belongs</p>
-                     * @param _ownerUin <p>uin of the account to which the pod belongs</p>
+                     * 设置<p>uin of the account to which the pod belongs.</p>
+                     * @param _ownerUin <p>uin of the account to which the pod belongs.</p>
                      * 
                      */
                     void SetOwnerUin(const std::string& _ownerUin);
@@ -236,15 +236,15 @@ namespace TencentCloud
                     bool ClusterNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Cluster status.</p><p>Enumeration values: </p><ul><li>Running: Running, </li><li>Exception: Exception, </li><li>Unknown: Unknown, </li><li>Creating: Creating.</li></ul>
-                     * @return ClusterStatus <p>Cluster status.</p><p>Enumeration values: </p><ul><li>Running: Running, </li><li>Exception: Exception, </li><li>Unknown: Unknown, </li><li>Creating: Creating.</li></ul>
+                     * 获取<p>Cluster status.</p><p>Valid values:</p><ul><li>Running: Running</li><li>Exception: Exceptional</li><li>Unknown: Unknown</li><li>Creating: Creating</li></ul>
+                     * @return ClusterStatus <p>Cluster status.</p><p>Valid values:</p><ul><li>Running: Running</li><li>Exception: Exceptional</li><li>Unknown: Unknown</li><li>Creating: Creating</li></ul>
                      * 
                      */
                     std::string GetClusterStatus() const;
 
                     /**
-                     * 设置<p>Cluster status.</p><p>Enumeration values: </p><ul><li>Running: Running, </li><li>Exception: Exception, </li><li>Unknown: Unknown, </li><li>Creating: Creating.</li></ul>
-                     * @param _clusterStatus <p>Cluster status.</p><p>Enumeration values: </p><ul><li>Running: Running, </li><li>Exception: Exception, </li><li>Unknown: Unknown, </li><li>Creating: Creating.</li></ul>
+                     * 设置<p>Cluster status.</p><p>Valid values:</p><ul><li>Running: Running</li><li>Exception: Exceptional</li><li>Unknown: Unknown</li><li>Creating: Creating</li></ul>
+                     * @param _clusterStatus <p>Cluster status.</p><p>Valid values:</p><ul><li>Running: Running</li><li>Exception: Exceptional</li><li>Unknown: Unknown</li><li>Creating: Creating</li></ul>
                      * 
                      */
                     void SetClusterStatus(const std::string& _clusterStatus);
@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool ClusterStatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>Image cmd</p>
-                     * @return Cmd <p>Image cmd</p>
+                     * 获取<p>Image cmd.</p>
+                     * @return Cmd <p>Image cmd.</p>
                      * 
                      */
                     std::string GetCmd() const;
 
                     /**
-                     * 设置<p>Image cmd</p>
-                     * @param _cmd <p>Image cmd</p>
+                     * 设置<p>Image cmd.</p>
+                     * @param _cmd <p>Image cmd.</p>
                      * 
                      */
                     void SetCmd(const std::string& _cmd);
@@ -278,15 +278,15 @@ namespace TencentCloud
                     bool CmdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Pod unique id</p>
-                     * @return PodId <p>Pod unique id</p>
+                     * 获取<p>Unique Pod id.</p>
+                     * @return PodId <p>Unique Pod id.</p>
                      * 
                      */
                     std::string GetPodId() const;
 
                     /**
-                     * 设置<p>Pod unique id</p>
-                     * @param _podId <p>Pod unique id</p>
+                     * 设置<p>Unique Pod id.</p>
+                     * @param _podId <p>Unique Pod id.</p>
                      * 
                      */
                     void SetPodId(const std::string& _podId);
@@ -319,6 +319,27 @@ namespace TencentCloud
                      */
                     bool ClusterCaMd5HasBeenSet() const;
 
+                    /**
+                     * 获取<p>Container asset status.</p><p>Valid values:</p><ul><li>Running: Running</li><li>Unknown: Unknown</li></ul>
+                     * @return ContainerStatus <p>Container asset status.</p><p>Valid values:</p><ul><li>Running: Running</li><li>Unknown: Unknown</li></ul>
+                     * 
+                     */
+                    std::string GetContainerStatus() const;
+
+                    /**
+                     * 设置<p>Container asset status.</p><p>Valid values:</p><ul><li>Running: Running</li><li>Unknown: Unknown</li></ul>
+                     * @param _containerStatus <p>Container asset status.</p><p>Valid values:</p><ul><li>Running: Running</li><li>Unknown: Unknown</li></ul>
+                     * 
+                     */
+                    void SetContainerStatus(const std::string& _containerStatus);
+
+                    /**
+                     * 判断参数 ContainerStatus 是否已赋值
+                     * @return ContainerStatus 是否已赋值
+                     * 
+                     */
+                    bool ContainerStatusHasBeenSet() const;
+
                 private:
 
                     /**
@@ -346,19 +367,19 @@ namespace TencentCloud
                     bool m_podIpHasBeenSet;
 
                     /**
-                     * <p>Account name to which the pod belongs</p>
+                     * <p>Account name to which the pod belongs.</p>
                      */
                     std::string m_ownerAccountName;
                     bool m_ownerAccountNameHasBeenSet;
 
                     /**
-                     * <p>appid of the account associated with the pod</p>
+                     * <p>appid of the account to which the pod belongs.</p>
                      */
                     uint64_t m_ownerAppId;
                     bool m_ownerAppIdHasBeenSet;
 
                     /**
-                     * <p>uin of the account to which the pod belongs</p>
+                     * <p>uin of the account to which the pod belongs.</p>
                      */
                     std::string m_ownerUin;
                     bool m_ownerUinHasBeenSet;
@@ -376,19 +397,19 @@ namespace TencentCloud
                     bool m_clusterNameHasBeenSet;
 
                     /**
-                     * <p>Cluster status.</p><p>Enumeration values: </p><ul><li>Running: Running, </li><li>Exception: Exception, </li><li>Unknown: Unknown, </li><li>Creating: Creating.</li></ul>
+                     * <p>Cluster status.</p><p>Valid values:</p><ul><li>Running: Running</li><li>Exception: Exceptional</li><li>Unknown: Unknown</li><li>Creating: Creating</li></ul>
                      */
                     std::string m_clusterStatus;
                     bool m_clusterStatusHasBeenSet;
 
                     /**
-                     * <p>Image cmd</p>
+                     * <p>Image cmd.</p>
                      */
                     std::string m_cmd;
                     bool m_cmdHasBeenSet;
 
                     /**
-                     * <p>Pod unique id</p>
+                     * <p>Unique Pod id.</p>
                      */
                     std::string m_podId;
                     bool m_podIdHasBeenSet;
@@ -398,6 +419,12 @@ namespace TencentCloud
                      */
                     std::string m_clusterCaMd5;
                     bool m_clusterCaMd5HasBeenSet;
+
+                    /**
+                     * <p>Container asset status.</p><p>Valid values:</p><ul><li>Running: Running</li><li>Unknown: Unknown</li></ul>
+                     */
+                    std::string m_containerStatus;
+                    bool m_containerStatusHasBeenSet;
 
                 };
             }

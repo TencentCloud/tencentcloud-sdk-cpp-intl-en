@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Environment variable ID. Only used by ModifyEnvironment: Passing the ID of an existing variable modifies the variable by ID (the Key can be changed). CreateEnvironment ignores this field</p>
-                     * @return Id <p>Environment variable ID. Only used by ModifyEnvironment: Passing the ID of an existing variable modifies the variable by ID (the Key can be changed). CreateEnvironment ignores this field</p>
+                     * 获取<p>Environment variable ID. Only used by ModifyEnvironment: Pass in the ID of an existing variable to modify it by ID (Key can be changed); CreateEnvironment ignores this field.</p>
+                     * @return Id <p>Environment variable ID. Only used by ModifyEnvironment: Pass in the ID of an existing variable to modify it by ID (Key can be changed); CreateEnvironment ignores this field.</p>
                      * 
                      */
                     int64_t GetId() const;
 
                     /**
-                     * 设置<p>Environment variable ID. Only used by ModifyEnvironment: Passing the ID of an existing variable modifies the variable by ID (the Key can be changed). CreateEnvironment ignores this field</p>
-                     * @param _id <p>Environment variable ID. Only used by ModifyEnvironment: Passing the ID of an existing variable modifies the variable by ID (the Key can be changed). CreateEnvironment ignores this field</p>
+                     * 设置<p>Environment variable ID. Only used by ModifyEnvironment: Pass in the ID of an existing variable to modify it by ID (Key can be changed); CreateEnvironment ignores this field.</p>
+                     * @param _id <p>Environment variable ID. Only used by ModifyEnvironment: Pass in the ID of an existing variable to modify it by ID (Key can be changed); CreateEnvironment ignores this field.</p>
                      * 
                      */
                     void SetId(const int64_t& _id);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Variable name, up to 255 characters, and must be unique within the same request</p>
-                     * @return Key <p>Variable name, up to 255 characters, and must be unique within the same request</p>
+                     * 获取<p>Variable name, up to 255 characters, must be unique within the same request.</p>
+                     * @return Key <p>Variable name, up to 255 characters, must be unique within the same request.</p>
                      * 
                      */
                     std::string GetKey() const;
 
                     /**
-                     * 设置<p>Variable name, up to 255 characters, and must be unique within the same request</p>
-                     * @param _key <p>Variable name, up to 255 characters, and must be unique within the same request</p>
+                     * 设置<p>Variable name, up to 255 characters, must be unique within the same request.</p>
+                     * @param _key <p>Variable name, up to 255 characters, must be unique within the same request.</p>
                      * 
                      */
                     void SetKey(const std::string& _key);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool KeyHasBeenSet() const;
 
                     /**
-                     * 获取<p>Variable value, up to 1,000 characters</p>
-                     * @return Value <p>Variable value, up to 1,000 characters</p>
+                     * 获取<p>Variable value, up to 1000 characters.</p>
+                     * @return Value <p>Variable value, up to 1000 characters.</p>
                      * 
                      */
                     std::string GetValue() const;
 
                     /**
-                     * 设置<p>Variable value, up to 1,000 characters</p>
-                     * @param _value <p>Variable value, up to 1,000 characters</p>
+                     * 设置<p>Variable value, up to 1000 characters.</p>
+                     * @param _value <p>Variable value, up to 1000 characters.</p>
                      * 
                      */
                     void SetValue(const std::string& _value);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool ValueHasBeenSet() const;
 
                     /**
-                     * 获取<p>Remarks, up to 255 characters</p>
-                     * @return Comment <p>Remarks, up to 255 characters</p>
+                     * 获取<p>Remarks, up to 255 characters.</p>
+                     * @return Comment <p>Remarks, up to 255 characters.</p>
                      * 
                      */
                     std::string GetComment() const;
 
                     /**
-                     * 设置<p>Remarks, up to 255 characters</p>
-                     * @param _comment <p>Remarks, up to 255 characters</p>
+                     * 设置<p>Remarks, up to 255 characters.</p>
+                     * @param _comment <p>Remarks, up to 255 characters.</p>
                      * 
                      */
                     void SetComment(const std::string& _comment);
@@ -133,25 +133,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Environment variable ID. Only used by ModifyEnvironment: Passing the ID of an existing variable modifies the variable by ID (the Key can be changed). CreateEnvironment ignores this field</p>
+                     * <p>Environment variable ID. Only used by ModifyEnvironment: Pass in the ID of an existing variable to modify it by ID (Key can be changed); CreateEnvironment ignores this field.</p>
                      */
                     int64_t m_id;
                     bool m_idHasBeenSet;
 
                     /**
-                     * <p>Variable name, up to 255 characters, and must be unique within the same request</p>
+                     * <p>Variable name, up to 255 characters, must be unique within the same request.</p>
                      */
                     std::string m_key;
                     bool m_keyHasBeenSet;
 
                     /**
-                     * <p>Variable value, up to 1,000 characters</p>
+                     * <p>Variable value, up to 1000 characters.</p>
                      */
                     std::string m_value;
                     bool m_valueHasBeenSet;
 
                     /**
-                     * <p>Remarks, up to 255 characters</p>
+                     * <p>Remarks, up to 255 characters.</p>
                      */
                     std::string m_comment;
                     bool m_commentHasBeenSet;

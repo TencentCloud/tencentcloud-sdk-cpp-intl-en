@@ -590,6 +590,256 @@ CsipClient::BatchModifyImageVulWhitelistOutcomeCallable CsipClient::BatchModifyI
     return prom->get_future();
 }
 
+CsipClient::BatchModifyLocalImageBuildRiskWhitelistOutcome CsipClient::BatchModifyLocalImageBuildRiskWhitelist(const BatchModifyLocalImageBuildRiskWhitelistRequest &request)
+{
+    auto outcome = MakeRequest(request, "BatchModifyLocalImageBuildRiskWhitelist");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        BatchModifyLocalImageBuildRiskWhitelistResponse rsp = BatchModifyLocalImageBuildRiskWhitelistResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return BatchModifyLocalImageBuildRiskWhitelistOutcome(rsp);
+        else
+            return BatchModifyLocalImageBuildRiskWhitelistOutcome(o.GetError());
+    }
+    else
+    {
+        return BatchModifyLocalImageBuildRiskWhitelistOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::BatchModifyLocalImageBuildRiskWhitelistAsync(const BatchModifyLocalImageBuildRiskWhitelistRequest& request, const BatchModifyLocalImageBuildRiskWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const BatchModifyLocalImageBuildRiskWhitelistRequest&;
+    using Resp = BatchModifyLocalImageBuildRiskWhitelistResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "BatchModifyLocalImageBuildRiskWhitelist", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::BatchModifyLocalImageBuildRiskWhitelistOutcomeCallable CsipClient::BatchModifyLocalImageBuildRiskWhitelistCallable(const BatchModifyLocalImageBuildRiskWhitelistRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<BatchModifyLocalImageBuildRiskWhitelistOutcome>>();
+    BatchModifyLocalImageBuildRiskWhitelistAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const BatchModifyLocalImageBuildRiskWhitelistRequest&,
+        BatchModifyLocalImageBuildRiskWhitelistOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::BatchModifyLocalImageSensitiveFileWhitelistOutcome CsipClient::BatchModifyLocalImageSensitiveFileWhitelist(const BatchModifyLocalImageSensitiveFileWhitelistRequest &request)
+{
+    auto outcome = MakeRequest(request, "BatchModifyLocalImageSensitiveFileWhitelist");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        BatchModifyLocalImageSensitiveFileWhitelistResponse rsp = BatchModifyLocalImageSensitiveFileWhitelistResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return BatchModifyLocalImageSensitiveFileWhitelistOutcome(rsp);
+        else
+            return BatchModifyLocalImageSensitiveFileWhitelistOutcome(o.GetError());
+    }
+    else
+    {
+        return BatchModifyLocalImageSensitiveFileWhitelistOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::BatchModifyLocalImageSensitiveFileWhitelistAsync(const BatchModifyLocalImageSensitiveFileWhitelistRequest& request, const BatchModifyLocalImageSensitiveFileWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const BatchModifyLocalImageSensitiveFileWhitelistRequest&;
+    using Resp = BatchModifyLocalImageSensitiveFileWhitelistResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "BatchModifyLocalImageSensitiveFileWhitelist", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::BatchModifyLocalImageSensitiveFileWhitelistOutcomeCallable CsipClient::BatchModifyLocalImageSensitiveFileWhitelistCallable(const BatchModifyLocalImageSensitiveFileWhitelistRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<BatchModifyLocalImageSensitiveFileWhitelistOutcome>>();
+    BatchModifyLocalImageSensitiveFileWhitelistAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const BatchModifyLocalImageSensitiveFileWhitelistRequest&,
+        BatchModifyLocalImageSensitiveFileWhitelistOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::BatchModifyLocalImageTimedScanTaskConfigOutcome CsipClient::BatchModifyLocalImageTimedScanTaskConfig(const BatchModifyLocalImageTimedScanTaskConfigRequest &request)
+{
+    auto outcome = MakeRequest(request, "BatchModifyLocalImageTimedScanTaskConfig");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        BatchModifyLocalImageTimedScanTaskConfigResponse rsp = BatchModifyLocalImageTimedScanTaskConfigResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return BatchModifyLocalImageTimedScanTaskConfigOutcome(rsp);
+        else
+            return BatchModifyLocalImageTimedScanTaskConfigOutcome(o.GetError());
+    }
+    else
+    {
+        return BatchModifyLocalImageTimedScanTaskConfigOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::BatchModifyLocalImageTimedScanTaskConfigAsync(const BatchModifyLocalImageTimedScanTaskConfigRequest& request, const BatchModifyLocalImageTimedScanTaskConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const BatchModifyLocalImageTimedScanTaskConfigRequest&;
+    using Resp = BatchModifyLocalImageTimedScanTaskConfigResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "BatchModifyLocalImageTimedScanTaskConfig", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::BatchModifyLocalImageTimedScanTaskConfigOutcomeCallable CsipClient::BatchModifyLocalImageTimedScanTaskConfigCallable(const BatchModifyLocalImageTimedScanTaskConfigRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<BatchModifyLocalImageTimedScanTaskConfigOutcome>>();
+    BatchModifyLocalImageTimedScanTaskConfigAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const BatchModifyLocalImageTimedScanTaskConfigRequest&,
+        BatchModifyLocalImageTimedScanTaskConfigOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::BatchModifyLocalImageVirusWhitelistOutcome CsipClient::BatchModifyLocalImageVirusWhitelist(const BatchModifyLocalImageVirusWhitelistRequest &request)
+{
+    auto outcome = MakeRequest(request, "BatchModifyLocalImageVirusWhitelist");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        BatchModifyLocalImageVirusWhitelistResponse rsp = BatchModifyLocalImageVirusWhitelistResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return BatchModifyLocalImageVirusWhitelistOutcome(rsp);
+        else
+            return BatchModifyLocalImageVirusWhitelistOutcome(o.GetError());
+    }
+    else
+    {
+        return BatchModifyLocalImageVirusWhitelistOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::BatchModifyLocalImageVirusWhitelistAsync(const BatchModifyLocalImageVirusWhitelistRequest& request, const BatchModifyLocalImageVirusWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const BatchModifyLocalImageVirusWhitelistRequest&;
+    using Resp = BatchModifyLocalImageVirusWhitelistResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "BatchModifyLocalImageVirusWhitelist", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::BatchModifyLocalImageVirusWhitelistOutcomeCallable CsipClient::BatchModifyLocalImageVirusWhitelistCallable(const BatchModifyLocalImageVirusWhitelistRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<BatchModifyLocalImageVirusWhitelistOutcome>>();
+    BatchModifyLocalImageVirusWhitelistAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const BatchModifyLocalImageVirusWhitelistRequest&,
+        BatchModifyLocalImageVirusWhitelistOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::BatchModifyLocalImageVulWhitelistOutcome CsipClient::BatchModifyLocalImageVulWhitelist(const BatchModifyLocalImageVulWhitelistRequest &request)
+{
+    auto outcome = MakeRequest(request, "BatchModifyLocalImageVulWhitelist");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        BatchModifyLocalImageVulWhitelistResponse rsp = BatchModifyLocalImageVulWhitelistResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return BatchModifyLocalImageVulWhitelistOutcome(rsp);
+        else
+            return BatchModifyLocalImageVulWhitelistOutcome(o.GetError());
+    }
+    else
+    {
+        return BatchModifyLocalImageVulWhitelistOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::BatchModifyLocalImageVulWhitelistAsync(const BatchModifyLocalImageVulWhitelistRequest& request, const BatchModifyLocalImageVulWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const BatchModifyLocalImageVulWhitelistRequest&;
+    using Resp = BatchModifyLocalImageVulWhitelistResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "BatchModifyLocalImageVulWhitelist", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::BatchModifyLocalImageVulWhitelistOutcomeCallable CsipClient::BatchModifyLocalImageVulWhitelistCallable(const BatchModifyLocalImageVulWhitelistRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<BatchModifyLocalImageVulWhitelistOutcome>>();
+    BatchModifyLocalImageVulWhitelistAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const BatchModifyLocalImageVulWhitelistRequest&,
+        BatchModifyLocalImageVulWhitelistOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CsipClient::CancelEdrAlertIgnoreOutcome CsipClient::CancelEdrAlertIgnore(const CancelEdrAlertIgnoreRequest &request)
 {
     auto outcome = MakeRequest(request, "CancelEdrAlertIgnore");
@@ -4240,6 +4490,106 @@ CsipClient::CreateImageAssociatedHostListExportJobOutcomeCallable CsipClient::Cr
     return prom->get_future();
 }
 
+CsipClient::CreateImageBuildRiskListExportJobOutcome CsipClient::CreateImageBuildRiskListExportJob(const CreateImageBuildRiskListExportJobRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateImageBuildRiskListExportJob");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateImageBuildRiskListExportJobResponse rsp = CreateImageBuildRiskListExportJobResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateImageBuildRiskListExportJobOutcome(rsp);
+        else
+            return CreateImageBuildRiskListExportJobOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateImageBuildRiskListExportJobOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateImageBuildRiskListExportJobAsync(const CreateImageBuildRiskListExportJobRequest& request, const CreateImageBuildRiskListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateImageBuildRiskListExportJobRequest&;
+    using Resp = CreateImageBuildRiskListExportJobResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateImageBuildRiskListExportJob", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateImageBuildRiskListExportJobOutcomeCallable CsipClient::CreateImageBuildRiskListExportJobCallable(const CreateImageBuildRiskListExportJobRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateImageBuildRiskListExportJobOutcome>>();
+    CreateImageBuildRiskListExportJobAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateImageBuildRiskListExportJobRequest&,
+        CreateImageBuildRiskListExportJobOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateImageBuildRiskWhitelistOutcome CsipClient::CreateImageBuildRiskWhitelist(const CreateImageBuildRiskWhitelistRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateImageBuildRiskWhitelist");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateImageBuildRiskWhitelistResponse rsp = CreateImageBuildRiskWhitelistResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateImageBuildRiskWhitelistOutcome(rsp);
+        else
+            return CreateImageBuildRiskWhitelistOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateImageBuildRiskWhitelistOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateImageBuildRiskWhitelistAsync(const CreateImageBuildRiskWhitelistRequest& request, const CreateImageBuildRiskWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateImageBuildRiskWhitelistRequest&;
+    using Resp = CreateImageBuildRiskWhitelistResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateImageBuildRiskWhitelist", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateImageBuildRiskWhitelistOutcomeCallable CsipClient::CreateImageBuildRiskWhitelistCallable(const CreateImageBuildRiskWhitelistRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateImageBuildRiskWhitelistOutcome>>();
+    CreateImageBuildRiskWhitelistAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateImageBuildRiskWhitelistRequest&,
+        CreateImageBuildRiskWhitelistOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CsipClient::CreateImageComponentListExportJobOutcome CsipClient::CreateImageComponentListExportJob(const CreateImageComponentListExportJobRequest &request)
 {
     auto outcome = MakeRequest(request, "CreateImageComponentListExportJob");
@@ -4532,6 +4882,106 @@ CsipClient::CreateImageRegistryTimedScanTaskConfigOutcomeCallable CsipClient::Cr
         const CsipClient*,
         const CreateImageRegistryTimedScanTaskConfigRequest&,
         CreateImageRegistryTimedScanTaskConfigOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateImageSensitiveFileListExportJobOutcome CsipClient::CreateImageSensitiveFileListExportJob(const CreateImageSensitiveFileListExportJobRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateImageSensitiveFileListExportJob");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateImageSensitiveFileListExportJobResponse rsp = CreateImageSensitiveFileListExportJobResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateImageSensitiveFileListExportJobOutcome(rsp);
+        else
+            return CreateImageSensitiveFileListExportJobOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateImageSensitiveFileListExportJobOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateImageSensitiveFileListExportJobAsync(const CreateImageSensitiveFileListExportJobRequest& request, const CreateImageSensitiveFileListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateImageSensitiveFileListExportJobRequest&;
+    using Resp = CreateImageSensitiveFileListExportJobResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateImageSensitiveFileListExportJob", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateImageSensitiveFileListExportJobOutcomeCallable CsipClient::CreateImageSensitiveFileListExportJobCallable(const CreateImageSensitiveFileListExportJobRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateImageSensitiveFileListExportJobOutcome>>();
+    CreateImageSensitiveFileListExportJobAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateImageSensitiveFileListExportJobRequest&,
+        CreateImageSensitiveFileListExportJobOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateImageSensitiveFileWhitelistOutcome CsipClient::CreateImageSensitiveFileWhitelist(const CreateImageSensitiveFileWhitelistRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateImageSensitiveFileWhitelist");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateImageSensitiveFileWhitelistResponse rsp = CreateImageSensitiveFileWhitelistResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateImageSensitiveFileWhitelistOutcome(rsp);
+        else
+            return CreateImageSensitiveFileWhitelistOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateImageSensitiveFileWhitelistOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateImageSensitiveFileWhitelistAsync(const CreateImageSensitiveFileWhitelistRequest& request, const CreateImageSensitiveFileWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateImageSensitiveFileWhitelistRequest&;
+    using Resp = CreateImageSensitiveFileWhitelistResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateImageSensitiveFileWhitelist", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateImageSensitiveFileWhitelistOutcomeCallable CsipClient::CreateImageSensitiveFileWhitelistCallable(const CreateImageSensitiveFileWhitelistRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateImageSensitiveFileWhitelistOutcome>>();
+    CreateImageSensitiveFileWhitelistAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateImageSensitiveFileWhitelistRequest&,
+        CreateImageSensitiveFileWhitelistOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -4882,6 +5332,1006 @@ CsipClient::CreateImageVulWhitelistOutcomeCallable CsipClient::CreateImageVulWhi
         const CsipClient*,
         const CreateImageVulWhitelistRequest&,
         CreateImageVulWhitelistOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateLocalImageAssetComponentListExportJobOutcome CsipClient::CreateLocalImageAssetComponentListExportJob(const CreateLocalImageAssetComponentListExportJobRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLocalImageAssetComponentListExportJob");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLocalImageAssetComponentListExportJobResponse rsp = CreateLocalImageAssetComponentListExportJobResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLocalImageAssetComponentListExportJobOutcome(rsp);
+        else
+            return CreateLocalImageAssetComponentListExportJobOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLocalImageAssetComponentListExportJobOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateLocalImageAssetComponentListExportJobAsync(const CreateLocalImageAssetComponentListExportJobRequest& request, const CreateLocalImageAssetComponentListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLocalImageAssetComponentListExportJobRequest&;
+    using Resp = CreateLocalImageAssetComponentListExportJobResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLocalImageAssetComponentListExportJob", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateLocalImageAssetComponentListExportJobOutcomeCallable CsipClient::CreateLocalImageAssetComponentListExportJobCallable(const CreateLocalImageAssetComponentListExportJobRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLocalImageAssetComponentListExportJobOutcome>>();
+    CreateLocalImageAssetComponentListExportJobAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateLocalImageAssetComponentListExportJobRequest&,
+        CreateLocalImageAssetComponentListExportJobOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateLocalImageAssetComponentRelatedImageListExportJobOutcome CsipClient::CreateLocalImageAssetComponentRelatedImageListExportJob(const CreateLocalImageAssetComponentRelatedImageListExportJobRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLocalImageAssetComponentRelatedImageListExportJob");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLocalImageAssetComponentRelatedImageListExportJobResponse rsp = CreateLocalImageAssetComponentRelatedImageListExportJobResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLocalImageAssetComponentRelatedImageListExportJobOutcome(rsp);
+        else
+            return CreateLocalImageAssetComponentRelatedImageListExportJobOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLocalImageAssetComponentRelatedImageListExportJobOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateLocalImageAssetComponentRelatedImageListExportJobAsync(const CreateLocalImageAssetComponentRelatedImageListExportJobRequest& request, const CreateLocalImageAssetComponentRelatedImageListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLocalImageAssetComponentRelatedImageListExportJobRequest&;
+    using Resp = CreateLocalImageAssetComponentRelatedImageListExportJobResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLocalImageAssetComponentRelatedImageListExportJob", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateLocalImageAssetComponentRelatedImageListExportJobOutcomeCallable CsipClient::CreateLocalImageAssetComponentRelatedImageListExportJobCallable(const CreateLocalImageAssetComponentRelatedImageListExportJobRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLocalImageAssetComponentRelatedImageListExportJobOutcome>>();
+    CreateLocalImageAssetComponentRelatedImageListExportJobAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateLocalImageAssetComponentRelatedImageListExportJobRequest&,
+        CreateLocalImageAssetComponentRelatedImageListExportJobOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateLocalImageAssetListExportJobOutcome CsipClient::CreateLocalImageAssetListExportJob(const CreateLocalImageAssetListExportJobRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLocalImageAssetListExportJob");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLocalImageAssetListExportJobResponse rsp = CreateLocalImageAssetListExportJobResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLocalImageAssetListExportJobOutcome(rsp);
+        else
+            return CreateLocalImageAssetListExportJobOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLocalImageAssetListExportJobOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateLocalImageAssetListExportJobAsync(const CreateLocalImageAssetListExportJobRequest& request, const CreateLocalImageAssetListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLocalImageAssetListExportJobRequest&;
+    using Resp = CreateLocalImageAssetListExportJobResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLocalImageAssetListExportJob", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateLocalImageAssetListExportJobOutcomeCallable CsipClient::CreateLocalImageAssetListExportJobCallable(const CreateLocalImageAssetListExportJobRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLocalImageAssetListExportJobOutcome>>();
+    CreateLocalImageAssetListExportJobAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateLocalImageAssetListExportJobRequest&,
+        CreateLocalImageAssetListExportJobOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateLocalImageAssociatedClusterListExportJobOutcome CsipClient::CreateLocalImageAssociatedClusterListExportJob(const CreateLocalImageAssociatedClusterListExportJobRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLocalImageAssociatedClusterListExportJob");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLocalImageAssociatedClusterListExportJobResponse rsp = CreateLocalImageAssociatedClusterListExportJobResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLocalImageAssociatedClusterListExportJobOutcome(rsp);
+        else
+            return CreateLocalImageAssociatedClusterListExportJobOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLocalImageAssociatedClusterListExportJobOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateLocalImageAssociatedClusterListExportJobAsync(const CreateLocalImageAssociatedClusterListExportJobRequest& request, const CreateLocalImageAssociatedClusterListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLocalImageAssociatedClusterListExportJobRequest&;
+    using Resp = CreateLocalImageAssociatedClusterListExportJobResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLocalImageAssociatedClusterListExportJob", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateLocalImageAssociatedClusterListExportJobOutcomeCallable CsipClient::CreateLocalImageAssociatedClusterListExportJobCallable(const CreateLocalImageAssociatedClusterListExportJobRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLocalImageAssociatedClusterListExportJobOutcome>>();
+    CreateLocalImageAssociatedClusterListExportJobAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateLocalImageAssociatedClusterListExportJobRequest&,
+        CreateLocalImageAssociatedClusterListExportJobOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateLocalImageAssociatedContainerListExportJobOutcome CsipClient::CreateLocalImageAssociatedContainerListExportJob(const CreateLocalImageAssociatedContainerListExportJobRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLocalImageAssociatedContainerListExportJob");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLocalImageAssociatedContainerListExportJobResponse rsp = CreateLocalImageAssociatedContainerListExportJobResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLocalImageAssociatedContainerListExportJobOutcome(rsp);
+        else
+            return CreateLocalImageAssociatedContainerListExportJobOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLocalImageAssociatedContainerListExportJobOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateLocalImageAssociatedContainerListExportJobAsync(const CreateLocalImageAssociatedContainerListExportJobRequest& request, const CreateLocalImageAssociatedContainerListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLocalImageAssociatedContainerListExportJobRequest&;
+    using Resp = CreateLocalImageAssociatedContainerListExportJobResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLocalImageAssociatedContainerListExportJob", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateLocalImageAssociatedContainerListExportJobOutcomeCallable CsipClient::CreateLocalImageAssociatedContainerListExportJobCallable(const CreateLocalImageAssociatedContainerListExportJobRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLocalImageAssociatedContainerListExportJobOutcome>>();
+    CreateLocalImageAssociatedContainerListExportJobAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateLocalImageAssociatedContainerListExportJobRequest&,
+        CreateLocalImageAssociatedContainerListExportJobOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateLocalImageAssociatedHostListExportJobOutcome CsipClient::CreateLocalImageAssociatedHostListExportJob(const CreateLocalImageAssociatedHostListExportJobRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLocalImageAssociatedHostListExportJob");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLocalImageAssociatedHostListExportJobResponse rsp = CreateLocalImageAssociatedHostListExportJobResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLocalImageAssociatedHostListExportJobOutcome(rsp);
+        else
+            return CreateLocalImageAssociatedHostListExportJobOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLocalImageAssociatedHostListExportJobOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateLocalImageAssociatedHostListExportJobAsync(const CreateLocalImageAssociatedHostListExportJobRequest& request, const CreateLocalImageAssociatedHostListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLocalImageAssociatedHostListExportJobRequest&;
+    using Resp = CreateLocalImageAssociatedHostListExportJobResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLocalImageAssociatedHostListExportJob", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateLocalImageAssociatedHostListExportJobOutcomeCallable CsipClient::CreateLocalImageAssociatedHostListExportJobCallable(const CreateLocalImageAssociatedHostListExportJobRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLocalImageAssociatedHostListExportJobOutcome>>();
+    CreateLocalImageAssociatedHostListExportJobAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateLocalImageAssociatedHostListExportJobRequest&,
+        CreateLocalImageAssociatedHostListExportJobOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateLocalImageAssociatedSuperNodeListExportJobOutcome CsipClient::CreateLocalImageAssociatedSuperNodeListExportJob(const CreateLocalImageAssociatedSuperNodeListExportJobRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLocalImageAssociatedSuperNodeListExportJob");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLocalImageAssociatedSuperNodeListExportJobResponse rsp = CreateLocalImageAssociatedSuperNodeListExportJobResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLocalImageAssociatedSuperNodeListExportJobOutcome(rsp);
+        else
+            return CreateLocalImageAssociatedSuperNodeListExportJobOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLocalImageAssociatedSuperNodeListExportJobOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateLocalImageAssociatedSuperNodeListExportJobAsync(const CreateLocalImageAssociatedSuperNodeListExportJobRequest& request, const CreateLocalImageAssociatedSuperNodeListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLocalImageAssociatedSuperNodeListExportJobRequest&;
+    using Resp = CreateLocalImageAssociatedSuperNodeListExportJobResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLocalImageAssociatedSuperNodeListExportJob", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateLocalImageAssociatedSuperNodeListExportJobOutcomeCallable CsipClient::CreateLocalImageAssociatedSuperNodeListExportJobCallable(const CreateLocalImageAssociatedSuperNodeListExportJobRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLocalImageAssociatedSuperNodeListExportJobOutcome>>();
+    CreateLocalImageAssociatedSuperNodeListExportJobAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateLocalImageAssociatedSuperNodeListExportJobRequest&,
+        CreateLocalImageAssociatedSuperNodeListExportJobOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateLocalImageBuildRiskListExportJobOutcome CsipClient::CreateLocalImageBuildRiskListExportJob(const CreateLocalImageBuildRiskListExportJobRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLocalImageBuildRiskListExportJob");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLocalImageBuildRiskListExportJobResponse rsp = CreateLocalImageBuildRiskListExportJobResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLocalImageBuildRiskListExportJobOutcome(rsp);
+        else
+            return CreateLocalImageBuildRiskListExportJobOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLocalImageBuildRiskListExportJobOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateLocalImageBuildRiskListExportJobAsync(const CreateLocalImageBuildRiskListExportJobRequest& request, const CreateLocalImageBuildRiskListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLocalImageBuildRiskListExportJobRequest&;
+    using Resp = CreateLocalImageBuildRiskListExportJobResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLocalImageBuildRiskListExportJob", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateLocalImageBuildRiskListExportJobOutcomeCallable CsipClient::CreateLocalImageBuildRiskListExportJobCallable(const CreateLocalImageBuildRiskListExportJobRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLocalImageBuildRiskListExportJobOutcome>>();
+    CreateLocalImageBuildRiskListExportJobAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateLocalImageBuildRiskListExportJobRequest&,
+        CreateLocalImageBuildRiskListExportJobOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateLocalImageBuildRiskWhitelistOutcome CsipClient::CreateLocalImageBuildRiskWhitelist(const CreateLocalImageBuildRiskWhitelistRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLocalImageBuildRiskWhitelist");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLocalImageBuildRiskWhitelistResponse rsp = CreateLocalImageBuildRiskWhitelistResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLocalImageBuildRiskWhitelistOutcome(rsp);
+        else
+            return CreateLocalImageBuildRiskWhitelistOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLocalImageBuildRiskWhitelistOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateLocalImageBuildRiskWhitelistAsync(const CreateLocalImageBuildRiskWhitelistRequest& request, const CreateLocalImageBuildRiskWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLocalImageBuildRiskWhitelistRequest&;
+    using Resp = CreateLocalImageBuildRiskWhitelistResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLocalImageBuildRiskWhitelist", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateLocalImageBuildRiskWhitelistOutcomeCallable CsipClient::CreateLocalImageBuildRiskWhitelistCallable(const CreateLocalImageBuildRiskWhitelistRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLocalImageBuildRiskWhitelistOutcome>>();
+    CreateLocalImageBuildRiskWhitelistAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateLocalImageBuildRiskWhitelistRequest&,
+        CreateLocalImageBuildRiskWhitelistOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateLocalImageComponentListExportJobOutcome CsipClient::CreateLocalImageComponentListExportJob(const CreateLocalImageComponentListExportJobRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLocalImageComponentListExportJob");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLocalImageComponentListExportJobResponse rsp = CreateLocalImageComponentListExportJobResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLocalImageComponentListExportJobOutcome(rsp);
+        else
+            return CreateLocalImageComponentListExportJobOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLocalImageComponentListExportJobOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateLocalImageComponentListExportJobAsync(const CreateLocalImageComponentListExportJobRequest& request, const CreateLocalImageComponentListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLocalImageComponentListExportJobRequest&;
+    using Resp = CreateLocalImageComponentListExportJobResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLocalImageComponentListExportJob", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateLocalImageComponentListExportJobOutcomeCallable CsipClient::CreateLocalImageComponentListExportJobCallable(const CreateLocalImageComponentListExportJobRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLocalImageComponentListExportJobOutcome>>();
+    CreateLocalImageComponentListExportJobAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateLocalImageComponentListExportJobRequest&,
+        CreateLocalImageComponentListExportJobOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateLocalImageScanTaskOutcome CsipClient::CreateLocalImageScanTask(const CreateLocalImageScanTaskRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLocalImageScanTask");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLocalImageScanTaskResponse rsp = CreateLocalImageScanTaskResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLocalImageScanTaskOutcome(rsp);
+        else
+            return CreateLocalImageScanTaskOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLocalImageScanTaskOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateLocalImageScanTaskAsync(const CreateLocalImageScanTaskRequest& request, const CreateLocalImageScanTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLocalImageScanTaskRequest&;
+    using Resp = CreateLocalImageScanTaskResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLocalImageScanTask", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateLocalImageScanTaskOutcomeCallable CsipClient::CreateLocalImageScanTaskCallable(const CreateLocalImageScanTaskRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLocalImageScanTaskOutcome>>();
+    CreateLocalImageScanTaskAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateLocalImageScanTaskRequest&,
+        CreateLocalImageScanTaskOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateLocalImageSensitiveFileListExportJobOutcome CsipClient::CreateLocalImageSensitiveFileListExportJob(const CreateLocalImageSensitiveFileListExportJobRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLocalImageSensitiveFileListExportJob");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLocalImageSensitiveFileListExportJobResponse rsp = CreateLocalImageSensitiveFileListExportJobResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLocalImageSensitiveFileListExportJobOutcome(rsp);
+        else
+            return CreateLocalImageSensitiveFileListExportJobOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLocalImageSensitiveFileListExportJobOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateLocalImageSensitiveFileListExportJobAsync(const CreateLocalImageSensitiveFileListExportJobRequest& request, const CreateLocalImageSensitiveFileListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLocalImageSensitiveFileListExportJobRequest&;
+    using Resp = CreateLocalImageSensitiveFileListExportJobResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLocalImageSensitiveFileListExportJob", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateLocalImageSensitiveFileListExportJobOutcomeCallable CsipClient::CreateLocalImageSensitiveFileListExportJobCallable(const CreateLocalImageSensitiveFileListExportJobRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLocalImageSensitiveFileListExportJobOutcome>>();
+    CreateLocalImageSensitiveFileListExportJobAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateLocalImageSensitiveFileListExportJobRequest&,
+        CreateLocalImageSensitiveFileListExportJobOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateLocalImageSensitiveFileWhitelistOutcome CsipClient::CreateLocalImageSensitiveFileWhitelist(const CreateLocalImageSensitiveFileWhitelistRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLocalImageSensitiveFileWhitelist");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLocalImageSensitiveFileWhitelistResponse rsp = CreateLocalImageSensitiveFileWhitelistResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLocalImageSensitiveFileWhitelistOutcome(rsp);
+        else
+            return CreateLocalImageSensitiveFileWhitelistOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLocalImageSensitiveFileWhitelistOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateLocalImageSensitiveFileWhitelistAsync(const CreateLocalImageSensitiveFileWhitelistRequest& request, const CreateLocalImageSensitiveFileWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLocalImageSensitiveFileWhitelistRequest&;
+    using Resp = CreateLocalImageSensitiveFileWhitelistResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLocalImageSensitiveFileWhitelist", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateLocalImageSensitiveFileWhitelistOutcomeCallable CsipClient::CreateLocalImageSensitiveFileWhitelistCallable(const CreateLocalImageSensitiveFileWhitelistRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLocalImageSensitiveFileWhitelistOutcome>>();
+    CreateLocalImageSensitiveFileWhitelistAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateLocalImageSensitiveFileWhitelistRequest&,
+        CreateLocalImageSensitiveFileWhitelistOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateLocalImageSyncTaskOutcome CsipClient::CreateLocalImageSyncTask(const CreateLocalImageSyncTaskRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLocalImageSyncTask");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLocalImageSyncTaskResponse rsp = CreateLocalImageSyncTaskResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLocalImageSyncTaskOutcome(rsp);
+        else
+            return CreateLocalImageSyncTaskOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLocalImageSyncTaskOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateLocalImageSyncTaskAsync(const CreateLocalImageSyncTaskRequest& request, const CreateLocalImageSyncTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLocalImageSyncTaskRequest&;
+    using Resp = CreateLocalImageSyncTaskResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLocalImageSyncTask", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateLocalImageSyncTaskOutcomeCallable CsipClient::CreateLocalImageSyncTaskCallable(const CreateLocalImageSyncTaskRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLocalImageSyncTaskOutcome>>();
+    CreateLocalImageSyncTaskAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateLocalImageSyncTaskRequest&,
+        CreateLocalImageSyncTaskOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateLocalImageTimedScanTaskConfigOutcome CsipClient::CreateLocalImageTimedScanTaskConfig(const CreateLocalImageTimedScanTaskConfigRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLocalImageTimedScanTaskConfig");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLocalImageTimedScanTaskConfigResponse rsp = CreateLocalImageTimedScanTaskConfigResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLocalImageTimedScanTaskConfigOutcome(rsp);
+        else
+            return CreateLocalImageTimedScanTaskConfigOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLocalImageTimedScanTaskConfigOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateLocalImageTimedScanTaskConfigAsync(const CreateLocalImageTimedScanTaskConfigRequest& request, const CreateLocalImageTimedScanTaskConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLocalImageTimedScanTaskConfigRequest&;
+    using Resp = CreateLocalImageTimedScanTaskConfigResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLocalImageTimedScanTaskConfig", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateLocalImageTimedScanTaskConfigOutcomeCallable CsipClient::CreateLocalImageTimedScanTaskConfigCallable(const CreateLocalImageTimedScanTaskConfigRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLocalImageTimedScanTaskConfigOutcome>>();
+    CreateLocalImageTimedScanTaskConfigAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateLocalImageTimedScanTaskConfigRequest&,
+        CreateLocalImageTimedScanTaskConfigOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateLocalImageVirusListExportJobOutcome CsipClient::CreateLocalImageVirusListExportJob(const CreateLocalImageVirusListExportJobRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLocalImageVirusListExportJob");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLocalImageVirusListExportJobResponse rsp = CreateLocalImageVirusListExportJobResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLocalImageVirusListExportJobOutcome(rsp);
+        else
+            return CreateLocalImageVirusListExportJobOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLocalImageVirusListExportJobOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateLocalImageVirusListExportJobAsync(const CreateLocalImageVirusListExportJobRequest& request, const CreateLocalImageVirusListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLocalImageVirusListExportJobRequest&;
+    using Resp = CreateLocalImageVirusListExportJobResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLocalImageVirusListExportJob", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateLocalImageVirusListExportJobOutcomeCallable CsipClient::CreateLocalImageVirusListExportJobCallable(const CreateLocalImageVirusListExportJobRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLocalImageVirusListExportJobOutcome>>();
+    CreateLocalImageVirusListExportJobAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateLocalImageVirusListExportJobRequest&,
+        CreateLocalImageVirusListExportJobOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateLocalImageVirusWhitelistOutcome CsipClient::CreateLocalImageVirusWhitelist(const CreateLocalImageVirusWhitelistRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLocalImageVirusWhitelist");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLocalImageVirusWhitelistResponse rsp = CreateLocalImageVirusWhitelistResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLocalImageVirusWhitelistOutcome(rsp);
+        else
+            return CreateLocalImageVirusWhitelistOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLocalImageVirusWhitelistOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateLocalImageVirusWhitelistAsync(const CreateLocalImageVirusWhitelistRequest& request, const CreateLocalImageVirusWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLocalImageVirusWhitelistRequest&;
+    using Resp = CreateLocalImageVirusWhitelistResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLocalImageVirusWhitelist", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateLocalImageVirusWhitelistOutcomeCallable CsipClient::CreateLocalImageVirusWhitelistCallable(const CreateLocalImageVirusWhitelistRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLocalImageVirusWhitelistOutcome>>();
+    CreateLocalImageVirusWhitelistAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateLocalImageVirusWhitelistRequest&,
+        CreateLocalImageVirusWhitelistOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateLocalImageVulListExportJobOutcome CsipClient::CreateLocalImageVulListExportJob(const CreateLocalImageVulListExportJobRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLocalImageVulListExportJob");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLocalImageVulListExportJobResponse rsp = CreateLocalImageVulListExportJobResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLocalImageVulListExportJobOutcome(rsp);
+        else
+            return CreateLocalImageVulListExportJobOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLocalImageVulListExportJobOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateLocalImageVulListExportJobAsync(const CreateLocalImageVulListExportJobRequest& request, const CreateLocalImageVulListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLocalImageVulListExportJobRequest&;
+    using Resp = CreateLocalImageVulListExportJobResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLocalImageVulListExportJob", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateLocalImageVulListExportJobOutcomeCallable CsipClient::CreateLocalImageVulListExportJobCallable(const CreateLocalImageVulListExportJobRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLocalImageVulListExportJobOutcome>>();
+    CreateLocalImageVulListExportJobAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateLocalImageVulListExportJobRequest&,
+        CreateLocalImageVulListExportJobOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateLocalImageVulSummaryListExportJobOutcome CsipClient::CreateLocalImageVulSummaryListExportJob(const CreateLocalImageVulSummaryListExportJobRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLocalImageVulSummaryListExportJob");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLocalImageVulSummaryListExportJobResponse rsp = CreateLocalImageVulSummaryListExportJobResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLocalImageVulSummaryListExportJobOutcome(rsp);
+        else
+            return CreateLocalImageVulSummaryListExportJobOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLocalImageVulSummaryListExportJobOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateLocalImageVulSummaryListExportJobAsync(const CreateLocalImageVulSummaryListExportJobRequest& request, const CreateLocalImageVulSummaryListExportJobAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLocalImageVulSummaryListExportJobRequest&;
+    using Resp = CreateLocalImageVulSummaryListExportJobResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLocalImageVulSummaryListExportJob", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateLocalImageVulSummaryListExportJobOutcomeCallable CsipClient::CreateLocalImageVulSummaryListExportJobCallable(const CreateLocalImageVulSummaryListExportJobRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLocalImageVulSummaryListExportJobOutcome>>();
+    CreateLocalImageVulSummaryListExportJobAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateLocalImageVulSummaryListExportJobRequest&,
+        CreateLocalImageVulSummaryListExportJobOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::CreateLocalImageVulWhitelistOutcome CsipClient::CreateLocalImageVulWhitelist(const CreateLocalImageVulWhitelistRequest &request)
+{
+    auto outcome = MakeRequest(request, "CreateLocalImageVulWhitelist");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        CreateLocalImageVulWhitelistResponse rsp = CreateLocalImageVulWhitelistResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return CreateLocalImageVulWhitelistOutcome(rsp);
+        else
+            return CreateLocalImageVulWhitelistOutcome(o.GetError());
+    }
+    else
+    {
+        return CreateLocalImageVulWhitelistOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::CreateLocalImageVulWhitelistAsync(const CreateLocalImageVulWhitelistRequest& request, const CreateLocalImageVulWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const CreateLocalImageVulWhitelistRequest&;
+    using Resp = CreateLocalImageVulWhitelistResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "CreateLocalImageVulWhitelist", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::CreateLocalImageVulWhitelistOutcomeCallable CsipClient::CreateLocalImageVulWhitelistCallable(const CreateLocalImageVulWhitelistRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<CreateLocalImageVulWhitelistOutcome>>();
+    CreateLocalImageVulWhitelistAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const CreateLocalImageVulWhitelistRequest&,
+        CreateLocalImageVulWhitelistOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -7490,6 +8940,106 @@ CsipClient::DeleteIaCFileOutcomeCallable CsipClient::DeleteIaCFileCallable(const
     return prom->get_future();
 }
 
+CsipClient::DeleteImageBuildRiskWhitelistOutcome CsipClient::DeleteImageBuildRiskWhitelist(const DeleteImageBuildRiskWhitelistRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteImageBuildRiskWhitelist");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteImageBuildRiskWhitelistResponse rsp = DeleteImageBuildRiskWhitelistResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteImageBuildRiskWhitelistOutcome(rsp);
+        else
+            return DeleteImageBuildRiskWhitelistOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteImageBuildRiskWhitelistOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DeleteImageBuildRiskWhitelistAsync(const DeleteImageBuildRiskWhitelistRequest& request, const DeleteImageBuildRiskWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteImageBuildRiskWhitelistRequest&;
+    using Resp = DeleteImageBuildRiskWhitelistResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteImageBuildRiskWhitelist", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DeleteImageBuildRiskWhitelistOutcomeCallable CsipClient::DeleteImageBuildRiskWhitelistCallable(const DeleteImageBuildRiskWhitelistRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteImageBuildRiskWhitelistOutcome>>();
+    DeleteImageBuildRiskWhitelistAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DeleteImageBuildRiskWhitelistRequest&,
+        DeleteImageBuildRiskWhitelistOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DeleteImageCICDAccessTokenOutcome CsipClient::DeleteImageCICDAccessToken(const DeleteImageCICDAccessTokenRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteImageCICDAccessToken");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteImageCICDAccessTokenResponse rsp = DeleteImageCICDAccessTokenResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteImageCICDAccessTokenOutcome(rsp);
+        else
+            return DeleteImageCICDAccessTokenOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteImageCICDAccessTokenOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DeleteImageCICDAccessTokenAsync(const DeleteImageCICDAccessTokenRequest& request, const DeleteImageCICDAccessTokenAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteImageCICDAccessTokenRequest&;
+    using Resp = DeleteImageCICDAccessTokenResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteImageCICDAccessToken", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DeleteImageCICDAccessTokenOutcomeCallable CsipClient::DeleteImageCICDAccessTokenCallable(const DeleteImageCICDAccessTokenRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteImageCICDAccessTokenOutcome>>();
+    DeleteImageCICDAccessTokenAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DeleteImageCICDAccessTokenRequest&,
+        DeleteImageCICDAccessTokenOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CsipClient::DeleteImageRegistryOutcome CsipClient::DeleteImageRegistry(const DeleteImageRegistryRequest &request)
 {
     auto outcome = MakeRequest(request, "DeleteImageRegistry");
@@ -7640,6 +9190,56 @@ CsipClient::DeleteImageRegistryTimedScanTaskConfigOutcomeCallable CsipClient::De
     return prom->get_future();
 }
 
+CsipClient::DeleteImageSensitiveFileWhitelistOutcome CsipClient::DeleteImageSensitiveFileWhitelist(const DeleteImageSensitiveFileWhitelistRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteImageSensitiveFileWhitelist");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteImageSensitiveFileWhitelistResponse rsp = DeleteImageSensitiveFileWhitelistResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteImageSensitiveFileWhitelistOutcome(rsp);
+        else
+            return DeleteImageSensitiveFileWhitelistOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteImageSensitiveFileWhitelistOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DeleteImageSensitiveFileWhitelistAsync(const DeleteImageSensitiveFileWhitelistRequest& request, const DeleteImageSensitiveFileWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteImageSensitiveFileWhitelistRequest&;
+    using Resp = DeleteImageSensitiveFileWhitelistResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteImageSensitiveFileWhitelist", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DeleteImageSensitiveFileWhitelistOutcomeCallable CsipClient::DeleteImageSensitiveFileWhitelistCallable(const DeleteImageSensitiveFileWhitelistRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteImageSensitiveFileWhitelistOutcome>>();
+    DeleteImageSensitiveFileWhitelistAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DeleteImageSensitiveFileWhitelistRequest&,
+        DeleteImageSensitiveFileWhitelistOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CsipClient::DeleteImageSensitiveWhitelistOutcome CsipClient::DeleteImageSensitiveWhitelist(const DeleteImageSensitiveWhitelistRequest &request)
 {
     auto outcome = MakeRequest(request, "DeleteImageSensitiveWhitelist");
@@ -7782,6 +9382,306 @@ CsipClient::DeleteImageVulWhitelistOutcomeCallable CsipClient::DeleteImageVulWhi
         const CsipClient*,
         const DeleteImageVulWhitelistRequest&,
         DeleteImageVulWhitelistOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DeleteLocalImageBuildRiskWhitelistOutcome CsipClient::DeleteLocalImageBuildRiskWhitelist(const DeleteLocalImageBuildRiskWhitelistRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteLocalImageBuildRiskWhitelist");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteLocalImageBuildRiskWhitelistResponse rsp = DeleteLocalImageBuildRiskWhitelistResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteLocalImageBuildRiskWhitelistOutcome(rsp);
+        else
+            return DeleteLocalImageBuildRiskWhitelistOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteLocalImageBuildRiskWhitelistOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DeleteLocalImageBuildRiskWhitelistAsync(const DeleteLocalImageBuildRiskWhitelistRequest& request, const DeleteLocalImageBuildRiskWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteLocalImageBuildRiskWhitelistRequest&;
+    using Resp = DeleteLocalImageBuildRiskWhitelistResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteLocalImageBuildRiskWhitelist", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DeleteLocalImageBuildRiskWhitelistOutcomeCallable CsipClient::DeleteLocalImageBuildRiskWhitelistCallable(const DeleteLocalImageBuildRiskWhitelistRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteLocalImageBuildRiskWhitelistOutcome>>();
+    DeleteLocalImageBuildRiskWhitelistAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DeleteLocalImageBuildRiskWhitelistRequest&,
+        DeleteLocalImageBuildRiskWhitelistOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DeleteLocalImageScanTaskOutcome CsipClient::DeleteLocalImageScanTask(const DeleteLocalImageScanTaskRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteLocalImageScanTask");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteLocalImageScanTaskResponse rsp = DeleteLocalImageScanTaskResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteLocalImageScanTaskOutcome(rsp);
+        else
+            return DeleteLocalImageScanTaskOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteLocalImageScanTaskOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DeleteLocalImageScanTaskAsync(const DeleteLocalImageScanTaskRequest& request, const DeleteLocalImageScanTaskAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteLocalImageScanTaskRequest&;
+    using Resp = DeleteLocalImageScanTaskResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteLocalImageScanTask", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DeleteLocalImageScanTaskOutcomeCallable CsipClient::DeleteLocalImageScanTaskCallable(const DeleteLocalImageScanTaskRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteLocalImageScanTaskOutcome>>();
+    DeleteLocalImageScanTaskAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DeleteLocalImageScanTaskRequest&,
+        DeleteLocalImageScanTaskOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DeleteLocalImageSensitiveFileWhitelistOutcome CsipClient::DeleteLocalImageSensitiveFileWhitelist(const DeleteLocalImageSensitiveFileWhitelistRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteLocalImageSensitiveFileWhitelist");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteLocalImageSensitiveFileWhitelistResponse rsp = DeleteLocalImageSensitiveFileWhitelistResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteLocalImageSensitiveFileWhitelistOutcome(rsp);
+        else
+            return DeleteLocalImageSensitiveFileWhitelistOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteLocalImageSensitiveFileWhitelistOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DeleteLocalImageSensitiveFileWhitelistAsync(const DeleteLocalImageSensitiveFileWhitelistRequest& request, const DeleteLocalImageSensitiveFileWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteLocalImageSensitiveFileWhitelistRequest&;
+    using Resp = DeleteLocalImageSensitiveFileWhitelistResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteLocalImageSensitiveFileWhitelist", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DeleteLocalImageSensitiveFileWhitelistOutcomeCallable CsipClient::DeleteLocalImageSensitiveFileWhitelistCallable(const DeleteLocalImageSensitiveFileWhitelistRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteLocalImageSensitiveFileWhitelistOutcome>>();
+    DeleteLocalImageSensitiveFileWhitelistAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DeleteLocalImageSensitiveFileWhitelistRequest&,
+        DeleteLocalImageSensitiveFileWhitelistOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DeleteLocalImageTimedScanTaskConfigOutcome CsipClient::DeleteLocalImageTimedScanTaskConfig(const DeleteLocalImageTimedScanTaskConfigRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteLocalImageTimedScanTaskConfig");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteLocalImageTimedScanTaskConfigResponse rsp = DeleteLocalImageTimedScanTaskConfigResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteLocalImageTimedScanTaskConfigOutcome(rsp);
+        else
+            return DeleteLocalImageTimedScanTaskConfigOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteLocalImageTimedScanTaskConfigOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DeleteLocalImageTimedScanTaskConfigAsync(const DeleteLocalImageTimedScanTaskConfigRequest& request, const DeleteLocalImageTimedScanTaskConfigAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteLocalImageTimedScanTaskConfigRequest&;
+    using Resp = DeleteLocalImageTimedScanTaskConfigResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteLocalImageTimedScanTaskConfig", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DeleteLocalImageTimedScanTaskConfigOutcomeCallable CsipClient::DeleteLocalImageTimedScanTaskConfigCallable(const DeleteLocalImageTimedScanTaskConfigRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteLocalImageTimedScanTaskConfigOutcome>>();
+    DeleteLocalImageTimedScanTaskConfigAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DeleteLocalImageTimedScanTaskConfigRequest&,
+        DeleteLocalImageTimedScanTaskConfigOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DeleteLocalImageVirusWhitelistOutcome CsipClient::DeleteLocalImageVirusWhitelist(const DeleteLocalImageVirusWhitelistRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteLocalImageVirusWhitelist");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteLocalImageVirusWhitelistResponse rsp = DeleteLocalImageVirusWhitelistResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteLocalImageVirusWhitelistOutcome(rsp);
+        else
+            return DeleteLocalImageVirusWhitelistOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteLocalImageVirusWhitelistOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DeleteLocalImageVirusWhitelistAsync(const DeleteLocalImageVirusWhitelistRequest& request, const DeleteLocalImageVirusWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteLocalImageVirusWhitelistRequest&;
+    using Resp = DeleteLocalImageVirusWhitelistResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteLocalImageVirusWhitelist", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DeleteLocalImageVirusWhitelistOutcomeCallable CsipClient::DeleteLocalImageVirusWhitelistCallable(const DeleteLocalImageVirusWhitelistRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteLocalImageVirusWhitelistOutcome>>();
+    DeleteLocalImageVirusWhitelistAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DeleteLocalImageVirusWhitelistRequest&,
+        DeleteLocalImageVirusWhitelistOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DeleteLocalImageVulWhitelistOutcome CsipClient::DeleteLocalImageVulWhitelist(const DeleteLocalImageVulWhitelistRequest &request)
+{
+    auto outcome = MakeRequest(request, "DeleteLocalImageVulWhitelist");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DeleteLocalImageVulWhitelistResponse rsp = DeleteLocalImageVulWhitelistResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DeleteLocalImageVulWhitelistOutcome(rsp);
+        else
+            return DeleteLocalImageVulWhitelistOutcome(o.GetError());
+    }
+    else
+    {
+        return DeleteLocalImageVulWhitelistOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DeleteLocalImageVulWhitelistAsync(const DeleteLocalImageVulWhitelistRequest& request, const DeleteLocalImageVulWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DeleteLocalImageVulWhitelistRequest&;
+    using Resp = DeleteLocalImageVulWhitelistResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DeleteLocalImageVulWhitelist", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DeleteLocalImageVulWhitelistOutcomeCallable CsipClient::DeleteLocalImageVulWhitelistCallable(const DeleteLocalImageVulWhitelistRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DeleteLocalImageVulWhitelistOutcome>>();
+    DeleteLocalImageVulWhitelistAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DeleteLocalImageVulWhitelistRequest&,
+        DeleteLocalImageVulWhitelistOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -15282,6 +17182,56 @@ CsipClient::DescribeClusterContainerWebServiceListOutcomeCallable CsipClient::De
         const CsipClient*,
         const DescribeClusterContainerWebServiceListRequest&,
         DescribeClusterContainerWebServiceListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeClusterDefendQuotaInfoOutcome CsipClient::DescribeClusterDefendQuotaInfo(const DescribeClusterDefendQuotaInfoRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeClusterDefendQuotaInfo");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeClusterDefendQuotaInfoResponse rsp = DescribeClusterDefendQuotaInfoResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeClusterDefendQuotaInfoOutcome(rsp);
+        else
+            return DescribeClusterDefendQuotaInfoOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeClusterDefendQuotaInfoOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeClusterDefendQuotaInfoAsync(const DescribeClusterDefendQuotaInfoRequest& request, const DescribeClusterDefendQuotaInfoAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeClusterDefendQuotaInfoRequest&;
+    using Resp = DescribeClusterDefendQuotaInfoResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeClusterDefendQuotaInfo", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeClusterDefendQuotaInfoOutcomeCallable CsipClient::DescribeClusterDefendQuotaInfoCallable(const DescribeClusterDefendQuotaInfoRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeClusterDefendQuotaInfoOutcome>>();
+    DescribeClusterDefendQuotaInfoAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeClusterDefendQuotaInfoRequest&,
+        DescribeClusterDefendQuotaInfoOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -23190,6 +25140,106 @@ CsipClient::DescribeImageAssociatedHostListOutcomeCallable CsipClient::DescribeI
     return prom->get_future();
 }
 
+CsipClient::DescribeImageBuildRiskDetailOutcome CsipClient::DescribeImageBuildRiskDetail(const DescribeImageBuildRiskDetailRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeImageBuildRiskDetail");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeImageBuildRiskDetailResponse rsp = DescribeImageBuildRiskDetailResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeImageBuildRiskDetailOutcome(rsp);
+        else
+            return DescribeImageBuildRiskDetailOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeImageBuildRiskDetailOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeImageBuildRiskDetailAsync(const DescribeImageBuildRiskDetailRequest& request, const DescribeImageBuildRiskDetailAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeImageBuildRiskDetailRequest&;
+    using Resp = DescribeImageBuildRiskDetailResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeImageBuildRiskDetail", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeImageBuildRiskDetailOutcomeCallable CsipClient::DescribeImageBuildRiskDetailCallable(const DescribeImageBuildRiskDetailRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeImageBuildRiskDetailOutcome>>();
+    DescribeImageBuildRiskDetailAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeImageBuildRiskDetailRequest&,
+        DescribeImageBuildRiskDetailOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeImageCICDAccessTokenListOutcome CsipClient::DescribeImageCICDAccessTokenList(const DescribeImageCICDAccessTokenListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeImageCICDAccessTokenList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeImageCICDAccessTokenListResponse rsp = DescribeImageCICDAccessTokenListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeImageCICDAccessTokenListOutcome(rsp);
+        else
+            return DescribeImageCICDAccessTokenListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeImageCICDAccessTokenListOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeImageCICDAccessTokenListAsync(const DescribeImageCICDAccessTokenListRequest& request, const DescribeImageCICDAccessTokenListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeImageCICDAccessTokenListRequest&;
+    using Resp = DescribeImageCICDAccessTokenListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeImageCICDAccessTokenList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeImageCICDAccessTokenListOutcomeCallable CsipClient::DescribeImageCICDAccessTokenListCallable(const DescribeImageCICDAccessTokenListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeImageCICDAccessTokenListOutcome>>();
+    DescribeImageCICDAccessTokenListAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeImageCICDAccessTokenListRequest&,
+        DescribeImageCICDAccessTokenListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CsipClient::DescribeImageComponentListOutcome CsipClient::DescribeImageComponentList(const DescribeImageComponentListRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeImageComponentList");
@@ -23782,6 +25832,56 @@ CsipClient::DescribeImageRegistryTimedScanTaskPreviewOutcomeCallable CsipClient:
         const CsipClient*,
         const DescribeImageRegistryTimedScanTaskPreviewRequest&,
         DescribeImageRegistryTimedScanTaskPreviewOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeImageSensitiveFileWhitelistOutcome CsipClient::DescribeImageSensitiveFileWhitelist(const DescribeImageSensitiveFileWhitelistRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeImageSensitiveFileWhitelist");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeImageSensitiveFileWhitelistResponse rsp = DescribeImageSensitiveFileWhitelistResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeImageSensitiveFileWhitelistOutcome(rsp);
+        else
+            return DescribeImageSensitiveFileWhitelistOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeImageSensitiveFileWhitelistOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeImageSensitiveFileWhitelistAsync(const DescribeImageSensitiveFileWhitelistRequest& request, const DescribeImageSensitiveFileWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeImageSensitiveFileWhitelistRequest&;
+    using Resp = DescribeImageSensitiveFileWhitelistResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeImageSensitiveFileWhitelist", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeImageSensitiveFileWhitelistOutcomeCallable CsipClient::DescribeImageSensitiveFileWhitelistCallable(const DescribeImageSensitiveFileWhitelistRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeImageSensitiveFileWhitelistOutcome>>();
+    DescribeImageSensitiveFileWhitelistAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeImageSensitiveFileWhitelistRequest&,
+        DescribeImageSensitiveFileWhitelistOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -24690,6 +26790,206 @@ CsipClient::DescribeListenerListOutcomeCallable CsipClient::DescribeListenerList
     return prom->get_future();
 }
 
+CsipClient::DescribeLocalImageAssetComponentListOutcome CsipClient::DescribeLocalImageAssetComponentList(const DescribeLocalImageAssetComponentListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeLocalImageAssetComponentList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeLocalImageAssetComponentListResponse rsp = DescribeLocalImageAssetComponentListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeLocalImageAssetComponentListOutcome(rsp);
+        else
+            return DescribeLocalImageAssetComponentListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeLocalImageAssetComponentListOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeLocalImageAssetComponentListAsync(const DescribeLocalImageAssetComponentListRequest& request, const DescribeLocalImageAssetComponentListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeLocalImageAssetComponentListRequest&;
+    using Resp = DescribeLocalImageAssetComponentListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeLocalImageAssetComponentList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeLocalImageAssetComponentListOutcomeCallable CsipClient::DescribeLocalImageAssetComponentListCallable(const DescribeLocalImageAssetComponentListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeLocalImageAssetComponentListOutcome>>();
+    DescribeLocalImageAssetComponentListAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeLocalImageAssetComponentListRequest&,
+        DescribeLocalImageAssetComponentListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeLocalImageAssociatedAssetCountOutcome CsipClient::DescribeLocalImageAssociatedAssetCount(const DescribeLocalImageAssociatedAssetCountRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeLocalImageAssociatedAssetCount");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeLocalImageAssociatedAssetCountResponse rsp = DescribeLocalImageAssociatedAssetCountResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeLocalImageAssociatedAssetCountOutcome(rsp);
+        else
+            return DescribeLocalImageAssociatedAssetCountOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeLocalImageAssociatedAssetCountOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeLocalImageAssociatedAssetCountAsync(const DescribeLocalImageAssociatedAssetCountRequest& request, const DescribeLocalImageAssociatedAssetCountAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeLocalImageAssociatedAssetCountRequest&;
+    using Resp = DescribeLocalImageAssociatedAssetCountResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeLocalImageAssociatedAssetCount", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeLocalImageAssociatedAssetCountOutcomeCallable CsipClient::DescribeLocalImageAssociatedAssetCountCallable(const DescribeLocalImageAssociatedAssetCountRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeLocalImageAssociatedAssetCountOutcome>>();
+    DescribeLocalImageAssociatedAssetCountAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeLocalImageAssociatedAssetCountRequest&,
+        DescribeLocalImageAssociatedAssetCountOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeLocalImageAssociatedContainerListOutcome CsipClient::DescribeLocalImageAssociatedContainerList(const DescribeLocalImageAssociatedContainerListRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeLocalImageAssociatedContainerList");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeLocalImageAssociatedContainerListResponse rsp = DescribeLocalImageAssociatedContainerListResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeLocalImageAssociatedContainerListOutcome(rsp);
+        else
+            return DescribeLocalImageAssociatedContainerListOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeLocalImageAssociatedContainerListOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeLocalImageAssociatedContainerListAsync(const DescribeLocalImageAssociatedContainerListRequest& request, const DescribeLocalImageAssociatedContainerListAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeLocalImageAssociatedContainerListRequest&;
+    using Resp = DescribeLocalImageAssociatedContainerListResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeLocalImageAssociatedContainerList", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeLocalImageAssociatedContainerListOutcomeCallable CsipClient::DescribeLocalImageAssociatedContainerListCallable(const DescribeLocalImageAssociatedContainerListRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeLocalImageAssociatedContainerListOutcome>>();
+    DescribeLocalImageAssociatedContainerListAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeLocalImageAssociatedContainerListRequest&,
+        DescribeLocalImageAssociatedContainerListOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeLocalImageSensitiveFileWhitelistOutcome CsipClient::DescribeLocalImageSensitiveFileWhitelist(const DescribeLocalImageSensitiveFileWhitelistRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeLocalImageSensitiveFileWhitelist");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeLocalImageSensitiveFileWhitelistResponse rsp = DescribeLocalImageSensitiveFileWhitelistResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeLocalImageSensitiveFileWhitelistOutcome(rsp);
+        else
+            return DescribeLocalImageSensitiveFileWhitelistOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeLocalImageSensitiveFileWhitelistOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeLocalImageSensitiveFileWhitelistAsync(const DescribeLocalImageSensitiveFileWhitelistRequest& request, const DescribeLocalImageSensitiveFileWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeLocalImageSensitiveFileWhitelistRequest&;
+    using Resp = DescribeLocalImageSensitiveFileWhitelistResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeLocalImageSensitiveFileWhitelist", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeLocalImageSensitiveFileWhitelistOutcomeCallable CsipClient::DescribeLocalImageSensitiveFileWhitelistCallable(const DescribeLocalImageSensitiveFileWhitelistRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeLocalImageSensitiveFileWhitelistOutcome>>();
+    DescribeLocalImageSensitiveFileWhitelistAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeLocalImageSensitiveFileWhitelistRequest&,
+        DescribeLocalImageSensitiveFileWhitelistOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CsipClient::DescribeLogAnalysisAccessAutoSyncConfigOutcome CsipClient::DescribeLogAnalysisAccessAutoSyncConfig(const DescribeLogAnalysisAccessAutoSyncConfigRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeLogAnalysisAccessAutoSyncConfig");
@@ -25282,6 +27582,56 @@ CsipClient::DescribeLogAnalysisPayInfoOutcomeCallable CsipClient::DescribeLogAna
         const CsipClient*,
         const DescribeLogAnalysisPayInfoRequest&,
         DescribeLogAnalysisPayInfoOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeLogAnalysisSearchOutcome CsipClient::DescribeLogAnalysisSearch(const DescribeLogAnalysisSearchRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeLogAnalysisSearch");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeLogAnalysisSearchResponse rsp = DescribeLogAnalysisSearchResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeLogAnalysisSearchOutcome(rsp);
+        else
+            return DescribeLogAnalysisSearchOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeLogAnalysisSearchOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeLogAnalysisSearchAsync(const DescribeLogAnalysisSearchRequest& request, const DescribeLogAnalysisSearchAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeLogAnalysisSearchRequest&;
+    using Resp = DescribeLogAnalysisSearchResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeLogAnalysisSearch", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeLogAnalysisSearchOutcomeCallable CsipClient::DescribeLogAnalysisSearchCallable(const DescribeLogAnalysisSearchRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeLogAnalysisSearchOutcome>>();
+    DescribeLogAnalysisSearchAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeLogAnalysisSearchRequest&,
+        DescribeLogAnalysisSearchOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -29982,6 +32332,56 @@ CsipClient::DescribeSecurityScoreRuleOutcomeCallable CsipClient::DescribeSecurit
         const CsipClient*,
         const DescribeSecurityScoreRuleRequest&,
         DescribeSecurityScoreRuleOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::DescribeShareQuotaInfoOutcome CsipClient::DescribeShareQuotaInfo(const DescribeShareQuotaInfoRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeShareQuotaInfo");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeShareQuotaInfoResponse rsp = DescribeShareQuotaInfoResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeShareQuotaInfoOutcome(rsp);
+        else
+            return DescribeShareQuotaInfoOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeShareQuotaInfoOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::DescribeShareQuotaInfoAsync(const DescribeShareQuotaInfoRequest& request, const DescribeShareQuotaInfoAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeShareQuotaInfoRequest&;
+    using Resp = DescribeShareQuotaInfoResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeShareQuotaInfo", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::DescribeShareQuotaInfoOutcomeCallable CsipClient::DescribeShareQuotaInfoCallable(const DescribeShareQuotaInfoRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeShareQuotaInfoOutcome>>();
+    DescribeShareQuotaInfoAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const DescribeShareQuotaInfoRequest&,
+        DescribeShareQuotaInfoOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
@@ -36940,6 +39340,56 @@ CsipClient::ModifyIaCTokenPeriodOutcomeCallable CsipClient::ModifyIaCTokenPeriod
     return prom->get_future();
 }
 
+CsipClient::ModifyImageCICDAccessTokenOutcome CsipClient::ModifyImageCICDAccessToken(const ModifyImageCICDAccessTokenRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyImageCICDAccessToken");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyImageCICDAccessTokenResponse rsp = ModifyImageCICDAccessTokenResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyImageCICDAccessTokenOutcome(rsp);
+        else
+            return ModifyImageCICDAccessTokenOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyImageCICDAccessTokenOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::ModifyImageCICDAccessTokenAsync(const ModifyImageCICDAccessTokenRequest& request, const ModifyImageCICDAccessTokenAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyImageCICDAccessTokenRequest&;
+    using Resp = ModifyImageCICDAccessTokenResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyImageCICDAccessToken", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::ModifyImageCICDAccessTokenOutcomeCallable CsipClient::ModifyImageCICDAccessTokenCallable(const ModifyImageCICDAccessTokenRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyImageCICDAccessTokenOutcome>>();
+    ModifyImageCICDAccessTokenAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const ModifyImageCICDAccessTokenRequest&,
+        ModifyImageCICDAccessTokenOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 CsipClient::ModifyImageRegistryOutcome CsipClient::ModifyImageRegistry(const ModifyImageRegistryRequest &request)
 {
     auto outcome = MakeRequest(request, "ModifyImageRegistry");
@@ -37182,6 +39632,56 @@ CsipClient::ModifyImageVulWhitelistOutcomeCallable CsipClient::ModifyImageVulWhi
         const CsipClient*,
         const ModifyImageVulWhitelistRequest&,
         ModifyImageVulWhitelistOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+CsipClient::ModifyLocalImageSensitiveFileWhitelistOutcome CsipClient::ModifyLocalImageSensitiveFileWhitelist(const ModifyLocalImageSensitiveFileWhitelistRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyLocalImageSensitiveFileWhitelist");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyLocalImageSensitiveFileWhitelistResponse rsp = ModifyLocalImageSensitiveFileWhitelistResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyLocalImageSensitiveFileWhitelistOutcome(rsp);
+        else
+            return ModifyLocalImageSensitiveFileWhitelistOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyLocalImageSensitiveFileWhitelistOutcome(outcome.GetError());
+    }
+}
+
+void CsipClient::ModifyLocalImageSensitiveFileWhitelistAsync(const ModifyLocalImageSensitiveFileWhitelistRequest& request, const ModifyLocalImageSensitiveFileWhitelistAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyLocalImageSensitiveFileWhitelistRequest&;
+    using Resp = ModifyLocalImageSensitiveFileWhitelistResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyLocalImageSensitiveFileWhitelist", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+CsipClient::ModifyLocalImageSensitiveFileWhitelistOutcomeCallable CsipClient::ModifyLocalImageSensitiveFileWhitelistCallable(const ModifyLocalImageSensitiveFileWhitelistRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyLocalImageSensitiveFileWhitelistOutcome>>();
+    ModifyLocalImageSensitiveFileWhitelistAsync(
+    request,
+    [prom](
+        const CsipClient*,
+        const ModifyLocalImageSensitiveFileWhitelistRequest&,
+        ModifyLocalImageSensitiveFileWhitelistOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {

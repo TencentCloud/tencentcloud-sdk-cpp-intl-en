@@ -43,15 +43,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Makers site ID</p>
-                     * @return ZoneId <p>Makers site ID</p>
+                     * 获取<p>Makers site ID.</p>
+                     * @return ZoneId <p>Makers site ID.</p>
                      * 
                      */
                     std::string GetZoneId() const;
 
                     /**
-                     * 设置<p>Makers site ID</p>
-                     * @param _zoneId <p>Makers site ID</p>
+                     * 设置<p>Makers site ID.</p>
+                     * @param _zoneId <p>Makers site ID.</p>
                      * 
                      */
                     void SetZoneId(const std::string& _zoneId);
@@ -64,15 +64,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Project ID</p>
-                     * @return ProjectId <p>Project ID</p>
+                     * 获取<p>Project ID.</p>
+                     * @return ProjectId <p>Project ID.</p>
                      * 
                      */
                     std::string GetProjectId() const;
 
                     /**
-                     * 设置<p>Project ID</p>
-                     * @param _projectId <p>Project ID</p>
+                     * 设置<p>Project ID.</p>
+                     * @param _projectId <p>Project ID.</p>
                      * 
                      */
                     void SetProjectId(const std::string& _projectId);
@@ -85,15 +85,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Trigger source. Github, ReDeploy, Api, Webhook, Upload, Coding, Gitee, Gitlab</p>
-                     * @return ViaMeta <p>Trigger source. Github, ReDeploy, Api, Webhook, Upload, Coding, Gitee, Gitlab</p>
+                     * 获取<p>Trigger source. Valid values: Github, ReDeploy, Api, Webhook, Upload, Coding, Gitee, and Gitlab.</p>
+                     * @return ViaMeta <p>Trigger source. Valid values: Github, ReDeploy, Api, Webhook, Upload, Coding, Gitee, and Gitlab.</p>
                      * 
                      */
                     std::string GetViaMeta() const;
 
                     /**
-                     * 设置<p>Trigger source. Github, ReDeploy, Api, Webhook, Upload, Coding, Gitee, Gitlab</p>
-                     * @param _viaMeta <p>Trigger source. Github, ReDeploy, Api, Webhook, Upload, Coding, Gitee, Gitlab</p>
+                     * 设置<p>Trigger source. Valid values: Github, ReDeploy, Api, Webhook, Upload, Coding, Gitee, and Gitlab.</p>
+                     * @param _viaMeta <p>Trigger source. Valid values: Github, ReDeploy, Api, Webhook, Upload, Coding, Gitee, and Gitlab.</p>
                      * 
                      */
                     void SetViaMeta(const std::string& _viaMeta);
@@ -106,15 +106,15 @@ namespace TencentCloud
                     bool ViaMetaHasBeenSet() const;
 
                     /**
-                     * 获取<p>Environment slug. Production, Preview, or custom environment</p>
-                     * @return Env <p>Environment slug. Production, Preview, or custom environment</p>
+                     * 获取<p>Environment slug. Valid values: Production, Preview, or a custom environment.</p>
+                     * @return Env <p>Environment slug. Valid values: Production, Preview, or a custom environment.</p>
                      * 
                      */
                     std::string GetEnv() const;
 
                     /**
-                     * 设置<p>Environment slug. Production, Preview, or custom environment</p>
-                     * @param _env <p>Environment slug. Production, Preview, or custom environment</p>
+                     * 设置<p>Environment slug. Valid values: Production, Preview, or a custom environment.</p>
+                     * @param _env <p>Environment slug. Valid values: Production, Preview, or a custom environment.</p>
                      * 
                      */
                     void SetEnv(const std::string& _env);
@@ -127,15 +127,15 @@ namespace TencentCloud
                     bool EnvHasBeenSet() const;
 
                     /**
-                     * 获取<p>Code source. For upload artifact, pass Upload.</p>
-                     * @return Provider <p>Code source. For upload artifact, pass Upload.</p>
+                     * 获取<p>Code source. Pass in Upload for uploaded artifacts.</p>
+                     * @return Provider <p>Code source. Pass in Upload for uploaded artifacts.</p>
                      * 
                      */
                     std::string GetProvider() const;
 
                     /**
-                     * 设置<p>Code source. For upload artifact, pass Upload.</p>
-                     * @param _provider <p>Code source. For upload artifact, pass Upload.</p>
+                     * 设置<p>Code source. Pass in Upload for uploaded artifacts.</p>
+                     * @param _provider <p>Code source. Pass in Upload for uploaded artifacts.</p>
                      * 
                      */
                     void SetProvider(const std::string& _provider);
@@ -148,15 +148,15 @@ namespace TencentCloud
                     bool ProviderHasBeenSet() const;
 
                     /**
-                     * 获取<p>Artifact type. Zip or Folder</p>
-                     * @return DistType <p>Artifact type. Zip or Folder</p>
+                     * 获取<p>Artifact type. Valid values: Zip and Folder.</p>
+                     * @return DistType <p>Artifact type. Valid values: Zip and Folder.</p>
                      * 
                      */
                     std::string GetDistType() const;
 
                     /**
-                     * 设置<p>Artifact type. Zip or Folder</p>
-                     * @param _distType <p>Artifact type. Zip or Folder</p>
+                     * 设置<p>Artifact type. Valid values: Zip and Folder.</p>
+                     * @param _distType <p>Artifact type. Valid values: Zip and Folder.</p>
                      * 
                      */
                     void SetDistType(const std::string& _distType);
@@ -169,15 +169,15 @@ namespace TencentCloud
                     bool DistTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Object path of the uploaded artifact in the temporary bucket</p>
-                     * @return TempBucketPath <p>Object path of the uploaded artifact in the temporary bucket</p>
+                     * 获取<p>Object path of the uploaded artifact in the temporary bucket.</p>
+                     * @return TempBucketPath <p>Object path of the uploaded artifact in the temporary bucket.</p>
                      * 
                      */
                     std::string GetTempBucketPath() const;
 
                     /**
-                     * 设置<p>Object path of the uploaded artifact in the temporary bucket</p>
-                     * @param _tempBucketPath <p>Object path of the uploaded artifact in the temporary bucket</p>
+                     * 设置<p>Object path of the uploaded artifact in the temporary bucket.</p>
+                     * @param _tempBucketPath <p>Object path of the uploaded artifact in the temporary bucket.</p>
                      * 
                      */
                     void SetTempBucketPath(const std::string& _tempBucketPath);
@@ -190,15 +190,15 @@ namespace TencentCloud
                     bool TempBucketPathHasBeenSet() const;
 
                     /**
-                     * 获取<p>Build branch</p>
-                     * @return RepoBranch <p>Build branch</p>
+                     * 获取<p>Build branch.</p>
+                     * @return RepoBranch <p>Build branch.</p>
                      * 
                      */
                     std::string GetRepoBranch() const;
 
                     /**
-                     * 设置<p>Build branch</p>
-                     * @param _repoBranch <p>Build branch</p>
+                     * 设置<p>Build branch.</p>
+                     * @param _repoBranch <p>Build branch.</p>
                      * 
                      */
                     void SetRepoBranch(const std::string& _repoBranch);
@@ -211,15 +211,15 @@ namespace TencentCloud
                     bool RepoBranchHasBeenSet() const;
 
                     /**
-                     * 获取<p>Submit hash</p>
-                     * @return RepoCommitHash <p>Submit hash</p>
+                     * 获取<p>Commit hash.</p>
+                     * @return RepoCommitHash <p>Commit hash.</p>
                      * 
                      */
                     std::string GetRepoCommitHash() const;
 
                     /**
-                     * 设置<p>Submit hash</p>
-                     * @param _repoCommitHash <p>Submit hash</p>
+                     * 设置<p>Commit hash.</p>
+                     * @param _repoCommitHash <p>Commit hash.</p>
                      * 
                      */
                     void SetRepoCommitHash(const std::string& _repoCommitHash);
@@ -232,15 +232,15 @@ namespace TencentCloud
                     bool RepoCommitHashHasBeenSet() const;
 
                     /**
-                     * 获取<p>Commit description</p>
-                     * @return RepoCommitMsg <p>Commit description</p>
+                     * 获取<p>Commit message.</p>
+                     * @return RepoCommitMsg <p>Commit message.</p>
                      * 
                      */
                     std::string GetRepoCommitMsg() const;
 
                     /**
-                     * 设置<p>Commit description</p>
-                     * @param _repoCommitMsg <p>Commit description</p>
+                     * 设置<p>Commit message.</p>
+                     * @param _repoCommitMsg <p>Commit message.</p>
                      * 
                      */
                     void SetRepoCommitMsg(const std::string& _repoCommitMsg);
@@ -253,15 +253,15 @@ namespace TencentCloud
                     bool RepoCommitMsgHasBeenSet() const;
 
                     /**
-                     * 获取<p>Build source</p>
-                     * @return BuildFrom <p>Build source</p>
+                     * 获取<p>Build source.</p>
+                     * @return BuildFrom <p>Build source.</p>
                      * 
                      */
                     std::string GetBuildFrom() const;
 
                     /**
-                     * 设置<p>Build source</p>
-                     * @param _buildFrom <p>Build source</p>
+                     * 设置<p>Build source.</p>
+                     * @param _buildFrom <p>Build source.</p>
                      * 
                      */
                     void SetBuildFrom(const std::string& _buildFrom);
@@ -274,15 +274,15 @@ namespace TencentCloud
                     bool BuildFromHasBeenSet() const;
 
                     /**
-                     * 获取<p>Template ID</p>
-                     * @return TemplateId <p>Template ID</p>
+                     * 获取<p>Template ID.</p>
+                     * @return TemplateId <p>Template ID.</p>
                      * 
                      */
                     std::string GetTemplateId() const;
 
                     /**
-                     * 设置<p>Template ID</p>
-                     * @param _templateId <p>Template ID</p>
+                     * 设置<p>Template ID.</p>
+                     * @param _templateId <p>Template ID.</p>
                      * 
                      */
                     void SetTemplateId(const std::string& _templateId);
@@ -295,15 +295,15 @@ namespace TencentCloud
                     bool TemplateIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Build specification. The current server still reads from edgeone.json. This field is reserved for now.</p>
-                     * @return CiSpec <p>Build specification. The current server still reads from edgeone.json. This field is reserved for now.</p>
+                     * 获取<p>Build specifications. Currently, the server still reads from edgeone.json. This field is reserved for now.</p>
+                     * @return CiSpec <p>Build specifications. Currently, the server still reads from edgeone.json. This field is reserved for now.</p>
                      * 
                      */
                     std::string GetCiSpec() const;
 
                     /**
-                     * 设置<p>Build specification. The current server still reads from edgeone.json. This field is reserved for now.</p>
-                     * @param _ciSpec <p>Build specification. The current server still reads from edgeone.json. This field is reserved for now.</p>
+                     * 设置<p>Build specifications. Currently, the server still reads from edgeone.json. This field is reserved for now.</p>
+                     * @param _ciSpec <p>Build specifications. Currently, the server still reads from edgeone.json. This field is reserved for now.</p>
                      * 
                      */
                     void SetCiSpec(const std::string& _ciSpec);
@@ -318,79 +318,79 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Makers site ID</p>
+                     * <p>Makers site ID.</p>
                      */
                     std::string m_zoneId;
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Project ID</p>
+                     * <p>Project ID.</p>
                      */
                     std::string m_projectId;
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * <p>Trigger source. Github, ReDeploy, Api, Webhook, Upload, Coding, Gitee, Gitlab</p>
+                     * <p>Trigger source. Valid values: Github, ReDeploy, Api, Webhook, Upload, Coding, Gitee, and Gitlab.</p>
                      */
                     std::string m_viaMeta;
                     bool m_viaMetaHasBeenSet;
 
                     /**
-                     * <p>Environment slug. Production, Preview, or custom environment</p>
+                     * <p>Environment slug. Valid values: Production, Preview, or a custom environment.</p>
                      */
                     std::string m_env;
                     bool m_envHasBeenSet;
 
                     /**
-                     * <p>Code source. For upload artifact, pass Upload.</p>
+                     * <p>Code source. Pass in Upload for uploaded artifacts.</p>
                      */
                     std::string m_provider;
                     bool m_providerHasBeenSet;
 
                     /**
-                     * <p>Artifact type. Zip or Folder</p>
+                     * <p>Artifact type. Valid values: Zip and Folder.</p>
                      */
                     std::string m_distType;
                     bool m_distTypeHasBeenSet;
 
                     /**
-                     * <p>Object path of the uploaded artifact in the temporary bucket</p>
+                     * <p>Object path of the uploaded artifact in the temporary bucket.</p>
                      */
                     std::string m_tempBucketPath;
                     bool m_tempBucketPathHasBeenSet;
 
                     /**
-                     * <p>Build branch</p>
+                     * <p>Build branch.</p>
                      */
                     std::string m_repoBranch;
                     bool m_repoBranchHasBeenSet;
 
                     /**
-                     * <p>Submit hash</p>
+                     * <p>Commit hash.</p>
                      */
                     std::string m_repoCommitHash;
                     bool m_repoCommitHashHasBeenSet;
 
                     /**
-                     * <p>Commit description</p>
+                     * <p>Commit message.</p>
                      */
                     std::string m_repoCommitMsg;
                     bool m_repoCommitMsgHasBeenSet;
 
                     /**
-                     * <p>Build source</p>
+                     * <p>Build source.</p>
                      */
                     std::string m_buildFrom;
                     bool m_buildFromHasBeenSet;
 
                     /**
-                     * <p>Template ID</p>
+                     * <p>Template ID.</p>
                      */
                     std::string m_templateId;
                     bool m_templateIdHasBeenSet;
 
                     /**
-                     * <p>Build specification. The current server still reads from edgeone.json. This field is reserved for now.</p>
+                     * <p>Build specifications. Currently, the server still reads from edgeone.json. This field is reserved for now.</p>
                      */
                     std::string m_ciSpec;
                     bool m_ciSpecHasBeenSet;

@@ -45,8 +45,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>List of middleware.</p>
-                     * @return Scripts <p>List of middleware.</p>
+                     * 获取<p>Middleware list.</p>
+                     * @return Scripts <p>Middleware list.</p>
                      * 
                      */
                     std::vector<MiddlewareScript> GetScripts() const;
@@ -61,7 +61,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>List of middleware.</p>
+                     * <p>Middleware list.</p>
                      */
                     std::vector<MiddlewareScript> m_scripts;
                     bool m_scriptsHasBeenSet;

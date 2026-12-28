@@ -65,15 +65,15 @@ namespace TencentCloud
                     bool ZoneIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Start time in ISO 8601 with a time zone</p>
-                     * @return StartTime <p>Start time in ISO 8601 with a time zone</p>
+                     * 获取<p>Start time in ISO 8601 format with a time zone.</p>
+                     * @return StartTime <p>Start time in ISO 8601 format with a time zone.</p>
                      * 
                      */
                     std::string GetStartTime() const;
 
                     /**
-                     * 设置<p>Start time in ISO 8601 with a time zone</p>
-                     * @param _startTime <p>Start time in ISO 8601 with a time zone</p>
+                     * 设置<p>Start time in ISO 8601 format with a time zone.</p>
+                     * @param _startTime <p>Start time in ISO 8601 format with a time zone.</p>
                      * 
                      */
                     void SetStartTime(const std::string& _startTime);
@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool StartTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>End time in ISO 8601 with a time zone</p>
-                     * @return EndTime <p>End time in ISO 8601 with a time zone</p>
+                     * 获取<p>End time in ISO 8601 format with a time zone.</p>
+                     * @return EndTime <p>End time in ISO 8601 format with a time zone.</p>
                      * 
                      */
                     std::string GetEndTime() const;
 
                     /**
-                     * 设置<p>End time in ISO 8601 with a time zone</p>
-                     * @param _endTime <p>End time in ISO 8601 with a time zone</p>
+                     * 设置<p>End time in ISO 8601 format with a time zone.</p>
+                     * @param _endTime <p>End time in ISO 8601 format with a time zone.</p>
                      * 
                      */
                     void SetEndTime(const std::string& _endTime);
@@ -107,15 +107,15 @@ namespace TencentCloud
                     bool EndTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Time granularity: min, 5min, hour, day</p>
-                     * @return Interval <p>Time granularity: min, 5min, hour, day</p>
+                     * 获取<p>Time granularity: min, 5min, hour, and day.</p>
+                     * @return Interval <p>Time granularity: min, 5min, hour, and day.</p>
                      * 
                      */
                     std::string GetInterval() const;
 
                     /**
-                     * 设置<p>Time granularity: min, 5min, hour, day</p>
-                     * @param _interval <p>Time granularity: min, 5min, hour, day</p>
+                     * 设置<p>Time granularity: min, 5min, hour, and day.</p>
+                     * @param _interval <p>Time granularity: min, 5min, hour, and day.</p>
                      * 
                      */
                     void SetInterval(const std::string& _interval);
@@ -128,15 +128,15 @@ namespace TencentCloud
                     bool IntervalHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of metric names: function_requestCount, function_cpuCostTime, function_wallClockTime, and p50/p90/p99 percentile metrics</p>
-                     * @return MetricNames <p>List of metric names: function_requestCount, function_cpuCostTime, function_wallClockTime, and p50/p90/p99 percentile metrics</p>
+                     * 获取<p>List of metric names: function_requestCount, function_cpuCostTime, function_wallClockTime, and p50/p90/p99 percentile metrics.</p>
+                     * @return MetricNames <p>List of metric names: function_requestCount, function_cpuCostTime, function_wallClockTime, and p50/p90/p99 percentile metrics.</p>
                      * 
                      */
                     std::vector<std::string> GetMetricNames() const;
 
                     /**
-                     * 设置<p>List of metric names: function_requestCount, function_cpuCostTime, function_wallClockTime, and p50/p90/p99 percentile metrics</p>
-                     * @param _metricNames <p>List of metric names: function_requestCount, function_cpuCostTime, function_wallClockTime, and p50/p90/p99 percentile metrics</p>
+                     * 设置<p>List of metric names: function_requestCount, function_cpuCostTime, function_wallClockTime, and p50/p90/p99 percentile metrics.</p>
+                     * @param _metricNames <p>List of metric names: function_requestCount, function_cpuCostTime, function_wallClockTime, and p50/p90/p99 percentile metrics.</p>
                      * 
                      */
                     void SetMetricNames(const std::vector<std::string>& _metricNames);
@@ -170,15 +170,15 @@ namespace TencentCloud
                     bool FiltersHasBeenSet() const;
 
                     /**
-                     * 获取<p>Statistical region: global, mainland, overseas</p>
-                     * @return Area <p>Statistical region: global, mainland, overseas</p>
+                     * 获取<p>Statistical region: global, mainland, and overseas.</p>
+                     * @return Area <p>Statistical region: global, mainland, and overseas.</p>
                      * 
                      */
                     std::string GetArea() const;
 
                     /**
-                     * 设置<p>Statistical region: global, mainland, overseas</p>
-                     * @param _area <p>Statistical region: global, mainland, overseas</p>
+                     * 设置<p>Statistical region: global, mainland, and overseas.</p>
+                     * @param _area <p>Statistical region: global, mainland, and overseas.</p>
                      * 
                      */
                     void SetArea(const std::string& _area);
@@ -262,25 +262,25 @@ namespace TencentCloud
                     bool m_zoneIdHasBeenSet;
 
                     /**
-                     * <p>Start time in ISO 8601 with a time zone</p>
+                     * <p>Start time in ISO 8601 format with a time zone.</p>
                      */
                     std::string m_startTime;
                     bool m_startTimeHasBeenSet;
 
                     /**
-                     * <p>End time in ISO 8601 with a time zone</p>
+                     * <p>End time in ISO 8601 format with a time zone.</p>
                      */
                     std::string m_endTime;
                     bool m_endTimeHasBeenSet;
 
                     /**
-                     * <p>Time granularity: min, 5min, hour, day</p>
+                     * <p>Time granularity: min, 5min, hour, and day.</p>
                      */
                     std::string m_interval;
                     bool m_intervalHasBeenSet;
 
                     /**
-                     * <p>List of metric names: function_requestCount, function_cpuCostTime, function_wallClockTime, and p50/p90/p99 percentile metrics</p>
+                     * <p>List of metric names: function_requestCount, function_cpuCostTime, function_wallClockTime, and p50/p90/p99 percentile metrics.</p>
                      */
                     std::vector<std::string> m_metricNames;
                     bool m_metricNamesHasBeenSet;
@@ -292,7 +292,7 @@ namespace TencentCloud
                     bool m_filtersHasBeenSet;
 
                     /**
-                     * <p>Statistical region: global, mainland, overseas</p>
+                     * <p>Statistical region: global, mainland, and overseas.</p>
                      */
                     std::string m_area;
                     bool m_areaHasBeenSet;

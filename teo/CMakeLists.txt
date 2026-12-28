@@ -505,6 +505,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/CreateEdgeKVNamespaceRequest.h
   include/tencentcloud/teo/v20220901/model/SecurityConfig.h
   include/tencentcloud/teo/v20220901/model/CreateSecurityIPGroupRequest.h
+  include/tencentcloud/teo/v20220901/model/CheckResourceRequest.h
   include/tencentcloud/teo/v20220901/model/ModifyPlanRequest.h
   include/tencentcloud/teo/v20220901/model/DescribeOriginACLResponse.h
   include/tencentcloud/teo/v20220901/model/SharedCNAMEInfo.h
@@ -610,7 +611,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/DeleteApplicationProxyRuleResponse.h
   include/tencentcloud/teo/v20220901/model/DescribeTopFunctionAnalysisDataRequest.h
   include/tencentcloud/teo/v20220901/model/URLPath.h
-  include/tencentcloud/teo/v20220901/model/DeleteAccelerationDomainsResponse.h
+  include/tencentcloud/teo/v20220901/model/DeleteFunctionRulesResponse.h
   include/tencentcloud/teo/v20220901/model/ExceptionRules.h
   include/tencentcloud/teo/v20220901/model/ExceptConfig.h
   include/tencentcloud/teo/v20220901/model/RedirectActionParameters.h
@@ -908,7 +909,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/CreateApplicationProxyRuleRequest.h
   include/tencentcloud/teo/v20220901/model/JustInTimeTranscodeTemplate.h
   include/tencentcloud/teo/v20220901/model/ModifyInferenceServiceResponse.h
-  include/tencentcloud/teo/v20220901/model/DescribeDnsRecordsResponse.h
+  include/tencentcloud/teo/v20220901/model/DDosProtectionConfig.h
   include/tencentcloud/teo/v20220901/model/CreateWebSecurityTemplateRequest.h
   include/tencentcloud/teo/v20220901/model/CreateL4ProxyRequest.h
   include/tencentcloud/teo/v20220901/model/InferenceEnvironmentVariable.h
@@ -984,7 +985,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/OfflineCacheParameters.h
   include/tencentcloud/teo/v20220901/model/CustomActionParameters.h
   include/tencentcloud/teo/v20220901/model/DeleteAliasDomainRequest.h
-  include/tencentcloud/teo/v20220901/model/DeleteFunctionRulesResponse.h
+  include/tencentcloud/teo/v20220901/model/DeleteAccelerationDomainsResponse.h
   include/tencentcloud/teo/v20220901/model/DescribeTopL7AnalysisDataResponse.h
   include/tencentcloud/teo/v20220901/model/DescribeInferenceDomainsRequest.h
   include/tencentcloud/teo/v20220901/model/DeleteMultiPathGatewayLineRequest.h
@@ -1071,7 +1072,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/AliasDomain.h
   include/tencentcloud/teo/v20220901/model/ImportZoneConfigRequest.h
   include/tencentcloud/teo/v20220901/model/IpTableRule.h
-  include/tencentcloud/teo/v20220901/model/DDosProtectionConfig.h
+  include/tencentcloud/teo/v20220901/model/DescribeDnsRecordsResponse.h
   include/tencentcloud/teo/v20220901/model/UserRiskProfile.h
   include/tencentcloud/teo/v20220901/model/ModifyFunctionRuleRequest.h
   include/tencentcloud/teo/v20220901/model/DescribeSecurityIPGroupResponse.h
@@ -1213,6 +1214,7 @@ set(teo_public_header_model
   include/tencentcloud/teo/v20220901/model/CheckCnameStatusRequest.h
   include/tencentcloud/teo/v20220901/model/CheckFreeCertificateVerificationRequest.h
   include/tencentcloud/teo/v20220901/model/DetectLengthLimitCondition.h
+  include/tencentcloud/teo/v20220901/model/CheckResourceResponse.h
   include/tencentcloud/teo/v20220901/model/InferenceService.h
   include/tencentcloud/teo/v20220901/model/DeleteInferenceAPITokenResponse.h
   include/tencentcloud/teo/v20220901/model/ModifySecurityAPIResourceResponse.h
@@ -1737,6 +1739,7 @@ set(teo_src
   src/v20220901/model/CreateEdgeKVNamespaceRequest.cpp
   src/v20220901/model/SecurityConfig.cpp
   src/v20220901/model/CreateSecurityIPGroupRequest.cpp
+  src/v20220901/model/CheckResourceRequest.cpp
   src/v20220901/model/ModifyPlanRequest.cpp
   src/v20220901/model/DescribeOriginACLResponse.cpp
   src/v20220901/model/SharedCNAMEInfo.cpp
@@ -1842,7 +1845,7 @@ set(teo_src
   src/v20220901/model/DeleteApplicationProxyRuleResponse.cpp
   src/v20220901/model/DescribeTopFunctionAnalysisDataRequest.cpp
   src/v20220901/model/URLPath.cpp
-  src/v20220901/model/DeleteAccelerationDomainsResponse.cpp
+  src/v20220901/model/DeleteFunctionRulesResponse.cpp
   src/v20220901/model/ExceptionRules.cpp
   src/v20220901/model/ExceptConfig.cpp
   src/v20220901/model/RedirectActionParameters.cpp
@@ -2140,7 +2143,7 @@ set(teo_src
   src/v20220901/model/CreateApplicationProxyRuleRequest.cpp
   src/v20220901/model/JustInTimeTranscodeTemplate.cpp
   src/v20220901/model/ModifyInferenceServiceResponse.cpp
-  src/v20220901/model/DescribeDnsRecordsResponse.cpp
+  src/v20220901/model/DDosProtectionConfig.cpp
   src/v20220901/model/CreateWebSecurityTemplateRequest.cpp
   src/v20220901/model/CreateL4ProxyRequest.cpp
   src/v20220901/model/InferenceEnvironmentVariable.cpp
@@ -2216,7 +2219,7 @@ set(teo_src
   src/v20220901/model/OfflineCacheParameters.cpp
   src/v20220901/model/CustomActionParameters.cpp
   src/v20220901/model/DeleteAliasDomainRequest.cpp
-  src/v20220901/model/DeleteFunctionRulesResponse.cpp
+  src/v20220901/model/DeleteAccelerationDomainsResponse.cpp
   src/v20220901/model/DescribeTopL7AnalysisDataResponse.cpp
   src/v20220901/model/DescribeInferenceDomainsRequest.cpp
   src/v20220901/model/DeleteMultiPathGatewayLineRequest.cpp
@@ -2303,7 +2306,7 @@ set(teo_src
   src/v20220901/model/AliasDomain.cpp
   src/v20220901/model/ImportZoneConfigRequest.cpp
   src/v20220901/model/IpTableRule.cpp
-  src/v20220901/model/DDosProtectionConfig.cpp
+  src/v20220901/model/DescribeDnsRecordsResponse.cpp
   src/v20220901/model/UserRiskProfile.cpp
   src/v20220901/model/ModifyFunctionRuleRequest.cpp
   src/v20220901/model/DescribeSecurityIPGroupResponse.cpp
@@ -2445,6 +2448,7 @@ set(teo_src
   src/v20220901/model/CheckCnameStatusRequest.cpp
   src/v20220901/model/CheckFreeCertificateVerificationRequest.cpp
   src/v20220901/model/DetectLengthLimitCondition.cpp
+  src/v20220901/model/CheckResourceResponse.cpp
   src/v20220901/model/InferenceService.cpp
   src/v20220901/model/DeleteInferenceAPITokenResponse.cpp
   src/v20220901/model/ModifySecurityAPIResourceResponse.cpp

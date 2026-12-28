@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool MetricNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Cumulative value over the interval</p>
-                     * @return Sum <p>Cumulative value over the interval</p>
+                     * 获取<p>Cumulative value over the interval.</p>
+                     * @return Sum <p>Cumulative value over the interval.</p>
                      * 
                      */
                     double GetSum() const;
 
                     /**
-                     * 设置<p>Cumulative value over the interval</p>
-                     * @param _sum <p>Cumulative value over the interval</p>
+                     * 设置<p>Cumulative value over the interval.</p>
+                     * @param _sum <p>Cumulative value over the interval.</p>
                      * 
                      */
                     void SetSum(const double& _sum);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool SumHasBeenSet() const;
 
                     /**
-                     * 获取<p>Maximum value over the interval</p>
-                     * @return Max <p>Maximum value over the interval</p>
+                     * 获取<p>Maximum value over the interval.</p>
+                     * @return Max <p>Maximum value over the interval.</p>
                      * 
                      */
                     double GetMax() const;
 
                     /**
-                     * 设置<p>Maximum value over the interval</p>
-                     * @param _max <p>Maximum value over the interval</p>
+                     * 设置<p>Maximum value over the interval.</p>
+                     * @param _max <p>Maximum value over the interval.</p>
                      * 
                      */
                     void SetMax(const double& _max);
@@ -111,15 +111,15 @@ namespace TencentCloud
                     bool MaxHasBeenSet() const;
 
                     /**
-                     * 获取<p>Average value over the interval</p>
-                     * @return Avg <p>Average value over the interval</p>
+                     * 获取<p>Average value over the interval.</p>
+                     * @return Avg <p>Average value over the interval.</p>
                      * 
                      */
                     double GetAvg() const;
 
                     /**
-                     * 设置<p>Average value over the interval</p>
-                     * @param _avg <p>Average value over the interval</p>
+                     * 设置<p>Average value over the interval.</p>
+                     * @param _avg <p>Average value over the interval.</p>
                      * 
                      */
                     void SetAvg(const double& _avg);
@@ -132,15 +132,15 @@ namespace TencentCloud
                     bool AvgHasBeenSet() const;
 
                     /**
-                     * 获取<p>Time series detail points</p>
-                     * @return Detail <p>Time series detail points</p>
+                     * 获取<p>Time series data points.</p>
+                     * @return Detail <p>Time series data points.</p>
                      * 
                      */
                     std::vector<TimingDetail> GetDetail() const;
 
                     /**
-                     * 设置<p>Time series detail points</p>
-                     * @param _detail <p>Time series detail points</p>
+                     * 设置<p>Time series data points.</p>
+                     * @param _detail <p>Time series data points.</p>
                      * 
                      */
                     void SetDetail(const std::vector<TimingDetail>& _detail);
@@ -161,25 +161,25 @@ namespace TencentCloud
                     bool m_metricNameHasBeenSet;
 
                     /**
-                     * <p>Cumulative value over the interval</p>
+                     * <p>Cumulative value over the interval.</p>
                      */
                     double m_sum;
                     bool m_sumHasBeenSet;
 
                     /**
-                     * <p>Maximum value over the interval</p>
+                     * <p>Maximum value over the interval.</p>
                      */
                     double m_max;
                     bool m_maxHasBeenSet;
 
                     /**
-                     * <p>Average value over the interval</p>
+                     * <p>Average value over the interval.</p>
                      */
                     double m_avg;
                     bool m_avgHasBeenSet;
 
                     /**
-                     * <p>Time series detail points</p>
+                     * <p>Time series data points.</p>
                      */
                     std::vector<TimingDetail> m_detail;
                     bool m_detailHasBeenSet;

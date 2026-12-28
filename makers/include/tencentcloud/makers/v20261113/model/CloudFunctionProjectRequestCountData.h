@@ -37,7 +37,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Response body of cloud function and Agent request count aggregated by project
+                * Response body of cloud function and Agent request counts aggregated by project
                 */
                 class CloudFunctionProjectRequestCountData : public AbstractModel
                 {
@@ -49,15 +49,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Site region: mainland or intl</p>
-                     * @return Site <p>Site region: mainland or intl</p>
+                     * 获取<p>Site region. Valid values: mainland and intl.</p>
+                     * @return Site <p>Site region. Valid values: mainland and intl.</p>
                      * 
                      */
                     std::string GetSite() const;
 
                     /**
-                     * 设置<p>Site region: mainland or intl</p>
-                     * @param _site <p>Site region: mainland or intl</p>
+                     * 设置<p>Site region. Valid values: mainland and intl.</p>
+                     * @param _site <p>Site region. Valid values: mainland and intl.</p>
                      * 
                      */
                     void SetSite(const std::string& _site);
@@ -70,15 +70,15 @@ namespace TencentCloud
                     bool SiteHasBeenSet() const;
 
                     /**
-                     * 获取<p>Query scope</p>
-                     * @return Scope <p>Query scope</p>
+                     * 获取<p>Query scope.</p>
+                     * @return Scope <p>Query scope.</p>
                      * 
                      */
                     CloudFunctionProjectRequestCountScope GetScope() const;
 
                     /**
-                     * 设置<p>Query scope</p>
-                     * @param _scope <p>Query scope</p>
+                     * 设置<p>Query scope.</p>
+                     * @param _scope <p>Query scope.</p>
                      * 
                      */
                     void SetScope(const CloudFunctionProjectRequestCountScope& _scope);
@@ -91,15 +91,15 @@ namespace TencentCloud
                     bool ScopeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Aligned query start UTC millisecond timestamp</p>
-                     * @return StartTime <p>Aligned query start UTC millisecond timestamp</p>
+                     * 获取<p>Aligned query start UTC timestamp in milliseconds.</p>
+                     * @return StartTime <p>Aligned query start UTC timestamp in milliseconds.</p>
                      * 
                      */
                     int64_t GetStartTime() const;
 
                     /**
-                     * 设置<p>Aligned query start UTC millisecond timestamp</p>
-                     * @param _startTime <p>Aligned query start UTC millisecond timestamp</p>
+                     * 设置<p>Aligned query start UTC timestamp in milliseconds.</p>
+                     * @param _startTime <p>Aligned query start UTC timestamp in milliseconds.</p>
                      * 
                      */
                     void SetStartTime(const int64_t& _startTime);
@@ -112,15 +112,15 @@ namespace TencentCloud
                     bool StartTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Aligned query end UTC millisecond timestamp</p>
-                     * @return EndTime <p>Aligned query end UTC millisecond timestamp</p>
+                     * 获取<p>Aligned query end UTC timestamp in milliseconds.</p>
+                     * @return EndTime <p>Aligned query end UTC timestamp in milliseconds.</p>
                      * 
                      */
                     int64_t GetEndTime() const;
 
                     /**
-                     * 设置<p>Aligned query end UTC millisecond timestamp</p>
-                     * @param _endTime <p>Aligned query end UTC millisecond timestamp</p>
+                     * 设置<p>Aligned query end UTC timestamp in milliseconds.</p>
+                     * @param _endTime <p>Aligned query end UTC timestamp in milliseconds.</p>
                      * 
                      */
                     void SetEndTime(const int64_t& _endTime);
@@ -133,15 +133,15 @@ namespace TencentCloud
                     bool EndTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>List of projects sorted by request count in descending order, up to 1,000 entries</p>
-                     * @return Items <p>List of projects sorted by request count in descending order, up to 1,000 entries</p>
+                     * 获取<p>List of projects sorted by request count in descending order, with a maximum of 1,000 entries.</p>
+                     * @return Items <p>List of projects sorted by request count in descending order, with a maximum of 1,000 entries.</p>
                      * 
                      */
                     std::vector<CloudFunctionProjectRequestCountItem> GetItems() const;
 
                     /**
-                     * 设置<p>List of projects sorted by request count in descending order, up to 1,000 entries</p>
-                     * @param _items <p>List of projects sorted by request count in descending order, up to 1,000 entries</p>
+                     * 设置<p>List of projects sorted by request count in descending order, with a maximum of 1,000 entries.</p>
+                     * @param _items <p>List of projects sorted by request count in descending order, with a maximum of 1,000 entries.</p>
                      * 
                      */
                     void SetItems(const std::vector<CloudFunctionProjectRequestCountItem>& _items);
@@ -156,31 +156,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Site region: mainland or intl</p>
+                     * <p>Site region. Valid values: mainland and intl.</p>
                      */
                     std::string m_site;
                     bool m_siteHasBeenSet;
 
                     /**
-                     * <p>Query scope</p>
+                     * <p>Query scope.</p>
                      */
                     CloudFunctionProjectRequestCountScope m_scope;
                     bool m_scopeHasBeenSet;
 
                     /**
-                     * <p>Aligned query start UTC millisecond timestamp</p>
+                     * <p>Aligned query start UTC timestamp in milliseconds.</p>
                      */
                     int64_t m_startTime;
                     bool m_startTimeHasBeenSet;
 
                     /**
-                     * <p>Aligned query end UTC millisecond timestamp</p>
+                     * <p>Aligned query end UTC timestamp in milliseconds.</p>
                      */
                     int64_t m_endTime;
                     bool m_endTimeHasBeenSet;
 
                     /**
-                     * <p>List of projects sorted by request count in descending order, up to 1,000 entries</p>
+                     * <p>List of projects sorted by request count in descending order, with a maximum of 1,000 entries.</p>
                      */
                     std::vector<CloudFunctionProjectRequestCountItem> m_items;
                     bool m_itemsHasBeenSet;

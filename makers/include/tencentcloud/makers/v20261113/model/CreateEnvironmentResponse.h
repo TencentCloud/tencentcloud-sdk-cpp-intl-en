@@ -44,8 +44,8 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Identifier of the created environment</p>
-                     * @return Slug <p>Identifier of the created environment</p>
+                     * 获取<p>ID of the created environment.</p>
+                     * @return Slug <p>ID of the created environment.</p>
                      * 
                      */
                     std::string GetSlug() const;
@@ -60,7 +60,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Identifier of the created environment</p>
+                     * <p>ID of the created environment.</p>
                      */
                     std::string m_slug;
                     bool m_slugHasBeenSet;

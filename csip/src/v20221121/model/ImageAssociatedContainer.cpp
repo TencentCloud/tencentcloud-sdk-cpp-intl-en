@@ -33,7 +33,8 @@ ImageAssociatedContainer::ImageAssociatedContainer() :
     m_clusterStatusHasBeenSet(false),
     m_cmdHasBeenSet(false),
     m_podIdHasBeenSet(false),
-    m_clusterCaMd5HasBeenSet(false)
+    m_clusterCaMd5HasBeenSet(false),
+    m_containerStatusHasBeenSet(false)
 {
 }
 
@@ -172,6 +173,16 @@ CoreInternalOutcome ImageAssociatedContainer::Deserialize(const rapidjson::Value
         m_clusterCaMd5HasBeenSet = true;
     }
 
+    if (value.HasMember("ContainerStatus") && !value["ContainerStatus"].IsNull())
+    {
+        if (!value["ContainerStatus"].IsString())
+        {
+            return CoreInternalOutcome(Core::Error("response `ImageAssociatedContainer.ContainerStatus` IsString=false incorrectly").SetRequestId(requestId));
+        }
+        m_containerStatus = string(value["ContainerStatus"].GetString());
+        m_containerStatusHasBeenSet = true;
+    }
+
 
     return CoreInternalOutcome(true);
 }
@@ -281,6 +292,14 @@ void ImageAssociatedContainer::ToJsonObject(rapidjson::Value &value, rapidjson::
         string key = "ClusterCaMd5";
         iKey.SetString(key.c_str(), allocator);
         value.AddMember(iKey, rapidjson::Value(m_clusterCaMd5.c_str(), allocator).Move(), allocator);
+    }
+
+    if (m_containerStatusHasBeenSet)
+    {
+        rapidjson::Value iKey(rapidjson::kStringType);
+        string key = "ContainerStatus";
+        iKey.SetString(key.c_str(), allocator);
+        value.AddMember(iKey, rapidjson::Value(m_containerStatus.c_str(), allocator).Move(), allocator);
     }
 
 }
@@ -492,5 +511,21 @@ void ImageAssociatedContainer::SetClusterCaMd5(const string& _clusterCaMd5)
 bool ImageAssociatedContainer::ClusterCaMd5HasBeenSet() const
 {
     return m_clusterCaMd5HasBeenSet;
+}
+
+string ImageAssociatedContainer::GetContainerStatus() const
+{
+    return m_containerStatus;
+}
+
+void ImageAssociatedContainer::SetContainerStatus(const string& _containerStatus)
+{
+    m_containerStatus = _containerStatus;
+    m_containerStatusHasBeenSet = true;
+}
+
+bool ImageAssociatedContainer::ContainerStatusHasBeenSet() const
+{
+    return m_containerStatusHasBeenSet;
 }
 

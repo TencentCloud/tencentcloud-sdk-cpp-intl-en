@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Top items of cloud function and Agent request paths
+                * Top request paths of cloud functions and agents.
                 */
                 class CloudFunctionPathTopItem : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Request path</p>
-                     * @return Path <p>Request path</p>
+                     * 获取<p>Request path.</p>
+                     * @return Path <p>Request path.</p>
                      * 
                      */
                     std::string GetPath() const;
 
                     /**
-                     * 设置<p>Request path</p>
-                     * @param _path <p>Request path</p>
+                     * 设置<p>Request path.</p>
+                     * @param _path <p>Request path.</p>
                      * 
                      */
                     void SetPath(const std::string& _path);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool PathHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of invocations</p>
-                     * @return Calls <p>Number of invocations</p>
+                     * 获取<p>Number of calls.</p>
+                     * @return Calls <p>Number of calls.</p>
                      * 
                      */
                     int64_t GetCalls() const;
 
                     /**
-                     * 设置<p>Number of invocations</p>
-                     * @param _calls <p>Number of invocations</p>
+                     * 设置<p>Number of calls.</p>
+                     * @param _calls <p>Number of calls.</p>
                      * 
                      */
                     void SetCalls(const int64_t& _calls);
@@ -91,13 +91,13 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Request path</p>
+                     * <p>Request path.</p>
                      */
                     std::string m_path;
                     bool m_pathHasBeenSet;
 
                     /**
-                     * <p>Number of invocations</p>
+                     * <p>Number of calls.</p>
                      */
                     int64_t m_calls;
                     bool m_callsHasBeenSet;

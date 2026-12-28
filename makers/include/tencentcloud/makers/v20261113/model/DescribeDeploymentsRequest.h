@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Query by deployment ID</p>
-                     * @return DeploymentIds <p>Query by deployment ID</p>
+                     * 获取<p>Query by deployment ID.</p>
+                     * @return DeploymentIds <p>Query by deployment ID.</p>
                      * 
                      */
                     std::vector<std::string> GetDeploymentIds() const;
 
                     /**
-                     * 设置<p>Query by deployment ID</p>
-                     * @param _deploymentIds <p>Query by deployment ID</p>
+                     * 设置<p>Query by deployment ID.</p>
+                     * @param _deploymentIds <p>Query by deployment ID.</p>
                      * 
                      */
                     void SetDeploymentIds(const std::vector<std::string>& _deploymentIds);
@@ -268,7 +268,7 @@ namespace TencentCloud
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * <p>Query by deployment ID</p>
+                     * <p>Query by deployment ID.</p>
                      */
                     std::vector<std::string> m_deploymentIds;
                     bool m_deploymentIdsHasBeenSet;

@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Image scanning cycle configuration
+                * Image scan cycle configuration
                 */
                 class ImageScanScheduleConfig : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Cycle type</p><p>Enumeration values:</p><ul><li>DAILY: Daily</li><li>WEEKLY: Weekly</li><li>MONTHLY: Monthly</li></ul>
-                     * @return CycleType <p>Cycle type</p><p>Enumeration values:</p><ul><li>DAILY: Daily</li><li>WEEKLY: Weekly</li><li>MONTHLY: Monthly</li></ul>
+                     * 获取<p>Cycle type.</p><p>Valid values:</p><ul><li>DAILY: Daily</li><li>WEEKLY: Weekly</li><li>MONTHLY: Monthly</li></ul>
+                     * @return CycleType <p>Cycle type.</p><p>Valid values:</p><ul><li>DAILY: Daily</li><li>WEEKLY: Weekly</li><li>MONTHLY: Monthly</li></ul>
                      * 
                      */
                     std::string GetCycleType() const;
 
                     /**
-                     * 设置<p>Cycle type</p><p>Enumeration values:</p><ul><li>DAILY: Daily</li><li>WEEKLY: Weekly</li><li>MONTHLY: Monthly</li></ul>
-                     * @param _cycleType <p>Cycle type</p><p>Enumeration values:</p><ul><li>DAILY: Daily</li><li>WEEKLY: Weekly</li><li>MONTHLY: Monthly</li></ul>
+                     * 设置<p>Cycle type.</p><p>Valid values:</p><ul><li>DAILY: Daily</li><li>WEEKLY: Weekly</li><li>MONTHLY: Monthly</li></ul>
+                     * @param _cycleType <p>Cycle type.</p><p>Valid values:</p><ul><li>DAILY: Daily</li><li>WEEKLY: Weekly</li><li>MONTHLY: Monthly</li></ul>
                      * 
                      */
                     void SetCycleType(const std::string& _cycleType);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool CycleTypeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Specific date. For weekly type: 1-7 (Monday to Sunday); for monthly type: 1-31; disabled for daily type.</p>
-                     * @return CycleDays <p>Specific date. For weekly type: 1-7 (Monday to Sunday); for monthly type: 1-31; disabled for daily type.</p>
+                     * 获取<p>Specific date. For the weekly type: 1-7 (Monday to Sunday); For the monthly type: 1-31; Not applicable for the daily type.</p>
+                     * @return CycleDays <p>Specific date. For the weekly type: 1-7 (Monday to Sunday); For the monthly type: 1-31; Not applicable for the daily type.</p>
                      * 
                      */
                     std::vector<uint64_t> GetCycleDays() const;
 
                     /**
-                     * 设置<p>Specific date. For weekly type: 1-7 (Monday to Sunday); for monthly type: 1-31; disabled for daily type.</p>
-                     * @param _cycleDays <p>Specific date. For weekly type: 1-7 (Monday to Sunday); for monthly type: 1-31; disabled for daily type.</p>
+                     * 设置<p>Specific date. For the weekly type: 1-7 (Monday to Sunday); For the monthly type: 1-31; Not applicable for the daily type.</p>
+                     * @param _cycleDays <p>Specific date. For the weekly type: 1-7 (Monday to Sunday); For the monthly type: 1-31; Not applicable for the daily type.</p>
                      * 
                      */
                     void SetCycleDays(const std::vector<uint64_t>& _cycleDays);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool CycleDaysHasBeenSet() const;
 
                     /**
-                     * 获取<p>Scan start time</p><p>Parameter format: hh:mm</p>
-                     * @return StartTime <p>Scan start time</p><p>Parameter format: hh:mm</p>
+                     * 获取<p>Scan start time.</p><p>Parameter format: hh:mm</p>
+                     * @return StartTime <p>Scan start time.</p><p>Parameter format: hh:mm</p>
                      * 
                      */
                     std::string GetStartTime() const;
 
                     /**
-                     * 设置<p>Scan start time</p><p>Parameter format: hh:mm</p>
-                     * @param _startTime <p>Scan start time</p><p>Parameter format: hh:mm</p>
+                     * 设置<p>Scan start time.</p><p>Parameter format: hh:mm</p>
+                     * @param _startTime <p>Scan start time.</p><p>Parameter format: hh:mm</p>
                      * 
                      */
                     void SetStartTime(const std::string& _startTime);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool StartTimeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Time zone</p>
-                     * @return Timezone <p>Time zone</p>
+                     * 获取<p>Time zone.</p>
+                     * @return Timezone <p>Time zone.</p>
                      * 
                      */
                     std::string GetTimezone() const;
 
                     /**
-                     * 设置<p>Time zone</p>
-                     * @param _timezone <p>Time zone</p>
+                     * 设置<p>Time zone.</p>
+                     * @param _timezone <p>Time zone.</p>
                      * 
                      */
                     void SetTimezone(const std::string& _timezone);
@@ -133,25 +133,25 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Cycle type</p><p>Enumeration values:</p><ul><li>DAILY: Daily</li><li>WEEKLY: Weekly</li><li>MONTHLY: Monthly</li></ul>
+                     * <p>Cycle type.</p><p>Valid values:</p><ul><li>DAILY: Daily</li><li>WEEKLY: Weekly</li><li>MONTHLY: Monthly</li></ul>
                      */
                     std::string m_cycleType;
                     bool m_cycleTypeHasBeenSet;
 
                     /**
-                     * <p>Specific date. For weekly type: 1-7 (Monday to Sunday); for monthly type: 1-31; disabled for daily type.</p>
+                     * <p>Specific date. For the weekly type: 1-7 (Monday to Sunday); For the monthly type: 1-31; Not applicable for the daily type.</p>
                      */
                     std::vector<uint64_t> m_cycleDays;
                     bool m_cycleDaysHasBeenSet;
 
                     /**
-                     * <p>Scan start time</p><p>Parameter format: hh:mm</p>
+                     * <p>Scan start time.</p><p>Parameter format: hh:mm</p>
                      */
                     std::string m_startTime;
                     bool m_startTimeHasBeenSet;
 
                     /**
-                     * <p>Time zone</p>
+                     * <p>Time zone.</p>
                      */
                     std::string m_timezone;
                     bool m_timezoneHasBeenSet;

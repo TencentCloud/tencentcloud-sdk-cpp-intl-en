@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Only query these domain names. If not passed, return the domain name under the project.</p>
-                     * @return CustomDomains <p>Only query these domain names. If not passed, return the domain name under the project.</p>
+                     * 获取<p>Only query these domains. If not specified, all domains under the project are returned.</p>
+                     * @return CustomDomains <p>Only query these domains. If not specified, all domains under the project are returned.</p>
                      * 
                      */
                     std::vector<CustomDomainInput> GetCustomDomains() const;
 
                     /**
-                     * 设置<p>Only query these domain names. If not passed, return the domain name under the project.</p>
-                     * @param _customDomains <p>Only query these domain names. If not passed, return the domain name under the project.</p>
+                     * 设置<p>Only query these domains. If not specified, all domains under the project are returned.</p>
+                     * @param _customDomains <p>Only query these domains. If not specified, all domains under the project are returned.</p>
                      * 
                      */
                     void SetCustomDomains(const std::vector<CustomDomainInput>& _customDomains);
@@ -121,7 +121,7 @@ namespace TencentCloud
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * <p>Only query these domain names. If not passed, return the domain name under the project.</p>
+                     * <p>Only query these domains. If not specified, all domains under the project are returned.</p>
                      */
                     std::vector<CustomDomainInput> m_customDomains;
                     bool m_customDomainsHasBeenSet;

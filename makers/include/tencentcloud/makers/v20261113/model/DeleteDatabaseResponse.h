@@ -58,8 +58,8 @@ namespace TencentCloud
                     bool DatabaseIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>DELETED on success.</p><p>DELETED on success</p>
-                     * @return Status <p>DELETED on success.</p><p>DELETED on success</p>
+                     * 获取<p>DELETED if the operation is successful.</p><p>DELETED if the operation is successful.</p>
+                     * @return Status <p>DELETED if the operation is successful.</p><p>DELETED if the operation is successful.</p>
                      * 
                      */
                     std::string GetStatus() const;
@@ -80,7 +80,7 @@ namespace TencentCloud
                     bool m_databaseIdHasBeenSet;
 
                     /**
-                     * <p>DELETED on success.</p><p>DELETED on success</p>
+                     * <p>DELETED if the operation is successful.</p><p>DELETED if the operation is successful.</p>
                      */
                     std::string m_status;
                     bool m_statusHasBeenSet;

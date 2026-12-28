@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Query scope for the number of cloud function and Agent requests aggregated by project
+                * Scope for querying the number of cloud function and Agent requests aggregated by project
                 */
                 class CloudFunctionProjectRequestCountScope : public AbstractModel
                 {

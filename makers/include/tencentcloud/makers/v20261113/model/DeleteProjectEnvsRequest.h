@@ -86,15 +86,15 @@ namespace TencentCloud
                     bool ProjectIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Environment variables to delete. Pass Key (or Id). Value is required but not used for matching.</p>
-                     * @return EnvVars <p>Environment variables to delete. Pass Key (or Id). Value is required but not used for matching.</p>
+                     * 获取<p>Environment variables to delete. Pass the Key (or Id). Value is required but is not used for matching.</p>
+                     * @return EnvVars <p>Environment variables to delete. Pass the Key (or Id). Value is required but is not used for matching.</p>
                      * 
                      */
                     std::vector<EnvVar> GetEnvVars() const;
 
                     /**
-                     * 设置<p>Environment variables to delete. Pass Key (or Id). Value is required but not used for matching.</p>
-                     * @param _envVars <p>Environment variables to delete. Pass Key (or Id). Value is required but not used for matching.</p>
+                     * 设置<p>Environment variables to delete. Pass the Key (or Id). Value is required but is not used for matching.</p>
+                     * @param _envVars <p>Environment variables to delete. Pass the Key (or Id). Value is required but is not used for matching.</p>
                      * 
                      */
                     void SetEnvVars(const std::vector<EnvVar>& _envVars);
@@ -121,7 +121,7 @@ namespace TencentCloud
                     bool m_projectIdHasBeenSet;
 
                     /**
-                     * <p>Environment variables to delete. Pass Key (or Id). Value is required but not used for matching.</p>
+                     * <p>Environment variables to delete. Pass the Key (or Id). Value is required but is not used for matching.</p>
                      */
                     std::vector<EnvVar> m_envVars;
                     bool m_envVarsHasBeenSet;
