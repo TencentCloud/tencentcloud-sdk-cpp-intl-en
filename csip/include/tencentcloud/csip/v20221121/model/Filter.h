@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Query quantity limit</p>
-                     * @return Limit <p>Query quantity limit</p>
+                     * 获取<p>Query quantity limit.</p>
+                     * @return Limit <p>Query quantity limit.</p>
                      * 
                      */
                     int64_t GetLimit() const;
 
                     /**
-                     * 设置<p>Query quantity limit</p>
-                     * @param _limit <p>Query quantity limit</p>
+                     * 设置<p>Query quantity limit.</p>
+                     * @param _limit <p>Query quantity limit.</p>
                      * 
                      */
                     void SetLimit(const int64_t& _limit);
@@ -69,15 +69,15 @@ namespace TencentCloud
                     bool LimitHasBeenSet() const;
 
                     /**
-                     * 获取<p>Query offset</p>
-                     * @return Offset <p>Query offset</p>
+                     * 获取<p>Query offset.</p>
+                     * @return Offset <p>Query offset.</p>
                      * 
                      */
                     int64_t GetOffset() const;
 
                     /**
-                     * 设置<p>Query offset</p>
-                     * @param _offset <p>Query offset</p>
+                     * 设置<p>Query offset.</p>
+                     * @param _offset <p>Query offset.</p>
                      * 
                      */
                     void SetOffset(const int64_t& _offset);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool OffsetHasBeenSet() const;
 
                     /**
-                     * 获取<p>Sort order: asc for ascending or desc for descending.</p>
-                     * @return Order <p>Sort order: asc for ascending or desc for descending.</p>
+                     * 获取<p>Sorting order: asc for ascending, desc for descending.</p>
+                     * @return Order <p>Sorting order: asc for ascending, desc for descending.</p>
                      * 
                      */
                     std::string GetOrder() const;
 
                     /**
-                     * 设置<p>Sort order: asc for ascending or desc for descending.</p>
-                     * @param _order <p>Sort order: asc for ascending or desc for descending.</p>
+                     * 设置<p>Sorting order: asc for ascending, desc for descending.</p>
+                     * @param _order <p>Sorting order: asc for ascending, desc for descending.</p>
                      * 
                      */
                     void SetOrder(const std::string& _order);
@@ -111,15 +111,15 @@ namespace TencentCloud
                     bool OrderHasBeenSet() const;
 
                     /**
-                     * 获取<p>Field to sort by</p>
-                     * @return By <p>Field to sort by</p>
+                     * 获取<p>Field to sort by.</p>
+                     * @return By <p>Field to sort by.</p>
                      * 
                      */
                     std::string GetBy() const;
 
                     /**
-                     * 设置<p>Field to sort by</p>
-                     * @param _by <p>Field to sort by</p>
+                     * 设置<p>Field to sort by.</p>
+                     * @param _by <p>Field to sort by.</p>
                      * 
                      */
                     void SetBy(const std::string& _by);
@@ -132,15 +132,15 @@ namespace TencentCloud
                     bool ByHasBeenSet() const;
 
                     /**
-                     * 获取<p>Columns and content to filter</p>
-                     * @return Filters <p>Columns and content to filter</p>
+                     * 获取<p>Filter columns and content.</p>
+                     * @return Filters <p>Filter columns and content.</p>
                      * 
                      */
                     std::vector<WhereFilter> GetFilters() const;
 
                     /**
-                     * 设置<p>Columns and content to filter</p>
-                     * @param _filters <p>Columns and content to filter</p>
+                     * 设置<p>Filter columns and content.</p>
+                     * @param _filters <p>Filter columns and content.</p>
                      * 
                      */
                     void SetFilters(const std::vector<WhereFilter>& _filters);
@@ -197,31 +197,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Query quantity limit</p>
+                     * <p>Query quantity limit.</p>
                      */
                     int64_t m_limit;
                     bool m_limitHasBeenSet;
 
                     /**
-                     * <p>Query offset</p>
+                     * <p>Query offset.</p>
                      */
                     int64_t m_offset;
                     bool m_offsetHasBeenSet;
 
                     /**
-                     * <p>Sort order: asc for ascending or desc for descending.</p>
+                     * <p>Sorting order: asc for ascending, desc for descending.</p>
                      */
                     std::string m_order;
                     bool m_orderHasBeenSet;
 
                     /**
-                     * <p>Field to sort by</p>
+                     * <p>Field to sort by.</p>
                      */
                     std::string m_by;
                     bool m_byHasBeenSet;
 
                     /**
-                     * <p>Columns and content to filter</p>
+                     * <p>Filter columns and content.</p>
                      */
                     std::vector<WhereFilter> m_filters;
                     bool m_filtersHasBeenSet;

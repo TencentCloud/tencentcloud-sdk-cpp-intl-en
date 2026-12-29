@@ -267,6 +267,8 @@
 #include <tencentcloud/teo/v20220901/model/DescribeInferenceServiceDeploymentLogsResponse.h>
 #include <tencentcloud/teo/v20220901/model/DescribeInferenceServiceDeploymentRecordsRequest.h>
 #include <tencentcloud/teo/v20220901/model/DescribeInferenceServiceDeploymentRecordsResponse.h>
+#include <tencentcloud/teo/v20220901/model/DescribeInferenceServiceInstancesRequest.h>
+#include <tencentcloud/teo/v20220901/model/DescribeInferenceServiceInstancesResponse.h>
 #include <tencentcloud/teo/v20220901/model/DescribeInferenceServiceMonitorDataRequest.h>
 #include <tencentcloud/teo/v20220901/model/DescribeInferenceServiceMonitorDataResponse.h>
 #include <tencentcloud/teo/v20220901/model/DescribeInferenceServicesRequest.h>
@@ -905,6 +907,9 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribeInferenceServiceDeploymentRecordsResponse> DescribeInferenceServiceDeploymentRecordsOutcome;
                 typedef std::future<DescribeInferenceServiceDeploymentRecordsOutcome> DescribeInferenceServiceDeploymentRecordsOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::DescribeInferenceServiceDeploymentRecordsRequest&, DescribeInferenceServiceDeploymentRecordsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeInferenceServiceDeploymentRecordsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribeInferenceServiceInstancesResponse> DescribeInferenceServiceInstancesOutcome;
+                typedef std::future<DescribeInferenceServiceInstancesOutcome> DescribeInferenceServiceInstancesOutcomeCallable;
+                typedef std::function<void(const TeoClient*, const Model::DescribeInferenceServiceInstancesRequest&, DescribeInferenceServiceInstancesOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeInferenceServiceInstancesAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribeInferenceServiceMonitorDataResponse> DescribeInferenceServiceMonitorDataOutcome;
                 typedef std::future<DescribeInferenceServiceMonitorDataOutcome> DescribeInferenceServiceMonitorDataOutcomeCallable;
                 typedef std::function<void(const TeoClient*, const Model::DescribeInferenceServiceMonitorDataRequest&, DescribeInferenceServiceMonitorDataOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribeInferenceServiceMonitorDataAsyncHandler;
@@ -2463,6 +2468,15 @@ Abbreviation description:
                 DescribeInferenceServiceDeploymentRecordsOutcome DescribeInferenceServiceDeploymentRecords(const Model::DescribeInferenceServiceDeploymentRecordsRequest &request);
                 void DescribeInferenceServiceDeploymentRecordsAsync(const Model::DescribeInferenceServiceDeploymentRecordsRequest& request, const DescribeInferenceServiceDeploymentRecordsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 DescribeInferenceServiceDeploymentRecordsOutcomeCallable DescribeInferenceServiceDeploymentRecordsCallable(const Model::DescribeInferenceServiceDeploymentRecordsRequest& request);
+
+                /**
+                 *This API is used to query the instance list of a specified inference service. It is commonly used to view the deployed instances of an inference service and their running status.
+                 * @param req DescribeInferenceServiceInstancesRequest
+                 * @return DescribeInferenceServiceInstancesOutcome
+                 */
+                DescribeInferenceServiceInstancesOutcome DescribeInferenceServiceInstances(const Model::DescribeInferenceServiceInstancesRequest &request);
+                void DescribeInferenceServiceInstancesAsync(const Model::DescribeInferenceServiceInstancesRequest& request, const DescribeInferenceServiceInstancesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribeInferenceServiceInstancesOutcomeCallable DescribeInferenceServiceInstancesCallable(const Model::DescribeInferenceServiceInstancesRequest& request);
 
                 /**
                  *This API is used to query the monitoring data of inference services, supporting indicators such as CPU, memory, GPU, video memory utilization, and instance count. You can specify the time range and aggregation granularity, and query data from the most recent 30 days.

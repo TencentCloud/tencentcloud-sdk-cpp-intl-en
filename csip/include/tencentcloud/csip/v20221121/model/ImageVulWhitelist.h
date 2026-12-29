@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Vulnerability allowlist for container images
+                * Container image vulnerability allowlist
                 */
                 class ImageVulWhitelist : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Vulnerability allowlist id</p>
-                     * @return RuleId <p>Vulnerability allowlist id</p>
+                     * 获取<p>Vulnerability allowlist id.</p>
+                     * @return RuleId <p>Vulnerability allowlist id.</p>
                      * 
                      */
                     uint64_t GetRuleId() const;
 
                     /**
-                     * 设置<p>Vulnerability allowlist id</p>
-                     * @param _ruleId <p>Vulnerability allowlist id</p>
+                     * 设置<p>Vulnerability allowlist id.</p>
+                     * @param _ruleId <p>Vulnerability allowlist id.</p>
                      * 
                      */
                     void SetRuleId(const uint64_t& _ruleId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool RuleIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Account name of the allowlist</p>
-                     * @return OwnerAccountName <p>Account name of the allowlist</p>
+                     * 获取<p>Account name to which the allowlist belongs.</p>
+                     * @return OwnerAccountName <p>Account name to which the allowlist belongs.</p>
                      * 
                      */
                     std::string GetOwnerAccountName() const;
 
                     /**
-                     * 设置<p>Account name of the allowlist</p>
-                     * @param _ownerAccountName <p>Account name of the allowlist</p>
+                     * 设置<p>Account name to which the allowlist belongs.</p>
+                     * @param _ownerAccountName <p>Account name to which the allowlist belongs.</p>
                      * 
                      */
                     void SetOwnerAccountName(const std::string& _ownerAccountName);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool OwnerAccountNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>uin of the account to which the allowlist belongs</p>
-                     * @return OwnerUin <p>uin of the account to which the allowlist belongs</p>
+                     * 获取<p>uin of the account to which the allowlist belongs.</p>
+                     * @return OwnerUin <p>uin of the account to which the allowlist belongs.</p>
                      * 
                      */
                     std::string GetOwnerUin() const;
 
                     /**
-                     * 设置<p>uin of the account to which the allowlist belongs</p>
-                     * @param _ownerUin <p>uin of the account to which the allowlist belongs</p>
+                     * 设置<p>uin of the account to which the allowlist belongs.</p>
+                     * @param _ownerUin <p>uin of the account to which the allowlist belongs.</p>
                      * 
                      */
                     void SetOwnerUin(const std::string& _ownerUin);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool OwnerUinHasBeenSet() const;
 
                     /**
-                     * 获取<p>appid of the associated account with the allowlist</p>
-                     * @return OwnerAppId <p>appid of the associated account with the allowlist</p>
+                     * 获取<p>appid of the account to which the allowlist belongs.</p>
+                     * @return OwnerAppId <p>appid of the account to which the allowlist belongs.</p>
                      * 
                      */
                     uint64_t GetOwnerAppId() const;
 
                     /**
-                     * 设置<p>appid of the associated account with the allowlist</p>
-                     * @param _ownerAppId <p>appid of the associated account with the allowlist</p>
+                     * 设置<p>appid of the account to which the allowlist belongs.</p>
+                     * @param _ownerAppId <p>appid of the account to which the allowlist belongs.</p>
                      * 
                      */
                     void SetOwnerAppId(const uint64_t& _ownerAppId);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool OwnerAppIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whitelist scope</p><p>Enumeration values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
-                     * @return Scope <p>Whitelist scope</p><p>Enumeration values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
+                     * 获取<p>Allowlist scope.</p><p>Valid values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
+                     * @return Scope <p>Allowlist scope.</p><p>Valid values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
                      * 
                      */
                     uint64_t GetScope() const;
 
                     /**
-                     * 设置<p>Whitelist scope</p><p>Enumeration values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
-                     * @param _scope <p>Whitelist scope</p><p>Enumeration values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
+                     * 设置<p>Allowlist scope.</p><p>Valid values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
+                     * @param _scope <p>Allowlist scope.</p><p>Valid values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
                      * 
                      */
                     void SetScope(const uint64_t& _scope);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool ScopeHasBeenSet() const;
 
                     /**
-                     * 获取<p>Allowlist effective mirror id</p>
-                     * @return ImageIds <p>Allowlist effective mirror id</p>
+                     * 获取<p>id of the image for which the allowlist takes effect.</p>
+                     * @return ImageIds <p>id of the image for which the allowlist takes effect.</p>
                      * 
                      */
                     std::vector<uint64_t> GetImageIds() const;
 
                     /**
-                     * 设置<p>Allowlist effective mirror id</p>
-                     * @param _imageIds <p>Allowlist effective mirror id</p>
+                     * 设置<p>id of the image for which the allowlist takes effect.</p>
+                     * @param _imageIds <p>id of the image for which the allowlist takes effect.</p>
                      * 
                      */
                     void SetImageIds(const std::vector<uint64_t>& _imageIds);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool RemarkHasBeenSet() const;
 
                     /**
-                     * 获取<p>Vulnerability id</p>
-                     * @return PocId <p>Vulnerability id</p>
+                     * 获取<p>Vulnerability id.</p>
+                     * @return PocId <p>Vulnerability id.</p>
                      * 
                      */
                     std::string GetPocId() const;
 
                     /**
-                     * 设置<p>Vulnerability id</p>
-                     * @param _pocId <p>Vulnerability id</p>
+                     * 设置<p>Vulnerability id.</p>
+                     * @param _pocId <p>Vulnerability id.</p>
                      * 
                      */
                     void SetPocId(const std::string& _pocId);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool PocIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Vulnerability allowlist name</p>
-                     * @return VulName <p>Vulnerability allowlist name</p>
+                     * 获取<p>Vulnerability allowlist name.</p>
+                     * @return VulName <p>Vulnerability allowlist name.</p>
                      * 
                      */
                     std::string GetVulName() const;
 
                     /**
-                     * 设置<p>Vulnerability allowlist name</p>
-                     * @param _vulName <p>Vulnerability allowlist name</p>
+                     * 设置<p>Vulnerability allowlist name.</p>
+                     * @param _vulName <p>Vulnerability allowlist name.</p>
                      * 
                      */
                     void SetVulName(const std::string& _vulName);
@@ -236,15 +236,15 @@ namespace TencentCloud
                     bool VulNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whitelist status</p><p>Enumeration values:</p><ul><li>0: Inactive</li><li>1: Active</li></ul>
-                     * @return Status <p>Whitelist status</p><p>Enumeration values:</p><ul><li>0: Inactive</li><li>1: Active</li></ul>
+                     * 获取<p>Allowlist status.</p><p>Valid values:</p><ul><li>0: Invalid</li><li>1: Valid</li></ul>
+                     * @return Status <p>Allowlist status.</p><p>Valid values:</p><ul><li>0: Invalid</li><li>1: Valid</li></ul>
                      * 
                      */
                     uint64_t GetStatus() const;
 
                     /**
-                     * 设置<p>Whitelist status</p><p>Enumeration values:</p><ul><li>0: Inactive</li><li>1: Active</li></ul>
-                     * @param _status <p>Whitelist status</p><p>Enumeration values:</p><ul><li>0: Inactive</li><li>1: Active</li></ul>
+                     * 设置<p>Allowlist status.</p><p>Valid values:</p><ul><li>0: Invalid</li><li>1: Valid</li></ul>
+                     * @param _status <p>Allowlist status.</p><p>Valid values:</p><ul><li>0: Invalid</li><li>1: Valid</li></ul>
                      * 
                      */
                     void SetStatus(const uint64_t& _status);
@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool StatusHasBeenSet() const;
 
                     /**
-                     * 获取<p>Update time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
-                     * @return UpdateTime <p>Update time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
+                     * 获取<p>Update time.</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
+                     * @return UpdateTime <p>Update time.</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
                      * 
                      */
                     std::string GetUpdateTime() const;
 
                     /**
-                     * 设置<p>Update time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
-                     * @param _updateTime <p>Update time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
+                     * 设置<p>Update time.</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
+                     * @param _updateTime <p>Update time.</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
                      * 
                      */
                     void SetUpdateTime(const std::string& _updateTime);
@@ -280,37 +280,37 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Vulnerability allowlist id</p>
+                     * <p>Vulnerability allowlist id.</p>
                      */
                     uint64_t m_ruleId;
                     bool m_ruleIdHasBeenSet;
 
                     /**
-                     * <p>Account name of the allowlist</p>
+                     * <p>Account name to which the allowlist belongs.</p>
                      */
                     std::string m_ownerAccountName;
                     bool m_ownerAccountNameHasBeenSet;
 
                     /**
-                     * <p>uin of the account to which the allowlist belongs</p>
+                     * <p>uin of the account to which the allowlist belongs.</p>
                      */
                     std::string m_ownerUin;
                     bool m_ownerUinHasBeenSet;
 
                     /**
-                     * <p>appid of the associated account with the allowlist</p>
+                     * <p>appid of the account to which the allowlist belongs.</p>
                      */
                     uint64_t m_ownerAppId;
                     bool m_ownerAppIdHasBeenSet;
 
                     /**
-                     * <p>Whitelist scope</p><p>Enumeration values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
+                     * <p>Allowlist scope.</p><p>Valid values:</p><ul><li>0: Selected images</li><li>1: All images</li></ul>
                      */
                     uint64_t m_scope;
                     bool m_scopeHasBeenSet;
 
                     /**
-                     * <p>Allowlist effective mirror id</p>
+                     * <p>id of the image for which the allowlist takes effect.</p>
                      */
                     std::vector<uint64_t> m_imageIds;
                     bool m_imageIdsHasBeenSet;
@@ -322,25 +322,25 @@ namespace TencentCloud
                     bool m_remarkHasBeenSet;
 
                     /**
-                     * <p>Vulnerability id</p>
+                     * <p>Vulnerability id.</p>
                      */
                     std::string m_pocId;
                     bool m_pocIdHasBeenSet;
 
                     /**
-                     * <p>Vulnerability allowlist name</p>
+                     * <p>Vulnerability allowlist name.</p>
                      */
                     std::string m_vulName;
                     bool m_vulNameHasBeenSet;
 
                     /**
-                     * <p>Whitelist status</p><p>Enumeration values:</p><ul><li>0: Inactive</li><li>1: Active</li></ul>
+                     * <p>Allowlist status.</p><p>Valid values:</p><ul><li>0: Invalid</li><li>1: Valid</li></ul>
                      */
                     uint64_t m_status;
                     bool m_statusHasBeenSet;
 
                     /**
-                     * <p>Update time</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
+                     * <p>Update time.</p><p>Parameter format: YYYY-MM-DD hh:mm:ss</p>
                      */
                     std::string m_updateTime;
                     bool m_updateTimeHasBeenSet;

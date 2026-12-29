@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Asset of the host associated with the mirror
+                * Image-associated host assets
                 */
                 class ImageAssociatedHostAsset : public AbstractModel
                 {
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool UuidHasBeenSet() const;
 
                     /**
-                     * 获取<p>Host quuid</p>
-                     * @return QUuid <p>Host quuid</p>
+                     * 获取<p>Host quuid.</p>
+                     * @return QUuid <p>Host quuid.</p>
                      * 
                      */
                     std::string GetQUuid() const;
 
                     /**
-                     * 设置<p>Host quuid</p>
-                     * @param _qUuid <p>Host quuid</p>
+                     * 设置<p>Host quuid.</p>
+                     * @param _qUuid <p>Host quuid.</p>
                      * 
                      */
                     void SetQUuid(const std::string& _qUuid);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool HostNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Account name associated with the host</p>
-                     * @return OwnerAccountName <p>Account name associated with the host</p>
+                     * 获取<p>Account name to which the host belongs.</p>
+                     * @return OwnerAccountName <p>Account name to which the host belongs.</p>
                      * 
                      */
                     std::string GetOwnerAccountName() const;
 
                     /**
-                     * 设置<p>Account name associated with the host</p>
-                     * @param _ownerAccountName <p>Account name associated with the host</p>
+                     * 设置<p>Account name to which the host belongs.</p>
+                     * @param _ownerAccountName <p>Account name to which the host belongs.</p>
                      * 
                      */
                     void SetOwnerAccountName(const std::string& _ownerAccountName);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool OwnerAccountNameHasBeenSet() const;
 
                     /**
-                     * 获取<p>appid of the account associated with the host</p>
-                     * @return OwnerAppId <p>appid of the account associated with the host</p>
+                     * 获取<p>appid of the account to which the host belongs.</p>
+                     * @return OwnerAppId <p>appid of the account to which the host belongs.</p>
                      * 
                      */
                     uint64_t GetOwnerAppId() const;
 
                     /**
-                     * 设置<p>appid of the account associated with the host</p>
-                     * @param _ownerAppId <p>appid of the account associated with the host</p>
+                     * 设置<p>appid of the account to which the host belongs.</p>
+                     * @param _ownerAppId <p>appid of the account to which the host belongs.</p>
                      * 
                      */
                     void SetOwnerAppId(const uint64_t& _ownerAppId);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool OwnerAppIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>uin of the account associated with the host</p>
-                     * @return OwnerUin <p>uin of the account associated with the host</p>
+                     * 获取<p>uin of the account to which the host belongs.</p>
+                     * @return OwnerUin <p>uin of the account to which the host belongs.</p>
                      * 
                      */
                     std::string GetOwnerUin() const;
 
                     /**
-                     * 设置<p>uin of the account associated with the host</p>
-                     * @param _ownerUin <p>uin of the account associated with the host</p>
+                     * 设置<p>uin of the account to which the host belongs.</p>
+                     * @param _ownerUin <p>uin of the account to which the host belongs.</p>
                      * 
                      */
                     void SetOwnerUin(const std::string& _ownerUin);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool OwnerUinHasBeenSet() const;
 
                     /**
-                     * 获取<p>Host private network address</p>
-                     * @return InnerIp <p>Host private network address</p>
+                     * 获取<p>Private IP address of the host.</p>
+                     * @return InnerIp <p>Private IP address of the host.</p>
                      * 
                      */
                     std::string GetInnerIp() const;
 
                     /**
-                     * 设置<p>Host private network address</p>
-                     * @param _innerIp <p>Host private network address</p>
+                     * 设置<p>Private IP address of the host.</p>
+                     * @param _innerIp <p>Private IP address of the host.</p>
                      * 
                      */
                     void SetInnerIp(const std::string& _innerIp);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool InnerIpHasBeenSet() const;
 
                     /**
-                     * 获取<p>Host public network address</p>
-                     * @return PublicIp <p>Host public network address</p>
+                     * 获取<p>Public IP address of the host.</p>
+                     * @return PublicIp <p>Public IP address of the host.</p>
                      * 
                      */
                     std::string GetPublicIp() const;
 
                     /**
-                     * 设置<p>Host public network address</p>
-                     * @param _publicIp <p>Host public network address</p>
+                     * 设置<p>Public IP address of the host.</p>
+                     * @param _publicIp <p>Public IP address of the host.</p>
                      * 
                      */
                     void SetPublicIp(const std::string& _publicIp);
@@ -215,15 +215,15 @@ namespace TencentCloud
                     bool PublicIpHasBeenSet() const;
 
                     /**
-                     * 获取<p>agent status on the host</p><p>Enumeration value:</p><ul><li>ONLINE: ONLINE</li><li>OFFLINE: OFFLINE</li><li>UNINSTALL: uninstalled</li></ul>
-                     * @return AgentStatus <p>agent status on the host</p><p>Enumeration value:</p><ul><li>ONLINE: ONLINE</li><li>OFFLINE: OFFLINE</li><li>UNINSTALL: uninstalled</li></ul>
+                     * 获取<p>agent status on the host.</p><p>Valid values:</p><ul><li>ONLINE: online</li><li>OFFLINE: offline</li><li>UNINSTALL: uninstalled</li></ul>
+                     * @return AgentStatus <p>agent status on the host.</p><p>Valid values:</p><ul><li>ONLINE: online</li><li>OFFLINE: offline</li><li>UNINSTALL: uninstalled</li></ul>
                      * 
                      */
                     std::string GetAgentStatus() const;
 
                     /**
-                     * 设置<p>agent status on the host</p><p>Enumeration value:</p><ul><li>ONLINE: ONLINE</li><li>OFFLINE: OFFLINE</li><li>UNINSTALL: uninstalled</li></ul>
-                     * @param _agentStatus <p>agent status on the host</p><p>Enumeration value:</p><ul><li>ONLINE: ONLINE</li><li>OFFLINE: OFFLINE</li><li>UNINSTALL: uninstalled</li></ul>
+                     * 设置<p>agent status on the host.</p><p>Valid values:</p><ul><li>ONLINE: online</li><li>OFFLINE: offline</li><li>UNINSTALL: uninstalled</li></ul>
+                     * @param _agentStatus <p>agent status on the host.</p><p>Valid values:</p><ul><li>ONLINE: online</li><li>OFFLINE: offline</li><li>UNINSTALL: uninstalled</li></ul>
                      * 
                      */
                     void SetAgentStatus(const std::string& _agentStatus);
@@ -257,15 +257,15 @@ namespace TencentCloud
                     bool InstanceIDHasBeenSet() const;
 
                     /**
-                     * 获取<p>Host status</p>
-                     * @return InstanceState <p>Host status</p>
+                     * 获取<p>Host status.</p>
+                     * @return InstanceState <p>Host status.</p>
                      * 
                      */
                     std::string GetInstanceState() const;
 
                     /**
-                     * 设置<p>Host status</p>
-                     * @param _instanceState <p>Host status</p>
+                     * 设置<p>Host status.</p>
+                     * @param _instanceState <p>Host status.</p>
                      * 
                      */
                     void SetInstanceState(const std::string& _instanceState);
@@ -286,7 +286,7 @@ namespace TencentCloud
                     bool m_uuidHasBeenSet;
 
                     /**
-                     * <p>Host quuid</p>
+                     * <p>Host quuid.</p>
                      */
                     std::string m_qUuid;
                     bool m_qUuidHasBeenSet;
@@ -298,37 +298,37 @@ namespace TencentCloud
                     bool m_hostNameHasBeenSet;
 
                     /**
-                     * <p>Account name associated with the host</p>
+                     * <p>Account name to which the host belongs.</p>
                      */
                     std::string m_ownerAccountName;
                     bool m_ownerAccountNameHasBeenSet;
 
                     /**
-                     * <p>appid of the account associated with the host</p>
+                     * <p>appid of the account to which the host belongs.</p>
                      */
                     uint64_t m_ownerAppId;
                     bool m_ownerAppIdHasBeenSet;
 
                     /**
-                     * <p>uin of the account associated with the host</p>
+                     * <p>uin of the account to which the host belongs.</p>
                      */
                     std::string m_ownerUin;
                     bool m_ownerUinHasBeenSet;
 
                     /**
-                     * <p>Host private network address</p>
+                     * <p>Private IP address of the host.</p>
                      */
                     std::string m_innerIp;
                     bool m_innerIpHasBeenSet;
 
                     /**
-                     * <p>Host public network address</p>
+                     * <p>Public IP address of the host.</p>
                      */
                     std::string m_publicIp;
                     bool m_publicIpHasBeenSet;
 
                     /**
-                     * <p>agent status on the host</p><p>Enumeration value:</p><ul><li>ONLINE: ONLINE</li><li>OFFLINE: OFFLINE</li><li>UNINSTALL: uninstalled</li></ul>
+                     * <p>agent status on the host.</p><p>Valid values:</p><ul><li>ONLINE: online</li><li>OFFLINE: offline</li><li>UNINSTALL: uninstalled</li></ul>
                      */
                     std::string m_agentStatus;
                     bool m_agentStatusHasBeenSet;
@@ -340,7 +340,7 @@ namespace TencentCloud
                     bool m_instanceIDHasBeenSet;
 
                     /**
-                     * <p>Host status</p>
+                     * <p>Host status.</p>
                      */
                     std::string m_instanceState;
                     bool m_instanceStateHasBeenSet;

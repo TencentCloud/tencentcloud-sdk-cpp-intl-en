@@ -48,15 +48,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Affected component information</p>
-                     * @return AffectedComponents <p>Affected component information</p>
+                     * 获取<p>Information of affected components</p>
+                     * @return AffectedComponents <p>Information of affected components</p>
                      * 
                      */
                     std::vector<VulAffectedComponent> GetAffectedComponents() const;
 
                     /**
-                     * 设置<p>Affected component information</p>
-                     * @param _affectedComponents <p>Affected component information</p>
+                     * 设置<p>Information of affected components</p>
+                     * @param _affectedComponents <p>Information of affected components</p>
                      * 
                      */
                     void SetAffectedComponents(const std::vector<VulAffectedComponent>& _affectedComponents);
@@ -90,15 +90,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Vulnerability CVEID</p>
-                     * @return CVEID <p>Vulnerability CVEID</p>
+                     * 获取<p>Vulnerability CVE ID</p>
+                     * @return CVEID <p>Vulnerability CVE ID</p>
                      * 
                      */
                     std::string GetCVEID() const;
 
                     /**
-                     * 设置<p>Vulnerability CVEID</p>
-                     * @param _cVEID <p>Vulnerability CVEID</p>
+                     * 设置<p>Vulnerability CVE ID</p>
+                     * @param _cVEID <p>Vulnerability CVE ID</p>
                      * 
                      */
                     void SetCVEID(const std::string& _cVEID);
@@ -174,15 +174,15 @@ namespace TencentCloud
                     bool CheckMethodHasBeenSet() const;
 
                     /**
-                     * 获取<p>Whether the defense is supported</p><p>Enumeration value:</p><ul><li>ENABLED: support defense</li><li>NOT_ENABLED: defense not supported</li></ul>
-                     * @return DefendStatus <p>Whether the defense is supported</p><p>Enumeration value:</p><ul><li>ENABLED: support defense</li><li>NOT_ENABLED: defense not supported</li></ul>
+                     * 获取<p>Whether defense is supported</p><p>Valid values:</p><ul><li>ENABLED: Defense supported</li><li>NOT_ENABLED: Defense not supported</li></ul>
+                     * @return DefendStatus <p>Whether defense is supported</p><p>Valid values:</p><ul><li>ENABLED: Defense supported</li><li>NOT_ENABLED: Defense not supported</li></ul>
                      * 
                      */
                     std::string GetDefendStatus() const;
 
                     /**
-                     * 设置<p>Whether the defense is supported</p><p>Enumeration value:</p><ul><li>ENABLED: support defense</li><li>NOT_ENABLED: defense not supported</li></ul>
-                     * @param _defendStatus <p>Whether the defense is supported</p><p>Enumeration value:</p><ul><li>ENABLED: support defense</li><li>NOT_ENABLED: defense not supported</li></ul>
+                     * 设置<p>Whether defense is supported</p><p>Valid values:</p><ul><li>ENABLED: Defense supported</li><li>NOT_ENABLED: Defense not supported</li></ul>
+                     * @param _defendStatus <p>Whether defense is supported</p><p>Valid values:</p><ul><li>ENABLED: Defense supported</li><li>NOT_ENABLED: Defense not supported</li></ul>
                      * 
                      */
                     void SetDefendStatus(const std::string& _defendStatus);
@@ -237,15 +237,15 @@ namespace TencentCloud
                     bool CvssScoreHasBeenSet() const;
 
                     /**
-                     * 获取<p>Vulnerability severity description</p>
-                     * @return Remark <p>Vulnerability severity description</p>
+                     * 获取<p>Vulnerability impact description</p>
+                     * @return Remark <p>Vulnerability impact description</p>
                      * 
                      */
                     std::string GetRemark() const;
 
                     /**
-                     * 设置<p>Vulnerability severity description</p>
-                     * @param _remark <p>Vulnerability severity description</p>
+                     * 设置<p>Vulnerability impact description</p>
+                     * @param _remark <p>Vulnerability impact description</p>
                      * 
                      */
                     void SetRemark(const std::string& _remark);
@@ -300,15 +300,15 @@ namespace TencentCloud
                     bool CVSSLevelHasBeenSet() const;
 
                     /**
-                     * 获取<p>Primary impact type</p>
-                     * @return VulAffect <p>Primary impact type</p>
+                     * 获取<p>Major impact type</p>
+                     * @return VulAffect <p>Major impact type</p>
                      * 
                      */
                     std::string GetVulAffect() const;
 
                     /**
-                     * 设置<p>Primary impact type</p>
-                     * @param _vulAffect <p>Primary impact type</p>
+                     * 设置<p>Major impact type</p>
+                     * @param _vulAffect <p>Major impact type</p>
                      * 
                      */
                     void SetVulAffect(const std::string& _vulAffect);
@@ -321,15 +321,15 @@ namespace TencentCloud
                     bool VulAffectHasBeenSet() const;
 
                     /**
-                     * 获取<p>Existence of exploitation in the wild</p>
-                     * @return KVERecord <p>Existence of exploitation in the wild</p>
+                     * 获取<p>Whether exploited in the wild</p>
+                     * @return KVERecord <p>Whether exploited in the wild</p>
                      * 
                      */
                     bool GetKVERecord() const;
 
                     /**
-                     * 设置<p>Existence of exploitation in the wild</p>
-                     * @param _kVERecord <p>Existence of exploitation in the wild</p>
+                     * 设置<p>Whether exploited in the wild</p>
+                     * @param _kVERecord <p>Whether exploited in the wild</p>
                      * 
                      */
                     void SetKVERecord(const bool& _kVERecord);
@@ -363,15 +363,15 @@ namespace TencentCloud
                     bool EPSSScoreHasBeenSet() const;
 
                     /**
-                     * 获取<p>Impacted manufacturer</p>
-                     * @return AffectVendor <p>Impacted manufacturer</p>
+                     * 获取<p>Affected vendor</p>
+                     * @return AffectVendor <p>Affected vendor</p>
                      * 
                      */
                     std::string GetAffectVendor() const;
 
                     /**
-                     * 设置<p>Impacted manufacturer</p>
-                     * @param _affectVendor <p>Impacted manufacturer</p>
+                     * 设置<p>Affected vendor</p>
+                     * @param _affectVendor <p>Affected vendor</p>
                      * 
                      */
                     void SetAffectVendor(const std::string& _affectVendor);
@@ -384,15 +384,15 @@ namespace TencentCloud
                     bool AffectVendorHasBeenSet() const;
 
                     /**
-                     * 获取<p>Impact on the target product</p>
-                     * @return AffectProduct <p>Impact on the target product</p>
+                     * 获取<p>Affected target product</p>
+                     * @return AffectProduct <p>Affected target product</p>
                      * 
                      */
                     std::string GetAffectProduct() const;
 
                     /**
-                     * 设置<p>Impact on the target product</p>
-                     * @param _affectProduct <p>Impact on the target product</p>
+                     * 设置<p>Affected target product</p>
+                     * @param _affectProduct <p>Affected target product</p>
                      * 
                      */
                     void SetAffectProduct(const std::string& _affectProduct);
@@ -426,15 +426,15 @@ namespace TencentCloud
                     bool MechanismHasBeenSet() const;
 
                     /**
-                     * 获取<p>Prerequisites for an attack</p>
-                     * @return Precondition <p>Prerequisites for an attack</p>
+                     * 获取<p>Attack prerequisites</p>
+                     * @return Precondition <p>Attack prerequisites</p>
                      * 
                      */
                     std::string GetPrecondition() const;
 
                     /**
-                     * 设置<p>Prerequisites for an attack</p>
-                     * @param _precondition <p>Prerequisites for an attack</p>
+                     * 设置<p>Attack prerequisites</p>
+                     * @param _precondition <p>Attack prerequisites</p>
                      * 
                      */
                     void SetPrecondition(const std::string& _precondition);
@@ -468,15 +468,15 @@ namespace TencentCloud
                     bool FixSolutionHasBeenSet() const;
 
                     /**
-                     * 获取<p>Vulnerability-related link</p>
-                     * @return RefLink <p>Vulnerability-related link</p>
+                     * 获取<p>Vulnerability-related links</p>
+                     * @return RefLink <p>Vulnerability-related links</p>
                      * 
                      */
                     std::string GetRefLink() const;
 
                     /**
-                     * 设置<p>Vulnerability-related link</p>
-                     * @param _refLink <p>Vulnerability-related link</p>
+                     * 设置<p>Vulnerability-related links</p>
+                     * @param _refLink <p>Vulnerability-related links</p>
                      * 
                      */
                     void SetRefLink(const std::string& _refLink);
@@ -533,7 +533,7 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Affected component information</p>
+                     * <p>Information of affected components</p>
                      */
                     std::vector<VulAffectedComponent> m_affectedComponents;
                     bool m_affectedComponentsHasBeenSet;
@@ -545,7 +545,7 @@ namespace TencentCloud
                     bool m_nameHasBeenSet;
 
                     /**
-                     * <p>Vulnerability CVEID</p>
+                     * <p>Vulnerability CVE ID</p>
                      */
                     std::string m_cVEID;
                     bool m_cVEIDHasBeenSet;
@@ -569,7 +569,7 @@ namespace TencentCloud
                     bool m_checkMethodHasBeenSet;
 
                     /**
-                     * <p>Whether the defense is supported</p><p>Enumeration value:</p><ul><li>ENABLED: support defense</li><li>NOT_ENABLED: defense not supported</li></ul>
+                     * <p>Whether defense is supported</p><p>Valid values:</p><ul><li>ENABLED: Defense supported</li><li>NOT_ENABLED: Defense not supported</li></ul>
                      */
                     std::string m_defendStatus;
                     bool m_defendStatusHasBeenSet;
@@ -587,7 +587,7 @@ namespace TencentCloud
                     bool m_cvssScoreHasBeenSet;
 
                     /**
-                     * <p>Vulnerability severity description</p>
+                     * <p>Vulnerability impact description</p>
                      */
                     std::string m_remark;
                     bool m_remarkHasBeenSet;
@@ -605,13 +605,13 @@ namespace TencentCloud
                     bool m_cVSSLevelHasBeenSet;
 
                     /**
-                     * <p>Primary impact type</p>
+                     * <p>Major impact type</p>
                      */
                     std::string m_vulAffect;
                     bool m_vulAffectHasBeenSet;
 
                     /**
-                     * <p>Existence of exploitation in the wild</p>
+                     * <p>Whether exploited in the wild</p>
                      */
                     bool m_kVERecord;
                     bool m_kVERecordHasBeenSet;
@@ -623,13 +623,13 @@ namespace TencentCloud
                     bool m_ePSSScoreHasBeenSet;
 
                     /**
-                     * <p>Impacted manufacturer</p>
+                     * <p>Affected vendor</p>
                      */
                     std::string m_affectVendor;
                     bool m_affectVendorHasBeenSet;
 
                     /**
-                     * <p>Impact on the target product</p>
+                     * <p>Affected target product</p>
                      */
                     std::string m_affectProduct;
                     bool m_affectProductHasBeenSet;
@@ -641,7 +641,7 @@ namespace TencentCloud
                     bool m_mechanismHasBeenSet;
 
                     /**
-                     * <p>Prerequisites for an attack</p>
+                     * <p>Attack prerequisites</p>
                      */
                     std::string m_precondition;
                     bool m_preconditionHasBeenSet;
@@ -653,7 +653,7 @@ namespace TencentCloud
                     bool m_fixSolutionHasBeenSet;
 
                     /**
-                     * <p>Vulnerability-related link</p>
+                     * <p>Vulnerability-related links</p>
                      */
                     std::string m_refLink;
                     bool m_refLinkHasBeenSet;

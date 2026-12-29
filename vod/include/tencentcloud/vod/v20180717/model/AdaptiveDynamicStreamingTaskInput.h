@@ -41,7 +41,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Input parameter type for video to adaptive bitrate stream
+                * Input parameter type for adaptive bitrate streaming of a video.
                 */
                 class AdaptiveDynamicStreamingTaskInput : public AbstractModel
                 {
@@ -95,15 +95,15 @@ namespace TencentCloud
                     bool WatermarkSetHasBeenSet() const;
 
                     /**
-                     * 获取<p>Traceable watermark.</p>
-                     * @return TraceWatermark <p>Traceable watermark.</p>
+                     * 获取<p>Traceability watermark.</p>
+                     * @return TraceWatermark <p>Traceability watermark.</p>
                      * 
                      */
                     TraceWatermarkInput GetTraceWatermark() const;
 
                     /**
-                     * 设置<p>Traceable watermark.</p>
-                     * @param _traceWatermark <p>Traceable watermark.</p>
+                     * 设置<p>Traceability watermark.</p>
+                     * @param _traceWatermark <p>Traceability watermark.</p>
                      * 
                      */
                     void SetTraceWatermark(const TraceWatermarkInput& _traceWatermark);
@@ -158,15 +158,15 @@ namespace TencentCloud
                     bool BlindWatermarkHasBeenSet() const;
 
                     /**
-                     * 获取<p>External subtitle list. The element is Subtitle ID. Supports multiple subtitles, up to 16.</p>
-                     * @return SubtitleSet <p>External subtitle list. The element is Subtitle ID. Supports multiple subtitles, up to 16.</p>
+                     * 获取<p>External subtitle list, whose elements are subtitle IDs. Up to 16 subtitles are supported.</p>
+                     * @return SubtitleSet <p>External subtitle list, whose elements are subtitle IDs. Up to 16 subtitles are supported.</p>
                      * 
                      */
                     std::vector<std::string> GetSubtitleSet() const;
 
                     /**
-                     * 设置<p>External subtitle list. The element is Subtitle ID. Supports multiple subtitles, up to 16.</p>
-                     * @param _subtitleSet <p>External subtitle list. The element is Subtitle ID. Supports multiple subtitles, up to 16.</p>
+                     * 设置<p>External subtitle list, whose elements are subtitle IDs. Up to 16 subtitles are supported.</p>
+                     * @param _subtitleSet <p>External subtitle list, whose elements are subtitle IDs. Up to 16 subtitles are supported.</p>
                      * 
                      */
                     void SetSubtitleSet(const std::vector<std::string>& _subtitleSet);
@@ -179,15 +179,15 @@ namespace TencentCloud
                     bool SubtitleSetHasBeenSet() const;
 
                     /**
-                     * 获取<p>Subtitle suppression information list. Up to 2 supported.</p>
-                     * @return SubtitleInfoSet <p>Subtitle suppression information list. Up to 2 supported.</p>
+                     * 获取<p>Subtitle burn-in list. Up to 2 subtitles are supported.</p>
+                     * @return SubtitleInfoSet <p>Subtitle burn-in list. Up to 2 subtitles are supported.</p>
                      * 
                      */
                     std::vector<SubtitleInfoInput> GetSubtitleInfoSet() const;
 
                     /**
-                     * 设置<p>Subtitle suppression information list. Up to 2 supported.</p>
-                     * @param _subtitleInfoSet <p>Subtitle suppression information list. Up to 2 supported.</p>
+                     * 设置<p>Subtitle burn-in list. Up to 2 subtitles are supported.</p>
+                     * @param _subtitleInfoSet <p>Subtitle burn-in list. Up to 2 subtitles are supported.</p>
                      * 
                      */
                     void SetSubtitleInfoSet(const std::vector<SubtitleInfoInput>& _subtitleInfoSet);
@@ -200,15 +200,15 @@ namespace TencentCloud
                     bool SubtitleInfoSetHasBeenSet() const;
 
                     /**
-                     * 获取<p>Third-party DRM encryption information. It is not currently supported to initiate tasks using third-party DRM information via task flow.</p>
-                     * @return DrmInfo <p>Third-party DRM encryption information. It is not currently supported to initiate tasks using third-party DRM information via task flow.</p>
+                     * 获取<p>Third-party DRM encryption information. Currently, initiating tasks with third-party DRM information through task flows is not supported.</p>
+                     * @return DrmInfo <p>Third-party DRM encryption information. Currently, initiating tasks with third-party DRM information through task flows is not supported.</p>
                      * 
                      */
                     ThirdPartyDrmInfo GetDrmInfo() const;
 
                     /**
-                     * 设置<p>Third-party DRM encryption information. It is not currently supported to initiate tasks using third-party DRM information via task flow.</p>
-                     * @param _drmInfo <p>Third-party DRM encryption information. It is not currently supported to initiate tasks using third-party DRM information via task flow.</p>
+                     * 设置<p>Third-party DRM encryption information. Currently, initiating tasks with third-party DRM information through task flows is not supported.</p>
+                     * @param _drmInfo <p>Third-party DRM encryption information. Currently, initiating tasks with third-party DRM information through task flows is not supported.</p>
                      * 
                      */
                     void SetDrmInfo(const ThirdPartyDrmInfo& _drmInfo);
@@ -221,19 +221,15 @@ namespace TencentCloud
                     bool DrmInfoHasBeenSet() const;
 
                     /**
-                     * 获取<p>The save path of the output file.</p>
-<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
-                     * @return OutputObjectPath <p>The save path of the output file.</p>
-<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+                     * 获取<p>Save path of the output file. The following variable names can be used:</p><ul><li><code>{inputName}</code>: Source object file name without extension</li><li><code>{inputFormat}</code>: Source object file extension without <code>.</code></li><li><code>{format}</code>: Output file extension without <code>.</code></li><li><code>{definition}</code>: ID of the processing template used by this subtask</li><li><code>{inputFileId}</code>: FileId of the source media asset</li></ul><p>Requires OutputAsIndependentMedia=ON<br>Needs to be used with the <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a> application</p>
+                     * @return OutputObjectPath <p>Save path of the output file. The following variable names can be used:</p><ul><li><code>{inputName}</code>: Source object file name without extension</li><li><code>{inputFormat}</code>: Source object file extension without <code>.</code></li><li><code>{format}</code>: Output file extension without <code>.</code></li><li><code>{definition}</code>: ID of the processing template used by this subtask</li><li><code>{inputFileId}</code>: FileId of the source media asset</li></ul><p>Requires OutputAsIndependentMedia=ON<br>Needs to be used with the <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a> application</p>
                      * 
                      */
                     std::string GetOutputObjectPath() const;
 
                     /**
-                     * 设置<p>The save path of the output file.</p>
-<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
-                     * @param _outputObjectPath <p>The save path of the output file.</p>
-<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+                     * 设置<p>Save path of the output file. The following variable names can be used:</p><ul><li><code>{inputName}</code>: Source object file name without extension</li><li><code>{inputFormat}</code>: Source object file extension without <code>.</code></li><li><code>{format}</code>: Output file extension without <code>.</code></li><li><code>{definition}</code>: ID of the processing template used by this subtask</li><li><code>{inputFileId}</code>: FileId of the source media asset</li></ul><p>Requires OutputAsIndependentMedia=ON<br>Needs to be used with the <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a> application</p>
+                     * @param _outputObjectPath <p>Save path of the output file. The following variable names can be used:</p><ul><li><code>{inputName}</code>: Source object file name without extension</li><li><code>{inputFormat}</code>: Source object file extension without <code>.</code></li><li><code>{format}</code>: Output file extension without <code>.</code></li><li><code>{definition}</code>: ID of the processing template used by this subtask</li><li><code>{inputFileId}</code>: FileId of the source media asset</li></ul><p>Requires OutputAsIndependentMedia=ON<br>Needs to be used with the <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a> application</p>
                      * 
                      */
                     void SetOutputObjectPath(const std::string& _outputObjectPath);
@@ -260,7 +256,7 @@ namespace TencentCloud
                     bool m_watermarkSetHasBeenSet;
 
                     /**
-                     * <p>Traceable watermark.</p>
+                     * <p>Traceability watermark.</p>
                      */
                     TraceWatermarkInput m_traceWatermark;
                     bool m_traceWatermarkHasBeenSet;
@@ -278,26 +274,25 @@ namespace TencentCloud
                     bool m_blindWatermarkHasBeenSet;
 
                     /**
-                     * <p>External subtitle list. The element is Subtitle ID. Supports multiple subtitles, up to 16.</p>
+                     * <p>External subtitle list, whose elements are subtitle IDs. Up to 16 subtitles are supported.</p>
                      */
                     std::vector<std::string> m_subtitleSet;
                     bool m_subtitleSetHasBeenSet;
 
                     /**
-                     * <p>Subtitle suppression information list. Up to 2 supported.</p>
+                     * <p>Subtitle burn-in list. Up to 2 subtitles are supported.</p>
                      */
                     std::vector<SubtitleInfoInput> m_subtitleInfoSet;
                     bool m_subtitleInfoSetHasBeenSet;
 
                     /**
-                     * <p>Third-party DRM encryption information. It is not currently supported to initiate tasks using third-party DRM information via task flow.</p>
+                     * <p>Third-party DRM encryption information. Currently, initiating tasks with third-party DRM information through task flows is not supported.</p>
                      */
                     ThirdPartyDrmInfo m_drmInfo;
                     bool m_drmInfoHasBeenSet;
 
                     /**
-                     * <p>The save path of the output file.</p>
-<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+                     * <p>Save path of the output file. The following variable names can be used:</p><ul><li><code>{inputName}</code>: Source object file name without extension</li><li><code>{inputFormat}</code>: Source object file extension without <code>.</code></li><li><code>{format}</code>: Output file extension without <code>.</code></li><li><code>{definition}</code>: ID of the processing template used by this subtask</li><li><code>{inputFileId}</code>: FileId of the source media asset</li></ul><p>Requires OutputAsIndependentMedia=ON<br>Needs to be used with the <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a> application</p>
                      */
                     std::string m_outputObjectPath;
                     bool m_outputObjectPathHasBeenSet;

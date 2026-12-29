@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Detailed list of components affected by vulnerabilities in the repository image
+                * List of component details affected by vulnerabilities in repository images.
                 */
                 class VulAffectedComponent : public AbstractModel
                 {
@@ -47,15 +47,15 @@ namespace TencentCloud
 
 
                     /**
-                     * 获取<p>Component id</p>
-                     * @return ComponentId <p>Component id</p>
+                     * 获取<p>Component id.</p>
+                     * @return ComponentId <p>Component id.</p>
                      * 
                      */
                     uint64_t GetComponentId() const;
 
                     /**
-                     * 设置<p>Component id</p>
-                     * @param _componentId <p>Component id</p>
+                     * 设置<p>Component id.</p>
+                     * @param _componentId <p>Component id.</p>
                      * 
                      */
                     void SetComponentId(const uint64_t& _componentId);
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool ComponentIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Image layer id</p>
-                     * @return LayerId <p>Image layer id</p>
+                     * 获取<p>Image layer id.</p>
+                     * @return LayerId <p>Image layer id.</p>
                      * 
                      */
                     std::string GetLayerId() const;
 
                     /**
-                     * 设置<p>Image layer id</p>
-                     * @param _layerId <p>Image layer id</p>
+                     * 设置<p>Image layer id.</p>
+                     * @param _layerId <p>Image layer id.</p>
                      * 
                      */
                     void SetLayerId(const std::string& _layerId);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool LayerIdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Component name</p>
-                     * @return Name <p>Component name</p>
+                     * 获取<p>Component name.</p>
+                     * @return Name <p>Component name.</p>
                      * 
                      */
                     std::string GetName() const;
 
                     /**
-                     * 设置<p>Component name</p>
-                     * @param _name <p>Component name</p>
+                     * 设置<p>Component name.</p>
+                     * @param _name <p>Component name.</p>
                      * 
                      */
                     void SetName(const std::string& _name);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Component version number</p>
-                     * @return Version <p>Component version number</p>
+                     * 获取<p>Component version.</p>
+                     * @return Version <p>Component version.</p>
                      * 
                      */
                     std::string GetVersion() const;
 
                     /**
-                     * 设置<p>Component version number</p>
-                     * @param _version <p>Component version number</p>
+                     * 设置<p>Component version.</p>
+                     * @param _version <p>Component version.</p>
                      * 
                      */
                     void SetVersion(const std::string& _version);
@@ -131,15 +131,15 @@ namespace TencentCloud
                     bool VersionHasBeenSet() const;
 
                     /**
-                     * 获取<p>Version number of the vulnerability fix</p>
-                     * @return FixedVersion <p>Version number of the vulnerability fix</p>
+                     * 获取<p>Version that fixes the vulnerability.</p>
+                     * @return FixedVersion <p>Version that fixes the vulnerability.</p>
                      * 
                      */
                     std::string GetFixedVersion() const;
 
                     /**
-                     * 设置<p>Version number of the vulnerability fix</p>
-                     * @param _fixedVersion <p>Version number of the vulnerability fix</p>
+                     * 设置<p>Version that fixes the vulnerability.</p>
+                     * @param _fixedVersion <p>Version that fixes the vulnerability.</p>
                      * 
                      */
                     void SetFixedVersion(const std::string& _fixedVersion);
@@ -154,31 +154,31 @@ namespace TencentCloud
                 private:
 
                     /**
-                     * <p>Component id</p>
+                     * <p>Component id.</p>
                      */
                     uint64_t m_componentId;
                     bool m_componentIdHasBeenSet;
 
                     /**
-                     * <p>Image layer id</p>
+                     * <p>Image layer id.</p>
                      */
                     std::string m_layerId;
                     bool m_layerIdHasBeenSet;
 
                     /**
-                     * <p>Component name</p>
+                     * <p>Component name.</p>
                      */
                     std::string m_name;
                     bool m_nameHasBeenSet;
 
                     /**
-                     * <p>Component version number</p>
+                     * <p>Component version.</p>
                      */
                     std::string m_version;
                     bool m_versionHasBeenSet;
 
                     /**
-                     * <p>Version number of the vulnerability fix</p>
+                     * <p>Version that fixes the vulnerability.</p>
                      */
                     std::string m_fixedVersion;
                     bool m_fixedVersionHasBeenSet;

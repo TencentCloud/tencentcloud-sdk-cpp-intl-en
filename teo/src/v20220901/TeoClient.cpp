@@ -6140,6 +6140,56 @@ TeoClient::DescribeInferenceServiceDeploymentRecordsOutcomeCallable TeoClient::D
     return prom->get_future();
 }
 
+TeoClient::DescribeInferenceServiceInstancesOutcome TeoClient::DescribeInferenceServiceInstances(const DescribeInferenceServiceInstancesRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribeInferenceServiceInstances");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribeInferenceServiceInstancesResponse rsp = DescribeInferenceServiceInstancesResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribeInferenceServiceInstancesOutcome(rsp);
+        else
+            return DescribeInferenceServiceInstancesOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribeInferenceServiceInstancesOutcome(outcome.GetError());
+    }
+}
+
+void TeoClient::DescribeInferenceServiceInstancesAsync(const DescribeInferenceServiceInstancesRequest& request, const DescribeInferenceServiceInstancesAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribeInferenceServiceInstancesRequest&;
+    using Resp = DescribeInferenceServiceInstancesResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribeInferenceServiceInstances", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+TeoClient::DescribeInferenceServiceInstancesOutcomeCallable TeoClient::DescribeInferenceServiceInstancesCallable(const DescribeInferenceServiceInstancesRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribeInferenceServiceInstancesOutcome>>();
+    DescribeInferenceServiceInstancesAsync(
+    request,
+    [prom](
+        const TeoClient*,
+        const DescribeInferenceServiceInstancesRequest&,
+        DescribeInferenceServiceInstancesOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 TeoClient::DescribeInferenceServiceMonitorDataOutcome TeoClient::DescribeInferenceServiceMonitorData(const DescribeInferenceServiceMonitorDataRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribeInferenceServiceMonitorData");

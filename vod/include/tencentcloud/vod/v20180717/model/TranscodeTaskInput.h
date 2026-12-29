@@ -43,7 +43,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Transcode task input parameter type
+                * Transcoding task input parameter type
                 */
                 class TranscodeTaskInput : public AbstractModel
                 {
@@ -97,15 +97,15 @@ namespace TencentCloud
                     bool WatermarkSetHasBeenSet() const;
 
                     /**
-                     * 获取<p>Traceable watermark.</p>
-                     * @return TraceWatermark <p>Traceable watermark.</p>
+                     * 获取<p>Source tracing watermark.</p>
+                     * @return TraceWatermark <p>Source tracing watermark.</p>
                      * 
                      */
                     TraceWatermarkInput GetTraceWatermark() const;
 
                     /**
-                     * 设置<p>Traceable watermark.</p>
-                     * @param _traceWatermark <p>Traceable watermark.</p>
+                     * 设置<p>Source tracing watermark.</p>
+                     * @param _traceWatermark <p>Source tracing watermark.</p>
                      * 
                      */
                     void SetTraceWatermark(const TraceWatermarkInput& _traceWatermark);
@@ -160,15 +160,15 @@ namespace TencentCloud
                     bool BlindWatermarkHasBeenSet() const;
 
                     /**
-                     * 获取<p>Mosaic list. Up to 10 images are supported.</p>
-                     * @return MosaicSet <p>Mosaic list. Up to 10 images are supported.</p>
+                     * 获取<p>Mosaic list. Up to 10 mosaics are supported.</p>
+                     * @return MosaicSet <p>Mosaic list. Up to 10 mosaics are supported.</p>
                      * 
                      */
                     std::vector<MosaicInput> GetMosaicSet() const;
 
                     /**
-                     * 设置<p>Mosaic list. Up to 10 images are supported.</p>
-                     * @param _mosaicSet <p>Mosaic list. Up to 10 images are supported.</p>
+                     * 设置<p>Mosaic list. Up to 10 mosaics are supported.</p>
+                     * @param _mosaicSet <p>Mosaic list. Up to 10 mosaics are supported.</p>
                      * 
                      */
                     void SetMosaicSet(const std::vector<MosaicInput>& _mosaicSet);
@@ -181,15 +181,15 @@ namespace TencentCloud
                     bool MosaicSetHasBeenSet() const;
 
                     /**
-                     * 获取<p>Opening and ending content list. Up to 10 supported.</p>
-                     * @return HeadTailSet <p>Opening and ending content list. Up to 10 supported.</p>
+                     * 获取<p>Opening and ending credits list. Up to 10 opening and ending credits are supported.</p>
+                     * @return HeadTailSet <p>Opening and ending credits list. Up to 10 opening and ending credits are supported.</p>
                      * 
                      */
                     std::vector<HeadTailTaskInput> GetHeadTailSet() const;
 
                     /**
-                     * 设置<p>Opening and ending content list. Up to 10 supported.</p>
-                     * @param _headTailSet <p>Opening and ending content list. Up to 10 supported.</p>
+                     * 设置<p>Opening and ending credits list. Up to 10 opening and ending credits are supported.</p>
+                     * @param _headTailSet <p>Opening and ending credits list. Up to 10 opening and ending credits are supported.</p>
                      * 
                      */
                     void SetHeadTailSet(const std::vector<HeadTailTaskInput>& _headTailSet);
@@ -202,15 +202,15 @@ namespace TencentCloud
                     bool HeadTailSetHasBeenSet() const;
 
                     /**
-                     * 获取<p>Start time offset of the transcoded video, in seconds.</p><li>If not specified or set to 0, the transcoded video starts from the start position of the original video;</li><li>If the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video;</li><li>If the value is less than 0 (assuming -n), the transcoded video starts from the position n seconds before the end of the original video.</li>
-                     * @return StartTimeOffset <p>Start time offset of the transcoded video, in seconds.</p><li>If not specified or set to 0, the transcoded video starts from the start position of the original video;</li><li>If the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video;</li><li>If the value is less than 0 (assuming -n), the transcoded video starts from the position n seconds before the end of the original video.</li>
+                     * 获取<p>Start time offset of the transcoded video, in seconds.</p><li>If not specified or set to 0, the transcoded video starts from the beginning of the original video.</li><li>If the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video.</li><li>If the value is less than 0 (assuming -n), the transcoded video starts from n seconds before the end of the original video.</li>
+                     * @return StartTimeOffset <p>Start time offset of the transcoded video, in seconds.</p><li>If not specified or set to 0, the transcoded video starts from the beginning of the original video.</li><li>If the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video.</li><li>If the value is less than 0 (assuming -n), the transcoded video starts from n seconds before the end of the original video.</li>
                      * 
                      */
                     double GetStartTimeOffset() const;
 
                     /**
-                     * 设置<p>Start time offset of the transcoded video, in seconds.</p><li>If not specified or set to 0, the transcoded video starts from the start position of the original video;</li><li>If the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video;</li><li>If the value is less than 0 (assuming -n), the transcoded video starts from the position n seconds before the end of the original video.</li>
-                     * @param _startTimeOffset <p>Start time offset of the transcoded video, in seconds.</p><li>If not specified or set to 0, the transcoded video starts from the start position of the original video;</li><li>If the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video;</li><li>If the value is less than 0 (assuming -n), the transcoded video starts from the position n seconds before the end of the original video.</li>
+                     * 设置<p>Start time offset of the transcoded video, in seconds.</p><li>If not specified or set to 0, the transcoded video starts from the beginning of the original video.</li><li>If the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video.</li><li>If the value is less than 0 (assuming -n), the transcoded video starts from n seconds before the end of the original video.</li>
+                     * @param _startTimeOffset <p>Start time offset of the transcoded video, in seconds.</p><li>If not specified or set to 0, the transcoded video starts from the beginning of the original video.</li><li>If the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video.</li><li>If the value is less than 0 (assuming -n), the transcoded video starts from n seconds before the end of the original video.</li>
                      * 
                      */
                     void SetStartTimeOffset(const double& _startTimeOffset);
@@ -265,15 +265,15 @@ namespace TencentCloud
                     bool OverrideParameterHasBeenSet() const;
 
                     /**
-                     * 获取<p>Subtitle suppression information list. Up to 2 supported.</p>
-                     * @return SubtitleInfoSet <p>Subtitle suppression information list. Up to 2 supported.</p>
+                     * 获取<p>Subtitle burn-in list. Up to 2 subtitles are supported.</p>
+                     * @return SubtitleInfoSet <p>Subtitle burn-in list. Up to 2 subtitles are supported.</p>
                      * 
                      */
                     std::vector<SubtitleInfoInput> GetSubtitleInfoSet() const;
 
                     /**
-                     * 设置<p>Subtitle suppression information list. Up to 2 supported.</p>
-                     * @param _subtitleInfoSet <p>Subtitle suppression information list. Up to 2 supported.</p>
+                     * 设置<p>Subtitle burn-in list. Up to 2 subtitles are supported.</p>
+                     * @param _subtitleInfoSet <p>Subtitle burn-in list. Up to 2 subtitles are supported.</p>
                      * 
                      */
                     void SetSubtitleInfoSet(const std::vector<SubtitleInfoInput>& _subtitleInfoSet);
@@ -286,19 +286,15 @@ namespace TencentCloud
                     bool SubtitleInfoSetHasBeenSet() const;
 
                     /**
-                     * 获取<p>The save path of the output file.</p>
-<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
-                     * @return OutputObjectPath <p>The save path of the output file.</p>
-<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+                     * 获取<p>Save path of the output file. The following variable names can be used:</p><ul><li><code>{inputName}</code>: Source object file name without extension</li><li><code>{inputFormat}</code>: Source object file extension without <code>.</code></li><li><code>{format}</code>: Output file extension without <code>.</code></li><li><code>{definition}</code>: ID of the processing template used by this subtask</li><li><code>{inputFileId}</code>: FileId of the source media asset</li></ul><p>Requires OutputAsIndependentMedia=ON<br>Needs to be used with the <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a> application</p>
+                     * @return OutputObjectPath <p>Save path of the output file. The following variable names can be used:</p><ul><li><code>{inputName}</code>: Source object file name without extension</li><li><code>{inputFormat}</code>: Source object file extension without <code>.</code></li><li><code>{format}</code>: Output file extension without <code>.</code></li><li><code>{definition}</code>: ID of the processing template used by this subtask</li><li><code>{inputFileId}</code>: FileId of the source media asset</li></ul><p>Requires OutputAsIndependentMedia=ON<br>Needs to be used with the <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a> application</p>
                      * 
                      */
                     std::string GetOutputObjectPath() const;
 
                     /**
-                     * 设置<p>The save path of the output file.</p>
-<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
-                     * @param _outputObjectPath <p>The save path of the output file.</p>
-<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+                     * 设置<p>Save path of the output file. The following variable names can be used:</p><ul><li><code>{inputName}</code>: Source object file name without extension</li><li><code>{inputFormat}</code>: Source object file extension without <code>.</code></li><li><code>{format}</code>: Output file extension without <code>.</code></li><li><code>{definition}</code>: ID of the processing template used by this subtask</li><li><code>{inputFileId}</code>: FileId of the source media asset</li></ul><p>Requires OutputAsIndependentMedia=ON<br>Needs to be used with the <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a> application</p>
+                     * @param _outputObjectPath <p>Save path of the output file. The following variable names can be used:</p><ul><li><code>{inputName}</code>: Source object file name without extension</li><li><code>{inputFormat}</code>: Source object file extension without <code>.</code></li><li><code>{format}</code>: Output file extension without <code>.</code></li><li><code>{definition}</code>: ID of the processing template used by this subtask</li><li><code>{inputFileId}</code>: FileId of the source media asset</li></ul><p>Requires OutputAsIndependentMedia=ON<br>Needs to be used with the <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a> application</p>
                      * 
                      */
                     void SetOutputObjectPath(const std::string& _outputObjectPath);
@@ -325,7 +321,7 @@ namespace TencentCloud
                     bool m_watermarkSetHasBeenSet;
 
                     /**
-                     * <p>Traceable watermark.</p>
+                     * <p>Source tracing watermark.</p>
                      */
                     TraceWatermarkInput m_traceWatermark;
                     bool m_traceWatermarkHasBeenSet;
@@ -343,19 +339,19 @@ namespace TencentCloud
                     bool m_blindWatermarkHasBeenSet;
 
                     /**
-                     * <p>Mosaic list. Up to 10 images are supported.</p>
+                     * <p>Mosaic list. Up to 10 mosaics are supported.</p>
                      */
                     std::vector<MosaicInput> m_mosaicSet;
                     bool m_mosaicSetHasBeenSet;
 
                     /**
-                     * <p>Opening and ending content list. Up to 10 supported.</p>
+                     * <p>Opening and ending credits list. Up to 10 opening and ending credits are supported.</p>
                      */
                     std::vector<HeadTailTaskInput> m_headTailSet;
                     bool m_headTailSetHasBeenSet;
 
                     /**
-                     * <p>Start time offset of the transcoded video, in seconds.</p><li>If not specified or set to 0, the transcoded video starts from the start position of the original video;</li><li>If the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video;</li><li>If the value is less than 0 (assuming -n), the transcoded video starts from the position n seconds before the end of the original video.</li>
+                     * <p>Start time offset of the transcoded video, in seconds.</p><li>If not specified or set to 0, the transcoded video starts from the beginning of the original video.</li><li>If the value is greater than 0 (assuming n), the transcoded video starts from the nth second of the original video.</li><li>If the value is less than 0 (assuming -n), the transcoded video starts from n seconds before the end of the original video.</li>
                      */
                     double m_startTimeOffset;
                     bool m_startTimeOffsetHasBeenSet;
@@ -373,14 +369,13 @@ namespace TencentCloud
                     bool m_overrideParameterHasBeenSet;
 
                     /**
-                     * <p>Subtitle suppression information list. Up to 2 supported.</p>
+                     * <p>Subtitle burn-in list. Up to 2 subtitles are supported.</p>
                      */
                     std::vector<SubtitleInfoInput> m_subtitleInfoSet;
                     bool m_subtitleInfoSetHasBeenSet;
 
                     /**
-                     * <p>The save path of the output file.</p>
-<p>OutputAsIndependentMedia must be set to ON.<br>It must be used together with an application in <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a>.</p>
+                     * <p>Save path of the output file. The following variable names can be used:</p><ul><li><code>{inputName}</code>: Source object file name without extension</li><li><code>{inputFormat}</code>: Source object file extension without <code>.</code></li><li><code>{format}</code>: Output file extension without <code>.</code></li><li><code>{definition}</code>: ID of the processing template used by this subtask</li><li><code>{inputFileId}</code>: FileId of the source media asset</li></ul><p>Requires OutputAsIndependentMedia=ON<br>Needs to be used with the <a href="https://www.tencentcloud.com/document/product/266/126825?from_cn_redirect=1">FileID + Path mode</a> application</p>
                      */
                     std::string m_outputObjectPath;
                     bool m_outputObjectPathHasBeenSet;

@@ -35,7 +35,7 @@ namespace TencentCloud
             namespace Model
             {
                 /**
-                * Image component information
+                * Image component information.
                 */
                 class ImageComponent : public AbstractModel
                 {
@@ -68,15 +68,15 @@ namespace TencentCloud
                     bool NameHasBeenSet() const;
 
                     /**
-                     * 获取<p>Component version</p>
-                     * @return Version <p>Component version</p>
+                     * 获取<p>Component version.</p>
+                     * @return Version <p>Component version.</p>
                      * 
                      */
                     std::string GetVersion() const;
 
                     /**
-                     * 设置<p>Component version</p>
-                     * @param _version <p>Component version</p>
+                     * 设置<p>Component version.</p>
+                     * @param _version <p>Component version.</p>
                      * 
                      */
                     void SetVersion(const std::string& _version);
@@ -89,15 +89,15 @@ namespace TencentCloud
                     bool VersionHasBeenSet() const;
 
                     /**
-                     * 获取<p>Component path</p>
-                     * @return Path <p>Component path</p>
+                     * 获取<p>Path of the component.</p>
+                     * @return Path <p>Path of the component.</p>
                      * 
                      */
                     std::string GetPath() const;
 
                     /**
-                     * 设置<p>Component path</p>
-                     * @param _path <p>Component path</p>
+                     * 设置<p>Path of the component.</p>
+                     * @param _path <p>Path of the component.</p>
                      * 
                      */
                     void SetPath(const std::string& _path);
@@ -110,15 +110,15 @@ namespace TencentCloud
                     bool PathHasBeenSet() const;
 
                     /**
-                     * 获取<p>Component type</p><p>Enumeration value:</p><ul><li>SYSTEM_COMPONENT: System component</li><li>APP_COMPONENT: Application component</li></ul>
-                     * @return Type <p>Component type</p><p>Enumeration value:</p><ul><li>SYSTEM_COMPONENT: System component</li><li>APP_COMPONENT: Application component</li></ul>
+                     * 获取<p>Component type.</p><p>Valid values:</p><ul><li>SYSTEM_COMPONENT: System component</li><li>APP_COMPONENT: Application component</li></ul>
+                     * @return Type <p>Component type.</p><p>Valid values:</p><ul><li>SYSTEM_COMPONENT: System component</li><li>APP_COMPONENT: Application component</li></ul>
                      * 
                      */
                     std::string GetType() const;
 
                     /**
-                     * 设置<p>Component type</p><p>Enumeration value:</p><ul><li>SYSTEM_COMPONENT: System component</li><li>APP_COMPONENT: Application component</li></ul>
-                     * @param _type <p>Component type</p><p>Enumeration value:</p><ul><li>SYSTEM_COMPONENT: System component</li><li>APP_COMPONENT: Application component</li></ul>
+                     * 设置<p>Component type.</p><p>Valid values:</p><ul><li>SYSTEM_COMPONENT: System component</li><li>APP_COMPONENT: Application component</li></ul>
+                     * @param _type <p>Component type.</p><p>Valid values:</p><ul><li>SYSTEM_COMPONENT: System component</li><li>APP_COMPONENT: Application component</li></ul>
                      * 
                      */
                     void SetType(const std::string& _type);
@@ -152,15 +152,15 @@ namespace TencentCloud
                     bool ImageIDHasBeenSet() const;
 
                     /**
-                     * 获取<p>Number of vulnerabilities</p>
-                     * @return VulCount <p>Number of vulnerabilities</p>
+                     * 获取<p>Number of vulnerabilities.</p>
+                     * @return VulCount <p>Number of vulnerabilities.</p>
                      * 
                      */
                     uint64_t GetVulCount() const;
 
                     /**
-                     * 设置<p>Number of vulnerabilities</p>
-                     * @param _vulCount <p>Number of vulnerabilities</p>
+                     * 设置<p>Number of vulnerabilities.</p>
+                     * @param _vulCount <p>Number of vulnerabilities.</p>
                      * 
                      */
                     void SetVulCount(const uint64_t& _vulCount);
@@ -173,15 +173,15 @@ namespace TencentCloud
                     bool VulCountHasBeenSet() const;
 
                     /**
-                     * 获取<p>Image component Id</p>
-                     * @return Id <p>Image component Id</p>
+                     * 获取<p>Image component Id.</p>
+                     * @return Id <p>Image component Id.</p>
                      * 
                      */
                     std::string GetId() const;
 
                     /**
-                     * 设置<p>Image component Id</p>
-                     * @param _id <p>Image component Id</p>
+                     * 设置<p>Image component Id.</p>
+                     * @param _id <p>Image component Id.</p>
                      * 
                      */
                     void SetId(const std::string& _id);
@@ -194,15 +194,15 @@ namespace TencentCloud
                     bool IdHasBeenSet() const;
 
                     /**
-                     * 获取<p>Component Id</p>
-                     * @return ComponentId <p>Component Id</p>
+                     * 获取<p>Component Id.</p>
+                     * @return ComponentId <p>Component Id.</p>
                      * 
                      */
                     uint64_t GetComponentId() const;
 
                     /**
-                     * 设置<p>Component Id</p>
-                     * @param _componentId <p>Component Id</p>
+                     * 设置<p>Component Id.</p>
+                     * @param _componentId <p>Component Id.</p>
                      * 
                      */
                     void SetComponentId(const uint64_t& _componentId);
@@ -223,19 +223,19 @@ namespace TencentCloud
                     bool m_nameHasBeenSet;
 
                     /**
-                     * <p>Component version</p>
+                     * <p>Component version.</p>
                      */
                     std::string m_version;
                     bool m_versionHasBeenSet;
 
                     /**
-                     * <p>Component path</p>
+                     * <p>Path of the component.</p>
                      */
                     std::string m_path;
                     bool m_pathHasBeenSet;
 
                     /**
-                     * <p>Component type</p><p>Enumeration value:</p><ul><li>SYSTEM_COMPONENT: System component</li><li>APP_COMPONENT: Application component</li></ul>
+                     * <p>Component type.</p><p>Valid values:</p><ul><li>SYSTEM_COMPONENT: System component</li><li>APP_COMPONENT: Application component</li></ul>
                      */
                     std::string m_type;
                     bool m_typeHasBeenSet;
@@ -247,19 +247,19 @@ namespace TencentCloud
                     bool m_imageIDHasBeenSet;
 
                     /**
-                     * <p>Number of vulnerabilities</p>
+                     * <p>Number of vulnerabilities.</p>
                      */
                     uint64_t m_vulCount;
                     bool m_vulCountHasBeenSet;
 
                     /**
-                     * <p>Image component Id</p>
+                     * <p>Image component Id.</p>
                      */
                     std::string m_id;
                     bool m_idHasBeenSet;
 
                     /**
-                     * <p>Component Id</p>
+                     * <p>Component Id.</p>
                      */
                     uint64_t m_componentId;
                     bool m_componentIdHasBeenSet;
