@@ -105,6 +105,10 @@
 #include <tencentcloud/makers/v20261113/model/DescribeKVRecordResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribePlatformMiddlewareRequest.h>
 #include <tencentcloud/makers/v20261113/model/DescribePlatformMiddlewareResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribePlatformMiddlewareEnvsRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribePlatformMiddlewareEnvsResponse.h>
+#include <tencentcloud/makers/v20261113/model/DescribePlatformMiddlewareKvBindsRequest.h>
+#include <tencentcloud/makers/v20261113/model/DescribePlatformMiddlewareKvBindsResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribePlatformMiddlewareTokenRequest.h>
 #include <tencentcloud/makers/v20261113/model/DescribePlatformMiddlewareTokenResponse.h>
 #include <tencentcloud/makers/v20261113/model/DescribeProjectDatabasesRequest.h>
@@ -135,6 +139,10 @@
 #include <tencentcloud/makers/v20261113/model/ModifyEventSubscriptionsResponse.h>
 #include <tencentcloud/makers/v20261113/model/ModifyPlatformMiddlewareRequest.h>
 #include <tencentcloud/makers/v20261113/model/ModifyPlatformMiddlewareResponse.h>
+#include <tencentcloud/makers/v20261113/model/ModifyPlatformMiddlewareEnvsRequest.h>
+#include <tencentcloud/makers/v20261113/model/ModifyPlatformMiddlewareEnvsResponse.h>
+#include <tencentcloud/makers/v20261113/model/ModifyPlatformMiddlewareKvBindsRequest.h>
+#include <tencentcloud/makers/v20261113/model/ModifyPlatformMiddlewareKvBindsResponse.h>
 #include <tencentcloud/makers/v20261113/model/ModifyProjectRequest.h>
 #include <tencentcloud/makers/v20261113/model/ModifyProjectResponse.h>
 #include <tencentcloud/makers/v20261113/model/ModifyProjectEnvsRequest.h>
@@ -290,6 +298,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::DescribePlatformMiddlewareResponse> DescribePlatformMiddlewareOutcome;
                 typedef std::future<DescribePlatformMiddlewareOutcome> DescribePlatformMiddlewareOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DescribePlatformMiddlewareRequest&, DescribePlatformMiddlewareOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribePlatformMiddlewareAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribePlatformMiddlewareEnvsResponse> DescribePlatformMiddlewareEnvsOutcome;
+                typedef std::future<DescribePlatformMiddlewareEnvsOutcome> DescribePlatformMiddlewareEnvsOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribePlatformMiddlewareEnvsRequest&, DescribePlatformMiddlewareEnvsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribePlatformMiddlewareEnvsAsyncHandler;
+                typedef Outcome<Core::Error, Model::DescribePlatformMiddlewareKvBindsResponse> DescribePlatformMiddlewareKvBindsOutcome;
+                typedef std::future<DescribePlatformMiddlewareKvBindsOutcome> DescribePlatformMiddlewareKvBindsOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::DescribePlatformMiddlewareKvBindsRequest&, DescribePlatformMiddlewareKvBindsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribePlatformMiddlewareKvBindsAsyncHandler;
                 typedef Outcome<Core::Error, Model::DescribePlatformMiddlewareTokenResponse> DescribePlatformMiddlewareTokenOutcome;
                 typedef std::future<DescribePlatformMiddlewareTokenOutcome> DescribePlatformMiddlewareTokenOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::DescribePlatformMiddlewareTokenRequest&, DescribePlatformMiddlewareTokenOutcome, const std::shared_ptr<const AsyncCallerContext>&)> DescribePlatformMiddlewareTokenAsyncHandler;
@@ -335,6 +349,12 @@ namespace TencentCloud
                 typedef Outcome<Core::Error, Model::ModifyPlatformMiddlewareResponse> ModifyPlatformMiddlewareOutcome;
                 typedef std::future<ModifyPlatformMiddlewareOutcome> ModifyPlatformMiddlewareOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::ModifyPlatformMiddlewareRequest&, ModifyPlatformMiddlewareOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyPlatformMiddlewareAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyPlatformMiddlewareEnvsResponse> ModifyPlatformMiddlewareEnvsOutcome;
+                typedef std::future<ModifyPlatformMiddlewareEnvsOutcome> ModifyPlatformMiddlewareEnvsOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::ModifyPlatformMiddlewareEnvsRequest&, ModifyPlatformMiddlewareEnvsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyPlatformMiddlewareEnvsAsyncHandler;
+                typedef Outcome<Core::Error, Model::ModifyPlatformMiddlewareKvBindsResponse> ModifyPlatformMiddlewareKvBindsOutcome;
+                typedef std::future<ModifyPlatformMiddlewareKvBindsOutcome> ModifyPlatformMiddlewareKvBindsOutcomeCallable;
+                typedef std::function<void(const MakersClient*, const Model::ModifyPlatformMiddlewareKvBindsRequest&, ModifyPlatformMiddlewareKvBindsOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyPlatformMiddlewareKvBindsAsyncHandler;
                 typedef Outcome<Core::Error, Model::ModifyProjectResponse> ModifyProjectOutcome;
                 typedef std::future<ModifyProjectOutcome> ModifyProjectOutcomeCallable;
                 typedef std::function<void(const MakersClient*, const Model::ModifyProjectRequest&, ModifyProjectOutcome, const std::shared_ptr<const AsyncCallerContext>&)> ModifyProjectAsyncHandler;
@@ -735,6 +755,24 @@ namespace TencentCloud
                 DescribePlatformMiddlewareOutcomeCallable DescribePlatformMiddlewareCallable(const Model::DescribePlatformMiddlewareRequest& request);
 
                 /**
+                 *This API is used to query the list of environment variables of the platform request middleware in a specified workspace (site), in reverse chronological order by creation time. For encrypted variables, the Value is always returned as an empty string. Environment variables are injected into the env of fetch(request, env, ctx), with a maximum of 64 variables.
+                 * @param req DescribePlatformMiddlewareEnvsRequest
+                 * @return DescribePlatformMiddlewareEnvsOutcome
+                 */
+                DescribePlatformMiddlewareEnvsOutcome DescribePlatformMiddlewareEnvs(const Model::DescribePlatformMiddlewareEnvsRequest &request);
+                void DescribePlatformMiddlewareEnvsAsync(const Model::DescribePlatformMiddlewareEnvsRequest& request, const DescribePlatformMiddlewareEnvsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribePlatformMiddlewareEnvsOutcomeCallable DescribePlatformMiddlewareEnvsCallable(const Model::DescribePlatformMiddlewareEnvsRequest& request);
+
+                /**
+                 *This API is used to query the KV namespace binding list of the platform request middleware in a specified workspace (site). The bound variable names are injected into the runtime as global variables with the js_binding prefix for middleware scripts to call KV methods. The NamespaceId is the OeKvNsId used in other KV APIs.
+                 * @param req DescribePlatformMiddlewareKvBindsRequest
+                 * @return DescribePlatformMiddlewareKvBindsOutcome
+                 */
+                DescribePlatformMiddlewareKvBindsOutcome DescribePlatformMiddlewareKvBinds(const Model::DescribePlatformMiddlewareKvBindsRequest &request);
+                void DescribePlatformMiddlewareKvBindsAsync(const Model::DescribePlatformMiddlewareKvBindsRequest& request, const DescribePlatformMiddlewareKvBindsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                DescribePlatformMiddlewareKvBindsOutcomeCallable DescribePlatformMiddlewareKvBindsCallable(const Model::DescribePlatformMiddlewareKvBindsRequest& request);
+
+                /**
                  *This API is used to query the upload Token for platform middleware.
                  * @param req DescribePlatformMiddlewareTokenRequest
                  * @return DescribePlatformMiddlewareTokenOutcome
@@ -875,6 +913,24 @@ Otherwise, this API reports an error.
                 ModifyPlatformMiddlewareOutcome ModifyPlatformMiddleware(const Model::ModifyPlatformMiddlewareRequest &request);
                 void ModifyPlatformMiddlewareAsync(const Model::ModifyPlatformMiddlewareRequest& request, const ModifyPlatformMiddlewareAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
                 ModifyPlatformMiddlewareOutcomeCallable ModifyPlatformMiddlewareCallable(const Model::ModifyPlatformMiddlewareRequest& request);
+
+                /**
+                 *This API is used to fully overwrite the environment variables of the platform request middleware for the site based on the complete target list, with a maximum of 64 items. Variables that are not passed in will be deleted. After a successful save, if the middleware has been published, the original text will be re-read from COS and the js_mod will be recompiled and delivered, without refreshing the wildcard domain. On success, the same Envs structure as the query API is returned.
+                 * @param req ModifyPlatformMiddlewareEnvsRequest
+                 * @return ModifyPlatformMiddlewareEnvsOutcome
+                 */
+                ModifyPlatformMiddlewareEnvsOutcome ModifyPlatformMiddlewareEnvs(const Model::ModifyPlatformMiddlewareEnvsRequest &request);
+                void ModifyPlatformMiddlewareEnvsAsync(const Model::ModifyPlatformMiddlewareEnvsRequest& request, const ModifyPlatformMiddlewareEnvsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyPlatformMiddlewareEnvsOutcomeCallable ModifyPlatformMiddlewareEnvsCallable(const Model::ModifyPlatformMiddlewareEnvsRequest& request);
+
+                /**
+                 *This API is used to fully overwrite the KV bindings of the platform request middleware for the site based on the complete target list, and refresh all platform wildcard domains of the site. Pass an empty array to clear all bindings. A namespace can be bound only once in the same site, and variable names cannot be duplicated.
+                 * @param req ModifyPlatformMiddlewareKvBindsRequest
+                 * @return ModifyPlatformMiddlewareKvBindsOutcome
+                 */
+                ModifyPlatformMiddlewareKvBindsOutcome ModifyPlatformMiddlewareKvBinds(const Model::ModifyPlatformMiddlewareKvBindsRequest &request);
+                void ModifyPlatformMiddlewareKvBindsAsync(const Model::ModifyPlatformMiddlewareKvBindsRequest& request, const ModifyPlatformMiddlewareKvBindsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context = nullptr);
+                ModifyPlatformMiddlewareKvBindsOutcomeCallable ModifyPlatformMiddlewareKvBindsCallable(const Model::ModifyPlatformMiddlewareKvBindsRequest& request);
 
                 /**
                  *This API is used to modify the project name and build configuration. Fields that are not passed retain their original values.

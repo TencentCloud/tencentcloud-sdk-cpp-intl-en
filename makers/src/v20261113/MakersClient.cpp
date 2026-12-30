@@ -2090,6 +2090,106 @@ MakersClient::DescribePlatformMiddlewareOutcomeCallable MakersClient::DescribePl
     return prom->get_future();
 }
 
+MakersClient::DescribePlatformMiddlewareEnvsOutcome MakersClient::DescribePlatformMiddlewareEnvs(const DescribePlatformMiddlewareEnvsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribePlatformMiddlewareEnvs");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribePlatformMiddlewareEnvsResponse rsp = DescribePlatformMiddlewareEnvsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribePlatformMiddlewareEnvsOutcome(rsp);
+        else
+            return DescribePlatformMiddlewareEnvsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribePlatformMiddlewareEnvsOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DescribePlatformMiddlewareEnvsAsync(const DescribePlatformMiddlewareEnvsRequest& request, const DescribePlatformMiddlewareEnvsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribePlatformMiddlewareEnvsRequest&;
+    using Resp = DescribePlatformMiddlewareEnvsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribePlatformMiddlewareEnvs", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DescribePlatformMiddlewareEnvsOutcomeCallable MakersClient::DescribePlatformMiddlewareEnvsCallable(const DescribePlatformMiddlewareEnvsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribePlatformMiddlewareEnvsOutcome>>();
+    DescribePlatformMiddlewareEnvsAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DescribePlatformMiddlewareEnvsRequest&,
+        DescribePlatformMiddlewareEnvsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::DescribePlatformMiddlewareKvBindsOutcome MakersClient::DescribePlatformMiddlewareKvBinds(const DescribePlatformMiddlewareKvBindsRequest &request)
+{
+    auto outcome = MakeRequest(request, "DescribePlatformMiddlewareKvBinds");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        DescribePlatformMiddlewareKvBindsResponse rsp = DescribePlatformMiddlewareKvBindsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return DescribePlatformMiddlewareKvBindsOutcome(rsp);
+        else
+            return DescribePlatformMiddlewareKvBindsOutcome(o.GetError());
+    }
+    else
+    {
+        return DescribePlatformMiddlewareKvBindsOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::DescribePlatformMiddlewareKvBindsAsync(const DescribePlatformMiddlewareKvBindsRequest& request, const DescribePlatformMiddlewareKvBindsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const DescribePlatformMiddlewareKvBindsRequest&;
+    using Resp = DescribePlatformMiddlewareKvBindsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "DescribePlatformMiddlewareKvBinds", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::DescribePlatformMiddlewareKvBindsOutcomeCallable MakersClient::DescribePlatformMiddlewareKvBindsCallable(const DescribePlatformMiddlewareKvBindsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<DescribePlatformMiddlewareKvBindsOutcome>>();
+    DescribePlatformMiddlewareKvBindsAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const DescribePlatformMiddlewareKvBindsRequest&,
+        DescribePlatformMiddlewareKvBindsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
 MakersClient::DescribePlatformMiddlewareTokenOutcome MakersClient::DescribePlatformMiddlewareToken(const DescribePlatformMiddlewareTokenRequest &request)
 {
     auto outcome = MakeRequest(request, "DescribePlatformMiddlewareToken");
@@ -2832,6 +2932,106 @@ MakersClient::ModifyPlatformMiddlewareOutcomeCallable MakersClient::ModifyPlatfo
         const MakersClient*,
         const ModifyPlatformMiddlewareRequest&,
         ModifyPlatformMiddlewareOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::ModifyPlatformMiddlewareEnvsOutcome MakersClient::ModifyPlatformMiddlewareEnvs(const ModifyPlatformMiddlewareEnvsRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyPlatformMiddlewareEnvs");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyPlatformMiddlewareEnvsResponse rsp = ModifyPlatformMiddlewareEnvsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyPlatformMiddlewareEnvsOutcome(rsp);
+        else
+            return ModifyPlatformMiddlewareEnvsOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyPlatformMiddlewareEnvsOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::ModifyPlatformMiddlewareEnvsAsync(const ModifyPlatformMiddlewareEnvsRequest& request, const ModifyPlatformMiddlewareEnvsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyPlatformMiddlewareEnvsRequest&;
+    using Resp = ModifyPlatformMiddlewareEnvsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyPlatformMiddlewareEnvs", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::ModifyPlatformMiddlewareEnvsOutcomeCallable MakersClient::ModifyPlatformMiddlewareEnvsCallable(const ModifyPlatformMiddlewareEnvsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyPlatformMiddlewareEnvsOutcome>>();
+    ModifyPlatformMiddlewareEnvsAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const ModifyPlatformMiddlewareEnvsRequest&,
+        ModifyPlatformMiddlewareEnvsOutcome resp,
+        const std::shared_ptr<const AsyncCallerContext>&
+    )
+    {
+        prom->set_value(resp);
+    });
+    return prom->get_future();
+}
+
+MakersClient::ModifyPlatformMiddlewareKvBindsOutcome MakersClient::ModifyPlatformMiddlewareKvBinds(const ModifyPlatformMiddlewareKvBindsRequest &request)
+{
+    auto outcome = MakeRequest(request, "ModifyPlatformMiddlewareKvBinds");
+    if (outcome.IsSuccess())
+    {
+        auto r = outcome.GetResult();
+        string payload = string(r.Body(), r.BodySize());
+        ModifyPlatformMiddlewareKvBindsResponse rsp = ModifyPlatformMiddlewareKvBindsResponse();
+        auto o = rsp.Deserialize(payload);
+        if (o.IsSuccess())
+            return ModifyPlatformMiddlewareKvBindsOutcome(rsp);
+        else
+            return ModifyPlatformMiddlewareKvBindsOutcome(o.GetError());
+    }
+    else
+    {
+        return ModifyPlatformMiddlewareKvBindsOutcome(outcome.GetError());
+    }
+}
+
+void MakersClient::ModifyPlatformMiddlewareKvBindsAsync(const ModifyPlatformMiddlewareKvBindsRequest& request, const ModifyPlatformMiddlewareKvBindsAsyncHandler& handler, const std::shared_ptr<const AsyncCallerContext>& context)
+{
+    using Req = const ModifyPlatformMiddlewareKvBindsRequest&;
+    using Resp = ModifyPlatformMiddlewareKvBindsResponse;
+
+    DoRequestAsync<Req, Resp>(
+        "ModifyPlatformMiddlewareKvBinds", request, {{{"Content-Type", "application/json"}}},
+        [this, context, handler](Req req, Outcome<Core::Error, Resp> resp)
+        {
+            handler(this, req, std::move(resp), context);
+        });
+}
+
+MakersClient::ModifyPlatformMiddlewareKvBindsOutcomeCallable MakersClient::ModifyPlatformMiddlewareKvBindsCallable(const ModifyPlatformMiddlewareKvBindsRequest &request)
+{
+    const auto prom = std::make_shared<std::promise<ModifyPlatformMiddlewareKvBindsOutcome>>();
+    ModifyPlatformMiddlewareKvBindsAsync(
+    request,
+    [prom](
+        const MakersClient*,
+        const ModifyPlatformMiddlewareKvBindsRequest&,
+        ModifyPlatformMiddlewareKvBindsOutcome resp,
         const std::shared_ptr<const AsyncCallerContext>&
     )
     {
